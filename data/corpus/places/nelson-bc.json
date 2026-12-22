@@ -11,21 +11,20 @@
   "lat": 49.4928,
   "lon": -117.2948,
   "elevationM": 535,
-  "reliefContext": "On Kootenay Lake at the foot of the Selkirks; deep mountain-lake fjord geometry.",
-  "biome": "Interior cedar-hemlock forest",
+  "reliefContext": "Nelson climbs the south side of the West Arm of Kootenay Lake, in a narrow valley of the Selkirk Mountains. The lake surface lies at an elevation of about 532 m and the town’s published elevation is 535 m. Ymir Mountain, about 15 km east-southeast, reaches about 2,400 m, so close to 1,900 m of relief stands behind the shoreline streets.",
+  "biome": "Interior conifer forest on steep Selkirk valley sides, with snowier subalpine forest above",
   "koppen": "Dfb",
   "archetypes": [
-   "lake-moderated",
-   "canyon-sheltered",
-   "mild-winter-foothills"
+   "canyon-sheltered"
   ],
   "drivers": [
-   "river-moderation",
-   "aspect-slope"
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "river-moderation"
   ],
-  "summaryShort": "A Selkirk mountain-town on a deep cold-water lake — mild for its latitude, with a reputation as Canada's most climate-moderate mountain town.",
-  "summaryImmersive": "Nelson climbs a steep hillside above the West Arm of Kootenay Lake, in the Selkirk Mountains of southeastern British Columbia. The long, deep lake rarely freezes and takes the edge off both seasons. Winter afternoons average about 2°C and nights about −4°C, mild for the interior, and about 250 cm of snow falls in town, with far more on the mountains above. Summer afternoons reach about 27°C and nights cool to about 11°C. About 830 mm of precipitation falls in a year, most of it from November to January, and the forest is cedar and hemlock. Winter skies are often grey. Wildfire smoke is the main summer risk.",
-  "whyDistinct": "Deep mountain lake plus valley shelter produces notably moderated climate for interior BC; glacier-dominated surrounding terrain contributes cool summer air.",
+  "summaryShort": "A steep Selkirk town on the West Arm of Kootenay Lake, where shoreline winters hover near freezing and the snow deepens quickly with every street uphill.",
+  "summaryImmersive": "Rain on the lakeshore, snow on the streets above: that is a common shape for a Nelson winter. The town sits at the bottom of a narrow Selkirk valley, and height decides much of its weather. Winter afternoons average about 1.8 °C and nights about −3.9 °C, so the lowest streets swing between rain, slush and snow; a station about 225 m higher records about 310 cm of snowfall a year against about 194 cm near the lakeshore. About 826 mm of precipitation falls in a year, with November the wettest month. July afternoons average 28.9 °C and nights 12.4 °C. The drawback is fire weather: smoke was reported at Castlegar airport on 31 days in July to September 2021, and the village of Slocan, about 33 km north-northwest, was evacuated in July 2024.",
+  "whyDistinct": "Moist Pacific air rises over the Selkirks here instead of drying out as it does over the Okanagan: Nelson gets about 826 mm a year, more than twice Kelowna’s 346 mm. Because January averages close to freezing, a small rise in height turns rain into snow. The lake helps, but modestly. At Nelson the West Arm averages only about 10 m deep and its water is replaced every three to four days, unlike the deep main lake. From 1996 to 2020 the town station’s January nights averaged about 0.8 °C milder than Castlegar airport’s.",
   "climate": {
    "tempHighC": [
     -0.8,
@@ -70,18 +69,18 @@
     86
    ],
    "snowCm": [
-    80,
-    45,
-    18,
-    2,
+    64.8,
+    30.0,
+    15.4,
+    1.6,
     0,
     0,
     0,
     0,
     0,
-    2,
-    32,
-    74
+    0.3,
+    20.1,
+    61.8
    ],
    "sunshinePct": [
     32,
@@ -113,65 +112,82 @@
    ],
    "annualPrecipMm": 692,
    "frostFreeDays": 160,
-   "hardinessZone": "6a"
+   "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Silt loam over till",
+   "texture": "Mixed glacial and stream deposits on steep valley sides; silt loam over till is an editor’s estimate",
    "drainage": "moderate",
    "phRange": [
     5.4,
     6.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Glaciers from the Selkirks and Purcells filled this valley, and meltwater from the West Arm glacier drained past the site of Nelson, so expect ground to change from till to gravel or silt within short distances. No soil survey was opened for the town: the texture and the 5.4–6.6 pH range are an editor’s estimate, and a soil test should settle any lot."
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "6a",
+   "hardinessZone": "7a",
    "growsWell": [
     "Apples",
-    "Stone fruit",
-    "Cool-season veg"
+    "Raspberries and other hardy berries",
+    "Potatoes",
+    "Peas, lettuce, kale and other cool-season vegetables",
+    "Tomatoes and beans in beds with full sun"
    ],
    "tricky": [
-    "Mediterranean herbs"
-   ]
+    "Melons and other long, hot-season crops, with about 1,116 growing degree days (base 10 °C)",
+    "Gardens on shaded north-facing slopes",
+    "Unwatered beds in July and August, when only about 35 mm and 33 mm fall",
+    "Mediterranean herbs through wet, snowy winters"
+   ],
+   "orchard": "Orchards belong mostly to the lake’s past, and home trees are the safer expectation today. English immigrants planted lakeside orchards in the early 20th century, Johnsons Landing up the lake was known for its apples, and Procter had a jam factory until about 1920.",
+   "homeGarden": "The gridded record gives about 173 frost-free days, and at the town station the median last freeze in 1993–2025 was in the third week of April and the first in the third week of October. A bed up the hill will usually start later. Zone 7a is an estimate from the coldest night of an average year, about −15.6 °C, not a reading of a Canadian hardiness map."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The village of Slocan, about 33 km north-northwest, was evacuated in July 2024, and in July 2021 lightning started the Trozzo Creek (5,992 ha), Akokli Creek (3,636 ha) and Michaud Creek (14,032 ha) fires in the same regional district. Forested slopes rise straight behind the upper streets and cover the watersheds that supply the city’s water."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "June 2012 brought about 228 mm of rain to the town station, and high water that spring damaged the lakeshore streetcar track and barn. Kootenay Lake’s record level, about 537 m in 1961, came before Duncan Dam (1967) and Libby Dam (1975) began to regulate its inflow."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city’s water comes mainly from Five Mile Creek, with Anderson and Selous creeks as seasonal back-up, and all three depend on melting snow; the West Kootenay snowpack stood at 72 percent of normal on 1 April 2024. The longest dry spell of an average year lasts about 23 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station reached 40.7 °C on 30 June 2021, its highest reading since it opened in 1992. An average year has about 3.4 days above 35 °C in the gridded record, but the station counted 16 in 2021 and 14 in each of 2017, 2022 and 2024."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −15.6 °C in the gridded record. Arctic air can still reach the valley: the town station fell to −21.9 °C on 13 January 2024, and an earlier Nelson station recorded −29.4 °C on 30 December 1968."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Observers at Castlegar airport, about 33 km southwest, reported smoke on 151 days in July to September of 2013–2026, about 11 days a summer, and on 31 days in 2021 alone. The same months of 1996–2012 had 29 such days in all, though the reporting station changed in 2013."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "About 44 cm of snow fell in one day at the Nelson NE station on 5 February 2017, and about 63 mm of precipitation on 14 November 2021. Wind is usually light in the valley, about 8 km/h on average, but a gust of 96 km/h was recorded on 18 June 2000."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 12 July 2012 a landslide down Gar Creek at Johnsons Landing, about 72 km north-northeast on the same lake, killed four people; a regional report blamed late snowmelt and heavy rain. Nelson’s own steep creeks and cut slopes deserve a check before buying a lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Nelson is far inland on a regulated lake, at an elevation of about 535 m, so there is no exposure to tides, surge or sea-level rise."
    }
   },
   "scores": {
@@ -180,175 +196,780 @@
    "comfort": 68,
    "resilience": 56,
    "growability": 68,
-   "tradeoff": 40
+   "tradeoff": 46
   },
   "liveSignals": {
-   "costPressure": 58,
+   "costPressure": 66,
    "accessFriction": 48,
-   "note": "Nelson's arts-town housing runs above interior BC norms; Castlegar/West Kootenay Regional Airport covers most air links while regional wildfire smoke and steep winter lots are part of the lived filter.",
+   "note": "Nelson, with 11,198 people in 2021, has Kootenay Lake Hospital for emergency, inpatient and surgical care; the regional hospital is in Trail, about 54 km southwest in a straight line. West Kootenay Regional Airport at Castlegar, about 33 km southwest in a straight line, is known for weather cancellations. The cost figure is an editor’s estimate, set above the middle of the Canadian range because a local housing group reported rental vacancy at or below 0.5 percent from 2016 to 2021.",
    "sources": [
     {
-     "label": "City of Nelson — municipal services",
-     "url": "https://www.nelson.ca/"
+     "label": "Wikipedia — West Kootenay Regional Airport (approaches, cancellations, passengers)",
+     "url": "https://en.wikipedia.org/wiki/West_Kootenay_Regional_Airport"
     },
     {
-     "label": "CMHC — West Kootenay housing market context",
-     "url": "https://www.cmhc-schl.gc.ca/"
+     "label": "Nelson CARES — rental vacancy fact sheet, December 2021 (search result)",
+     "url": "https://nelsoncares.ca/wp-content/uploads/2017/01/Housing-Fact-Sheet-Vacancy-Rates-Dec-2021-1.pdf"
     },
     {
-     "label": "West Kootenay Regional Airport — Castlegar services",
-     "url": "https://www.westkootenayairport.com/"
+     "label": "Interior Health — About Kootenay Lake Hospital (search result)",
+     "url": "https://www.interiorhealth.ca/locations/kootenay-lake-hospital"
+    },
+    {
+     "label": "Interior Health — Kootenay Boundary Regional Hospital, Trail (search result)",
+     "url": "https://www.interiorhealth.ca/locations/kootenay-boundary-regional-hospital"
+    },
+    {
+     "label": "Wikipedia — Nelson, British Columbia (population, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Nelson,_British_Columbia"
     }
    ]
   },
   "relocationFit": [
-   "mountain-arts community"
+   "mountain arts town",
+   "walkable historic centre",
+   "winter sport",
+   "remote work with small-city services"
   ],
   "travelFit": [
-   "heritage town",
-   "ski"
+   "heritage streets",
+   "powder skiing",
+   "lake paddling",
+   "hot springs",
+   "sternwheeler history"
   ],
-  "whoWouldLove": "Creative mountain-town lovers.",
-  "whoMightNot": "Services-demanding.",
+  "whoWouldLove": "People who want a compact historic centre, an arts community and a ski hill within about 20 km, and who like a real winter that rarely turns brutally cold near the lake.",
+  "whoMightNot": "Anyone with heart or lung trouble who cannot leave during a smoky summer, anyone who struggles with icy hills and snow shovelling, and anyone who needs dependable winter flights or an easy rental search.",
   "confidence": "high",
   "settlementsWithinZone": [
    {
     "name": "Nelson",
-    "role": "town",
-    "population": "~11,000",
-    "note": "The arts-and-services anchor on the steep lake shore."
+    "role": "hub",
+    "population": "11,198 (2021)",
+    "note": "Seat of the Regional District of Central Kootenay, with provincial and federal offices, Selkirk College campuses and the region’s historic main street."
    },
    {
     "name": "Balfour",
     "role": "village",
-    "note": "A quieter lake-edge pocket with more ferry and slope exposure."
+    "population": "493 (2021)",
+    "note": "About 28 km east-northeast, where the West Arm meets the main lake; the year-round Kootenay Lake ferry crosses from here to Kootenay Bay."
+   },
+   {
+    "name": "Procter",
+    "role": "hamlet",
+    "note": "On the south shore at the mouth of the West Arm, reached by road and ferry about 35 km from Nelson. A former steamboat landing, now mostly a retirement and weekend community."
    },
    {
     "name": "Kaslo",
     "role": "village",
-    "population": "~1,000",
-    "note": "North-lake settlement with even stronger mountain-lake identity."
+    "population": "1,049 (2021)",
+    "note": "About 54 km north-northeast on the main lake, a silver-boom town incorporated in 1893 and home of the preserved sternwheeler Moyie."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Kootenay Lake shore",
-    "kind": "water",
-    "season": "summer",
-    "note": "The lake is the climate moderator and the town's daily horizon."
-   },
-   {
-    "label": "Whitewater Ski Resort",
+    "label": "Ski at Whitewater",
     "kind": "winter-sport",
     "season": "winter",
-    "note": "A quick climb into the snowier Selkirk climate above town."
+    "note": "In a high bowl under Ymir Mountain, about 12 km east-southeast in a straight line. Snowfall averages about 12 m a year, 62 percent of the runs are rated advanced, and the backcountry around it carries serious avalanche hazard."
    },
    {
-    "label": "Rail trail and lakefront walks",
-    "kind": "trail",
-    "season": "shoulder seasons",
-    "note": "Easy ways to read slope, shade, and lake breezes."
-   },
-   {
-    "label": "Historic Baker Street",
-    "kind": "culture",
+    "label": "Walk Baker Street",
+    "kind": "historic",
     "season": "year-round",
-    "note": "A real town center with services, not just mountain scenery."
+    "note": "The heritage main street that merchants had clad in aluminium siding and the city began uncovering and restoring in the early 1980s."
+   },
+   {
+    "label": "Ride Streetcar 23",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A 1906 car that worked in Nelson from 1924 to 1949, was used as a dog kennel and a craft shop, and was rebuilt with the help of Selkirk College students. It runs about 2 km along the waterfront."
+   },
+   {
+    "label": "Swim and walk at Kokanee Creek Provincial Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "Sandy beaches, creek deltas and conifer forest on 260 ha of lakeshore, about 19 km from Nelson by Highway 3A."
+   },
+   {
+    "label": "Hike in Kokanee Glacier Provincial Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Three glaciers feed more than 30 alpine lakes in this 320 km² Selkirk park, established in 1922 and centred about 34 km north-northeast. Five old mining and forestry roads lead in."
+   },
+   {
+    "label": "Soak at Ainsworth Hot Springs",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Springs that rise in the Cody Caves area feed a cave at about 40 to 42 °C and a pool at about 35 to 38 °C, on the lakeshore about 39 km northeast."
+   },
+   {
+    "label": "Tour the sternwheeler Moyie at Kaslo",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Launched at Nelson in 1898, it worked the lake until 1957 and is now a National Historic Site."
+   },
+   {
+    "label": "Cross the lake by ferry from Balfour",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The crossing to Kootenay Bay covers about 8 km in 35 minutes, with the Selkirks behind and the Purcells ahead."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "kelowna-bc",
+    "label": "Kelowna, BC",
+    "note": "About 164 km west-northwest in the dry Okanagan valley: about 346 mm of precipitation a year against Nelson’s 826 mm, July afternoons near 29.8 °C, and snow on the ground for about half as many days in the gridded record."
+   },
+   {
+    "placeId": "creston-bc",
+    "label": "Creston Valley, BC",
+    "note": "About 72 km southeast, beyond the south end of the lake: drier, at about 633 mm a year, with slightly hotter July afternoons near 29.3 °C and January nights about 0.9 °C colder."
+   },
+   {
+    "label": "Castlegar, BC",
+    "note": "About 33 km southwest, where the Kootenay River meets the Columbia. From 1996 to 2020 its airport ran about 0.8 °C hotter than the Nelson station on July afternoons and about 0.8 °C colder on January nights."
+   },
+   {
+    "label": "Rixen Creek, above the West Arm",
+    "note": "A station about 8 km west-northwest and about 225 m above the town one. Its January nights averaged about 2.6 °C colder in 1996–2020, and it recorded about 310 cm of snowfall a year in 1991–2020."
    }
   ]
  },
  "experience": {
-  "feel": "Nelson feels like a mountain town that forgot to be harsh — Kootenay Lake's 100-km length and deep cold water soften winters and cool summers enough that artists and counter-culture types could build a year-round life at 49° north.",
+  "feel": "Mild and damp at the shoreline, properly wintry a few streets up. January afternoons sit near 1 °C with humidity around 86%, while August afternoons average 28.2 °C in much drier air and cool by about 16 °C overnight.",
   "seasons": {
-   "winter": "Mild for the latitude — afternoons near freezing, nights near −4°C, and enough snow on the Selkirks above for serious skiing without the bitter cold of Rocky Mountain interior towns.",
-   "spring": "Slow thaw along the lake — cherry blossoms on Baker Street, snow retreating up the slopes, and the first patio days when afternoons climb into the low teens.",
-   "summer": "Warm but lake-cooled — highs near 26°C, cool evenings, and long days on the water with glacier-fed air drifting down from the peaks above.",
-   "autumn": "Golden and smoky — larch turning on the surrounding ridges, the first regional wildfire smoke settling into the valley, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons average 1.8 °C and nights −3.9 °C, and about 250 mm of precipitation falls as rain, slush and snow. The Nelson NE station near the lakeshore averaged about 194 cm of snowfall a year in 1991–2020, with January and December the snowiest months.",
+   "spring": "Afternoons climb from 8.6 °C in March to 19.8 °C in May, but nights stay cool and showers keep coming. June is wetter again, with about 81 mm, and meltwater fills the creeks and raises the lake.",
+   "summer": "July and August are the dry months, with about 35 mm and 33 mm of rain. Afternoons run near 28 to 29 °C and nights near 12 °C, good weather for the lake unless smoke has settled in the valley.",
+   "autumn": "September still averages 21.8 °C in the afternoon. October drops to 12.8 °C, and November brings about 102 mm, the most of any month while afternoons slip to about 5 °C."
   },
-  "travelerFit": "Visitors come for heritage Baker Street, Kootenay Lake paddling, nearby ski terrain, and one of Canada's most walkable mountain-town cores.",
-  "residentFit": "It rewards creative mountain-town lovers who want lake views, cool summer nights, and a real community — if they accept small-town services and regional smoke seasons.",
-  "texture": "Canada's most climate-moderate interior mountain town — the main things to weigh are regional wildfire smoke, steep-lot winter maintenance, and housing above interior BC norms."
+  "travelerFit": "Come for a restored mining-era main street, deep Selkirk snow at Whitewater, paddling on the West Arm, and day trips to Ainsworth Hot Springs, Kaslo and the lake ferry at Balfour.",
+  "residentFit": "It suits people who want a small city with a college, a hospital and a busy arts scene, and who accept steep winter streets, tight rentals, smoky spells and trips to Trail or beyond for specialist care.",
+  "texture": "The same mountains that give Nelson its snow, creeks and setting also hem it in. Building land is confined to a narrow shelf, flights into Castlegar are often cancelled by weather, and in a bad fire year smoke can stay in the valley for days."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Nelson Rixen Creek context",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN01145M29 (Nelson CS, 0.8 km, 33 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Nelson (1145M29)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "January −2.9 to 1.4 °C, July 12.7 to 28.5 °C; no winter precipitation or snowfall normals are published for this station.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1145M29&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada — West Kootenay projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Creston (1142160)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1142160&dispBack=0"
    },
    {
-    "label": "BC Parks — Kokanee Glacier regional context",
+    "label": "ECCC — Canadian Climate Normals 1961–1990, Nelson 2",
+    "kind": "eccc",
+    "note": "Extreme minimum −29.4 °C on 30 December 1968.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1961_1990_e.html?station_id=167&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Nelson CS (CAN01145M29)",
+    "kind": "noaa",
+    "note": "Daily extremes since 1992, hot-day counts, freeze dates, June 2012 rain.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145M29.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Nelson NE (CAN01145442)",
+    "kind": "noaa",
+    "note": "Monthly snowfall means for 1991–2020 computed from daily values (27 to 30 years a month); elevation 570 m, about 12 km north-northeast.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145442.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Nelson 2 (CAN01145445)",
+    "kind": "noaa",
+    "note": "In-town station, 1955–1982; about 192 cm of snowfall a year in 1956–1982, computed from daily values.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145445.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Nelson Rixen Creek (CAN0114EMDM)",
+    "kind": "noaa",
+    "note": "Elevation 760 m; about 310 cm of snowfall a year in 1991–2020, computed from daily values.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN0114EMDM.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Castlegar A (CAN01141455)",
+    "kind": "noaa",
+    "note": "January and July means for 1996–2020, computed from daily values.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01141455.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Kaslo (CAN01143900)",
+    "kind": "noaa",
+    "note": "January and July means for 1996–2018, computed from daily values.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01143900.csv"
+   },
+   {
+    "label": "ECCC — hourly observations, Castlegar airport, example month August 2018",
+    "kind": "eccc",
+    "note": "Days with “Smoke” in the weather column, July to September: climate ID 1141455 for 1996–2012, 1141456 for 2013–2026.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1141456&Year=2018&Month=8&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "Wikipedia — Nelson, British Columbia",
     "kind": "other",
-    "url": "https://bcparks.ca/kokanee-glacier-park/"
+    "note": "Its climate box is for South Slocan, about 20 km west, and dates from 2010; it is not used here.",
+    "url": "https://en.wikipedia.org/wiki/Nelson,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Kootenay Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_Lake"
+   },
+   {
+    "label": "Wikipedia — Corra Linn Dam (Grohman Narrows)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corra_Linn_Dam"
+   },
+   {
+    "label": "Wikipedia — Bonnington Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonnington_Falls"
+   },
+   {
+    "label": "Wikipedia — Kootenay Lake ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_Lake_ferry"
+   },
+   {
+    "label": "Wikipedia — Whitewater Ski Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitewater_Ski_Resort"
+   },
+   {
+    "label": "Wikipedia — Ymir Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ymir_Mountain"
+   },
+   {
+    "label": "Wikipedia — Ymir, British Columbia (Hall brothers)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ymir,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Kokanee Glacier Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kokanee_Glacier_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Kokanee Creek Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kokanee_Creek_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Ainsworth Hot Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ainsworth_Hot_Springs"
+   },
+   {
+    "label": "Wikipedia — Nelson Electric Tramway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nelson_Electric_Tramway"
+   },
+   {
+    "label": "Wikipedia — Moyie (sternwheeler)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moyie_(sternwheeler)"
+   },
+   {
+    "label": "Wikipedia — Kaslo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaslo"
+   },
+   {
+    "label": "Wikipedia — Balfour, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Balfour,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Procter, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Procter,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Johnsons Landing, British Columbia (2012 landslide)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Johnsons_Landing,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Sinixt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinixt"
+   },
+   {
+    "label": "Wikipedia — New Denver",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Denver"
+   },
+   {
+    "label": "Wikipedia — Slocan Valley (internment, after the war)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Slocan_Valley"
+   },
+   {
+    "label": "Wikipedia — Doukhobors",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Doukhobors"
+   },
+   {
+    "label": "Wikipedia — Roxanne (film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roxanne_(film)"
+   },
+   {
+    "label": "Wikipedia — Housekeeping (film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Housekeeping_(film)"
+   },
+   {
+    "label": "Wikipedia — Notre Dame University College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Notre_Dame_University_College"
+   },
+   {
+    "label": "Wikipedia — West Kootenay Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Kootenay_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Trail, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Trail,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — 2024 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2021 British Columbia wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires"
+   },
+   {
+    "label": "Nelson Star — Water: does Nelson have enough? (search result)",
+    "kind": "other",
+    "url": "https://www.nelsonstar.com/news/water-does-nelson-have-enough-4840269"
+   },
+   {
+    "label": "Castanet — Snow-fed water sources drop to low levels in Nelson (search result)",
+    "kind": "other",
+    "url": "https://www.castanetkamloops.net/news/Nelson/624182/Snow-fed-water-sources-drop-to-low-levels-prompt-stage-one-water-restrictions-in-Nelson"
+   },
+   {
+    "label": "Pacific Climate Impacts Consortium — Climate Extremes in the Columbia Basin, summary (search result)",
+    "kind": "academic",
+    "url": "https://www.pacificclimate.org/sites/default/files/publications/Summary-Climate_Extremes_in_the_Columbia_Basin.pdf"
+   },
+   {
+    "label": "Climate Scenario, Kootenay-Boundary region (search result)",
+    "kind": "other",
+    "url": "https://www.bcclimatechangeadaptation.ca/app/uploads/Climate-Scenario-Kootenay-Boundary.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Kootenay Lake at Nelson (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Kootenay_Lake_at_Nelson,_BC,_Canada_(54881215708).jpg"
+   },
+   {
+    "label": "Nelson Star — A timeline of Nelson’s hydropower history (search result)",
+    "kind": "other",
+    "url": "https://www.nelsonstar.com/news/a-timeline-of-nelsons-hydropower-history-4837357"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is grounded in ECCC normals and Kootenay Lake terrain context; smoke exposure, slope shade, and lake-adjacent winter conditions need neighborhood checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, validated against the Nelson CS station. The grid cell averages an elevation of 582 m, about 47 m above the town station, and is about 1 °C cooler on January nights than the station’s 1991–2020 normal. The town station publishes no snowfall normal: the monthly snowfall comes from daily records at Nelson NE, near the shore about 12 km away, and the older in-town station gives nearly the same yearly total. Smoke-day counts are observer reports from Castlegar, where the station changed in 2013. The Köppen code is Dfb, with January averaging about −1.5 °C; under the −3 °C convention it would be Cfb, and August at about 33 mm is close to the dry-summer line. Soil, hardiness zone, costs, risk levels and scores are estimates. That slopes facing north lose winter sun is inferred from terrain. Hospital, housing, water-supply and climate-projection details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; more summer fire smoke.",
-   "outlook2100": "Glacier loss affecting summer river flow.",
+   "outlook2050": "A Pacific Climate Impacts Consortium summary, built on regional climate models, expects every part of the Canadian Columbia Basin to be warmer by the 2050s, with higher warm extremes and somewhat more precipitation over the year. A provincial scenario sheet expects summers to turn drier, with about 13 percent less summer precipitation at Creston by 2050. With Nelson’s January already averaging close to freezing, warming would turn more winter snow to rain near the lake. These are regional results, not a forecast for the town.",
+   "outlook2100": "No end-of-century figure for Nelson was found, so none is given. The direction in the regional sources is less snowpack and lower summer rivers, which matters for a city that drinks from snow-fed creeks, and longer dry spells for the forest around it.",
    "keyShifts": [
     {
-     "variable": "Glacier melt",
-     "direction": "up"
+     "variable": "Snowpack at low elevations",
+     "direction": "down",
+     "note": "A Kootenay-Boundary scenario sheet expects less winter precipitation to fall as snow."
+    },
+    {
+     "variable": "Summer flow in the Kootenay River",
+     "direction": "down",
+     "note": "The same sheet projects a decrease of about 36 percent."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Days with wildfire smoke",
+     "direction": "up",
+     "note": "Castlegar airport reported 29 smoke days in the summers of 1996–2012 and 151 in 2013–2026."
     }
    ],
-   "resilienceNote": "Good natural climate buffering."
+   "resilienceNote": "Nelson has more water to draw on than the Okanagan, but its supply is stored mainly as mountain snow. In the editor’s reading, smoke, fire at the forest edge and shrinking late-summer creeks matter more here than heat itself, and nights near 12 °C in July remain a real asset."
   },
   "deepSections": [
    {
-    "id": "nelson-lake-selkirk-moderation",
-    "title": "A deep lake at the foot of the Selkirks",
+    "id": "nelson-height-and-snow",
+    "title": "Two winters on one hillside",
     "paragraphs": [
-     "Nelson is on the West Arm of Kootenay Lake, in a narrow valley of the Selkirk Mountains. The main lake is deep and does not freeze, and the water takes the edge off winter nights near the shore. January lows average about −4°C, mild for the interior of British Columbia.",
-     "The effect is local. The town is built on a steep slope that faces north across the water, and in midwinter parts of it get little direct sun. A shaded street high on the hill holds ice long after the lakeshore has cleared, and gardens there start later."
+     "Winter in Nelson depends on how far above the lake you stand. January averages about −1.5 °C in the gridded record, so close to freezing that a modest climb changes what falls. The Nelson NE station, near the lakeshore at 570 m, averaged about 194 cm of snowfall a year in 1991–2020. Rixen Creek, at 760 m on the hills above the West Arm, averaged about 310 cm.",
+     "Whitewater’s high bowl reports about 12 m a year. The totals swing widely from one winter to the next: Rixen Creek recorded about 526 cm in 1996–1997 and about 176 cm in both 2009–2010 and 2025–2026. At Nelson NE snow lay at least 1 cm deep on about 93 days in an average year, against about 133 days at Rixen Creek.",
+     "Slope matters as well as height. The older town stands on the south side of the West Arm, so much of it tilts north, away from the low winter sun. No station has measured that difference here, but in the editor’s reading a shaded street up the hill is likely to hold ice longer than the waterfront, and its gardens to start later."
     ]
    },
    {
-    "id": "nelson-smoke-snow-tradeoff",
-    "title": "Smoke, snow and a small-town service base",
+    "id": "nelson-lake-influence",
+    "title": "What the lake does, and does not do",
     "paragraphs": [
-     "The town has a compact centre of brick and stone buildings from the 1890s mining boom and the Whitewater ski area about 20 km away. July and August afternoons are 28 to 29°C, and nights cool to 12°C.",
-     "Wildfire smoke is the main summer drawback. In bad fire years it settles in the valley for days or weeks in July and August. The town gets about 250 cm of snow in a winter, and steep driveways and stairs need clearing. The hospital is small. Specialist care and most flights mean a trip to Trail, Castlegar or Kelowna, and the Castlegar airport is often closed by low cloud in winter."
+     "Kootenay Lake is about 104 km long and up to about 150 m deep, but that deep water is not at Nelson’s door. The city lies about 35 km down the West Arm, a shallow, moving reach averaging about 10 m deep, where the water is replaced in about three to four days. In the main lake the same exchange takes about a year and a half.",
+     "The measured effect is modest. In 1996–2020 the Nelson station’s January nights averaged about −2.9 °C, against −3.7 °C at Castlegar airport on the Columbia side and about −4.7 °C (1996–2018) at Kaslo, which stands on the main lake itself. So open water alone does not explain Nelson’s milder nights; elevation, cloud and the shape of each valley count too.",
+     "The lake level is managed. Corra Linn Dam opened in 1932 downstream of Nelson, and in 1939 engineers cut gravel and rock from Grohman Narrows so the lake could drain faster in spring and be drawn lower in winter. Even so, the 1961 flood raised it about 3 m above the dam’s maximum level because the narrows held the water back."
+    ]
+   },
+   {
+    "id": "nelson-smoke-and-access",
+    "title": "Smoke, fire and the way out",
+    "paragraphs": [
+     "Smoke has become a regular part of summer. At Castlegar airport, about 33 km southwest, observers reported it on 29 days in July to September across the seventeen summers of 1996–2012, and on 151 days across the fourteen summers of 2013–2026. The worst was 2021 with 31 days, followed by 26 in 2018 and 22 in 2017; in 2013, 2014, 2016 and 2019 there were none.",
+     "Fire has come close as well. In late July 2024 the village of Slocan was evacuated while smoke filled its valley. Forested slopes rise straight behind Nelson’s upper streets and surround the creeks that supply its water, so a fire there would threaten more than houses. Anyone moving here should plan for clean indoor air and a second route out.",
+     "Leaving is not always quick. The regional airport at Castlegar sits among mountains that rule out a straight-in approach, and it handles scheduled flights in daylight only; frequent weather cancellations earned it the nickname “Cancelgar”. Nelson’s own airstrip, a few blocks from downtown, has no scheduled service. The regional hospital is in Trail, about 54 km southwest in a straight line."
     ]
    }
   ]
  },
  "history": {
-  "why": "Kootenay Lake is long and deep, a fjord-like trench at the foot of the Selkirks. Its thermal mass takes the edge off winter and caps summer heat in a town that would otherwise behave like a cold Interior mountain valley. Nelson's steep streets face north toward the lake and lose the low winter sun early; the North Shore across the West Arm gets more of it. Kaslo, farther up the lake, is quieter and more fully lake-bound. Castlegar, at the river confluence, is windier and less moderated. The mildness is relative to the Rockies, not to the coast.",
-  "immersive": "Nelson stacks itself up a slope so that Baker Street is a shelf above the lake, brick and tin, with the Selkirks across the water holding snow into June. Winter is real but shorter-tempered than Fernie's: damp cold, lake cloud, then a bright day that feels almost coastal. Summer nights cool off. The town's counterculture reputation is a climate fact as well as a social one: you can live here year-round without the fortress-winter of a high Rockies town, if you accept smoke weeks and a small-city service list.",
-  "seasons": {
-   "summer": "Warm, bright and lake-cooled — afternoons near 27°C, nights around 12°C, and long sunny days when the West Arm of Kootenay Lake fills with boats and swimmers. Thunderstorms sometimes build over the Selkirks in the afternoon. In bad fire years, smoke from wildfires across the interior settles into the valley for days at a time."
-  },
-  "contrasts": [
-   {
-    "label": "Whitewater ski area (≈20 km S, ≈1,100 m higher)",
-    "note": "High in the Selkirks above town, the ski hill gets around 11 m of snow a year, famous for its light, dry powder."
-   },
-   {
-    "label": "Castlegar (≈40 km SW, on the Columbia)",
-    "note": "In the broader Columbia valley, Castlegar's summers run a little hotter and drier, with somewhat less snow in winter."
-   }
-  ],
+  "why": "Nelson lies in a narrow Selkirk valley where Pacific weather has to rise, so it receives about 826 mm a year while Kelowna, about 164 km west-northwest, gets about 346 mm. January averages close to freezing at the shoreline, and height turns that rain into snow: about 194 cm a year near the lake, about 310 cm at a station about 225 m above the town, and about 12 m in Whitewater’s bowl. The West Arm takes a little of the edge off winter nights, though it is shallow here and the deep main lake lies up the arm to the east. July and August are dry, and that is when smoke can fill the same valley.",
   "history": [
-   "In the summer of 1986, a Hollywood film crew arrived in Nelson, a small mountain city on Kootenay Lake, to shoot a romantic comedy. Steve Martin starred as a witty fire chief with an enormous nose, in a modern retelling of Cyrano de Bergerac. Roxanne was a hit when it came out the following year, and it made Nelson's steep streets, Victorian brick buildings and lakeside views famous across North America. Nelson's fire hall, where Martin's character worked, still stands. The film helped seal Nelson's reputation as one of the most charming small towns in Canada, a place of heritage buildings, artists, cafés and mountain views.",
-   "The country around Kootenay Lake is where the territories of the Sinixt, or Arrow Lakes people, the Ktunaxa and the Syilx meet. The Sinixt fished salmon in the rivers until dams on the Columbia blocked the runs. In 1956 the Canadian government declared the Sinixt extinct in Canada, because most of them lived across the border in Washington State; in 2021 the Supreme Court of Canada ruled that the Sinixt still hold Aboriginal rights in their Canadian homeland. In 1886 two prospecting brothers found silver and copper on Toad Mountain above the lake, and a mining camp grew up that was named Nelson, after the province's lieutenant governor.",
-   "Railways and sternwheelers on the lake made Nelson the commercial centre of the Kootenays, and its prosperous citizens built grand brick and stone buildings on Baker Street. When mining declined, the buildings survived, and in the 1980s the city restored them. Nelson's history includes the Doukhobors, Russian religious dissenters who settled nearby; Japanese Canadians interned in camps in the nearby Slocan Valley in the Second World War; and the American draft resisters and back-to-the-landers who arrived in the 1960s and 1970s and gave the town its creative, independent spirit."
+   "Kootenay Lake is in the traditional territory of the Sinixt and the Ktunaxa, who travelled and traded along its shores and rivers with the seasons. The lower Kootenay valley between today’s Nelson and Castlegar was a borderland between them, and the Okanagan Nation Alliance also maps the area within Syilx territory. In 1956 Canada declared the Sinixt extinct under the Indian Act, although many lived just south of the border in Washington.",
+   "Gold and silver were found in the district in 1867, but the rush came after silver was discovered on Toad Mountain in 1886. The Silver King mine there, found by the Hall brothers of Colville, Washington, gave birth to the town. Nelson was founded in 1889, named for Lieutenant-Governor Hugh Nelson, and incorporated in 1897. Two railways and a steamboat dock made it a supply centre for mines across the region.",
+   "The 20th century brought new arrivals. English settlers planted lakeside orchards, and between 1908 and 1912 about 8,000 Doukhobors moved from Saskatchewan to land they had bought in southeastern British Columbia. During the Vietnam War many American draft resisters settled in and around Nelson, enough to earn it the nickname “Resisterville”, and some founded intentional communities nearby.",
+   "When the Kootenay Forest Products sawmill closed in the early 1980s, the city faced a downturn and a new shopping mall on the waterfront. It responded by stripping aluminium siding from Baker Street and restoring the buildings beneath. Government offices, Selkirk College, forestry, tourism and the arts now share the economy, and the 2021 census counted 11,198 people."
   ],
-  "deepTitle": "Kootenay queen",
+  "deepTitle": "Silver, steam, film",
   "deep": [
-   "Nelson has more than 350 heritage buildings, many of them built during the mining boom of the 1890s and early 1900s, and it is often described as the best-preserved heritage town in British Columbia. The city runs its own hydroelectric plant on the Kootenay River, one of the oldest municipal power systems in Canada, and a restored streetcar runs along the lakeshore.",
-   "The Sinixt people's legal battle centred on Richard Desautel, a member of the Lakes Tribe of the Colville Confederated Tribes in Washington, who shot an elk in British Columbia in 2010 to test whether his people still had hunting rights in their traditional territory. The Supreme Court ruled in his favour, a landmark decision that recognised that Indigenous peoples whose ancestors lived in Canada can hold rights there even if they now live in the United States.",
-   "During the Second World War, thousands of Japanese Canadians removed from the coast were held in internment camps in the Kootenays, at towns such as New Denver, Slocan City and Kaslo. The Nikkei Internment Memorial Centre in New Denver preserves some of the shacks where families lived. Many stayed in the region after the war.",
-   "Kootenay Lake, more than 100 km long and over 150 m deep, moderates Nelson's climate, keeping winters milder and summers cooler than other towns in the interior. Its waters hold enormous rainbow trout, called Gerrard trout, which can weigh more than 10 kg, as well as kokanee salmon that turn bright red when they spawn in the autumn."
+   "Nelson went electric early. In 1896 a hydroelectric plant at Cottonwood Falls began to supply the town, and in January 1907 the city’s own plant at the upper Bonnington Falls on the Kootenay River went to work. An electric tramway opened in December 1899, struggled with losses, lost two cars and its barn to a fire in 1908, and ran until June 1949. One of its cars, Number 23, has carried passengers on the waterfront again since 1992.",
+   "The sternwheeler Moyie was launched at Nelson on 22 October 1898. It had been built in sections in Toronto for a route to the Klondike goldfields that never materialised, and instead served Kootenay Lake for nearly sixty years, linking with the Canadian Pacific Railway’s Crowsnest line. Retired in 1957 and preserved at Kaslo, it is described as the oldest intact passenger sternwheeler in the world.",
+   "In 1942, after Japanese Canadians were forced from the coast, 964 people were sent to Kaslo. New Denver, about 56 km north of Nelson, held 1,505, who built 275 shacks in a fruit grove known as the Orchard. The Nikkei Internment Memorial Centre there is now a National Historic Site. Many of those interned in the Slocan Valley stayed on after the war.",
+   "The Sinixt won recognition through a hunting case. Rick Desautel, a Sinixt man living on the Colville reservation in Washington, went to court over his right to hunt in British Columbia. The provincial court ruled for him in 2017, and on 23 April 2021 the Supreme Court of Canada agreed, recognising the Lakes Tribe, a modern successor of the Sinixt, as an Aboriginal people of Canada.",
+   "Two films were shot in Nelson in 1986. Steve Martin chose the fire hall on Ward Street as a main set for Roxanne, his comic retelling of Cyrano de Bergerac, which came out in June 1987 and passed the town off as an American one of the same name. Late that year Bill Forsyth filmed Housekeeping here, with Nelson and Castlegar standing in for the fictional town of Fingerbone."
   ]
  },
  "hero": {
   "file": "Kootenay Lake at Nelson, BC, Canada (54881215708).jpg",
-  "alt": "Kootenay Lake below Nelson in the West Kootenays"
+  "alt": "Kootenay Lake at Nelson, British Columbia, with boats and forested mountains, photographed on 17 August 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.reliefContext",
+    "claim": "Kootenay Lake lies at about 532 m.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Lake",
+    "quote": "The lake is 532m above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Ymir Mountain reaches about 2,400 m.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ymir_Mountain",
+    "quote": "Ymir Mountain is a 2,398-metre",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The West Arm’s water is replaced every three to four days.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Lake",
+    "quote": "the west arm has a much faster rate of water replacement; about 3–4 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 826 mm of precipitation falls in a year; July afternoons average 28.9 °C.",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 826.4, warmestMonthHighC 28.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The village of Slocan was evacuated in July 2024.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_Canadian_wildfires",
+    "quote": "The village of Slocan, visible at the bottom of the lake, was evacuated.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "High water in spring 2012 damaged the lakeshore streetcar track and barn.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Electric_Tramway",
+    "quote": "Spring flooding along the lakeshore caused $15,000 in damages to the streetcar tracks and the storage barn",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Kootenay Lake’s record level was about 537 m in 1961.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Lake",
+    "quote": "the record is 537 metres in 1961",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Anderson and Selous creeks back up Five Mile Creek.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nelsonstar.com/news/water-does-nelson-have-enough-4840269",
+    "quote": "with Anderson and Selous Creeks serving as secondary water sources when needed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "West Kootenay snowpack stood at 72 percent of normal on 1 April 2024.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.castanetkamloops.net/news/Nelson/624182/Snow-fed-water-sources-drop-to-low-levels-prompt-stage-one-water-restrictions-in-Nelson",
+    "quote": "72 per cent of normal as of April 1",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "The town station reached 40.7 °C on 30 June 2021.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145M29.csv",
+    "quote": "\"CAN01145M29\",\"2021-06-30\",\"49.4914\",\"-117.3053\",\"534.9\",\"NELSON CS, BC CA\",\"    0\",\",,C\",,,,,\"  407\",\",,C\",\"  196\",\",,C\",,,\"  302\",\",,C\",,,,",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "The town station fell to −21.9 °C on 13 January 2024.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145M29.csv",
+    "quote": "\"CAN01145M29\",\"2024-01-13\",\"49.4914\",\"-117.3053\",\"534.9\",\"NELSON CS, BC CA\",\"    0\",\",,C\",,,\"   70\",\",,C\",\" -147\",\",,C\",\" -219\",\",,C\",,,\" -183\",\",,C\",\"   30\",\",,C\",\"  122\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 44 cm of snow fell at Nelson NE on 5 February 2017.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145442.csv",
+    "quote": "\"CAN01145442\",\"2017-02-05\",\"49.5861\",\"-117.2064\",\"570.0\",\"NELSON NE, BC CA\",\"  444\",\",,C\",\"  444\",\",,C\",\"  540\",\",,C\",\"  -10\",\",,C\",\"  -40\",\",,C\",,,,,\"  -25\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "The 12 July 2012 Johnsons Landing slide killed four people.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Johnsons_Landing,_British_Columbia",
+    "quote": "The debris killed four people, decimated five houses",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Kootenay Lake Hospital offers emergency, inpatient and surgical care.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.interiorhealth.ca/locations/kootenay-lake-hospital",
+    "quote": "the hospital offers services including surgical, inpatient and emergency",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Castlegar’s airport is known for weather cancellations.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Kootenay_Regional_Airport",
+    "quote": "due to the frequency of weather-related flight cancellations",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Whitewater averages about 12 m of snowfall a year.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitewater_Ski_Resort",
+    "quote": "provides an annual snowfall average of approximately 12 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "The Balfour ferry crossing covers about 8 km in 35 minutes.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Lake_ferry",
+    "quote": "in length and takes 35 minutes",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Kokanee Glacier park has three glaciers feeding more than 30 lakes.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kokanee_Glacier_Provincial_Park",
+    "quote": "that feed over 30 alpine lakes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.nelson-lake-influence",
+    "claim": "The 1961 flood raised the lake about 3 m above the dam’s maximum level.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corra_Linn_Dam",
+    "quote": "above the maximum level of the dam, owing to water held back at the narrows",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer flow in the Kootenay River is projected to fall about 36 percent.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bcclimatechangeadaptation.ca/app/uploads/Climate-Scenario-Kootenay-Boundary.pdf",
+    "quote": "flow in summer (Columbia -1%, Kootenay -36%)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "The Sinixt were declared extinct in 1956 under the Indian Act.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinixt",
+    "quote": "were officially declared \"extinct\" by Canada in 1956 under the provisions of the Indian Act",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "About 8,000 Doukhobors moved to British Columbia in 1908–1912.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Doukhobors",
+    "quote": "about 8,000 people moved from Saskatchewan to these British Columbia lands",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Kootenay Forest Products closed in the early 1980s.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nelson,_British_Columbia",
+    "quote": "when the local Kootenay Forest Products sawmill was closed",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "The Moyie was launched at Nelson on 22 October 1898.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moyie_(sternwheeler)",
+    "quote": "launched and christened at Nelson on October 22, 1898",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "New Denver held 1,505 people, who built 275 shacks.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Denver",
+    "quote": "who built 275 shacks in a fruit grove known as the \"Orchard.\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Many interned in the Slocan Valley stayed after the war.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Slocan_Valley",
+    "quote": "Many internees stayed on after the war ended",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "The fire hall on Ward Street was a main set for Roxanne.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roxanne_(film)",
+    "quote": "use the local fire hall on Ward Street as a primary set",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "The city’s own plant at upper Bonnington Falls began work in January 1907.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nelsonstar.com/news/a-timeline-of-nelsons-hydropower-history-4837357",
+    "quote": "January 26, 1907: City power plant starts operations",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Castlegar reported smoke on 151 days in July to September of 2013–2026, 31 of them in 2021 (recounted).",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1141456&Year=2021&Month=8&Day=1&timeframe=1&submit=Download+Data",
+    "quote": "days with \"Smoke\" in the Weather column",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections.nelson-height-and-snow",
+    "was": "about 176 cm in 2009–2010",
+    "now": "about 176 cm in both 2009–2010 and 2025–2026",
+    "why": "The Rixen Creek daily record gives the same low total for 2025–2026."
+   },
+   {
+    "field": "profile.deepSections.nelson-height-and-snow",
+    "was": "about 129 days at Rixen Creek",
+    "now": "about 133 days at Rixen Creek",
+    "why": "Recomputed with the same monthly-share method that gives 93 days at Nelson NE."
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "was": "14 in both 2022 and 2024",
+    "now": "14 in each of 2017, 2022 and 2024",
+    "why": "The station also counted 14 days above 35 °C in 2017."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 20 April and about 18 October",
+    "now": "third week of April and third week of October",
+    "why": "The exact median day shifts by a day or two with how incomplete years are treated."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "not a present-day industry the sources describe",
+    "now": "belong mostly to the lake’s past",
+    "why": "The old wording described the research rather than the place."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "and in 1908 the city’s own dam at the upper Bonnington Falls on the Kootenay River went to work",
+    "now": "and in January 1907 the city’s own plant at the upper Bonnington Falls on the Kootenay River went to work",
+    "why": "The Nelson Star timeline and the city’s heritage page give late January 1907; the 1908 date is Wikipedia’s."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "returned to service on the waterfront on 1 July 1992",
+    "now": "has carried passengers on the waterfront again since 1992",
+    "why": "Wikipedia dates the first passengers to 15 June and to 1 July 1992 in different passages; the year is agreed."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"lake-moderated\", \"canyon-sheltered\"]",
+    "now": "[\"canyon-sheltered\"]",
+    "why": "Lake-moderated removed: the text itself calls the lake’s effect modest (about 0.8 °C on January nights) and says open water alone does not explain it."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"orographic-lift\", \"elevation-lapse-rate\", \"river-moderation\", \"aspect-slope\"]",
+    "now": "[\"orographic-lift\", \"elevation-lapse-rate\", \"river-moderation\"]",
+    "why": "Aspect-slope removed: the text says no station has measured a difference between slopes here."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Average warming of 1.8 to 2.7 °C across the Canadian Columbia Basin by the 2050s from eight models.",
+    "why": "A repeat search for the summary did not show the figure, and the document could not be opened."
+   },
+   {
+    "field": "place.risks.wildfire and profile.deepSections.nelson-smoke-and-access",
+    "claim": "The city, regional district and BC Parks run a joint programme of thinning and planned burns.",
+    "why": "Safety claim resting on a search result that was not repeated; the source could not be opened."
+   }
+  ]
  }
 }

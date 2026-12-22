@@ -10,22 +10,22 @@
   "name": "Ucluelet",
   "lat": 48.9426,
   "lon": -125.5463,
-  "elevationM": 6,
-  "reliefContext": "Outer west coast of Vancouver Island, facing the open North Pacific.",
-  "biome": "Sitka spruce coastal rainforest",
+  "elevationM": 20,
+  "reliefContext": "Ucluelet lies on a low peninsula between the open Pacific and the sheltered water of Ucluelet Inlet, at the northwest edge of Barkley Sound. The published elevation is 20 m. To the northwest the coast flattens into the long beaches of Pacific Rim National Park Reserve; to the northeast the ground rises into the mountains of Vancouver Island.",
+  "biome": "Coastal temperate rainforest of western hemlock, western redcedar and Sitka spruce, in the very wet hypermaritime subzone of the Coastal Western Hemlock zone",
   "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
    "cool-summer-maritime",
-   "fjord-inlet"
+   "fog-belt-coast"
   ],
   "drivers": [
    "marine-layer",
    "orographic-lift"
   ],
-  "summaryShort": "Tofino's quieter, equally hyper-maritime twin — storm-watching headquarters on Vancouver Island's exposed outer coast.",
-  "summaryImmersive": "Ucluelet lies on a rocky peninsula on the outer coast of Vancouver Island, 40 km south of Tofino, and shares its climate. About 3060 mm of rain falls in a year, most of it from October to March, when one Pacific storm follows another. Winter afternoons average about 8°C and nights about 3°C; frost is uncommon. Summer afternoons reach only about 18°C, and fog often sits on the coast in August. The warmest and coldest months are only about 10°C apart. The Wild Pacific Trail follows the shore past the Amphitrite Point lighthouse. Storms, and tsunami exposure on a low open coast, are the hazards.",
-  "whyDistinct": "Direct North Pacific exposure with no significant upwind land produces extreme maritime moderation.",
+  "summaryShort": "A harbour town between Barkley Sound and Long Beach, where about 3,060 mm of rain falls in a year and August afternoons average only about 19 °C.",
+  "summaryImmersive": "Ucluelet has two shores. On one side of its narrow peninsula the Wild Pacific Trail looks onto open ocean; on the other, boats lie in an inlet, with the Yuułuʔiłʔatḥ village of Hitacu about 1 km across the water. Weather reaches both. About 3,060 mm of rain falls in a year, about three-quarters of it from October to March, and one October day in 2024 brought 236 mm. The ocean keeps the seasons close: afternoons average about 8 °C in winter and 18 °C in summer, and fog is common on summer mornings. Northwest of town, Highway 4 runs through the national park past Florencia Bay and Long Beach on its way to Tofino. The town has 2,066 people, a medical clinic, a fishing harbour and a tourist trade, and it depends on a single mountain road. Anyone moving here has to plan for storms, road closures and a tsunami.",
+  "whyDistinct": "Pacific storms reach this shore with no land in front of them, then rise over the mountains behind and drop more rain still. Ucluelet gets about 3,060 mm a year; Hucuktlis Lake, about 41 km inland to the east-northeast, averages about 6,900 mm, and Victoria, in the rain shadow, about 755 mm. The same sea limits heat and cold, so the warmest month’s afternoons are only about 11 °C warmer than the coldest month’s. What sets Ucluelet apart from Tofino is its ground more than its climate: a harbour cut off from the swell by its own peninsula, with Barkley Sound’s islands on one side and the park’s beaches on the other.",
   "climate": {
    "tempHighC": [
     7.6,
@@ -88,177 +88,1050 @@
    "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Organic over glacial till",
+   "texture": "Acidic organic layer over leached rainforest mineral soil, with bog on flat ground and glacial gravel on the Kennedy Flats (editor’s estimate for the town)",
    "drainage": "moderate",
    "phRange": [
-    4.8,
-    5.8
+    4.6,
+    5.6
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "No soil survey for the town was opened, so the texture, drainage and pH range of 4.6–5.6 are an editor’s estimate. Podzols, the typical soils of conifer forest, are acidic and leached. Parks Canada describes both giant forest and bog with stunted trees in this rainforest, and glacial gravel on the Kennedy Flats beside the park, so drainage can change within a short walk. Test any lot, and see it in November."
   },
   "growability": {
    "score": 44,
    "hardinessZone": "8b",
    "growsWell": [
-    "Salal",
-    "Ferns",
-    "Moss-tolerant greens"
+    "Kale, cabbage and other brassicas",
+    "Lettuce, spinach and chard",
+    "Peas",
+    "Potatoes in raised or well-drained beds",
+    "Deer fern and sword fern",
+    "Western hemlock, western redcedar and Sitka spruce"
    ],
    "tricky": [
-    "Tomatoes",
-    "Stone fruit"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse, because August afternoons average only about 19 °C",
+    "Peaches, grapes and other fruit that needs summer heat",
+    "Anything that rots in saturated, acidic ground from October to March",
+    "Tender plants in April, when the station’s median last frost falls in mid-month"
+   ],
+   "orchard": "This is poor country for fruit that needs heat. The grid gives only about 613 growing degree days (base 10 °C) a year, about three-quarters of Qualicum Beach’s 825 on the sheltered side of the island, and rain falls in every month.",
+   "homeGarden": "The season is long but cool: about 240 frost-free days in the grid, with summer nights near 11 °C. Leafy greens, peas and brassicas suit it. At the Kennedy Camp station the median last frost of 1991–2020 fell on 16 April and the first on 1 November. Raise the beds for the winter rain and store water for summer, when the District has restricted its use."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "worsening",
+    "note": "July averages about 63 mm of rain, which keeps the coastal forest damp in most summers. Fire has mattered more to the road: the Cameron Lake Bluffs wildfire, east of Port Alberni, closed Highway 4 on 6 June 2023; one lane reopened on 23 June and both on 31 August."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Kennedy Camp station recorded 236 mm on 18 October 2024, its highest daily total since it opened in 1964, and about 1,100 mm in November 2021. Low ground, creeks and culverts take the strain; the District has also mapped flooding from the sea."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The District went to Stage 1 water restrictions on 23 June 2025 and Stage 2 on 8 July 2025. Its wells in the Lost Shoe Creek aquifer can yield less in dry summers. The longest dry spell of an average year is about 22 days."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid gives about 0.1 days a year above 35 °C. The exception was the heat dome: Kennedy Camp reached 36.0 °C on 28 June 2021, its record, and the next day’s high was 19.5 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −4.5 °C in the grid and about −6 °C at Kennedy Camp (1991–2020). That station’s lowest reading since 1964 is −11.0 °C, on 4 February 1989."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Prevailing air comes off the ocean. Observers at the airport by Long Beach logged no smoke in the daytime reports for July, August and September from 1998 to 2013. That record ends before the large fire seasons of recent years, so it is a baseline only."
    },
    "storm": {
     "level": "high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Storms come off the open Pacific, mostly from November to March. In November 2024 a windstorm toppled large trees on qaaha (Willis Island) in Barkley Sound and closed the island. The airport’s gust record, kept from 1959 to 1979, peaks at 130 km/h on 13 December 1968."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The danger is mainly along the road in. Debris closed Highway 4 between Port Alberni and Ucluelet in the storm of 18–20 October 2024, and a construction blast on Kennedy Hill in January 2020 broke the road and cut the coast off."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The District’s planning case is a magnitude 9.0 Cascadia earthquake, with waves arriving within 20 minutes after the shaking stops; its standard safe level is 20 m above the sea. A 2004 study found the land here could also drop 1 to 2 m."
    }
   },
   "scores": {
    "hiddenGem": 42,
    "microclimateUniqueness": 88,
    "comfort": 54,
-   "resilience": 78,
+   "resilience": 70,
    "growability": 44,
    "tradeoff": 56
   },
   "liveSignals": {
    "costPressure": 76,
    "accessFriction": 70,
-   "note": "Outer-coast Pacific Rim corridor with limited Highway-4 access and tourism-inflated housing; daily services depend on Port Alberni and Nanaimo.",
+   "note": "Highway 4 is the only highway in. Port Alberni, about 100 km away, has West Coast General Hospital; Tofino, 40 km by road, has a smaller hospital, and Ucluelet itself has a medical clinic. The nearest airport is by Long Beach, about twenty minutes’ drive, with seasonal commercial flights that morning fog can delay. The population grew 20.3 percent from 2016 to 2021, to 2,066, and 860 of the 997 private dwellings were lived in year-round. The District says suites have been converted from long-term homes to short-term rentals. The cost figure is an editor’s estimate of pressure within Canada.",
    "sources": [
     {
-     "label": "Pacific Rim regional housing notes",
-     "url": "https://www.acrd.bc.ca/"
+     "label": "Wikipedia — Ucluelet (census, health, transport)",
+     "url": "https://en.wikipedia.org/wiki/Ucluelet"
     },
     {
-     "label": "ECCC — Tofino climate normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — British Columbia Highway 4 (route and distances)",
+     "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4"
+    },
+    {
+     "label": "Wikipedia — Tofino–Long Beach Airport",
+     "url": "https://en.wikipedia.org/wiki/Tofino-Long_Beach_Airport"
+    },
+    {
+     "label": "Wikipedia — Port Alberni (hospital)",
+     "url": "https://en.wikipedia.org/wiki/Port_Alberni"
+    },
+    {
+     "label": "District of Ucluelet — Community impacts of short-term rentals (search result)",
+     "url": "https://ucluelet.ca/community/planning-building-bylaw/housing-and-b-b-s/community-impacts-of-short-term-rentals"
+    },
+    {
+     "label": "District of Ucluelet — Water (search result)",
+     "url": "https://ucluelet.ca/services/home-property/water/"
     }
    ]
   },
   "relocationFit": [
-   "storm-coast romantics"
+   "people who like cool, wet weather",
+   "fishing, marine and tourism work",
+   "year-round surfers"
   ],
   "travelFit": [
+   "storm watching",
    "surfing",
-   "storm watching"
+   "coastal walking",
+   "kayaking in Barkley Sound",
+   "whale watching"
   ],
-  "whoWouldLove": "Those who want Tofino's climate at half the tourism intensity.",
-  "whoMightNot": "Sun-seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who would rather have rain and surf than heat, who like a working harbour and a small population, and who have housing and work settled before they arrive.",
+  "whoMightNot": "Anyone who needs a full hospital close by, a dependable drive out, or a warm, dry summer. Dark, wet winters, water restrictions in dry years and tsunami drills are part of ordinary life here.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "tofino-bc",
+    "label": "Tofino, BC",
+    "note": "About 35 km northwest, 40 km by road, with almost the same rain (about 3,050 mm) and summer afternoons. It has a hospital and more people, 2,516 against 2,066 in 2021, and it faces Clayoquot Sound instead of Barkley Sound."
+   },
+   {
+    "placeId": "qualicum-bc",
+    "label": "Qualicum Beach, BC",
+    "note": "About 92 km east-northeast on the sheltered side of the island: about 1,118 mm of rain a year and July afternoons near 24 °C, but about 65 frost nights against 27 in the grid for Ucluelet."
+   },
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 170 km east-southeast, in the rain shadow: about 755 mm of rain a year, a quarter of Ucluelet’s, and July afternoons about 3 °C warmer."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Ucluelet",
+    "role": "hub",
+    "population": "2,066 (2021)",
+    "note": "District municipality on the peninsula, incorporated in 1952, with the harbour, schools, a medical clinic and the Wild Pacific Trail."
+   },
+   {
+    "name": "Hitacu",
+    "role": "tribal",
+    "population": "about 275",
+    "note": "Community and seat of government of the Yuułuʔiłʔatḥ, about 1 km from Ucluelet across the water and 15 km by road."
+   },
+   {
+    "name": "Macoah",
+    "role": "tribal",
+    "population": "about 20",
+    "note": "Main village of the Toquaht Nation, reached from Highway 4 at Kennedy Lake. Most of the nation’s roughly 150 citizens live elsewhere, many of them in Ucluelet and Port Alberni."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Wild Pacific Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Starts at Amphitrite Point Lighthouse, about 2 km south of the town centre, and follows the open coast north in sections through Big Beach Park. The lighthouse grounds are open to walkers on the Lighthouse Loop."
+   },
+   {
+    "label": "Watch a storm from a safe place",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "Parks Canada names November to March as the dramatic season and points people to the Kwisitis Visitor Centre deck and the Florencia Bay lookout. Stay off beaches and drift logs when the swell is high."
+   },
+   {
+    "label": "Surf Long Beach or Florencia Bay",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The middle of the beach is about 17 km northwest. No beach has lifeguards, the water runs 7 to 14 °C, and Parks Canada posts maps of the rip currents. Winter surf is for experienced surfers."
+   },
+   {
+    "label": "Ride ʔapsčiik t̓ašii",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A path of 25 km through the park’s Long Beach Unit, joined to the Ucluelet path at one end and Tofino’s at the other. It was built with the Tla-o-qui-aht and Yuułuʔiłʔatḥ and is not maintained in winter."
+   },
+   {
+    "label": "Take the Nuu-chah-nulth Trail",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A walk of 2.5 km between the Kwisitis Visitor Centre and Florencia Bay, introducing the culture of the people who have lived here for millennia. The ground is muddy in the wet months."
+   },
+   {
+    "label": "Kayak the Broken Group Islands",
+    "kind": "water",
+    "season": "summer",
+    "note": "More than a hundred small islands in Barkley Sound, centred about 16 km east-southeast. Paddlers can launch from the Toquaht Nation’s Secret Beach campground. The outer islands take strong wind and swell, and the park closes some islands."
+   },
+   {
+    "label": "Visit the Ucluelet Aquarium",
+    "kind": "wildlife",
+    "note": "A small public aquarium by the waterfront that shows local marine animals and releases them again. It moved into its present building in 2012."
+   },
+   {
+    "label": "Look for grey whales",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "The whales pass on their way north from Baja California, and Ucluelet, Tofino and the park mark their return with the Pacific Rim Whale Festival every March."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ucluelet feels like the open Pacific's front porch: storms sweep in off the North Pacific for much of the year, the ocean keeps winter mild and summer cool, and between them the Wild Pacific Trail looks out on surf, rock and fog.",
+  "feel": "Cool, wet and close to the sea in every month. Even in August the average afternoon is only about 19 °C and humidity sits near 89 percent. In January about 450 mm of rain falls, and the sound of surf carries over the outer side of the peninsula.",
   "seasons": {
-   "winter": "Storm season. About 1,150 mm of rain falls from December to February, afternoons hold near 8°C, and swells break over the black rocks along the Wild Pacific Trail.",
-   "spring": "Still wet, slowly brightening, with afternoons near 12°C. Gray whales pass close to shore on their way north in March and April.",
-   "summer": "Cool and often foggy, about 18°C by day and 11°C at night. July and August are the driest months, though hardly dry.",
-   "autumn": "The rain returns in force in October. Afternoons average 14°C, and the first big swells of the season arrive."
+   "winter": "Afternoons near 8 °C, nights near 3 °C and about 1,146 mm of rain from December to February. Snow is irregular: Kennedy Camp averaged about 32 cm a year in 1981–2010, but 1 cm fell there in 2014 and 31 cm in one day in February 2023.",
+   "spring": "Afternoons rise from about 10 °C in March to 15 °C in May, while monthly rain falls from about 347 mm to 124 mm. Grey whales pass on their way north, and a last frost is likely in April.",
+   "summer": "About 18 °C by day and 11 °C at night, with fog on many mornings. July is the driest month and still brings about 63 mm. Surfers and campers fill the park, and in a dry year the town limits water use.",
+   "autumn": "September afternoons still average close to 18 °C. Rain doubles from about 166 mm that month to 345 mm in October and reaches about 446 mm in November, when the storm season begins."
   },
-  "travelerFit": "Visitors come to watch winter storms, surf, kayak the Broken Group Islands and walk the Wild Pacific Trail, with Pacific Rim National Park next door.",
-  "residentFit": "A fishing town turned visitor town at the end of a winding highway. It suits people who love rain, surf and forest and do not need heat.",
-  "texture": "Winter storms cut power and occasionally the one road out. This is a tsunami-exposed coast with posted evacuation routes, and rain on this scale is not for everyone."
+  "travelerFit": "Good for walkers, surfers, paddlers and storm watchers who do not mind rain. The park’s beaches lie between here and Tofino, so either town works as a base. Check Highway 4 before setting out.",
+  "residentFit": "It suits people whose work is on the water, in the park or with visitors, and who already have a home lined up. For a full hospital and cheaper shopping, people go to Port Alberni, about 100 km away.",
+  "texture": "The harbour is sheltered; the town’s supply lines are not. One mountain road connects the town to the rest of the island, and a blasting accident, a wildfire and storm debris have each closed it since 2020. Housing competes with visitor rentals, and in dry summers the wells can run low in the busiest season."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Tofino AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Ucluelet Kennedy Camp (GHCN-Daily CAN01038332, 1.4 km, 34 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Ucluelet Kennedy Camp",
+    "kind": "eccc",
+    "note": "Precipitation 3,351 mm and snowfall 32.4 cm a year; about 46 days a year with 25 mm or more; about 47 nights at or below freezing.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=ucluelet&searchMethod=contains&climate_id=1038332&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Ucluelet Kennedy Camp, 1964–2026",
+    "kind": "noaa",
+    "note": "Daily file behind the records, monthly totals and frost dates; values are in tenths.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv"
+   },
+   {
+    "label": "ECCC — daily data, Ucluelet Kennedy Camp, 2024",
+    "kind": "eccc",
+    "note": "236.0 mm on 18 October 2024.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=283&Year=2024&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data, Ucluelet Kennedy Camp, 2021",
+    "kind": "eccc",
+    "note": "36.0 °C on 28 June 2021; about 1,100 mm in November 2021.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=283&Year=2021&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Tofino A",
+    "kind": "eccc",
+    "note": "Airport by Long Beach; gust record covers 1959–1979, highest 130 km/h on 13 December 1968.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=tofino&searchMethod=contains&climate_id=1038205&dispBack=0"
+   },
+   {
+    "label": "ECCC — hourly observations, Tofino A, August 2010",
+    "kind": "eccc",
+    "note": "One of the monthly files behind the fog-day and smoke counts for 1998–2013; change the year and month for the others.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2010&Month=8&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "Parks Canada — Hiking, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking"
+   },
+   {
+    "label": "Parks Canada — Surfing, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/surf"
+   },
+   {
+    "label": "Parks Canada — Storm watching, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/tempetes-storms"
+   },
+   {
+    "label": "Parks Canada — Broken Group Islands, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/broken-group"
+   },
+   {
+    "label": "Parks Canada — Kwisitis Visitor Centre, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/kwisitis"
+   },
+   {
+    "label": "Parks Canada — Hazards (large waves, tsunamis), Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/securite-safety/risques-hazards"
+   },
+   {
+    "label": "Parks Canada — Discover the seashore (upwelling and summer fog), Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/littoral-marin-shoreline"
+   },
+   {
+    "label": "Parks Canada — Rainforest in Canada! Where?, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/foret-pluviale-rainforest"
+   },
+   {
+    "label": "Parks Canada — Salmon stream restoration (Kennedy Flats), Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/restauration-restoration/saumon-salmon"
+   },
+   {
+    "label": "Parks Canada — Sand dune restoration, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/restauration-restoration/dunes"
+   },
+   {
+    "label": "Wikipedia — Ucluelet (history, census, climate, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ucluelet"
+   },
+   {
+    "label": "Wikipedia — Yuułuʔiłʔatḥ First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ucluelet_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Toquaht First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toquaht_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Maa-nulth First Nations",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maa-nulth_First_Nations"
+   },
+   {
+    "label": "Wikipedia — Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pacific_Rim_National_Park_Reserve"
+   },
+   {
+    "label": "Wikipedia — Long Beach (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Long_Beach_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Amphitrite Point Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Amphitrite_Point_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Barkley Sound",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barkley_Sound"
+   },
+   {
+    "label": "Wikipedia — Broken Group",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Broken_Group_Islands"
+   },
+   {
+    "label": "Wikipedia — Hucuktlis Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hucuktlis_Lake"
+   },
+   {
+    "label": "Wikipedia — Kennedy Lake (Vancouver Island)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kennedy_Lake_(Vancouver_Island)"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 4",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4"
+   },
+   {
+    "label": "Wikipedia — Tofino–Long Beach Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tofino-Long_Beach_Airport"
+   },
+   {
+    "label": "Wikipedia — Tofino (census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tofino"
+   },
+   {
+    "label": "Wikipedia — Port Alberni (hospital, climate, 1964 tsunami)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Alberni"
+   },
+   {
+    "label": "Wikipedia — 2024 British Columbia floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_British_Columbia_floods"
+   },
+   {
+    "label": "Wikipedia — 1700 Cascadia earthquake (subsidence study)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake"
+   },
+   {
+    "label": "Wikipedia — Emily Carr",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emily_Carr"
+   },
+   {
+    "label": "Wikipedia — Nuu-chah-nulth (whaling)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nuu-chah-nulth"
+   },
+   {
+    "label": "Wikipedia — Gray whale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gray_whale"
+   },
+   {
+    "label": "Wikipedia — Internment of Japanese Canadians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians"
+   },
+   {
+    "label": "Wikipedia — Podzol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Podzol"
+   },
+   {
+    "label": "District of Ucluelet — Water: Lost Shoe Creek aquifer and restrictions (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/services/home-property/water/"
+   },
+   {
+    "label": "District of Ucluelet — Stage 2 water restrictions, 8 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://test.ucluelet.ca/?p=189"
+   },
+   {
+    "label": "District of Ucluelet — Water capacity and filtration improvements project (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/ucluelet-water-capacity-and-filtration-improvements-project"
+   },
+   {
+    "label": "District of Ucluelet — Flood mapping project (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/community/sustainability-climate-action/flood-mapping"
+   },
+   {
+    "label": "District of Ucluelet — Tsunami evacuation plan and safe zones (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/34-community/district-office/emergency-management/200-tsunami-evacuation-plan-and-community-safe-zones"
+   },
+   {
+    "label": "District of Ucluelet — High Ground Hike (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/services/safety-preparedness/high-ground-hike"
+   },
+   {
+    "label": "District of Ucluelet — Community impacts of short-term rentals (search result)",
+    "kind": "other",
+    "url": "https://ucluelet.ca/community/planning-building-bylaw/housing-and-b-b-s/community-impacts-of-short-term-rentals"
+   },
+   {
+    "label": "Government of British Columbia — Highway 4 reopening, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://news.gov.bc.ca/releases/2023MOTI0087-001015"
+   },
+   {
+    "label": "CBC — Tofino, Ucluelet cut off after rock-blasting mishap, January 2020 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/tofino-ucluelet-highway-4-road-construction-rock-blasting-1.5437531"
+   },
+   {
+    "label": "Government of British Columbia — Change in sea level in B.C., 1910–2014 (search result)",
+    "kind": "other",
+    "url": "https://www.env.gov.bc.ca/soe/indicators/climate-change/sea-level.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Islands on the wild pacific trail.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Islands_on_the_wild_pacific_trail.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Ucluelet Kennedy Camp, 1.4 km away (34 overlapping years); the validation is rated high and no correction was needed. The station’s 1981–2010 normals are about 9 percent wetter (3,351 mm) and rest on 19 to 27 years of data; the 1991–2020 page returned no figures for it. It also counts more frost, about 41 nights below 0 °C a year in 1991–2020 against 27 in the grid. Station records, monthly totals and frost dates are the editor’s reading of the daily file. The hardiness zone, 8b, is a cautious estimate on the US scale, not a reading of the federal Canadian map, since the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) fall in the 9a range. Fog and smoke counts are the editor’s tally of the airport’s hourly daytime reports for July to September of 1998–2013. Soil texture and pH are estimates, risk levels and scores are editorial, and the water, tsunami-planning, flood-study, short-term rental, sea-level and 2020 and 2023 road-closure details rest on search results and not on opened pages.",
   "climateChange": {
-   "outlook2050": "Sea-level rise; storm intensity uncertain.",
-   "outlook2100": "Continued moderation with rising sea.",
+   "outlook2050": "No projection made for Ucluelet is used here. In the grid record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 and the year’s rain was about 2.3 percent lower, both small changes. The pressing question is water in late summer, when the aquifer drops and visitor numbers are high.",
+   "outlook2100": "The District’s 2020 flood study follows provincial guidance to plan for 1 m of sea-level rise by 2100. The gauge at Tofino fell by about 12.4 cm per century over 1910–2014 because the land is rising, which delays the effect here but does not cancel it if the ocean rises faster. A great earthquake could lower the coast by 1 to 2 m at once.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Coastal sea temperature",
+     "direction": "up",
+     "note": "Amphitrite Point is one of 12 British Columbia lighthouses with daily readings; together they show a rise of about 0.08 °C per decade."
     },
     {
-     "variable": "Storm intensity",
-     "direction": "mixed"
+     "variable": "Local sea level",
+     "direction": "mixed",
+     "note": "Down about 12.4 cm per century at Tofino over 1910–2014 as the land rose; provincial guidance is to plan for a rise of 1 m by 2100."
+    },
+    {
+     "variable": "Summer water margin",
+     "direction": "down",
+     "note": "The District says drier summers can limit its wells; it reached Stage 2 restrictions in July 2025."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "About 2.3 percent lower in 1996–2025 than in 1991–2020, a small change on a very wet base."
     }
    ],
-   "resilienceNote": "Temperature regime extraordinarily resilient."
-  }
- },
- "history": {
-  "why": "Ucluelet faces the open North Pacific on the Ucluth Peninsula, with no upwind land to blunt storms. The year spans only about 10°C; rain exceeds 3000 mm. Fog and gales are the working sky. Tofino, a short drive north, shares the climate at higher tourism intensity. Barkley Sound's inlets give Ucluelet slightly more harbour shelter, not a different climate class. The hyper-maritime pattern is the reason storm-watching exists as an economy.",
-  "immersive": "The Wild Pacific Trail is cedar root, salt wind, and a horizon that is nothing but swell. In winter the air is loud; in summer it is cool enough that tourists buy fleece in July. Ucluelet's harbour turns its back on the outer coast just enough to hold fishing boats. The rainforest still drips on the town side. Compared with Tofino, the streets are quieter and the storms are the same storms. You come for the outer coast. You stay only if rain on the roof for weeks feels like a condition, not a complaint.",
-  "feel": "Ucluelet feels like the working, wind-blasted end of the wild west coast. Perched on a peninsula facing the open Pacific, with nothing but ocean between it and Japan, it takes the full force of the winter storms that roll in off the sea, sending waves crashing over the rocks along the Wild Pacific Trail. Summers are cool and often foggy, winters mild, wet and stormy, and the dense rainforest grows right down to the water's edge.",
-  "seasons": {
-   "winter": "Wet, wild and windy — afternoons near 8°C, nights around 3°C, and storm after storm rolling in off the Pacific with driving rain, gales and huge surf. Over a metre of rain falls between December and February alone. Snow and frost are rare. Visitors come to watch the storms from the cliffs, wrapped in rain gear.",
-   "spring": "Cool and showery — afternoons warming from about 10°C in March to 15°C by late May, rain easing but still frequent, and thousands of grey whales passing close to shore on their migration north from Mexico to Alaska in March and April.",
-   "summer": "Cool, misty and calm — afternoons near 18°C, nights around 11°C, and fog that often rolls in off the cold sea in the mornings. Sunny afternoons bring hikers to the trails and surfers to the beaches. Rain eases off, and salmon fishing boats head out from the harbour.",
-   "autumn": "Increasingly stormy — afternoons near 14°C, with the rains returning in earnest by October and the first big storms of the season arriving. The salmon return to the rivers, and black bears forage along the shores."
+   "resilienceNote": "The cold ocean is a strong brake on heat: the 2021 heat dome gave way to a high of 19.5 °C the next day. The weak points are practical ones, a single highway through steep ground, wells that drop in dry summers, and low shoreline within reach of a tsunami."
   },
-  "travelerFit": "Visitors come for surfing the long beaches of Pacific Rim National Park, winter storm watching from cosy lodges, the Wild Pacific Trail, whale and bear tours and the old-growth rainforest of Clayoquot Sound.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Port Alberni (≈80 km E, inland)",
-    "note": "At the head of a long inlet, Port Alberni's summers run about 8°C warmer and much less foggy."
+    "id": "ucluelet-two-shores",
+    "title": "Two shores on one peninsula",
+    "paragraphs": [
+     "The outer shore takes the ocean directly. Amphitrite Point, about 2 km south of the town centre, has a squat concrete lighthouse of 1915, shaped to withstand westerly storms; the wooden tower before it, built in 1906, was destroyed by weather in 1914. The Wild Pacific Trail passes the light and follows the rocks north, which is where people come to see winter swell.",
+     "The inner shore is why there is a town. The peninsula shelters Ucluelet Inlet, and the name Ucluelet comes from Yuułuʔił, meaning people of the safe harbour. Hitacu, the Yuułuʔiłʔatḥ community, is about 1 km across the water but 15 km away by road. Fur sealers, fishing boats and a wartime seaplane base all used the harbour.",
+     "The two sides share a climate. The grid gives about 27 frost nights a year, yet the Kennedy Camp gauge, 1.4 km from the town centre at an elevation of 40 m, recorded about 41 nights below 0 °C in 1991–2020. The periods differ, and a 1 km average cannot show single hollows or clearings, so in the editor’s reading a garden here may freeze more often than the grid suggests."
+    ]
    },
    {
-    "label": "Victoria (≈170 km SE)",
-    "note": "In the rain shadow at the southern tip of Vancouver Island, Victoria gets only about a quarter of Ucluelet's rain."
+    "id": "ucluelet-counting-the-rain",
+    "title": "Counting the rain",
+    "paragraphs": [
+     "An average year brings about 3,060 mm in the grid and 3,351 mm in the station’s 1981–2010 normals, a difference of about 9 percent. January and November are the wettest months, each near 450 mm. The station’s normals count about 206 days a year with precipitation and about 46 with 25 mm or more, close to one day in eight.",
+     "The extremes are larger than the averages suggest. On 18 October 2024 the gauge caught 236 mm, the most in a daily record that goes back to 1964, as an atmospheric river crossed southern British Columbia. November 2021 brought about 1,100 mm, nearly as much as Qualicum Beach, on the sheltered coast, gets in an average year.",
+     "Then it can stop. July averages about 63 mm, but the station recorded only 3 mm in July 2010 and 4 mm in July 2013. The District draws on wells in the Lost Shoe Creek aquifer, and it moved to Stage 2 restrictions on 8 July 2025. It describes its raw sources as high in iron, manganese and turbidity, and has taken a treatment upgrade to construction. Ask the District what stage that work has reached."
+    ]
+   },
+   {
+    "id": "ucluelet-long-beach-road",
+    "title": "Long Beach and the road between",
+    "paragraphs": [
+     "Highway 4 comes over the mountains from Port Alberni, winds along the south side of Kennedy Lake, and meets the Ucluelet road at a place known locally as the Junction. From there it turns northwest, with about 20 km of national park before Tofino. A paved path, ʔapsčiik t̓ašii, now runs 25 km through the same forest for people on foot or bicycle.",
+     "The beaches face straight into the swell. Parks Canada warns that there are no lifeguards, that waves can sweep up without notice, and that logs roll in the surf; the water stays between 7 and 14 °C. Behind Wickaninnish Beach lie sand dunes, one of the rarest habitats in the country, where crews have pulled out introduced beachgrass so that the sand can move again.",
+     "Fog belongs to summer here. In the hourly reports from the airport beside Long Beach for 1998–2013, fog was noted at some point on about 22 days of an average August. It is a morning habit: it appears in about 58 percent of August reports at 6 a.m. and about 14 percent at 4 p.m., standard time. Plan the beach for the afternoon, and allow for delay on a morning flight.",
+     "The road is also the weak link. A blast on Kennedy Hill broke it in January 2020, a wildfire at Cameron Lake shut it from 6 June 2023 until a single lane reopened on 23 June, and debris covered it in October 2024. On the beach, Parks Canada’s advice is to treat strong shaking, or a sudden retreat of the sea, as the warning and move to higher ground at once; the District’s standard safe level is 20 m above the sea."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Ucluelet stands where Pacific storms first touch land, with the mountains of Vancouver Island behind it to wring out more rain. That gives about 3,060 mm a year, four times as much as Victoria in the rain shadow. The ocean holds afternoons between about 8 °C in winter and 18 °C in summer and its cold water brings fog on summer mornings. The peninsula itself does the rest. It breaks the swell and leaves calm water behind it, and that harbour drew villages, sealers, fishing boats and, in the end, people who come to watch the weather.",
+  "immersive": "In a January gale the sea breaks white on the rocks at Amphitrite Point, and the lighthouse sits low above it. On the other side of the peninsula the same rain falls on moored boats and hardly moves them. By August the storm is a memory and the trouble is the opposite one: fog in the morning, cars on the park road, a notice about watering the garden. Hemlock and cedar stand close behind the houses, with ferns below and moss over everything that keeps still. Drive toward Tofino and the trees open at Long Beach, where the horizon is only water. The way back out is over the mountains, on a road that can close without much notice.",
+  "contrasts": [
+   {
+    "label": "Port Alberni (≈63 km ENE, at the head of an inlet)",
+    "note": "Away from the cold sea, its August afternoons average about 25.5 °C in the 1981–2010 normals, about 6 °C warmer than at Ucluelet’s station in the same period. The town’s record is 42.7 °C, on 28 June 2021."
+   },
+   {
+    "label": "Hucuktlis Lake (≈41 km ENE, in the mountains)",
+    "note": "What happens when the same storms are pushed uphill: the fish hatchery there averages about 6,900 mm of precipitation a year, more than twice Ucluelet’s, and recorded 9,307 mm in 1997."
    }
   ],
   "history": [
-   "In the stormy darkness of 26 December 1905, the steel sailing ship Pass of Melfort was driven onto the rocks at Amphitrite Point, at the tip of the Ucluelet peninsula, in a violent storm. All of her crew, more than thirty men, were drowned, and wreckage and bodies washed up along the shore. The disaster added to the west coast's grim reputation as the Graveyard of the Pacific, and the next year a lighthouse was built on the point. Today a walking path called the Wild Pacific Trail winds along the cliffs past the lighthouse, and visitors stand where the wreck happened, watching the waves explode against the rocks.",
-   "Ucluelet, which means people with a safe landing place in the Nuu-chah-nulth language, is the home of the Yuułuʔiłʔatḥ First Nation, who lived on the shores of Ucluelet Inlet and Barkley Sound for thousands of years, hunting whales and seals, fishing for salmon and halibut, and harvesting cedar. European sea-otter traders arrived in the late eighteenth century, followed by fishermen, loggers and missionaries. Japanese Canadian fishermen were a large part of the fleet in the early twentieth century until, in 1942, they were removed from the coast and their boats seized.",
-   "For most of the twentieth century, Ucluelet was a fishing and logging village, connected to the rest of Vancouver Island only by sea until a road arrived in 1959. The creation of Pacific Rim National Park Reserve in 1970 brought tourists to the nearby beaches, and in recent decades Ucluelet has grown as a destination for hikers, surfers and storm-watchers. In 2011 the Maa-nulth Treaty, signed by the Yuułuʔiłʔatḥ and four other nations, took effect — the first modern treaty on Vancouver Island, giving them self-government over their lands."
+   "The Yuułuʔiłʔatḥ have lived on this coast for thousands of years. Today’s nation descends from families of nine villages around Barkley Sound, among them hitaču, yuułuʔił and kʷisitis. They fished and hunted whales, and in autumn they took salmon in quantity and dried or smoked it for the winter. European traders reached the region in the 1770s. In 1787 Charles William Barkley, captain of the Imperial Eagle, came looking for sea-otter pelts and gave the sound his own name.",
+   "Fur sealers bound for the Bering Sea began using the harbour in 1870, and a Captain Francis, who owned several schooners, opened a trading post. More settlers came in the 1890s on word of a road from Port Alberni and of gold at Florencia Bay, but the gold was too fine to pay and the road did not open until 1959. A doctor was sent in 1898, by 1900 a small freight boat came from Victoria three times a month, and a whaling station opened in Barkley Sound in 1903.",
+   "The Second World War brought a seaplane base to Ucluelet and an airfield to Long Beach, and the road between Ucluelet and Tofino was finished after thirty years of work. In 1942 the federal government forced Japanese Canadians out of a coastal strip about 160 km wide, which took in this whole shore, and some 1,200 of their fishing boats had already been impounded across the province. Ucluelet was incorporated in February 1952.",
+   "The road to Port Alberni opened in August 1959, and visitors came by the thousand to beaches that had no services for them. The national park reserve was agreed in 1970 to protect the shore. On 1 April 2011 the Maa-nulth treaty took effect, the first modern treaty on Vancouver Island. It recognized Yuułuʔiłʔatḥ ownership of more than 5,000 ha and ended government under the Indian Act. Tourism now stands beside fishing in the local economy."
   ],
-  "deepTitle": "Storms and whales",
+  "deepTitle": "Wreck, surf, salmon",
   "deep": [
-   "The Wild Pacific Trail was the dream of a local man known as Oyster Jim Martin, who began clearing a path along the rugged coastline in 1999. Over the years it has grown into a trail of about 10 km, with lookouts over the ocean, the lighthouse and the rainforest. It is one of the most spectacular coastal walks in Canada, especially during winter storms.",
-   "Grey whales migrate past Ucluelet every spring on a round trip of some 16,000 km between the lagoons of Baja California, where they give birth, and the feeding grounds of the Bering Sea. Some stay all summer in the bays near Ucluelet and Tofino, feeding on tiny crustaceans in the sand. The Pacific Rim Whale Festival celebrates their passing each March.",
-   "The Maa-nulth Treaty, which took effect in 2011, gave the five participating nations ownership of their treaty lands, self-government and a share of resources such as fish. For the Yuułuʔiłʔatḥ, it meant the end of more than a century of control by the Indian Act. The nation's village of Hitacu stands across the harbour from the town of Ucluelet.",
-   "Whaling was once an industry on this coast. In the early twentieth century, a whaling station operated in Barkley Sound, and the ships hunted humpbacks, fin whales and others until the populations collapsed. Today humpback whales have returned in large numbers to the waters off Ucluelet, and whale watching has replaced whaling."
+   "On 26 December 1905 the Pass of Melfort, a four-masted steel barque, was trying to reach the Strait of Juan de Fuca in a strong southwest gale when she was wrecked just east of Amphitrite Point. None of the 35 people aboard survived. Twenty-six bodies were recovered and buried in a small cemetery northwest of the town. A wooden light went up on the point the next year, and a street in Ucluelet carries the ship’s name.",
+   "When Emily Carr was in her twenties, in the late 1890s, she came to draw at a village near Ucluelet. She was given the name Klee Wyck there, and she used it more than forty years later as the title of her first book, published in 1941, which won the Governor General’s Literary Award. She said that her time in Ucluelet had left “a lasting impression” on her.",
+   "Long Beach in the 1960s was a warning about roads. Highway 4 opened in 1959, surfing contests were held from 1966 to 1968, and more people came than Ucluelet and Tofino could house. Campers built shacks from driftwood, dug their own latrines and left cars sunk in the sand. Local chambers of commerce pressed for a national park, the two governments signed in 1970, and Princess Anne attended the opening in 1971.",
+   "Nuu-chah-nulth people hunted whales on this coast more than 4,000 years ago, most often the grey and humpback whales that come close to shore. The grey whales still pass between Baja California and Alaska, and about 200 spend the summer along the coast between Canada and California. Their numbers are not secure: the eastern Pacific population was put at 27,000 in 2016 and 13,000 in 2025, after starvation and failed calving.",
+   "The Kennedy Flats, the low ground beside the national park, took shape when glaciers drew back about 10,000 years ago, and its gravel streams once produced great numbers of salmon. Logging from the 1950s to the early 1990s filled some streams with waste wood and took spawning gravel for roads. Crews from First Nations, local governments, industry and Parks Canada have since worked to repair Lost Shoe, Staghorn, Kootowis and Sandhill creeks."
   ]
  },
  "hero": {
   "file": "Islands on the wild pacific trail.jpg",
-  "alt": "Rocky islets off the Wild Pacific Trail at Ucluelet"
+  "alt": "Rocky islets seen from the Wild Pacific Trail near Amphitrite Lighthouse at Ucluelet, photographed on 8 August 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 3,060 mm a year; winter afternoons about 8 °C, summer about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 3061.8; winter meanHighC 8.4; summer meanHighC 18",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "August afternoons about 19 °C, humidity near 89 percent, January rain about 450 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 18.8, humidityPct 88.5; January precipMm 449.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 613 growing degree days, 240 frost-free days, dry spell about 22 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 613; frostFreeDays 240; longestDrySpellDays 21.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −4.5 °C; about 27 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -4.5; frostDays 26.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons 0.2 °C warmer and rain 2.3 percent lower than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct -2.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tofino about 3,050 mm, Qualicum Beach 1,118 mm and 65 frost nights, Victoria 755 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tofino-bc precipMm 3048.1; qualicum-bc 1117.6, frostDays 64.7; victoria-bc 755.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "236 mm on 18 October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=283&Year=2024&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "UCLUELET KENNEDY CAMP, 2024-10-18, Total Rain (mm) 236.0, Total Precip (mm) 236.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Kennedy Camp reached 36.0 °C on 28 June 2021 (TMAX 360, in tenths); it is the highest TMAX in the file",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv",
+    "quote": "UCLUELET KENNEDY CAMP, BC CA, 2021-06-28, PRCP 0, TMAX 360, TMIN 190",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Station normals 1981–2010: 3,351 mm; about 46 days with 25 mm or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=ucluelet&searchMethod=contains&climate_id=1038332&dispBack=0",
+    "quote": "Precipitation (mm) 501.8 353.1 322.3 266.5 165.9 147.2 78.5 87.6 139.6 345.3 492.2 451.1 3351.1",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 32 cm of snowfall a year in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=ucluelet&searchMethod=contains&climate_id=1038332&dispBack=0",
+    "quote": "Snowfall (cm) 6.8 9.3 5.9 0.8 0.0 0.0 0.0 0.0 0.0 0.1 3.0 6.7 32.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Record gust 130 km/h on 13 December 1968, record kept 1959–1979",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=tofino&searchMethod=contains&climate_id=1038205&dispBack=0",
+    "quote": "Maximum Gust Speed (km/h) 1959 1979",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Population 2,066, up 20.3 percent; 860 of 997 dwellings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ucluelet",
+    "quote": "population of 2,066 living in 860 of its 997 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Hitacu is 1 km across the water, 15 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ucluelet",
+    "quote": "15 km (9.3 mi) from the town of Ucluelet by road but just 1 km",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "About 20 people at Macoah, about 150 citizens",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toquaht_First_Nation",
+    "quote": "There are roughly 20 people currently living at the main village of Macoah",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Debris closed Highway 4 between Port Alberni and Ucluelet in October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_British_Columbia_floods",
+    "quote": "was closed when debris flowed onto the roadway",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "A 2004 study: subsidence of 1 to 2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+    "quote": "such as Tofino and Ucluelet, are at risk for a 1-to-2-metre",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "November 2024 windstorm on qaaha (Willis Island)",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/broken-group",
+    "quote": "In November 2024, a powerful windstorm caused extensive damage on qaaha (Willis Island)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "No lifeguards; water 7 to 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/surf",
+    "quote": "There are no lifeguards or surf guards on duty",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Storm season November to March; stay off beaches and logs",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/tempetes-storms",
+    "quote": "Stay off the beaches and drift logs if the tide or swell is high",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Path not maintained in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/randonnee-hiking",
+    "quote": "As the pathway is not maintained during the winter",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[3]",
+    "claim": "Strong shaking or a sudden retreat of the sea means move to higher ground",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/securite-safety/risques-hazards",
+    "quote": "if the water suddenly recedes, move immediately to higher ground",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hucuktlis Lake averages about 6,900 mm; 9,307 mm in 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hucuktlis_Lake",
+    "quote": "Hucuktlis Lake averages 6,903 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Wooden tower of 1906 destroyed in 1914; concrete tower 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amphitrite_Point_Lighthouse",
+    "quote": "This lighthouse was destroyed in bad weather in 1914",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "Sea temperature rising 0.08 °C per decade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amphitrite_Point_Lighthouse",
+    "quote": "increase in coastal water temperatures of 0.08 °C per decade",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Pass of Melfort wrecked 26 December 1905, 35 dead, 26 bodies recovered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ucluelet",
+    "quote": "None of the 35 people aboard the vessel survived the sinking; 26 bodies were recovered",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Emily Carr stayed near Ucluelet and was named Klee Wyck",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emily_Carr",
+    "quote": "Carr was given the Indigenous name of Klee Wyck",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Surfing contests 1966–1968 and beach camping after Highway 4 opened",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Rim_National_Park_Reserve",
+    "quote": "including for international surfing competitions from 1966 to 1968",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Grey whales 27,000 in 2016, 13,000 by 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gray_whale",
+    "quote": "The population of 27,000 in 2016 had however collapsed to 13,000 by 2025",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Kennedy Flats formed 10,000 years ago; logging damaged salmon streams",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/restauration-restoration/saumon-salmon",
+    "quote": "flat landscape which formed when glaciers receded 10,000 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Treaty recognizes ownership of over 5,000 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ucluelet_First_Nation",
+    "quote": "ownership of over 5,000 hectares of land within its traditional territory",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1,200 fishing boats impounded; protected strip 160 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians",
+    "quote": "1,200 Japanese-Canadian-owned fishing vessels were impounded",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Stage 2 water restrictions from 8 July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://test.ucluelet.ca/?p=189",
+    "quote": "Stage 2 Water Restrictions will be in effect starting Tuesday, July 8, 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Waves within 20 minutes after shaking stops; safe level 20 m",
+    "verdict": "supported",
+    "sourceUrl": "https://ucluelet.ca/34-community/district-office/emergency-management/200-tsunami-evacuation-plan-and-community-safe-zones",
+    "quote": "a series of tsunami waves are predicted to reach Ucluelet within 20 minutes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Highway 4 closed 6 June 2023, one lane reopened 23 June",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2023MOTI0087-001015",
+    "quote": "Highway 4 has been closed since June 6, 2023",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Sea level at Tofino fell 12.4 cm per century, 1910–2014",
+    "verdict": "supported",
+    "sourceUrl": "https://www.env.gov.bc.ca/soe/indicators/climate-change/sea-level.html",
+    "quote": "average sea level fell at Tofino at the rate of 12.4 centimetres per century",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Kennedy Camp averaged about 41 nights below 0 °C a year in 1991–2020 (computed).",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv",
+    "quote": "TMIN below 0, 1991–2020, by month",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Paddlers can launch from Secret Beach.",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/broken-group",
+    "quote": "Paddlers can park and launch kayaks from the Toquaht Nation’s Secret Beach Campground",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A construction blast on Kennedy Hill in January 2020 cut the coast off.",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/british-columbia/tofino-ucluelet-highway-4-road-construction-rock-blasting-1.5437531",
+    "quote": "Tofino, Ucluelet cut off after rock-blasting mishap shuts down highway",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "closed Highway 4 from 6 to 23 June 2023.",
+    "now": "closed Highway 4 on 6 June 2023; one lane reopened on 23 June and both on 31 August.",
+    "why": "Search results for the province’s June 2023 release and Global News say that the 23 June reopening was to single-lane alternating traffic, and that two lanes returned on 31 August."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[3]",
+    "was": "a wildfire at Cameron Lake shut it from 6 to 23 June 2023, and",
+    "now": "a wildfire at Cameron Lake shut it from 6 June 2023 until a single lane reopened on 23 June, and",
+    "why": "Search results for the province’s June 2023 release and Global News say that the 23 June reopening was to single-lane alternating traffic, and that two lanes returned on 31 August."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The airport’s 1981–2010 normals list a record gust of 130 km/h.",
+    "now": "The airport’s gust record, kept from 1959 to 1979, peaks at 130 km/h on 13 December 1968.",
+    "why": "The gust table on the normals page covers 1959–1979 only and dates the record to 1968; the old wording implied 1981–2010."
+   },
+   {
+    "field": "profile.citations[5].note",
+    "was": "Airport by Long Beach; record gust 130 km/h.",
+    "now": "Airport by Long Beach; gust record covers 1959–1979, highest 130 km/h on 13 December 1968.",
+    "why": "Period of the gust record stated."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "Long Beach is about 17 km northwest. No beach",
+    "now": "The middle of the beach is about 17 km northwest. No beach",
+    "why": "States which point the distance is measured to."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "with signs on the culture of the people who have lived here for millennia",
+    "now": "introducing the culture of the people who have lived here for millennia",
+    "why": "Parks Canada says the trail offers a glimpse into Nuu-chah-nulth culture; it does not mention signs in that passage."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and fire, falling rock and debris have each closed it since 2020",
+    "now": "and a blasting accident, a wildfire and storm debris have each closed it since 2020",
+    "why": "The January 2020 closure was a construction blast, not natural rockfall."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "a rock blast on Kennedy Hill in January 2020 broke the road",
+    "now": "a construction blast on Kennedy Hill in January 2020 broke the road",
+    "why": "Makes the human cause clear."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The District draws on wells in the Lost Shoe Creek aquifer and on Mercantile Creek, and it moved to Stage 2 restrictions on 8 July 2025. It has also planned a new reservoir and filtration, because its water has tested high in manganese, iron and turbidity.",
+    "now": "The District draws on wells in the Lost Shoe Creek aquifer, and it moved to Stage 2 restrictions on 8 July 2025. It describes its raw sources as high in iron, manganese and turbidity, and has taken a treatment upgrade to construction. Ask the District what stage that work has reached.",
+    "why": "The repeated search supports the wells, restrictions, water chemistry and construction phase, but not Mercantile Creek or a new reservoir."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "The District’s flood maps test sea-level rises of 0.5 m and 1 m.",
+    "now": "The District’s 2020 flood study follows provincial guidance to plan for 1 m of sea-level rise by 2100.",
+    "why": "The 0.5 m case could not be found again; the 1 m planning figure could."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "the District plans for a rise of 0.5 to 1 m.",
+    "now": "provincial guidance is to plan for a rise of 1 m by 2100.",
+    "why": "Same as above."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[3]",
+    "was": "The District’s earthquake advice assumes no outside warning: a few minutes of shaking is the signal, and people should get at least 20 m above the sea.",
+    "now": "On the beach, Parks Canada’s advice is to treat strong shaking, or a sudden retreat of the sea, as the warning and move to higher ground at once; the District’s standard safe level is 20 m above the sea.",
+    "why": "Safety advice now rests on an opened Parks Canada page."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "the road was more than sixty years away.",
+    "now": "the road did not open until 1959.",
+    "why": "The settlers’ year is given only as the 1890s, so the interval cannot be stated exactly."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "both the grid and the station point nearer 9a",
+    "now": "the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) fall in the 9a range",
+    "why": "Says plainly what the figures show."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the water, tsunami-planning, short-term rental, trail-building, sea-level and 2020 and 2023 road-closure details",
+    "now": "the water, tsunami-planning, flood-study, short-term rental, sea-level and 2020 and 2023 road-closure details",
+    "why": "Trail-building detail removed; flood study added."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": " The Lighthouse Loop was built first, in 1999.\"",
+    "now": " The lighthouse grounds are open to walkers on the Lighthouse Loop.\"",
+    "why": "The 1999 date rested on a search result that was not repeated."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "recorded about 48 in 1991–2020",
+    "now": "recorded about 41 nights below 0 °C in 1991–2020",
+    "why": "The grid counts nights below 0 °C, but 48 was the station’s count of nights at or below 0 °C; on the same rule the station has about 41."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 48 nights a year in 1991–2020 against 27 in the grid",
+    "now": "about 41 nights below 0 °C a year in 1991–2020 against 27 in the grid",
+    "why": "The grid counts nights below 0 °C, but 48 was the station’s count of nights at or below 0 °C; on the same rule the station has about 41."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 8b, is a cautious estimate, since the average coldest nights",
+    "now": "The hardiness zone, 8b, is a cautious estimate on the US scale, not a reading of the federal Canadian map, since the average coldest nights",
+    "why": "The scale of the estimate was not named."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "Daily readings at Amphitrite Point since 1934 show a rise",
+    "now": "Amphitrite Point is one of 12 British Columbia lighthouses with daily readings; together they show a rise",
+    "why": "The source credits the trend to the programme of 12 lighthouses, not to this one."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "was": "Most paddlers launch from Toquart Bay.",
+    "now": "Paddlers can launch from the Toquaht Nation’s Secret Beach campground.",
+    "why": "No opened source names Toquart Bay as the main launch; Parks Canada names Secret Beach."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "Its airport once reached 42.7 °C.",
+    "now": "The town’s record is 42.7 °C, on 28 June 2021.",
+    "why": "The source gives the record for Port Alberni and its date, and does not place it at the airport."
+   },
+   {
+    "field": "place.scores.resilience",
+    "was": "78",
+    "now": "70",
+    "why": "The text describes one road closed three times since 2020, wells that run low, storms and a tsunami hazard; 78 was also above Tofino’s 70 on the same road."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "The Lighthouse Loop was built first, in 1999.",
+    "why": "Search result only, not repeated by the checker; its citation was removed too."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Mercantile Creek as a town water source, and a planned new reservoir",
+    "why": "Neither appeared in the repeated search, and water facts need a source that can be found again."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Flood maps test a sea-level rise of 0.5 m",
+    "why": "Not found in the repeated search."
+   }
+  ]
  }
 }

@@ -10,23 +10,22 @@
   "name": "Medicine Hat",
   "lat": 50.0366,
   "lon": -110.6767,
-  "elevationM": 717,
-  "reliefContext": "South Saskatchewan River valley on the semiarid short-grass prairie of southeastern Alberta; lee of the Rockies.",
-  "biome": "Mixed short-grass prairie",
+  "elevationM": 690,
+  "reliefContext": "Medicine Hat lies along the South Saskatchewan River in southeastern Alberta, where Seven Persons Creek and Ross Creek join it. The three streams have cut cliffs and branching coulees through the city; beyond them the land is flat to gently rolling. The airport stands on the upland at about 717 m, and the Cypress Hills rise to 1,466 m about 51 km to the south-southeast.",
+  "biome": "Short-grass and mixed-grass prairie on the uplands, with cottonwoods along the river and creeks",
   "koppen": "BSk",
   "archetypes": [
    "chinook-corridor",
-   "badland-steppe",
-   "high-desert-escape"
+   "badland-steppe"
   ],
   "drivers": [
    "chinook-foehn",
    "rain-shadow",
    "continentality"
   ],
-  "summaryShort": "Canada's 'sunniest city' — averaging 330 sunny days per year in a warm chinook-modulated prairie climate that defies expectations of Canadian winters.",
-  "summaryImmersive": "Medicine Hat sits in the South Saskatchewan River valley on Alberta's dry plains, and the Rockies' rain shadow combined with frequent chinook breakthroughs produce a climate unlike anywhere else in Canada. It averages around 2,500 hours of bright sunshine a year, among the most of any Canadian city. Winters remain cold but are punctuated by chinook events that can lift January temperatures to +15°C for days at a time. Summer brings hot, dry days with abundant sun; July highs regularly exceed 30°C. Precipitation is scarce — about 300 mm a year — producing a climate closer to Denver than to the stereotypical 'Canadian prairie.'",
-  "whyDistinct": "Double lee effect: behind both the Rockies and the Purcell/Columbia system + dry continental air mass + chinook penetration deep onto the prairie = one of the driest, sunniest climates in Canada.",
+  "summaryShort": "A river city on Alberta’s dry southeastern plains, where chinook winds can break bitter cold within days and measurable sun shines on about 330 days a year.",
+  "summaryImmersive": "On 13 January 2024 the thermometer at Medicine Hat fell to −41.4 °C; on 30 January it reached 15.0 °C. That month was extreme, but the pattern belongs here: Arctic air settles over the plains, then a dry chinook wind from the west pushes it out. The city follows the South Saskatchewan River through cliffs and coulees cut into short-grass prairie, far enough behind the Rockies that only about 280 mm of rain and melted snow falls in a year, nearly a quarter of it in June. July afternoons average near 28 °C, and nights drop to about 12 °C. The airport recorded about 2,544 hours of bright sunshine a year in 1981–2010. Cheap gas and railway shipping built potteries and brickworks. The trade-offs are drought, hard cold between thaws, and a river that forced about 10,000 people out in June 2013.",
+  "whyDistinct": "Pacific air loses much of its moisture on the Coast Mountains and the Rockies before it reaches southeastern Alberta, so Medicine Hat sits in the semi-arid steppe known as Palliser’s Triangle. The same mountains supply the chinook: air descending their eastern slopes warms and dries, and can replace Arctic air at the surface within hours. Lethbridge, closer to the mountains, gets more of that wind and milder winter nights; Medicine Hat, 160 km farther east and lower, is hotter in July, colder on winter nights and drier. Clear, dry air also lets summer afternoons run about 16 °C above the nights.",
   "climate": {
    "tempHighC": [
     -3,
@@ -71,18 +70,18 @@
     14
    ],
    "snowCm": [
-    15,
-    12,
-    12,
-    4,
+    16.5,
+    10.1,
+    14.8,
+    5.3,
+    6.3,
     0,
     0,
-    0,
-    0,
-    0,
-    2,
-    12,
-    15
+    0.7,
+    1.4,
+    5.2,
+    12.5,
+    12.3
    ],
    "humidity": [
     75,
@@ -114,13 +113,13 @@
    ],
    "annualPrecipMm": 348,
    "frostFreeDays": 130,
-   "hardinessZone": "3b",
+   "hardinessZone": "4b",
    "chillHours": 2600,
    "diurnalSummerC": 16,
    "diurnalWinterC": 10
   },
   "soil": {
-   "texture": "Brown chernozem (short-grass prairie)",
+   "texture": "Brown Chernozem, the grassland soil of the driest part of the Canadian Prairies",
    "drainage": "good",
    "phRange": [
     6.8,
@@ -130,69 +129,88 @@
     2,
     4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Chernozemic soils form under grassland, and the Canadian system separates a Brown group, which matches this dry short-grass country. No soil survey page for the city was opened: the texture, pH and organic-matter ranges here are an editor’s estimate, and valley-bottom lots on river deposits may differ from upland ones, so test before planting."
   },
   "growability": {
    "score": 54,
+   "hardinessZone": "4b",
    "growsWell": [
-    "Hardy wheat",
-    "Pulse crops",
-    "Drought-hardy gardens",
-    "Sour cherries"
+    "Wheat",
+    "Oilseed crops",
+    "Irrigated alfalfa",
+    "Greenhouse tomatoes, peppers and cucumbers"
    ],
    "tricky": [
-    "Moisture-loving crops without irrigation"
+    "Anything thirsty without irrigation, on about 280 mm of precipitation a year",
+    "Some apple and raspberry varieties, whose dormancy chinook thaws interrupt",
+    "Tender plants set out before mid-May: the average last frost at the airport is 12 May"
    ],
-   "homeGarden": "Dry and sunny — Mediterranean herbs, hardy perennials, and drought-adapted natives thrive if irrigated in July."
+   "orchard": "Fruit trees are a gamble here. Chinook thaws break winter dormancy on and off, which makes some apple, raspberry and juneberry varieties that do well in steadily cold Winnipeg hard to grow in Alberta’s chinook belt.",
+   "homeGarden": "The record gives about 134 frost-free days and about 1,086 growing degree days (base 10 °C), enough for a full warm-season vegetable garden if it is watered through July and August. The airport’s 1991–2020 averages put the last spring frost on 12 May and the first autumn frost on 25 September. The hardiness zone, 4b, is on the Canadian scale for 1991–2020."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Wind-driven grass fire is the local form. On 27 July 2019 Cypress County, which surrounds the city, declared a local emergency and ordered evacuations; news reports put the land burned near Walsh and Suffield at about 17,000 ha together."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The city evacuated about 10,000 residents before the South Saskatchewan crested in June 2013, about 7% above the previous highest recorded rate, set in 1995. Berms have since been built along the low neighbourhoods. Local reporting in 2022 said the projects planned after the flood were in place, but later reports describe one link still awaiting a land purchase."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 39 days. The station near the airport measured only about 185 mm in 2021, with a few days missing, and news reports say the St. Mary River Irrigation District opened the 2024 season at about half its normal allocation, then raised it slightly."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 4 days a year pass 35 °C, and nights nearly always cool below 20 °C. The station reached 39.5 °C on 1 July 2021 and 40.4 °C on 10 August 2018; the long-term record is 42.2 °C, from 12 July 1886."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −33.8 °C, and the 1991–2020 normals count 22 nights a year below −20 °C. The station fell to −41.4 °C on 13 January 2024; the record is −46.1 °C, from the 1880s."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Airport observers logged smoke or haze on about 6 days a year, most often in August, in the 1991–2020 normals, though most of that count predates 2008. Canada’s wildfire season now starts about a month earlier than it once did, which lengthens the period when smoke can arrive."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The airport normals give about 15 thunderstorm days a year. On 25 June 1915 an F4 tornado struck neighbouring Redcliff, 99 mm of rain fell in one day on 27 June 1998, and a gust of 148 km/h was recorded in June 1984."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city stands on level upland or valley floor. The exceptions are lots along the river cliffs and coulee edges: parts of the South Saskatchewan’s banks are prone to slumping, best documented downstream in Saskatoon."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Deep inland on the plains, with the Rockies and other ranges between the city and the Pacific; no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "placeId": "pincher-creek-ab",
-    "label": "Pincher Creek, AB",
-    "note": "Closer to the Rockies — stronger chinooks but wetter summers."
-   },
-   {
     "placeId": "lethbridge-ab",
     "label": "Lethbridge, AB",
-    "note": "Similar climate; Medicine Hat slightly drier and sunnier."
+    "note": "About 160 km west-southwest and higher: about 352 mm of precipitation a year against 280 mm, July afternoons near 27 °C rather than 28 °C, and winter nights near −11 °C rather than −13 °C."
+   },
+   {
+    "placeId": "pincher-creek-ab",
+    "label": "Pincher Creek, AB",
+    "note": "About 243 km west-southwest, near the mountain front, in the belt that averages 30 to 35 chinook days a year. It is wetter, with about 485 mm a year, and July afternoons are about 3 °C cooler."
+   },
+   {
+    "placeId": "cypress-hills-sk",
+    "label": "Cypress Hills, SK",
+    "note": "About 96 km east-southeast on the high plateau: about 507 mm of precipitation a year, July afternoons near 24 °C, and snow on the ground for about 178 days a year in the grid record, against about 111 here."
    }
   ],
   "scores": {
@@ -204,108 +222,836 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "sun-seekers in Canada",
+   "sun-seekers who accept real winters",
    "retirees",
-   "drought-tolerant gardeners"
+   "small-city services",
+   "dry-air gardeners with water"
   ],
   "travelFit": [
-   "badlands tours",
-   "South Saskatchewan River",
-   "dark-sky observers"
+   "industrial pottery history",
+   "river valley trails and birding",
+   "Cypress Hills day trips",
+   "dinosaur badlands"
   ],
-  "whoWouldLove": "Anyone who wants a Colorado-style Canadian climate: sunny, dry, and chinook-warmed.",
-  "whoMightNot": "Those who expect reliably cold Canadian winters.",
+  "whoWouldLove": "People who want a full-service small city with a regional hospital, long sunny days from spring to autumn, hot dry summers with cool nights, and river trails close to home and the forested Cypress Hills within a day trip.",
+  "whoMightNot": "Anyone who needs scheduled flights in town, dislikes wind or sudden temperature swings, wants green summers without watering, or cannot face winter nights below −30 °C.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 42,
+   "costPressure": 38,
+   "accessFriction": 45,
+   "note": "Medicine Hat had 63,271 people in 2021 and a regional hospital that serves about 117,000, with emergency, surgery, CT and MRI. The Trans-Canada Highway runs through it. The gap is air travel: WestJet flew its last Calgary flight on 24 June 2026, and the city was still looking for a replacement carrier in the latest reports found, so check for news. Calgary is about 265 km west-northwest in a straight line. Passenger trains ended in January 1990. The cost figure is an editor’s estimate within Canada, lowered because the city describes itself as affordable and owns its gas and electric utilities.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Medicine Hat",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Medicine Hat (population, utilities, highways)",
+     "url": "https://en.wikipedia.org/wiki/Medicine_Hat"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Medicine Hat Airport (end of WestJet service)",
+     "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport"
+    },
+    {
+     "label": "Wikipedia — Medicine Hat Regional Hospital",
+     "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Regional_Hospital"
+    },
+    {
+     "label": "City of Medicine Hat — moves to restore scheduled air service (search result)",
+     "url": "https://www.medicinehat.ca/news/posts/medicine-hat-moves-to-restore-scheduled-air-service/"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Medicine Hat",
+    "role": "hub",
+    "population": "63,271 (2021)",
+    "note": "The service centre of southeastern Alberta, founded where the Canadian Pacific Railway crossed the South Saskatchewan in 1883 and a city since 1906."
+   },
+   {
+    "name": "Redcliff",
+    "role": "town",
+    "population": "5,581 (2021)",
+    "note": "Adjoins the city about 9 km west-northwest of downtown, on the north bank above red shale cliffs; gas and sun support a sizeable greenhouse industry there."
+   },
+   {
+    "name": "Dunmore",
+    "role": "hamlet",
+    "population": "1,088 (2021)",
+    "note": "On the Trans-Canada Highway about 10 km southeast; it is the administrative centre of Cypress County, which surrounds the city."
+   },
+   {
+    "name": "Seven Persons",
+    "role": "hamlet",
+    "population": "277 (2021)",
+    "note": "About 24 km southwest on Highway 3 at an elevation of 755 m, named for the creek that runs on into Medicine Hat."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the kilns at Medalta",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The restored pottery factory is a working museum with galleries and resident artists, part of the national historic clay district; it operated as Medalta from 1916 to 1954."
+   },
+   {
+    "label": "Stand under the Saamis Tepee",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A steel tepee made for the 1988 Calgary Winter Olympics and moved here in 1991, set above an archaeological site where people camped and processed bison; ten painted circles depict Plains cultures."
+   },
+   {
+    "label": "Look for birds in Police Point Park",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "About 120 ha of riverside with shale paths and an interpretive programme, once a North-West Mounted Police outpost and now one of southern Alberta’s well-known birding places."
+   },
+   {
+    "label": "Walk the river and coulee trails",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "More than 100 km of trails link the major parks, among them tree-shaded Strathcona Island Park on the south bank and Kin Coulee Park on Seven Persons Creek."
+   },
+   {
+    "label": "Swim or paddle at Echo Dale Regional Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A made swimming lake with a beach, walking trails, boats and a historic ranch."
+   },
+   {
+    "label": "Climb to the Cypress Hills",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Elkwater, about 50 km southeast in a straight line and farther by road, is the Alberta gateway to an interprovincial park of lodgepole pine, lakes and more than 50 km of trails on that side; the park has been a dark-sky preserve since 2004."
+   },
+   {
+    "label": "Drive to Dinosaur Provincial Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Badlands on the Red Deer River about 99 km northwest, a World Heritage Site since 1979 where 58 dinosaur species have been found."
+   }
+  ]
  },
  "experience": {
-  "feel": "Medicine Hat feels like a sun trap sunk into the dry prairie. In the South Saskatchewan River valley, deep in the Rockies' rain shadow, it gets only about 280 mm of precipitation a year, with June the wettest month, and July afternoons reach about 28°C under huge, clear skies; winters are cold, with January nights near −13°C, but a warm, dry chinook from the west can thaw the coulees within a day.",
+  "feel": "Bright, dry and quick to change. July afternoons average near 28 °C and nights about 12 °C; January afternoons sit near −2 °C and nights near −13 °C until a chinook arrives. The record gives only about 280 mm of precipitation a year, most of it from April to September.",
   "seasons": {
-   "winter": "Cold but bright. Afternoons average −2°C and nights −13°C, and every so often a chinook arch appears in the west and the snow is gone by evening.",
-   "spring": "Windy and dry, with afternoons averaging 13°C. Crocuses bloom on the coulee slopes, and frost is possible well into May.",
-   "summer": "Long, sunny days averaging 27°C, cool nights near 11°C, and very low humidity. June brings most of the rain.",
-   "autumn": "Clear, dry and golden through September. Afternoons average 14°C, and the first hard frosts come early on calm nights in the river valley."
+   "winter": "Afternoons average about −2 °C and nights −13 °C. Snow is modest, about 85 cm a year at the airport, and a chinook from the west can melt it quickly: January 2024 held both −41.4 °C and 15.0 °C.",
+   "spring": "Afternoons climb from about 5 °C in March to 19 °C in May. It is windy, and frost stays possible: the average last one falls on 12 May. A storm in May 2002 dropped 23 cm of snow in a day.",
+   "summer": "June brings the most rain, about 64 mm, then July and August turn dry, with about 30 mm each. Afternoons average about 28 °C in those two months and nights near 12 °C, and sunshine fills about 72% of possible hours.",
+   "autumn": "September afternoons still average 22 °C, and the first frost comes on 25 September on average. By November afternoons are near 5 °C and nights near −7 °C, though thaws can interrupt."
   },
-  "travelerFit": "Visitors stop for the river valley trails and the historic clay district, and make day trips to the Cypress Hills and the badlands of Dinosaur Provincial Park.",
-  "residentFit": "It draws retirees and others who want sunshine, dry air and modest living costs in a small prairie city.",
-  "texture": "Drought is the standing risk on these dry plains, and winter cold snaps are sharp between chinooks. The river has also flooded low neighborhoods, most recently in 2013."
+  "travelerFit": "Visitors come for the Medalta pottery museum, the Saamis Tepee and the river parks, and use the city as a base for the Cypress Hills to the southeast and the badlands of Dinosaur Provincial Park to the northwest. Plan on a car: passenger trains stopped in 1990 and WestJet’s scheduled flights in June 2026.",
+  "residentFit": "It suits people who want sun, dry air and small-city services, including a regional hospital, and who can water a garden, drive to Calgary for flights, and take a week of severe cold as part of the bargain.",
+  "texture": "The dryness that brings the sunshine also brings drought, brown grass and grass fires. Much of the older town lies in the valley, where the river flooded in 2013, while newer suburbs spread across the exposed upland. Winter is a sequence of deep cold and thaw rather than one steady season."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Medicine Hat A normal 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN03034485 (Medicine Hat RCS, 3.2 km, 25 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — prairie sunshine statistics",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Medicine Hat (composite station)",
+    "kind": "eccc",
+    "note": "Airport area, about 717 m: 330.9 mm of precipitation and 85.2 cm of snowfall a year; average last frost 12 May, first frost 25 September; records and days with weather.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Medicine Hat A",
+    "kind": "eccc",
+    "note": "Bright sunshine 2,544.3 hours a year, with measurable sunshine on 330.4 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034480&dispBack=1"
+   },
+   {
+    "label": "ECCC — daily data, Medicine Hat RCS, January 2024",
+    "kind": "eccc",
+    "note": "−41.4 °C on 13 January; 15.0 °C on 30 January.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2024&Month=1&Day=1"
+   },
+   {
+    "label": "ECCC — daily data, Medicine Hat RCS, July 2021",
+    "kind": "eccc",
+    "note": "39.5 °C on 1 July 2021; the year’s daily precipitation sums to about 185 mm with five days missing.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2021&Month=7&Day=1"
+   },
+   {
+    "label": "ECCC — daily data, Medicine Hat RCS, August 2018",
+    "kind": "eccc",
+    "note": "40.4 °C on 10 August 2018.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2018&Month=8&Day=1"
+   },
+   {
+    "label": "Wikipedia — Medicine Hat",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Hat"
+   },
+   {
+    "label": "Wikipedia — Medalta Potteries",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medalta_Potteries"
+   },
+   {
+    "label": "Wikipedia — Medicine Hat station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Hat_station"
+   },
+   {
+    "label": "Wikipedia — Medicine Hat Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport"
+   },
+   {
+    "label": "Wikipedia — Medicine Hat Regional Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Regional_Hospital"
+   },
+   {
+    "label": "Wikipedia — 2013 Alberta floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2013_Alberta_floods"
+   },
+   {
+    "label": "Wikipedia — South Saskatchewan River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Saskatchewan_River"
+   },
+   {
+    "label": "Wikipedia — Palliser’s Triangle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palliser%27s_Triangle"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "Wikipedia — Chernozem",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chernozem"
+   },
+   {
+    "label": "Wikipedia — Blackfoot Confederacy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blackfoot_Confederacy"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills (Canada)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_(Canada)"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills Interprovincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_Interprovincial_Park"
+   },
+   {
+    "label": "Wikipedia — Elkwater, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elkwater,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Dinosaur Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dinosaur_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — CFB Suffield",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/CFB_Suffield"
+   },
+   {
+    "label": "Wikipedia — Cypress County",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_County"
+   },
+   {
+    "label": "Wikipedia — Redcliff, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Redcliff,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Dunmore, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dunmore,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Seven Persons",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seven_Persons"
+   },
+   {
+    "label": "Wikipedia — Lethbridge (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lethbridge"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Kipling Society — Kipling’s Advice to the Hat (search result)",
+    "kind": "other",
+    "url": "https://www.kiplingsociety.co.uk/readers-guide/rg_corner_hat.htm"
+   },
+   {
+    "label": "Medicine Hat News — flood mitigation all in place, 11 May 2022 (search result)",
+    "kind": "other",
+    "url": "https://medicinehatnews.com/news/local-news/2022/05/11/flood-mitigation-all-in-place-as-high-water-season-looms/"
+   },
+   {
+    "label": "CTV News — southern Alberta farmers allocated half the normal water for 2024 (search result)",
+    "kind": "other",
+    "url": "https://calgary.ctvnews.ca/southern-alberta-farmers-allocated-50-less-water-than-normal-for-2024-smrid-1.6834190"
+   },
+   {
+    "label": "CBC News — Cypress County orders evacuation as wildfires burn, July 2019 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/calgary/cypress-county-wildfire-1.5227995"
+   },
+   {
+    "label": "Global News — Cypress County wildfire, July 2019 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/5693837/cypress-county-wildfire-evacuation-emergency/amp/"
+   },
+   {
+    "label": "City of Medicine Hat — moves to restore scheduled air service (search result)",
+    "kind": "other",
+    "url": "https://www.medicinehat.ca/news/posts/medicine-hat-moves-to-restore-scheduled-air-service/"
+   },
+   {
+    "label": "Grower’s Guide — hardiness zone shift in Canada: Medicine Hat 4b, 1991–2020 (search result)",
+    "kind": "other",
+    "url": "https://growersguide.ca/hardiness-zone-shift-canada"
+   },
+   {
+    "label": "Wikimedia Commons — File:Medicine Hat Fall Landmarks.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Medicine_Hat_Fall_Landmarks.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Medicine Hat RCS station, 3.2 km away, to about 0.1 °C on average; precipitation agrees within 16%. The grid’s 280 mm a year is about 15% below the station’s 1991–2020 normal of 331 mm: roughly half of that gap is drier recent years, and the rest is a difference between grid and gauge. Snowfall, frost dates, records and storm days are Environment and Climate Change Canada station figures. The snowfall average uses observations to March 2007 and the frost dates to July 2008. Sunshine is the 1981–2010 normal, measured to 2002. The hardiness zone, 4b, is the Canadian value for 1991–2020 as given by a third-party listing of the federal lookup (search result); the federal map itself could not be opened. The Canadian formula uses more than winter cold, so it can differ from a zone based on the coldest night alone (−33.8 °C in the grid). Soil ranges, risk levels, scores and the cost figure are editorial. The irrigation cut, the 2019 fires, the berms, the search for a new airline and Kipling’s 1910 letter rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter, drier summers; more extreme winter warm events; stronger fire weather.",
-   "outlook2100": "Aridity approaches desert classification in some projections.",
+   "outlook2050": "No downscaled projection for Medicine Hat is used here. What has been measured is warming: Canada’s land warmed about 1.7 °C between 1948 and 2016, and the Prairies were among the faster-warming regions. In the local record, summer afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020.",
+   "outlook2100": "Nationally, winters warmed about 3.3 °C between 1948 and 2016 and summers about 1.5 °C. If that continues, extreme cold should ease while summer evaporation rises on land that is already short of water; how far precipitation will change here is uncertain.",
    "keyShifts": [
     {
-     "variable": "Summer heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 were about 0.4 °C warmer than in 1991–2020 in the local record."
     },
     {
-     "variable": "Snowpack dependence",
-     "direction": "down"
+     "variable": "Winter night cold",
+     "direction": "down",
+     "note": "January nights were about 0.7 °C milder in 1996–2025 than in 1991–2020, though −41.4 °C still came in January 2024."
     },
     {
-     "variable": "Chinook frequency",
-     "direction": "up"
-    },
-    {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Yearly precipitation in recent decades",
+     "direction": "down",
+     "note": "The 1996–2025 mean is about 8% below the 1991–2020 mean; the two periods overlap, so treat it as a dry run of years, not a forecast."
     }
    ],
-   "resilienceNote": "Sunshine and chinooks remain; water supply becomes the key vulnerability."
-  }
+   "resilienceNote": "Water is the constraint. The South Saskatchewan depends on snow, ice and rain in the Rockies far upstream, and it is shared with irrigation and other cities. The city’s own strengths are the flood berms built since 2013 and utilities it controls itself."
+  },
+  "deepSections": [
+   {
+    "id": "chinook-and-arctic-air",
+    "title": "Chinook and Arctic air",
+    "paragraphs": [
+     "January 2024 shows both halves of a Medicine Hat winter. On the 13th the station near the airport fell to −41.4 °C and the afternoon got no warmer than −31.4 °C. By the 23rd afternoons were above freezing, and on the 30th the high was 15.0 °C. The change of air, not the calendar, decides how a winter week feels.",
+     "The warm half is the chinook. Air that has dropped its rain and snow on the mountains descends the eastern side of the Rockies, warming and drying as it sinks. A belt from Pincher Creek through Lethbridge averages 30 to 35 chinook days a year; Medicine Hat lies east of it. No count for the city itself was found, but its most frequent wind is from the southwest in every month.",
+     "The cold half is just as real. In the 1991–2020 normals the station averages 22 nights a year below −20 °C and about three below −30 °C, and afternoons stay at or below freezing on about 61 days. Yet even in January the afternoon rises above freezing on nearly half the days, so snow comes and goes: the station counts about 78 days a year with at least 1 cm on the ground, fewer than the 111 or so in the grid record, which models snow rather than measuring it."
+    ]
+   },
+   {
+    "id": "sun-and-missing-rain",
+    "title": "Sun, and the missing rain",
+    "paragraphs": [
+     "The old airport station measured about 2,544 hours of bright sunshine a year in 1981–2010, the figure behind the city’s claim to be Canada’s sunniest. The often-repeated 330 sunny days are days with any measurable sunshine, not cloudless ones. July and August get about 72% of the possible hours; December gets about 39%.",
+     "The record averages about 280 mm of precipitation a year for 1996–2025. The station’s 1991–2020 normal is higher, about 331 mm, partly because recent years have been drier. June brings about 64 mm and February about 8 mm, and roughly three-quarters of the year’s total falls from April to September, when crops can use it.",
+     "Averages hide the swings. The station recorded about 460 mm in 2010 and about 185 mm in 2021, each with a few days missing. Single storms count for much: 99 mm fell on 27 June 1998, and 73 mm on 7 May 2024, a quarter of a normal year in a day."
+    ]
+   },
+   {
+    "id": "the-river-and-its-water",
+    "title": "A mountain river through dry country",
+    "paragraphs": [
+     "The South Saskatchewan begins about 73 km west of the city, where the Bow and Oldman rivers meet. Snow and glacier melt from the Rocky Mountains and foothills supplies nearly 90% of its flow. That is why a city with so little rain can flood: in June 2013 the trouble began with heavy rain far upstream, in the river’s headwaters.",
+     "The city evacuated about 10,000 residents before that flood, and water entered the Medicine Hat Arena on the evening of 23 June. The crest was about 7% above the previous highest recorded rate, from 1995, though below what had been forecast. Local reports describe berms built since at Harlow, Lions Park and other low neighbourhoods, with one link still unfinished in a later report; anyone buying in the valley should still read the provincial flood maps.",
+     "Shortage is the other side. A 2009 report by WWF-Canada judged the South Saskatchewan the most at risk of ten major Canadian rivers, citing dams, irrigation, cities and climate change. Cypress County’s irrigated land depends on the St. Mary River Irrigation District, which, news reports say, opened the 2024 season at about half its normal allocation before raising it slightly."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Southeastern Alberta sits in the Rockies’ rain shadow, then in a second lee behind interior ranges, so Medicine Hat is dry, sunny, and prone to chinook breakthroughs that can lift winter into thaw. Short-grass prairie and a river valley add local warmth. Summer heat is real; annual precipitation is scant. This is BSk steppe with a Canadian winter still attached, closer to a high plains station than to a stereotypical prairie blizzard town.",
-  "feel": "Medicine Hat feels like a sun-baked prairie city that has learned to love its weather. It sits in the valley of the South Saskatchewan River, below dry, grassy plains and badland coulees, and claims to be the sunniest city in Canada. Summers are hot, dry and bright; winters cold but frequently interrupted by warm chinook winds; and the big prairie sky dominates everything. The city's old brick buildings and the world's tallest teepee give it a character all its own.",
+  "why": "Medicine Hat is dry because the mountains to the west take the moisture first. By the time Pacific air reaches southeastern Alberta it has crossed the Coast Mountains and the Rockies, and the local record gives only about 280 mm of precipitation a year, with June the wettest month. The sinking air that dries the plains also warms them: a chinook can lift a January afternoon well above freezing days after −30 °C. With no sea or large lake nearby, the land heats fast in summer and cools fast in winter, so July afternoons average near 28 °C and January nights near −13 °C. That mix is a cold steppe climate.",
+  "feel": "The city shows itself in layers: old brick downtown and railway yards on the valley floor, neighbourhoods on the ridges above, then open prairie. Cliffs and finger coulees break up the streets, cottonwoods mark the water, and a steel tepee stands over Seven Persons Creek just south of the Trans-Canada Highway. Summer light is strong and the air is dry; in winter the wind decides the day.",
   "seasons": {
-   "winter": "Cold, dry and sunny — afternoons a little below freezing, nights near −13°C, and arctic outbreaks that can push the thermometer below −30°C, interrupted by chinook winds that bring sudden thaws. Snow is light, and the sunshine is frequent even in the depths of winter.",
-   "spring": "Bright, windy and changeable — afternoons rising from about 5°C in March to 19°C by late May, with chinooks bringing warm spells and late snowstorms still possible into April. The prairie greens with the May rains, crocuses bloom on the coulees, and the wind barely stops.",
-   "summer": "Hot, dry and blazing — afternoons near 28°C and often above 35°C, nights cooling to about 12°C in the dry air, and very little rain except for occasional thunderstorms with hail. The river valley offers shade and swimming, and the long, sunny evenings stretch past ten o'clock in June.",
-   "autumn": "Clear and pleasant — September afternoons near 22°C cooling to about 5°C by November, calm winds and bright, crisp days. The cottonwoods along the river turn gold, and the first snow usually falls in October or November."
+   "winter": "Afternoons average about −2 °C and nights −13 °C, with Arctic spells near or below −30 °C and chinooks that bring sudden thaws. The snow is seldom deep: the January average at the station is about 8 cm on the ground.",
+   "spring": "Afternoons rise from about 5 °C in March to 19 °C in May. April is the windiest month on average, late snow is possible, and rain picks up in May, with about 42 mm.",
+   "summer": "July afternoons average about 28 °C and about 4 days a year pass 35 °C, but nights fall to about 12 °C. Rain comes mostly in June; thunderstorms peak from June to August, and some bring hail.",
+   "autumn": "September is warm and dry, with afternoons near 22 °C. October averages about 14 °C with nights at freezing, and November drops to about 5 °C by day and −7 °C at night."
   },
-  "residentFit": "It suits retirees, gardeners and families who want the sunniest, warmest summers on the Canadian prairies, affordable housing and a river valley full of trails, and who accept dry heat, wind and cold snaps in winter.",
+  "residentFit": "It suits people who want a small city with its own hospital, strong sun and river trails, and who accept dry heat, wind, severe cold spells and a long drive to a major airport.",
   "history": [
-   "In 1907 the British writer Rudyard Kipling, travelling across Canada by train, stopped in Medicine Hat, a small prairie town sitting on top of huge deposits of natural gas that the townspeople burned freely for heat and light; the streetlights were left on all day because it was cheaper than paying someone to turn them off. Kipling was delighted, writing that the place seemed to have all hell for a basement. A few years later, when some residents campaigned to change the town's unusual name to something more businesslike, Kipling wrote them a long letter urging them to keep it, arguing that the name had a history and a magic that no other could match. The townspeople voted to keep Medicine Hat.",
-   "The river valley was the winter home of the Blackfoot peoples, and several legends explain the city's name. According to one, a Blackfoot medicine man lost his eagle-feather headdress, or saamis, in the river during a battle with the Cree; another says that a spirit in a hole in the river ice gave a young man a magical headdress in exchange for the sacrifice of his wife. The Canadian Pacific Railway arrived in 1883, and while drilling for water, its crews struck natural gas. Medicine Hat became a city in 1906, and its cheap gas lured industries such as brick works, potteries and glass factories.",
-   "By the early twentieth century Medicine Hat was known as the Gas City, and its potteries, especially Medalta, produced crocks, jugs and dishes sold across Canada. The city also became the home of a large military research station at Suffield, nearby. In 1991 the city built the Saamis Teepee, originally made for the 1988 Calgary Winter Olympics and now the world's tallest teepee, on the edge of the river valley. Today Medicine Hat is a city of about 65,000 people, known for its sunshine, its historic Clay District and its industrial heritage."
+   "The place where Seven Persons Creek and Ross Creek meet the South Saskatchewan drew bison and people for thousands of years. Digs along Seven Persons Creek from 1971 uncovered hearths, stone boiling pits, pottery and butchered bison bone at the Saamis site, near a buffalo jump; radiocarbon dates put people there around 1500 and again around 1750. Another campsite to the west held remains from between 1000 and 1500 BC. Blackfoot, Cree and Assiniboine people all used the area, and in 1877 Blackfoot leaders signed Treaty 7.",
+   "The name translates Saamis, the Blackfoot word for the eagle-feather headdress of a medicine man. In one story a river being told a hunter to sacrifice his wife and gave him power through a special hat; in another a Cree medicine man lost his headdress in the river while retreating from the Blackfoot. The Canadian Pacific Railway reached the river in 1883 and made the townsite a divisional point. A hospital was founded in 1889, and Medicine Hat became a town in 1898 and a city on 9 May 1906.",
+   "Natural gas, coal and clay brought brickworks, potteries, glass plants and flour mills, and between 1909 and 1914 a boom carried the population past 10,000. Rudyard Kipling, who visited in 1907, said the district had “all hell for a basement”. When a new name was proposed in 1910, a Kipling Society guide relates, he wrote urging residents to keep the old one, and it stayed.",
+   "From 1943 to 1946 one of Canada’s largest prisoner-of-war camps held mostly German and Italian prisoners here. The city grew again from the 1950s and counted 63,271 people in 2021. In 2019 it announced plans to close about 2,000 of its gas wells, though it still owns its gas and electric utilities. Manufacturing, greenhouses and the military training area at Suffield, about 50 km northwest, are among today’s employers."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Gas, clay and a hat",
   "deep": [
-   "Medalta Potteries, founded in 1916, became one of the largest pottery makers in Canada, shipping its stoneware crocks and dishes across the country and supplying dishes to the Canadian Pacific Railway's hotels. The company used local clay and cheap natural gas to fire its kilns. It closed in the 1950s, but its factory has been restored as the Medalta Museum in the Historic Clay District.",
-   "The Saamis Teepee is about 65 m tall, built of steel, and decorated with circular paintings telling the stories of the region's Indigenous peoples. It stands near an important archaeological site where Indigenous peoples camped and processed bison for thousands of years. It was moved to Medicine Hat after the Calgary Olympics.",
-   "Natural gas made Medicine Hat unusual among prairie towns. The city owned its own gas utility, selling gas to residents and businesses at low prices, and the revenue helped fund city services. As gas prices fell in recent decades, the city closed many of its old wells, but it still owns its gas and electric utilities.",
-   "Medicine Hat's sunny climate comes from its location in the rain shadow of the Rocky Mountains, on the dry short-grass prairie. It receives very little rain, and its summers are among the hottest in Canada. The city's slogan, the sunniest city in Canada, is disputed by other prairie cities, but its sunshine is real."
+   "Three partners started Medalta Stoneware in 1916 with 12 employees, to compete with crocks shipped from the United States. By 1924, renamed Medalta Potteries, it made about three-quarters of Canada’s stoneware. The gas was local, but the best clay was not: it came by rail from Eastend, Ravenscrag and Willows in Saskatchewan. In the 1930s the company let travellers looking for work sleep in the cooling kilns, up to 40 a night. It closed in 1954.",
+   "The Saamis Tepee was made for the 1988 Winter Olympics in Calgary and re-erected here in 1991, above the archaeological site on Seven Persons Creek. Designed by Steve Illes in steel and concrete, it stood about 65 m high. A windstorm in January 2007 damaged it, inspection found the structure weakened by weathering, and the repairs left it about 4.6 m shorter.",
+   "In 1941 the federal government expropriated a block of marginal, drought-prone farm land northwest of the city, displacing 452 residents, for British chemical-warfare trials. That block became Canadian Forces Base Suffield, about 2,700 km², Canada’s largest army training area, where British units have trained since the early 1970s. Military use kept tens of square kilometres of prairie out of industrial farming, and some 458 km² of land along the river became a national wildlife area in 2003.",
+   "The red-brick railway station of 1906, enlarged in 1911–1912 with local brick and Calgary sandstone, once saw the Imperial Limited, the Dominion and the Canadian. The last of them left on 15 January 1990, when cuts sent the Canadian north through Edmonton. Rail yards still lie beside downtown, but the station’s passenger service ended that day."
   ]
  },
  "hero": {
   "file": "Medicine Hat Fall Landmarks.jpg",
-  "alt": "Medicine Hat's skyline and autumn trees in late-day light above the South Saskatchewan valley, Alberta"
+  "alt": "Medicine Hat skyline among autumn trees, photographed in September 2021"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 280 mm a year, nearly a quarter in June; July 28 °C and 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 279.8; June precipMm 64.1; July highC 28.4, lowC 12.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons about −2 °C, nights −13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -1.7, meanLowC -13",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −33.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nightsAbove20C 0.2; coldestNightOfAnAverageYearC -33.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 39 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 44.8; longestDrySpellDays 38.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 134 frost-free days and 1,086 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 134; growingDegreeDaysBase10C 1086",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons +0.4 °C, January nights +0.7 °C, precipitation −8% against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0.7; annualPrecipDeltaPct -7.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "−41.4 °C on 13 January 2024, 15.0 °C on 30 January",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2024&Month=1&Day=1",
+    "quote": "2024-01-13 max -31.4 min -41.4; 2024-01-30 max 15.0 min 3.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "39.5 °C on 1 July 2021; about 185 mm that year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2021&Month=7&Day=1",
+    "quote": "2021-07-01 Max Temp 39.5; daily Total Precip sums to 184.6, 5 days blank",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "40.4 °C on 10 August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=3034485&StationID=30347&Year=2018&Month=8&Day=1",
+    "quote": "2018-08-10 Max Temp (°C) 40.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Normals: 330.9 mm precipitation, 85.2 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+    "quote": "Snowfall (cm) … Year 85.2; Precipitation (mm) … Year 330.9",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Average last frost 12 May, first 25 September",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+    "quote": "Average Date of Last Spring Frost May 12; Average Date of First Fall Frost Sept 25",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "22 nights a year below −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+    "quote": "< -20 °C … Year 22.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 15 thunderstorm days; 99 mm on 27 June 1998; gust of 148 km/h in June 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+    "quote": "Thunderstorms … Year 15.5; Extreme Daily Rainfall (mm) June 99.0, 1998/27; Extreme Gust Speed June 148, 1984/29",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke or haze on about 6 days a year, most in August",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+    "quote": "Smoke or Haze … Aug 1.6 … Year 6.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2,544 hours of sunshine and 330 days with measurable sun",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034480&dispBack=1",
+    "quote": "Total Hours … 2544.3; Days with measurable … 330.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 10,000 residents evacuated in June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Alberta_floods",
+    "quote": "The city evacuated 10,000 residents ahead of the flooding",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "WestJet’s final Calgary flight was on 24 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport",
+    "quote": "The final flight between the two cities flew on June 24, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital serves about 117,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_Regional_Hospital",
+    "quote": "serving a catchment area of 117,000",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "63,271 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat",
+    "quote": "the City of Medicine Hat had a population of 63,271",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "F4 tornado at Redcliff on 25 June 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redcliff,_Alberta",
+    "quote": "On June 25, 1915, a violent F4 tornado",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Mountain snow and ice supply nearly 90% of the flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Saskatchewan_River",
+    "quote": "contributes nearly 90% of the annual flow",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "River banks prone to slumping",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Saskatchewan_River",
+    "quote": "Sections of the riverbank along the South Saskatchewan River are prone to slumping",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Belt with 30 to 35 chinook days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "through Lethbridge, which get 30–35 Chinook days per year",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Saamis site occupied about 1500 and 1750",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat",
+    "quote": "initially occupied about AD 1500 and again around AD 1750",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Medalta made 75% of Canada’s stoneware by 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medalta_Potteries",
+    "quote": "at the time producing 75% of Canada's stoneware",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "452 residents displaced in 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/CFB_Suffield",
+    "quote": "452 residents were displaced",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Passenger service ended on 15 January 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_station",
+    "quote": "Passenger services to the station ended on January 15, 1990",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Canada’s land warmed 1.7 °C from 1948 to 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "Annual average temperatures in Canada increased by 1.7 °C between 1948 and 2016",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "58 dinosaur species found in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dinosaur_Provincial_Park",
+    "quote": "Fifty-eight dinosaur species have been discovered at the park",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Berm projects planned after 2013 reported in place in 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://medicinehatnews.com/news/local-news/2022/05/11/flood-mitigation-all-in-place-as-high-water-season-looms/",
+    "quote": "heading into flood season with all berm projects suggested after the 2013 flood in place",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 17,000 ha burned near Walsh and Suffield in July 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/5693837/cypress-county-wildfire-evacuation-emergency/amp/",
+    "quote": "an estimated 17,000 hectares of land has burned between a fire in Walsh and another in Suffield",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2024 irrigation allocation opened at about half of normal",
+    "verdict": "supported",
+    "sourceUrl": "https://calgary.ctvnews.ca/southern-alberta-farmers-allocated-50-less-water-than-normal-for-2024-smrid-1.6834190",
+    "quote": "southern alberta farmers allocated 50 less water than normal for 2024",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 51 km to the southeast",
+    "now": "about 51 km to the south-southeast",
+    "why": "Bearing to Head of the Mountain recomputed as 153°."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Few winters swing that far, but the pattern belongs here: Arctic air",
+    "now": "That month was extreme, but the pattern belongs here: Arctic air",
+    "why": "No source ranks winters by their swing."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "sits in the dry core of the steppe known as",
+    "now": "sits in the semi-arid steppe known as",
+    "why": "The source places the city in Palliser’s Triangle, not at its core."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "This is not orchard country. Chinook thaws",
+    "now": "Fruit trees are a gamble here. Chinook thaws",
+    "why": "No source says there are no orchards; the source supports the dormancy problem."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In July 2019 Cypress County declared an emergency and ordered evacuations for fires near Walsh and Irvine that news reports put at about 17,000 ha, and in September 2025 it ordered an evacuation for a fire east of Dunmore.",
+    "now": "On 27 July 2019 Cypress County, which surrounds the city, declared a local emergency and ordered evacuations; news reports put the land burned near Walsh and Suffield at about 17,000 ha together.",
+    "why": "The repeated search shows the 17,000 ha covers the Walsh and Suffield fires, not Walsh and Irvine."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Berms built since then protect the low neighbourhoods; local reporting in 2022 said all the projects planned after the flood were in place.",
+    "now": "Berms have since been built along the low neighbourhoods. Local reporting in 2022 said the projects planned after the flood were in place, but later reports describe one link still awaiting a land purchase.",
+    "why": "A repeated search shows a later report of an unfinished berm link; \"protect\" promised too much."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "in spring 2024 the St. Mary River Irrigation District set allocations at about half those of a good year.",
+    "now": "news reports say the St. Mary River Irrigation District opened the 2024 season at about half its normal allocation, then raised it slightly.",
+    "why": "Repeated search shows the opening allocation was later raised; now attributed."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "strong sun even in winter, hot dry summers",
+    "now": "long sunny days from spring to autumn, hot dry summers",
+    "why": "The normals give only about 39–42% of possible sunshine in November to January."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and the city was still seeking a replacement in the reports found; Calgary is about 295 km northwest.",
+    "now": "and the city was seeking a replacement carrier at that time, so check for news. Calgary is about 265 km west-northwest in a straight line.",
+    "why": "The search reports date from June 2026; distance and bearing recomputed (265 km, 296°)."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "about 9 km northwest of downtown",
+    "now": "about 9 km west-northwest of downtown",
+    "why": "Bearing recomputed as 303°."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Elkwater, about 50 km southeast,",
+    "now": "Elkwater, about 50 km southeast in a straight line and farther by road,",
+    "why": "A source gives about 70 km; the straight-line figure is 50.5 km, so the basis is now stated."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons average 27 to 28 °C in those two months",
+    "now": "Afternoons average about 28 °C in those two months",
+    "why": "Data sheet: 28.4 and 27.6 °C."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "A car is needed, since scheduled flights ended in June 2026.",
+    "now": "Plan on a car: passenger trains stopped in 1990 and WestJet’s scheduled flights in June 2026.",
+    "why": "\"A car is needed\" was given a cause that did not explain it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "about 73 km west-southwest of the city",
+    "now": "about 73 km west of the city",
+    "why": "Bearing to the confluence recomputed as 261°."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Berms at Harlow, Lions Park and other low neighbourhoods followed; anyone buying",
+    "now": "Local reports describe berms built since at Harlow, Lions Park and other low neighbourhoods, with one link still unfinished in a later report; anyone buying",
+    "why": "Attributed, and the unfinished link found in the repeated search added."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "which in the spring of 2024 set its allocation at about half that of a good year.",
+    "now": "which, news reports say, opened the 2024 season at about half its normal allocation before raising it slightly.",
+    "why": "Repeated search shows the later increase."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "When some residents wanted a more respectable name in 1910, he wrote urging them to keep the old one, and the change was voted down by a wide margin.",
+    "now": "When a new name was proposed in 1910, a Kipling Society guide relates, he wrote urging residents to keep the old one, and it stayed.",
+    "why": "Rests on a search result that could not be repeated; attributed in the text."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Military use kept large areas out of industrial farming, and",
+    "now": "Military use kept tens of square kilometres of prairie out of industrial farming, and",
+    "why": "The source says \"tens of square kilometres\"."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Freight trains still use the line, but no passenger train has served the station since.",
+    "now": "Rail yards still lie beside downtown, but the station’s passenger service ended that day.",
+    "why": "The source says passenger service ended in 1990; the freight and \"none since\" statements were not in it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Sunshine is the 1981–2010 normal.",
+    "now": "The snowfall average uses observations to March 2007 and the frost dates to July 2008. Sunshine is the 1981–2010 normal, measured to 2002.",
+    "why": "Disclosed the years behind the station averages."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The irrigation cut, fires, berms and Kipling’s 1910 letter rest",
+    "now": "The irrigation cut, the 2019 fires, the berms, the search for a new airline and Kipling’s 1910 letter rest",
+    "why": "Kept in step with the text."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "about 78 days a year have at least 1 cm on the ground.",
+    "now": "the station counts about 78 days a year with at least 1 cm on the ground, fewer than the 111 or so in the grid record, which models snow rather than measuring it.",
+    "why": "Explains why two snow-cover figures appear in the profile."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "A listing that cites Natural Resources Canada’s municipal lookup gives 4b for 1991–2020 (4a was the 1961–1990 value)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "A listing that cites Natural Resources Canada’s municipal lookup gives 4b for 1991–2020 (4a was the 1961–1990 value)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is an estimate from the coldest night of an average year.",
+    "now": "The hardiness zone, 4b, is on the Canadian scale for 1991–2020.",
+    "why": "Zone now follows the federal Canadian system."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the United States scale from the grid’s coldest night of an average year (−33.8 °C), close to the 3b–4a line at −34.4 °C.",
+    "now": "The hardiness zone, 4b, is the Canadian value for 1991–2020 as given by a third-party listing of the federal lookup (search result); the federal map itself could not be opened. The Canadian formula uses more than winter cold, so it can differ from a zone based on the coldest night alone (−33.8 °C in the grid).",
+    "why": "Zone changed from an estimate on the United States scale to the Canadian value."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and the city was seeking a replacement carrier at that time, so check for news.",
+    "now": "and the city was still looking for a replacement carrier in the latest reports found, so check for news.",
+    "why": "A fresh search found no replacement airline announced."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "In September 2025 the county ordered an evacuation for a fire east of Dunmore",
+    "why": "A safety claim resting on a search result that was not repeated; the page could not be opened."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The change was voted down by a wide margin",
+    "why": "Not found in any opened page or repeated search."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "; some web listings give 4b, and Canada’s own map uses a different formula",
+    "why": "No source for either statement was opened."
+   }
+  ]
  }
 }

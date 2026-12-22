@@ -10,10 +10,10 @@
   "name": "Whitehorse",
   "lat": 60.7212,
   "lon": -135.0568,
-  "elevationM": 706,
-  "reliefContext": "Yukon Plateau in the rain shadow of the Coast Mountains; Yukon River valley.",
-  "biome": "Boreal forest (subarctic)",
-  "koppen": "Dfc (subarctic)",
+  "elevationM": 640,
+  "reliefContext": "Downtown Whitehorse and Riverdale lie on either bank of the Yukon River at about 640 m. A steep escarpment on the west side climbs to a plateau at about 690 m and more, where the airport stands at 706 m. Grey Mountain rises to the east, Mount Sumanik to the northwest and Golden Horn Mountain to the south, and the Coast Mountains lie between the city and the Pacific.",
+  "biome": "Boreal forest in a dry interior valley of the Boreal Cordillera",
+  "koppen": "Dsc",
   "archetypes": [
    "subarctic-continental",
    "rain-shadow-sanctuary",
@@ -24,9 +24,9 @@
    "continentality",
    "inversion"
   ],
-  "summaryShort": "The driest subarctic capital in North America — a rain-shadow Yukon valley with sun-drenched winter cold and near-midnight-sun summers.",
-  "summaryImmersive": "Whitehorse sits at 60.7° latitude but in the deep rain shadow of the Coast Mountains, making it one of the driest subarctic climates on the continent — well under 400 mm of precipitation a year. Winters are long and cold (January lows near −19°C) but also sunny and strikingly dry. Summer daylight approaches 20 hours; afternoon highs reach the low 20s. The dryness produces clearer winter skies than most Canadian north, contributing to exceptional aurora conditions.",
-  "whyDistinct": "Rain shadow transforms typical subarctic wetness into aridity, producing a unique cold-dry-sunny regime unusual for the latitude.",
+  "summaryShort": "Yukon’s capital on the Yukon River, dry behind the Coast Mountains, where January cold settles onto the valley floor and June days run about 19 hours.",
+  "summaryImmersive": "The Yukon River runs through the middle of Whitehorse, and the city climbs away from it in steps: downtown and Riverdale at about 640 m beside the water, the airport and most newer suburbs on a plateau above. The Coast Mountains stand between here and the Pacific, so only about 285 mm of rain and melted snow falls in a year. January afternoons average near −11 °C and nights near −19 °C, with a coldest night around −40 °C in a typical year; in December 2025 the airport reached −44.7 °C. Summer answers with about 19 hours of daylight at its peak and afternoons near 21 °C. A hospital, a university and an airport sit within a few minutes of forest and trails. The weights on the other side are a long winter, scarce rentals, spring landslides below the escarpment, and forest that has burned toward the city before.",
+  "whyDistinct": "Two pieces of terrain set Whitehorse apart. The Coast Mountains take most of the Pacific’s moisture first: Skagway, about 141 km south on the seaward side, receives about 800 mm a year at its station (1991–2020), and Whitehorse about 285 mm. Then the valley sorts the cold. In months when both stations reported between 1991 and 2007, January nights averaged about 1.7 °C colder at Riverdale, down by the river, than at the airport on the plateau; by April Riverdale’s afternoons were about 2 °C warmer. Farther along the valley the pooling is stronger: the Mayo Road station averages −23 °C on January nights against −18.9 °C at the airport.",
   "climate": {
    "tempHighC": [
     -11.4,
@@ -71,18 +71,18 @@
     22
    ],
    "snowCm": [
-    20,
-    14,
-    10,
-    4,
-    2,
+    28.8,
+    18.3,
+    16.1,
+    7.0,
+    2.8,
+    0.2,
     0,
     0,
-    0,
-    2,
-    14,
-    26,
-    28
+    3.6,
+    17.2,
+    28.4,
+    25.3
    ],
    "sunshinePct": [
     22,
@@ -117,62 +117,78 @@
    "hardinessZone": "2b"
   },
   "soil": {
-   "texture": "Sandy loam over permafrost / gravel",
+   "texture": "Mixed valley deposits, broadly sandy to silty over gravel; varies by terrace and lot",
    "drainage": "good",
    "phRange": [
     6.2,
     7.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "This is a general description by the editor, and the pH range and drainage are estimates: no local soil survey was opened. Large glacial lakes left silt and sand elsewhere in the Southern Lakes region, as at the Carcross dunes. Ask about frozen ground, fill and slope drainage before buying, and test garden soil."
   },
   "growability": {
    "score": 30,
    "hardinessZone": "2b",
    "growsWell": [
-    "Short-season crops",
     "Potatoes",
-    "Cold-hardy greens"
+    "Carrots and other root vegetables",
+    "Cabbage, kale and broccoli",
+    "Lettuce, spinach and other cool-season greens"
    ],
    "tricky": [
-    "Most fruit"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse or row cover",
+    "Tree fruit, with a coldest night near −40 °C in an average year",
+    "Anything sown before June that cannot take a frost",
+    "Unwatered beds in a year with only about 285 mm of precipitation"
+   ],
+   "orchard": "This is not orchard country: the coldest night of an average year is about −40 °C and the airport’s frost-free period averages 85 days. CBC has reported the territorial government’s experimental farm testing haskap, a hardy berry its agrologist thought well suited to Yukon, so berries are the more realistic fruit.",
+   "homeGarden": "Plan on about 85 frost-free days, the airport’s average, with the last frost around 3 June and the first around 28 August; in one year in four frost returns by 22 August. The warmer grid figure is about 102 days. Long light helps leafy and root crops, but heat is modest, about 347 growing degree days (base 10 °C), and beds need watering."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Takhini burn of 1958 nearly forced the city’s evacuation, and in June 1991 a fire at Haeckel Hill grew to about 1,500 ha, less than 3 km from the Crestview subdivision. Work on a fuel break about 20 km long at the city’s south end began in 2020."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 17 July 2021 government updates put Marsh Lake about 16 cm above its 2007 flood level and Lake Laberge about 44 cm above; Yukon University’s account calls it the highest water since records began in 1950. The military was deployed to help. Lakeshores and low riverbanks carry the risk; the plateau does not."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Dry by nature: about 285 mm a year, only about 8 mm in April, and a longest dry spell of about 34 days in an average year. That cures forest fuels in spring and makes garden watering necessary, though the Yukon government expects precipitation to increase."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport passes 30 °C on about one day a year (1991–2020). It reached 34.4 °C on 14 June 1969 and 32.8 °C on 7 July 2023; Mayo Road, lower in the valley, recorded 36.5 °C in June 2004."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −40 °C. In December 2025 the airport reached −40 °C or lower on eight nights, with −44.7 °C on the 23rd; its record is −52.2 °C, on 31 January 1947. January nights are now about 6 °C warmer than in 1951–1980."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The airport reported smoke or haze on about 3.7 days a year in 1991–2020, mostly June to August. Bad fire summers can be much worse than that average, and planned burns around the city add short smoky spells."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Gusts of 90 km/h or more come about once in ten years at the airport, and thunder on about five days a year (1991–2020). Its strongest recorded gust is 106 km/h, in November 1962 and February 1964. Snowfall is frequent but light, about 148 cm a year."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 30 April 2022 the escarpment gave way above Robert Service Way, part of the main access to downtown, and closed it for nearly seven weeks. A slide on 8 April 2023 shut it again. The city says spring closures should be expected each year until a permanent solution is found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "About 141 km inland from tidewater at Skagway and behind the Coast Mountains; there is no coastal exposure."
    }
   },
   "scores": {
@@ -184,137 +200,902 @@
    "tradeoff": 58
   },
   "liveSignals": {
-   "costPressure": 54,
-   "accessFriction": 58,
-   "note": "Yukon's capital has a regional hospital and Erik Nielsen Whitehorse International Airport, but northern supply chains, permafrost infrastructure, and a thin private rental market shape the live-here screen.",
+   "costPressure": 66,
+   "accessFriction": 50,
+   "note": "Better served than its latitude suggests: Whitehorse General Hospital has 56 beds and round-the-clock emergency care, and the airport on the edge of downtown handled 244,300 passengers in 2025, with flights to Vancouver, Calgary and Edmonton. But there is no active railway, the Alaska Highway is the main road in, and the hospital has long been criticised for having no dialysis service. The cost score is an editor’s estimate within Canada, raised because the Yukon Bureau of Statistics put rental vacancy at only 1.2 percent in April 2025.",
    "sources": [
     {
-     "label": "City of Whitehorse — municipal services",
-     "url": "https://www.whitehorse.ca/"
+     "label": "Wikipedia — Whitehorse General Hospital",
+     "url": "https://en.wikipedia.org/wiki/Whitehorse_General_Hospital"
     },
     {
-     "label": "Yukon Bureau of Statistics — housing indicators",
-     "url": "https://yukon.ca/en/housing"
+     "label": "Wikipedia — Erik Nielsen Whitehorse International Airport (2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Erik_Nielsen_Whitehorse_International_Airport"
     },
     {
-     "label": "Government of Yukon — health and social services",
-     "url": "https://yukon.ca/en/health-and-wellness"
+     "label": "Wikipedia — Whitehorse (roads, rail, health care)",
+     "url": "https://en.wikipedia.org/wiki/Whitehorse"
+    },
+    {
+     "label": "Yukon Bureau of Statistics — Monthly Statistical Review, August 2025 (search result: vacancy rate)",
+     "url": "https://archives-ftp.gov.yk.ca/library/normal/PER_0096_2025_08.pdf"
     }
    ]
   },
   "relocationFit": [
-   "aurora-chasers",
-   "far-north idealists"
+   "northern public-service hub",
+   "trail and river access",
+   "small-city services",
+   "people used to deep winter"
   ],
   "travelFit": [
-   "aurora",
-   "Klondike history"
+   "Yukon River paddling",
+   "gold-rush history",
+   "northern lights",
+   "Kluane gateway"
   ],
-  "whoWouldLove": "Those who see six-month winter as a feature not a bug.",
-  "whoMightNot": "Daylight-sensitive.",
-  "confidence": "high"
+  "whoWouldLove": "People who want ski trails, a river and boreal forest within the city limits, long June evenings, and a real hospital, university and airport in a city of about 28,000.",
+  "whoMightNot": "Anyone worn down by short, mostly cloudy November and December days, anyone who needs an easy rental search, and gardeners who count on more than about three frost-free months.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "dawson-city-yt",
+    "label": "Dawson City, YT",
+    "note": "About 434 km north-northwest, deeper in the interior: January nights average near −28 °C against Whitehorse’s −19 °C, while July afternoons run warmer, near 23 °C. Its record gives about 86 frost-free days to Whitehorse’s 102."
+   },
+   {
+    "placeId": "atlin-lake-bc",
+    "label": "Atlin, BC",
+    "note": "About 148 km south-southeast beside its large lake: wetter at about 457 mm a year, with milder January nights near −16 °C and cooler July afternoons near 18 °C."
+   },
+   {
+    "label": "Skagway, Alaska",
+    "note": "About 141 km south, at sea level over the White Pass. Its 1991–2020 station normals show about 800 mm of precipitation a year and January nights near −7 °C: wetter and far milder than the Yukon side."
+   },
+   {
+    "label": "Haines Junction, YT",
+    "note": "About 133 km west, at the edge of Kluane National Park. July afternoons match Whitehorse’s, but its station’s median frost-free period is only 26 days, against 85 at the Whitehorse airport (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Whitehorse",
+    "role": "hub",
+    "population": "28,201 (2021)",
+    "note": "Capital of Yukon since 1953, incorporated in 1950, and home to roughly 70 percent of the territory’s people; its suburbs are strung along the Alaska Highway with forest between them."
+   },
+   {
+    "name": "Marsh Lake",
+    "role": "hamlet",
+    "population": "746 (2021)",
+    "note": "Former cottage community along the Alaska Highway and its lake, about 46 km southeast, now largely home to people who work in Whitehorse; some owners cleared out as the lake rose in July 2021."
+   },
+   {
+    "name": "Ibex Valley",
+    "role": "hamlet",
+    "population": "523 (2021)",
+    "note": "Homes along the Alaska Highway just beyond the western city limits, including a loop of the original 1942 road."
+   },
+   {
+    "name": "Mount Lorne",
+    "role": "hamlet",
+    "population": "468 (2021)",
+    "note": "Rural residential area south of the city along the South Klondike Highway and the Annie Lake Road."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the rim of Miles Canyon",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "The Yukon River cuts through basalt flows about 8.4 million years old, about 7 km south-southeast of the centre; gold-rush boats had to run this canyon and the rapids below it in 1898."
+   },
+   {
+    "label": "See the SS Klondike",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The 1937 sternwheeler, a national historic site, sits on the riverbank about 1 km south of the centre. Parks Canada says a long rehabilitation project keeps visitors off the boat itself; check its site before going."
+   },
+   {
+    "label": "Soak at the hot springs northwest of town",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Takhini Hot Springs, about 28 km from the centre: water leaves the ground at 46.5 °C and cools to about 42 °C in the hot pool. On days below −20 °C visitors have frozen their hair for its winter contest."
+   },
+   {
+    "label": "Use the city trail network",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "An estimated 850 km of trails within the city limits in 2007, including parts of the Trans Canada Trail, for walking, riding and skiing."
+   },
+   {
+    "label": "Visit the Kwanlin Dün Cultural Centre",
+    "kind": "culture",
+    "note": "Opened in June 2012 on the downtown riverbank by the First Nation whose name comes from this stretch of the river."
+   },
+   {
+    "label": "Meet the Ice Age at the Beringia Centre",
+    "kind": "culture",
+    "note": "The Yukon Beringia Interpretive Centre on the Alaska Highway, open since 1997, tells the story of the unglaciated land that joined Siberia and Yukon, and of its mammoths, camels and short-faced bears."
+   },
+   {
+    "label": "Paddle to Lake Laberge",
+    "kind": "water",
+    "season": "summer",
+    "note": "North of the city the river widens into a lake about 50 km long. Its water stays very cold and its weather can turn suddenly, so it needs experience and care."
+   },
+   {
+    "label": "Look for the northern lights in late winter",
+    "kind": "stargazing",
+    "season": "winter",
+    "note": "Clear nights are the limit. The airport’s 1991–2020 cloud counts are far better in February and March than in November, when about two thirds of hours are nearly overcast."
+   }
+  ]
  },
  "experience": {
-  "feel": "Whitehorse feels like the sunny, dry exception to the subarctic. In the Coast Mountains' rain shadow it gets well under 400 mm a year, so its winters are cold but bright and crisp rather than dreary — and the dry, clear skies make it one of the continent's great aurora towns.",
+  "feel": "Cold, dry air for half the year, then a short summer that hardly gets dark. January averages about −11 °C by day and −19 °C by night; July about 21 °C and 8 °C. Rain and melted snow total only about 285 mm, and the thin winter snowpack stays for months.",
   "seasons": {
-   "winter": "Long, cold, and strikingly sunny — afternoons well below freezing, lows near −19°C, but dry, clear skies and short brilliant days, with the aurora a regular companion.",
-   "spring": "A slow northern thaw — daylight surging back, the Yukon River breaking up, and afternoons climbing out of the cold into the first real warmth.",
-   "summer": "Mild and almost endless — afternoons in the low 20s under nearly 20 hours of daylight, dry and pleasant, the boreal forest and rivers at their best.",
-   "autumn": "Brief and golden — the taiga turning, frosts arriving early, and the dark returning fast to reopen the aurora season."
+   "winter": "December to February brings afternoons near −9 °C, nights near −18 °C and low sun through frequent cloud: the airport logged only about 15 percent of possible sunshine in December (1981–2010 normals). Ice fog can settle in deep cold, and snow lies for about 195 days a year.",
+   "spring": "Light returns before warmth. March afternoons sit near −1 °C and May’s near 15 °C, with only about 38 mm of precipitation across the season. April has the best share of sunshine, and the melt is also when the escarpment is most likely to slide.",
+   "summer": "Afternoons average near 20 °C and nights near 7 °C, with about 19 hours of daylight around the solstice. This is also the wettest season, about 105 mm in passing showers, and frost can return before August ends.",
+   "autumn": "September afternoons near 13 °C fall to about −5 °C by November as the days shorten and cloud thickens. The airport’s first frost averages 28 August, and in November snow lies on the ground on about 28 days."
   },
-  "travelerFit": "Visitors come for the aurora, the Yukon River and Klondike history, and a wilderness-capital basecamp under the midnight sun.",
-  "residentFit": "It rewards independent northerners who want a dry, sunny subarctic with real services and wilderness at the doorstep.",
-  "texture": "A bright but demanding north: the main things to weigh are long, cold winters and short growing seasons, plus the isolation of a small northern capital."
+  "travelerFit": "Whitehorse suits travellers who want gold-rush and river history, Kwanlin Dün and Ta’an Kwäch’än culture, and a supplied base for paddling the Yukon River or driving about 160 km west to Kluane National Park.",
+  "residentFit": "It fits people who will use the winter rather than wait it out, and who value a compact capital with public-service jobs, a university and a hospital more than a wide choice of housing or shops.",
+  "texture": "The setting that makes the city also presses on it. The river gives the downtown its view and the low ground its coldest air; the escarpment shelters the old streets and slides onto the road; the forest starts at the back fence and brings summer’s fire risk."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Whitehorse AP 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Whitehorse Auto (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation from 2013 corrected to GHCN-Daily CAN02101310, 2.6 km away.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Whitehorse (airport composite, 706 m)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Temperatures, 279.6 mm precipitation, 147.6 cm snowfall, frost dates, cloud, wind, smoke days and records; snowfall covers 1991–2012.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101300&dispBack=0"
    },
    {
-    "label": "Climate Atlas Canada",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Whitehorse A (bright sunshine)",
+    "kind": "eccc",
+    "note": "Percent of possible sunshine: 14.9 in December, 54.4 in April, 36.7 for the year; observed 1981–2001.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=2101300&dispBack=0"
    },
    {
-    "label": "Government of Yukon — Climate change in Yukon",
+    "label": "ECCC — monthly record, Whitehorse Riverdale, 1972–2007",
+    "kind": "eccc",
+    "note": "Compared by the editor with Whitehorse A in the months both reported, 1991–2007: 14 Januaries, 11 Aprils.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=1618&Year=2000&Month=1&Day=1&timeframe=3"
+   },
+   {
+    "label": "ECCC — monthly record, Whitehorse A, 1942–2012",
+    "kind": "eccc",
+    "note": "1951–1980 means computed by the editor: January nights −25.0 °C, year −1.2 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=1617&Year=2000&Month=1&Day=1&timeframe=3"
+   },
+   {
+    "label": "ECCC — daily data, Whitehorse Intl, 2025",
+    "kind": "eccc",
+    "note": "Low of −44.7 °C on 23 December 2025; mean December low −29.4 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50842&Year=2025&Month=12&Day=1&timeframe=2"
+   },
+   {
+    "label": "ECCC — daily data, Whitehorse Intl, 2023",
+    "kind": "eccc",
+    "note": "High of 32.8 °C on 7 July 2023.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50842&Year=2023&Month=7&Day=1&timeframe=2"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Mayo Road (655 m)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100709&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Takhini River Ranch (671 m)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101095&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Haines Junction",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100630&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Skagway (USC00508525)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00508525.csv"
+   },
+   {
+    "label": "Parks Canada — S.S. Klondike National Historic Site",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/yt/ssklondike"
+   },
+   {
+    "label": "Parks Canada — Kluane National Park and Reserve, plan your visit",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/yt/kluane/visit"
+   },
+   {
+    "label": "Wikipedia — Whitehorse (elevation of downtown and suburbs, climate, history, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitehorse"
+   },
+   {
+    "label": "Wikipedia — Whitehorse General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitehorse_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — White Horse Rapids",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Horse_Rapids"
+   },
+   {
+    "label": "Wikipedia — Miles Canyon Basalts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miles_Canyon_Basalts"
+   },
+   {
+    "label": "Wikipedia — Schwatka Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Schwatka_Lake"
+   },
+   {
+    "label": "Wikipedia — Kwanlin Dün First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kwanlin_D%C3%BCn_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Ta’an Kwäch’än Council",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ta%27an_Kwach%27an_Council"
+   },
+   {
+    "label": "Wikipedia — White Pass and Yukon Route",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Pass_and_Yukon_Route"
+   },
+   {
+    "label": "Wikipedia — SS Klondike",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/SS_Klondike"
+   },
+   {
+    "label": "Wikipedia — Alaska Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Highway"
+   },
+   {
+    "label": "Wikipedia — Robert W. Service",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_W._Service"
+   },
+   {
+    "label": "Wikipedia — Lake Laberge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Laberge"
+   },
+   {
+    "label": "Wikipedia — Takhini Hot Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Takhini_Hot_Springs"
+   },
+   {
+    "label": "Wikipedia — Yukon Beringia Interpretive Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yukon_Beringia_Interpretive_Centre"
+   },
+   {
+    "label": "Wikipedia — Carcross Desert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carcross_Desert"
+   },
+   {
+    "label": "Wikipedia — Marsh Lake, Yukon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marsh_Lake,_Yukon"
+   },
+   {
+    "label": "Wikipedia — Ibex Valley, Yukon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ibex_Valley,_Yukon"
+   },
+   {
+    "label": "Wikipedia — Mount Lorne",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lorne"
+   },
+   {
+    "label": "Wikipedia — Yukon (climate, records)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yukon"
+   },
+   {
+    "label": "Wikipedia — Yukon University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yukon_University"
+   },
+   {
+    "label": "CBC News — Landslide closes Robert Service Way, 2022 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/whitehorse-landslide-1.6437362"
+   },
+   {
+    "label": "CBC News — Robert Service Way closed by a landslide, April 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6805557"
+   },
+   {
+    "label": "CBC News — Robert Service Way to reopen on 17 June 2022 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/robert-service-way-reopen-friday-june-17-1.6491650"
+   },
+   {
+    "label": "Yukon University, B. Turcotte — Southern Lakes 2021 high water (search result)",
+    "kind": "academic",
+    "url": "https://scholar.yukonu.ca/bturcotte/?p=141"
+   },
+   {
+    "label": "CBC News — Some Marsh Lake property owners clear out as flood waters rise (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6092455"
+   },
+   {
+    "label": "Government of Yukon — Southern Lakes flood update, 17 July 2021 (search result)",
+    "kind": "other",
+    "url": "https://yukon.ca/sites/default/files/public_flood_update_-_july_17_fnl.pdf"
+   },
+   {
+    "label": "CBC News — Canadian Forces deployed for Yukon flood preparations, July 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6090340"
+   },
+   {
+    "label": "Yukon News — Whitehorse and the threat of forest fire: 1958 Takhini burn (search result)",
+    "kind": "other",
+    "url": "https://www.yukon-news.com/news/whitehorse-ill-prepared-for-forest-fire/"
+   },
+   {
+    "label": "Yukon Fire History Atlas — June 1991 Haeckel Hill fire (search result)",
+    "kind": "other",
+    "url": "https://emrlibrary.gov.yk.ca/maps/fire-history-atlas/html/News/News_WS_19910621_Highintensity.html"
+   },
+   {
+    "label": "CBC News — Whitehorse firebreak construction (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/whitehorse-firebreak-construction-wildfire-risk-1.7206428"
+   },
+   {
+    "label": "Government of Yukon — Climate change in Yukon (search result)",
     "kind": "other",
     "url": "https://yukon.ca/en/climate-change-yukon"
+   },
+   {
+    "label": "CBC News — Haskap berry catching on with Yukon growers (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/haskap-berry-catching-on-with-yukon-growers-1.2730822"
+   },
+   {
+    "label": "Yukon Bureau of Statistics — Monthly Statistical Review, August 2025 (search result)",
+    "kind": "other",
+    "url": "https://archives-ftp.gov.yk.ca/library/normal/PER_0096_2025_08.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Miles Canyon panorama, 26 August 2017 (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_Miles,_Yuk%C3%B3n,_Canad%C3%A1,_2017-08-26,_DD_130-132_PAN.jpg"
+   },
+   {
+    "label": "Wikipedia — Yukon River (salmon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yukon_River"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with recent precipitation corrected to Whitehorse Auto, 2.6 km away; the validation is rated high. The elevation given here is the town by the river, about 640 m, close to the 630 m grid cell. The 706 m often published is the airport, on the plateau above, and the ECCC normals quoted here come from up there. Grid and station agree within about 1 °C in most months and on yearly precipitation (285 and 280 mm), but not on frost-free days: about 102 in the grid, 85 at the airport from 17 usable years. The shorter figure is safer for planting. The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season. Zone 2b is an estimate that puts the grid’s −40 °C coldest night on the minimum-temperature scale, at the edge of 3a. It is not Canada’s federal zone, which also weighs other measures and may be lower. Soil, risk levels and scores are editorial. Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Winters warming fast; permafrost degrading.",
-   "outlook2100": "Significant ecosystem transformation.",
+   "outlook2050": "The change so far is mostly in winter. At the airport, January nights averaged −25 °C in 1951–1980 and −18.9 °C in 1991–2020, and the yearly mean rose about 1.4 °C, crossing from below freezing to just above. The Yukon government says the territory is warming about twice as fast as the globe and expects precipitation to increase and vary more. No local projection is used here.",
+   "outlook2100": "No downscaled end-of-century projection for Whitehorse was opened, so none is quoted. In the editor’s reading, continued warming points to shorter snow seasons, more freeze and thaw on the escarpment, and more pressure from fire and lake flooding, while cold snaps like December 2025 remain possible.",
    "keyShifts": [
     {
-     "variable": "Winter cold",
-     "direction": "down"
+     "variable": "January night temperature",
+     "direction": "up",
+     "note": "About 6 °C warmer at the airport in 1991–2020 than in 1951–1980."
     },
     {
-     "variable": "Permafrost",
-     "direction": "down"
+     "variable": "Yearly mean temperature",
+     "direction": "up",
+     "note": "About −1.2 °C in 1951–1980 against 0.2 °C in 1991–2020 at the airport."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "The Yukon government expects more, and more variable; the grid shows about 2 percent more in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "Lake and river high water",
+     "direction": "mixed",
+     "note": "Southern Lakes floods in 2007 and 2021 were followed by no clear local projection found here."
     }
    ],
-   "resilienceNote": "Subarctic climate among fastest-warming on Earth."
+   "resilienceNote": "Dry air, cool summers and plentiful river water are real advantages, and extreme heat is rare. The exposures are the ones already visible: one steep slope above a main road, lakeshore homes, forest on every side, and supplies that travel far by highway."
   },
   "deepSections": [
    {
-    "id": "whitehorse-rain-shadow-north",
-    "title": "A dry subarctic rain shadow",
+    "id": "two-levels-of-winter",
+    "title": "Two towns, two winters",
     "paragraphs": [
-     "Whitehorse is far north, but its dryness comes from the Coast Mountains. Moist Pacific air loses much of its water before reaching the Yukon River valley, leaving a cold, bright, low-precipitation subarctic climate.",
-     "That is why winter can feel sharper and clearer than wetter northern coasts, with aurora viewing favored by the same dry air that limits agriculture."
+     "Most published climate figures for Whitehorse come from the airport, at 706 m on the plateau. Downtown and Riverdale sit about 65 m lower beside the river. In still, cold weather dense air drains to the bottom, so the valley floor is often the colder address: in 14 Januaries between 1991 and 2007, Riverdale’s nights averaged −20.9 °C and the airport’s −19.2 °C.",
+     "By spring the pattern flips. In the Aprils both stations recorded over that period, Riverdale’s afternoons averaged 9.3 °C and the airport’s 7.2 °C, and the sheltered river level stayed about 1 °C warmer on July afternoons. A home by the river trades a harder January for an earlier spring, and a few minutes’ drive uphill can change the day.",
+     "Outside the city the pooling deepens. Mayo Road, at 655 m and about 19 km north-northwest, averages −23 °C on January nights; Takhini River Ranch, at 671 m and about 37 km northwest, averages −23.7 °C. The higher airport averages −18.9 °C (all 1991–2020 normals). Acreage buyers in those valleys should expect more cold than the city forecast suggests."
     ]
    },
    {
-    "id": "whitehorse-daylight-season",
-    "title": "Daylight rewrites the growing season",
+    "id": "dry-is-not-sunny",
+    "title": "Dry does not mean sunny",
     "paragraphs": [
-     "The frost-free season is short, but summer days are long enough to push hardy crops quickly. Gardens succeed by compressing the calendar: raised beds, row cover, cold-hardy greens, potatoes, and fast cultivars.",
-     "The lived season is therefore less about average warmth than about long light, spring timing, and how abruptly autumn shuts the window."
+     "The rain shadow is easy to measure. Whitehorse receives about 285 mm a year in the corrected grid and about 280 mm at the airport (1991–2020), against about 800 mm at Skagway on the seaward side of the mountains. Canada’s weather service has called it the country’s driest city. April is driest, near 8 mm, and August wettest, near 40 mm.",
+     "It is tempting to add that winters are therefore bright, and many descriptions do. The airport’s sunshine recorder disagreed: it caught about 15 percent of possible sunshine in December and 18 percent in November, rising to about 45 percent in March and 54 percent in April (1981–2010 normals). November skies are at least eight-tenths covered for about two thirds of all hours.",
+     "The snow is modest but patient. The airport averages about 148 cm of snowfall a year, spread over about 66 days, and the pack reaches a median depth of only about 27 cm in February. Because thaws are few, that thin cover stays: the grid shows snow on the ground for about 195 days in an average year."
     ]
    },
    {
-    "id": "whitehorse-permafrost-fire",
-    "title": "Permafrost, smoke, and infrastructure",
+    "id": "slope-water-fire",
+    "title": "The slope, the lakes and the forest",
     "paragraphs": [
-     "Warming in Yukon is not abstract. Permafrost degradation affects roads, foundations, drainage, and slope stability, while longer fire seasons increase smoke risk in a dry boreal setting.",
-     "Whitehorse has real climate-buffer value against heat, but the operational risks sit in ground ice, fire weather, and northern supply chains."
+     "Downtown lies below a steep escarpment, and spring meltwater loosens it. On 30 April 2022 a slide covered part of Robert Service Way, part of the main access to the centre, which reopened on 17 June behind a new sheet-pile wall. Another slide on 8 April 2023 closed it for about five weeks, and the city told residents to expect spring closures each year until it finds a permanent solution.",
+     "Water arrives more slowly. In 2021 a record snowpack, a late start to summer and a hot end to June pushed the Southern Lakes to their highest levels since measurements began in 1950. Marsh Lake peaked around 10 July. Some owners there moved out as the water rose, and about 100 members of the Canadian Forces came to help. Anyone looking at waterfront property should ask how high the 2021 water stood on it.",
+     "Fire is the threat residents plan for most visibly. The 1958 Takhini burn stopped not far outside Porter Creek, and the 1991 Haeckel Hill fire ran within 3 km of another subdivision. Since 2020 crews have been thinning and clearing a fuel break about 20 km long at the south end of the city, where prevailing south winds could drive a fire in."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Coast Mountains wring Pacific moisture before it reaches the Yukon Plateau, so Whitehorse sits in a rain shadow unusual for 60° north. Winters are cold but dry and often sunny; inversions pool in the river valley. Summer daylight stretches toward twenty hours and pushes a short, intense growing window. Continentality remains. The dryness is why aurora and ice fog can share the same winter, and why this capital does not feel like a coastal subarctic town.",
-  "immersive": "Whitehorse sits at 60.7° latitude but in the deep rain shadow of the Coast Mountains, making it one of the driest subarctic climates on the continent — well under 400 mm of precipitation a year. Winters are long and cold, with January lows near −19°C, but also sunny and strikingly dry; inversions still pool ice fog and wood smoke in the Yukon River valley on still mornings. Summer daylight approaches 20 hours; afternoon highs reach the low 20s, and gardens sprint under that light rather than under mildness. The dryness produces clearer winter skies than most of the Canadian north, which is why aurora is generous here. Potatoes and greens stop hard at frost. Dryness is not warmth. It is why the cold feels bright.",
-  "contrasts": [
-   {
-    "label": "Dawson City (≈530 km N, in the Klondike)",
-    "note": "Further north and deeper in the interior, Dawson's winters are much colder and its short summers hotter."
-   },
-   {
-    "label": "Skagway, Alaska (≈170 km S, over the White Pass)",
-    "note": "On the other side of the Coast Mountains, at sea level, Skagway's climate is mild and maritime, with far more rain and much warmer winters."
-   }
-  ],
+  "why": "Whitehorse lies in the valley of the upper Yukon River, with the Coast Mountains between it and the Pacific. Storms leave much of their moisture on the seaward slopes, so the city gets only about 285 mm of rain and melted snow a year. Distance from the sea’s warmth, a high latitude and a low winter sun make the winters long, with January nights near −19 °C. In calm spells the cold drains downhill and pools beside the river, leaving the airport plateau a little milder than downtown. In summer about 19 hours of daylight lifts afternoons to about 21 °C, though nights stay cool and frost-free weeks are few.",
   "history": [
-   "In 1904 a young bank clerk named Robert Service was transferred by the Canadian Bank of Commerce to its branch in Whitehorse. In the long winter evenings, he listened to the tall tales of old prospectors and began to write ballads about the gold rush, a few years earlier, and the harsh northern wilderness. One night, at a party, he heard a story about a man who had cremated his friend's body; inspired, he wrote The Cremation of Sam McGee, which begins with the lines There are strange things done in the midnight sun, by the men who moil for gold. His poems, published in 1907 as Songs of a Sourdough, became international bestsellers, and Service became known as the Bard of the Yukon. His cabin, though, is in Dawson City, where the bank later sent him.",
-   "Whitehorse sits on the Yukon River in the traditional territories of the Kwanlin Dün First Nation and the Ta'an Kwäch'än Council, Southern Tutchone people who have fished for salmon at Miles Canyon for thousands of years. In 1898 tens of thousands of gold seekers heading for the Klondike floated down the Yukon River in homemade boats, and had to run the dangerous rapids of Miles Canyon and the White Horse Rapids, whose foaming waters were said to look like the manes of white horses. Many boats were wrecked, until the North-West Mounted Police required qualified pilots to steer them through. In 1900 the White Pass and Yukon Route railway arrived from Skagway, and Whitehorse grew as the place where passengers and freight transferred to riverboats bound for Dawson City.",
-   "During the Second World War, the US Army built the Alaska Highway through Whitehorse in just eight months in 1942, and the town boomed with thousands of soldiers and construction workers. In 1953 the territorial capital moved from Dawson City to Whitehorse, which had become the Yukon's transport hub. A hydroelectric dam built in 1958 tamed the White Horse Rapids. Today about seven out of ten Yukoners live in Whitehorse, a small city of rivers, mountains and northern lights, where the Yukon Quest sled-dog race and the Sourdough Rendezvous festival celebrate the winter."
+   "People used this stretch of river long before there was a town. Archaeological work at Canyon City, upstream of today’s centre, points to several thousand years of First Nations use, with seasonal fish camps and a portage trail around Miles Canyon that Frederick Schwatka saw in 1883. The name Kwanlin, from Southern Tutchone, describes water running through the canyon. The Kwanlin Dün First Nation and the Ta’an Kwäch’än Council, whose name means people of Lake Laberge, both have traditional territory here.",
+   "Gold was found in the Klondike in August 1896, and by 1897 crowds were camping at “White Horse” on the way north. The canyon and rapids wrecked many boats, and by June 1898 traffic had jammed at Canyon City, and two tram lines were built to carry goods around the worst water. The narrow-gauge White Pass and Yukon Route finished its line from Skagway in July 1900. Whitehorse became the place where passengers and freight moved from train to sternwheeler for Dawson City.",
+   "War remade the town. In 1942 the United States Army Corps of Engineers sent more than 10,000 soldiers, about a third of them Black men in segregated regiments, to build the Alaska Highway, with crews pushing east and west from Whitehorse as well as in from both ends of the route. The Canol project added a pipeline and a refinery. The population grew from 754 in 1941 to 2,594 in 1951, the city was incorporated in 1950, and on 1 April 1953 it replaced Dawson City as Yukon’s capital.",
+   "A hydroelectric dam finished in 1958 drowned the rapids that gave the city its name under Schwatka Lake. The railway stopped in October 1982 after the mines it served closed, and its tourist trains now run only as far as Carcross. Tourism, helped by gold-rush memories and the scenery, is now the territory’s second most important industry after mining. The Ta’an Kwäch’än Council signed its land-claim agreement in 2002 and the Kwanlin Dün First Nation in 2005, and the city counted 28,201 people in 2021."
   ],
-  "deepTitle": "Bard of the Yukon",
+  "deepTitle": "Rapids, poems, salmon",
   "deep": [
-   "The SS Klondike, a sternwheeler built in 1937, carried freight and passengers between Whitehorse and Dawson City until the 1950s, when the new highway made riverboats obsolete. It is now beached on the riverbank in Whitehorse as a national historic site, one of the last survivors of the hundreds of sternwheelers that once plied the Yukon River.",
-   "The Alaska Highway, about 2,200 km long, was built by some ten thousand American soldiers, including several regiments of Black soldiers who faced discrimination but performed some of the hardest work in the swamps and permafrost. The road linked Alaska to the rest of the United States through Canada, at a time when Japan had invaded the Aleutian Islands and threatened the coast.",
-   "The Kwanlin Dün and Ta'an Kwäch'än signed modern land-claim and self-government agreements in the 2000s, giving them control over their lands and their own governments. The Kwanlin Dün Cultural Centre on the Whitehorse waterfront celebrates their history and culture, and has helped revive traditional practices such as canoe-making.",
-   "Whitehorse lies in the rain shadow of the Coast Mountains and is one of the driest cities in Canada. Its winters are cold but sunny, with dry snow, and its summers have nearly twenty hours of daylight in June. The aurora borealis appears frequently from late August to April, drawing visitors from around the world."
+   "Robert Service came to Whitehorse in the fall of 1904 as a clerk for the Canadian Bank of Commerce. He wrote “The Shooting of Dan McGrew” and “The Cremation of Sam McGee” here from saloon noise and a miner’s story, before he had ever seen Dawson City. Songs of a Sourdough followed in 1907, and the bank moved him to Dawson in 1908. The real Sam McGee had staked copper claims in the hills west of Whitehorse in 1899.",
+   "The sternwheeler SS Klondike on the riverbank is the second of that name. The first, launched in 1929, ran aground north of the Thirty Mile section in June 1936, and its boiler, engines and fittings went into a near-copy built the next year. After the highway took its freight and a spell as a cruise ship failed in 1955, it was hauled to its present place in 1966 on log rollers greased with eight tons of soap.",
+   "Miles Canyon is cut through basalt that geologists once took for Ice Age lava. Dating showed the flows along the river to be about 8.4 million years old. The same rock made the White Horse Rapids, which set the upstream limit for the paddle-wheelers, and so fixed where the railway would meet the river and where the town would stand.",
+   "A fish ladder at the dam lets Chinook salmon continue to spawning grounds upstream of the city. By the time they climb it they have swum more than 3,000 km from the Bering Sea, described as the longest freshwater migration of any salmon. The run is in trouble along the whole river: the 58,500 Chinook counted in the summer of 2023 were the second-lowest total on record."
   ]
  },
  "hero": {
   "file": "Cañón Miles, Yukón, Canadá, 2017-08-26, DD 130-132 PAN.jpg",
-  "alt": "Miles Canyon on the Yukon River at Whitehorse"
+  "alt": "Yukon River and Schwatka Lake at the entry to Miles Canyon, near Whitehorse, on 26 August 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Downtown and Riverdale lie at about 640 m; most of the rest of the city is above 690 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse",
+    "quote": "two subdivisions sit at the same elevation as the Yukon River — 640 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Grey Mountain east, Mount Sumanik northwest, Golden Horn Mountain south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse",
+    "quote": "Grey Mountain to the east, Mount Sumanik to the northwest and Golden Horn Mountain to the south",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The airport stands at 706 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erik_Nielsen_Whitehorse_International_Airport",
+    "quote": "Elevation AMSL 2,317 ft (706 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 285 mm a year; January −11 / −19 °C; July about 21 °C; coldest night near −40 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 285.3; January highC -11, lowC -19.3; July highC 20.7; coldestNightOfAnAverageYearC -40.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −9 / −18 °C; spring 38 mm; summer 20 / 7 °C and 105 mm; snow lies about 195 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -9, meanLowC -17.9; spring precipMm 37.5; summer meanHighC 19.7, meanLowC 7, precipMm 105.3; snowpackDays 194.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "December 2025 low of −44.7 °C on the 23rd, with eight nights at −40 °C or lower",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50842&Year=2025&Month=12&Day=1&timeframe=2",
+    "quote": "WHITEHORSE INTL, 2025-12-23, Min Temp (°C) -44.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "32.8 °C on 7 July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50842&Year=2023&Month=7&Day=1&timeframe=2",
+    "quote": "WHITEHORSE INTL, 2023-07-07, Max Temp (°C) 32.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Mayo Road recorded 36.5 °C in June 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100709&dispBack=0",
+    "quote": "Extreme Maximum (°C) 8.5 11.5 17.5 23.0 31.0 36.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport frost-free period 85 days, last frost 3 June, first 28 August",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101300&dispBack=0",
+    "quote": "Average Length of Frost-Free Period 85 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snowfall about 148 cm a year; gusts of 90 km/h or more about once in ten years; thunder on about five days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101300&dispBack=0",
+    "quote": "Snowfall (cm) 28.8 18.3 16.1 7.0 2.8 0.2 0.0 0.0 3.6 17.2 28.4 25.3 147.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke or haze on about 3.7 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101300&dispBack=0",
+    "quote": "Smoke or Haze 0.0 0.04 0.0 0.07 0.22 0.64 1.2 1.4 0.04 0.0 0.07 0.07 3.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "Mayo Road January nights average −23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100709&dispBack=0",
+    "quote": "Daily Minimum (°C) -23.0 -18.6 -15.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "Takhini River Ranch January nights average −23.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2101095&dispBack=0",
+    "quote": "Daily Minimum (°C) -23.7 -19.7 -15.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "claim": "Riverdale January nights −20.9 °C against −19.2 °C at the airport, 14 Januaries; April afternoons 9.3 and 7.2 °C (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=1618&Year=2000&Month=1&Day=1&timeframe=3",
+    "quote": "WHITEHORSE RIVERDALE, 2000-01, Mean Max Temp (°C) -13.1, Mean Min Temp (°C) -21.0 (one of the 14 Januaries averaged)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "January nights averaged −25 °C and the year about −1.2 °C in 1951–1980 (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=1617&Year=2000&Month=1&Day=1&timeframe=3",
+    "quote": "WHITEHORSE A, 1951-01, Mean Max Temp (°C) -19.2, Mean Min Temp (°C) -27.1 (one of the 30 Januaries averaged)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "claim": "About 15 percent of possible sunshine in December, 54 in April",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=2101300&dispBack=0",
+    "quote": "% of possible daylight hours 21.4 41.6 44.8 54.4 46.8 46.9 43.8 46.4 34.1 27.0 17.8 14.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Skagway receives about 800 mm a year (sum of the monthly normals)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00508525.csv",
+    "quote": "MLY-PRCP-NORMAL, twelve months, total 799.6 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "claim": "Haines Junction median frost-free period of 26 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100630&dispBack=0",
+    "quote": "frost-free period equal to or less than indicated period (Days) 10 13 15 26 30 35 63",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital with 56 beds and round-the-clock emergency care, criticised over dialysis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse_General_Hospital",
+    "quote": "criticized for not offering dialysis services in the territory",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "244,300 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erik_Nielsen_Whitehorse_International_Airport",
+    "quote": "35,121 aircraft movements and 244,300 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Rental vacancy 1.2 percent in April 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://archives-ftp.gov.yk.ca/library/normal/PER_0096_2025_08.pdf",
+    "quote": "The vacancy rate in April 2025 (1.2%)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Robert Service Way closed 30 April to 17 June 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/north/robert-service-way-reopen-friday-june-17-1.6491650",
+    "quote": "reopened the road on June 17, after nearly seven weeks",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Spring closures expected annually",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/lite/story/1.6805557",
+    "quote": "spring closures should be expected annually until a permanent solution can be found",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Marsh Lake 16 cm above 2007 on 17 July 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://yukon.ca/sites/default/files/public_flood_update_-_july_17_fnl.pdf",
+    "quote": "16 centimetres above 2007 levels, respectively for Bennett, Tagish, and Marsh",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Highest lake levels since records began in 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://scholar.yukonu.ca/bturcotte/?p=141",
+    "quote": "record high elevation since hydrometric records started (1950)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "1991 fire covered 1,500 ha at Haeckel Hill, under 3 km from Crestview",
+    "verdict": "supported",
+    "sourceUrl": "https://emrlibrary.gov.yk.ca/maps/fire-history-atlas/html/News/News_WS_19910621_Highintensity.html",
+    "quote": "1,500 hectares at Haeckel Hill, fewer than three kilometres from Crestview",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The 1958 Takhini burn nearly forced an evacuation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yukon-news.com/news/whitehorse-ill-prepared-for-forest-fire/",
+    "quote": "nearly evacuated because of the Takhini burn",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Canyon City shows several thousand years of First Nations use",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse",
+    "quote": "evidence of use by First Nations for several thousand years",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Kwanlin refers to water running through the canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kwanlin_D%C3%BCn_First_Nation",
+    "quote": "meaning \"running water through canyon\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "The railway was completed in July 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Pass_and_Yukon_Route",
+    "quote": "the last spike was driven on July 29, 1900",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "More than 10,000 soldiers, about a third of them Black",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alaska_Highway",
+    "quote": "more than 10,000 men, about a third of whom were black soldiers",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Capital since 1 April 1953",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse",
+    "quote": "On April 1, 1953, the city was designated the capital",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Dam submerged the White Horse Rapids beneath Schwatka Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Horse_Rapids",
+    "quote": "submerged the rapids beneath the newly created Schwatka Lake",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Robert Service sent to Whitehorse in the fall of 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_W._Service",
+    "quote": "the bank sent him to their Whitehorse branch in Yukon",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "The first Klondike ran aground in June 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SS_Klondike",
+    "quote": "Klondike I ran aground north of The Thirty Mile section",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Canyon basalts are about 8.4 million years old",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miles_Canyon_Basalts",
+    "quote": "~8.4 million years old (Miocene)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "58,500 Chinook counted in summer 2023, second-lowest on record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yukon_River",
+    "quote": "counted 58,500 Chinook salmon, the second lowest season on record",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Salmon passing the dam have the longest freshwater migration of any salmon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Schwatka_Lake",
+    "quote": "have the longest freshwater migration route of any salmon",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.orchard",
+    "was": "Territorial growers have run berry trials in the Takhini valley with irrigation, row cover and mulch, which suggests hardy berries are the realistic fruit crop.",
+    "now": "CBC has reported the territorial government’s experimental farm testing haskap, a hardy berry its agrologist thought well suited to Yukon, so berries are the more realistic fruit.",
+    "why": "The 2012 trial report could not be found again; repeated search results support the haskap testing."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Crews have been cutting a long fuel break south of the city since 2020.",
+    "now": "Work on a fuel break about 20 km long at the city’s south end began in 2020.",
+    "why": "“Long” replaced by the length CBC gives."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In July 2021 Marsh Lake rose more than 20 cm above its 2007 flood peak and Lake Laberge more than 40 cm above, the highest since records began in 1950.",
+    "now": "On 17 July 2021 government updates put Marsh Lake about 16 cm above its 2007 flood level and Lake Laberge about 44 cm above; Yukon University’s account calls it the highest water since records began in 1950.",
+    "why": "The updates found give 16 cm and 44 cm on 17 July; no source was found for more than 20 cm at Marsh Lake."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "On 30 April 2022 the escarpment gave way above Robert Service Way, one of two main routes into downtown, and closed it for weeks. The city later said slides were a regular spring occurrence, and Ottawa announced money for a permanent fix.",
+    "now": "On 30 April 2022 the escarpment gave way above Robert Service Way, part of the main access to downtown, and closed it for nearly seven weeks. A slide on 8 April 2023 shut it again. The city says spring closures should be expected each year until a permanent solution is found.",
+    "why": "Dated closures replace “weeks”; the road is described as Wikipedia does, as part of the Highway 1A access."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "one of two main roads into the centre, which stayed shut for about six to eight weeks. More slides followed in later springs, and the city warned residents to expect closures each year until the road could be moved or the slope fixed.",
+    "now": "part of the main access to the centre, which reopened on 17 June behind a new sheet-pile wall. Another slide on 8 April 2023 closed it for about five weeks, and the city told residents to expect spring closures each year until it finds a permanent solution.",
+    "why": "CBC gives 30 April to 17 June, nearly seven weeks, and a second closure in 2023; no source spoke of moving the road."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "People on the lakeshores were hit hardest, and anyone",
+    "now": "Some owners there moved out as the water rose, and about 100 members of the Canadian Forces came to help. Anyone",
+    "why": "“Hit hardest” had no source; CBC reported owners clearing out and the deployment."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "stopped close to Porter Creek",
+    "now": "stopped not far outside Porter Creek",
+    "why": "Matches the Yukon News wording found."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "the lake flooded properties in July 2021",
+    "now": "some owners cleared out as the lake rose in July 2021",
+    "why": "CBC reports owners clearing out; the extent of property flooding was not confirmed."
+   },
+   {
+    "field": "history.history.3",
+    "was": "Government, services and tourism carry the city today.",
+    "now": "Tourism, helped by gold-rush memories and the scenery, is now the territory’s second most important industry after mining.",
+    "why": "The opened page (Wikipedia, Yukon) supports only the territory-wide ranking."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "But there is no passenger train, freight and drivers rely on the Alaska Highway, and",
+    "now": "But there is no active railway, the Alaska Highway is the main road in, and",
+    "why": "The source says no active railway service and names the highway as the primary roadway; it does not discuss freight."
+   },
+   {
+    "field": "place.liveSignals.accessFriction",
+    "was": "58",
+    "now": "50",
+    "why": "The city has the territory’s biggest hospital and an airport with scheduled flights inside its limits, so the score should not exceed those of comparable northern hubs; distance keeps it at 50."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "grid April is dry enough, against October, to touch the dry-summer Dsc boundary, while the airport normals stay on the Dfc side.",
+    "now": "on the grid, April (8.2 mm) is just under a third of October (28.1 mm), which on a strict reading gives the dry-summer class Dsc, but the airport normals give Dfc and summer is the wettest season, so Dfc is kept.",
+    "why": "The grid passes the Dsc threshold (28.1 / 3 = 9.4 mm) rather than merely touching it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Landslide, flood, wildfire, rental and berry-trial details rest on search results rather than opened pages.",
+    "now": "Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
+    "why": "The climate-change statements also rest on a search result."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Dfc",
+    "now": "Dsc",
+    "why": "Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Köppen class is Dfc; on the grid, April (8.2 mm) is just under a third of October (28.1 mm), which on a strict reading gives the dry-summer class Dsc, but the airport normals give Dfc and summer is the wettest season, so Dfc is kept.",
+    "now": "The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season.",
+    "why": "Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 2b is an estimate from the grid’s −40 °C coldest night, on the edge of 3a, and is not an official Canadian map reading.",
+    "now": "Zone 2b is an estimate that puts the grid’s −40 °C coldest night on the minimum-temperature scale, at the edge of 3a. It is not Canada’s federal zone, which also weighs other measures and may be lower.",
+    "why": "The federal value could not be opened; the difference between the two systems is now stated."
+   },
+   {
+    "field": "history.history.2",
+    "was": "to build the Alaska Highway, working both east and west from Whitehorse.",
+    "now": "to build the Alaska Highway, with crews pushing east and west from Whitehorse as well as in from both ends of the route.",
+    "why": "The source names four starting thrusts; only some of the soldiers worked from Whitehorse."
+   },
+   {
+    "field": "profile.citations.35.kind",
+    "was": "academic",
+    "now": "other",
+    "why": "It is a CBC news story, not an academic source."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Ottawa announced money for a permanent fix",
+    "why": "A repeated search found nothing on federal funding for the escarpment."
+   }
+  ]
  }
 }

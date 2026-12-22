@@ -11,21 +11,20 @@
   "lat": 50.6745,
   "lon": -120.3273,
   "elevationM": 345,
-  "reliefContext": "Confluence of Thompson rivers in the BC Interior Plateau — one of Canada's driest climates.",
-  "biome": "Bunchgrass / sage steppe",
+  "reliefContext": "Kamloops fills the Thompson valley where the North and South Thompson rivers join, with suburbs climbing the steep southern slopes. The Bonaparte Plateau rises to the north and the Thompson Plateau to the south; both are parts of British Columbia’s Interior Plateau. The river widens into Kamloops Lake west of the city.",
+  "biome": "Bunchgrass and big sagebrush grassland with scattered ponderosa pine, grading into Douglas fir forest higher up",
   "koppen": "BSk",
   "archetypes": [
-   "rain-shadow-sanctuary",
-   "river-valley-moderation",
-   "high-desert-escape"
+   "rain-shadow-sanctuary"
   ],
   "drivers": [
    "rain-shadow",
-   "river-moderation"
+   "continentality",
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "The Thompson River's 'Canada's semi-desert' — sagebrush slopes, hot dry summers, and genuine four-season character.",
-  "summaryImmersive": "Kamloops sits where the North and South Thompson rivers meet, in the rain shadow of the Coast Mountains. It is one of the driest cities in Canada, with about 320 mm of precipitation a year, and the hills around it are sagebrush, bunchgrass and scattered ponderosa pine. Summer is hot and sunny: afternoons average about 28°C, and heat waves push well beyond that. Winter is cold but often clear, with afternoons just above freezing, nights near −5°C and only about 65 cm of snow. June is the wettest month. Wildfire and smoke are the serious risks in summer, and in some recent years smoke has filled the valley for weeks.",
-  "whyDistinct": "Double rain-shadow (Coast Range + southern Interior Plateau) produces one of Canada's most arid climates; river confluence concentrates settlement and farming.",
+  "summaryShort": "Two rivers meet among sagebrush hills in the Coast Mountains’ rain shadow, giving this Interior city hot, bright summers, grey winters and a serious fire season.",
+  "summaryImmersive": "Sagebrush and bunchgrass run down to the edge of Kamloops, where the North and South Thompson rivers join. The Coast Mountains take much of the moisture from Pacific weather, leaving about 318 mm of rain and snow a year in the climate record, spread thinly over every month. July afternoons average about 29 °C and nights about 14 °C; on 29 June 2021 the airport station reached 47.3 °C. Winter is cold, cloudy and fairly light on snow: January afternoons hover just above freezing, nights fall near −5.5 °C, and Arctic air occasionally brings far deeper cold. For its size the city is well equipped, with a university, a tertiary hospital and daily flights. The trade-off comes in summer. Fires have reached the city’s edge, and in 2021 smoke stayed over the valley for weeks.",
+  "whyDistinct": "Kamloops lies leeward of the Coast Mountains on a deep valley floor, so Pacific systems arrive with much of their moisture gone. An Environment Canada ranking quoted by Wikipedia puts it second only to Whitehorse for dryness, and first for summer heat, among Canada’s 100 largest cities. Height changes the picture quickly: grassland gives way to Douglas fir on the slopes, and Sun Peaks, about 39 km to the northeast with lifts starting some 850 m higher, reports about 5.6 m of snowfall a year against about 63 cm at the airport. How far the rivers themselves temper the valley has not been measured here.",
   "climate": {
    "tempHighC": [
     -0.6,
@@ -70,18 +69,18 @@
     28
    ],
    "snowCm": [
-    22,
-    10,
-    4,
+    18.9,
+    7.6,
+    5.1,
+    0.2,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    8,
-    22
+    0.8,
+    10.2,
+    20.3
    ],
    "humidity": [
     78,
@@ -113,66 +112,80 @@
    ],
    "annualPrecipMm": 286,
    "frostFreeDays": 160,
-   "hardinessZone": "6b"
+   "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Silt loam on glacio-lacustrine",
+   "texture": "Silt, sand and gravel left by glacial lakes on terraces and slopes, with river deposits along the valley floor",
    "drainage": "good",
    "phRange": [
     7,
     7.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Long, narrow glacial lakes filled this valley near the end of the last ice age, and silt cliffs along Kamloops Lake mark their beds. Soils in the Lac du Bois grasslands north of the city are described as predominantly alkaline. No soil survey for the city was opened: the pH range, drainage and water-holding ratings are an editor’s estimate, so test any lot and ask about slope drainage on the benches."
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "6b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Hardy fruit",
-    "Tomatoes (with water)",
-    "Hay"
+    "Wine grapes, including Riesling, Chardonnay, Marquette and Maréchal Foch",
+    "Apples, with irrigation",
+    "Tomatoes, with irrigation",
+    "Squash and beans, with irrigation"
    ],
    "tricky": [
-    "Acid-loving plants"
-   ]
+    "Acid-loving plants such as blueberries, given the area’s alkaline soils",
+    "Anything left unwatered through a dry spell that averages about 31 days",
+    "Tender fruit trees, because the coldest night of an average year is near −22 °C"
+   ],
+   "orchard": "Wine grapes are the best-documented fruit crop today: four wineries have been established in the Thompson valley since 2012, and Riesling, Chardonnay, Pinot Noir, Cabernet Franc, Maréchal Foch and Marquette are all planted. Fruit growing is older than that, since the airport was built on land leased in 1931 from a company called BC Fruitlands.",
+   "homeGarden": "About 173 frost-free days and roughly 1,300 growing degree days (base 10 °C) suit tomatoes, squash and beans if they are watered. At the airport the average last spring frost falls on 25 April and the first autumn frost on 12 October (1991–2020 normals), but one spring in ten still has frost after 14 May. Zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s own rating."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Lightning on 1 July 2021 set fire to the hillside between the Juniper Ridge and Valleyview neighbourhoods and homes were evacuated; CTV reported no structures lost. That summer the White Rock Lake fire also put part of the city under an evacuation order after destroying the village of Monte Lake."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The danger is spring snowmelt on both rivers. On 2 June 1972 the North Thompson broke through a dike at Oak Hills in Westsyde and flooded the subdivision, and more than 60% of the Thompson’s yearly flow still arrives in the freshet of May to July."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport station recorded only 141 mm of precipitation in 2023, about half its 1991–2020 normal of 273 mm. Dryness is the normal state here, and a regional summary projects about 9% less summer precipitation by the 2050s."
    },
    "extremeHeat": {
     "level": "high",
     "trend": "worsening",
-    "note": "2021 heat dome 47°C."
+    "note": "The airport station reached 47.3 °C on 29 June 2021 with daily highs above 45 °C three days running. Its 1991–2020 normals give 8 days a year above 35 °C; it counted 18 in 2024 and 21 in 2025."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −22 °C, and the airport station fell to −30.3 °C on 22 December 2022. January nights in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "By 20 August 2021 Kamloops had logged 33 full days above British Columbia’s daily objective for fine smoke particles that year, and the province said the smoke was thicker and longer-lasting than any in recent memory."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The airport averages 12 thunderstorm days a year, and gusts of 90 km/h or more come on less than one day a year (1991–2020 normals). Lightning matters mainly because it starts fires; heavy snowfalls are few, with about 3.5 days a year of 5 cm or more."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Steep, water-sensitive slopes are the concern. In April 2017 a spring-fed hillside north of Rayleigh began to move, and 22 people in nine homes on Ramage Road were ordered out until 19 May. A mudslide also hit the Westsyde area on 19 July 2025."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Kamloops lies in the Interior, about 250 km northeast of Vancouver and behind the Coast Mountains, at an elevation of about 345 m; it has no coastal exposure."
    }
   },
   "scores": {
@@ -184,103 +197,860 @@
    "tradeoff": 52
   },
   "relocationFit": [
-   "sun-seeking Canadians"
+   "people who want dry heat and four seasons",
+   "health-care and university workers",
+   "mountain bikers and anglers",
+   "skiers who prefer to live below the snow"
   ],
   "travelFit": [
-   "desert hiking",
-   "fly-fishing"
+   "grassland hiking",
+   "mountain biking",
+   "trout lakes",
+   "skiing at Sun Peaks",
+   "sockeye runs in autumn"
   ],
-  "whoWouldLove": "Dry-climate-loving British Columbians.",
-  "whoMightNot": "Fire-smoke-sensitive.",
+  "whoWouldLove": "People who like dry heat, open grassland and quick access to trails, trout lakes and ski runs, and who also want a university, a tertiary hospital and scheduled flights in the same mid-sized city.",
+  "whoMightNot": "Anyone with heart or lung disease who cannot leave during a long smoke episode, anyone who needs sun in December, and anyone hoping for an easy rental search or lush, unwatered greenery.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 18,
+   "costPressure": 62,
+   "accessFriction": 22,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Kamloops",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Royal Inland Hospital (tertiary hospital, trauma centre)",
+     "url": "https://en.wikipedia.org/wiki/Royal_Inland_Hospital"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Kamloops Airport (scheduled flights, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Kamloops_Airport"
+    },
+    {
+     "label": "Wikipedia — British Columbia Highway 5 (road distances, November 2021 washouts)",
+     "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_5"
+    },
+    {
+     "label": "Castanet — Kamloops vacancy rate declined in 2025, CMHC (search result)",
+     "url": "https://www.castanetkamloops.net/news/Kamloops/596901/Despite-hundreds-of-new-units-added-in-2025-Kamloops-vacancy-rates-declined-and-apartment-rents-continued-to-rise-CMHC"
     }
-   ]
-  }
+   ],
+   "note": "Kamloops had 97,902 people in 2021. Royal Inland Hospital, in the city, is a tertiary hospital with a Level II trauma centre, and the airport, about 9 km west-northwest of downtown, has daily flights and handled 293,840 passengers in 2025. Highways 1, 5 and 97 meet here, so access friction is low. It is not zero: Vancouver is about 250 km away in a straight line, and storms in November 2021 washed out parts of the Coquihalla Highway. Renting is the tighter problem, with an apartment vacancy rate of 1.2% in October 2025, reported as the lowest in British Columbia. Both scores are editor’s estimates."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "kelowna-bc",
+    "label": "Kelowna, BC",
+    "note": "About 105 km southeast in the Okanagan and at nearly the same elevation: slightly wetter, with about 346 mm of precipitation a year, and milder in winter, when nights average about −3 °C rather than −5 °C. It has about 187 frost-free days against Kamloops’s 173."
+   },
+   {
+    "placeId": "revelstoke-bc",
+    "label": "Revelstoke, BC",
+    "note": "About 154 km east-northeast among the Columbia Mountains: about 865 mm of precipitation a year, nearly three times as much, and snow on the ground for about 95 days against 46."
+   },
+   {
+    "label": "Sun Peaks",
+    "note": "About 39 km northeast in a straight line, with a ski-area base at an elevation of about 1,198 m. The resort reports about 5.6 m of snowfall a year, against about 63 cm at Kamloops Airport."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Kamloops",
+    "role": "hub",
+    "population": "97,902 (2021)",
+    "note": "Largest city of the Thompson Country, with Royal Inland Hospital, Thompson Rivers University, the airport and the main lines of both national railways."
+   },
+   {
+    "name": "Chase",
+    "role": "village",
+    "population": "2,399 (2021)",
+    "note": "Village about 48 km east-northeast, where the South Thompson River leaves Little Shuswap Lake; forestry and tourism are its main industries."
+   },
+   {
+    "name": "Logan Lake",
+    "role": "town",
+    "population": "2,255 (2021)",
+    "note": "Mining town about 40 km west-southwest, built to serve copper mines and set at an elevation of about 1,110 m on the plateau."
+   },
+   {
+    "name": "Sun Peaks",
+    "role": "resort",
+    "population": "1,404 (2021)",
+    "note": "Mountain resort village built around the ski area; its population more than doubled between 2016 and 2021."
+   },
+   {
+    "name": "Merritt",
+    "role": "town",
+    "population": "7,051 (2021)",
+    "note": "Nicola Valley city about 70 km south-southwest, where Highway 5 meets the road to the Okanagan."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or ride the Lac du Bois Grasslands",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A provincial protected area of about 157 km² with its centre about 14 km northwest of downtown. Sagebrush benches rise through bluebunch wheatgrass to pine and Douglas fir. Bighorn sheep and western rattlesnakes live here, so watch where you step."
+   },
+   {
+    "label": "Hike Kenna Cartwright Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "More than 40 km of trails cross grassland, ponderosa pine and Douglas fir about 5 km west of downtown. It is described as the largest municipal park in British Columbia."
+   },
+   {
+    "label": "Ride the Kamloops Bike Ranch",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "This 26 ha municipal bike park belongs to a city often described as the birthplace of freeride mountain biking."
+   },
+   {
+    "label": "See the rivers meet at Riverside Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The downtown park lies at the confluence of the North and South Thompson and is part of the Rivers Trail, a network of about 40 km."
+   },
+   {
+    "label": "Ski at Sun Peaks",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The resort northeast of the city has 882 m of vertical and about 16 km² of skiable terrain on several mountains."
+   },
+   {
+    "label": "Fish the plateau lakes",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "About 100 lakes lie within an hour’s drive, stocked with rainbow trout, brook trout and kokanee. Paul Lake, about 16 km east-northeast, is one of them. Check current provincial regulations and closures first."
+   },
+   {
+    "label": "Watch the Adams River sockeye",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "The run peaks around mid-October near Shuswap Lake, about 60 km east-northeast, and is far larger every fourth year. The Bush Creek East fire burned large parts of Tsútswecw Provincial Park in August 2023, so check access."
+   },
+   {
+    "label": "Visit the Secwépemc Museum and Heritage Park",
+    "kind": "culture",
+    "season": "check before visiting",
+    "note": "The museum first opened in 1982 in the former residential school building on Tk’emlúps te Secwépemc land, across the South Thompson from downtown."
+   }
+  ]
  },
  "experience": {
-  "feel": "Kamloops feels like Canada's semi-desert: where the Thompson rivers meet in the dry interior, sagebrush hills and hoodoos surround a city with hot, sunny summers and only about 300 mm of precipitation a year.",
+  "feel": "Dry in every season, and sharply divided between bright summers and grey winters. July afternoons average about 29 °C with nights near 14 °C, while about 318 mm of rain and snow falls in a year, with June the wettest month.",
   "seasons": {
-   "winter": "Often gray under valley cloud, with afternoons near 2°C and nights near −5°C. Snow is light in town and plentiful at Sun Peaks, less than an hour up the hill.",
-   "spring": "Early and dry. Balsamroot flowers yellow across the grassland hills in April and May, and afternoons average 16°C.",
-   "summer": "Sunny and hot, around 28°C on average and well beyond that in heat waves. Nights cool to about 13°C, and the rivers and lakes do the work of air conditioning.",
-   "autumn": "September stays warm and clear. Afternoons average 14°C over the season, and in October sockeye return to the Adams River to the east."
+   "winter": "Afternoons average near 2 °C and nights near −5 °C, usually under cloud: in December about 547 of 744 hours are mostly overcast at the airport. About 63 cm of snow falls in a year there (1991–2020 normals); the climate record has snow on the ground for about 46 days.",
+   "spring": "Afternoons climb from about 10 °C in March to 21 °C in May. Rain stays light in March and April, near 17 mm a month, then picks up, while melting mountain snow raises both rivers from May.",
+   "summer": "Afternoons average about 28 °C and nights about 13 °C. June is the wettest month at about 40 mm; July and August are hotter and drier, and thunderstorms can bring lightning with little rain. In bad years smoke hangs over the valley.",
+   "autumn": "September afternoons still reach about 22 °C, then the slide is quick, to about 14 °C in October and 6 °C in November as the cloud returns. Sockeye reach the Adams River to the east around mid-October."
   },
-  "travelerFit": "People come for grassland hiking and mountain biking, fly-fishing on the plateau lakes, and skiing at Sun Peaks.",
-  "residentFit": "It appeals to Canadians who want sun, dry air and a four-season outdoor life in a mid-sized city with a university and a hospital.",
-  "texture": "Wildfire is the central risk: recent summers have brought evacuation alerts and weeks of smoke. Heat waves in this valley are severe, as the 2021 heat dome showed."
+  "travelerFit": "Visitors come for grassland trails, mountain biking, trout lakes and skiing at Sun Peaks. Spring and early autumn avoid the worst of both heat and smoke; the Rocky Mountaineer and Via Rail’s Canadian also stop here.",
+  "residentFit": "It suits people who want outdoor life close to a full set of city services, and who can live with heat above 35 °C, some smoky weeks and dull midwinter skies. Renters should expect few vacancies.",
+  "texture": "The dry grassland that makes the city’s trails so good is also its fuel. In 2021 heat, fire and smoke arrived in one summer: a record on 29 June, an evacuation at Juniper Ridge on 1 July, and weeks of smoke by August. A sound plan for living here includes clean indoor air and somewhere to go."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Kamloops AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN01163780 (Kamloops A, 8.6 km, 21 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Kamloops (climate ID 1163780)",
+    "kind": "eccc",
+    "note": "272.9 mm of precipitation and 63.1 cm of snowfall a year; 35.9 days above 30 °C and 8.0 above 35 °C; average frost-free period 170 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1163780&dispBack=0"
+   },
+   {
+    "label": "ECCC — Kamloops daily data, 2021 (climate ID 1163781)",
+    "kind": "eccc",
+    "note": "45.8 °C on 28 June, 47.3 °C on 29 June, 46.6 °C on 30 June.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2021"
+   },
+   {
+    "label": "ECCC — Kamloops daily data, 2022",
+    "kind": "eccc",
+    "note": "Minimum −30.3 °C on 22 December.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2022"
+   },
+   {
+    "label": "ECCC — Kamloops daily data, 2023",
+    "kind": "eccc",
+    "note": "Daily precipitation sums to 140.9 mm for the year, with every day reported.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2023"
+   },
+   {
+    "label": "ECCC — Kamloops daily data, 2024",
+    "kind": "eccc",
+    "note": "18 days above 35 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2024"
+   },
+   {
+    "label": "ECCC — Kamloops daily data, 2025",
+    "kind": "eccc",
+    "note": "21 days above 35 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2025"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Vancouver International Airport (climate ID 1108395)",
+    "kind": "eccc",
+    "note": "1,159.5 mm of precipitation a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1108395&dispBack=0"
+   },
+   {
+    "label": "Wikipedia — Kamloops",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kamloops"
+   },
+   {
+    "label": "Wikipedia — Kamloops Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kamloops_Airport"
+   },
+   {
+    "label": "Wikipedia — Royal Inland Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Royal_Inland_Hospital"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 5",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_5"
+   },
+   {
+    "label": "Wikipedia — Thompson River (glacial lakes, landslides, archaeology, fish)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thompson_River"
+   },
+   {
+    "label": "Wikipedia — Kamloops Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kamloops_Lake"
+   },
+   {
+    "label": "Wikipedia — Thompson Plateau",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thompson_Plateau"
+   },
+   {
+    "label": "Wikipedia — Lac du Bois Grasslands Protected Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lac_du_Bois_Grasslands_Protected_Area"
+   },
+   {
+    "label": "Wikipedia — Kenna Cartwright Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kenna_Cartwright_Park"
+   },
+   {
+    "label": "Wikipedia — Riverside Park (Kamloops)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Riverside_Park_(Kamloops)"
+   },
+   {
+    "label": "Wikipedia — Sun Peaks Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sun_Peaks_Resort"
+   },
+   {
+    "label": "Wikipedia — Sun Peaks, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sun_Peaks,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Paul Lake Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paul_Lake_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Adams River (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Adams_River_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Chase, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chase,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Logan Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan_Lake,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Merritt, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Merritt,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Barriere, British Columbia (McLure fire, 2003)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barriere,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — 2021 British Columbia wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2021 Western North America heat wave",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave"
+   },
+   {
+    "label": "Wikipedia — Secwépemc",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Secwepemc"
+   },
+   {
+    "label": "Wikipedia — Kamloops Indian Residential School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kamloops_Indian_Residential_School"
+   },
+   {
+    "label": "Wikipedia — Nicola (Okanagan leader)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nicola_(Okanagan_leader)"
+   },
+   {
+    "label": "Wikipedia — Bill Miner",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bill_Miner"
+   },
+   {
+    "label": "Wikipedia — Monte Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monte_Creek"
+   },
+   {
+    "label": "Wikipedia — Peter Wing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peter_Wing"
+   },
+   {
+    "label": "Wikipedia — Tranquille Sanatorium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tranquille_Sanatorium"
+   },
+   {
+    "label": "CFJC Today — Smoke thicker, lingered longer over Kamloops, 20 August 2021 (search result)",
+    "kind": "other",
+    "url": "https://cfjctoday.com/2021/08/20/wildfire-smoke-has-been-thicker-lingered-longer-over-kamloops-this-year-than-any-in-recent-memory-province"
+   },
+   {
+    "label": "CTV News — No structures or lives lost in Kamloops wildfire, July 2021 (search result)",
+    "kind": "other",
+    "url": "https://bc.ctvnews.ca/nothing-short-of-heroic-no-structures-or-lives-lost-in-kamloops-b-c-after-wildfire-forces-evacuations-1.5493871"
+   },
+   {
+    "label": "The Armchair Mayor — When Oak Hills became a lake, 4 December 2021 (search result)",
+    "kind": "other",
+    "url": "https://armchairmayor.ca/2021/12/04/rothenburger-when-oak-hills-became-a-lake-when-a-mountain-fell/"
+   },
+   {
+    "label": "Government of Canada — Flooding events in Canada: British Columbia (search result)",
+    "kind": "eccc",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/floods/events-british-columbia.html"
+   },
+   {
+    "label": "Yahoo News — 22 people ordered to evacuate, unstable slope in Kamloops, April 2017 (search result)",
+    "kind": "other",
+    "url": "https://ca.news.yahoo.com/8-people-ordered-evacuate-kamloops-022100678.html"
+   },
+   {
+    "label": "CFJC Today — Mudslide in Westsyde, 19 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://cfjctoday.com/2025/07/19/kamloops-fire-rescue-responding-to-mudslide-in-westsyde/"
+   },
+   {
+    "label": "Castanet — Kamloops vacancy rates declined in 2025, CMHC (search result)",
+    "kind": "other",
+    "url": "https://www.castanetkamloops.net/news/Kamloops/596901/Despite-hundreds-of-new-units-added-in-2025-Kamloops-vacancy-rates-declined-and-apartment-rents-continued-to-rise-CMHC"
+   },
+   {
+    "label": "Pacific Climate Impacts Consortium — Climate summary, Thompson-Okanagan region (search result)",
+    "kind": "academic",
+    "url": "https://www.pacificclimate.org/sites/default/files/publications/Climate_Summary-Thompson-Okanagan_0.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Kamloops summer sunset (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamloops_summer_sunset_(52782962539).jpg"
+   },
+   {
+    "label": "Wikipedia — Tsútswecw Provincial Park (2023 fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tsútswecw_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — 2018 British Columbia wildfires (smoke)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_British_Columbia_wildfires"
+   },
+   {
+    "label": "Wikipedia — Thompson Rivers University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thompson_Rivers_University"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Kamloops A (GHCN-Daily, 8.6 km away, 21 overlapping years) and rated high confidence. The grid’s 318 mm a year is about 17% above the airport’s 1991–2020 normal of 273 mm; the periods differ and the airport sits a little lower on the valley floor. Snowfall, frost dates and cloud hours are airport normals. Köppen BSk is close to a boundary: the grid total falls only just below the semi-arid threshold, while the airport is clearly inside it. Hardiness zone 6a is an estimate on the US scale from the grid’s coldest night (−22 °C), not a reading of Canada’s official map. Soil ratings, risk levels, access and cost scores are editorial. Smoke days, the Juniper Ridge fire, the 1972 flood, slope failures, vacancy and projections rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter, longer fire seasons.",
-   "outlook2100": "Intensifying aridity.",
+   "outlook2050": "The Pacific Climate Impacts Consortium’s summary for the wider Thompson-Okanagan region has the 2050s about 1.8 °C warmer than 1961–1990, within a range of 1.1 to 2.7 °C. Its median has about 9% less summer and 7% more winter precipitation, changes it calls modest beside past variability. These are regional figures, not a projection for the Kamloops valley floor.",
+   "outlook2100": "By the 2080s the same summary has the region about 2.7 °C warmer than 1961–1990, within a range of 1.6 to 4.4 °C. Its seasonal rain and snow figures for that decade could not be confirmed, so none are given. More heat alone would dry out grassland and forest sooner in July and August.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Regional annual temperature",
+     "direction": "up",
+     "note": "About 1.8 °C warmer by the 2050s and 2.7 °C warmer by the 2080s than in 1961–1990 (regional figures)."
+    },
+    {
+     "variable": "Summer precipitation",
+     "direction": "down",
+     "note": "About 9% less by the 2050s in the regional median, against 1961–1990."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "Expected to lengthen as the region warms; no local figure was confirmed."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 already ran about 0.4 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Fire and drought are primary concerns."
-  }
+   "resilienceNote": "Large rivers and a regional hospital are real advantages. In the editor’s reading the weak points are the hillside suburbs next to dry grass and the valley’s exposure to smoke from fires well beyond the city, so home hardening and filtered indoor air matter more here than extra heating."
+  },
+  "deepSections": [
+   {
+    "id": "lee-of-the-coast-mountains",
+    "title": "In the lee of the Coast Mountains",
+    "paragraphs": [
+     "Kamloops owes its sagebrush to its position downwind of the Coast Mountains. The climate record gives about 318 mm of rain and snow a year, and the airport’s 1991–2020 normals are drier still, at 273 mm. Vancouver’s airport, on the wet side of the mountains, averages about 1,160 mm, more than four times the Kamloops airport figure.",
+     "What does fall is spread through the year rather than packed into winter. June is the wettest month, at about 40 mm, and April one of the driest, at about 17 mm. Small amounts evaporate fast in the heat: mid-afternoon humidity at the airport averages about 32% in July and August. The longest dry spell of an average year lasts about 31 days.",
+     "The plants show the gradient. On the lower benches of the Lac du Bois grasslands, big sagebrush grows with bluebunch wheatgrass. Farther up, junegrass and wheatgrass are broken by groves of ponderosa pine and Douglas fir, and forest takes over higher still. Western rattlesnakes live here near the northern end of their range."
+    ]
+   },
+   {
+    "id": "heat-and-arctic-air",
+    "title": "Dry heat and Arctic air",
+    "paragraphs": [
+     "Two extremes frame the climate. The airport station climbed to 45.8 °C on 28 June 2021, 47.3 °C the next day and 46.6 °C on 30 June. The same station fell to −28.3 °C that December. Between those extremes an average July day runs from about 14 °C to 29 °C, and dry air lets most summer nights cool well.",
+     "Winter depends on which air mass holds the valley. Pacific weather brings cloud and temperatures around freezing; the airport averages about 547 mostly overcast hours in December, against about 238 in August. When Arctic air gets across the Rockies and Columbia Mountains, temperatures can fall to around −30 °C. Even so, only about three nights a year drop below −20 °C in the 1991–2020 normals.",
+     "Snow is modest in town and heavy in the hills. The airport averages about 63 cm of snowfall a year, while Sun Peaks reports about 5.6 m. That lets people live near bare streets and ski within an hour or so, but winter driving is still part of life, because Highway 5 climbs over high plateau between Kamloops and Merritt."
+    ]
+   },
+   {
+    "id": "fire-smoke-water-slopes",
+    "title": "Fire, smoke, water and moving slopes",
+    "paragraphs": [
+     "Fire is the hazard to plan around. In 2003 the McLure fire destroyed 72 homes around Barriere, about 58 km up the North Thompson valley. In 2021 the Sparks Lake fire burned an estimated 960 km² northwest of the city, and on 1 July lightning started a fire below Juniper Ridge that forced evacuations inside city limits. CTV reported no structures lost there.",
+     "Smoke reaches many more people than flames do. By 20 August 2021 the city had already spent 33 full days that year above the provincial objective for fine particles. Smoke need not come from a local fire: in August 2018 it covered much of British Columbia. Anyone moving here should check a home’s air filtration as carefully as its roof.",
+     "Water and slopes are quieter risks. Snowmelt drives the rivers’ high water, and in June 1972 a dike failed at Oak Hills and turned the subdivision into a lake. On the hillsides, water can loosen the ground, as a spring did above Ramage Road in 2017. For a riverside or bench property, ask the city about floodplain mapping and slope reports before buying."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Kamloops sits at the confluence of the North and South Thompson in a double rain shadow: Coast Mountains first, then the Interior Plateau. Annual precipitation is among the lowest of any Canadian city, often near 300 mm. Sage, bunchgrass, and ponderosa replace coastal forest. Rivers concentrate settlement and a little irrigated green; the hills remain a hot, dry steppe. Summer afternoons commonly reach the low to mid 30s °C. Winters are cold and bright. Fire weather is not a rare exception.",
-  "immersive": "From the Aberdeen hills, Kamloops is a grid in a sage bowl, two rivers meeting in a brown trench, the air smelling of dust and, in July, distant smoke. Heat lifts off the pavement by late morning. Winter can be sharp and blue, the bunchgrass pale, the rivers steaming. This is one of the few Canadian cities where a short hike from downtown enters true steppe. People who love it talk about light and space. People who leave talk about the 2021 heat, the fires, and a summer when the sky did not turn blue for weeks.",
-  "feel": "Kamloops feels like a corner of the American West tucked into British Columbia. It sits where the North and South Thompson rivers meet, in a broad valley of sagebrush, bunchgrass and bare, eroded hills that look more like Nevada than the green forests most people picture in BC. Summers are hot, dry and bright, among the hottest in Canada, while winters are cold but relatively mild, with modest snow and long spells of valley fog.",
+  "why": "Kamloops sits deep in the Interior Plateau, on the dry side of the Coast Mountains. Pacific air loses much of its moisture on the way, so the valley receives only about 318 mm of rain and snow a year and sagebrush replaces coastal forest. The low valley floor heats strongly in summer, with July afternoons near 29 °C, and in winter it can fill with Arctic air. The two rivers bring meltwater from wetter mountains, which is why a sizeable city, irrigated fields and vineyards can exist in such dry country.",
+  "immersive": "From Riverside Park the North and South Thompson can be seen joining below brown, open hills. By July the grass has dried, and afternoon heat is close to 30 °C on an ordinary day. In January the same valley is often roofed with cloud, the grass pale and the streets lightly snowed. A short trip uphill changes it again, to pine, then fir, then deep snow at Sun Peaks.",
+  "feel": "The country around Kamloops looks closer to the dry valleys of Washington and Oregon than to the coastal forest many people picture in British Columbia, and it shares plants with them: big sagebrush, ponderosa pine and prickly pear. Summers are hot, dry and bright. Winters are cold and cloudy, with modest snow in the valley.",
   "seasons": {
-   "winter": "Cold, grey and dry — afternoons near 2°C, nights a few degrees below freezing, and long spells of low cloud and fog trapped in the valley, broken by cold snaps of arctic air. Snow is light compared with the mountains, and skiers head up to Sun Peaks, where the sun shines above the cloud.",
-   "spring": "Fresh and warming — afternoons rising from about 11°C in March to 22°C by late May, the hills turning briefly green and dotted with wildflowers, and the rivers swelling with snowmelt from the mountains. Rain is light, and the dry season is never far away.",
-   "summer": "Hot, dry and blazing — afternoons near 29°C and often above 35°C, nights around 14°C, and very little rain. The rivers and lakes are the escape, with fishing for rainbow trout and swimming in the lakes around the city. Wildfire smoke and record heat waves have become common.",
-   "autumn": "Mild and golden — September afternoons near 23°C cooling to about 5°C by November, cottonwoods turning gold along the rivers, and clear, calm days before the first snow. The salmon return up the Thompson in early autumn."
+   "winter": "Afternoons near 2 °C and nights near −5 °C, mostly under cloud, with occasional outbreaks of Arctic air far colder than that. Snow in the city is light compared with the mountains, and skiers head up to Sun Peaks.",
+   "spring": "Afternoons rise from about 10 °C in March to 21 °C in May. Rain is light until May, and the rivers swell with mountain snowmelt from May onward.",
+   "summer": "July afternoons average about 29 °C, with about seven days a year above 35 °C in the climate record and nights near 14 °C. June brings the most rain. Rivers and lakes are the relief, and smoke can spoil weeks in a bad fire year.",
+   "autumn": "September afternoons average about 22 °C, falling to about 6 °C by November. The first snowfall at the airport comes on 12 November on average, and sockeye return to the Adams River around mid-October."
   },
   "contrasts": [
    {
-    "label": "Sun Peaks (≈45 km NE, ≈1,500 m higher)",
-    "note": "Up at the ski resort in the mountains, winters bring deep snow and summer afternoons run much cooler."
+    "label": "Sun Peaks (about 39 km NE, base about 850 m higher)",
+    "note": "The ski resort reports about 5.6 m of snowfall a year, against about 63 cm at Kamloops Airport."
    },
    {
-    "label": "Vancouver (≈250 km SW, on the coast)",
-    "note": "On the wet side of the Coast Mountains, Vancouver gets more than four times Kamloops's rain, with milder winters and cooler summers."
+    "label": "Vancouver (about 250 km SW, on the coast)",
+    "note": "Vancouver’s airport gets more than four times the precipitation of Kamloops’s (1991–2020 normals), with milder winters and cooler summers."
    }
   ],
   "history": [
-   "Late on 8 May 1906, three masked men stopped a Canadian Pacific Railway train at a place called Ducks, east of Kamloops, and robbed the mail car. Their leader was a soft-spoken, silver-haired American named Bill Miner, who had spent much of his life in prison for robbing stagecoaches and trains and was famous for his politeness to his victims. This time, the robbers missed the money and got away with only about fifteen dollars. They were tracked down and arrested by the Royal North-West Mounted Police and the BC Provincial Police a few days later, and Miner was sentenced to life in prison. The next year he escaped from the penitentiary in New Westminster, perhaps with help from people who had come to admire the Gentleman Bandit, and fled to the United States.",
-   "The meeting of the North and South Thompson rivers has been the heart of Secwépemcúl'ecw, the territory of the Secwépemc, or Shuswap, people, for thousands of years; Tk'emlúps, the name from which Kamloops comes, means the meeting of the waters. Fur traders built a post here in 1812, and it became the Hudson's Bay Company's Fort Kamloops. In 1862 a party of settlers called the Overlanders, who had travelled from Ontario across the prairies and the Rockies, arrived at Kamloops after a gruelling journey; one of them, Catherine Schubert, gave birth to a daughter the day after they arrived. The Canadian Pacific Railway reached Kamloops in 1885, and the town grew as a ranching and railway centre.",
-   "In 1890 the Kamloops Indian Residential School opened on the Tk'emlúps reserve, and it became one of the largest residential schools in Canada, where thousands of Indigenous children were taken from their families. It operated until 1978. In May 2021 the Tk'emlúps te Secwépemc announced that ground-penetrating radar had detected about 200 potential unmarked burials on the school grounds, a finding that shook Canada and led to a national reckoning with the residential school system. Today Kamloops is a regional centre for the interior of British Columbia."
+   "The meeting of the North and South Thompson rivers lies in Secwepemcúl̓ecw, the territory of the Secwépemc (Shuswap) people. The city’s name is an anglicised form of Tk’emlúps, “meeting of the waters”. People have lived in this watershed for a very long time: human remains from the Gore site near Pritchard, up the South Thompson, date to about 8250 BCE. Fur traders came in 1811, when David Stuart wintered with the Secwépemc, and in May 1812 Alexander Ross set up a post that later became known as Fort Kamloops.",
+   "In 1862 smallpox, spreading from Victoria, struck the Interior. About two-thirds of the Secwépemc died, and colonists took over traditional lands in the aftermath. Gold rushes and then the Canadian Pacific Railway, whose track reached Kamloops from the west in 1885, brought newcomers; the Chinese community, many of whose members had built the railway, numbered up to 400 by 1890. The City of Kamloops was incorporated in 1893 with about 500 residents. Peter Wing, born here in 1914, was elected mayor in 1966 and served three terms.",
+   "The Kamloops Indian Residential School opened in 1890 under a policy of forced assimilation and closed in 1978; its enrolment peaked at 500 in the 1950s. Children were punished for speaking their languages, and the National Centre for Truth and Reconciliation has documented 51 students who died. In May 2021 Tk’emlúps te Secwépemc announced that ground-penetrating radar had found probable unmarked graves, later put at about 200. Only excavation could confirm them. The Nation said in 2024 that its investigation was continuing in confidence, and The Globe and Mail reported in May 2026 that no human remains had been found.",
+   "The modern city grew by joining communities on both rivers, with North Kamloops in 1967 and Brocklehurst, Valleyview, Westsyde and others in 1973. Cariboo College opened in 1970, spending its first year in the residential school’s buildings, and became today’s Thompson Rivers University. Health care, education, transport, forestry and mining now support the city, which counted 97,902 people in 2021."
   ],
   "deepTitle": "Where rivers meet",
   "deep": [
-   "Bill Miner had been released from San Quentin in California in 1901 after serving more than twenty years for stagecoach robbery. He moved to British Columbia, where he lived under the name George Edwards and became popular with local ranchers. He is often credited with coining the phrase Hands up! during his robberies. After his escape in 1907, he returned to the United States, where he robbed another train and was caught again. He died in a Georgia prison in 1913. His story inspired the 1982 Canadian film The Grey Fox.",
-   "The Overlanders of 1862 were a group of about 150 settlers who set out from Ontario to reach the gold fields of the Cariboo. Their journey across the prairies and the Rockies took months, and some drowned rafting down the Fraser and Thompson rivers. Catherine Schubert, who made the journey with three small children while pregnant, became a legend, and her daughter Rose was one of the first children of European descent born in the interior of British Columbia.",
-   "Kamloops trout, a strain of rainbow trout, are famous among anglers for their fighting spirit, and the region has hundreds of lakes stocked with them. Kamloops calls itself the Tournament Capital of Canada for the many sports events it hosts, and its dry, sunny climate has made it a centre for outdoor recreation, from mountain biking in the hills to skiing at Sun Peaks.",
-   "The 2021 announcement at the Kamloops Indian Residential School led to searches at other residential school sites across Canada and to a new national day of observance, the National Day for Truth and Reconciliation, held each year on 30 September. The Tk'emlúps te Secwépemc continue to investigate the site and to support survivors and their families."
+   "Bill Miner, an American stagecoach robber released from San Quentin in 1901, moved to British Columbia and lived as George Edwards. In May 1906 his gang boarded a Canadian Pacific train at Ducks, now Monte Creek, east of Kamloops, and had it stopped about 7 km farther west. They robbed the wrong car and left with fifteen dollars and a bottle of kidney pills. A posse arrested them near Douglas Lake, and the trial in Kamloops became a sensation. Miner escaped from the New Westminster penitentiary in 1907; the 1982 film The Grey Fox tells his story.",
+   "The valley has not always drained the way it does now. Between about 13,000 and 10,000 BCE ice dammed the Thompson into long, deep lakes, and their water ran east toward the Columbia. The last of them, Glacial Lake Deadman, emptied in a sudden flood when its ice dam failed. After that the Thompson flowed to the Fraser. Silt cliffs along Kamloops Lake still show old lake beds about 100 m above today’s water.",
+   "Nicola, an Okanagan chief who also held authority at Kamloops, was one of the most influential leaders in the Interior during the fur trade. Traders once left him in charge of a post for a whole winter. In 1858, when armed parties of gold seekers came north and some raided Indigenous food stores, he confronted one group at Kamloops, demanded that the guilty be punished, and then rode with the party to the Fraser. He died around 1859.",
+   "Paul Lake, northeast of the city, originally had no fish. Rainbow trout were stocked and thrived, and when small redside shiners were later introduced by accident, the contest between the two species became a subject of study for the biologist P. A. Larkin and his students. The lake is believed to be named for Jean Baptiste Lolo, known as St. Paul, an interpreter at Fort Kamloops. The local strain is still called the Kamloops rainbow trout.",
+   "West of the city, at Tranquille on Kamloops Lake, a tuberculosis sanatorium was built in 1907. A small community grew around it, with gardens, houses, a farm, a fire department and an auditorium. The tuberculosis hospital closed in 1958, and the site reopened the next year as a psychiatric institution, which closed in 1983. Later plans to turn it into a resort called Padova City were never completed."
   ]
  },
  "hero": {
   "file": "Kamloops summer sunset (52782962539).jpg",
-  "alt": "Summer sunset over the dry Thompson country at Kamloops"
+  "alt": "Sunset over Kamloops, British Columbia, photographed on 29 July 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Royal Inland is a tertiary hospital in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Inland_Hospital",
+    "quote": "tertiary acute care hospital located in Kamloops, BC",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Daily scheduled flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops_Airport",
+    "quote": "The airport has daily scheduled flights to four destinations in Canada",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "97,902 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops",
+    "quote": "Kamloops had a population of 97,902",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "November 2021 washouts on the Coquihalla",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_5",
+    "quote": "several large washouts at multiple points along the highway",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Apartment vacancy 1.2% in October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.castanetkamloops.net/news/Kamloops/596901/Despite-hundreds-of-new-units-added-in-2025-Kamloops-vacancy-rates-declined-and-apartment-rents-continued-to-rise-CMHC",
+    "quote": "1.2 per cent, down from 1.4 per cent in 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "47.3 °C on 29 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave",
+    "quote": "47.3 °C (117.1 °F) on June 29",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "8.0 days a year above 35 °C, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1163780&dispBack=0",
+    "quote": "> 35 °C | 0.0 | 0.0 | 0.0 | 0.0 | 0.14 | 0.89 | 4.4 | 2.6 | 0.0 | 0.0 | 0.0 | 0.0 | 8.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last spring frost 25 April",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1163780&dispBack=0",
+    "quote": "Average Date of Last Spring Frost | Apr 25",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "12 thunderstorm days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1163780&dispBack=0",
+    "quote": "Thunderstorms | 0.0 | 0.0 | 0.07 | 0.27 | 1.4 | 2.8 | 3.2 | 2.7 | 1.2 | 0.13 | 0.10 | 0.0 | 12.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Most of the flow comes in the May to July freshet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops_Lake",
+    "quote": "over 60% occurring in the early summer during freshet (May to July)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "33 full days above the objective by 20 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://cfjctoday.com/2021/08/20/wildfire-smoke-has-been-thicker-lingered-longer-over-kamloops-this-year-than-any-in-recent-memory-province",
+    "quote": "there have been 33 full days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "White Rock Lake fire destroyed Monte Lake and part of the city was under evacuation order",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires",
+    "quote": "part of the city of Kamloops placed under evacuation order",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 318 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 318.3 datasheet value",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Sun Peaks averages about 5.6 m of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sun_Peaks_Resort",
+    "quote": "receives an average of 5.6 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Lac du Bois soils are predominantly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lac_du_Bois_Grasslands_Protected_Area",
+    "quote": "The soils of this region are predominantly alkaline",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Four wineries since 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops",
+    "quote": "four wineries have been established in the Thompson Valley wine region",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Bush Creek East burned large parts of the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tsútswecw_Provincial_Park",
+    "quote": "large portions of the park were burned by the Bush Creek East forest fire",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "McLure fire destroyed 72 homes in 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Barriere,_British_Columbia",
+    "quote": "destroyed 72 homes and 9 businesses",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Gore site remains date to 8250 BCE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_River",
+    "quote": "The human remains date to 8250 BCE",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "About two-thirds of the Secwépemc died in 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops",
+    "quote": "About two-thirds of the Secwepemc died during the epidemic",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "NCTR has documented 51 students who died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops_Indian_Residential_School",
+    "quote": "had officially documented 51 students who died at the school",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Miner escaped in 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Miner",
+    "quote": "Miner escaped in 1907 and was never recaptured in Canada",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Paul Lake originally had no fish",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paul_Lake_Provincial_Park",
+    "quote": "Originally without fish, Paul Lake was stocked with rainbow trout",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Tuberculosis sanatorium built in 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tranquille_Sanatorium",
+    "quote": "built in 1907 to treat tuberculosis",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Gang members boarded at Ducks and had the train stopped about 7 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Creek",
+    "quote": "boarded the tender of a westbound CP passenger train at Ducks",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Lightning lit two fires below the Juniper Ridge neighbourhood on 1 July 2021 and homes there and in Valleyview were evacuated; no structures were lost.",
+    "now": "Lightning on 1 July 2021 set fire to the hillside between the Juniper Ridge and Valleyview neighbourhoods and homes were evacuated; CTV reported no structures lost.",
+    "why": "Repeated search describes a lightning strike on the hillside between the two neighbourhoods; the damage statement is now attributed."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and parts of the city still stand on the Thompson floodplain.",
+    "now": "and more than 60% of the Thompson’s yearly flow still arrives in the freshet of May to July.",
+    "why": "The floodplain sentence had no opened source; replaced with the freshet share from the Kamloops Lake article."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "regional projections point to less summer rain by the 2080s",
+    "now": "regional projections lean towards drier summers",
+    "why": "The dated figure could not be confirmed."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In April 2017 pooling water destabilised a hillside north of the centre and 22 people in nine homes on Ramage Road were ordered out; heavy rain sent a mudslide into Westsyde in July 2025.",
+    "now": "In April 2017 a spring-fed hillside north of Rayleigh began to move, and 22 people in nine homes on Ramage Road were ordered out until 19 May. A mudslide also hit the Westsyde area on 19 July 2025.",
+    "why": "Reports place the slope north of Rayleigh and blame a spring; the cause of the 2025 slide was not confirmed."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "On the hillsides, pooled water can loosen the ground, as it did above Ramage Road in 2017.",
+    "now": "On the hillsides, water can loosen the ground, as a spring did above Ramage Road in 2017.",
+    "why": "Reports blame a spring, not pooled water."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "the Sparks Lake fire burned roughly 900 km² northwest",
+    "now": "the Sparks Lake fire burned an estimated 960 km² northwest",
+    "why": "The cited article gives an estimated 959 square kilometres."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "lightning started fires below Juniper Ridge that forced evacuations inside city limits. No structures were lost there.",
+    "now": "lightning started a fire below Juniper Ridge that forced evacuations inside city limits. CTV reported no structures lost there.",
+    "why": "Attribution added; one hillside fire per the reports."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "The 2023 Bush Creek East fire burned more than 80% of Tsútswecw Provincial Park, so check access.",
+    "now": "The Bush Creek East fire burned large parts of Tsútswecw Provincial Park in August 2023, so check access.",
+    "why": "The opened park article says large portions; the 80% figure had no source."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Chardonnay and the hardier Marquette and Maréchal Foch",
+    "now": "Chardonnay, Marquette and Maréchal Foch",
+    "why": "Relative hardiness is not in the source."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "About 63 cm of snow falls in a year there (1991–2020 normals), with snow on the ground for about 46 days.",
+    "now": "About 63 cm of snow falls in a year there (1991–2020 normals); the climate record has snow on the ground for about 46 days.",
+    "why": "The 46 days come from the grid, not the airport."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Chinese railway workers and merchants had a community of up to 400 people by 1890.",
+    "now": "the Chinese community, many of whose members had built the railway, numbered up to 400 by 1890.",
+    "why": "Merchants are not mentioned in the source."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "No remains had been confirmed in the accounts consulted for this profile, and the Nation has kept its investigation confidential.",
+    "now": "Only excavation could confirm them. The Nation said in 2024 that its investigation was continuing in confidence, and The Globe and Mail reported in May 2026 that no human remains had been found.",
+    "why": "Updated from the opened article, which carries the 2024 and 2026 reports."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "has the 2050s about 2.2 °C warmer than 1961–1990, with about 24 more frost-free days a year. That is a regional median, not",
+    "now": "has the 2050s about 1.8 °C warmer than 1961–1990, within a range of 1.1 to 2.7 °C. That is a regional figure, not",
+    "why": "The repeated search quotes the summary table as +1.8 °C (1.1 to 2.7); the frost-free figure was not found."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "about 3.4 °C warmer than 1961–1990. It suggests roughly 10% less summer precipitation and about 10% more in the other seasons, a poor combination",
+    "now": "about 2.7 °C warmer than 1961–1990, within a range of 1.6 to 4.4 °C. Its seasonal figures lean towards drier summers and wetter winters, a poor combination",
+    "why": "The repeated search quotes +2.7 °C (1.6 to 4.4); the 2080s precipitation figures could not be confirmed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "was": "About 2.2 °C warmer by the 2050s and 3.4 °C warmer by the 2080s than in 1961–1990 (regional medians).",
+    "now": "About 1.8 °C warmer by the 2050s and 2.7 °C warmer by the 2080s than in 1961–1990 (regional figures).",
+    "why": "Same table values."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "was": "Roughly 10% less by the 2080s in the regional median; the 2050s signal is less certain.",
+    "now": "The regional summary leans towards drier summers, but the size of the change could not be checked against the document.",
+    "why": "The 2080s figure was not confirmed."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "In May 1906 his gang stopped a Canadian Pacific train at Ducks, now Monte Creek, east of Kamloops. They uncoupled the wrong car",
+    "now": "In May 1906 his gang boarded a Canadian Pacific train at Ducks, now Monte Creek, east of Kamloops, and had it stopped about 7 km farther west. They robbed the wrong car",
+    "why": "The train was boarded at Ducks but stopped at Mile 116, west of the Monte Creek crossing; the express car was left behind by mistake."
+   },
+   {
+    "field": "history.history.3",
+    "was": "spending its first year partly in the residential school’s buildings",
+    "now": "spending its first year in the residential school’s buildings",
+    "why": "The university article says the college opened in facilities at the school; “partly” is not in it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "regional projections lean towards drier summers",
+    "now": "a regional summary projects about 9% less summer precipitation by the 2050s",
+    "why": "A repeat search gives the figure in the regional table."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "That is a regional figure",
+    "now": "Its median has about 9% less summer and 7% more winter precipitation, changes it calls modest beside past variability. These are regional figures",
+    "why": "The repeat search quotes these medians for the 2050s."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": " Its seasonal figures lean towards drier summers and wetter winters, a poor combination for grassland and forest that already dry out in July and August.",
+    "now": " Its seasonal rain and snow figures for that decade could not be confirmed, so none are given. More heat alone would dry out grassland and forest sooner in July and August.",
+    "why": "No 2080s seasonal precipitation figure was found; the lean is given for the 2050s only."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "The regional summary leans towards drier summers, but the size of the change could not be checked against the document.",
+    "now": "About 9% less by the 2050s in the regional median, against 1961–1990.",
+    "why": "The regional table gives a 2050s figure."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "['rain-shadow-sanctuary', 'high-desert-escape']",
+    "now": "['rain-shadow-sanctuary']",
+    "why": "high-desert-escape removed: the city lies on a valley floor at about 345 m, which is not high desert."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate from the coldest night of an average year.",
+    "now": "Zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s own rating.",
+    "why": "Labelled so that it is not read as the federal zone."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate from",
+    "now": "Hardiness zone 6a is an estimate on the US scale from",
+    "why": "Same label."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "About 24 more frost-free days a year by the 2050s in the regional median.",
+    "why": "No source found for the 24-day figure."
+   }
+  ]
  }
 }

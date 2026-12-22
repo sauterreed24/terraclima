@@ -11,24 +11,22 @@
   "lat": 59.5786,
   "lon": -133.6896,
   "elevationM": 670,
-  "reliefContext": "Remote northern lake basin east of the Coast Mountains, with glacier-fed Atlin Lake moderating a subarctic interior setting.",
-  "biome": "Boreal spruce, dry interior slopes, and cold mountain lake shore",
-  "koppen": "Dfc",
+  "reliefContext": "Atlin sits on the eastern shore of Atlin Lake at an elevation of about 670 m, just above a lake surface at 669 m. Atlin Mountain, 2,046 m, stands about 12 km west-southwest across the water in the Coast Mountains, and the Teslin Plateau, with its volcanic cones, lies to the east. The Juneau Icefield feeds the lake’s southern end.",
+  "biome": "Boreal white and black spruce forest near the lake, with spruce–willow–birch above it and alpine tundra on the heights",
+  "koppen": "Dsc",
   "archetypes": [
    "lake-moderated",
    "subarctic-continental",
-   "frost-hollow",
-   "high-desert-escape"
+   "rain-shadow-sanctuary"
   ],
   "drivers": [
    "continentality",
-   "river-moderation",
-   "cold-air-drainage",
-   "orographic-lift"
+   "rain-shadow",
+   "lake-effect"
   ],
-  "summaryShort": "A remote lake-country microclimate: dry northern light, severe winter, brief vivid summer, and a giant cold lake softening the edges.",
-  "summaryImmersive": "Atlin is for people who mean it when they say they want remote. The town sits beside a long, glacier-fed lake in a northern rain-shadow pocket, so the air is clearer and drier than many coastal BC places while winter still arrives with subarctic force. Summer is short but bright, with mountain lake light, long evenings, and cool nights. The climate is not broadly easy; it is particular, beautiful, and logistical. The lake moderates, but it does not erase darkness, distance, or cold.",
-  "whyDistinct": "Atlin Lake adds thermal inertia inside a northern interior basin, while the Coast Mountains strip moisture from Pacific flow. The result is a dry, lake-moderated subarctic settlement climate with sharper seasonal contrast than coastal BC and softer edges than treeless interior basins.",
+  "summaryShort": "A gold-rush town on British Columbia’s largest natural lake, reached by one road from Yukon, with long winters and a short, cool, very light summer.",
+  "summaryImmersive": "Around the June solstice the sun is up for more than 18 hours over Atlin Lake, and a July afternoon averages only about 18 °C. The town stands on the eastern shore of a lake 137 km long and up to 289 m deep, with Atlin Mountain across the water and the Juneau Icefield feeding the southern end. The Coast Mountains take much of the Pacific’s rain and snow, so the shore is far drier than Juneau. Winter is the long season: January nights average near −16 °C, and in January 1996 the town station reached −47 °C. About 550 people live here, counting the Taku River Tlingit reserves. Groceries, a clinic and a school are in town, but the hospital is in Whitehorse, and the only road out runs north through Yukon.",
+  "whyDistinct": "Two influences meet at Atlin. The Coast Mountains stand between it and the Pacific, so it receives about 457 mm of precipitation a year in the grid record, and less at the town gauge, against about 2,572 mm in Juneau on the coast. A deep lake also lies along its western side. In the record Atlin’s nights run milder than Whitehorse’s from September to March, by about 3.5 °C in November and in January, while its July afternoons are about 2.5 °C cooler. That pattern is what a big lake would produce, though Atlin’s position nearer the Pacific probably contributes, and nobody has measured the lake’s share here.",
   "climate": {
    "tempHighC": [
     -8,
@@ -73,18 +71,18 @@
     30
    ],
    "snowCm": [
-    35,
-    28,
-    20,
-    8,
-    1,
+    41.6,
+    22.7,
+    19.6,
+    5.7,
+    0.5,
     0,
     0,
     0,
-    3,
-    12,
-    28,
-    35
+    0.4,
+    9.7,
+    28.7,
+    31.2
    ],
    "sunshinePct": [
     52,
@@ -116,95 +114,108 @@
    ],
    "annualPrecipMm": 404,
    "frostFreeDays": 90,
-   "hardinessZone": "3a",
+   "hardinessZone": "3b",
    "diurnalSummerC": 12,
    "diurnalWinterC": 9
   },
   "soil": {
-   "texture": "Glacial till, gravelly loam, and lake alluvium",
+   "texture": "Not mapped in the sources used; probably gravelly glacial and stream deposits, with finer lake sediment near the shore (editor’s estimate)",
    "drainage": "good",
    "phRange": [
     5.8,
-    7
-   ],
-   "organicMatterPct": [
-    2,
-    6
+    7.5
    ],
    "waterHolding": "moderate",
-   "notes": "Cold soils, slope, and drainage determine usable garden pockets."
+   "notes": "No soil survey for the townsite was found, so the texture, drainage and pH range here are an editor’s estimate from glaciated terrain and the gold-bearing gravels of nearby Pine Creek. The Tlingit name of the island just west of town, Wéinaa X’áat’i, refers to alkali found in the area’s soil, so test a plot before liming it."
   },
   "growability": {
    "score": 32,
-   "hardinessZone": "3a",
+   "hardinessZone": "3b",
    "growsWell": [
     "Potatoes",
-    "Hardy greens",
-    "Rhubarb",
+    "Kale and other hardy greens",
     "Peas",
-    "Cold-tolerant berries"
+    "Turnips and carrots",
+    "Rhubarb"
    ],
    "tricky": [
-    "Tree fruit",
-    "Warm-season crops",
-    "Anything needing a long frost-free season"
+    "Tomatoes, peppers and squash outdoors, with only about 227 growing degree days (base 10 °C) in the grid record and about 292 at the town station",
+    "Tree fruit, given coldest nights near −35 °C in an average year",
+    "Tender seedlings before mid-June, because in half of all years the station freezes on or after 6 June"
    ],
-   "homeGarden": "Use raised beds, wind shelter, and long-day crops; the growing season is vivid but unforgiving."
+   "orchard": "No commercial orchard or vineyard was found in any source, and the climate record argues against one: about 227 growing degree days (base 10 °C) in a season and a coldest night near −35 °C in an average year.",
+   "homeGarden": "The grid record gives about 113 frost-free days. The town station is less generous: in Environment Canada’s frost table (records from 1906 to 2006) half of all years have a freeze on or after 6 June and another by 8 September, a gap of about 92 days, and one year in ten freezes on or after 25 June. Cool-season crops fit that window, helped by long June days; use a greenhouse or row cover for anything tender. A BC Centre for Disease Control food project reports that gardens matter for fresh food in Atlin."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In June 2025 the province put an area along the Atlin Road, about 25 km north of town, on evacuation alert for the Glacier Creek wildfire; the alert was lifted on 30 June. That road is the town’s only one, so a fire beside it can cut off the town without reaching the houses."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "low",
+    "trend": "mixed",
+    "note": "No dated flood in the townsite was found. The wettest five days of an average year bring about 35 mm in the grid record, and the station’s wettest day was 54 mm on 29 November 1988. The lake lies only a few metres below town, and when a weir was proposed at its outlet, residents objected that higher water could flood and erode the shore."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Spring is the dry season, with about 18 mm in April and a longest dry spell of about 28 days in an average year. Snow on the ground for about 205 days and a glacier-fed lake offset that, though gardens need watering in May and June."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station’s record high is 31 °C, reached on 19 June 2004 and again on 30 July 2009. Its 1991–2020 normals give about 27 days a year above 20 °C, and the grid record shows no days above 35 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −35 °C. The station fell to −47 °C on 19 January 1996, a day whose high was −42 °C, and its all-time low is −50 °C on 26 December 1917. The 1991–2020 normals give about 30 nights a year below −20 °C."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "No count of smoky days for Atlin was found, so this level is an editor’s estimate. In June 2025 the Glacier Creek wildfire put an area about 25 km north of town on evacuation alert, so fires do burn close by."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The station averages about 160 cm of snowfall a year (1991–2020), and about nine days a year bring 5 cm or more. The heaviest day in that period was 34 cm on 1 November 2020. Residents told a 2025 energy study that winter power cuts can be long and dangerous."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "low",
+    "trend": "mixed",
+    "note": "No dated slide affecting the town was found. The known unstable ground is across and down the lake: a rock glacier lies on the east side of Atlin Mountain, and on 6 June 2018 a kilometre-sized piece of the Llewellyn Glacier broke into the lake far to the south."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at an elevation of about 670 m, with the Coast Mountains between the town and tidewater at Juneau, about 148 km away; no sea-level or storm-surge exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 80,
-    "summerHighDeltaC": -4,
-    "winterLowDeltaC": 5,
-    "note": "vs more exposed Yukon interior basins; the lake softens extremes but keeps nights cool."
+    "radiusKm": 150,
+    "summerHighDeltaC": -2.4,
+    "winterLowDeltaC": 3.4,
+    "growingSeasonDeltaDays": 11,
+    "note": "Compared with Whitehorse in the same grid record: cooler summer afternoons, milder winter nights and about 11 more frost-free days."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "whitehorse-yt",
     "label": "Whitehorse, YT",
-    "note": "Larger and drier urban anchor with more continental basin behavior."
+    "note": "About 148 km north-northwest, and the service city for Atlin. Its climate record is drier, about 285 mm a year against 457 mm, with colder January nights near −19 °C and warmer July afternoons near 21 °C."
    },
    {
-    "label": "Coast Mountains west of Atlin",
-    "note": "Much wetter, snowier, and more maritime."
+    "placeId": "juneau-ak",
+    "label": "Juneau, AK",
+    "note": "About 148 km south-southwest, across the icefield on tidewater: about 2,572 mm of precipitation a year, January nights near −3 °C rather than −16 °C, and about 189 frost-free days."
+   },
+   {
+    "label": "Llewellyn Glacier",
+    "note": "About 59 km south-southwest, in the provincial park at the head of the lake. It is the second-largest glacier of the Juneau Icefield and covers about 711 km², where the Coast Mountains’ snow collects."
    }
   ],
   "scores": {
@@ -216,174 +227,749 @@
    "tradeoff": 70
   },
   "liveSignals": {
-   "costPressure": 32,
-   "accessFriction": 78,
-   "note": "Atlin's ~400-person lake village is genuinely remote: Whitehorse is hours away, winter darkness is severe, and healthcare and supply logistics are the lived-friction story behind the northern lake comfort.",
+   "costPressure": 45,
+   "accessFriction": 80,
+   "note": "Atlin has a townsite population of 219 and a single road out, about 92 km to the Tagish Road in Yukon. The health centre is nurse-led, with visiting physicians once or twice a month; the nearest general hospital and scheduled flights are in Whitehorse, about 148 km away in a straight line. The cost figure is an editor’s estimate within Canada: residents told a provincial food-cost project that freight makes groceries expensive at the two small stores, and only 129 of the townsite’s 279 dwellings had permanent residents in 2021.",
    "sources": [
     {
-     "label": "ECCC Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Atlin, British Columbia (census, health care, road, electricity)",
+     "url": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia"
     },
     {
-     "label": "British Columbia — rural and northern community services",
-     "url": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services"
+     "label": "Wikipedia — Atlin Road",
+     "url": "https://en.wikipedia.org/wiki/Atlin_Road"
     },
     {
-     "label": "Climate Atlas of Canada — northern projections",
-     "url": "https://climateatlas.ca/"
+     "label": "Wikipedia — Whitehorse General Hospital",
+     "url": "https://en.wikipedia.org/wiki/Whitehorse_General_Hospital"
+    },
+    {
+     "label": "BC Centre for Disease Control — Food costing stories: Atlin (search result)",
+     "url": "https://foodcostingstories.bccdc.ca/atlin"
     }
    ]
   },
   "relocationFit": [
    "remote artists",
-   "northern lake people",
-   "summer field workers",
-   "heat-refuge absolutists"
+   "people used to northern winters",
+   "boaters and anglers",
+   "small-town volunteers"
   ],
   "travelFit": [
    "Atlin Lake",
-   "glacier views",
-   "aurora",
+   "glacier country by boat or aircraft",
+   "gold-rush history",
    "long-day summer paddling"
   ],
-  "whoWouldLove": "People who want a quiet northern lake town, real solitude, and light that feels almost arctic in summer.",
-  "whoMightNot": "Anyone needing easy healthcare, mild winter, cheap logistics, or a long garden season.",
+  "whoWouldLove": "People who want a very small lake town with a gallery, a museum and a July music festival, who like cool summers and June evenings that hardly darken, and who can fix things themselves in winter.",
+  "whoMightNot": "Anyone who needs a hospital, a specialist or a choice of shops close by, anyone worn down by six-hour December days, and gardeners who want tomatoes or fruit trees outdoors.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
-    "name": "Atlin",
+    "name": "Atlin (Wéinaa)",
     "role": "village",
-    "population": "~400",
-    "note": "The lived anchor on the lake shore, with services and remoteness intertwined."
+    "population": "219 in the townsite (2021); 547 with two reserves (provincial figure)",
+    "note": "Largest community of the Stikine Region and home of the Taku River Tlingit First Nation. It is unincorporated, with no municipal government; an improvement district runs water, fire protection and street lighting."
    },
    {
-    "name": "Surprise Lake area",
-    "role": "hamlet",
-    "note": "Nearby upland/lake pockets with colder drainage and more site-specific winter exposure."
+    "name": "Five Mile Point Indian Reserve No. 3",
+    "role": "tribal",
+    "note": "A Taku River Tlingit reserve of about 881 ha on the lake’s eastern shore, about 9 km south of town."
    },
    {
-    "name": "Jakes Corner",
+    "name": "Jakes Corner, Yukon",
     "role": "waypoint",
-    "note": "Road-access reference point toward Yukon, useful for understanding logistics."
+    "note": "Where the road from Atlin meets the Alaska Highway system: the Atlin Road ends on the Tagish Road, about 92 km from town and close to the highway."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Atlin Lake paddling",
+    "label": "Paddle or boat into Atlin/Áa Tlein Téix’i Park",
     "kind": "water",
     "season": "summer",
-    "note": "The lake is the climate moderator and the emotional center of the place."
+    "note": "The park begins about 20 km south of town and covers about 301,140 ha, a third of it under ice. There is no road in and there are no facilities, so most visitors arrive by boat or aircraft, though it is possible to hike in; carry what you need."
    },
    {
-    "label": "Monarch Mountain views",
-    "kind": "vista",
+    "label": "Visit the Atlin Museum and the MV Tarahne",
+    "kind": "historic",
     "season": "summer",
-    "note": "High-relief terrain makes the lake-basin setting legible."
+    "note": "The Atlin Historical Society runs the museum in the town’s original one-room schoolhouse and looks after the Tarahne, the lake boat that carried passengers and freight to Scotia Bay until 1936."
    },
    {
-    "label": "Northern lights",
-    "kind": "stargazing",
-    "season": "winter",
-    "note": "Cold dark-season clarity is part of the appeal and the difficulty."
+    "label": "Hike the old Taku Tram route",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The short rail line between Scotia Bay on Atlin Lake and Taku Landing on Tagish Lake is now a trail inside the park. It starts across the lake, so you need a boat to reach it."
    },
    {
-    "label": "Local arts and summer gatherings",
+    "label": "Go to the Atlin Arts & Music Festival",
     "kind": "culture",
     "season": "summer",
-    "note": "Small-community life is concentrated and seasonal."
+    "note": "Held each July in Tarahne Park, with the Taku River Tlingit First Nation traditionally opening and closing it. It was not held from 2020 to 2023, so check that this year’s edition is going ahead."
+   },
+   {
+    "label": "Fish Atlin Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "The lake holds lake trout, Arctic grayling, Dolly Varden and whitefish. British Columbia’s licence rules and daily limits apply, so read them before you launch."
+   },
+   {
+    "label": "See the courthouse gallery and the Globe Theatre",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The courthouse of 1900 now holds an art gallery, and the Globe Theatre of 1917 has been restored for performances."
    }
   ]
  },
  "experience": {
-  "feel": "Atlin feels like remote northern lake country at the edge of habitation — a glacier-fed lake softening subarctic winters and cool summers in a rain-shadow pocket where the air is clearer and drier than coastal BC, but darkness, distance, and cold remain defining.",
+  "feel": "Cool, dry and wide open. July afternoons average about 18 °C and July nights about 8 °C, while January runs from about −9 °C by day to −16 °C at night. Snow lies on the ground for about 205 days in an average year.",
   "seasons": {
-   "winter": "Severe and luminous — afternoons near −8°C, nights near −17°C, northern lights on clear nights, and a ~400-person village where Whitehorse is hours away and healthcare is the lived-friction story.",
-   "spring": "Fast break-up — lake ice going out, daylight ballooning, and a vivid but brief green-up as afternoons climb from frozen to mild.",
-   "summer": "Brief and bright — highs near 17°C, long evenings on Atlin Lake, mountain light that feels almost arctic, and a growing season vivid but unforgiving at only about 113 frost-free days.",
-   "autumn": "Short and golden — birches turning, the first hard frosts arriving early, and the community concentrating before winter isolation returns."
+   "winter": "Afternoons average near −7 °C and nights near −14.5 °C, with cold spells that can go below −30 °C. January is the snowiest month, with about 42 cm at the town station (1991–2020), and in late December the sun is up for about six hours.",
+   "spring": "Slow to arrive and dry. March afternoons are still near −1 °C, April brings only about 18 mm of precipitation and afternoons near 6 °C, and May reaches about 12 °C while nights hover just above freezing.",
+   "summer": "Afternoons near 17 °C and nights near 6.5 °C, with about 114 mm of rain from June to August. The sun is up for more than 18 hours around the solstice, and the station averages only about 27 days a year above 20 °C.",
+   "autumn": "The wettest season, with about 158 mm. September is the wettest month and still averages about 12 °C by day; in half of all years the station has frozen by 8 September, and by November afternoons are near −3 °C and most precipitation falls as snow."
   },
-  "travelerFit": "Visitors come for Atlin Lake paddling, glacier views, aurora, and long-day summer light in one of BC's most remote lake villages.",
-  "residentFit": "It rewards remote artists, northern lake people, and heat-refuge absolutists who accept ~400-person isolation, severe winter darkness, and no mild-season guarantee.",
-  "texture": "A dry lake-moderated subarctic settlement — the main things to weigh are remoteness, severe winter, limited healthcare, and wildfire smoke reaching northern basins."
+  "travelerFit": "Visitors come for Atlin Lake, trips by boat or aircraft toward the glaciers, fishing, hiking and the gold-rush buildings. Plan it as a road trip through Yukon, and bring warm layers even in July.",
+  "residentFit": "It suits self-reliant people who want a very small community, now with fibre-optic internet and mobile service, and who can accept a nurse-led clinic, a long drive to hospital and nearly seven months of snow cover.",
+  "texture": "The seclusion that keeps Atlin quiet also makes every errand larger. One road, one clinic and a small power system serve the town, so a storm, a fire on the road or a power cut in deep cold matters more here than it would in a city."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Atlin station (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation corrected to GHCN-Daily CAN01200560 (Atlin, 1.4 km, 29 overlapping years); temperature is the grid’s own.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Atlin (climate ID 1200560)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Annual precipitation 361.6 mm, snowfall 160 cm, annual mean 1.4 °C, monthly extremes, day counts and the frost table (records 1906–2006).",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada northern projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Atlin (climate ID 1200560)",
+    "kind": "eccc",
+    "note": "Annual mean 1.1 °C, used only for comparison with 1991–2020.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0"
    },
    {
-    "label": "Natural Resources Canada topographic context",
+    "label": "NOAA NCEI — GHCN-Daily record, Atlin (CAN01200560)",
+    "kind": "noaa",
+    "note": "Daily readings from March 1899 to June 2021, including the January 1996 cold spell.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01200560.csv"
+   },
+   {
+    "label": "Wikipedia — Atlin, British Columbia (history, government, economy, services, climate)",
     "kind": "other",
-    "url": "https://natural-resources.canada.ca/maps-tools-and-publications/maps"
+    "url": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Atlin Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlin_Lake"
+   },
+   {
+    "label": "Wikipedia — Atlin Provincial Park (size, glaciers, ecology, weir proposal, projections)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Llewellyn Glacier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Llewellyn_Glacier"
+   },
+   {
+    "label": "Wikipedia — Juneau Icefield (glacier retreat)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juneau_Icefield"
+   },
+   {
+    "label": "Wikipedia — Atlin Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlin_Mountain"
+   },
+   {
+    "label": "Wikipedia — Atlin Road (distances, 1949 construction)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlin_Road"
+   },
+   {
+    "label": "Wikipedia — Pine Creek (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pine_Creek_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Taku River Tlingit First Nation (reserves)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taku_River_Tlingit_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Atlin Volcanic Field",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlin_Volcanic_Field"
+   },
+   {
+    "label": "Wikipedia — Whitehorse General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitehorse_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — Whitehorse (coordinates, scheduled flights)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitehorse"
+   },
+   {
+    "label": "BC Centre for Disease Control — Food costing stories: Atlin (search result)",
+    "kind": "other",
+    "url": "https://foodcostingstories.bccdc.ca/atlin"
+   },
+   {
+    "label": "University of Victoria — Atlin Community Report, Northern Regional Energy Dialogues, March 2026 (search result)",
+    "kind": "other",
+    "url": "https://onlineacademiccommunity.uvic.ca/regionalenergydialogues/wp-content/uploads/sites/8890/2026/03/Atlin-Community-Report-FINAL.pdf"
+   },
+   {
+    "label": "ASLO 2026 conference abstract — Subarctic Atlin Lake and diminishing glacial inputs (search result)",
+    "kind": "academic",
+    "url": "https://aslo.secure-platform.com/2026/solicitations/18/sessiongallery/2650/application/10285"
+   },
+   {
+    "label": "Environment and Climate Change Canada — Canada’s Changing Climate Report 2026, chapter 6, cryosphere (search result)",
+    "kind": "eccc",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/science-technology/changing-climate-report-2026/cccr-chapter-6-en.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:ATLIN, BRITISH COLUMBIA.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:ATLIN,_BRITISH_COLUMBIA.jpg"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is grounded in ECCC northern normals and terrain context, but station sparsity and local lake effects require on-site verification.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Precipitation was corrected to the Atlin station 1.4 km away, and for 1991–2020 the corrected grid agrees with it (363 mm against the station’s 362 mm). The 457 mm for 1996–2025 is about 26% higher because of very wet grid values for 2021–2025, which cannot be checked: the station’s daily record ends in June 2021. The town gauge is the better guide. The grid cell also stands about 39 m higher than the town, and the station’s July afternoons are about 0.9 °C warmer. Snowfall, extremes and day counts are the station’s 1991–2020 normals. Growing warmth and the frost-free season differ too: about 227 growing degree days and 113 frost-free days in the grid, about 292 and 92 at the station. Both sources give Köppen Dsc, but the grid only just does, and Dfc is a near neighbour. Zone 3b is an estimate from the coldest night of an average year, on the US scale and close to 4a, not the Canadian federal map value, which could not be opened. Day length is calculated from latitude. Soil values, risk levels and scores are editorial, and the food-cost, power-cut, lake-ice and glacier-loss statements rest on search results.",
   "climateChange": {
-   "outlook2050": "Warmer winters and longer shoulder seasons, with wildfire smoke and glacier-fed hydrology changes increasing.",
-   "outlook2100": "Lake and glacier systems shift while the settlement remains cold-season limited.",
+   "outlook2050": "The town station’s annual mean rose from 1.1 °C in the 1981–2010 normals to 1.4 °C in those for 1991–2020. A 2026 federal assessment reports that lake ice has shortened by one to four weeks in parts of the country, British Columbia among them, and expects further shortening across Canada. No projection for the townsite in 2050 is used here.",
+   "outlook2100": "A 2011 study by the Pacific Climate Impacts Consortium for the Atlin–Taku area found that yearly snowfall could fall by as much as 40% by 2100 as more precipitation arrives as rain, and that lake levels may drop. A 2026 conference abstract gives a prediction that the glaciers feeding the lake will be about 60% gone by then.",
    "keyShifts": [
     {
-     "variable": "Winter cold",
-     "direction": "down"
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the grid record, January nights in 1996–2025 averaged about 1.0 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Smoke",
-     "direction": "up"
+     "variable": "Glacier ice feeding the lake",
+     "direction": "down",
+     "note": "The Llewellyn Glacier has retreated about 2,800 m; a 2026 abstract projects about 60% of the ice feeding the lake gone by 2100."
     },
     {
-     "variable": "Glacier melt timing",
-     "direction": "mixed"
+     "variable": "Snowfall",
+     "direction": "down",
+     "note": "Up to 40% less a year by 2100 in the 2011 regional study."
+    },
+    {
+     "variable": "Lake ice duration",
+     "direction": "down",
+     "note": "Shorter by one to four weeks in several parts of Canada, including British Columbia; not measured for Atlin here."
     }
    ],
-   "resilienceNote": "Heat refuge value is strong, but remoteness, cold, and smoke can dominate livability."
+   "resilienceNote": "Heat is not the worry here: the station recorded nothing above 31 °C between 1899 and mid-2021, when its daily record ends. The weak points are practical. The town depends on one road, a small hydro plant with diesel backup, and a hospital in another jurisdiction, and it has no municipal government to plan for them."
   },
   "deepSections": [
    {
     "id": "atlin-lake-moderation",
-    "title": "A huge cold lake in a dry northern basin",
+    "title": "A deep lake behind the Coast Mountains",
     "paragraphs": [
-     "Atlin Lake is the largest natural lake in British Columbia and is fed by glaciers of the Juneau Icefield. It is cold all year. Near the shore it holds back the first autumn frosts and keeps spring late, and it freezes over in winter.",
-     "The town is in the rain shadow of the Coast Mountains and gets about 460 mm of precipitation a year. Winters are cold and fairly dry, with January nights near −16°C. In summer the afternoons reach 17 to 18°C, and in June it hardly gets dark."
+     "Atlin Lake is the largest natural lake in British Columbia: about 137 km long, about 6.4 km wide and up to 289 m deep. Water that deep warms and cools slowly. The town stands right on its eastern shore, so the lake’s temperature should reach the houses in every season, cooling June and slowing the slide into winter.",
+     "The record fits that picture. Compared with Whitehorse, Atlin’s October nights are about 1.6 °C milder and its November nights about 3.5 °C milder. Its July afternoons are about 2.5 °C cooler, and its summer day–night swing about 11 °C rather than nearly 13 °C. Atlin also lies closer to the Pacific, so this comparison cannot separate the lake’s effect from the ocean’s.",
+     "The mountains do the drying. Juneau, on the far side of the icefield, receives more than five times the precipitation in the grid record. The town gauge reads lower still than the grid, about 362 mm a year in the 1991–2020 normals against 457 mm, and the newest years explain the gap: for 1991–2020 the same grid averages about 363 mm. Its total jumps once 2021–2025 is counted, after the station’s daily record ended, so no gauge here confirms the rise."
+    ]
+   },
+   {
+    "id": "atlin-long-winter",
+    "title": "A long winter with a mild side",
+    "paragraphs": [
+     "The 1991–2020 normals give Atlin an annual mean of 1.4 °C, unusually mild for this latitude in Canada: the town is among the northernmost in the country with a mean above freezing. Afternoons still stay at or below 0 °C on about 102 days a year, and about 30 nights a year fall below −20 °C.",
+     "Averages hide the cold spells. From 13 to 20 January 1996 every night at the station was −43 °C or colder, and on the 19th the afternoon got no higher than −42 °C. Thaws happen as well: the same station reached 10 °C on 18 January 2009. Heating, vehicles and water lines have to be ready for both.",
+     "Snowfall averages about 160 cm a year at the station, most of it from November to March. It is not a deep-snow town by coastal standards: the average January depth is about 22 cm. But the cover lasts, with snow on the ground for about 205 days a year in the grid record."
     ]
    },
    {
     "id": "atlin-remoteness-filter",
-    "title": "At the end of a 100 km road",
+    "title": "One road, and it goes through Yukon",
     "paragraphs": [
-     "Atlin has a few hundred residents and is reached by a single road, about 100 km long, from the Alaska Highway in Yukon. Whitehorse, about two and a half hours away, has the nearest hospital, airport and large shops. Winter days are short, heating runs for most of the year, and supplies need planning.",
-     "People who live here have chosen the quiet and the distance. The same distance means a long drive for a dentist or a spare part, on a road that can be icy from October to April."
+     "The Atlin Road runs north for about 51 km to the Yukon border and ends on the Tagish Road about 92 km from town, a short distance from the Alaska Highway. The Canadian Army built it in 1949. No other road reaches Atlin, so a British Columbia town gets its groceries, hospital care and airline flights through a neighbouring territory.",
+     "Daily services are small but real. A nurse-led health centre handles primary and emergency care, with physicians visiting from Yukon once or twice a month and giving remote support in emergencies. The school runs from kindergarten to grade 12. Mobile service arrived in December 2024, and fibre-optic internet reached homes in June 2025.",
+     "Power is local too. Since 2009 most of it has come from a hydro plant on Pine Creek owned by the Taku River Tlingit First Nation, which greatly cuts the diesel burned for the town. Diesel generators still cover winter peaks and failures, and rising winter demand has made the town lean on them more."
     ]
    }
   ]
  },
  "history": {
-  "why": "Atlin Lake is a long, glacier-fed body of water on the lee side of the Coast Mountains, so the air is drier than coastal British Columbia and less brutally continental than a treeless Yukon basin. The lake stores cold and delays freeze and breakup, softening the edges of a Dfc climate without erasing darkness, wind, or a short growing season. Whitehorse is larger, drier, and more basin-like; the coast west of the icefields is a different world of snow and rain. Remoteness is part of the climate: the only highway arrives through Yukon, and services thin out as soon as you leave the shore.",
-  "immersive": "Evening light on Atlin Lake lasts, in June, until the idea of night feels theoretical, the water a cold sheet under mountains that still hold snow. Winter is another country: dry cold, aurora, and a town of a few hundred people whose road to anywhere else runs north into Yukon before it can run south. The air is clearer than a coastal rainforest, the silence larger. Gardens happen in raised beds and against south walls. The lake is the reason the settlement exists and the reason it feels less severe than maps of 59°N suggest, without ever becoming gentle.",
+  "why": "Atlin is dry for a place so near the Pacific and mild for a place so far north, and both facts come from its position. The Coast Mountains and the Juneau Icefield stand between the lake and the sea, and the air loses much of its moisture crossing them: Juneau gets about 2,572 mm a year and Atlin about 457 mm in the grid record. On the town’s western side lies a lake up to 289 m deep. Water of that depth gives up heat slowly in autumn and takes it up slowly in spring, which would explain why Atlin’s autumn nights are milder than Whitehorse’s and its summer afternoons cooler. The lake does not cancel the latitude. Nights near −16 °C are normal in January, and in half of all years the last spring freeze comes on or after 6 June.",
+  "immersive": "In late June the sun over Atlin Lake sets for only about five hours, and twilight lasts through the night. The water comes from ice at the lake’s far end, and Atlin Mountain fills the view to the west. Six months later the same shore gets about six hours of sun and nights near −13 °C. The town between those two extremes is small: buildings from the gold rush, a lake boat on the shore, a school, a clinic. The road leaves northward, into Yukon, and it is the way in for almost everything the town does not grow, catch or generate.",
   "seasons": {
-   "summer": "Brief, bright and vivid — afternoons near 18°C, nights cooling to about 7°C, and nearly twenty hours of daylight around the solstice. The lake, fed by glaciers, stays bone-chillingly cold, but the slopes above town blaze with fireweed and the light lingers golden late into the evening. A sudden storm can blow up on the lake in minutes, and smoke from wildfires sometimes drifts in from the north."
+   "summer": "July afternoons average about 18 °C and nights fall to about 7.6 °C. Around the solstice the sun is up for more than 18 hours. In the 1991–2020 normals the station passes 20 °C on only about ten days in July, and July and August each bring about 36 mm of rain there."
   },
   "history": [
-   "In the summer of 1898, while tens of thousands of gold seekers were struggling over the passes toward the Klondike, two prospectors named Fritz Miller and Kenneth McLaren turned off the trail and headed east to a remote lake, following a rumour of gold. They found it in Pine Creek, just above the lake shore, and by the following year several thousand miners had rushed to Atlin, building a boomtown of hotels, saloons and banks in the wilderness. Unlike most gold-rush towns, Atlin never quite died. Its gold creeks are still being worked today, and the town remains one of the most remote communities in British Columbia.",
-   "The lake, called Áa Tlein, the big lake, by the Taku River Tlingit, is the largest natural lake in British Columbia, stretching some 130 km north until its tip crosses into the Yukon. The Tlingit and their ancestors used it for hunting, fishing and travel between the interior and the coast for thousands of years, and their village, Wéinaa, stands on the eastern shore. In the 1920s and 1930s, tourists came by steamer and train from Skagway, Alaska, to stay at the Atlin Inn and cruise the lake aboard the MV Tarahne, a passenger boat that now sits on the shore in town as a museum.",
-   "Atlin is so remote that it is connected to the rest of the world only by a gravel road north to the Alaska Highway in the Yukon, completed in 1950; there is no road south into the rest of British Columbia. In 1973 the province created Atlin Provincial Park, protecting the southern end of the lake and the vast Llewellyn Glacier, part of the Juneau Icefield. Today the town of a few hundred people attracts artists, adventurers and summer visitors, who call it the Switzerland of the North."
+   "The Taku River Tlingit have long lived around the lake they call Áa Tlein, “big body of water”, and nearly 40 archaeological sites have been excavated in the area that is now the provincial park. Their name for the place where the town stands is Wéinaa. The town took its own name from the lake’s.",
+   "In 1898, as the Klondike rush drew prospectors north, Fritz Miller and Kenneth McLaren staked claims on Pine Creek, which enters the lake just south of today’s town. By the end of the 1899 season about 5,000 people had come to the district. The rush passed, but the gold did not run out: placer miners have worked the Atlin creeks continuously since.",
+   "In the 1920s Atlin became a tourist destination, nicknamed the “Switzerland of the North”. Travellers came up the coast by ship, crossed the passes and a chain of lakes, and finished aboard the lake boat Tarahne to stay at the three-storey Atlin Inn. The Depression ended that trade, and the town was largely cut off until the Canadian Army built a road from Yukon in 1949.",
+   "The province created Atlin Provincial Park in 1973, after BC Hydro had proposed a tunnel to divert lake water to the Taku River. In July 2011 the Taku River Tlingit First Nation and British Columbia signed a land-use plan covering about three million hectares, with 13 new protected areas, among them Monarch Mountain near the town."
   ],
   "deepTitle": "Gold on the big lake",
   "deep": [
-   "The Atlin gold rush was complicated by the question of who owned the claims. The BC government passed a law in 1899 banning foreigners from staking claims, aimed at the many Americans who had rushed in, and some disputes dragged on for years. The rush also drew Chinese and Japanese miners. Placer mining tore up the creeks, and the piles of gravel left by hydraulic mining and dredges can still be seen.",
-   "The MV Tarahne, built in Atlin in 1917, carried tourists across the lake to Scotia Bay, where they boarded a short railway to Taku Arm and continued their journey. It was retired in 1936 and hauled onto the shore, where it has been restored. Visitors can walk its decks and imagine the days when Atlin was a fashionable destination for travellers to the north.",
-   "The Llewellyn Glacier, which flows into the southern end of Atlin Lake from the Juneau Icefield, is one of the largest glaciers in British Columbia. Its meltwater gives the lake its milky turquoise colour, and the cold water keeps the air around the lake cool even in summer. The glacier has been retreating rapidly in recent decades.",
-   "Atlin's climate is a blend of the cold, dry interior and the moist coast. The Coast Mountains to the west block most Pacific storms, so the town is sunnier and drier than the coast, but the huge lake moderates the temperature, keeping winters a little milder than other places this far north."
+   "Two creeks gave most of the early gold. Spruce Creek, the camp’s most productive, yielded nearly twice Pine Creek’s recorded total, though its figures run from 1898 to 1946 and Pine Creek’s only to 1916. Pine Creek was worked with rockers, waterwheels, sluices and hydraulic jets. BC Parks ranks the Atlin field second only to the Cariboo in the province’s placer history.",
+   "The Tarahne was built at Atlin by the White Pass and Yukon Route; sources give either 1916 or 1917. It carried passengers and freight across to Scotia Bay, where a rail line about 3 km long, the Taku Tram, linked Atlin Lake with Taku Landing on Tagish Lake. The boat ran until 1936. The Atlin Historical Society, formed in 1972, now cares for it.",
+   "The Llewellyn Glacier, at the head of the lake, is the second-largest glacier of the Juneau Icefield and is often named as a source of the Yukon River. The lake drains by the short Atlin River into Tagish Lake, so its water leaves for the Yukon and eventually the Bering Sea, although Pacific tidewater at Juneau is only about 148 km from the town.",
+   "The land-use agreement of 2011 followed years in court over a mine and access road in the Taku watershed, a case that reached the Supreme Court of Canada. The plan also ruled out a weir at the lake’s outlet that Yukon Energy had wanted for winter power. Two years earlier the First Nation had finished its own hydro plant on Pine Creek.",
+   "Even the clock pulled the town toward Yukon. When the territory stopped changing its clocks in 2020, Atlin fell an hour behind each winter, and in 2021 residents voted to keep Yukon time all year. Some offices and residents stayed on Pacific time. The split ended in March 2026, when British Columbia adopted the same permanent time."
   ]
  },
  "hero": {
   "file": "ATLIN, BRITISH COLUMBIA.jpg",
-  "alt": "Atlin settlement beside the long glacial lake in northwestern British Columbia"
+  "alt": "Atlin, British Columbia, on the shore of Atlin Lake, photographed in October 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive / experience.feel",
+    "claim": "July afternoons about 18 °C and nights about 8 °C; January about −9 °C and −16 °C; snow cover about 205 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 18.2, lowC 7.6; January highC -8.7, lowC -15.7; snowpackDays 205.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −7 / −14.5 °C, summer 17 / 6.5 °C, autumn about 158 mm, summer about 114 mm, April about 18 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter -7.2/-14.5; summer 17.3/6.5, 113.5 mm; autumn 158.2 mm; April 18.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.localContrast / nearbyContrasts",
+    "claim": "Whitehorse 285 mm, January nights −19 °C, July 21 °C; Juneau 2,572 mm, 189 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "whitehorse-yt 285.3 mm, -19.3, 20.7; juneau-ak 2572.3 mm, -2.8, 189 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsc, only just in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April 18.1 mm against October 54.9 mm (one third 18.3); June, July and August means above 10 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought / flood / extremeCold",
+    "claim": "Dry spell about 28 days, five wettest days about 35 mm, coldest night about −35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 28.1; wettest5DayMm 35.2; coldestNightOfAnAverageYearC -34.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Annual mean 1.4 °C, snowfall 160 cm, precipitation 362 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Daily Average (°C) … 1.4; Snowfall (cm) … 160.0; Precipitation (mm) … 361.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 31 °C on 19 June 2004 and 30 July 2009; about 27 days above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Extreme Maximum (°C) … 31.0 (2004/19), 31.0 (2009/30); > 20 °C … 26.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−50 °C on 26 December 1917; about 30 nights a year below −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Extreme Minimum (°C) … -50.0 (1917/26); < -20 °C … 29.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note / flood.note",
+    "claim": "34 cm on 1 November 2020; nine days of 5 cm or more; 54 mm on 29 November 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Extreme Daily Snowfall 34.0 (2020/01); >= 5 cm … 9.0; Extreme Daily Precipitation 54.0 (1988/29)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Half of years freeze on or after 6 June and by 8 September; 92 days; 25 June in one year in ten",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Probability of last temperature in spring Jun 25 (10%), Jun 06 (50%); in fall Sep 08 (50%); period 92 days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Annual mean 1.1 °C in the 1981–2010 normals",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+    "quote": "Daily Average (°C) -12.8 -10.7 -5.5 … -8.1 1.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "13–20 January 1996: every night −43 °C or colder, −42 °C high and −47 °C low on the 19th",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01200560.csv",
+    "quote": "1996-01-13 TMIN -430 … 1996-01-19 TMAX -420, TMIN -470; 1996-01-20 TMIN -470",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Townsite population 219; 129 of 279 dwellings occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "had a population of 219 living in 129 of its 279 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "June 2025 evacuation alert, lifted 30 June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "on evacuation alert because of the Glacier Creek wildfire; the alert was rescinded on June 30",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Nurse-led health centre with visiting physicians",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "one or two clinics a month held by visiting physicians from the Yukon and virtual physician support",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Miller and McLaren staked Pine Creek in 1898; about 5,000 people by the end of the 1899 season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "By the end of the mining season of 1899, around 5,000 people had flocked to the region",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Spruce Creek yielded nearly twice Pine Creek’s recorded gold; second to the Cariboo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "yielding 262,603 troy ounces of gold between 1898 and 1946, while Pine Creek produced 138,144 troy ounces between 1898 and 1916",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3] / history.history[3]",
+    "claim": "July 2011 land-use plan, about three million hectares, 13 protected areas, after a Supreme Court case",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "The plan covers about three million hectares, including the Atlin Lake and Taku River watersheds, and established 13 new protected areas",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Clock split from 2020, vote in 2021, ended March 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "The discrepancy ended in 2026, when British Columbia adopted permanent time",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "First Nation hydro plant since 2009; diesel at winter peaks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "the diesel plant is still used during winter peaks and outages",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryShort / deepSections[0]",
+    "claim": "Largest natural lake in British Columbia, 137 km long, 6.4 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Lake",
+    "quote": "The lake is 6.44 km wide and 137 km long",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Park of 301,140 ha about 20 km south, no road in, a third glacier; most visitors use boat or aircraft",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park",
+    "quote": "Approximately one third of the park's area is occupied by glaciers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Residents feared a weir would flood and erode the shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park",
+    "quote": "raised lake levels could cause flooding and increase shoreline erosion",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Snowfall down by as much as 40% by 2100; lake levels may drop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park",
+    "quote": "Mean annual snowfall may be reduced by as much as 40% by 2100",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Piece of the Llewellyn Glacier fell into the lake on 6 June 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Llewellyn_Glacier",
+    "quote": "broke off and plunged into Atlin Lake",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Llewellyn Glacier retreated about 2,800 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau_Icefield",
+    "quote": "Gilkey Glacier 3,500 m and Llewellyn Glacier 2,800 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Atlin Mountain 2,046 m, about 12 km west-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Mountain",
+    "quote": "located next to Atlin Lake in the northern end of the Coast Mountain range",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Road built by the army in 1949, about 51 km to the border, 92 km in all",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Road",
+    "quote": "It was built by the Canadian Army in 1949, connecting the village of Atlin",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Winter power cuts can be long and dangerous (2025 energy dialogue)",
+    "verdict": "supported",
+    "sourceUrl": "https://onlineacademiccommunity.uvic.ca/regionalenergydialogues/wp-content/uploads/sites/8890/2026/03/Atlin-Community-Report-FINAL.pdf",
+    "quote": "power outages can be long and dangerous",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note / growability.homeGarden",
+    "claim": "Two small stores, freight costs, gardens matter",
+    "verdict": "supported",
+    "sourceUrl": "https://foodcostingstories.bccdc.ca/atlin",
+    "quote": "Because freight is so expensive, meat is, too",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Lake ice shorter by one to four weeks in British Columbia",
+    "verdict": "supported",
+    "sourceUrl": "https://www.canada.ca/en/environment-climate-change/services/science-technology/changing-climate-report-2026/cccr-chapter-6-en.html",
+    "quote": "British Columbia, southern Ontario, and parts of Atlantic Canada by one to four weeks",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Glaciers feeding the lake about 60% gone by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://aslo.secure-platform.com/2026/solicitations/18/sessiongallery/2650/application/10285",
+    "quote": "glaciers feeding Atlin Lake are predicted to be 60% gone by 2100",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Hero photo of Atlin, October 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATLIN,_BRITISH_COLUMBIA.jpg",
+    "quote": "NORTHWESTERN MOST TOWN IN BRITISH COLUMBIA ACCESSIBLE ONLY FROM YUKON BY ROAD",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "because the grid tends to overstate what falls on the lee side of the range.",
+    "now": "and the newest years explain the gap: for 1991–2020 the same grid averages about 363 mm. Its total jumps once 2021–2025 is counted, after the station’s daily record ended, so no gauge here confirms the rise.",
+    "why": "The climate record is already corrected to the gauge (ratio 0.69) and gives 363 mm for 1991–2020, matching the gauge's 362 mm. The 457 mm arises only when 2021–2025 replaces 1991–1995, and the station's daily record stops in June 2021. The grid’s lee-side bias is not the reason."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "yet the grid’s 457 mm a year is still about 26% above the station’s 1991–2020 normal of 362 mm; the grid tends to overstate precipitation on the lee side of the Coast Mountains, so the town gauge is the better guide.",
+    "now": "and for 1991–2020 the corrected grid agrees with it (363 mm against the station’s 362 mm). The 457 mm for 1996–2025 is about 26% higher because of very wet grid values for 2021–2025, which cannot be checked: the station’s daily record ends in June 2021. The town gauge is the better guide.",
+    "why": "The climate record is already corrected to the gauge (ratio 0.69) and gives 363 mm for 1991–2020, matching the gauge's 362 mm. The 457 mm arises only when 2021–2025 replaces 1991–1995, and the station's daily record stops in June 2021. The grid’s lee-side bias is not the reason."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the daily record used here ends in June 2021. Both",
+    "now": "Growing warmth and the frost-free season differ too: about 227 growing degree days and 113 frost-free days in the grid, about 292 and 92 at the station. Both",
+    "why": "Two more grid-against-station gaps above 15% were not disclosed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the evacuation-alert document, food-cost,",
+    "now": "the food-cost,",
+    "why": "The alert is now cited to an opened page; its search-only document was dropped."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Median last freeze late May, first freeze mid-September (editor’s computation)",
+    "now": "The town station is less generous: in Environment Canada’s frost table (records from 1906 to 2006) half of all years have a freeze on or after 6 June and another by 8 September, a gap of about 92 days, and one year in ten freezes on or after 25 June. Cool-season crops fit that window,",
+    "why": "The editor-computed dates sat about a week outside the published station table; a planting date somebody would act on should use the published one."
+   },
+   {
+    "field": "place.growability.tricky.2",
+    "was": "Tender seedlings before June, because the station still records freezes in late May",
+    "now": "Tender seedlings before mid-June, because in half of all years the station freezes on or after 6 June",
+    "why": "Published ECCC frost table puts the median last freeze on 6 June."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "with only about 227 growing degree days (base 10 °C)",
+    "now": "with only about 227 growing degree days (base 10 °C) in the grid record and about 292 at the town station",
+    "why": "Grid and station differ by more than 15%; both now given."
+   },
+   {
+    "field": "history.why",
+    "was": "frost can return in late May.",
+    "now": "in half of all years the last spring freeze comes on or after 6 June.",
+    "why": "Late May understated the frost risk against the ECCC table."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "the first freeze usually comes about the middle of the month,",
+    "now": "in half of all years the station has frozen by 8 September,",
+    "why": "ECCC frost table: 50% probability by 8 September."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": ", and August is wetter than July, with about 48 mm in the grid record.",
+    "now": ", and July and August each bring about 36 mm of rain there.",
+    "why": "The town station shows no August excess (36.2 and 35.7 mm, 1991–2020); the grid’s 48 mm reflects unverified recent years."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "about 6.5 km across at its widest and",
+    "now": "about 6.4 km wide and",
+    "why": "The source gives a width of 6.44 km, not a widest point."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "On 22 June 2025 the province put an area",
+    "now": "In June 2025 the province put an area",
+    "why": "The opened page gives the month and the 30 June end; the exact day rested on a search result."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The town’s only road runs through forest there, so a fire can cut off the town without reaching the houses.",
+    "now": "That road is the town’s only one, so a fire beside it can cut off the town without reaching the houses.",
+    "why": "Forest at that spot was not in any opened source."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The Glacier Creek wildfire of June 2025 burned about 25 km north of town, close enough for smoke to reach it on a north wind.",
+    "now": "In June 2025 the Glacier Creek wildfire put an area about 25 km north of town on evacuation alert, near enough for smoke to reach the houses.",
+    "why": "The 25 km is the distance to the alert area, not a measured distance to the fire."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The steep, unstable ground is across and down the lake:",
+    "now": "The known unstable ground is across and down the lake:",
+    "why": "Plain wording; the sources name two features, not a survey."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "one forest road",
+    "now": "one road",
+    "why": "Forest along the whole road is unsourced."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "on call by video",
+    "now": "giving remote support in emergencies",
+    "why": "The source says virtual support for emergencies and referrals, not video."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "which spares the town more than a million litres of diesel a year.",
+    "now": "which greatly cuts the diesel burned for the town.",
+    "why": "House rule: no volumes the unit converter cannot handle."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "as more precipitation arrives as rain. A 2026 conference abstract projects that the glaciers feeding the lake will be about 60% gone by then, and lake levels may drop.",
+    "now": "as more precipitation arrives as rain, and that lake levels may drop. A 2026 conference abstract gives a prediction that the glaciers feeding the lake will be about 60% gone by then.",
+    "why": "The lake-level statement belongs to the 2011 study, not the abstract."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "lake ice already lasts one to four weeks less in parts of the country, British Columbia among them, and expects further shortening",
+    "now": "lake ice has shortened by one to four weeks in parts of the country, British Columbia among them, and expects further shortening across Canada",
+    "why": "Re-worded to match the report’s own finding and scope."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "two small grocery stores carry high freight costs,",
+    "now": "residents told a provincial food-cost project that freight makes groceries expensive at the two small stores,",
+    "why": "The claim rests on a search result, so it is now attributed in the text."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "so visitors arrive by boat or aircraft and carry what they need.",
+    "now": "so most visitors arrive by boat or aircraft, though it is possible to hike in; carry what you need.",
+    "why": "The park article says hiking or riding in is also possible."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "normals; Growing warmth",
+    "now": "normals. Growing warmth",
+    "why": "Editing slip."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "near enough for smoke to reach the houses.",
+    "now": "so fires do burn close by.",
+    "why": "That smoke could reach the houses was an inference with no report behind it."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "the station has never recorded more than 31 °C.",
+    "now": "the station recorded nothing above 31 °C between 1899 and mid-2021, when its daily record ends.",
+    "why": "The daily record stops in June 2021, so “never” overstated it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "not Canada’s own hardiness rating.",
+    "now": "not the Canadian federal map value, which could not be opened.",
+    "why": "Says why the federal zone is not shown."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "Province of British Columbia evacuation alert PDF, 22 June 2025 (search result)",
+    "why": "Could not be opened; the alert is supported by the opened Atlin article."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The road runs through forest at the Glacier Creek alert area",
+    "why": "No opened source says so."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "More than a million litres of diesel spared a year",
+    "why": "Volume figure barred by the unit rule; replaced by a qualitative statement."
+   }
+  ]
  }
 }

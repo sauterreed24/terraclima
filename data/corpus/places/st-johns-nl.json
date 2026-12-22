@@ -11,21 +11,21 @@
   "lat": 47.5615,
   "lon": -52.7126,
   "elevationM": 60,
-  "reliefContext": "Avalon Peninsula, easternmost city in North America; squarely in the Labrador Current and frequent fog regime.",
-  "biome": "Boreal-Atlantic coastal heath",
-  "koppen": "Cfb / Dfb margin",
+  "reliefContext": "St. John's is built on steep ground around a small harbour on the northeast side of the Avalon Peninsula. The Narrows, about 61 m wide at its tightest point near Chain Rock, is the only passage to the open Atlantic, and Signal Hill rises to 167 m above it. The city's land runs from sea level to about 192 m.",
+  "biome": "Boreal forest of spruce and balsam fir, with heath and bare rock on the exposed coast",
+  "koppen": "Dfb",
   "archetypes": [
    "hyper-maritime",
    "cool-summer-maritime",
-   "fjord-inlet"
+   "fog-belt-coast"
   ],
   "drivers": [
    "marine-layer",
-   "polar-jet-exposure"
+   "hurricane-track"
   ],
-  "summaryShort": "Canada's foggiest and windiest major city — where the Labrador Current meets the Atlantic and every storm arrives first.",
-  "summaryImmersive": "St. John's sits on a small rock-walled harbour on the Avalon Peninsula of Newfoundland, the easternmost city in North America. The cold Labrador Current runs just offshore and the North Atlantic storm track passes overhead. The result is a city that ranks among Canada's foggiest, windiest and cloudiest. Summer is cool, with afternoons near 19°C. Winter is mild for Canada, with afternoons near 1°C and nights near −5°C, but stormy, and about 355 cm of snow falls. A single blizzard in January 2020 left about 75 cm. About 1380 mm of precipitation falls in a year. Icebergs drift past in spring.",
-  "whyDistinct": "Avalon's position in the Labrador Current produces intense fog and cool summers; exposure to Atlantic storm track makes the city the first/last stop for transatlantic weather.",
+  "summaryShort": "Newfoundland's capital, wrapped around a cliff-walled harbour, where cold Atlantic water brings cool summers and foggy springs, and winter storms bring heavy snow.",
+  "summaryImmersive": "Ships reach St. John's through the Narrows, a gap in the cliffs about 61 m wide, and much of the weather comes from the same ocean. The cold Labrador Current flows around Newfoundland, so the warmest months, July and August, have afternoons near 21 °C and nights near 12 or 13 °C. May and June are the foggiest months at the airport. Winter hovers around the melting point: afternoons near 1 °C, nights near −5 °C, and storms that can switch between snow, freezing rain and rain. The 1 km climate grid gives about 1,379 mm of rain and melted snow in a year, and the airport's 1991–2020 normals add about 363 cm of snowfall. On 17 January 2020 one blizzard left 76.2 cm at the airport and closed the city under a state of emergency. In return there are hospitals, a university, an airport and coastal trails inside the city, with icebergs offshore in some springs.",
+  "whyDistinct": "The sea sets the calendar here. Cold water of the Labrador Current passes around Newfoundland and holds back spring, so April afternoons average only 6 °C, while the ocean's stored warmth keeps September afternoons near 18 °C. Fog forms where that cold current meets the warm Gulf Stream, and the airport counts it on about 114 days a year (1991–2020). Atlantic storms bring rain, snow and wind in every season but most heavily from October to January. Gander, inland to the northwest, has July afternoons only about 1 °C warmer in the same normals, but its January nights are about 3 °C colder and it gets more snow.",
   "climate": {
    "tempHighC": [
     -1.1,
@@ -70,18 +70,18 @@
     136
    ],
    "snowCm": [
-    82,
-    76,
-    60,
-    32,
-    4,
+    95.4,
+    77.1,
+    62.0,
+    29.5,
+    4.5,
     0,
     0,
     0,
     0,
-    2,
-    20,
-    80
+    2.3,
+    22.3,
+    70.3
    ],
    "humidity": [
     80,
@@ -116,62 +116,80 @@
    "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Rocky thin till",
-   "drainage": "good",
+   "texture": "Stony, compact glacial soil over bedrock, with wet peaty ground in the hollows",
+   "drainage": "imperfect",
    "phRange": [
     4.6,
     5.6
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "A study of common Newfoundland forest soils describes those of the Avalon Peninsula as stonier, more compacted and richer in silt and clay than those of western Newfoundland, with gleysols and gleyed podzols, both marked by poor drainage, common (search result). No measured pH was found for the city: 4.6–5.6 is an editor's estimate, so test before liming, and check how a garden drains in spring."
   },
   "growability": {
    "score": 34,
    "hardinessZone": "6a",
    "growsWell": [
-    "Berries",
-    "Rhubarb",
-    "Cool-season crops"
+    "Potatoes",
+    "Carrots, turnips and beets",
+    "Cabbage, kale and other brassicas",
+    "Lettuce and peas",
+    "Partridgeberries (lingonberries)",
+    "Bakeapples (cloudberries) on boggy ground"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse",
+    "Sweet corn and melons, with only about 631 growing degree days",
+    "Tall or brittle plants on slopes open to the wind",
+    "Anything tender planted before June"
+   ],
+   "orchard": "Summer warmth is the limit for tree fruit: the grid gives about 631 growing degree days (base 10 °C) a year. No local orchard trial was found for this profile, so treat fruit trees as an experiment for a sheltered, well-drained spot. The dependable fruit is wild: partridgeberries and bakeapples are both picked and made into jam in the province.",
+   "homeGarden": "The airport's average last spring frost is 28 May and its first autumn frost 18 October, about 142 days; the grid gives 152. Raised beds help on stony, slow-draining ground, and a fence or hedge against wind matters as much as the date. Memorial University Botanical Garden keeps a demonstration vegetable garden where gardeners can see what grows. The Canadian hardiness zone, 6a, is an estimate from third-party listings."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 11 August 2025 a fire broke out near Paddy's Pond, inside the city limits, and passed 200 ha by evening. Evacuation alerts for parts of St. John's, Paradise and Conception Bay South reached 20,400 people. It had grown to 306 ha by 13 August."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The remnant of Hurricane Gabrielle on 19 September 2001 put 118.6 mm on the airport in 24 hours, flooded basements, washed out two roads and closed 15 schools. Hurricane Igor brought about 120 mm there over 20–21 September 2010. Steep streets drain quickly onto low ground."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month and the longest dry spell of an average year is about 13 days. Dry years still happen: the airport had about 153 mm from May to July 2025, against a 1991–2020 normal of about 286 mm, before that August's fires."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C, and the airport's 1991–2020 normals count almost no days above 30 °C. It passed that mark on five days in the summer of 2025, reaching 30.9 °C on 12 August."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −16 °C on the grid. The airport drops below −20 °C less than once a year (1991–2020), though wind makes ordinary cold bite; January nights now average about 0.6 °C milder than in 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "The airport's 1991–2020 normals count smoke or haze on only about three days a year. In May 2025 wildfires north of Conception Bay North reduced air quality in St. John's, and fires returned to the peninsula that August."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The 17 January 2020 blizzard left 76.2 cm at the airport, a one-day record, and the state of emergency lasted eight days. Hurricane Larry brought a 145 km/h gust to the airport on 11 September 2021 and left about 61,000 people in the eastern part of the province without power."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The danger is concentrated in the Battery, on the slope of Signal Hill, where minor landslides have been frequent. Avalanches killed one person there in February 1921 and five in February 1959, and another badly damaged a house in January 2020."
    },
    "coastal": {
-    "level": "high",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Most of the city stands on high ground behind the Narrows, so exposure is limited to the harbour edge, Quidi Vidi and the Battery, where the province's hazard records list damage to wharves, stages and fishing huts from large waves on 22 December 2009. Rising seas would lift the level such waves start from."
    }
   },
   "scores": {
@@ -184,16 +202,20 @@
   },
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 38,
-   "note": "A full regional capital makes the extreme maritime weather more livable, but fog, wind, slope, snow clearing, and storm surge shape daily routines.",
+   "accessFriction": 22,
+   "note": "The province's largest city has the Health Sciences Centre, St. Clare's Mercy Hospital, a children's hospital, Memorial University and an international airport about 7 km north-northwest of the centre. The friction is the island: driving to the mainland means crossing Newfoundland to the year-round ferry at Port aux Basques, or using the seasonal one from Argentia, and storms interrupt both flights and streets. The cost score is an editor's estimate for Canada: figures given on Wikipedia without a source put the median home value below the national median but well above the provincial one.",
    "sources": [
     {
-     "label": "City of St. John's - municipal services",
-     "url": "https://www.stjohns.ca/"
+     "label": "Wikipedia — St. John's (hospitals, roads, housing, economy)",
+     "url": "https://en.wikipedia.org/wiki/St._John%27s,_Newfoundland_and_Labrador"
     },
     {
-     "label": "ECCC - Canadian climate data",
-     "url": "https://climate.weather.gc.ca/"
+     "label": "Wikipedia — St. John's International Airport",
+     "url": "https://en.wikipedia.org/wiki/St._John%27s_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Marine Atlantic (ferry routes)",
+     "url": "https://en.wikipedia.org/wiki/Marine_Atlantic"
     }
    ]
   },
@@ -201,145 +223,807 @@
    {
     "name": "St. John's",
     "role": "hub",
-    "population": "~110,000 city",
-    "note": "The service anchor: hospitals, university, harbour jobs, airport access, and steep foggy neighborhoods all in one compact urban basin."
+    "population": "110,525 (2021)",
+    "note": "Provincial capital, with the main hospitals, Memorial University, the port and the airport; the wider metropolitan area had 212,579 people in 2021."
    },
    {
     "name": "Mount Pearl",
     "role": "town",
-    "population": "~23,000",
-    "note": "More suburban and practical, useful for checking snow clearing, commutes, and less-touristic daily life."
+    "population": "22,477 (2021)",
+    "note": "A separate city about 8 km southwest of downtown, begun as Commander James Pearl's farm estate in 1829 and incorporated as a town in 1955."
    },
    {
     "name": "Quidi Vidi",
     "role": "village",
-    "note": "A small harbour pocket that makes the fog, wind, slope, and Atlantic exposure legible at walking scale."
+    "note": "A former fishing village inside the city, about 3 km northeast of downtown, around a small harbour called the Gut and beside Quidi Vidi Lake."
+   },
+   {
+    "name": "Petty Harbour–Maddox Cove",
+    "role": "village",
+    "population": "947 (2021)",
+    "note": "A fishing town on Motion Bay, about 10 km south of the city centre, occupied by Europeans since at least 1598."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Signal Hill wind check",
-    "kind": "vista",
-    "season": "year-round",
-    "note": "The fastest way to feel the Atlantic exposure that defines the score."
-   },
-   {
-    "label": "East Coast Trail segment",
+    "label": "Walk the North Head Trail on Signal Hill",
     "kind": "trail",
     "season": "summer",
-    "note": "Coastal heath, fog, cliffs, and cool air show why summer warmth is not the point here."
+    "note": "The path drops from Cabot Tower along the Narrows to the Battery. Parks Canada warns of narrow sections beside steep drops and of high winds, so stay on the trail."
    },
    {
-    "label": "Harbour storm watch",
-    "kind": "seasonal",
-    "season": "winter",
-    "note": "Winter livability depends on whether the storm theatre feels energizing or exhausting."
+    "label": "Stand at Cape Spear",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Canada's easternmost point, about 8 km east-southeast of the centre, with a lighthouse that began work in 1836 and Second World War gun positions. Waves have swept visitors off the rocks; keep back from the edge."
    },
    {
-    "label": "Iceberg-season lookout",
-    "kind": "seasonal",
-    "season": "spring",
-    "note": "A cold-current signal that explains both the beauty and the fog tax."
+    "label": "Hike a section of the East Coast Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The coastal footpath runs more than 336 km around the Avalon shore and through St. John's, in sections that take from a few hours to a full day."
+   },
+   {
+    "label": "Look for icebergs and whales",
+    "kind": "wildlife",
+    "season": "late spring and summer",
+    "note": "The Labrador Current brings icebergs south in spring and early summer, and Parks Canada lists humpback and minke whales off Cape Spear. Numbers vary from year to year."
+   },
+   {
+    "label": "Royal St. John's Regatta",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Rowing races on Quidi Vidi Lake, documented since 1816, are set for the first Wednesday of August. If the wind is wrong, the races and the civic holiday both move."
+   },
+   {
+    "label": "Johnson Geo Centre",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A geology museum built mostly underground on Signal Hill, where the exposed bedrock of the hill forms part of the display; a good choice for a day of fog or rain."
+   },
+   {
+    "label": "Memorial University Botanical Garden",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Rock, peat, heritage and vegetable gardens by Oxen Pond, about 3.5 km west-northwest of downtown, with 3.5 km of trails through boreal forest."
    }
   ],
   "relocationFit": [
-   "Atlantic romantics"
+   "Cool-summer seekers",
+   "Health, university and ocean-industry workers",
+   "People who want a small capital by the sea"
   ],
   "travelFit": [
-   "iceberg watching",
-   "Jellybean Row"
+   "Coastal hiking",
+   "Iceberg and whale watching",
+   "Atlantic and wartime history",
+   "Painted row houses"
   ],
-  "whoWouldLove": "Storm-loving maritime people.",
-  "whoMightNot": "Sun-dependent.",
-  "confidence": "high"
+  "whoWouldLove": "People who like cool summers, a walkable old port with cliffs and trails at its edge, and city services close by, and who find a foggy June or a big snowfall interesting instead of depressing.",
+  "whoMightNot": "Anyone who needs reliable sun and warm evenings, struggles with steep icy streets or heavy snow shovelling, or must be able to leave the island cheaply and on schedule in any weather.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "twillingate-nl",
+    "label": "Twillingate, NL",
+    "note": "About 279 km northwest on Newfoundland's northeast coast. Summer afternoons are about the same, near 19 °C, but winter afternoons stay just below freezing, the coldest night of an average year is near −20 °C, and snow lies on about 157 days against about 126 here."
+   },
+   {
+    "placeId": "halifax-ns",
+    "label": "Halifax, NS",
+    "note": "About 897 km west-southwest, on the mainland. Halifax has July afternoons near 23 °C against 21 °C here, about 184 frost-free days against 152, and about 973 growing degree days (base 10 °C) against 631, with a similar yearly total of rain and snow, about 1,449 mm."
+   },
+   {
+    "label": "Gander, NL (inland)",
+    "note": "About 208 km northwest. In the 1991–2020 normals of the two airports, Gander's January nights average −10.4 °C against −7.8 °C, July afternoons 21.8 °C against 20.9 °C, and snowfall about 443 cm against 363 cm."
+   }
+  ]
  },
  "experience": {
-  "feel": "St. John's feels like the Atlantic's first stop — Canada's foggiest, windiest, wettest major city where the Labrador Current meets the storm track, summers barely reach 21°C, and every transatlantic weather system arrives here before anywhere else on the continent.",
+  "feel": "Cool, damp and changeable, with wind most days: the airport averages 22 km/h over the year. July afternoons reach about 21 °C, a foggy spring can hold on into June, and a winter day may bring snow, freezing rain and rain in turn.",
   "seasons": {
-   "winter": "Stormy and mild for Canada — highs near −1°C, nights near −5°C, snow measured in metres, and gales that can rake the Avalon for days.",
-   "spring": "Slow thaw — ice retreats from the harbour, highs climb through the single digits, and fog can sit for a week without breaking.",
-   "summer": "Cool and precious — highs near 21°C, the driest months still carry fog mornings, and locals treat a sunny July week like a festival.",
-   "autumn": "Hurricane remnants and gales — September storms can exceed 100 mm, colours flare on the barrens, and winter arrives early on a northwest flow."
+   "winter": "Afternoons average near 1 °C and nights near −5 °C, so storms often cross the line between snow and rain. The airport gets about 95 cm of snow in January alone (1991–2020), and snow lies on the ground on about 126 days a year on the grid.",
+   "spring": "Slow and grey. March afternoons are near 2 °C and April's near 6 °C, with wet snow still possible. By May they reach about 11 °C, but the airport logs fog on nearly half the days of May and June.",
+   "summer": "Afternoons average near 19 °C over June to August and about 21 °C in July and August, with nights near 10 °C. Fog thins as summer goes on. August is the more dependable month for clear weather, with fog on about nine days.",
+   "autumn": "The ocean gives back its warmth: September afternoons are near 18 °C, October's near 12 °C. Remnants of hurricanes can arrive in September, rain builds to about 146 mm in November, and the first snow usually comes in late October or November."
   },
-  "travelerFit": "Visitors come for iceberg alley, Signal Hill drama, and the romance of a storm-lashed Atlantic capital.",
-  "residentFit": "It rewards maritime-loving residents who accept fog, wind, and slope as daily variables in a full regional capital.",
-  "texture": "It asks for a few compromises: storm exposure and coastal risk rank high — sun-seekers need a different atlas pin."
+  "travelerFit": "Visitors get cliffs, a lighthouse, a national historic site and a lively downtown within a few kilometres of each other. Pack for wind and rain in any month, and keep a spare day in case fog delays the flight.",
+  "residentFit": "It suits people who want the services and work of a small capital and accept the weather as part of the bargain: snow to clear, streets that are steep and icy, a late spring and few hot days.",
+  "texture": "The mild averages hide the work. Heavy snow lands on narrow, sloping streets, freezing rain coats them on about 31 days a year at the airport, and a warm spell can turn it all to runoff. Summers are fresh and comfortable, but short, and a week of sun is never something to count on."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — St. John's AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only, not yet corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, St. John's (Airport)",
+    "kind": "eccc",
+    "note": "Snowfall 363.4 cm, precipitation 1,538.9 mm, fog on 114 days, mean wind 22.0 km/h; frost dates rest on 1991–2010.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=john&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8403505&dispBack=0"
+   },
+   {
+    "label": "ECCC — daily data 2020, St. John's Int'l",
+    "kind": "eccc",
+    "note": "76.2 cm of snow on 17 January 2020; 117 cm on the ground on 19 January.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50089&Year=2020&Month=1&Day=1&timeframe=2"
+   },
+   {
+    "label": "ECCC — daily data 2025, St. John's Int'l",
+    "kind": "eccc",
+    "note": "May–July precipitation and the five days above 30 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50089&Year=2025&Month=1&Day=1&timeframe=2"
+   },
+   {
+    "label": "ECCC — daily data 2010, St. John's A",
+    "kind": "eccc",
+    "note": "47.2 mm and 73.0 mm on 20 and 21 September (Hurricane Igor).",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=6720&Year=2010&Month=1&Day=1&timeframe=2"
+   },
+   {
+    "label": "Parks Canada — Signal Hill, North Head Trail",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/signalhill/activ/ran-hik/nht"
+   },
+   {
+    "label": "Parks Canada — Signal Hill, safety",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/signalhill/sec"
+   },
+   {
+    "label": "Parks Canada — Cape Spear, history and culture",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/spear/cult"
+   },
+   {
+    "label": "Parks Canada — Cape Spear, explore on your own (whales, icebergs, gun battery)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/spear/activ/own"
+   },
+   {
+    "label": "Wikipedia — St. John's, Newfoundland and Labrador",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._John%27s,_Newfoundland_and_Labrador"
+   },
+   {
+    "label": "Wikipedia — January 2020 North American storm complex",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_2020_North_American_storm_complex"
+   },
+   {
+    "label": "Wikipedia — Hurricane Gabrielle (2001)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Gabrielle_(2001)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Larry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Larry"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — The Battery, St. John's",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Battery,_St._John%27s"
+   },
+   {
+    "label": "Wikipedia — The Narrows, St. John's",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Narrows,_St._John%27s"
+   },
+   {
+    "label": "Wikipedia — Signal Hill, St. John's",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Signal_Hill,_St._John%27s"
+   },
+   {
+    "label": "Wikipedia — Battle of Signal Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Signal_Hill"
+   },
+   {
+    "label": "Wikipedia — Labrador Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Labrador_Current"
+   },
+   {
+    "label": "Wikipedia — Cape Spear",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Spear"
+   },
+   {
+    "label": "Wikipedia — East Coast Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Coast_Trail"
+   },
+   {
+    "label": "Wikipedia — Quidi Vidi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quidi_Vidi"
+   },
+   {
+    "label": "Wikipedia — Royal St. John's Regatta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Royal_St._John%27s_Regatta"
+   },
+   {
+    "label": "Wikipedia — Johnson Geo Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Johnson_Geo_Centre"
+   },
+   {
+    "label": "Wikipedia — Memorial University of Newfoundland Botanical Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Memorial_University_of_Newfoundland_Botanical_Garden"
+   },
+   {
+    "label": "Wikipedia — Mount Pearl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Pearl"
+   },
+   {
+    "label": "Wikipedia — Petty Harbour–Maddox Cove",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Petty_Harbour%E2%80%93Maddox_Cove"
+   },
+   {
+    "label": "Wikipedia — Gander, Newfoundland and Labrador (1991–2020 airport normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gander,_Newfoundland_and_Labrador"
+   },
+   {
+    "label": "Wikipedia — St. John's International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._John%27s_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Marine Atlantic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marine_Atlantic"
+   },
+   {
+    "label": "Wikipedia — Great Fire of 1892",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_1892"
+   },
+   {
+    "label": "Wikipedia — Shanawdithit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shanawdithit"
+   },
+   {
+    "label": "Wikipedia — Beothuk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beothuk"
+   },
+   {
+    "label": "Wikipedia — Guglielmo Marconi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+   },
+   {
+    "label": "Wikipedia — Transatlantic flight of Alcock and Brown",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown"
+   },
+   {
+    "label": "Wikipedia — 1948 Newfoundland referendums",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1948_Newfoundland_referendums"
+   },
+   {
+    "label": "Wikipedia — Collapse of the Atlantic northwest cod fishery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery"
+   },
+   {
+    "label": "Wikipedia — Vaccinium vitis-idaea (partridgeberry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea"
+   },
+   {
+    "label": "Wikipedia — Rubus chamaemorus (bakeapple)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rubus_chamaemorus"
+   },
+   {
+    "label": "Government of Newfoundland and Labrador — flooding of 22 December 2009 (search result)",
+    "kind": "other",
+    "note": "Waves damaged wharves, stages and fishing huts at the Battery.",
+    "url": "https://www.gov.nl.ca/em/mines/publicoutreach/geologicalhazard/flooding/dec22-2009"
+   },
+   {
+    "label": "Climate Atlas of Canada — St. John's city report, 2019 (search result)",
     "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "note": "High-emissions scenario, 2051–2080.",
+    "url": "https://climateatlas.ca/sites/default/files/cityreports/StJohns-EN.pdf"
+   },
+   {
+    "label": "Projected Impacts of Climate Change for the Province of Newfoundland & Labrador: 2018 Update (search result)",
+    "kind": "academic",
+    "url": "https://www.gov.nl.ca/ecc/files/publications-final-report-2018.pdf"
+   },
+   {
+    "label": "CTV News — Newfoundland will warm up by 2 to 4 degrees by 2050 (search result)",
+    "kind": "other",
+    "url": "https://www.ctvnews.ca/sci-tech/newfoundland-will-warm-up-by-2-to-4-degrees-by-2050-study-1.1323907"
+   },
+   {
+    "label": "Properties of Some Common Newfoundland Forest Soils and their Relation to Forest Growth (search result)",
+    "kind": "academic",
+    "url": "https://openpolar.no/Record/crcansciencepubl:10.1139%2Fx71-023"
+   },
+   {
+    "label": "Government of Newfoundland and Labrador — farm facts, main vegetable crops (search result)",
+    "kind": "other",
+    "note": "Potato, rutabaga, carrot and cabbage among the leading vegetables.",
+    "url": "https://www.gov.nl.ca/farm-guide/interesting-facts-about-our-agriculture-industry/"
+   },
+   {
+    "label": "Plantmaps — St. John's climate data, zone 6a (search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/ca/newfoundland-and-labrador/st-johns/climate-data"
+   },
+   {
+    "label": "Global News — 1991–2020 plant hardiness zones map of Canada (search result)",
+    "kind": "other",
+    "note": "Eastern Newfoundland dropped by half a zone.",
+    "url": "https://globalnews.ca/news/11354127/1991-2020-plant-hardiness-zones-map-canada"
+   },
+   {
+    "label": "Wikimedia Commons — St. John's Harbour, 8 August 2019 (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:St._John%27s_Harbour_-_St._John%27s,_Newfoundland_2019-08-08.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025, not yet checked against a station. The airport, about 7 km to the north-northwest at an elevation of 140.5 m, is wetter in its 1991–2020 normals (about 1,539 mm against 1,379 mm, or 12% more) and has colder January nights (−7.8 °C against −6.2 °C); height, exposure and the different periods probably all contribute. Snowfall, fog, wind and freezing rain are airport normals, and its frost dates rest on 1991–2010 only. The climate is Dfb, very close to the Cfb line where that line is drawn at −3 °C: the grid's February mean is about −3.1 °C. Hardiness zone 6a is an estimate from a third-party map; the grid's coldest night would suggest a milder zone, while Canada's 2025 map lowered eastern Newfoundland by half a zone. Soil pH, scores and risk levels are editorial. The soil study, climate projections, provincial crop list and 2009 wave damage were read only as search results.",
   "climateChange": {
-   "outlook2050": "Warmer winters; storm pattern uncertain.",
-   "outlook2100": "Labrador Current changes could reshape climate.",
+   "outlook2050": "A Memorial University study for the province, as reported in the press, expected Newfoundland to warm by 2 to 4 °C by 2050. That is a figure for the whole island, not a forecast for the city. Near the freezing point even a small change matters, because it decides whether a storm falls as snow or rain.",
+   "outlook2100": "The Climate Atlas of Canada's city report, for a high-emissions future in 2051–2080, shows every month much warmer and the year wetter. Winters would hold fewer cold days. How the Labrador Current, fog and storm tracks will respond is not settled by the sources used here.",
    "keyShifts": [
     {
-     "variable": "Storm track",
-     "direction": "mixed"
+     "variable": "Share of winter precipitation falling as snow",
+     "direction": "down",
+     "note": "The province's 2018 projections point to less precipitation as snow and more as rain."
+    },
+    {
+     "variable": "Winter night temperature",
+     "direction": "up",
+     "note": "In the grid record, January nights in 1996–2025 were about 0.6 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "The Climate Atlas city report describes a wetter year under high emissions; the grid record shows almost no change so far."
+    },
+    {
+     "variable": "Fire weather in dry summers",
+     "direction": "up",
+     "note": "An editor's reading of August 2025, when a dry May to July and hot spells in July and August came with a fire inside the city limits."
     }
    ],
-   "resilienceNote": "Oceanic moderation provides some buffer."
+   "resilienceNote": "Cool ocean water, high ground and steady rain protect the city from heat and long drought, and it has the province's main hospitals close at hand. The weak points are intense rain on steep streets, snowstorms that stop traffic, and an island supply line that depends on ships and aircraft."
   },
   "deepSections": [
    {
     "id": "st-johns-fog-wind-lifestyle",
-    "title": "Fog, wind and wet snow",
+    "title": "Cold water, fog and a late spring",
     "paragraphs": [
-     "St. John's faces the open Atlantic near the place where the cold Labrador Current meets warmer water from the south. Fog forms over that boundary and comes ashore most often in spring and early summer. The city is among the windiest and foggiest in Canada. July afternoons average 21°C.",
-     "Winter is not severely cold for Canada, with afternoons near 0°C and nights near −6°C, but about 350 cm of snow falls, much of it wet and heavy. In January 2020 a single storm dropped about 76 cm in a day and shut the city for a week."
+     "The Labrador Current carries Arctic water south past Labrador and around Newfoundland. Farther south, near Nova Scotia, it meets the warm Gulf Stream, and the contrast produces heavy fog. The airport records fog on about 114 days a year in the 1991–2020 normals, with 14 or 15 days each in May and June and about nine in August.",
+     "The current also explains the lopsided seasons. In the grid record April afternoons average 6 °C and September's 17.5 °C, although the midday sun is, if anything, higher in April. The same cold water carries icebergs down from Greenland in spring and early summer, so the best weeks for ice are often raw ones on shore.",
+     "Wind is a daily condition more than an event. The airport's mean speed is 22 km/h, rising to about 25 km/h in January and February, and sustained winds reach 63 km/h or more on about 17 days a year. The airport stands higher than downtown, so sheltered streets near the harbour can feel calmer than the forecast suggests."
+    ]
+   },
+   {
+    "id": "st-johns-snow-on-steep-streets",
+    "title": "Snow that will not stay snow",
+    "paragraphs": [
+     "The airport averages about 363 cm of snowfall a year (1991–2020), but the average depth on the ground in February is only about 34 cm. Afternoons near the melting point do the rest: many storms begin as snow and pass through freezing rain or rain before they end. Snow lies on about 126 days a year on the grid.",
+     "The winter of 2001 shows the upper end, with 180 cm on the ground at the airport by 9 February. The storm of 17 January 2020 dropped 76.2 cm in a day, with winds that forced the city into an eight-day state of emergency. Troops came to help dig out, snowmobiles carried patients to hospital, and an avalanche hit a house in the Battery.",
+     "Before choosing a home, look at where ploughed snow can go, how steep the driveway and the nearest hill are, and which way the front door faces. Ice storms, called silver thaw here, are the other winter hazard: the worst paralysed the city in April 1984 and April 2017, a reminder that winter can end late."
     ]
    },
    {
     "id": "st-johns-service-depth",
-    "title": "A capital city on the edge of the island",
+    "title": "Rain, runoff and dry summers",
     "paragraphs": [
-     "St. John's is the provincial capital and has the province's main hospitals, Memorial University, an international airport and a large share of its jobs. A storm that would cut off a small outport for days is an interruption here.",
-     "Within the city, conditions vary over a few blocks. Streets on the hills above the harbour take more wind and are steep in ice. Low ground collects meltwater in basements. Look at the slope, the exposure to wind, where the snow can be piled and whether the basement has been wet."
+     "October to January is the wettest stretch, with about 132 to 146 mm a month on the grid. The most damaging rain tends to come with the remains of tropical storms. On 19 September 2001 Gabrielle's remnant dropped 90 mm on St. John's in six hours, a record at the time, flooding basements, 20 roads and 45 businesses, and the mayor called it the worst storm in 100 years.",
+     "Water moves fast over bedrock, pavement and compact soil, so the question for a buyer is where a street drains. Low ground beside the city's rivers and the foot of a hill deserve more care than the hillside itself. Ask whether a basement flooded in 2001 or 2010, and whether the sewer connection has a backwater valve.",
+     "Dry spells matter too, as 2025 showed. The airport had about 153 mm from May to July, a little over half its normal, and on 11 August a fire near Paddy's Pond spread to more than 200 ha by evening and closed the Trans-Canada Highway. The next day the evacuation alert was extended to the neighbourhoods of Southlands and Galway."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Avalon sits where the Labrador Current’s cold water meets the North Atlantic storm track, so St. John’s is foggy, windy, wet, and snowy in the same year. Summers stay cool because the sea does. Winters are milder than the Canadian interior at this latitude, but gales and wet snow make the mildness expensive. The Narrows and Signal Hill concentrate wind. This is a hyper-maritime city, not a foggy version of Halifax.",
+  "why": "St. John's stands where the Avalon Peninsula's northeast coast faces the open Atlantic, with cold Labrador Current water offshore. That water keeps July and August afternoons near 21 °C and slows the spring, while the sea's stored heat holds winter nights near −5 °C on average. Fog forms where the cold current meets the warm Gulf Stream to the south. Storms moving up the Atlantic seaboard pass close by, so the grid shows about 1,379 mm of precipitation a year. Because winter sits so near the melting point, one storm can bring snow, ice and rain. Signal Hill and the cliffs of the Narrows shelter the harbour from the ocean swell, but the hills above it are open to the wind.",
   "seasons": {
-   "winter": "Raw, stormy and changeable — afternoons just above freezing, nights near −5°C, and a constant parade of storms off the Atlantic bringing snow, freezing rain, rain and gales, sometimes all in one day. Snowfall is heavy, more than two metres over the season, and the city's steep streets become treacherous. In January 2020 a single blizzard dumped more than 75 cm and shut the city down for a week.",
-   "summer": "Cool, foggy and fickle — afternoons near 19°C, nights around 10°C, and fog that rolls in from the cold Labrador Current and can hang over the harbour for days. When the sun breaks through, the colourful houses glow and everyone heads outdoors. Icebergs drift past the coast in early summer, and humpback whales feed off Cape Spear."
+   "winter": "Changeable: afternoons average near 1 °C and nights near −5 °C, and storms can bring snow, freezing rain and rain in one day. The airport receives about 95 cm of snow in January (1991–2020). In January 2020 one blizzard brought 76.2 cm and an eight-day state of emergency.",
+   "summer": "Cool and often foggy at first, clearer by August. Afternoons average near 19 °C and nights near 10 °C over June to August, and only July and August reach 21 °C. Icebergs may still drift past in early summer, when humpback whales can be seen off Cape Spear."
   },
   "contrasts": [
    {
-    "label": "Cape Spear (≈11 km SE)",
-    "note": "The easternmost point of North America is even foggier and windier than the city, fully exposed to the open Atlantic."
+    "label": "Cape Spear (≈8 km ESE)",
+    "note": "The easternmost point of North America outside Greenland is open to the Atlantic, without the hills that shelter the harbour, and its waves have swept visitors away."
    },
    {
-    "label": "Gander (≈330 km NW, inland)",
-    "note": "In central Newfoundland, away from the sea, summers run a few degrees warmer and winters noticeably colder."
+    "label": "Gander (≈208 km NW, inland)",
+    "note": "Away from the open coast, January nights at the airport average about 3 °C colder and July afternoons about 1 °C warmer (1991–2020 normals)."
    }
   ],
   "history": [
-   "On 12 December 1901, in a stone building on Signal Hill above St. John's harbour, the Italian inventor Guglielmo Marconi sat with a telephone receiver pressed to his ear, listening. Outside, his assistants struggled to keep a kite aloft in the gale, trailing a long wire antenna into the sky. Just after noon, Marconi heard three faint clicks, the letter S in Morse code, sent from a transmitter in Cornwall, England, more than 3,000 km across the Atlantic. It was the first wireless signal ever received across an ocean, and it launched the age of radio. Eighteen years later, in June 1919, two British airmen, John Alcock and Arthur Whitten Brown, took off from a field in St. John's and made the first non-stop flight across the Atlantic, landing in an Irish bog.",
-   "St. John's harbour, a narrow inlet protected by steep cliffs, was one of the first places in North America used by Europeans. Fishermen from England, France, Portugal and Spain came to the Grand Banks for cod from the early 1500s, and in 1583 Sir Humphrey Gilbert claimed Newfoundland for England here. The Beothuk people, who lived on the island's coasts and in its interior, were gradually driven from their lands and died out in the early nineteenth century; the last known Beothuk, a woman named Shanawdithit, died in St. John's in 1829. The city grew slowly as a fishing station, and fires repeatedly destroyed it, the worst in 1892, when most of the town burned.",
-   "Newfoundland was a separate British dominion until 1949, when, after two referendums, it voted narrowly to join Canada. St. John's became a provincial capital, and its economy remained tied to the cod fishery until 1992, when the government banned cod fishing after the stocks collapsed, throwing some 30,000 Newfoundlanders out of work. Offshore oil, discovered on the Grand Banks, later brought new money. Today St. John's is famous for its brightly painted row houses, its lively pubs on George Street and the welcoming custom of the screech-in, which makes visitors honorary Newfoundlanders."
+   "Long before the town, the island was home to the Beothuk, who lived from caribou, fish and seals until European settlement cut them off from the coast. European crews used the harbour for the cod fishery from the early 1500s; a Portuguese map of 1519 already marks it as São João, and in 1527 the English mariner John Rut found Norman, Breton and Portuguese ships at anchor. Sir Humphrey Gilbert claimed the area for England on 5 August 1583. A permanent town followed only after about 1630, because England had discouraged settlement on its fishing coast.",
+   "France and England fought over the port for decades. Pierre Le Moyne d'Iberville's forces destroyed the town in the campaign of 1696, and the French took it again in 1708 and in June 1762. That September a British force under William Amherst landed at Torbay and recaptured it at Signal Hill, in the last battle of the Seven Years' War in North America. Fire did as much harm as war: large parts of the wooden town burned in 1816, 1817, 1819, 1846 and 1892, and many downtown houses date from the rebuilding after the last of these.",
+   "Newfoundland had been a separate dominion, and then run by an appointed Commission of Government, before it joined Canada at midnight on 31 March 1949, after two referendums in which the Avalon Peninsula had voted the other way. The cod fishery that built the city was closed in 1992, when northern cod had fallen to about 1% of its historic level, and more than 35,000 people in some 400 communities lost their work. Offshore oil from the Hibernia, Terra Nova and White Rose fields later drew jobs to St. John's. Commercial cod fishing resumed on a limited scale in 2024."
   ],
-  "deepTitle": "Signal Hill",
+  "deepTitle": "Signals, cod and fire",
   "deep": [
-   "Cabot Tower, on Signal Hill, was built in 1900 to commemorate the four-hundredth anniversary of John Cabot's voyage of 1497, when he became the first European since the Vikings to reach North America, and Queen Victoria's Diamond Jubilee. The hill was also the site of the last battle of the Seven Years' War in North America, in 1762, when British troops retook St. John's from the French.",
-   "Shanawdithit was captured with her mother and sister in 1823 and lived as a servant in a settler household. In the last months of her life, she drew maps and pictures of Beothuk life for a man named William Cormack, who was trying to record what was known about her people. Her drawings are among the few records of Beothuk culture. She died of tuberculosis in 1829, and the Beothuk are remembered as one of the great tragedies of North American history.",
-   "The cod moratorium of 1992 ended a fishery that had sustained Newfoundland for nearly five hundred years. Overfishing by large trawlers had reduced the northern cod stock to a tiny fraction of its former size. The fishery has been slow to recover, and many outport communities lost their young people to jobs elsewhere in Canada. St. John's, with its university, hospitals and oil industry, fared better than the rural coves.",
-   "St. John's is one of the windiest, foggiest and snowiest cities in Canada. Its weather is shaped by the meeting of the cold Labrador Current and the warm Gulf Stream offshore, which produces dense fog, and by its position in the path of Atlantic storms. Locals take it in stride, and the city's colourful houses were partly painted, legend says, so that sailors could find their way home in the fog."
+   "Guglielmo Marconi said that on 12 December 1901 he heard the Morse letter S on Signal Hill, sent from Poldhu in Cornwall about 3,500 km away. A kite held up his aerial, some 150 m long, and he listened in an abandoned fever and diphtheria hospital. The claim made him famous, but it was doubted then and still is, because daylight is the worst time for signals of that wavelength. Better-documented tests from a ship followed in February 1902.",
+   "In June 1919 John Alcock and Arthur Brown took off from Lester's Field in St. John's in a converted Vickers Vimy bomber and came down in a bog near Clifden, Ireland, completing the first non-stop flight across the Atlantic. The field is now a built-up part of the city. During the Second World War the harbour supported British and Canadian warships hunting submarines, and guns at Cape Spear guarded the approach.",
+   "Shanawdithit, one of the last known Beothuk, was in her early twenties when she, her mother and her sister encountered trappers in April 1823 while searching for food, and were taken to St. John's. Her mother and sister died there of tuberculosis. She worked for years as a servant in the Peyton household, then came to live with William Cormack in the city in 1828, where she drew and described her people's life. She died of tuberculosis here on 6 June 1829.",
+   "The fire of 8 July 1892 began in a stable on Carter's Hill at about a quarter to five in the afternoon. People carried their belongings into stone buildings, the Anglican cathedral among them, believing the walls would hold; the cathedral burned too. Nearly all of the east end was lost. The bright paint on today's row houses is much newer: coal soot kept the houses dark until the 1970s."
   ]
  },
  "hero": {
   "file": "St. John's Harbour - St. John's, Newfoundland 2019-08-08.jpg",
-  "alt": "St. John's harbour and steep streets on the Avalon Peninsula"
+  "alt": "St. John's harbour seen from the Gibbet Hill Trail on Signal Hill, 8 August 2019"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July and August afternoons near 21 °C; winter afternoons near 1 °C, nights near −5 °C; about 1,379 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.4, meanLowC -5.1; July highC 21; annual precipMm 1379",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 631 growing degree days and 152 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 631; frostFreeDays 152",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Halifax: 184 frost-free days, 973 growing degree days, about 1,449 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "halifax-ns annual precipMm 1449.1; frostFreeDays 184; growingDegreeDaysBase10C 973",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Twillingate: snow on about 157 days, coldest night near −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "twillingate-nl snowpackDays 157.1; coldestNightOfAnAverageYearC -19.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Airport snowfall about 363 cm a year, 95 cm in January",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=john&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8403505&dispBack=0",
+    "quote": "Snowfall (cm) | 95.4 | 77.1 | 62.0 | 29.5 | 4.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fog on about 114 days a year, most in May and June",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=john&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8403505&dispBack=0",
+    "quote": "Fog, Ice Fog, or Freezing Fog | 6.1 | 6.5 | 8.8 | 11.2 | 14.6 | 14.4",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Freezing rain on about 31 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=john&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8403505&dispBack=0",
+    "quote": "Freezing Rain or Freezing Drizzle | 6.2 | 7.0 | 7.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last spring frost 28 May",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=john&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8403505&dispBack=0",
+    "quote": "Average Date of Last Spring Frost | May 28",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "76.2 cm on 17 January 2020, a one-day record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._John%27s,_Newfoundland_and_Labrador",
+    "quote": "a one-day snowfall record for St. John's",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Larry: gust of 145 km/h at the airport; 61,000 without power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Larry",
+    "quote": "Larry left 61,000 people without power",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Gabrielle: 118.6 mm in 24 hours, two roads washed out, 15 schools closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Gabrielle_(2001)",
+    "quote": "Flooding damage closed 15 schools and affected 45 businesses",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "20,400 people under evacuation alert in August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "bringing the total number of residents under evacuation alert to 20,400",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Avalanche of February 1959 killed five in the Battery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Battery,_St._John%27s",
+    "quote": "Five deaths; multiple injuries",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "May 2025 fires reduced air quality in St. John's",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "The fires reduced air quality in St. John's",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Narrows is 61 m wide near Chain Rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Narrows,_St._John%27s",
+    "quote": "at its narrowest point near Chain Rock is 61 metres wide",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Port aux Basques ferry runs all year; Argentia is seasonal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marine_Atlantic",
+    "quote": "Port aux Basques route is operated year-round",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Main hospitals in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._John%27s,_Newfoundland_and_Labrador",
+    "quote": "Health Sciences Centre, St. Clare's Mercy Hospital, Waterford Hospital and the Janeway",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Waves have swept visitors off the rocks at Cape Spear",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Spear",
+    "quote": "have been swept away by the large and unpredictable waves",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "East Coast Trail runs more than 336 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Coast_Trail",
+    "quote": "It is a developed trail over 336 kilometres",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "French capture in June 1762; British landing at Torbay in September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Signal_Hill",
+    "quote": "On September 13, 1762, the British landed at Torbay",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "More than 35,000 people in some 400 communities lost work",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery",
+    "quote": "Over 35,000 fishermen and plant workers from over 400 coastal communities",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The Avalon Peninsula voted against confederation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1948_Newfoundland_referendums",
+    "quote": "supported responsible government in both referendums",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Marconi used a kite-supported aerial of 150 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "quote": "150 m) kite-supported antenna for reception",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Vimy took off from Lester's Field in June 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown",
+    "quote": "the Vimy took off from Lester's Field in Newfoundland",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Shanawdithit moved to Cormack's household in St. John's in 1828",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shanawdithit",
+    "quote": "live in the household of William Eppes Cormack",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The 1892 fire began in a stable at about 4:45 in the afternoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Fire_of_1892",
+    "quote": "At approximately 4:45 in the afternoon of July 8, 1892",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Waves of 22 December 2009 damaged wharves, stages and huts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gov.nl.ca/em/mines/publicoutreach/geologicalhazard/flooding/dec22-2009",
+    "quote": "damaging wharves, stages and fishing huts",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "St. John's projected wetter with fewer cold days under high emissions",
+    "verdict": "supported",
+    "sourceUrl": "https://climateatlas.ca/sites/default/files/cityreports/StJohns-EN.pdf",
+    "quote": "All months are expected to become much warmer",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The fire was finally estimated at 318 ha.",
+    "now": "It had grown to 306 ha by 13 August.",
+    "why": "The 318 ha figure rested on a page that could not be opened; the opened article gives 306 ha."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "where rockfalls and small slides recur. Avalanches killed or badly injured people there in February 1921 and February 1959, and another damaged a house in January 2020.",
+    "now": "where minor landslides have been frequent. Avalanches killed one person there in February 1921 and five in February 1959, and another badly damaged a house in January 2020.",
+    "why": "The source says minor landslides were frequent and gives the deaths for each avalanche."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "where large waves on 22 December 2009 damaged wharves, stages and fishing huts.",
+    "now": "where the province's hazard records list damage to wharves, stages and fishing huts from large waves on 22 December 2009.",
+    "why": "Attributed in the text, because the record was read only as a search result (found again by the checker)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "census figures quoted on Wikipedia put",
+    "now": "figures given on Wikipedia without a source put",
+    "why": "The home-value sentence in the article is marked \"citation needed\"."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "about 9 km southwest",
+    "now": "about 8 km southwest",
+    "why": "Great-circle distance from the two sets of coordinates is 8.4 km."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "about 3 km northwest of downtown",
+    "now": "about 3.5 km west-northwest of downtown",
+    "why": "Recomputed from coordinates: 3.5 km at a bearing of about 287 degrees."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "when humpback whales feed off Cape Spear",
+    "now": "when humpback whales can be seen off Cape Spear",
+    "why": "Parks Canada lists the whales as a possible sighting; it does not say they feed there."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "During the Second World War the harbour sheltered convoy escorts, and guns",
+    "now": "During the Second World War the harbour supported British and Canadian warships hunting submarines, and guns",
+    "why": "Matched to what the article says about the harbour."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "when she, her mother and her sister met trappers in April 1823, starving and looking for food. The other two died of tuberculosis in St. John's. She worked",
+    "now": "when she, her mother and her sister encountered trappers in April 1823 while searching for food, and were taken to St. John's. Her mother and sister died there of tuberculosis. She worked",
+    "why": "\"Starving\" is not said of the three women at that meeting, and the source says they were taken to the city."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "South of the island it meets",
+    "now": "Farther south, near Nova Scotia, it meets",
+    "why": "The article places the meeting of the currents near Nova Scotia."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "although the sun is similarly high in both.",
+    "now": "although the midday sun is, if anything, higher in April.",
+    "why": "The mid-April sun stands higher than the mid-September sun."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "spread through more than 200 ha in an evening, closed the Trans-Canada Highway and put neighbourhoods such as Southlands and Galway on alert.",
+    "now": "spread to more than 200 ha by evening and closed the Trans-Canada Highway. The next day the evacuation alert was extended to the neighbourhoods of Southlands and Galway.",
+    "why": "Southlands and Galway were added on 12 August, not the first evening."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.3.note",
+    "was": "when a dry early summer was followed by five days above 30 °C and a fire inside the city limits.",
+    "now": "when a dry May to July and hot spells in July and August came with a fire inside the city limits.",
+    "why": "Two of the five days above 30 °C fell after the fire began, so they did not all precede it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "climate projections, 2009 wave damage and final fire size were read",
+    "now": "climate projections, provincial crop list and 2009 wave damage were read",
+    "why": "The 318 ha figure is gone; the crop source was added."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "included fjord-inlet",
+    "now": "hyper-maritime, cool-summer-maritime, fog-belt-coast",
+    "why": "No opened source describes a fjord; the harbour is small and the text shows no fjord climate."
+   },
+   {
+    "field": "place.drivers",
+    "was": "included polar-jet-exposure",
+    "now": "marine-layer, hurricane-track",
+    "why": "The tag means arctic outbreaks, but the airport falls below −20 °C less than once a year."
+   },
+   {
+    "field": "history.history.2",
+    "was": "Newfoundland was a dominion of its own before it joined Canada",
+    "now": "Newfoundland had been a separate dominion, and then run by an appointed Commission of Government, before it joined Canada",
+    "why": "Self-government had been replaced by the Commission of Government in the 1930s, before union with Canada."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "On 12 December 1901 Guglielmo Marconi announced that he had heard the Morse letter S on Signal Hill, sent",
+    "now": "Guglielmo Marconi said that on 12 December 1901 he heard the Morse letter S on Signal Hill, sent",
+    "why": "12 December is the date of the reception; the source says the announcement came afterwards."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone, 6a, is an estimate.",
+    "now": "The Canadian hardiness zone, 6a, is an estimate from third-party listings.",
+    "why": "The federal map could not be opened; the text now says where the zone comes from."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note / profile.citations",
+    "claim": "Final size of the Paddy's Pond fire, 318 ha",
+    "why": "Known only from a search result about a safety event; the page could not be opened."
+   }
+  ]
  }
 }

@@ -11,21 +11,21 @@
   "lat": 44.6488,
   "lon": -63.5752,
   "elevationM": 30,
-  "reliefContext": "Atlantic coast on Chebucto Bay; complex shoreline with multiple harbours.",
-  "biome": "Acadian mixed forest",
+  "reliefContext": "Halifax’s old core stands on a peninsula between Halifax Harbour and the Northwest Arm, on hills and low plateaus around a drowned glacial valley. Citadel Hill above downtown is a drumlin, a mound shaped by ice. The harbour narrows north of downtown and opens again into Bedford Basin; Dartmouth, with its chain of glacial lakes, faces the city from the east shore. The highest ground in the municipality, about 244 m, is inland at Hammonds Plains.",
+  "biome": "New England–Acadian (Wabanaki-Acadian) mixed forest, with granite barrens on the outer coast to the southwest",
   "koppen": "Dfb",
   "archetypes": [
    "cool-summer-maritime",
-   "hurricane-coast"
+   "hurricane-coast",
+   "fog-belt-coast"
   ],
   "drivers": [
    "marine-layer",
-   "hurricane-track",
-   "polar-jet-exposure"
+   "hurricane-track"
   ],
-  "summaryShort": "Cool, humid maritime city where winter storms are nor'easters and late summer watches tropical systems.",
-  "summaryImmersive": "Halifax sits on a deep harbour on the Atlantic coast of Nova Scotia. The ocean keeps summer mild, with afternoons near 22°C, and it is warmest in August, later than inland. Winter swings between cold continental air and milder air off the sea, with afternoons near 2°C and nights near −7°C, and storms often change from snow to rain and back. Spring is slow and foggy. Autumn is the most settled season. About 1450 mm of precipitation falls in a year, with the most in November and December. The remains of hurricanes reach this coast in some autumns, and Hurricane Juan did serious damage to the city in 2003.",
-  "whyDistinct": "Southward-facing Atlantic coast at mid-latitude with frequent hybrid storms.",
+  "summaryShort": "Atlantic Canada’s largest city, on a deep ice-free harbour where cold spring water delays warmth until August and autumn storms can arrive as hurricanes.",
+  "summaryImmersive": "In June, when inland valleys have warmed, fog can still lie across Halifax Harbour. Cold water carried down the coast in spring and summer keeps the city cool: July afternoons average about 23 °C, August is slightly warmer, and September afternoons near 21 °C beat June’s. The same sea softens winter, with January afternoons just above freezing and nights near −8 °C, so one storm can bring snow, ice and rain in turn. About 1,449 mm of rain and melted snow falls in a year, with December the wettest month. The city grew around its harbour as a naval base, a convoy port and an immigration gate, and it now has teaching hospitals, universities and an international airport. The price is exposure. Hurricane Juan pushed a surge of 1.5 to 2.1 m into the harbour in 2003, a wildfire destroyed about 151 houses on the suburban edge in 2023, and rental vacancy remained low in 2025.",
+  "whyDistinct": "Two ocean currents set the calendar here. In spring and summer the Labrador Current brings cold Arctic water along Nova Scotia’s Atlantic coast, and in autumn and winter the Gulf Stream brings warmer water. Warmth therefore arrives late and leaves late: August is the warmest month and September afternoons are warmer than June’s. The effect fades quickly inland. Wolfville, about 79 km northwest behind South Mountain, has July afternoons near 25 °C against about 23 °C here, but colder winter nights and about 160 frost-free days against 184. The airport, only about 26 km from downtown, averages January nights near −10 °C against about −8 °C at Shearwater on the harbour (1991–2020 normals). The position also puts the city in reach of both winter coastal storms and hurricanes moving north from the Gulf Stream.",
   "climate": {
    "tempHighC": [
     0,
@@ -88,61 +88,78 @@
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Glacial till and podzol",
+   "texture": "Thin, coarse, stony soil over bedrock on many ridges, with acidic glacial deposits and wet hollows between",
    "drainage": "moderate",
    "phRange": [
     5,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Around Bedford, bedrock ridges carry soils that are typically dry, shallow and coarse, with lakes and wetlands between them. A Nova Scotia natural-history text says most of the province’s soils are podzolic and most parent materials slightly to strongly acid (search result). The pH range of 5.0–6.5, the drainage and the water-holding are an editor’s estimate, so test each lot and check soil depth first."
   },
   "growability": {
    "score": 54,
+   "hardinessZone": "6b",
    "growsWell": [
-    "Hardy apples",
-    "Berries",
-    "Cool greens"
+    "Apples",
+    "Blueberries",
+    "Potatoes",
+    "Kale, lettuce and other cool-season greens",
+    "Peas and carrots"
    ],
    "tricky": [
-    "Heat-loving crops"
-   ]
+    "Tomatoes and peppers without a warm, sheltered spot: about 973 growing degree days (base 10 °C) is a cool total",
+    "Early planting: at the airport half of the springs in the 1961–2010 record still had frost on or after 8 May",
+    "Deep-rooted crops on lots where bedrock is close to the surface"
+   ],
+   "orchard": "Commercial apple growing in Nova Scotia is centred on the sheltered Annapolis Valley, not on this cool coast. Apples can suit a protected Halifax garden, but spring is late and salt wind and hurricanes are real risks. Blueberries like acid ground, and lowbush blueberry grows wild on Nova Scotia’s barrens.",
+   "homeGarden": "The grid gives about 184 frost-free days, and Shearwater averages 181 (30 April to 29 October, 1991–2012 data). Inland is shorter: the airport’s median is 159 days, from 8 May to 17 October (1961–2010). Cool-season vegetables fit best; raised beds help where soil is thin. Zone 6b is an estimate from the coldest night of an average year, about −19.9 °C, not a Canadian map reading."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Tantallon fire began on 28 May 2023, burned about 950 ha and, by preliminary count, destroyed about 151 houses west of the city; about 16,400 people were ordered out. The built-up peninsula is less exposed than the wooded suburbs."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2023 cloudbursts brought about 250 mm of rain in 24 hours to parts of Nova Scotia, and Halifax was among the municipalities hit hard. Hurricane Beth’s 218 mm on 15 August 1971 is the airport’s wettest day in the published normals; about 500 Dartmouth homes were reported flooded."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Dry spells are normally short, about 14 days at the longest in an average year. But on 10 September 2025 Halifax Water put the Lake Major supply, which serves the Dartmouth side, under mandatory conservation; it was later eased to voluntary measures (search result)."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day in an average year passes 35 °C in the grid record. The airport averages 3 days a year above 30 °C and Shearwater about 1 (1991–2020); the city record is 37.2 °C, on 10 July 1912."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19.9 °C on the grid. The airport averages 2.6 nights a year below −20 °C and reached −28.5 °C in January 1993; the city record is −29.4 °C, from February 1922."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke or haze was reported on about 4 days a year at the airport in 1991–2020, mostly in July and August. Local fires, as in May 2023, can change that quickly."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Juan came ashore just southwest of the city on 29 September 2003 with winds of 160 km/h, and the municipality estimated that 31% of homes were damaged. The February 2004 blizzard set a one-day snowfall record of 88 cm at Shearwater."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The land is low hills over shallow bedrock, with a municipal high point of about 244 m. Shore erosion is the likelier problem: Hurricane Juan’s waves cut into populated harbour shores in 2003, above all in Bedford Basin."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Juan’s storm surge of 1.5 to 2.1 m in 2003 was reported as the highest on record in Halifax Harbour. Relative sea level there has risen about 3.2 mm a year since 1920, roughly half of it from sinking land."
    }
   },
   "scores": {
@@ -154,17 +171,25 @@
    "tradeoff": 40
   },
   "liveSignals": {
-   "costPressure": 55,
-   "accessFriction": 22,
-   "note": "Halifax has the easiest service base in Atlantic Canada, but housing pressure, harbour weather, fog, and coastal storm exposure keep the lived score grounded.",
+   "costPressure": 60,
+   "accessFriction": 10,
+   "note": "Halifax is the most populous municipality in Atlantic Canada and a full service centre: the QEII adult teaching hospital, the IWK children’s hospital, several universities and an airport that handled about 4.1 million passengers in 2025. A sleeper train to Montreal runs three days a week. Cost pressure is an editor’s estimate within Canada: apartment vacancy was about 2.7% in 2025, below the 3.0 to 4.5% that CMHC treats as balanced, while the metropolitan population was estimated at 544,834 on 1 July 2025.",
    "sources": [
     {
-     "label": "Halifax Regional Municipality - planning and services",
-     "url": "https://www.halifax.ca/"
+     "label": "Wikipedia — Halifax, Nova Scotia (population, economy, transport)",
+     "url": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia"
     },
     {
-     "label": "ECCC - Canadian climate data",
-     "url": "https://climate.weather.gc.ca/"
+     "label": "Wikipedia — Halifax Stanfield International Airport",
+     "url": "https://en.wikipedia.org/wiki/Halifax_Stanfield_International_Airport"
+    },
+    {
+     "label": "CMHC — 2026 mid-year rental market update (search result)",
+     "url": "https://www.cmhc-schl.gc.ca/observer/2026/2026-mid-year-rental-market-update"
+    },
+    {
+     "label": "Halifax Water — Lake Major returns to voluntary restrictions (search result)",
+     "url": "https://halifaxwater.ca/node/15411"
     }
    ]
   },
@@ -172,150 +197,857 @@
    {
     "name": "Halifax",
     "role": "hub",
-    "population": "~440,000 metro",
-    "note": "Hospitals, universities, port jobs, airport access, and a walkable core make the maritime climate unusually service-rich."
+    "population": "439,819 (regional municipality, 2021)",
+    "note": "Provincial capital founded in 1749; the municipality has included Dartmouth, Bedford and the old Halifax County since 1996. The adult and children’s teaching hospitals and most universities are on or near the peninsula."
    },
    {
     "name": "Dartmouth",
     "role": "town",
-    "note": "Across the harbour, useful for comparing fog, bridge commutes, lake pockets, and daily errands."
+    "population": "72,139 (2021)",
+    "note": "Across the harbour, linked by two suspension bridges and ferries; it has its own hospital, a string of glacial lakes and the Shubenacadie Canal."
    },
    {
     "name": "Bedford",
     "role": "town",
-    "note": "A sheltered basin edge where suburban convenience, inland warmth, and harbour influence mix."
+    "population": "36,354 (2021)",
+    "note": "On the northwest shore of Bedford Basin, about 11 km from downtown Halifax in a straight line; lakes, bedrock ridges and the lower Sackville River."
+   },
+   {
+    "name": "Tantallon",
+    "role": "village",
+    "note": "Exurban community about 26 km west in a straight line, near St. Margarets Bay; the May 2023 wildfire spread through nearby Westwood Hills."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Harbour waterfront walk",
+    "label": "Walk the harbour boardwalk",
     "kind": "urban",
-    "season": "summer",
-    "note": "Sea breeze, fog, humidity, and urban services meet in one easy read."
+    "season": "year-round",
+    "note": "About 4 km of timber boardwalk along the downtown waterfront, past the Maritime Museum of the Atlantic and the ferry terminal."
    },
    {
-    "label": "Point Pleasant Park loop",
+    "label": "Cross to Dartmouth by ferry",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Two public ferry routes link downtown Halifax with Dartmouth; a ferry service was first chartered here in 1752. Fog, wind and naval ships are all part of the crossing."
+   },
+   {
+    "label": "Walk Point Pleasant Park",
     "kind": "trail",
     "season": "year-round",
-    "note": "Spruce shade, salt air, and storm-damaged forest show the maritime ecology up close."
+    "note": "A 75 ha wooded park at the southern tip of the peninsula, with old gun batteries and a 1796 Martello tower. Juan felled nearly three quarters of its trees in 2003, and more than 70,000 were replanted by 2008."
    },
    {
-    "label": "Peggy's Cove contrast",
+    "label": "Climb to the Halifax Citadel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The star fort above downtown, completed in 1856 and run by Parks Canada; a ceremonial noon gun is fired daily."
+   },
+   {
+    "label": "See Peggys Cove",
     "kind": "vista",
     "season": "shoulder seasons",
-    "note": "The exposed coast explains why Halifax feels mild but never fully detached from Atlantic risk."
+    "note": "A small fishing village and lighthouse on scoured granite, about 32 km west-southwest in a straight line. Obey the surf warnings: waves sweep visitors off the rocks there."
    },
    {
-    "label": "Winter storm harbour check",
-    "kind": "seasonal",
-    "season": "winter",
-    "note": "A reality test for wind, slush, drainage, and the household tolerance for wet cold."
+    "label": "Visit the Canadian Museum of Immigration at Pier 21",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "In the former ocean-liner shed through which nearly a million immigrants entered Canada between 1928 and 1971."
+   },
+   {
+    "label": "Visit the Africville site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "On Bedford Basin, a museum in a replica of the Seaview church remembers the Black community the city demolished in the 1960s."
    }
   ],
   "relocationFit": [
    "students",
-   "maritime professionals"
+   "health-care workers",
+   "naval and maritime careers",
+   "cool-summer seekers"
   ],
   "travelFit": [
-   "Peggy's Cove",
-   "tidal bore"
+   "harbour ferries and the boardwalk",
+   "Citadel and wartime history",
+   "Peggys Cove",
+   "late-summer and September trips"
   ],
-  "whoWouldLove": "Atlantic Canada urban life without Montreal cold.",
-  "whoMightNot": "Drought-climate seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want hospitals, universities, a port economy and an international airport in one mid-sized city, with cool summers, a warm September and granite coast within an easy drive.",
+  "whoMightNot": "Anyone who needs an early spring, dry air or reliable summer heat, anyone who hates slush and freezing rain, renters who need plenty of choice, and shoreline buyers who are not ready for hurricane surge.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "wolfville-ns",
+    "label": "Wolfville and the Annapolis Valley, NS",
+    "note": "About 79 km northwest, sheltered by South Mountain: July afternoons near 25 °C against 23 °C here, but winter nights near −8 °C, about 160 frost-free days against 184, and less rain and snow, about 1,295 mm in a year."
+   },
+   {
+    "placeId": "st-johns-nl",
+    "label": "St. John’s, NL",
+    "note": "About 897 km east-northeast on Newfoundland: a cooler summer, with July afternoons near 21 °C, about 152 frost-free days, and winter afternoons much like Halifax’s."
+   },
+   {
+    "label": "Halifax Stanfield airport, inland",
+    "note": "About 26 km north-northeast, away from the harbour at an elevation of about 145 m: January nights average −10.1 °C against −8.3 °C at Shearwater, and about 215 cm of snow falls a year (1991–2020 normals)."
+   }
+  ]
  },
  "experience": {
-  "feel": "Halifax feels like a working harbour city that can never get away from the Atlantic. Sea fog drifts over the hilly peninsula through early summer and holds July and August afternoons near 23°C, winter storms flip between snow, freezing rain and rain, sometimes in a single day, and September brings some of the year's best weather along with the odd hurricane remnant.",
+  "feel": "Cool, damp and salt-edged. Fog is commonest from May to August, summer afternoons stay near 22 °C, and winter hovers so close to freezing that snow, ice and rain trade places. The harbour is always in the picture, as a view, a workplace and the reason for the weather.",
   "seasons": {
-   "winter": "Messy more than deeply cold. Afternoons average 2°C and nights −7°C, and a single storm can deliver snow, ice pellets and rain in turn.",
-   "spring": "Slow, damp and foggy, with afternoons averaging only 9°C. Cold water offshore keeps the coast behind the calendar until June.",
-   "summer": "Comfortable: afternoons near 22°C, nights near 13°C. Fog along the outer coast often burns back by midday, and real heat is uncommon.",
-   "autumn": "Often the finest weather of the year in September, with the ocean at its warmest. Afternoons average 15°C, and tropical systems occasionally arrive as strong post-tropical storms."
+   "winter": "Afternoons average about 2 °C and nights about −6.5 °C, so snow falls, melts and freezes again. Freezing rain or drizzle is reported on about 10 days a year at Shearwater (1991–2007 data), and strong coastal storms can stop the city.",
+   "spring": "Slow and grey. Afternoons average only about 4 °C in March and 9 °C in April, held back by cold water offshore, and reach nearly 15 °C in May while fog becomes more frequent.",
+   "summer": "Mild rather than hot: afternoons near 22 °C and nights near 13 °C. July is the foggiest month at the airport, with fog on about 14 days, and Shearwater reports much the same for July, and August is the warmest.",
+   "autumn": "September is the sea’s gift, with afternoons near 21 °C, before cooling to about 9 °C in November. Rain increases, with about 141 mm in October, and this is when hurricanes such as Juan have struck."
   },
-  "travelerFit": "Visitors come for the waterfront and the Citadel, Peggy's Cove an hour away, and as the starting point for the South Shore and Cape Breton.",
-  "residentFit": "The city fits students, naval and port workers and people who want Atlantic Canada's largest job market, and who can accept gray springs and rising housing costs.",
-  "texture": "Hurricanes and their remnants are the main hazard: Juan in 2003 and Fiona in 2022 both did heavy damage in the province. Wildfire reached the suburbs in 2023."
+  "travelerFit": "Visitors can do much of the city on foot, from the boardwalk up to the Citadel, then cross by ferry to Dartmouth or drive out to Peggys Cove. Late summer and September are the warmest bet; keep a day spare for fog or a storm.",
+  "residentFit": "It suits students, health-care workers, naval and port staff, and people who want a full-service Atlantic city with lakes and coast nearby, provided they can handle a tight housing market, a late spring and storm outages.",
+  "texture": "The sea that spares Halifax deep cold and great heat also brings its worst days. Peninsula residents face surge, wind and old trees near power lines; the wooded suburbs trade some of that for wildfire risk, colder nights and flash floods."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Halifax Stanfield Intl",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only, not corrected to a station; agrees with Shearwater’s 1991–2020 normals within about 1 °C and 3% of yearly precipitation.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Shearwater (8205090)",
+    "kind": "eccc",
+    "note": "January low −8.3 °C, August high 23.3 °C, 1,414 mm a year, average frost-free period 181 days (1991–2012 data); no December or annual snowfall is published.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=shearwater&searchMethod=contains&climate_id=8205090&dispBack=1"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Halifax Stanfield Int’l A (8202250)",
+    "kind": "eccc",
+    "note": "January low −10.1 °C, snowfall 215 cm, fog on 104 days, median frost-free period 159 days (that table covers 1961–2010).",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=halifax&searchMethod=contains&climate_id=8202250&dispBack=1"
+   },
+   {
+    "label": "Wikipedia — Halifax, Nova Scotia (history, climate, population, transport)",
+    "kind": "other",
+    "note": "Its Citadel climate box uses 1981–2010 normals; only its records and Truro comparison figures are used here.",
+    "url": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Geography of Halifax, Nova Scotia (relief, Labrador Current and Gulf Stream)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_Halifax,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Halifax Harbour",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_Harbour"
+   },
+   {
+    "label": "Wikipedia — Dartmouth, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dartmouth,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Bedford, Nova Scotia (soils, population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bedford,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Tantallon, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tantallon,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Hurricane Juan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Juan"
+   },
+   {
+    "label": "Wikipedia — White Juan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Juan"
+   },
+   {
+    "label": "Wikipedia — Hurricane Dorian",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Dorian"
+   },
+   {
+    "label": "Wikipedia — Halifax (former city) (Fiona’s effects in Halifax)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_(former_city)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Beth",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Beth"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (Tantallon fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Nova_Scotia_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2023 Nova Scotia floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Nova_Scotia_floods"
+   },
+   {
+    "label": "Wikipedia — Halifax Explosion",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+   },
+   {
+    "label": "Wikipedia — Africville",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Africville"
+   },
+   {
+    "label": "Wikipedia — Citadel Hill (Fort George)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Citadel_Hill_(Fort_George)"
+   },
+   {
+    "label": "Wikipedia — Edward Cornwallis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edward_Cornwallis"
+   },
+   {
+    "label": "Wikipedia — Pier 21",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pier_21"
+   },
+   {
+    "label": "Wikipedia — HX convoys",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/HX_convoys"
+   },
+   {
+    "label": "Wikipedia — Fairview Cemetery, Halifax",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fairview_Cemetery,_Halifax,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Point Pleasant Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Pleasant_Park"
+   },
+   {
+    "label": "Wikipedia — Peggys Cove, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peggys_Cove,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Peggys Point Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peggys_Point_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Swissair Flight 111",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swissair_Flight_111"
+   },
+   {
+    "label": "Wikipedia — Halifax Transit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_Transit"
+   },
+   {
+    "label": "Wikipedia — Queen Elizabeth II Health Sciences Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/QEII_Health_Sciences_Centre"
+   },
+   {
+    "label": "Wikipedia — IWK Health Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/IWK_Health_Centre"
+   },
+   {
+    "label": "Wikipedia — Halifax Stanfield International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_Stanfield_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Angus L. Macdonald Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Angus_L._Macdonald_Bridge"
+   },
+   {
+    "label": "Wikipedia — Annapolis Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Annapolis_Valley"
+   },
+   {
+    "label": "Wikipedia — Truro, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Truro,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Nova Scotia (agriculture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Blueberry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blueberry"
+   },
+   {
+    "label": "Wikipedia — New England–Acadian forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_England–Acadian_forests"
+   },
+   {
+    "label": "Natural Resources Canada — Geological Survey of Canada Open File 6346, sea level in Halifax Harbour (search result)",
+    "kind": "other",
+    "url": "https://download-telecharger.services.geo.ca/pub/nrcan_rncan/publications/STPublications_PublicationsST/248/248196/of_6346.pdf"
+   },
+   {
+    "label": "Climate Atlas of Canada — Halifax city report (search result)",
     "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "url": "https://climateatlas.ca/report_v2/city/463"
+   },
+   {
+    "label": "Halifax Water — Mandatory water conservation, Lake Major, 2025 (search result)",
+    "kind": "other",
+    "url": "https://halifaxwater.ca/mandatory-water-conservation"
+   },
+   {
+    "label": "Halifax Water — Lake Major returns to voluntary restrictions, 2025 (search result)",
+    "kind": "other",
+    "url": "https://halifaxwater.ca/node/15411"
+   },
+   {
+    "label": "CMHC — 2026 mid-year rental market update (search result)",
+    "kind": "other",
+    "url": "https://www.cmhc-schl.gc.ca/observer/2026/2026-mid-year-rental-market-update"
+   },
+   {
+    "label": "Global News — CMHC Halifax mid-year rental market update (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/11906519/cmhc-halifax-mid-year-rental-market-update/"
+   },
+   {
+    "label": "Nova Scotian Institute of Science / Nova Scotia Museum — soils of Nova Scotia (search result)",
+    "kind": "academic",
+    "url": "https://ojs.library.dal.ca/NSM/article/view/3756/3442"
+   },
+   {
+    "label": "CMHC — 2026 Rental Market Report, Halifax (search result)",
+    "kind": "other",
+    "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres?selected=halifax"
+   },
+   {
+    "label": "Halifax Regional Municipality — HalifACT, taking action (search result)",
+    "kind": "other",
+    "url": "https://www.halifax.ca/about-halifax/environment-climate-change/halifact-acting-climate-together/taking-action"
+   },
+   {
+    "label": "Wikimedia Commons — Halifax Harbour Sunset Skyline (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Halifax_Harbour_Sunset_Skyline,_Nova_Scotia_(24237034620).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The record is not corrected to a station and its own confidence is low, but it sits within about 1 °C of Shearwater’s 1991–2020 monthly normals, 6 km away, and within 3% of its yearly precipitation. Snowfall, fog and heat-day counts are station normals for 1991–2020; frost dates come from shorter or older runs, 1991–2012 at Shearwater and 1961–2010 at the airport. The Köppen code Dfb holds with January averaging about −3.7 °C, but that is close to the −3 °C line some versions use, beyond which the coast would be oceanic. The hardiness zone, soil pH, drainage and water-holding are estimates. Risk levels and scores are editorial. Sea-level rates, projections, housing, the 2025 water restrictions and the general soil description rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Sea-level and surge risk for waterfront; more intense precipitation.",
-   "outlook2100": "Hurricane decay tracks may shift.",
+   "outlook2050": "The Climate Atlas of Canada’s high-emissions scenario gives Halifax a mean yearly temperature near 8.6 °C for 2021–2050, against 6.8 °C for 1976–2005, with somewhat more precipitation (search result). That points to more winter rain and less lasting snow. The municipality, whose climate plan is called HalifACT, expects more heat waves, more rain and more severe storms and floods (search result).",
+   "outlook2100": "An older federal study of Halifax Harbour put sea-level rise over 2000–2100 at 16 cm if the past rate simply continued, and at 57 cm as its upper limit (search result). Each step lets a surge like Juan’s reach further inland. Newer projections should be checked before buying near the shore.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Relative sea level",
+     "direction": "up",
+     "note": "About 3.2 mm a year in Halifax Harbour since 1920, of which about 1.6 mm is sinking land."
+    },
+    {
+     "variable": "Mean yearly temperature",
+     "direction": "up",
+     "note": "From 6.8 °C in 1976–2005 to about 8.6 °C in 2021–2050 under high emissions (Climate Atlas of Canada)."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "From about 1,440 mm in 1976–2005 to about 1,519 mm in 2021–2050 under high emissions (Climate Atlas of Canada)."
     }
    ],
-   "resilienceNote": "Coastal infrastructure is the front line."
+   "resilienceNote": "Exposure varies sharply by address. Shore lots face surge and rising water, wooded suburbs face fire, and low ground near rivers faces cloudbursts. The 2025 dry spell showed that a wet climate can still run short when lakes are not refilled."
   },
   "deepSections": [
    {
-    "id": "halifax-urban-maritime-ease",
-    "title": "A maritime climate with a city's services",
+    "id": "halifax-late-seasons",
+    "title": "A calendar set by the sea",
     "paragraphs": [
-     "Halifax is the largest city in Atlantic Canada, built around a deep harbour that stays free of ice through winter. It has the region's main hospitals, several universities, an international airport and a working port.",
-     "The weather is less extreme than at St. John's, which is windier, foggier and cooler in summer. Summer afternoons here average 23 to 24°C and winter nights about −8°C. Fog is most common in late spring and early summer, when warm air moves over the cold water offshore."
+     "The land around Halifax would like to warm in May, but the water offshore will not let it. In spring and summer the Labrador Current carries cold Arctic water along this coast, while the Gulf Stream brings warmer water in autumn and winter. April afternoons average about 9 °C, August is the warmest month, and September afternoons, near 21 °C, are warmer than June’s.",
+     "Fog is part of the arrangement, and it is most frequent in the warm half of the year. The airport reports fog on about 104 days a year and on about 14 days in July alone (1991–2020 normals). Shearwater, on the harbour, has a similar July count. In the 1940s and 1950s, planners looking for an airport site spent years measuring visibility to find one with fewer fogbound days.",
+     "A short distance inland changes the numbers. ECCC gives a median frost-free period of 176 days at Shearwater (1945–2012) and 159 at the airport (1961–2010), which stands about 26 km from downtown at about 145 m. The airport is about 2 °C colder on January nights. Two gardens in the same municipality can therefore have seasons that differ by more than two weeks."
     ]
    },
    {
-    "id": "halifax-storm-and-housing-friction",
-    "title": "Storms from several directions, and rising rents",
+    "id": "halifax-storms-water-fire",
+    "title": "Wind, surge, snow, fire and flood",
     "paragraphs": [
-     "Summer heat is moderate, autumn is clear and crisp, and winter is milder than inland Canada. About 1450 mm of precipitation falls in a year, spread across every month. Winter storms often change from snow to rain and back, and leave slush and ice. Late summer and autumn bring the remains of hurricanes: Juan in 2003, Dorian in 2019 and Fiona in 2022 all brought down trees and cut power.",
-     "Housing costs have risen steeply since about 2020, and few rentals are vacant. Many older wooden houses need steady work against damp. The two harbour bridges between Halifax and Dartmouth are congested at rush hour, so check the commute as well as the house."
+     "Hurricane Juan came ashore between Shad Bay and Prospect early on 29 September 2003 with winds of 160 km/h. The harbour surge of 1.5 to 2.1 m was the highest reported there, railcars were washed into the water at Dartmouth, and the municipality estimated that 31% of homes had some damage. Five months later a blizzard nicknamed White Juan buried the city and brought a night curfew so crews could clear the snow.",
+     "Later storms repeated the lesson. Dorian crossed Halifax on 7 September 2019 as a post-tropical storm, toppling a construction crane and leaving about 412,000 Nova Scotia customers without power. Fiona, in September 2022, hit eastern Nova Scotia hardest; in Halifax the damage was relatively minor, though trees fell and some outages lasted for days.",
+     "The summer of 2023 brought two different hazards within eight weeks. The Tantallon fire broke out on 28 May, burned about 950 ha and forced about 16,400 people from their homes. In the July floods parts of the province took about 250 mm of rain in 24 hours, a state of emergency was declared on 22 July, and the rail line linking the port with the rest of the country was washed out south of Truro."
+    ]
+   },
+   {
+    "id": "halifax-harbour-city-tradeoffs",
+    "title": "What the harbour city offers, and costs",
+    "paragraphs": [
+     "Few services require leaving town. The Queen Elizabeth II Health Sciences Centre is a large teaching hospital for adults, and the IWK treats children from across the Maritimes. The navy, the port, the shipyard, government and several universities are major employers, and the airport handled about 4.1 million passengers in 2025. Two ferry routes and two suspension bridges join Halifax and Dartmouth.",
+     "Growth has put pressure on housing. The metropolitan area was estimated at 544,834 people in July 2025. CMHC put apartment vacancy at 2.7% that year, below the 3.0 to 4.5% it considers balanced, and its December 2026 report said the market had stayed tight despite heavy construction (search results). The Macdonald Bridge regularly clogs at rush hour, so test the commute as well as the house.",
+     "Site matters as much as price. Bedford’s ridges have thin, coarse soil over rock, which limits gardens and may complicate drainage. Ask how high a shore lot stands above the harbour, how many roads lead out of a wooded subdivision, whether a rural house depends on a well, and how long the power stayed off after recent storms."
     ]
    }
   ]
  },
  "history": {
-  "why": "Chebucto Bay faces the Atlantic at a latitude where leftover tropical storms and nor’easters both arrive. Marine air keeps winters milder and summers cooler than inland Nova Scotia; Truro and Windsor freeze harder and heat more. Fog and humidity are frequent because cool water meets milder air. The harbour’s complex shoreline creates small differences between Halifax, Dartmouth, and Bedford, but none of them escape the ocean. Annual precipitation is high. Gardens do hardy apples, berries, and greens. This is a humid maritime city on a hurricane-and-gale track, not a foggy Montreal and not a dry capital.",
-  "immersive": "Salt in the fog at Point Pleasant, a drumlin under spruce, and the harbour working under it — that is a Halifax morning in June. Summer heat is real inland and often trimmed at the waterfront by onshore flow. Autumn can bring a former hurricane’s rain. Winter is slush, freeze, and the occasional blizzard that arrives as a nor’easter rather than as prairie still-cold. Citadel Hill’s wind is a reminder that this was sited as a fortress on an ice-free harbour. The climate is wet, maritime, and busy, not dramatic in the Newfoundland sense and not continental in the Québec sense.",
-  "feel": "Halifax feels like a seafaring city with its face to the Atlantic. Built on a hilly peninsula beside one of the largest natural harbours in the world, it is a city of naval ships, ferries, old stone forts and wooden houses painted in bold colours. The ocean keeps summers mild and often foggy, and winters raw and stormy, with a mix of snow, freezing rain and rain. Its history of shipwrecks, explosions and wartime convoys gives it a weight beyond its size.",
+  "why": "Halifax faces the Atlantic on a harbour made when the rising sea drowned a glacial valley. In spring and summer the Labrador Current brings cold water past this coast, which delays warmth and feeds fog; in autumn and winter the Gulf Stream brings warmer water, which softens the cold. August is therefore the warmest month, with afternoons near 24 °C, and January afternoons sit just above freezing while nights fall to about −8 °C. About 1,449 mm of rain and melted snow falls in a year, and no month is dry. The same open position leaves the city exposed to coastal winter storms and to hurricanes travelling north over the Gulf Stream. Wolfville, behind South Mountain, is about 2 °C warmer on July afternoons but has a shorter frost-free season.",
+  "immersive": "The harbour explains most of what you see in Halifax. Its deep, ice-free water drew a British naval base in 1749, then convoys, ocean liners and container ships, and the streets climb from it to a fort on a glacial hill. It also explains the weather. On a June day cold water can keep the shore grey and cool, and by September the stored warmth of the sea holds afternoons near 21 °C. Winter is slush as often as snow. When a hurricane or a coastal blizzard arrives, the harbour that made the city becomes the way in for wind and surge.",
+  "feel": "Halifax feels like a working port that happens to be a capital. The navy, the shipyard, container cranes and cruise ships share the waterfront with ferries and students, under a star-shaped fort on the hill. Summers are cool and often foggy, winters are raw and changeable, and the city’s history of explosions, convoys and storms is marked in its streets.",
   "seasons": {
-   "winter": "Raw, stormy and changeable — afternoons near 2°C, nights near −7°C, and storms that alternate between heavy snow, freezing rain and rain, sometimes all in the same day. Nor'easters can bring gale-force winds and high seas, and the harbour steams with sea smoke on the coldest mornings.",
-   "spring": "Late and foggy — afternoons warming from about 4°C in March to 15°C by late May, with fog rolling in off the cold sea and snow possible into April. The lilacs and apple blossoms bloom in late May, and the city's parks and gardens come alive.",
-   "summer": "Mild and pleasant — afternoons near 23°C, nights around 13°C, and frequent fog, especially in early summer. The waterfront boardwalk fills with visitors, tall ships and cruise ships call, and the beaches outside the city draw swimmers on warm days.",
-   "autumn": "Warm, then stormy — September and early October bring some of the best weather of the year, with afternoons near 20°C, but also the risk of hurricanes and tropical storms, which have struck the city several times. The trees turn colour in October, and the first snow usually falls in November."
+   "winter": "Changeable more than severe, with afternoons near 2 °C and nights near −6.5 °C. Snow comes and goes: the airport averages about 215 cm a year, with January the snowiest month (1991–2020).",
+   "spring": "Late and damp. Afternoons climb from about 4 °C in March to nearly 15 °C in May, the last frost at Shearwater averages 30 April, and at the airport the last spring snowfall averages 23 April.",
+   "summer": "Cool to mild, with July afternoons near 23 °C and August close to 24 °C. Nights average about 13 °C, fog is at its most frequent, and only about 1 to 3 days a year pass 30 °C at the local stations.",
+   "autumn": "September afternoons near 21 °C make it warmer than June. Rain builds towards December, the wettest month, the first frost at Shearwater averages 29 October, and hurricanes such as Juan and Dorian have arrived in September."
   },
-  "residentFit": "It suits students, military families and workers in health care, government and the ocean industries who want a lively, historic port city on the Atlantic, and who accept damp, changeable weather and snowy winters.",
+  "residentFit": "It suits students, military families and people in health care, government or ocean work who want a full-service port city, and who accept fog, slush, a late spring and a rental market with little slack.",
   "contrasts": [
    {
-    "label": "Peggy's Cove (≈40 km SW, on the open coast)",
-    "note": "On the exposed granite coast, Peggy's Cove is foggier and windier, with waves that can sweep the rocks even on calm days."
+    "label": "Peggys Cove (about 32 km west-southwest in a straight line)",
+    "note": "Bare granite scoured by glaciers replaces the city’s trees and hills. The open shore is hit hard by storm waves: Juan in 2003 and Bill in 2009 damaged homes and the breakwater there."
    },
    {
-    "label": "Truro (≈100 km N, inland)",
-    "note": "Away from the open Atlantic, Truro's summers run a few degrees warmer and its winters colder, with more snow."
+    "label": "Truro (about 83 km north-northeast, inland)",
+    "note": "Winter bites harder. In the older 1981–2010 normals, Truro’s January nights averaged −12.4 °C against −8.2 °C on Halifax’s Citadel Hill, and it had about 215 cm of snow a year against 154 cm."
    }
   ],
   "history": [
-   "At about 8:45 on the morning of 6 December 1917, the French cargo ship Mont-Blanc, loaded with nearly 3,000 tonnes of explosives for the war in Europe, collided with the Norwegian ship Imo in the narrow strait leading into Halifax harbour and caught fire. Crowds gathered on the shore to watch. About twenty minutes later, at 9:04, the Mont-Blanc exploded in the largest human-made blast before the atomic bomb, flattening the north end of Halifax, shattering windows kilometres away and sending a tsunami over the shore. About two thousand people were killed and some nine thousand injured. A train dispatcher named Vince Coleman stayed at his post to send a warning that stopped an incoming passenger train, and died at his telegraph key. The city of Boston sent doctors, nurses and supplies, and since 1971 Nova Scotia has sent Boston a giant Christmas tree every year in thanks.",
-   "The Mi'kmaq call the harbour Kjipuktuk, the great harbour, and had used its shores for thousands of years. In 1749 the British founded Halifax as a naval base to counter the French fortress of Louisbourg, under Governor Edward Cornwallis, who issued a bounty on the scalps of Mi'kmaq people; his statue was removed from a Halifax park in 2018. The city became a key base of the Royal Navy, guarded by the star-shaped Citadel on the hill above the harbour. In 1912 ships from Halifax recovered the bodies of victims of the Titanic, and about 150 of them are buried in the city's cemeteries.",
-   "In both world wars, Halifax was the main port for convoys carrying troops and supplies across the Atlantic. From 1928 to 1971, Pier 21 was the gateway for about a million immigrants to Canada, and it is now the Canadian Museum of Immigration. In the 1960s the city demolished Africville, a Black community on the shore of Bedford Basin founded in the 1840s, relocating its residents in city dump trucks; the city apologised in 2010. Today Halifax is the largest city in Atlantic Canada, home to universities, the navy and a lively waterfront."
+   "The Mi’kmaq call the harbour Kjipuktuk, “great harbour”, which the English wrote as Chebucto, and Indigenous people have lived around Bedford Basin for thousands of years. In June 1749 Edward Cornwallis founded Halifax as a British base to balance the French fortress at Louisbourg. The Mi’kmaq saw it as a breach of an earlier treaty, and years of war followed, with raids on the new settlements and a bounty offered by Cornwallis on Mi’kmaw men, later widened to women and children. The city removed his statue from a downtown park in January 2018.",
+   "On the morning of 6 December 1917 the French ship Mont-Blanc, loaded with TNT, picric acid, guncotton and benzol for the war, collided with the Norwegian ship Imo in the Narrows and caught fire. At 9:04 she exploded. At least 1,782 people died and an estimated 9,000 were injured; the Richmond district was levelled, and a wave wiped out the Mi’kmaw community at Turtle Grove on the Dartmouth shore. The railway dispatcher Vince Coleman stayed at his telegraph key to stop an incoming train and was killed. Boston sent help, and Nova Scotia’s yearly Christmas tree to that city recalls it.",
+   "War and migration kept the harbour busy. Merchant ships gathered in Bedford Basin for convoys in the First World War, and the HX series to Britain sailed from Halifax again from September 1939. Pier 21, in the South End, opened in 1928, and nearly one million immigrants passed through it before it closed in 1971; many went straight from ship to train. The building now holds the Canadian Museum of Immigration. The two harbour bridges, opened in 1955 and 1970, sped the growth of Dartmouth.",
+   "Africville grew on the south shore of Bedford Basin after Black refugees of the War of 1812 bought land there in 1848. The city withheld water, sewers and proper roads, moved its dump beside the community in 1958, and relocated the residents mainly between 1964 and 1967, carrying their belongings in garbage trucks. Halifax apologised in 2010 and a replica of the church was built. In 1996 the province merged Halifax, Dartmouth, Bedford and Halifax County into the present municipality."
   ],
   "deepTitle": "The great harbour",
   "deep": [
-   "The Halifax Explosion devastated the neighbourhood of Richmond and the Mi'kmaq community of Turtle Grove across the harbour, which was never rebuilt. The next day a blizzard struck the city, hampering rescue efforts and adding to the suffering of the homeless. The disaster led to advances in the treatment of eye injuries, as hundreds of people were blinded by flying glass.",
-   "The Halifax Citadel, a star-shaped fort on the hill above the city, was completed in 1856 and never fired a shot in battle. A noon gun has been fired from the Citadel every day for more than 150 years, and soldiers in nineteenth-century uniforms reenact the life of the garrison for visitors.",
-   "Africville was a close-knit community of Black Nova Scotians, many of them descendants of people who had escaped slavery in the United States. The city denied it basic services such as running water and sewers, and placed a dump and other unwanted facilities nearby. In the 1960s, in the name of urban renewal, the city bought or expropriated the land and bulldozed the homes and church. A replica of the church now stands on the site, and former residents and their descendants gather each summer for a reunion.",
-   "Peggy's Cove, a fishing village on the granite coast southwest of Halifax, with its red-and-white lighthouse perched on bare rock, is one of the most photographed places in Canada. In 1998 Swissair Flight 111 crashed into the sea nearby, killing all 229 people on board, and the people of Peggy's Cove and neighbouring villages joined the recovery effort."
+   "The day after the 1917 explosion a blizzard dropped about 41 cm of snow on Halifax. It stalled relief trains, brought down repaired telegraph lines and forced crews to suspend the search for survivors, though it also helped put out fires. Hundreds of people who had been watching the burning ship from their windows were blinded by flying glass, and treating them improved the understanding of how to care for damaged eyes.",
+   "The Citadel is the fourth fortification on its hill. Finished in 1856 and never attacked, it guarded the Royal Navy’s dockyard, and earlier works had already cut down the summit by ten metres or more. Parks Canada runs it today, with animators portraying the 78th Highlanders, who were stationed in Halifax from 1869 to 1871.",
+   "Halifax buried 150 victims of the Titanic in 1912, and 121 of them lie at Fairview Lawn Cemetery, more than in any other cemetery. The city’s records of the dead became a model five years later: after the explosion, one official’s son set up a system based on the one his father had devised to catalogue the Titanic victims.",
+   "On 2 September 1998 Swissair Flight 111, bound from New York to Geneva, crashed into the sea at the entrance to St. Margarets Bay, southwest of Halifax. All 215 passengers and 14 crew died. The crash site was about 8 km from shore, at roughly equal distances from Peggys Cove and Bayswater."
   ]
  },
  "hero": {
   "file": "Halifax Harbour Sunset Skyline, Nova Scotia (24237034620).jpg",
   "alt": "Halifax harbour skyline at sunset"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 23 °C, January nights near −8 °C, 1,449 mm a year, December wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC July 23.2, Aug 23.7; lowC Jan -8; annual precipMm 1449.1; Dec 157.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "184 frost-free days, 973 growing degree days, coldest night −19.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 184; growingDegreeDaysBase10C 973; coldestNightOfAnAverageYearC -19.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Shearwater January nights average −8.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=shearwater&searchMethod=contains&climate_id=8205090&dispBack=1",
+    "quote": "Daily Minimum (°C) | -8.3 | -7.9 | -4.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Airport January nights −10.1 °C, 215 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=halifax&searchMethod=contains&climate_id=8202250&dispBack=1",
+    "quote": "Snowfall (cm) | 53.9 | 44.3 | 34.4 | 16.6 | 2.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.6 | 19.4 | 44.1 | 215.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Shearwater frost-free 181 days, 30 April to 29 October",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=shearwater&searchMethod=contains&climate_id=8205090&dispBack=1",
+    "quote": "Average Length of Frost-Free Period | 181 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "88 cm of snow in a day at Shearwater, February 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=shearwater&searchMethod=contains&climate_id=8205090&dispBack=1",
+    "quote": "Extreme Daily Snowfall (cm) | 47.5 | 88.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "218 mm at the airport on 15 August 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=halifax&searchMethod=contains&climate_id=8202250&dispBack=1",
+    "quote": "Extreme Daily Precipitation (mm) | 100.1 | 84.9 | 91.5 | 76.7 | 79.5 | 73.8 | 71.1 | 218.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke or haze on about 4 days a year at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=halifax&searchMethod=contains&climate_id=8202250&dispBack=1",
+    "quote": "Smoke or Haze | 0.0 | 0.0 | 0.0 | 0.07 | 0.15 | 0.54 | 1.5 | 1.7 | 0.31 | 0.04 | 0.0 | 0.08 | 4.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "City record 37.2 °C on 10 July 1912; record low −29.4 °C in February 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia",
+    "quote": "The highest temperature ever recorded in Halifax was 37.2 °C (99.0 °F) on July 10, 1912",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Labrador Current in spring and summer, Gulf Stream in autumn and winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_Halifax,_Nova_Scotia",
+    "quote": "which transfers cold water from the Arctic along Nova Scotia's Atlantic coast in the spring and summer",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest point about 244 m at Hammonds Plains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_Halifax,_Nova_Scotia",
+    "quote": "Blue Mountain Summit in Hammonds Plains at 244 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Tantallon fire: 950 ha, about 16,400 evacuated, about 151 houses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Nova_Scotia_wildfires",
+    "quote": "Approximately 16,400 people were placed under mandatory evacuation orders",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "31% of homes damaged by Juan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Juan",
+    "quote": "HRM estimated that 31% of residential homes suffered some degree of damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Juan’s surge of 1.5 to 2.1 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Juan",
+    "quote": "Storm surges of 5 to 7 feet (1.5 to 2.1 m) were reported in the harbour",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Sea level up 3.2 mm a year since 1920, half from sinking land",
+    "verdict": "supported",
+    "sourceUrl": "https://download-telecharger.services.geo.ca/pub/nrcan_rncan/publications/STPublications_PublicationsST/248/248196/of_6346.pdf",
+    "quote": "Relative sea level in Halifax Harbour has risen at 3.2±0.13 mm/a since 1920",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Lake Major customers were later returned to voluntary restrictions",
+    "verdict": "supported",
+    "sourceUrl": "https://halifaxwater.ca/node/15411",
+    "quote": "all customers serviced by Lake Major will be returned to voluntary water restrictions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 250 mm in 24 hours in parts of the province, July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Nova_Scotia_floods",
+    "quote": "received 250mm (9.8 inches) of rain in a 24 hour period",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "4.1 million airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halifax_Stanfield_International_Airport",
+    "quote": "In 2025, it handled a total of 4,140,668 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Metropolitan population 544,834 on 1 July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia",
+    "quote": "the population of the Halifax census metropolitan area was estimated at 544,834",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Halifax vacancy just below its balanced range in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cmhc-schl.gc.ca/observer/2026/2026-mid-year-rental-market-update",
+    "quote": "while Halifax was sitting just below",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Dorian passed over Halifax; 412,000 customers lost power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dorian",
+    "quote": "approximately 412,000 customers in Nova Scotia lost power",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Fiona damage relatively minor in Halifax, outages for days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halifax_(former_city)",
+    "quote": "damage was relatively minor in Halifax, with downed trees and widespread power outages for days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Macdonald Bridge congested at rush hour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Angus_L._Macdonald_Bridge",
+    "quote": "The bridge regularly experiences traffic congestion during rush hours",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "At least 1,782 dead and about 9,000 injured in 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+    "quote": "At least 1,782 people, largely in Halifax and Dartmouth, were killed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Africville relocated mainly 1964 to 1967, by garbage truck",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Africville",
+    "quote": "The residents and their belongings were moved by Halifax garbage trucks",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "121 Titanic victims at Fairview, 29 elsewhere in Halifax: 150",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fairview_Cemetery,_Halifax,_Nova_Scotia",
+    "quote": "29 other Titanic victims are buried elsewhere in Halifax",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Swissair 111: 215 passengers, 14 crew, about 8 km from shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swissair_Flight_111",
+    "quote": "killing all 215 passengers and 14 crew members on board",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Juan felled nearly three quarters of the park’s trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Pleasant_Park",
+    "quote": "Nearly three quarters of the park's trees were knocked down",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.tricky.1",
+    "was": "at the airport half of years still have frost after 8 May",
+    "now": "at the airport half of the springs in the 1961–2010 record still had frost on or after 8 May",
+    "why": "The airport’s frost-date table is a 1961–2010 record, not a 1991–2020 one, and Shearwater’s averages rest on 1991–2012 data."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Shearwater averages 181 (30 April to 29 October, 1991–2020). Inland is shorter: the airport’s median is 159 days, from 8 May to 17 October.",
+    "now": "Shearwater averages 181 (30 April to 29 October, 1991–2012 data). Inland is shorter: the airport’s median is 159 days, from 8 May to 17 October (1961–2010).",
+    "why": "The airport’s frost-date table is a 1961–2010 record, not a 1991–2020 one, and Shearwater’s averages rest on 1991–2012 data."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "At Shearwater the average frost-free period is 181 days; at the airport, about 26 km from downtown and at about 145 m, the median is 159.",
+    "now": "ECCC gives a median frost-free period of 176 days at Shearwater (1945–2012) and 159 at the airport (1961–2010), which stands about 26 km from downtown at about 145 m.",
+    "why": "It compared an average with a median from a different period; like for like the medians are 176 and 159."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "differ by about three weeks",
+    "now": "differ by more than two weeks",
+    "why": "Medians of 176 and 159 days differ by 17 days."
+   },
+   {
+    "field": "profile.citations.2.note",
+    "was": "median frost-free period 159 days.",
+    "now": "median frost-free period 159 days (that table covers 1961–2010).",
+    "why": "The airport’s frost-date table is a 1961–2010 record, not a 1991–2020 one, and Shearwater’s averages rest on 1991–2012 data."
+   },
+   {
+    "field": "profile.citations.1.note",
+    "was": "frost-free period 181 days;",
+    "now": "average frost-free period 181 days (1991–2012 data);",
+    "why": "The airport’s frost-date table is a 1961–2010 record, not a 1991–2020 one, and Shearwater’s averages rest on 1991–2012 data."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Snowfall, fog, frost dates and heat-day counts are station normals for 1991–2020.",
+    "now": "Snowfall, fog and heat-day counts are station normals for 1991–2020; frost dates come from shorter or older runs, 1991–2012 at Shearwater and 1961–2010 at the airport.",
+    "why": "The airport’s frost-date table is a 1961–2010 record, not a 1991–2020 one, and Shearwater’s averages rest on 1991–2012 data."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "with January the snowiest month at both the airport and Shearwater (1991–2020)",
+    "now": "with January the snowiest month (1991–2020)",
+    "why": "Shearwater’s December snowfall is not published, so its snowiest month cannot be stated."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July is the foggiest month at both the airport and Shearwater, with fog on about 14 days,",
+    "now": "July is the foggiest month at the airport, with fog on about 14 days, and Shearwater reports much the same for July,",
+    "why": "Shearwater publishes no fog counts for September to November, so no foggiest month can be ranked there."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "On 21–22 July 2023 thunderstorms dropped more than 200 mm of rain on the Hammonds Plains, Bedford and Lower Sackville areas (press reports).",
+    "now": "In July 2023 cloudbursts brought about 250 mm of rain in 24 hours to parts of Nova Scotia, and Halifax was among the municipalities hit hard.",
+    "why": "The July 2023 rain figure by neighbourhood rested on a press search result that could not be repeated; replaced with figures from an opened page."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "On 21 and 22 July thunderstorms dropped more than 200 mm of rain around Bedford and Hammonds Plains, and the rail line",
+    "now": "In the July floods parts of the province took about 250 mm of rain in 24 hours, a state of emergency was declared on 22 July, and the rail line",
+    "why": "The July 2023 rain figure by neighbourhood rested on a press search result that could not be repeated; replaced with figures from an opened page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the 2025 water restrictions, the July 2023 rain total and the general",
+    "now": "the 2025 water restrictions and the general",
+    "why": "The July 2023 rain figure by neighbourhood rested on a press search result that could not be repeated; replaced with figures from an opened page."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "CMHC put apartment vacancy at 2.7% that year, still below the 3.0 to 4.5% it considers balanced, and its sample of two-bedroom rents rose 6.7% even as advertised rents eased (search results).",
+    "now": "CMHC put apartment vacancy at 2.7% that year, below the 3.0 to 4.5% it considers balanced, and its December 2026 report said the market had stayed tight despite heavy construction (search results).",
+    "why": "The 6.7% rent rise could not be confirmed by a repeated search; replaced with CMHC’s December 2026 statement."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "the flood-prone lower Sackville River",
+    "now": "the lower Sackville River",
+    "why": "No opened source supports calling it flood-prone."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": ", and no notable landslide turned up in the sources read. Shore erosion, as on Bedford Basin during Juan, is the likelier problem.",
+    "now": ". Shore erosion is the likelier problem: Hurricane Juan’s waves cut into populated harbour shores in 2003, above all in Bedford Basin.",
+    "why": "Text about how the profile was researched belongs only in confidenceNotes; the dated erosion event is on the opened Juan page."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "No measured pH was found for the city: 5.0–6.5, the drainage and the water-holding are an editor’s estimate, so",
+    "now": "The pH range of 5.0–6.5, the drainage and the water-holding are an editor’s estimate, so",
+    "why": "Dropped wording about the research process."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "But by 10 September 2025 the Lake Major supply, which serves the Dartmouth side, was under mandatory conservation; the order eased to voluntary in mid-November.",
+    "now": "But on 10 September 2025 Halifax Water put the Lake Major supply, which serves the Dartmouth side, under mandatory conservation; it eased to voluntary measures in mid-November.",
+    "why": "Repeated search gives 10 September as the start date; the utility is now named."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "differ by scenario, from 16 cm if the past rate simply continued to 57 cm and 73 cm in planning scenarios (search results).",
+    "now": "differ by scenario: 16 cm in one that continues the past rate, 57 cm as that report’s upper limit, and 73 cm on a separate federal planning page (search results).",
+    "why": "The 57 cm and 73 cm figures come from two different documents."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "HalifACT, the municipality’s climate plan, expects heavier downpours, more heat waves and more coastal flooding.",
+    "now": "The municipality, whose climate plan is called HalifACT, expects more heat waves, more rain and more severe storms and floods (search result).",
+    "why": "Worded to what the search results show and labelled as a search result."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Hurricane Fiona article cited for the storm’s effects in Halifax",
+    "now": "Halifax (former city) article",
+    "why": "The Fiona article does not describe the damage in Halifax as minor; the Halifax (former city) article does."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 151 houses northwest of the city",
+    "now": "about 151 houses west of the city",
+    "why": "Upper Tantallon lies about 24 km from downtown on a bearing just north of west."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "it eased to voluntary measures in mid-November.",
+    "now": "it was later eased to voluntary measures (search result).",
+    "why": "The November 2025 date rests on snippets that conflict with a later notice of mandatory measures; a repeated search did not confirm it."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Shearwater (1991–2020)",
+    "now": "Shearwater (1991–2007 data)",
+    "why": "ECCC’s calculation table shows this element covers 1991 to 2007."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "the system one official had devised to identify Titanic victims was used again by his son after the explosion",
+    "now": "after the explosion, one official’s son set up a system based on the one his father had devised to catalogue the Titanic victims",
+    "why": "The article says the 1917 system was based on the earlier one, not that the same system was reused."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Published figures for sea-level rise at Halifax over 2000–2100 differ by scenario: 16 cm in one that continues the past rate, 57 cm as that report’s upper limit, and 73 cm on a separate federal planning page (search results). Each step lets a surge like Juan’s reach further inland. Newer projections should be checked before buying near the shore.",
+    "now": "An older federal study of Halifax Harbour put sea-level rise over 2000–2100 at 16 cm if the past rate simply continued, and at 57 cm as its upper limit (search result). Each step lets a surge like Juan’s reach further inland. Newer projections should be checked before buying near the shore.",
+    "why": "The 73 cm figure came from a snippet of an unopened page whose scenario did not match the other study."
+   },
+   {
+    "field": "place.drivers",
+    "was": "marine-layer, hurricane-track, polar-jet-exposure",
+    "now": "marine-layer, hurricane-track",
+    "why": "The text shows cold-water fog and hurricanes; nothing in it documents the polar jet."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "cool-summer-maritime, hurricane-coast",
+    "now": "cool-summer-maritime, hurricane-coast, fog-belt-coast",
+    "why": "ECCC normals give fog on about 104 days a year at the airport, and 10 to 14 days a month from May to August at Shearwater."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "CMHC’s sample of two-bedroom rents rose 6.7% even as advertised rents eased",
+    "why": "Not found in a repeated search; a housing cost figure is not kept on an unrepeatable snippet."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "More than 200 mm of rain on Hammonds Plains, Bedford and Lower Sackville on 21–22 July 2023",
+    "why": "Press snippet not repeated and not on any opened page."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "73 cm of sea-level rise on a separate federal planning page",
+    "why": "Known only from a snippet with unclear scenario labels."
+   }
+  ]
  }
 }

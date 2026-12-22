@@ -11,24 +11,21 @@
   "lat": 49.5042,
   "lon": -115.0628,
   "elevationM": 1010,
-  "reliefContext": "Narrow Rocky Mountain valley on the Elk River, where Pacific moisture reaches the Continental Divide as deep winter snow.",
-  "biome": "Interior cedar-hemlock and montane conifer with avalanche paths and river flats",
+  "reliefContext": "Fernie sits at 1,010 m in the bend of a doglegged glacial valley drained by the Elk River, ringed by the Rocky Mountains. Mount Fernie, 2,210 m, stands about 5 km to the west-northwest, the Lizard Range runs to the southwest, and Mount Hosmer closes the view to the north-northeast. Coal, Lizard and Fairy creeks join the Elk in or near the town.",
+  "biome": "Moist interior conifer forest of western hemlock, western redcedar, lodgepole pine and larch, with spruce and subalpine fir higher up and river flats on the valley floor",
   "koppen": "Dfb",
   "archetypes": [
-   "canyon-sheltered",
    "cold-air-pool",
-   "alpine-tundra",
-   "lake-effect-snowbelt"
+   "frost-hollow"
   ],
   "drivers": [
    "orographic-lift",
-   "cold-air-drainage",
-   "polar-jet-exposure",
-   "aspect-slope"
+   "elevation-lapse-rate",
+   "cold-air-drainage"
   ],
-  "summaryShort": "A real mountain-town climate: snow-loaded winters, cool nights, green summers, and a valley floor that lives under huge terrain.",
-  "summaryImmersive": "Fernie is not a mild BC hideout; it is a snowy, steep, working mountain town. Pacific moisture that survives the Columbia and Purcell ranges is wrung out again on the Elk Valley and Continental Divide, giving the place a deep winter identity. Summer is comfortable, green, and active, with warm afternoons and cool nights. The caution is equally clear: wildfire smoke, avalanche terrain, floodplain choices, and winter maintenance are not details. They are the lived climate.",
-  "whyDistinct": "Fernie sits where a narrow valley, strong relief, and moist westerly storm tracks turn the southern Canadian Rockies into a snow-and-slope microclimate with a very different feel from drier Prairie foothills.",
+  "summaryShort": "A coal and ski town ringed by the Rockies that catches about twice the precipitation of Sparwood up the valley, with deep snow, cold nights and a river that floods.",
+  "summaryImmersive": "In the station-corrected record about 1,174 mm of rain and melted snow falls on Fernie in a year. At the Environment Canada station the town averaged about 325 cm of snowfall a year (1981–2010), and snow lies on the ground on about 130 days. Go up the valley to Sparwood and the total roughly halves. The town fills a bend in a glacial valley with mountains on every side, so winter means shovelling, and winter nights average near −9 °C. Summer swings hard: July afternoons near 27 °C, nights near 9 °C, and frost possible into June and again by early September. The brick downtown went up after fire destroyed the town in 1908. The same terrain brings the hazards: the Elk River flooded in 1995 and 2013, avalanches can close Highway 3, and dry Julys bring fire and smoke.",
+  "whyDistinct": "Three Environment Canada stations tell the story for 1981–2010: Fernie averaged about 1,227 mm of precipitation a year, Sparwood, about 28 km up the valley, about 613 mm, and Cranbrook, about 49 km west in the drier trench, about 385 mm. The likely reason is lift, as moist westerly air rises over the Lizard Range just southwest of town and drops its load before moving on; that explanation is inferred from terrain, while the difference itself is measured. The enclosed floor also cools hard at night: July nights at the Fernie station averaged about 3 °C cooler than at Cranbrook airport, which is only about 60 m lower.",
   "climate": {
    "tempHighC": [
     -2,
@@ -73,18 +70,18 @@
     75
    ],
    "snowCm": [
-    100,
-    70,
-    45,
-    15,
-    2,
+    83.5,
+    46.4,
+    37.2,
+    12.9,
+    3.1,
+    0.2,
     0,
     0,
-    0,
-    2,
-    18,
-    55,
-    95
+    0.4,
+    6.4,
+    56.2,
+    78.7
    ],
    "sunshinePct": [
     38,
@@ -121,90 +118,101 @@
    "diurnalWinterC": 7
   },
   "soil": {
-   "texture": "Alluvial loam, glacial till, and stony colluvium",
+   "texture": "River alluvium on the valley floor, with glacial and slope deposits on the benches and lower slopes",
    "drainage": "imperfect",
    "phRange": [
     5.5,
     7
    ],
-   "organicMatterPct": [
-    3,
-    7
-   ],
    "waterHolding": "moderate",
-   "notes": "Floodplain parcels, benches, and shaded slopes differ sharply."
+   "notes": "No soil survey was opened for this profile. The texture is inferred from the landforms, a glacial valley with the Elk River and three creeks crossing it, and the pH range is an editor’s estimate. Expect low riverside ground to stay wet longer than the benches, and have any garden lot tested."
   },
   "growability": {
    "score": 52,
    "hardinessZone": "5a",
    "growsWell": [
-    "Hardy berries",
     "Potatoes",
-    "Cool-season greens",
+    "Carrots and beets",
+    "Kale, spinach and lettuce",
     "Rhubarb",
-    "Native perennials"
+    "Raspberries and currants"
    ],
    "tricky": [
-    "Tender fruit",
-    "Long-season heat crops",
-    "Shaded valley gardens"
+    "Tomatoes, peppers and squash without frost cover",
+    "Corn and other crops that need long summer heat",
+    "Anything planted on low ground before the June frosts are over"
    ],
-   "homeGarden": "Pick sun exposure carefully; valley shade and wildlife pressure can matter as much as frost dates."
+   "homeGarden": "Plan for a short season. The grid gives about 120 frost-free days, but in the 15 years since 1996 with a near-complete summer record the town station’s median run between freezes was nearer 102 days, from about 30 May to 10 September, and it ranged from 69 to 140. With only about 750 growing degree days (base 10 °C), choose quick, cool-season crops and keep covers ready.",
+   "orchard": "Fernie is marginal fruit country. The coldest night of an average year is about −28.9 °C and the station read −40 °C in both December 2022 and January 2024, so only the hardiest apples and other cold-climate fruit are a reasonable trial; peaches and other tender fruit are not."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A forest fire driven by sudden winds reached a lumber yard on 1 August 1908 and destroyed the town in an afternoon. In August 2018 the Coal Creek FSR fire, found about 15 km up the Coal Creek road, was mapped at 1,030 ha, and in July 2021 the Bill Nye Mountain Fire burned about 2,990 ha elsewhere in the East Kootenay."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 6 June 1995 the station measured 78.4 mm of rain and the Elk River hit Fernie with what the Free Press called its worst flooding in almost 50 years. On 19 June 2013 it measured 73 mm, and the river flooded again. The regional flood strategy counts 2013, 1995 and 1974 as the three largest floods on record in the valley."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "About 1,174 mm falls in an average year and the longest dry spell averages about 20 days. Summer can still fail: the town station recorded only 1.2 mm on the 29 days it reported in July 2021, and 4.5 mm in July 2024."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about one day a year passes 35 °C and nights stay cool. The exceptions are recent: the station reached 38 °C on 10 and 11 August 2018 and again on 29 and 30 June 2021."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −28.9 °C. The station read −40 °C on 22 December 2022 and again on 13 January 2024, close to its record of −41.7 °C on 30 December 1968, even though January nights have warmed slightly."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from regional fires can settle over the valley. In the 2026 season British Columbia’s air quality warnings for wildfire smoke covered the Elk Valley more than once, including those issued on 28 July and 29 August. No local count of smoke days was found."
    },
    "storm": {
     "level": "high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Heavy snow is routine: the town averages about 325 cm a year (1981–2010) and measured about 668 cm between July 1996 and June 1997. On 17 November 1996 it took 52 cm in a day, and on 18 January 2024 it took 46 cm."
    },
    "landslide": {
     "level": "high",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "The main slope hazard is avalanche. Two slides in the Flathead Valley near Fernie buried 11 snowmobilers on 28 December 2008 and killed eight. On 7 April 2020 Highway 3 was closed between the Elko Tunnel and Morrissey Road, south of town, for avalanche control."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Fernie lies far inland in the Rocky Mountains at 1,010 m, so it has no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 70,
-    "precipDeltaPct": 40,
-    "winterLowDeltaC": -4,
-    "note": "vs drier east-slope foothill towns; Fernie carries more snow and valley shelter."
+    "radiusKm": 28,
+    "precipDeltaPct": 100,
+    "winterLowDeltaC": 1,
+    "note": "Against Sparwood, up the same valley, in the 1981–2010 station normals: about twice the precipitation, about 325 cm of snowfall against 264 cm, and January nights about 1 °C milder."
    }
   ],
   "nearbyContrasts": [
    {
     "label": "Sparwood, BC",
-    "note": "Higher, more industrial Elk Valley anchor with colder exposure."
+    "note": "About 28 km north-northeast, up the Elk Valley at an elevation of 1,140 m. Its station averaged about 613 mm of precipitation and 264 cm of snow a year in 1981–2010, against about 1,227 mm and 325 cm at Fernie, with January nights near −10.7 °C."
    },
    {
     "label": "Cranbrook, BC",
-    "note": "Drier, sunnier, and less snow-loaded in the Rocky Mountain trench."
+    "note": "About 49 km west, at an elevation of 921 m. The airport station averaged about 385 mm of precipitation and 125 cm of snow a year in 1981–2010. It is the sunnier, drier regional city, with July nights near 11 °C rather than 8 °C."
+   },
+   {
+    "placeId": "pincher-creek-ab",
+    "label": "Pincher Creek, AB",
+    "note": "About 80 km east, across the Continental Divide in the Alberta foothills. The atlas record gives about 485 mm of precipitation a year, well under half Fernie’s, with a similar growing season of about 122 frost-free days."
    }
   ],
   "scores": {
@@ -216,176 +224,875 @@
    "tradeoff": 54
   },
   "liveSignals": {
-   "costPressure": 58,
-   "accessFriction": 38,
-   "note": "Elk Valley Hospital and a real downtown anchor daily life, but deep snow maintenance, avalanche terrain, wildfire smoke, and Cranbrook specialty backup are the lived-friction story behind the mountain-town comfort.",
+   "costPressure": 64,
+   "accessFriction": 50,
+   "note": "Fernie had 6,320 residents in 2021, up 17.1% from 2016. Interior Health lists inpatient, obstetric and 24-hour emergency care at Elk Valley Hospital in town; the larger East Kootenay Regional Hospital is in Cranbrook, about 92 km away by Highway 3, and the nearest scheduled flights leave from the airport north of that city. Avalanche control can close the highway. The City reports a considerable gap between the income needed for a median-priced house and what renter households earn, and local groups told it that rentals of every type and size are scarce; the cost score is an editor’s estimate within Canada based on that.",
    "sources": [
     {
-     "label": "City of Fernie — municipal services",
-     "url": "https://www.fernie.ca/"
-    },
-    {
-     "label": "Elk Valley Hospital — Interior Health",
+     "label": "Interior Health — Elk Valley Hospital (search result)",
      "url": "https://www.interiorhealth.ca/locations/elk-valley-hospital"
     },
     {
-     "label": "Climate Atlas of Canada — mountain-region projections",
-     "url": "https://climateatlas.ca/"
+     "label": "City of Fernie — Housing and Development (search result)",
+     "url": "https://letstalk.fernie.ca/housing-and-development"
+    },
+    {
+     "label": "Wikipedia — British Columbia Highway 3 (road distances)",
+     "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3"
+    },
+    {
+     "label": "Wikipedia — Cranbrook/Canadian Rockies International Airport",
+     "url": "https://en.wikipedia.org/wiki/Cranbrook/Canadian_Rockies_International_Airport"
     }
    ]
   },
   "relocationFit": [
-   "ski families",
-   "mountain remote workers",
-   "cool-summer seekers",
-   "river-and-trail people"
+   "skiers who want snow at home",
+   "mine and trades workers",
+   "small-town families",
+   "river and trail people"
   ],
   "travelFit": [
-   "Fernie Alpine Resort",
-   "Elk River fishing",
+   "skiing in the Lizard Range",
+   "Elk River fly fishing",
    "mountain biking",
-   "winter snow culture"
+   "coal-town history"
   ],
-  "whoWouldLove": "People who want a true mountain town with snow, summer trails, and a working valley feel.",
-  "whoMightNot": "Low-maintenance winter seekers, smoke-sensitive buyers, or anyone who dislikes steep hazard homework.",
+  "whoWouldLove": "People who want a working town with deep snow on the ground for months, a ski hill about 5 km away, cool summer nights, a brick downtown and a hospital in town.",
+  "whoMightNot": "Anyone who dislikes shovelling, needs specialist care or flights close by, wants a long garden season, is badly affected by smoke, or would not check flood and slope exposure before buying.",
   "confidence": "high",
   "settlementsWithinZone": [
    {
     "name": "Fernie",
-    "role": "town",
-    "population": "~6,000",
-    "note": "The main valley anchor, where ski culture, river life, and winter maintenance all meet."
+    "role": "hub",
+    "population": "6,320 (2021)",
+    "note": "Founded in 1898 and incorporated in 1904, it is the largest and oldest community between Cranbrook and Lethbridge and a minor regional centre for the Elk Valley."
+   },
+   {
+    "name": "Hosmer",
+    "role": "hamlet",
+    "note": "A small community about 11 km northeast of Fernie, below the mountain that carries the Ghostrider shadow."
    },
    {
     "name": "Sparwood",
     "role": "town",
-    "population": "~4,000",
-    "note": "A colder, more industrial Elk Valley reference point to the northeast."
+    "population": "4,148 (2021)",
+    "note": "Formed in 1966 for people from Michel, Natal and Middletown, it lives largely on steelmaking coal and gets about half Fernie’s precipitation."
    },
    {
     "name": "Elkford",
     "role": "town",
-    "population": "~2,500",
-    "note": "Higher and deeper in the valley system, with stronger winter exposure."
+    "population": "2,749 (2021)",
+    "note": "Created for mining in the early 1970s, 32 km north of Sparwood on Highway 43, at 1,300 m. The nearby Fording River station has a subarctic climate."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Fernie Alpine Resort",
+    "label": "Ski Fernie Alpine Resort",
     "kind": "winter-sport",
     "season": "winter",
-    "note": "The snow climate is the town's clearest public face."
+    "note": "Five bowls along the Lizard Range, about 5 km south-southwest of town, with a vertical drop of 1,082 m. The resort’s average snowfall is given as about 875 cm a year, against about 325 cm at the town station."
    },
    {
-    "label": "Elk River",
-    "kind": "water",
-    "season": "summer",
-    "note": "A valley-floor climate anchor for fishing, floodplain, and cool-night context."
-   },
-   {
-    "label": "Mount Fernie Provincial Park",
+    "label": "Walk or camp in Mount Fernie Provincial Park",
     "kind": "trail",
     "season": "summer",
-    "note": "Forest, shade, and slope exposure are easy to read from town."
+    "note": "Set aside in 1959 on the lower Lizard Creek, about 3 km west-southwest of downtown."
    },
    {
-    "label": "Historic downtown Fernie",
-    "kind": "culture",
+    "label": "Watch for the Ghostrider on Mount Hosmer",
+    "kind": "vista",
+    "season": "summer",
+    "note": "On summer evenings a shadow shaped like a horse and rider, followed by a figure on foot, falls across the mountain’s southern cliffs and can be seen from town."
+   },
+   {
+    "label": "See the brick downtown",
+    "kind": "historic",
     "season": "year-round",
-    "note": "A real settlement center, not only a resort appendage."
+    "note": "Rebuilt after the 1908 fire on broad avenues; most of the buildings from that time still stand."
+   },
+   {
+    "label": "Fish the Elk River",
+    "kind": "water",
+    "season": "summer",
+    "note": "The river runs through town and is known for fly fishing. Its cutthroat trout are under pressure from selenium released by the coal mines upstream, so check the current rules."
+   },
+   {
+    "label": "Ride the summer trails",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The ski resort runs a mountain bike park and hiking trails in the summer months."
    }
   ]
  },
  "experience": {
-  "feel": "Fernie feels like a real mountain town living under huge terrain — Pacific moisture wrung out again on the Elk Valley and Continental Divide, giving deep snow-loaded winters, green active summers, and a working valley floor where avalanche terrain and wildfire smoke are part of daily life.",
+  "feel": "Snow is the main fact of life here for a third of the year. It lies on the ground on about 130 days, January afternoons sit just below freezing, and even in July the air drops from about 27 °C in the afternoon to about 9 °C before dawn.",
   "seasons": {
-   "winter": "Deep and snowy — afternoons near −2°C, nights near −9°C, metres of snow on the valley floor and far more on the surrounding peaks, with winter maintenance and avalanche awareness woven into the rhythm.",
-   "spring": "Late thaw — snowpack lingering on north aspects, the Elk River rising, and afternoons climbing through the teens as the valley greens fast.",
-   "summer": "Comfortable and active — highs near 25°C, cool nights, mountain biking and river fishing, and regional wildfire smoke settling into the valley on bad years.",
-   "autumn": "Golden and smoky — larch turning on the surrounding ridges, the first snow on the peaks in October, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near freezing and nights near −9 °C. The town station averages about 84 cm of snow in January and 79 cm in December (1981–2010) and mild storms can bring rain on top of it.",
+   "spring": "Afternoons climb from about 6 °C in March to 17 °C in May while nights stay near freezing. May brings about 110 mm of rain, and the Elk River rises with melting snow.",
+   "summer": "June is wet, about 123 mm, and then the rain halves. July and August afternoons run near 26 to 27 °C, nights drop below 10 °C, and in dry years smoke can settle over the valley.",
+   "autumn": "September afternoons still reach about 20 °C, with the first frosts. By November highs are near 3.5 °C and the wettest month of the year, about 143 mm, arrives as both rain and snow."
   },
-  "travelerFit": "Visitors come for Fernie Alpine Resort, Elk River fishing, mountain biking, and a true working mountain town with deep snow culture.",
-  "residentFit": "It rewards ski families, mountain remote workers, and cool-summer seekers who accept steep hazard homework, winter maintenance, and regional smoke seasons.",
-  "texture": "A genuine Rocky Mountain town climate — the main things to weigh are avalanche terrain, floodplain siting, wildfire smoke, and Cranbrook as specialty-care backup."
+  "travelerFit": "Come for the snow in the Lizard Range, fly fishing and mountain biking in summer, and a coal town rebuilt in brick. In winter allow extra time on Highway 3, which avalanche work can close.",
+  "residentFit": "It suits people who work in the mines, in town or from home, want a hospital and schools close by, and accept heavy snow clearing, costly housing and a drive to Cranbrook for a larger hospital.",
+  "texture": "The mountains that bring the snow also bring the trade-offs: avalanche control on the highway, a floodplain through the middle of town, frost in early September, and a valley that can hold smoke in a dry summer."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Fernie station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily CAN01152850 (Fernie, 1.9 km, 25 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Fernie (1152850)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Precipitation 1,227.1 mm and snowfall 324.9 cm a year; observations end in 2007. No 1991–2020 normals page was found for this station.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=fernie&searchMethod=contains&climate_id=1152850&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada mountain-region projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Sparwood (1157630)",
+    "kind": "eccc",
+    "note": "Precipitation 613.3 mm and snowfall 264.0 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=sparwood&searchMethod=contains&climate_id=1157630&dispBack=0"
    },
    {
-    "label": "BC Parks - Mount Fernie Provincial Park",
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Cranbrook A (1152102)",
+    "kind": "eccc",
+    "note": "Precipitation 385.3 mm and snowfall 125.3 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cranbrook&searchMethod=contains&climate_id=1152102&dispBack=0"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, June 1995",
+    "kind": "eccc",
+    "note": "78.4 mm on 6 June.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=1995&Month=6&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, June 2013",
+    "kind": "eccc",
+    "note": "73.0 mm on 19 June.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2013&Month=6&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, February 2008",
+    "kind": "eccc",
+    "note": "134 cm of snow on the ground on 9 February.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2008&Month=2&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, August 2018",
+    "kind": "eccc",
+    "note": "38.0 °C on 10 and 11 August.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2018&Month=8&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, June 2021",
+    "kind": "eccc",
+    "note": "38.0 °C on 29 and 30 June.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2021&Month=6&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, December 2022",
+    "kind": "eccc",
+    "note": "−40.0 °C on 22 December.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2022&Month=12&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, December 2023",
+    "kind": "eccc",
+    "note": "24.0, 96.0 and 37.6 mm of rain on 4, 5 and 6 December.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2023&Month=12&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Fernie, January 2024",
+    "kind": "eccc",
+    "note": "−40.0 °C on 13 January; 46 cm of snow on 18 January.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2024&Month=1&Day=1"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily station file CAN01152850 (Fernie)",
+    "kind": "noaa",
+    "note": "Used for freeze dates, July rainfall totals and the 1996–97 snowfall total; many days are missing after 2009.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01152850.csv.gz"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, August 2016)",
+    "kind": "epa",
+    "note": "Used for the neighbouring state’s snowpack and fire outlook.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
+   },
+   {
+    "label": "Wikipedia — Fernie, British Columbia",
     "kind": "other",
-    "url": "https://bcparks.ca/mount-fernie-park/"
+    "url": "https://en.wikipedia.org/wiki/Fernie,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Elk River (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elk_River_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Elk Valley (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elk_Valley_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Fernie Alpine Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fernie_Alpine_Resort"
+   },
+   {
+    "label": "Wikipedia — Mount Fernie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Fernie"
+   },
+   {
+    "label": "Wikipedia — Lizard Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lizard_Range"
+   },
+   {
+    "label": "Wikipedia — Mount Fernie Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Fernie_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Hosmer (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Hosmer_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Sparwood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sparwood"
+   },
+   {
+    "label": "Wikipedia — Elkford",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elkford"
+   },
+   {
+    "label": "Wikipedia — Hosmer, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hosmer,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Cranbrook, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cranbrook,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 3",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3"
+   },
+   {
+    "label": "Wikipedia — Cranbrook/Canadian Rockies International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cranbrook/Canadian_Rockies_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Coal Creek, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coal_Creek,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Morrissey, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morrissey,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Ukrainian Canadian internment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ukrainian_Canadian_internment"
+   },
+   {
+    "label": "Wikipedia — Ktunaxa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ktunaxa"
+   },
+   {
+    "label": "Wikipedia — Crowsnest Pass",
+    "kind": "other",
+    "note": "Notes the 1908 fire and a population of about 6,000.",
+    "url": "https://en.wikipedia.org/wiki/Crowsnest_Pass"
+   },
+   {
+    "label": "Wikipedia — List of disasters in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_disasters_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Tom Uphill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tom_Uphill"
+   },
+   {
+    "label": "Wikipedia — Teck Resources",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teck_Resources"
+   },
+   {
+    "label": "Wikipedia — Fernie Memorial Arena",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fernie_Memorial_Arena"
+   },
+   {
+    "label": "Wikipedia — 2021 British Columbia wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — North Central Rockies forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Central_Rockies_forests"
+   },
+   {
+    "label": "The Free Press — Fernie hit by worst flooding in 50 years, June 1995 (search result)",
+    "kind": "other",
+    "url": "https://www.thefreepress.ca/community/fernie-hit-by-worst-flooding-in-50-years-the-free-press-turns-115-years-old/"
+   },
+   {
+    "label": "Elk River Alliance — Elk River Flood Strategy (search result)",
+    "kind": "other",
+    "url": "https://elkriveralliance.ca/wp-content/uploads/2022/02/Elk_River_Flood_Strategy_June10_Final_Report.pdf"
+   },
+   {
+    "label": "E-Know — Highway 3 closed for avalanche control, Elko Tunnel to Morrissey Road, 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.e-know.ca/?p=113257"
+   },
+   {
+    "label": "The Free Press — Elk Valley fires nearly double in size: Coal Creek FSR fire, August 2018 (search result)",
+    "kind": "other",
+    "url": "https://bpbpd.wpengine.com/news/elk-valley-fires-nearly-double-in-size"
+   },
+   {
+    "label": "Interior Health — Elk Valley Hospital (search result)",
+    "kind": "other",
+    "url": "https://www.interiorhealth.ca/locations/elk-valley-hospital"
+   },
+   {
+    "label": "Interior Health — East Kootenay Regional Hospital (search result)",
+    "kind": "other",
+    "url": "https://www.interiorhealth.ca/locations/east-kootenay-regional-hospital"
+   },
+   {
+    "label": "City of Fernie — Housing and Development (search result)",
+    "kind": "other",
+    "url": "https://letstalk.fernie.ca/housing-and-development"
+   },
+   {
+    "label": "The Free Press — Celebrating the lifting of the legendary curse (search result)",
+    "kind": "other",
+    "url": "https://www.thefreepress.ca/community/celebrating-the-lifting-of-the-legendary-curse/"
+   },
+   {
+    "label": "E-Know — Fernie Museum on the 1964 ceremony, 2014 (search result)",
+    "kind": "other",
+    "url": "https://www.e-know.ca/?p=49371"
+   },
+   {
+    "label": "Province of BC — Air quality warning, wildfire smoke, 28 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://aqwarnings.gov.bc.ca/warnings/2026-07-28_wildfire_smoke_issue.html"
+   },
+   {
+    "label": "Province of BC — Air quality warning, wildfire smoke, 29 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://aqwarnings.gov.bc.ca/warnings/2026-08-29_wildfire_smoke_issue.html"
+   },
+   {
+    "label": "Wikipedia — List of municipalities in British Columbia (2021 census populations)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_municipalities_in_British_Columbia"
+   },
+   {
+    "label": "Wikimedia Commons — File:FernieFrom3Sisters.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:FernieFrom3Sisters.JPG"
+   },
+   {
+    "label": "The Free Press — Current connections: the 1974 flood (search result)",
+    "kind": "other",
+    "url": "https://www.thefreepress.ca/community/current-connections/"
    }
   ],
-  "confidenceNotes": "This high-confidence profile uses ECCC normals and official mountain-region context; avalanche, floodplain, and shade exposure remain parcel-scale questions.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with precipitation corrected to the Fernie station (1.9 km away, 25 overlapping years); the validation is rated high. Snowfall, monthly rain and snow amounts and the comparisons with Sparwood and Cranbrook are Environment Canada’s 1981–2010 normals, whose Fernie observations end in 2007; no 1991–2020 normals were found for Fernie, while Sparwood’s 1991–2020 total, 614 mm, is almost unchanged. The station has gaps after 2009, so later totals are minimums and freeze dates use only years with a near-complete summer. The role of the Lizard Range and of cold-air drainage is inferred from terrain. The hardiness zone, 5a, is an estimate from the coldest night of an average year, about −28.9 °C, which falls on the 4b/5a boundary; it is not the Canadian federal map value, which could not be opened. Soil texture and pH are editor’s estimates. Flood impacts, highway closures, recent local fires, hospital services, smoke warnings, housing and the 1964 ceremony rest on search results rather than opened pages. Sources disagree on the 1902 mine explosion: 128 dead on 22 May in two of them, 109 on 23 May in another.",
   "climateChange": {
-   "outlook2050": "Warmer winters, more rain-on-snow events, and rising fire-smoke exposure.",
-   "outlook2100": "Snow reliability retreats upslope while flood and fire management become more important.",
+   "outlook2050": "Canada’s land temperature rose 1.7 °C on average between 1948 and 2016, and winters rose more, 3.3 °C. The EPA describes the direction for neighbouring Montana: less precipitation falling as snow, more melt during winter and an earlier spring melt. In Fernie that would mean more winter rain on the valley floor. No downscaled projection for the valley is used here.",
+   "outlook2100": "The EPA expects higher temperatures and drought to make wildfires in neighbouring Montana more severe, more frequent and larger. If the same holds across the border, Fernie’s wet climate would not spare it from smoky summers. How much snow the town keeps by the end of the century is not projected here.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Rain-on-snow",
-     "direction": "up"
+     "variable": "Winter rain on snow",
+     "direction": "up",
+     "note": "An inference from warming winters; about 158 mm of rain fell on snow from 4 to 6 December 2023."
     },
     {
-     "variable": "Smoke",
-     "direction": "up"
+     "variable": "Spring snowpack",
+     "direction": "down",
+     "note": "The EPA reports snowpack declining since the 1950s in neighbouring Montana; no local trend was checked."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "Expected to increase in neighbouring Montana as summers warm (EPA)."
     }
    ],
-   "resilienceNote": "Mountain relief offers cooler summers but concentrates hazard on slopes, floodplains, and travel corridors."
+   "resilienceNote": "Height and abundant precipitation help: summers stay cooler than in Cranbrook and dry spells are usually short. The weak points are fixed by the terrain, in the editor’s reading: homes near the river and creeks, a single main highway, and winter trade that depends on snow."
   },
   "deepSections": [
    {
-    "id": "fernie-snow-machine",
-    "title": "Why the Elk Valley holds winter",
+    "id": "why-the-snow-stops-here",
+    "title": "Twice as wet as the next town",
     "paragraphs": [
-     "Fernie lies in the Elk Valley at about 1010 m, with the Lizard Range to the west and the main ranges of the Rockies to the east. Moist Pacific air that has already crossed the rest of British Columbia is lifted once more here, and the town gets about 400 cm of snow in a winter. The ski area above it gets more than twice that.",
-     "Snow shapes daily life from November to April. Roofs are steep, clearing is constant, and Highway 3 is sometimes closed for avalanche control. Winter afternoons average about −1°C, so the snow in town is often heavy and wet."
+     "Precipitation changes fast along the Elk Valley. In Environment Canada’s 1981–2010 normals the Fernie station averaged about 1,227 mm a year and Sparwood, about 28 km up the valley, about 613 mm. Cranbrook airport, west of the mountains, averaged about 385 mm. The station-corrected record used in this profile gives Fernie about 1,174 mm for 1996–2025, close to the station figure.",
+     "The likely cause is terrain. Moist air from the west is forced up over the Lizard Range, cools, and drops rain and snow on the ski slopes and the town below. That mechanism is inferred, not measured here. Height adds to it: the resort, whose lifts climb to 2,149 m, reports about 875 cm of snow in an average year, against about 325 cm at the town station."
     ]
    },
    {
-    "id": "fernie-valley-hazards",
-    "title": "Mild summers and a river that floods",
+    "id": "cold-floor-short-season",
+    "title": "A cold floor and a short season",
     "paragraphs": [
-     "Summer is mild: July and August afternoons reach 26 to 27°C and nights fall below 10°C. It is also the season of wildfire smoke, which can fill the valley for days.",
-     "The Elk River runs through town and flooded parts of it in 1995 and again in June 2013. Check whether a house is on the floodplain or on a bench above it, how much winter sun the lot gets, and whether the road has a second way out."
+     "The valley floor loses heat quickly after dark. July nights at the Fernie station averaged 8.4 °C in 1981–2010, against 11.2 °C at Cranbrook airport, which is only about 60 m lower. Cold air draining off the slopes and collecting on the floor fits that pattern, although nobody has measured here how much warmer a bench above town is than a riverside lot.",
+     "The same enclosure sharpens winter cold snaps. The station read −40 °C on 22 December 2022 and on 13 January 2024. Mild spells come too: it reached 15 °C on 23 January 2005. For gardeners the limit is frost, and no month is entirely safe: since 1913 the station has recorded −2 °C in August and 0 °C in July."
+    ]
+   },
+   {
+    "id": "june-river-december-rain",
+    "title": "A river that floods in June, and rain on snow",
+    "paragraphs": [
+     "Fernie’s big floods have come in June, usually when heavy rain falls on a river already high with snowmelt. The valley’s three largest floods on record, in 1974, 1995 and 2013, all came in that month, though the local paper says a week of unusual heat, not heavy rain, preceded the 1974 one. On 6 June 1995 the Fernie station measured 78.4 mm, and on 19 June 2013 it measured 73 mm, with another 12.5 mm the next day.",
+     "Warm winter storms are a second threat. From 4 to 6 December 2023 the station recorded about 158 mm of rain in three days, including 96 mm on the 5th, and the snow on the ground shrank from 22 cm on the 5th to 8 cm on the 7th. The condition of the dikes was not checked for this profile, so anyone buying near the river or creeks should ask the City about flood protection and floodplain mapping."
+    ]
+   },
+   {
+    "id": "one-road-through-the-snow",
+    "title": "One road, steep slopes",
+    "paragraphs": [
+     "Highway 3 is the way in and out, south through the Elko Tunnel and then west to Cranbrook and east through Sparwood to the Crowsnest Pass. DriveBC closed the stretch between the tunnel and Morrissey Road for avalanche control on 7 April 2020, with no detour, and reopened it once the work was done. Cranbrook, about 92 km away by the highway, has the regional hospital and the scheduled flights, so a closure matters to more than skiers.",
+     "Outside the resort boundary the slopes deserve respect. On 28 December 2008 two avalanches in the Flathead Valley near Fernie buried 11 snowmobilers and killed eight of them. Snow in town is a gentler problem, but a constant one. The station measured 134 cm on the ground on 9 February 2008, and about 668 cm fell between July 1996 and June 1997."
     ]
    }
   ]
  },
  "history": {
-  "why": "Pacific moisture that has already crossed the Columbia and Purcell ranges still has enough water left to be wrung out on the Elk Valley and the Continental Divide. A narrow Rocky Mountain trench, steep relief, and winter storm tracks turn Fernie into a snow-loaded mountain town rather than a dry prairie-foothills cousin. Cranbrook, in the Rocky Mountain Trench, is sunnier and less buried. Sparwood and Elkford, up-valley, are colder and more industrial. Avalanche paths, floodplain, and wildfire smoke are not extras. They are how a snow climate occupies a working coal valley.",
-  "immersive": "Fernie is not a mild BC hideout; it is a snowy, steep, working mountain town. Pacific moisture that survives the Columbia and Purcell ranges is wrung out again on the Elk Valley and Continental Divide, giving the place a deep winter identity and a brick downtown rebuilt after the 1908 fire. Summer is comfortable, green, and active, with warm afternoons and cool nights, then a July ceiling of wildfire smoke when the Rockies burn. Avalanche paths hang above the highway; valley-floor lots flood. The caution is not a footnote: smoke, slope, floodplain choices, and winter maintenance are the lived climate in a coal valley that also learned to sell snow. Cranbrook, in the trench, is the sunnier, less buried cousin.",
+  "why": "Fernie is snowy because of where its valley bends. Moist air from the Pacific still carries water when it reaches the southern Rockies, and it is forced up again over the Lizard Range just southwest of town. The town station averaged about 1,227 mm of precipitation a year in 1981–2010; Sparwood, about 28 km up the same valley, averaged half that, and Cranbrook, to the west, less than a third. The lift is inferred from terrain, but the contrast is measured. The mountains also close the valley in, so cold air settles on the floor at night and July nights stay near 9 °C. Water that falls as snow comes back in June, when the Elk River peaks.",
+  "immersive": "Fernie is a coal town that also sells snow. Its brick downtown dates from the rebuilding after a forest fire destroyed the town in August 1908, coal trains still pass through on the way to the coast, and the ski lifts of the Lizard Range stand about 5 km from the main street. Winter is long: about 325 cm of snow falls in town in an average year (1981–2010 station normals), and snow lies on about 130 days. Summer afternoons are warm and the nights cool. The hazards are plain to see, in the river that flooded in 1995 and 2013 and the slopes that can close the highway.",
   "seasons": {
-   "summer": "Warm days and crisp nights — afternoons near 25°C in July and August, nights cooling to about 8°C as cold air drains off the peaks, and afternoon thunderstorms that build over the mountains. The Elk River runs clear for fly-fishing, the ski hill becomes a mountain-bike park, and wildflowers fill the alpine meadows. Wildfire smoke can fill the valley in hot, dry summers."
+   "summer": "Afternoons near 26 to 27 °C in July and August, with nights near 8 to 9 °C and a wide daily swing of about 17 °C. June is the wet month of the season, with about 123 mm of rain; July and August bring about 60 mm each. The river draws fly fishers, the ski hill becomes a bike park, and regional fires can fill the valley with smoke in dry years."
   },
   "history": [
-   "According to a local legend, the prospector William Fernie learned of the coal seams in the Elk Valley from a Ktunaxa chief, after admiring a necklace of shiny black stones worn by the chief's daughter. Fernie supposedly promised to marry her in exchange for being shown where the coal was found, then broke his promise. The chief, the story goes, put a curse on the valley: it would suffer from fire, flood and famine. Whatever the truth of the tale, the town that took Fernie's name did suffer. A mine explosion in 1902 killed 128 men; fires burned down the town's business district in 1904 and destroyed almost the entire town in 1908; and floods followed. In 1964 a Ktunaxa chief and the town's mayor held a ceremony to lift the curse.",
-   "The Elk Valley is the homeland of the Ktunaxa, whose territory spans the Rocky Mountains across what is now British Columbia, Alberta, Idaho and Montana. They hunted elk, deer and mountain sheep here and fished the rivers for trout. In the 1880s William Fernie and his partners began exploring the region's rich coal deposits, and in 1898 the Canadian Pacific Railway built a line through the Crowsnest Pass to carry the coal. The town of Fernie grew rapidly as a coal-mining centre, attracting immigrants from Britain, Italy, Eastern Europe and China.",
-   "After the 1908 fire, which left some 6,000 people homeless, Fernie was rebuilt in brick and stone, and many of those buildings still stand. Coal mining continued, and during the First World War an internment camp nearby held immigrants from the Austro-Hungarian Empire. In 1962 a ski area opened on the slopes above town, famous for its deep powder snow, and Fernie gradually became a ski and outdoor town as well as a mining one. Today the large open-pit coal mines of the Elk Valley still supply steelmakers around the world, while the town's restored downtown fills with skiers and mountain bikers."
+   "The Elk Valley lies in the homeland of the Ktunaxa, whose language is related to no other known language. Four Ktunaxa communities make up the Ktunaxa Nation in British Columbia; Yaq̓it ʔa·knuqⱡi’it First Nation, south of here on Lake Koocanusa, is based near the mouth of the Elk River. Some Upper Ktunaxa crossed the Rockies each year to hunt bison on the plains. Outsiders reached the river later: David Thompson travelled along it in 1811 and called it the Stag River.",
+   "Coal made the town. Michael Phillips found coal and the route through the Crowsnest Pass, and the prospector William Fernie followed up those finds and founded the Crows Nest Pass Coal Company in 1897. The Canadian Pacific Railway arrived in 1898 and the townsite grew beside the line. The mines themselves were in the narrow Coal Creek valley, while Fernie became the place for offices, shops and coke ovens, incorporated as a city in July 1904.",
+   "Disaster came early and often. An explosion at Coal Creek on 22 May 1902 killed 128 men, though one account says 109. Fire levelled much of downtown in 1904, and the council then required buildings of brick and stone. It was not enough: on 1 August 1908 a wind-driven forest fire swept in through a lumber yard and destroyed a town of about 6,000 people in an afternoon. Fernie rebuilt in brick again, and most of those buildings still stand.",
+   "The Coal Creek mines had closed for good by 1960 and mining shifted up the valley, where huge open pits opened in the 1970s to supply steelmakers in Asia. Sparwood and Elkford grew up near the new pits, while Fernie stayed home to many of the workers. Skiing changed the town as well. The hill once called Fernie Snow Valley was sold in 1997 and became Fernie Alpine Resort. By 2021 the city had 6,320 people, 17.1% more than five years before."
   ],
   "deepTitle": "The Fernie curse",
   "deep": [
-   "The Coal Creek mine explosion of 22 May 1902 was one of the worst mining disasters in Canadian history. Gas and coal dust ignited deep underground, killing 128 miners. More explosions followed in later years, and the dangers of the mines, along with conflicts with the coal company, made Fernie a centre of union organising in the early twentieth century.",
-   "On summer evenings, a shadow appears on the face of Mount Hosmer above Fernie in the shape of a rider on horseback, known as the Ghostrider. Local legend links it to the curse, saying it represents the chief's daughter and her father pursuing Fernie, or Fernie himself fleeing. It is caused by the setting sun casting shadows across the rock.",
-   "The Fernie internment camp of the First World War held men from Ukraine and other parts of the Austro-Hungarian Empire who were classified as enemy aliens, even though many had come to Canada to escape that empire. They were forced to work in the mines and the bush. The internments are now recognised as an injustice, and plaques commemorate them.",
-   "The open-pit coal mines of the Elk Valley produce steelmaking coal exported mainly to Asia. Mining has released selenium, a toxic element, into the Elk River and downstream into Montana and Idaho, harming fish, and the pollution has become a cross-border environmental issue. Mining companies are building treatment plants to reduce the contamination."
+   "A local legend says that William Fernie noticed a necklace of shining black stones worn by a chief’s daughter, and promised to marry her in return for being shown the coal. He broke the promise, the story goes, and the town was cursed. In August 1964 the mayor, James White, and Ktunaxa representatives smoked a pipe together in a ceremony to lift it. The local historical society names the elder Joe Dennis; other accounts name different Ktunaxa leaders. The Fernie Museum marked the fiftieth anniversary in 2014 with an exhibit and a community celebration.",
+   "On summer evenings a shadow spreads across the southern cliffs of Mount Hosmer in the shape of a horse and rider, followed by a figure on foot. It is called the Ghostrider and has become part of local folklore. The junior hockey team took its name, and so did the travel memoir Ghost Rider by the drummer Neil Peart, who saw the shadow on a motorcycle journey.",
+   "From June 1915 to October 1918 internment camps ran in rented buildings at Fernie and at Morrissey, a mining town to the south whose mine had closed in 1909. Across Canada 8,579 people were interned as enemy aliens, 5,954 of them Austro-Hungarian and probably mostly ethnic Ukrainians. Ukrainian-Canadian groups have campaigned since 1985 for official acknowledgement, and plaques and memorials now mark many of the sites.",
+   "Miners gave the valley a long labour tradition. Tom Uphill, once secretary of the miners’ union, was first elected mayor of Fernie in 1915 and sat for the riding in the provincial legislature for forty years, most of them as its sole Labour member. He finally retired as mayor in 1955 and died in Fernie in 1962.",
+   "The open pits up the valley still produce steelmaking coal, now under Glencore. Waste rock from the mines has released selenium into the Elk River, where cutthroat trout have suffered deformed gills, and the pollution reaches Lake Koocanusa, which spans the border with Montana. Levels in the river continue to exceed health guidelines. In 2024 provincial officials agreed to involve the International Joint Commission, a step that Indigenous nations on both sides of the border had long sought."
   ]
  },
  "hero": {
   "file": "FernieFrom3Sisters.JPG",
   "alt": "Fernie and the Elk Valley seen from the slopes of Fernie's Three Sisters"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,174 mm a year, 130 days with snow on the ground, July 27 / 9 °C, winter nights near −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1174.2; snowpackDays 130; July highC 27, lowC 9.2; winter meanLowC -9.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "120 frost-free days, about 750 growing degree days, coldest night about −28.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 120; growingDegreeDaysBase10C 753; coldestNightOfAnAverageYearC -28.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 20 days; about one day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 20.2; daysAbove35C 1; annual precipMm 1174.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "June 123 mm, November 143 mm the wettest month, May 110 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly precipMm: May 110.2, June 122.5, July 60.7, November 143",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Summer afternoons about 0.6 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.6; janLowDeltaC 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fernie 1,227 mm and 325 cm of snow a year, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=fernie&searchMethod=contains&climate_id=1152850&dispBack=0",
+    "quote": "Precipitation (mm) 139.3 88.0 97.8 92.8 91.8 110.0 67.0 51.9 75.8 115.7 179.1 117.7 1227.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Sparwood 613 mm and 264 cm a year, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=sparwood&searchMethod=contains&climate_id=1157630&dispBack=0",
+    "quote": "Precipitation (mm) 53.9 40.9 44.2 41.4 60.4 69.3 46.8 34.9 47.4 48.8 72.1 53.4 613.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Cranbrook airport 385 mm and 125 cm a year; July nights 11.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cranbrook&searchMethod=contains&climate_id=1152102&dispBack=0",
+    "quote": "Precipitation (mm) 25.5 18.9 22.2 24.6 46.1 62.2 38.3 28.0 31.3 20.1 35.3 32.7 385.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "78.4 mm on 6 June 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=1995&Month=6&Day=1",
+    "quote": "6 June 1995: total rain 78.4 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "73 mm on 19 June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2013&Month=6&Day=1",
+    "quote": "19 June 2013: total rain 73.0 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "38 °C on 29 and 30 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2021&Month=6&Day=1",
+    "quote": "29 June 2021 max 38.0; 30 June 2021 max 38.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−40 °C on 13 January 2024 and 46 cm of snow on 18 January",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2024&Month=1&Day=1",
+    "quote": "13 January min -40.0; 18 January total snow 46.0 cm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 158 mm of rain from 4 to 6 December 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1152850&StationID=1180&Year=2023&Month=12&Day=1",
+    "quote": "4 December 24.0; 5 December 96.0; 6 December 37.6 mm rain",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median run between freezes 102 days (69–140) in 15 near-complete years since 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01152850.csv.gz",
+    "quote": "TMIN at or below 0 °C, recomputed: 15 years, median 102, range 69–140, 30 May to 10 September",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 668 cm of snow July 1996 to June 1997; 52 cm on 17 November 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01152850.csv.gz",
+    "quote": "SNOW 19960701–19970630 sums to 667.8 cm, no missing days; 19961117 SNOW 520",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "claim": "Sparwood had 4,148 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sparwood",
+    "quote": "it had a population density of {{Pop density|4148|191.3|km2|sqmi|prec=1}} in 2021",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Doglegged glacial valley drained by the Elk, ringed by the Rockies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernie,_British_Columbia",
+    "quote": "laid out in the crook of a doglegged glacial valley that today is drained by the Elk River",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The forest fire of 1 August 1908 destroyed the town in an afternoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernie,_British_Columbia",
+    "quote": "essentially erased the entire city in an afternoon",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Flathead Valley avalanches buried 11 snowmobilers and killed eight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernie,_British_Columbia",
+    "quote": "two avalanches that buried 11 snowmobilers near Fernie on December 28, 2008",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The 22 May 1902 explosion killed 128",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coal_Creek,_British_Columbia",
+    "quote": "On May 22, 1902, an explosion in a mine left 128 dead",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "David Thompson travelled the river in 1811 and called it the Stag River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_River_(British_Columbia)",
+    "quote": "David Thompson travelled along the Elk River in 1811, and called it the Stag River",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Selenium has deformed the gills of cutthroat trout; levels exceed health guidelines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elk_River_(British_Columbia)",
+    "quote": "Selenium levels continue to exceed the guidelines for human health",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "8,579 people interned, 5,954 of them Austro-Hungarian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ukrainian_Canadian_internment",
+    "quote": "including 5,954 Austro-Hungarians, most of whom were probably ethnic Ukrainians",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Tom Uphill first won election as mayor in 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Uphill",
+    "quote": "in 1915 he won his first election as mayor",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The Ghostrider shadow on Mount Hosmer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Hosmer_(British_Columbia)",
+    "quote": "cast on the central southern cliff face of Mount Hosmer",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Five bowls, 1,082 m vertical, 875 cm average snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernie_Alpine_Resort",
+    "quote": "Fernie Alpine Resort has five bowls along the Lizard Range",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cranbrook about 92 km away: 6 km, 55 km to Elko, 32 km to Fernie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3",
+    "quote": "From Elko, Highway 3 follows the Elk River for",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Canada warmed 1.7 °C and its winters 3.3 °C, 1948–2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "Average winter temperatures rose by 3.3 °C between 1948 and 2016",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Wildfires in Montana likely to grow in severity, frequency and extent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf",
+    "quote": "likely to increase the severity, frequency, and extent of wildfires in Montana",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Elk Valley Hospital: inpatient, obstetric and 24-hour emergency care",
+    "verdict": "supported",
+    "sourceUrl": "https://www.interiorhealth.ca/locations/elk-valley-hospital",
+    "quote": "offering inpatient, obstetrics, and emergency services",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Highway 3 closed for avalanche control, 7 April 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.e-know.ca/?p=113257",
+    "quote": "closed between the Elko Tunnel and Morrissey Road, west of Fernie, for avalanche control work",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2013, 1995 and 1974 were the three largest floods on record",
+    "verdict": "supported",
+    "sourceUrl": "https://elkriveralliance.ca/wp-content/uploads/2022/02/Elk_River_Flood_Strategy_June10_Final_Report.pdf",
+    "quote": "three largest floods on record in the Elk Valley (2013, 1995 and 1974)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Coal Creek FSR fire, August 2018, 1,030 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://bpbpd.wpengine.com/news/elk-valley-fires-nearly-double-in-size",
+    "quote": "first discovered on August 10 and is now 1030ha in size",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gap between the income needed for a median house and renters’ income",
+    "verdict": "supported",
+    "sourceUrl": "https://letstalk.fernie.ca/housing-and-development",
+    "quote": "considerable gap between the income needed to buy the median house in Fernie",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Provincial wildfire smoke warning issued 29 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://aqwarnings.gov.bc.ca/warnings/2026-08-29_wildfire_smoke_issue.html",
+    "quote": "Air quality warning in effect for wildfire smoke - August 29, 2026",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "A hot week and a large snowpack, not heavy rain, came before the June 1974 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.thefreepress.ca/community/current-connections/",
+    "quote": "extremely high temperatures the week preceding the flood combined with a large snowpack",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "3,990 (2021)",
+    "now": "4,148 (2021)",
+    "why": "The Sparwood article contradicts itself; the municipal list and the article’s own change and density formulas give 4,148."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "Coal Creek FSR fire growing to 713 ha, undated",
+    "now": "August 2018, mapped at 1,030 ha",
+    "why": "A repeat search gave the year and the later mapped size."
+   },
+   {
+    "field": "place.risks.landslide; profile.deepSections[3]",
+    "was": "Closure in 2020, reopened the same day",
+    "now": "7 April 2020, reopened once the work was done",
+    "why": "The report gives the exact date; it does not state a reopening time."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "James White, a mayor or former mayor, and Joe Dennis; exhibition drew on interviews with Ktunaxa people",
+    "now": "James White, mayor; accounts differ on which Ktunaxa leader took part; an exhibit and a community celebration",
+    "why": "Accounts found call White mayor and disagree on the Ktunaxa representative; the interviews could not be repeated."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "A camp at Fernie and then at Morrissey",
+    "now": "Camps at Fernie and at Morrissey",
+    "why": "The sources give the same dates for both sites and no order."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Fernie’s big floods have come in June, when heavy rain falls on a river already high with snowmelt. The regional flood strategy finds the same pattern in the valley’s three largest floods on record, in 1974, 1995 and 2013.",
+    "now": "Fernie’s big floods have come in June, usually when heavy rain falls on a river already high with snowmelt. The valley’s three largest floods on record, in 1974, 1995 and 2013, all came in that month, though the local paper says a week of unusual heat, not heavy rain, preceded the 1974 one.",
+    "why": "The Free Press says the 1974 flood followed heat, not heavy rain."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "west of town, for avalanche",
+    "now": "south of town, for avalanche",
+    "why": "Elko and Morrissey both lie south of Fernie."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "west through the Elko Tunnel towards Cranbrook",
+    "now": "south through the Elko Tunnel and then west to Cranbrook",
+    "why": "The highway follows the Elk River south to Elko before turning."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and the snow on the ground shrank from 22 cm to 8 cm.",
+    "now": "and the snow on the ground shrank from 22 cm on the 5th to 8 cm on the 7th.",
+    "why": "The station read 13 cm on the 6th; 8 cm was reached on the 7th."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from the coldest night of an average year, about −28.9 °C, which falls on the 4b/5a boundary.",
+    "now": "The hardiness zone, 5a, is an estimate from the coldest night of an average year, about −28.9 °C, which falls on the 4b/5a boundary; it is not the Canadian federal map value, which could not be opened.",
+    "why": "Says which scale the zone is on."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood",
+    "claim": "2013 peak about 20 cm above the 1995 mark at the river gauge",
+    "why": "A repeat search found no such comparison."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1995 flood larger than a 200-year flow; damage and evacuation details",
+    "why": "Could not be repeated, and a buyer might act on it."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Mountview dike and Coal Creek retaining wall have been upgraded",
+    "why": "A safety claim that a repeat search did not support."
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Undated Lodgepole fire advisory and the Kimberley evacuation alert",
+    "why": "Could not be repeated; replaced by dated provincial smoke warnings naming the Elk Valley."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No new purpose-built rental buildings since 2003",
+    "why": "A housing claim that a repeat search did not support."
+   }
+  ]
  }
 }

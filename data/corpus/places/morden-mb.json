@@ -11,21 +11,19 @@
   "lat": 49.1919,
   "lon": -98.1014,
   "elevationM": 300,
-  "reliefContext": "Southern Manitoba warm pocket near the Pembina Escarpment, west of the Red River Valley.",
-  "biome": "Tallgrass prairie and parkland transition",
+  "reliefContext": "Morden sits at about 300 m near the foot of the Pembina Escarpment, the western wall of the Red River Valley, which stands roughly 90 to 120 m above the valley floor. A volunteer weather station on the upland about 19 km south of town is at 444 m, while one at Winkler, on the plain about 12 km east, is near 270 m.",
+  "biome": "Prairie cropland below escarpment slopes of bur oak and trembling aspen",
   "koppen": "Dfb",
   "archetypes": [
-   "orchard-valley",
-   "thermal-belt",
-   "humidity-refuge"
+   "thermal-belt"
   ],
   "drivers": [
    "aspect-slope",
    "continentality"
   ],
-  "summaryShort": "A surprisingly productive prairie garden pocket in southern Manitoba, with warm summers, severe winters, and escarpment-scale siting effects.",
-  "summaryImmersive": "Morden lies in southern Manitoba at the foot of the Pembina Escarpment, on the western edge of the Red River Valley. It is one of the warmest spots on the Canadian Prairies in summer: afternoons average about 25°C, and corn, apples and even grapes ripen here. A federal research station has bred hardy fruit trees and roses in the town since 1915. Winter is as severe as anywhere on the prairie, with afternoons near −8°C and nights near −18°C. About 540 mm of precipitation falls in a year, with the most in May and June, and the frost-free season is about 140 days. Winter cold, drought and summer hail are the risks.",
-  "whyDistinct": "Southern latitude for Manitoba, lee-side dryness, and modest escarpment relief produce one of the province's stronger garden and orchard climates.",
+  "summaryShort": "A small Manitoba city below the Pembina Escarpment, where nights run milder than Winnipeg’s, federal breeders raised hardy roses, and a drought and a flood struck within a year.",
+  "summaryImmersive": "The land west of Morden climbs the Pembina Escarpment, once a shore of glacial Lake Agassiz; to the east the old lake bed runs flat toward the Red River. Summer afternoons average about 25 °C, much like Winnipeg’s. The local advantage comes at night: the 1991–2020 station normals give Morden about 135 frost-free days against 122 at Winnipeg’s airport. A federal research station has worked here since 1915, and its breeders went on to raise roses for prairie winters. Those winters are still hard, with afternoons near −8 °C, nights near −17.5 °C, and a coldest night near −34 °C in an average year. About 535 mm of rain and melted snow falls in a year, most of it from May to September. Water is the uneasy part: in 2021 the city’s reservoir fell far below normal, and a year later its creek flooded part of the city.",
+  "whyDistinct": "Morden’s edge over the country around it shows after sunset. In the 1991–2020 station normals its July afternoons, at 25.6 °C, are no hotter than Winnipeg’s, but its nights are about 1 °C milder in July and nearly 3 °C milder in January, and its frost-free period is about 13 days longer. The town also gathers more growing warmth than Emerson, Portage la Prairie or Brandon. Its position near the foot of the Pembina Escarpment, on ground that falls away eastward to the old lake bed, is the likely reason, since cold air can drain off a slope but settles on a flat. That explanation is inferred from the terrain; no source opened here has measured it.",
   "climate": {
    "tempHighC": [
     -10,
@@ -70,25 +68,25 @@
     20
    ],
    "snowCm": [
-    24,
-    18,
-    16,
-    6,
-    1,
+    19.6,
+    14.4,
+    16.0,
+    10.4,
+    4.8,
     0,
     0,
     0,
-    0,
-    4,
-    14,
-    22
+    0.3,
+    6.2,
+    22.6,
+    18.0
    ],
    "annualPrecipMm": 538,
    "frostFreeDays": 155,
    "hardinessZone": "4a"
   },
   "soil": {
-   "texture": "Prairie loam and clay loam",
+   "texture": "Loamy sand to loam on the higher ground, finer clay on the old lake bed to the east",
    "drainage": "good",
    "phRange": [
     6.8,
@@ -98,58 +96,73 @@
     3,
     6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "An old Lake Agassiz shoreline, the Emerado Beach, divides the soils west of Winkler. Coarser loamy sands on its western side suit irrigation and grow potatoes, corn and beans; finer clays to the east carry sugar beets, beans, canola, corn and small grains. The pH and organic-matter ranges are an editor’s estimate, so a soil test should settle any one lot."
   },
   "growability": {
    "score": 72,
+   "hardinessZone": "4a",
    "growsWell": [
-    "Prairie grapes",
-    "Apples",
     "Corn",
+    "Apples (hardy cultivars)",
+    "Potatoes",
     "Beans",
-    "Vegetable gardens"
+    "Canola and wheat",
+    "Hardy shrub roses"
    ],
    "tricky": [
-    "Tender perennials",
-    "Wet-foot crops"
-   ]
+    "Peaches and other tender fruit, where the coldest night of an average year is near −34 °C",
+    "Tomatoes and peppers set out before the last frost, which falls about 15 May on average and in June in one year out of ten",
+    "Thirsty lawns and gardens in a drought year, when the city restricts watering"
+   ],
+   "orchard": "Apples are the fruit the town celebrates: the August Corn and Apple Festival has run since 1967, and the federal station has introduced dozens of fruit, vegetable, field and ornamental crops since 1915. Choose cultivars bred for the prairies, because winter cold, more than summer warmth, limits what survives here.",
+   "homeGarden": "The station’s normals put the average last spring frost at 15 May and the first autumn frost at 28 September, about 135 days (1991–2020); the grid gives about 140. Growing degree days above 10 °C come to about 1,080. Sweet corn, beans and potatoes fit easily, and Parkland-series roses bred in Morden bloom repeatedly."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Farmland surrounds the town, and Manitoba’s destructive fires of May 2025 burned elsewhere, around Lac du Bonnet and Flin Flon. Stubble and wooded escarpment slopes can still burn in a dry spring; no major fire in Morden was found in the sources used."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Dead Horse Creek overflowed at the turn of April and May 2022 after the station logged 51 mm in two days on an already wet month. The city declared an emergency and about 50 homes were told to evacuate; high water had already brought down a bridge the weekend before. In August 1995 the station took 150 mm in a single day."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "CBC reported Lake Minnewasta, the city’s water source, 2.7 m below normal in 2021, when Morden declared extreme drought and banned lawn watering. The station measured about 293 mm in 2020 and 255 mm in 2023, near half the usual total."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station averages about 12 days a year above 30 °C (1991–2020), and days above 35 °C come about once in two years. It reached 40.4 °C on 4 June 2021; the record is 43.9 °C, on 11 July 1936."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −34 °C, and the station averages about 39 nights a year below −20 °C (1991–2020). The record low is −42.0 °C, on 16 January 1993."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives from distant fires. In 2025 Manitoba declared two wildfire emergencies, in May and July, and Winnipeg had severe smoke that summer. No count of smoke days for Morden itself was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The station recorded about 87 cm of snow over 4–7 April 1997, 53 cm of it in one day, and a gust of 130 km/h on 2 June 2026. In May 1933 a tornado and cloudburst passed just west of Winkler and flooded that town."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is on gently sloping ground below the escarpment. Steep creek banks and shale slopes lie outside the built-up area, and no damaging slide was found in the sources used."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland, at about 300 m above sea level in the Hudson Bay drainage; there is no sea exposure."
    }
   },
   "scores": {
@@ -162,108 +175,1026 @@
   },
   "relocationFit": [
    "gardeners",
-   "prairie families"
+   "prairie families",
+   "small-city residents"
   ],
   "travelFit": [
-   "Morden research station heritage",
-   "prairie fall"
+   "marine reptile fossils",
+   "research station arboretum",
+   "autumn colour in the Pembina Valley",
+   "corn and apple festival"
   ],
-  "whoWouldLove": "Prairie gardeners who want the strongest Manitoba heat-unit pocket they can reasonably find.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "Gardeners who want a longer frost-free season than Winnipeg’s, and families who want a growing small city with a hospital close by, a neighbouring city 12 km away, and winters they already know how to handle.",
+  "whoMightNot": "Anyone hoping the milder nights mean a mild winter, anyone who needs frequent flights or a passenger bus, and anyone uneasy about a city still working out its water supply and sewage capacity.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 42,
+   "costPressure": 46,
+   "accessFriction": 36,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Morden",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Morden, Manitoba (population, transport)",
+     "url": "https://en.wikipedia.org/wiki/Morden,_Manitoba"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "CBC News — Morden building slows over wastewater, April 2025 (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.7499598"
+    },
+    {
+     "label": "Southern Health–Santé Sud — new inpatient unit at Boundary Trails Health Centre (search result)",
+     "url": "https://southernhealth.ca/new-inpatient-unit-opens-at-boundary-trails-health-centre/"
+    },
+    {
+     "label": "CBC News — Morden seeks additional water source (search result)",
+     "url": "https://amp.cbc.ca/lite/story/1.7127337"
     }
-   ]
-  }
+   ],
+   "note": "Boundary Trails Health Centre, the hospital shared by Morden and Winkler, has a new 24-bed inpatient unit, according to Southern Health–Santé Sud. Winnipeg and its international airport are a little over 100 km northeast; Morden’s own aerodrome is small, and Greyhound’s passenger service has ended. The housing figure is an editor’s estimate within Canada: the population grew 14.5% from 2016 to 2021, and CBC reported in April 2025 that the city had taken no new building permit applications since 2023 because of its limited wastewater capacity. A city update in June 2025 said a way forward for a new treatment system had been chosen; whether permits have resumed was not confirmed."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Winnipeg, MB",
+    "note": "About 105 km northeast on the flat valley floor. Afternoons are about as warm in July, but the airport’s 1991–2020 normals give January nights of −21.2 °C against Morden’s −18.5 °C, and about 122 frost-free days against 135."
+   },
+   {
+    "label": "Brandon, MB",
+    "note": "About 152 km west-northwest, with its airport near 409 m. It has colder nights all year, about 122 frost-free days, and roughly a quarter less growing warmth above 10 °C than Morden (1991–2020 normals)."
+   },
+   {
+    "label": "Emerson, MB",
+    "note": "About 68 km east-southeast, at the United States border. July afternoons are slightly hotter than Morden’s, at 26.0 °C, but January nights are about 2 °C colder (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Morden",
+    "role": "hub",
+    "population": "9,929 (2021)",
+    "note": "Grew 14.5% between 2016 and 2021; a town from 1903 and a city since 2012."
+   },
+   {
+    "name": "Winkler",
+    "role": "hub",
+    "population": "13,745 (2021)",
+    "note": "About 12 km east on old Lake Agassiz beaches, joined to Morden by a four-lane highway; the larger centre for shopping and manufacturing."
+   },
+   {
+    "name": "Plum Coulee",
+    "role": "village",
+    "population": "1,040 (2021)",
+    "note": "About 25 km east on the plain, with an artificial beach in the community."
+   },
+   {
+    "name": "Miami",
+    "role": "village",
+    "population": "464 (2021)",
+    "note": "About 22 km north-northwest in the Rural Municipality of Thompson; formed in 1885."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Bruce at the Canadian Fossil Discovery Centre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A mosasaur about 13 m long, listed by Guinness as the largest on public display, in the lower level of the Access Event Centre with Canada’s largest collection of marine reptile fossils."
+   },
+   {
+    "label": "Join a fossil dig on the escarpment",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The Fossil Discovery Centre runs dig programmes in the Cretaceous shale of the Pembina Hills; ask the centre about the current season."
+   },
+   {
+    "label": "Walk the research station arboretum",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Begun in 1924 by W. R. Leslie on the federal station founded in 1915, with landscaped grounds and picnic space."
+   },
+   {
+    "label": "Go to the Corn and Apple Festival",
+    "kind": "seasonal",
+    "season": "late summer",
+    "note": "Held each August since 1967, with free corn and apple cider and live music."
+   },
+   {
+    "label": "Hike Pembina Valley Provincial Park",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "About 12.7 km of trails and an observation tower close to the United States border, 47 km from Morden by road and about 23 km south-southwest in a straight line."
+   },
+   {
+    "label": "Visit the Pembina Threshermen’s Museum",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Historic buildings and farm machinery on Highway 3 between Morden and Winkler, including the research station’s old barn, moved there in 1990."
+   },
+   {
+    "label": "Ski at La Rivière",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A five-lift hill beside the Pembina River, about 42 km west of Morden in a straight line, beyond Manitou on Highway 3."
+   }
+  ]
  },
  "experience": {
-  "feel": "Morden feels like a garden someone dared to plant on the open prairie. Tucked against the Pembina Escarpment, the old shoreline of glacial Lake Agassiz, in one of Manitoba's warmest corners, it gets enough summer heat — July afternoons near 26°C — to ripen orchards, corn and sunflowers, yet January nights still average near −19°C, with blizzards sweeping the flats.",
+  "feel": "Warm growing days and long, hard cold. July afternoons average about 26 °C and nights about 14 °C; by January the afternoons sit near −9.5 °C and the nights near −19 °C.",
   "seasons": {
-   "winter": "Hard prairie winter: afternoons average −8°C and nights −18°C, with wind and drifting snow on the open flats east of the escarpment.",
-   "spring": "Late but quick. Snow is gone in April, afternoons average 9°C over the season, and gardens go in after the last frost in mid to late May.",
-   "summer": "There is enough heat for apples, corn and sunflowers: days near 25°C and nights near 13°C. June is the wettest month, and thunderstorms can bring hail.",
-   "autumn": "Harvest weather through September. Afternoons average 11°C for the season, the first frost arrives around mid September, and snow can stay from November."
+   "winter": "Afternoons average −8 °C and nights −17.5 °C. The station normals show about 14 cm of snow on the ground in January and February, and roughly four nights a year below −30 °C (1991–2020).",
+   "spring": "March stays near freezing by day, April reaches about 10 °C, and May about 18 °C. The average last frost is 15 May. Big storms are still possible: 53 cm of snow fell in one day on 5 April 1997.",
+   "summer": "Days average about 25 °C and nights near 13 °C. June is the wettest month, at about 90 mm. The station passes 30 °C on about 12 days a year, more often in July and August than in June.",
+   "autumn": "September afternoons average about 21 °C and the first frost comes about 28 September on average. October drops to about 11 °C by day, and by November nights are near −7.5 °C with snow starting to lie."
   },
-  "travelerFit": "Visitors come for the fossil museum and its giant mosasaur, the late-summer corn and apple festival, and Lake Minnewasta at the foot of the escarpment.",
-  "residentFit": "A growing small city in farm country, with a gardening tradition rooted in its old research station. Winters are for the committed.",
-  "texture": "Cold is the main cost, and blizzards close highways across the Red River plain. Dry summers strain the town's small reservoir."
+  "travelerFit": "Come for the giant mosasaur and the fossil digs, the research station’s gardens in summer, the Corn and Apple Festival in August, and the oak and aspen slopes of the Pembina Valley when they turn colour.",
+  "residentFit": "It suits people who want a small, growing city with a hospital nearby, serious gardening and Winnipeg about 100 km away, and who can live with prairie winters and occasional watering bans.",
+  "texture": "Growth has outrun the pipes. The city draws on a reservoir that fell far below normal in the 2021 drought, and limited sewage capacity stalled new building permits from 2023. Anyone planning to build should ask the city where both stand."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Morden and southern Manitoba station context",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN05021849 (Morden CDA CS, 1.4 km, 26 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Morden (5021848)",
+    "kind": "eccc",
+    "note": "Temperature, precipitation, frost dates, degree days and extremes. No December snowfall normal is published.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Morden CDA (December snowfall only)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Winnipeg Richardson (airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5023222&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Brandon",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5010480&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Emerson",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5020880&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Portage Southport",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5012320&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Morden CDA CS (daily record, 1999–2026)",
+    "kind": "noaa",
+    "note": "40.4 °C on 4 June 2021; 51.1 mm on 29–30 April 2022; gust of 130 km/h on 2 June 2026; yearly totals for 2020 and 2023.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Morden CDA (daily record, 1918–1998)",
+    "kind": "noaa",
+    "note": "Snowstorm of 4–7 April 1997; rain of 17–18 August 1995.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021848.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily station list (elevations of volunteer stations around Morden)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt"
+   },
+   {
+    "label": "Wikipedia — Morden, Manitoba",
     "kind": "other",
-    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+    "url": "https://en.wikipedia.org/wiki/Morden,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — Winkler, Manitoba (soils, floods, tornado)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winkler,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — Pembina Escarpment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pembina_Escarpment"
+   },
+   {
+    "label": "Wikipedia — Canadian Fossil Discovery Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canadian_Fossil_Discovery_Centre"
+   },
+   {
+    "label": "Wikipedia — Tylosaurus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tylosaurus"
+   },
+   {
+    "label": "Wikipedia — Western Interior Seaway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Western_Interior_Seaway"
+   },
+   {
+    "label": "Wikipedia — Morden Research Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morden_Research_Station"
+   },
+   {
+    "label": "Wikipedia — Garden rose (Parkland series)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garden_rose"
+   },
+   {
+    "label": "Wikipedia — Lake Agassiz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Agassiz"
+   },
+   {
+    "label": "Wikipedia — Treaty 1",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_1"
+   },
+   {
+    "label": "Wikipedia — West Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Reserve"
+   },
+   {
+    "label": "Wikipedia — Boundary Commission Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boundary_Commission_Trail"
+   },
+   {
+    "label": "Wikipedia — Manitoba Highway 3",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manitoba_Highway_3"
+   },
+   {
+    "label": "Wikipedia — Boundary Trail Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boundary_Trail_Railway"
+   },
+   {
+    "label": "Wikipedia — Pembina Valley Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pembina_Valley_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — La Rivière, Manitoba",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Rivière,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — Plum Coulee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plum_Coulee"
+   },
+   {
+    "label": "Wikipedia — Miami, Manitoba",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miami,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Global News — Morden flood evacuations, 2022 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/8799909/morden-flood-evacuations"
+   },
+   {
+    "label": "CTV News — Local state of emergency declared in Morden, 2022 (search result)",
+    "kind": "other",
+    "url": "https://winnipeg.ctvnews.ca/local-state-of-emergency-declared-in-morden-1.5883304"
+   },
+   {
+    "label": "Global News — Morden declares extreme drought conditions, 2021 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/8077932/morden-declares-extreme-drought-conditions"
+   },
+   {
+    "label": "CBC News — City of Morden, extreme drought, 2021 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/manitoba/city-of-morden-extreme-drought-1.6119759"
+   },
+   {
+    "label": "CTV News — Morden’s water supply running low, 2021 (search result)",
+    "kind": "other",
+    "url": "https://winnipeg.ctvnews.ca/morden-s-water-supply-running-low-amid-extreme-drought-1.5521667"
+   },
+   {
+    "label": "City of Morden — Wastewater facility project update, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://morden.ca/2025/06"
+   },
+   {
+    "label": "Southern Health–Santé Sud — Boundary Trails Health Centre inpatient unit (search result)",
+    "kind": "other",
+    "url": "https://southernhealth.ca/new-inpatient-unit-opens-at-boundary-trails-health-centre/"
+   },
+   {
+    "label": "Wikipedia — Tusoteuthis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tusoteuthis"
+   },
+   {
+    "label": "CBC News — Morden seeks additional water source (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/lite/story/1.7127337"
+   },
+   {
+    "label": "CBC News — Morden building slows over wastewater, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7499598"
+   },
+   {
+    "label": "Climate Atlas of Canada — Manitoba report (search result)",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/sites/default/files/Manitoba-Report_FINAL_EN.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Pembina Valley Provincial Park fall colours.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Pembina_Valley_Provincial_Park_fall_colours.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — station and agricultural context support the warm-pocket read, but escarpment-scale effects need site verification.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Morden CDA CS station 1.4 km away; the two agree closely, so no correction was made. Frost dates, day counts, extremes and comparisons with other towns are station normals for 1991–2020, with gaps in some records: the frost averages rest on 18 years at Morden (1993–2017) and 21 at Winnipeg (1991–2016), so the 13-day difference is approximate. No December snowfall normal exists for that period, so the December value in the chart comes from the 1981–2010 normals. Why Morden’s nights are milder is inferred from terrain, and station siting may play a part. The hardiness zone, 4a, is an estimate from the grid’s coldest night (−33.7 °C), close to the 3b boundary; it is not the official Canadian federal zone, whose map could not be opened, and Wikipedia lists 3a. Soil pH, organic matter, risk levels, scores and the housing figure are editorial. The 2021 drought, 2022 flood, hospital, wastewater, 1976–2005 Winnipeg heat and Climate Atlas details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing season and more heat, with spring flood and drought volatility.",
-   "outlook2100": "Prairie crop envelope shifts north, but water extremes intensify.",
+   "outlook2050": "Warming already shows in the grid: compared with 1991–2020, the 1996–2025 means have January nights about 0.6 °C warmer and summer afternoons about 0.3 °C warmer. No projection for Morden itself was opened. For Manitoba, the Climate Atlas of Canada projects that many southern communities would see three or even four times as many very hot days under high emissions; Winnipeg averaged 11 days above 30 °C in 1976–2005.",
+   "outlook2100": "No end-of-century figures for Morden were found. If the provincial direction holds here, summer heat would become a larger cost, and more evaporation would press harder on a reservoir that already ran short in 2021. That is the editor’s inference, not a published projection.",
    "keyShifts": [
     {
-     "variable": "Heat units",
-     "direction": "up"
+     "variable": "Days above 30 °C",
+     "direction": "up",
+     "note": "About 12 a year at the Morden station now (1991–2020); the Climate Atlas projects a tripling or more for many southern Manitoba communities under high emissions."
     },
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Winter night cold",
+     "direction": "down",
+     "note": "January nights in 1996–2025 averaged about 0.6 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Water supply",
+     "direction": "mixed",
+     "note": "The station measured about 255 mm in 2023 and about 700 mm in 2024, so supply planning has to cover both extremes."
     }
    ],
-   "resilienceNote": "Good agricultural adaptability, but still exposed to prairie extremes."
-  }
- },
- "history": {
-  "why": "Southern Manitoba’s latitude plus the Pembina Escarpment’s modest relief give Morden more heat units than much of the province, with lee-side dryness relative to the Red River lowland. Summers can ripen corn and even hardy grapes; winters remain fully prairie-severe. A few tens of metres of step, and a position west of the wetter lake-bottom flats, change drainage, frost, and wind enough for a federal horticulture station to treat this as a garden belt. This is a thermal and sun pocket, not a mild one. Continentality is still the year, and the Parkland roses prove July, not January.",
-  "immersive": "Shelterbelts of caragana and the escarpment’s long grade are the first climate you see driving in from the Red River flats, and in July the research-station roses look almost impolite this far north. Heat units accumulate on the prairie step that becomes Manitoba’s garden belt. January still bites. The Pembina Hills catch a little more snow and offer a little more aspect than the lake bottom to the east. This is a working agricultural town with a federal horticulture legacy, not a secret wine country. The honesty is heat in summer and prairie winter without lake moderation.",
-  "feel": "Morden feels like a garden town on the prairie. It sits at the foot of the Pembina Escarpment, the ancient shoreline of a vast glacial lake, in one of the warmest corners of Manitoba, where orchards, flower gardens and tall shade trees thrive in spite of the bitter prairie winters. Summers are warm and sunny, with dramatic thunderstorms; winters are long, cold and windy. The surrounding fields of corn, sunflowers and canola stretch to the horizon.",
-  "seasons": {
-   "winter": "Long and bitter — afternoons near −8°C, nights near −18°C, and arctic outbreaks that can push the thermometer below −35°C, with windchills far colder. Snow blows across the open prairie, and blizzards can close the roads. Bright, sunny days are common between storms.",
-   "spring": "Late and rapid — afternoons climbing from about 0°C in March to 19°C by late May, the snow melting in a rush in April, and the orchards and gardens bursting into bloom in May. Late frosts and spring floods on the Red River are risks.",
-   "summer": "Warm, sunny and stormy — afternoons near 26°C, nights around 13°C, and thunderstorms that roll across the prairie, sometimes with hail and tornadoes. Fields of corn and sunflowers ripen, and the Corn and Apple Festival in August fills the town.",
-   "autumn": "Crisp and golden — September afternoons near 19°C cooling quickly, the harvest in full swing, and the trees along the escarpment turning colour. The first snow often falls in October."
+   "resilienceNote": "A longer, warmer season favours crops here, but water decides how much of it can be used. In the 2021 drought the city was negotiating for extra water from the Pembina Valley Water Cooperative, and CBC has since reported it looking for another source."
   },
-  "residentFit": "It suits gardeners, farm families and retirees who want one of the longest growing seasons on the Manitoba prairie, a safe, tidy small town and easy access to Winnipeg, and who accept cold winters and summer storms.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Winnipeg (≈100 km NE)",
-    "note": "In the heart of the flat Red River Valley, Winnipeg has similar summers and slightly colder, longer winters."
+    "id": "warm-nights-below-the-escarpment",
+    "title": "The advantage arrives after dark",
+    "paragraphs": [
+     "Morden has a reputation as one of Manitoba’s warm spots, and its station normals show where the warmth is. July afternoons average 25.6 °C, a shade below Winnipeg airport’s 25.8 °C. July nights average 14.3 °C against 13.2 °C, and January nights −18.5 °C against −21.2 °C (1991–2020). The average last spring frost comes on 15 May here and 23 May at Winnipeg.",
+     "Those milder nights add up. Morden’s normals count about 1,096 growing degree days above 10 °C, compared with 1,077 at Emerson, 1,026 at Portage la Prairie, 1,016 at Winnipeg and 845 at Brandon. A corn or bean grower feels that as a longer safe window between frosts, since midsummer afternoons are close to the same across the valley.",
+     "The likeliest cause is the lie of the land. The town stands at about 300 m near the foot of the Pembina Escarpment, and the ground keeps falling eastward to Winkler, so on calm nights chilled air has somewhere to go. This is the editor’s inference. The slopes do sort their own plants by exposure: oak favoured the drier, sunnier sides and aspen the cooler, shadier ones."
+    ]
    },
    {
-    "label": "Brandon (≈170 km NW)",
-    "note": "Further west on the prairie, Brandon is drier, with colder winter nights and a shorter growing season."
+    "id": "too-little-water-then-too-much",
+    "title": "Too little water, then too much",
+    "paragraphs": [
+     "Morden’s water source is Lake Minnewasta, the city’s reservoir. In 2020 the station measured only about 293 mm, a little over half its normal, and the following year stayed dry into summer. The city declared severe drought that April and extreme drought in July, and lawn watering was banned. In May, with the lake already about 2 m down, the mayor said such levels had not been seen since 1983; later that summer CBC reported it 2.7 m below normal.",
+     "The rebound was violent. The station logged about 148 mm in April 2022, nearly five times the month’s normal, with 51 mm of it on the last two days. Dead Horse Creek left its banks. The city declared a local emergency and about 50 homes were issued evacuation orders, on a creek where high water the weekend before had already brought down one neighbourhood’s bridge.",
+     "Dry years have come back since. The station recorded about 255 mm in 2023, followed by about 700 mm in 2024. During the 2021 drought the city was negotiating for extra water from the Pembina Valley Water Cooperative, and CBC has reported the city looking for a further source as droughts become more frequent. A buyer should ask about creek flooding and summer watering rules in the same conversation."
+    ]
+   },
+   {
+    "id": "breeding-plants-for-winter",
+    "title": "Breeding plants for a hard winter",
+    "paragraphs": [
+     "The federal government set up a research station at Morden in 1915, and it still operates as the Morden Research and Development Centre. In 1924 W. R. Leslie began an arboretum on the grounds. Since then the station has introduced dozens of new fruits, vegetables, field crops and ornamentals, and in 1989 it opened a new office and laboratory complex.",
+     "Hardy roses are among its ornamental work. The Parkland series, bred at Morden, includes ‘Morden Centennial’, ‘Morden Sunrise’, ‘Winnipeg Parks’ and ‘Cuthbert Grant’. The series and its sister line, the Explorer roses developed at Ottawa, came mostly from crosses with Rosa rugosa or the native prairie rose Rosa arkansana. All flower repeatedly, and some tolerate cold down to about −35 °C.",
+     "That tolerance matches the local need closely. The coldest night of an average year at Morden is about −34 °C in the grid record, and the station fell to −42.0 °C in January 1993. A plant that lives here has to survive both the average winter and the occasional much worse one, which is why hardy cultivars matter more than summer warmth."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Morden lies near the foot of the Pembina Escarpment, on ground that slopes down to the flat bed of glacial Lake Agassiz. Its afternoons are much like others in southern Manitoba, but its nights are milder than those out on the plain: the 1991–2020 normals give about 135 frost-free days here and 122 at Winnipeg’s airport. Cold air draining away downslope is the likely explanation, though it has not been measured. Far from any ocean, the town still has a full prairie winter, with January nights near −19 °C. A federal plant-breeding station has worked with that mix of useful summer and severe winter since 1915.",
+  "immersive": "To the west the land rises to wooded hills; to the east it flattens into the bed of a vanished lake. Between the two, Morden grows corn and apples in summer and waits out months of hard frost in winter. Its gardens owe a good deal to breeders who tested what could live through January, and its museum holds the reptiles of a much older sea, dug from the shale of the same hills.",
+  "feel": "A small farm-country city between wooded hills and open plain, with warm summer days near 25 °C, mild nights for the prairies, and winters that hold below freezing for months.",
+  "seasons": {
+   "winter": "Afternoons near −8 °C and nights near −17.5 °C, with arctic outbreaks that take the coldest night of an average year to about −34 °C. Snow lies on the ground through most of the season, usually less than 20 cm deep.",
+   "spring": "Afternoons climb from about freezing in March to about 18 °C in May. Snowmelt and rain can swell Dead Horse Creek, as they did in 2022, and the average last frost waits until mid May.",
+   "summer": "Afternoons near 25 °C and nights near 13 °C, with June and May the wettest months. Heavy bursts happen: 150 mm fell on 17 August 1995 and 49 mm more the next day.",
+   "autumn": "September afternoons near 21 °C cool to about 11 °C in October. The average first frost comes in late September, and snow begins to build in November."
+  },
+  "residentFit": "It suits gardeners and families who want a small city with a hospital close by and Winnipeg about 100 km away, and who accept long winters, a stretched water supply and a housing market held back by sewage capacity.",
+  "contrasts": [
+   {
+    "label": "Winnipeg (≈105 km NE)",
+    "note": "On the flat valley floor, with similar summer afternoons but colder nights and about 13 fewer frost-free days in the 1991–2020 normals."
+   },
+   {
+    "label": "Brandon (≈152 km WNW)",
+    "note": "Higher and farther west, with colder nights, a shorter frost-free season and less growing warmth."
    }
   ],
   "history": [
-   "In 1974 bentonite miners near Thornhill, just west of Morden, came across fossil bones in the shale of the Pembina Escarpment. They belonged to a mosasaur, a giant marine reptile with flippers and powerful jaws that lived about 80 million years ago, when a shallow sea covered the middle of North America. The mosasaur, nicknamed Bruce, turned out to be about 13 m long, and he is now displayed at the Canadian Fossil Discovery Centre in Morden as the largest mosasaur on public display in the world, recognised by Guinness World Records. The shale around Morden has yielded the bones of many other sea creatures, including plesiosaurs, turtles and fish.",
-   "The Pembina Escarpment, a steep slope rising west of the Red River Valley, marks the old shoreline of glacial Lake Agassiz, a huge lake that covered much of Manitoba at the end of the last ice age. The land around it was used for thousands of years by the Anishinaabe, Dakota, Cree and later the Red River Métis, who hunted bison and travelled by ox cart along trails at the foot of the escarpment. In 1871 Treaty 1 ceded the land to the Crown, and from 1874 settlers arrived, including Mennonites from Russia, who settled a large reserve west of the Red River, and English-speaking settlers from Ontario.",
-   "In 1915 the federal government opened an experimental farm at Morden to develop fruit trees, shrubs and flowers that could survive the harsh prairie climate. Its scientists bred hardy apples, plums, cherries and roses, and the Morden roses, able to survive bitterly cold winters, are now grown across Canada and in cold climates around the world. Morden became known as a garden town, and its Corn and Apple Festival has been held each August since 1967. Today it is a small city of about 10,000 people, the centre of a rich farming region."
+   "Anishinaabe and Swampy Cree peoples hunted and fished across southern Manitoba long before the railway. On 3 August 1871, after eight days of talks at Lower Fort Garry, their leaders concluded Treaty 1 with the Crown. Its written text ceded the land of southern Manitoba; Indigenous delegates did not intend a surrender, and several promises made aloud were left out until 1875. In 1873 and 1874 surveyors placed markers along the 49th parallel, south of today’s Morden, and the stretch of Highway 3 through the city is now designated the Boundary Commission Trail in memory of their route.",
+   "In 1875 the government opened a second block of land for Mennonites arriving from the Russian Empire, who had been promised religious freedom and exemption from military service. This West Reserve, west of the Red River, now lies in the municipalities of Rhineland and Stanley, and Stanley surrounds Morden. Settlers founded more than 70 villages, each a single street of houses joined to barns, with the fields around them divided into long strips. By 1924 the shared field system and many of the villages had been given up.",
+   "Morden itself is a railway town. In 1882 the Canadian Pacific built a line across Dead Horse Creek at a stop called Cheval, after the French name for the creek, and the settlement took a new name from Alvey Morden, whose family owned the land. It became a town in 1903 and a city in 2012. The federal research station opened in 1915, and the Corn and Apple Festival began in 1967. By 2021 the city had 9,929 people, up 14.5% in five years, though its sewage capacity later slowed building."
   ],
-  "deepTitle": "Sea monsters, roses",
+  "deepTitle": "Sea reptiles, roses",
   "deep": [
-   "The Western Interior Seaway, which divided North America in two during the age of dinosaurs, was home to mosasaurs, plesiosaurs, giant fish and sharks. When the sea retreated, the sediments on its floor became the shale of the Pembina Escarpment, preserving the bones of the creatures that lived in it. The Canadian Fossil Discovery Centre runs digs where visitors can help excavate fossils.",
-   "The Morden Research Station developed the Parkland series of roses, hardy shrub roses with names like Morden Blush and Morden Sunrise that bloom through the summer and survive temperatures below −35°C. Its scientists also bred apples and other fruits for the prairies. The station's arboretum and gardens are open to visitors and display many of the plants developed there.",
-   "The Mennonites who settled the West Reserve, west of the Red River, came from colonies in Russia in the 1870s, seeking religious freedom and exemption from military service. They built villages in the traditional pattern, with houses and barns along a single street, and farmed the land communally at first. Their descendants still live around Morden and the nearby town of Winkler.",
-   "Glacial Lake Agassiz, which formed as the ice sheets melted about 13,000 years ago, was larger than all the Great Lakes combined. When it drained, it left the flat, fertile Red River Valley and the beaches and shorelines that form the Pembina Escarpment. Some scientists believe its sudden draining into the ocean may have triggered a period of cold climate across the Northern Hemisphere."
+   "In the Late Cretaceous a shallow inland sea split North America in two, and its mud hardened into the Pierre Shale exposed in the hills near Morden. The Canadian Fossil Discovery Centre’s star is Bruce, a mosasaur about 13 m long that Guinness recognised in 2014 as the largest on public display. His species, Tylosaurus pembinensis, was described by Elizabeth Nicholls in 1988 and takes its name from the shale’s Pembina Member. Manitoba made the mosasaur its fossil emblem in 2015.",
+   "The same collection holds plesiosaurs and large squid-like animals, described in 1987 as Tusoteuthis longa and reported then as the northernmost known from the Cretaceous seas of North America. Later work doubts that name and places the group nearer to octopuses. In 2016 the palaeontologist Keiichi Aotsuka announced a new species of marine bird from the centre’s collection and named it Hesperornis lumgairi. Crews still excavate along the escarpment each summer.",
+   "Lake Agassiz spread over southern Manitoba about 13,000 years ago, fed by the melting Laurentide Ice Sheet, and at its largest it covered more ground than all of today’s Great Lakes together. The Pembina Escarpment formed part of its western shore. As the water fell in stages it left beaches: Winkler stands among them, and another, the Emerado Beach, still marks where the soil changes from loamy sand to clay.",
+   "In 2009 a group of about 80 area farmers, backed by a rural municipality, Mission Terminal and the province, bought the rail line running west from Morden past Manitou. Their Boundary Trail Railway was set up mainly to haul wheat, won an economic development award after its first year, and since 2016 has also run trains east from Morden to Rosenfeld over Canadian Pacific track."
   ]
  },
  "hero": {
   "file": "Pembina Valley Provincial Park fall colours.jpg",
-  "alt": "Autumn forest across the Pembina Valley escarpment near Morden, Manitoba"
+  "alt": "Autumn colours in Pembina Valley Provincial Park, southern Manitoba, photographed on 30 September 2021"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal and monthly afternoon and night averages",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -8, meanLowC -17.5; summer meanHighC 25.1, meanLowC 12.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 535 mm a year; coldest night of an average year near −34 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 535; coldestNightOfAnAverageYearC -33.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Grid frost-free season about 140 days, growing warmth about 1,080",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 140; growingDegreeDaysBase10C 1082",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "January nights about 0.6 °C and summer afternoons about 0.3 °C warmer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3, janLowDeltaC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 15 May, first 28 September, 135 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 135 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winnipeg airport has about 122 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5023222&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 122 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Morden July night 14.3 °C, January night −18.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0",
+    "quote": "Daily Minimum (°C) | -18.5 | -16.4 | -9.0 | -1.4 | 5.5 | 11.9 | 14.3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Winnipeg July night 13.2 °C, January night −21.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5023222&dispBack=0",
+    "quote": "Daily Minimum (°C) | -21.2 | -19.3 | -11.2 | -2.5 | 4.2 | 10.9 | 13.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Growing degree days above 10 °C about 1,096 at Morden",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0",
+    "quote": "Above 10 °C | 0.0 | 0.0 | 0.8 | 15.5 | 97.8 | 228.6 | 304.1 | 289.7 | 136.6 | 21.5 | 0.9 | 0.0 | 1095.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Brandon growing warmth 845, about a quarter less",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5010480&dispBack=0",
+    "quote": "Above 10 °C | 0.0 | 0.0 | 0.3 | 9.0 | 64.3 | 177.3 | 257.9 | 236.1 | 89.8 | 10.3 | 0.0 | 0.0 | 845.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Emerson July afternoons 26.0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5020880&dispBack=0",
+    "quote": "Daily Maximum (°C) | -10.6 | -7.8 | -0.1 | 10.6 | 19.2 | 23.8 | 26.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 12 days a year above 30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0",
+    "quote": "> 30 °C | 0.0 | 0.0 | 0.0 | 0.0 | 0.61 | 1.9 | 3.5 | 4.4 | 1.2 | 0.04 | 0.0 | 0.0 | 11.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 39 nights a year below −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=MB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=5021848&dispBack=0",
+    "quote": "< -20 °C | 14.9 | 10.6 | 3.0 | 0.04 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.2 | 9.0 | 38.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of 130 km/h on 2 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv",
+    "quote": "2026-06-02 WSFG 361 (tenths of a metre per second)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "40.4 °C on 4 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv",
+    "quote": "2021-06-04 TMAX 404 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "51 mm on 29–30 April 2022; about 148 mm that month",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv",
+    "quote": "2022-04-29 PRCP 188; 2022-04-30 PRCP 323; month total 1478 tenths of a mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 293 mm in 2020, 255 mm in 2023, 700 mm in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv",
+    "quote": "PRCP yearly sums: 2020 293.4 mm; 2023 254.8 mm; 2024 699.8 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "87 cm of snow over 4–7 April 1997, 53 cm in one day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021848.csv",
+    "quote": "1997-04-04 SNOW 205; 1997-04-05 SNOW 533; 1997-04-06 SNOW 112; 1997-04-07 SNOW 23",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.summer",
+    "claim": "150 mm on 17 August 1995 and 49 mm the next day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021848.csv",
+    "quote": "1995-08-17 PRCP 1500; 1995-08-18 PRCP 492",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "9,929 people in 2021, up 14.5%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morden,_Manitoba",
+    "quote": "the city had a population of 9,929 in 2021, an increase of 14.5% from 2016",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Named after Alvey Morden, on whose family’s land it stood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morden,_Manitoba",
+    "quote": "after Alvey Morden, on whose family's land the community was established",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Corn and Apple Festival each August since 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morden,_Manitoba",
+    "quote": "Founded in 1967, the festival includes free corn and apple cider",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Loamy sand west of the Emerado Beach, clay to the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winkler,_Manitoba",
+    "quote": "To the east, finer textured clay soils produce sugar beets, beans, canola, corn and small grains.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Tornado and cloudburst just west of Winkler in May 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winkler,_Manitoba",
+    "quote": "A tornado and accompanying cloudburst passed a mile west of Winkler on May 23",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Escarpment is the western wall of the Red River Valley, about 90 to 120 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pembina_Escarpment",
+    "quote": "forms the western wall of the Red River Valley",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Bruce, about 13 m, a Guinness record in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tylosaurus",
+    "quote": "was awarded a Guinness World Records for \"Largest mosasaur on display\" in 2014",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Hesperornis lumgairi announced in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Fossil_Discovery_Centre",
+    "quote": "a new species of marine bird from the collection of the centre named Hesperornis lumgairi",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Tusoteuthis is doubted and nearer to octopuses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tusoteuthis",
+    "quote": "it is now thought to be more closely related to modern octopuses",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Arboretum begun by W. R. Leslie in 1924 at the 1915 station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morden_Research_Station",
+    "quote": "In 1924, the arboretum was started by W.R. Leslie",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Hardy roses repeat bloom, some to about −35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garden_rose",
+    "quote": "these plants are extremely tolerant of cold weather, some down to −35C",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Delegates did not intend to surrender the land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_1",
+    "quote": "did not intend any cession, release, or surrender of the land in question",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "More than 70 villages in the West Reserve",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Reserve",
+    "quote": "These settlers established more than 70 villages",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Lake Agassiz larger than the modern Great Lakes together",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Agassiz",
+    "quote": "larger than all of the modern Great Lakes combined",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "About 80 farmers in the 2009 railway purchase",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Trail_Railway",
+    "quote": "a consortium of about 80 area farmers",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Park has about 12.7 km of trails, 47 km from Morden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pembina_Valley_Provincial_Park",
+    "quote": "The park contains approximately 12.7 km of hiking trails",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Severe smoke in Winnipeg in July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "Smoke in Winnipeg was severe and also caused event cancellations",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Local state of emergency in 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://winnipeg.ctvnews.ca/local-state-of-emergency-declared-in-morden-1.5883304",
+    "quote": "Morden City Council has declared a local state of emergency in light of the significant overland flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "A bridge had already collapsed the week before homes were ordered out",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/8799909/morden-flood-evacuations",
+    "quote": "The evacuation notices were served to homes on the west side of Dead Horse Creek since flooding last week had already caused a bridge to collapse.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Lake Minnewasta 2.7 m below normal in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/manitoba/city-of-morden-extreme-drought-1.6119759",
+    "quote": "2.7 metres below normal",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No new building permit applications since 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7499598",
+    "quote": "The city is limited in how many building permits it can issue as its lagoon system is nearing capacity during the winter months",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Boundary markers were placed in 1873 and 1874",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Commission_Trail",
+    "quote": "before heading out in the spring of 1873 to begin surveying and placing markers",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Highway 3 through Morden is designated the Boundary Commission Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manitoba_Highway_3",
+    "quote": "is designated as the Boundary Commission Trail",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "and the city reservoir has swung from record low to overflowing",
+    "now": "and a drought and a flood struck within a year",
+    "why": "No source found calls 2021 a record low; CTV quotes the mayor saying the lake had not been that low since 1983. No source found says the reservoir overflowed or used its spillway in 2022; reports name Dead Horse Creek."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "flooded streets",
+    "now": "flooded part of the city",
+    "why": "Reports describe overland flooding and evacuated homes."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "just west of Winkler",
+    "now": "west of Winkler",
+    "why": "The source gives no distance."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Lake Minnewasta, the main city supply, was reported 2.7 m below normal",
+    "now": "CBC reported Lake Minnewasta, the city’s water source, 2.7 m below normal",
+    "why": "Attributed; the source calls the lake the city’s water source, not its main supply."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "and smoke degraded air across the continent.",
+    "now": "and Winnipeg had severe smoke that summer.",
+    "why": "Replaced a continental statement with the nearest documented one."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "an acute-care hospital that has recently added 24 beds, stands between Morden and Winkler",
+    "now": "the hospital shared by Morden and Winkler, has a new 24-bed inpatient unit, according to Southern Health–Santé Sud",
+    "why": "Search results describe a new 24-bed medical and palliative unit; the opening date was not confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "because of its limited wastewater capacity.",
+    "now": "because of its limited wastewater capacity. A city update in June 2025 said a way forward for a new treatment system had been chosen; whether permits have resumed was not confirmed.",
+    "why": "Added the later status so the reader is not left with an April 2025 picture."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 100 km northeast",
+    "now": "a little over 100 km northeast",
+    "why": "Recomputed from published coordinates."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 103 km",
+    "now": "About 105 km",
+    "why": "Recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 69 km",
+    "now": "About 68 km",
+    "why": "Recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "≈103 km",
+    "now": "≈105 km",
+    "why": "Recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "in the middle of the community",
+    "now": "in the community",
+    "why": "Source says only that the beach is in town."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Warm, bright growing days",
+    "now": "Warm growing days",
+    "why": "Sunshine is not measured in the record."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The city relies on a reservoir that sank to a record low in 2021 and spilled over in 2022, and limited sewage capacity had stalled new building permits by 2023. Those constraints now shape daily life here as much as the cold.",
+    "now": "Growth has outrun the pipes. The city draws on a reservoir that fell far below normal in the 2021 drought, and limited sewage capacity stalled new building permits from 2023. Anyone planning to build should ask the city where both stand.",
+    "why": "No source found calls 2021 a record low; CTV quotes the mayor saying the lake had not been that low since 1983. No source found says the reservoir overflowed or used its spillway in 2022; reports name Dead Horse Creek. The remark about daily life had no source."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "For Winnipeg, the Climate Atlas of Canada expects about 47 days a year above 30 °C in 2051–2080 under high emissions, against 11 in 1976–2005.",
+    "now": "For Manitoba, the Climate Atlas of Canada projects that many southern communities would see three or even four times as many very hot days under high emissions; Winnipeg averaged 11 days above 30 °C in 1976–2005.",
+    "why": "The 47-day figure could not be found again in two searches; replaced by the Atlas’s provincial statement."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "the Winnipeg projection is about 47 for 2051–2080 under high emissions.",
+    "now": "the Climate Atlas projects a tripling or more for many southern Manitoba communities under high emissions.",
+    "why": "The 47-day figure could not be found again."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "If the direction projected for Winnipeg holds here, the growing season would lengthen and summer heat would become a larger cost, while the city would lean harder on a reservoir that has already swung from record low to overflowing.",
+    "now": "If the provincial direction holds here, summer heat would become a larger cost, and more evaporation would press harder on a reservoir that already ran short in 2021. That is the editor’s inference, not a published projection.",
+    "why": "No source found calls 2021 a record low; CTV quotes the mayor saying the lake had not been that low since 1983. No source found says the reservoir overflowed or used its spillway in 2022; reports name Dead Horse Creek. The rest is marked as inference."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The city can draw extra water from the Pembina Valley Water Cooperative and has been seeking another source since the 2021 drought.",
+    "now": "In the 2021 drought the city was negotiating for extra water from the Pembina Valley Water Cooperative, and CBC has since reported it looking for another source.",
+    "why": "The search result says Morden was negotiating for extra water in 2021, not that a supply was in place."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Most of Morden’s water comes from Lake Minnewasta, the city’s reservoir.",
+    "now": "Morden’s water source is Lake Minnewasta, the city’s reservoir.",
+    "why": "The share of supply was not given by a source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "and the lake was reported 2.7 m below its normal level.",
+    "now": "In May, with the lake already about 2 m down, the mayor said such levels had not been seen since 1983; later that summer CBC reported it 2.7 m below normal.",
+    "why": "Attributed, and the documented comparison added."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Lake Minnewasta went over its spillway and Dead Horse Creek left its banks.",
+    "now": "Dead Horse Creek left its banks.",
+    "why": "No source found says the reservoir overflowed or used its spillway in 2022; reports name Dead Horse Creek."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Morden can draw extra water from the Pembina Valley Water Cooperative, and CBC",
+    "now": "During the 2021 drought the city was negotiating for extra water from the Pembina Valley Water Cooperative, and CBC",
+    "why": "The search result says Morden was negotiating for extra water in 2021, not that a supply was in place."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Roses are its best-known ornamental work.",
+    "now": "Hardy roses are among its ornamental work.",
+    "why": "Superlative without a source."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "drew on Rosa rugosa and the native prairie rose Rosa arkansana",
+    "now": "came mostly from crosses with Rosa rugosa or the native prairie rose Rosa arkansana",
+    "why": "Matches the source, which says “mostly” and “or”."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "This was Anishinaabe country, used for hunting, fishing and trapping on both sides of what became the international border. On 3 August 1871 Anishinaabe and Swampy Cree leaders concluded Treaty 1 with the Crown.",
+    "now": "Anishinaabe and Swampy Cree peoples hunted and fished across southern Manitoba long before the railway. On 3 August 1871, after eight days of talks at Lower Fort Garry, their leaders concluded Treaty 1 with the Crown.",
+    "why": "The trapping and cross-border statement was not in any cited source; the Treaty 1 article supports the new wording."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "plesiosaurs and the squid Tusoteuthis longa, whose Morden specimens were reported as the northernmost known from the Cretaceous seas of North America.",
+    "now": "plesiosaurs and large squid-like animals, described in 1987 as Tusoteuthis longa and reported then as the northernmost known from the Cretaceous seas of North America. Later work doubts that name and places the group nearer to octopuses.",
+    "why": "A 2019 revision recognises only a Kansas specimen as Tusoteuthis and doubts the squid label."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with gaps in some records.",
+    "now": "with gaps in some records: the frost averages rest on 18 years at Morden (1993–2017) and 21 at Winnipeg (1991–2016), so the 13-day difference is approximate.",
+    "why": "Added the thin sample behind the central comparison."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2021 drought, 2022 flood, hospital, wastewater and Climate Atlas details",
+    "now": "The 2021 drought, 2022 flood, hospital, wastewater, 1976–2005 Winnipeg heat and Climate Atlas details",
+    "why": "Completeness."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The city declared severe and then extreme drought in 2021, lawn watering was banned, and CBC reported the lake 2.7 m below normal. The mayor said it had not been that low since 1983.",
+    "now": "The city declared severe drought that April and extreme drought in July, and lawn watering was banned. In May, with the lake already about 2 m down, the mayor said such levels had not been seen since 1983; later that summer CBC reported it 2.7 m below normal.",
+    "why": "The 1983 remark belongs to early May 2021, when the lake was about 2 m down, not to the 2.7 m reading reported that summer."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a reservoir that in 2021 sank to a level its mayor said had not been seen since 1983, and",
+    "now": "a reservoir that fell far below normal in the 2021 drought, and",
+    "why": "Same mismatch between the May remark and the later low point; the simpler statement is enough here."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Dead Horse Creek left its banks. The city declared a local emergency, about 50 homes were issued evacuation orders, and the Alvey Street bridge was washed out.",
+    "now": "Dead Horse Creek left its banks. The city declared a local emergency and about 50 homes were issued evacuation orders, on a creek where high water the weekend before had already brought down one neighbourhood’s bridge.",
+    "why": "CBC and Global say the bridge had failed in high water the previous weekend, before the evacuation. Reports differ on whether the Alvey Street bridge was washed out or only compromised, so the name is dropped."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The city declared an emergency, about 50 homes were told to evacuate, and a street bridge washed out.",
+    "now": "The city declared an emergency and about 50 homes were told to evacuate; high water had already brought down a bridge the weekend before.",
+    "why": "Order of events corrected: the bridge failed in the previous weekend’s high water."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and a gust of 111 km/h on 3 August 2016",
+    "now": "and a gust of 130 km/h on 2 June 2026",
+    "why": "The 2016 gust was the 1991–2020 extreme; the daily record has since logged a stronger one (36.1 m/s)."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "From 1872 to 1874 surveyors marked the 49th parallel nearby, and Highway 3 is one of the roads that now carries signs for their Boundary Commission Trail.",
+    "now": "In 1873 and 1874 surveyors placed markers along the 49th parallel, south of today’s Morden, and the stretch of Highway 3 through the city is now designated the Boundary Commission Trail in memory of their route.",
+    "why": "The survey party met in September 1872 but began placing markers in spring 1873. The road is designated as the trail; nothing opened mentions signs."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "about 42 km west of Morden on Highway 3, past Manitou",
+    "now": "about 42 km west of Morden in a straight line, beyond Manitou on Highway 3",
+    "why": "42 km is the straight-line distance, not the road distance the wording implied."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from the grid’s coldest night (−33.7 °C); Wikipedia lists zone 3a.",
+    "now": "The hardiness zone, 4a, is an estimate from the grid’s coldest night (−33.7 °C), close to the 3b boundary; it is not the official Canadian federal zone, whose map could not be opened, and Wikipedia lists 3a.",
+    "why": "States plainly that the zone is an estimate and not the Canadian federal one."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "orchard-valley, thermal-belt",
+    "now": "thermal-belt",
+    "why": "No source describes commercial orchards; the festival and plant breeding do not make an orchard valley. Milder nights near the escarpment foot support thermal-belt."
+   }
+  ],
+  "removed": [
+   {
+    "field": "experience.feel",
+    "claim": ", with wind across open fields on the plain to the east.",
+    "why": "No wind source."
+   },
+   {
+    "field": "place.summaryShort; experience.texture; profile.climateChange.outlook2100",
+    "claim": "The reservoir fell to a record low in 2021 and overflowed in 2022",
+    "why": "No source found calls 2021 a record low; CTV quotes the mayor saying the lake had not been that low since 1983. No source found says the reservoir overflowed or used its spillway in 2022; reports name Dead Horse Creek."
+   },
+   {
+    "field": "profile.climateChange.outlook2050; keyShifts[0]",
+    "claim": "About 47 days a year above 30 °C at Winnipeg in 2051–2080",
+    "why": "Not found again in two searches, and the report itself could not be opened."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Hunting, fishing and trapping on both sides of the later border",
+    "why": "Not in any cited or opened source."
+   }
+  ]
  }
 }

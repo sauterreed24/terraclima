@@ -11,8 +11,8 @@
   "lat": 49.0314,
   "lon": -119.4682,
   "elevationM": 277,
-  "reliefContext": "South end of the Okanagan Valley; north-tip extension of the Great Basin Desert into Canada.",
-  "biome": "Pocket semi-desert shrub-steppe",
+  "reliefContext": "Osoyoos lies on Osoyoos Lake, at an elevation of about 277 m, on the floor of the Okanagan Valley 3.6 km north of the Washington border. The lake surface is the lowest point of the valley in Canada. Highway 3 climbs steeply out on either side: west over Richter Pass, at about 650 m, and east up Anarchist Mountain, whose summit reaches 1,491 m about 10 km from town.",
+  "biome": "Semi-arid shrub-steppe of antelope-brush, rabbitbrush and bunchgrass around irrigated orchards and vineyards, at the northern reach of the Columbia Plateau ecoregion",
   "koppen": "BSk",
   "archetypes": [
    "rain-shadow-sanctuary",
@@ -21,11 +21,11 @@
   ],
   "drivers": [
    "rain-shadow",
-   "river-moderation"
+   "continentality"
   ],
-  "summaryShort": "Canada's only pocket desert — antelope-brush and rattlesnakes at the northern tip of the Columbia Basin's dry country.",
-  "summaryImmersive": "Osoyoos sits at the northern tip of a dry valley that is, improbably, an extension of the Great Basin Desert. The Cascade Range, about 100 km west, shadows it from Pacific moisture, while the Coast Range funnels warm dry air down the valley. Annual precipitation barely breaks 330 mm. Summers are among the hottest in Canada — afternoons above 30°C and heat waves past 35°C, nights mild over the warm lake. The result is a remarkable north-tip ecosystem where antelope-brush, prickly-pear, and western rattlesnakes live alongside vineyards producing genuinely hot-climate wines — Cabernet, Syrah — at latitude 49°N. The lake itself is among the warmest in Canada for swimming.",
-  "whyDistinct": "Cascade rain shadow + continental interior + low valley elevation + shallow warm lake = a desert pocket that simply shouldn't exist at this latitude. The climate gradient from Penticton (north) to Osoyoos (south) is one of the sharpest in Canada.",
+  "summaryShort": "A lake town at the dry southern end of Canada’s Okanagan, where antelope-brush and rattlesnakes meet irrigated vineyards and July afternoons average about 32 °C.",
+  "summaryImmersive": "Above the irrigation line, the benches around Osoyoos are antelope-brush, prickly-pear and bunchgrass; below it, they are vines and fruit trees. The Coast Mountains and Cascades take much of the rain from Pacific weather, and only about 326 mm falls here in a year, with a typical longest dry spell of about 43 days. July afternoons average near 32 °C, and about 14 days a year pass 35 °C. On 29 June 2021 the town’s station reached 45 °C. Winter is short but real: January afternoons sit just above freezing, nights near −4 °C, and a cold snap can go far lower. The lake, long and warm enough for summer swimming, crosses the border into Washington. The costs come with the climate: farms live on canal and lake water, and wildfire and its smoke reach the valley in many summers.",
+  "whyDistinct": "Two things stack up here. The Cascades and Coast Mountains cast a rain shadow over the whole southern Interior, and Osoyoos sits at the lowest point of the Okanagan Valley in Canada, at about 277 m, so the air on the valley floor is warm for 49° north. The effect shows most in heat rather than rain. Penticton, about 52 km up the valley, gets nearly the same precipitation, but Osoyoos has about twice as many days above 35 °C, 14 against 8. That extra heat and dryness lets shrub-steppe plants and animals from the Columbia Plateau reach into Canada, and lets growers ripen warm-climate grapes. How much the lake itself softens shoreline nights has not been measured here.",
   "climate": {
    "tempHighC": [
     -0.2,
@@ -70,18 +70,18 @@
     28
    ],
    "snowCm": [
-    15,
-    6,
-    1,
+    14.6,
+    4.6,
+    1.7,
+    0.1,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    6,
-    18
+    0.1,
+    5.7,
+    17.0
    ],
    "humidity": [
     78,
@@ -114,13 +114,13 @@
    "annualPrecipMm": 290,
    "frostFreeDays": 185,
    "gdd10": 1800,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "chillHours": 1300,
    "diurnalSummerC": 17,
    "diurnalWinterC": 6
   },
   "soil": {
-   "texture": "Sandy loam over glacial outwash gravel",
+   "texture": "Sandy to gravelly glacial outwash on the benches, with finer lake and river deposits lower down (editor’s estimate)",
    "drainage": "excessive",
    "phRange": [
     6.8,
@@ -131,89 +131,102 @@
     3
    ],
    "waterHolding": "low",
-   "notes": "Post-glacial outwash with patches of silt-rich bench deposits; heavy irrigation-dependent for agriculture."
+   "notes": "Glaciers left a wide mantle of drift, deltas and silt across the Okanagan. The texture, pH and organic-matter ranges here are an editor’s estimate, not published values: expect quick-draining ground on the benches that needs steady irrigation, and test any lot before planting."
   },
   "growability": {
    "score": 86,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "growsWell": [
-    "Wine grapes (hot-climate varietals)",
-    "Peaches",
+    "Wine grapes, including warm-climate reds such as Merlot, Cabernet Sauvignon and Syrah",
+    "Peaches and nectarines",
     "Apricots",
     "Cherries",
-    "Apples",
-    "Figs",
-    "Tomatoes (commercial-grade)"
+    "Plums",
+    "Apples and pears",
+    "Cantaloupes and other melons with summer water"
    ],
    "tricky": [
-    "Humidity-loving crops",
-    "Shade perennials (summer intensity)",
-    "Non-irrigated anything"
+    "Anything left unirrigated through a dry spell that averages about 43 days",
+    "Stone-fruit buds and vines in a deep January cold snap, as in 2024",
+    "Leafy cool-season crops in July and August heat"
    ],
-   "orchard": "Canada's premier hot-climate fruit valley. Merlot, Cabernet, Syrah, and Bordeaux blends all succeed here — climate analog to the Columbia Valley and parts of Oregon.",
-   "homeGarden": "With irrigation, near unlimited growing possibility. Without, true desert landscaping only."
+   "orchard": "The first commercial orchard dates from 1907, with cherries, apricots, nectarines, peaches, plums, pears and apples, and irrigation water reached the west bench in 1927. Many orchards have since become vineyards. Heat is reliable, but winter is not: the cold of December 2022 and January 2024 hurt vines, and in 2024 it hurt stone fruit across the Okanagan too.",
+   "homeGarden": "The grid gives about 176 frost-free days and roughly 1,530 growing degree days (base 10 °C), enough for tomatoes, peppers and melons if they are watered. At the town’s station the median last frost falls on 22 April and the first on 12 October (1991–2020 normals, from 11 years of data). Hardiness zone 7a is an estimate on the US scale, not a reading of Canada’s own map, from the coldest night of an average year, about −16.5 °C."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2021 Nk'Mip Creek Fire nearby; 2003 Okanagan Mountain Park Fire."
+    "note": "The Nk’Mip Creek fire began on 19 July 2021 about 6 km north of town and burned about 19,300 ha, with evacuation orders on the Osoyoos Indian Band’s reserve and in the rural area; at least one home was lost. In July 2003 a fire on Anarchist Mountain burned 1,230 ha and two structures."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Osoyoos Lake can rise over low shoreline lots in snowmelt. In May 2018 an evacuation order covered 23 homes and the town declared a state of emergency; the regulated-era record dates from June 1972. Zosel Dam in Washington manages normal levels but cannot stop a large freshet."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 43 days in the grid record. The town’s station recorded only about 230 to 250 mm in each of 2021, 2022 and 2023, against a 1981–2010 normal of 323 mm at Osoyoos West. Farming here depends on irrigation in any year."
    },
    "extremeHeat": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "2021 heat dome set Canada's record of 49.6°C at Lytton; Osoyoos hit 45°C."
+    "note": "The town’s station reached 45 °C on 29 June 2021, the fourth of five days in a row above 40 °C. Its 1991–2020 normals give about 15.5 days a year above 35 °C and 53 above 30 °C; from 2021 to 2026 the station averaged about 19 days above 35 °C."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −16.5 °C, but the station fell to −21.8 °C on 22 December 2022 and −22.3 °C on 13 January 2024, cold that killed fruit buds and damaged vines across the Okanagan. Osoyoos West recorded −26.5 °C on 29 December 1990."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A Castanet count, quoting a federal meteorologist, has smoke warnings covering the Okanagan on 44 days in July and August 2018, 29 in 2023 and 41 in 2026; the warning system changed in 2026, so the counts are not strictly comparable. Penticton’s airport logged smoke or haze on about three days a year in 1991–2020."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Strong wind is rare on the valley floor: the station’s 1991–2020 normals show a gust of 90 km/h or more about once in seven years, and its strongest in that period was 104 km/h on 28 October 2003. Penticton averages about 14 thunderstorm days a year."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 13 June 2010 a neglected dam at the head of Testalinden Creek, near the summit of Mount Kobau, failed and sent a debris flow into the valley south of Oliver. It destroyed five houses, damaged farms and blocked Highway 97. In January 2016 a rockfall at Gallagher Lake, near Oliver, damaged the main irrigation canal’s siphon."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Osoyoos is far inland, on the dry side of the Cascades and Coast Mountains, and has no sea coast."
    }
   },
   "localContrast": [
    {
     "radiusKm": 100,
-    "summerHighDeltaC": 2,
-    "precipDeltaPct": -10,
-    "note": "vs Penticton/Kelowna north in the Okanagan — warmer, drier, closer to desert edge."
+    "summerHighDeltaC": 1.3,
+    "precipDeltaPct": -3,
+    "note": "Against Penticton, up the valley: summer afternoons about 1.3 °C warmer, with almost the same yearly precipitation."
    },
    {
     "radiusKm": 200,
-    "precipDeltaPct": -75,
-    "note": "vs Pacific-side Hope/Manning — soaking wet year-round."
+    "precipDeltaPct": -73,
+    "note": "Against the Hope Slide station in the Cascades to the west, which averaged 1,220 mm a year in 1981–2010."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "penticton-bc",
     "label": "Penticton, BC",
-    "note": "50 km north; slightly cooler, wetter, longer winter."
+    "note": "About 52 km north, between Skaha and Okanagan lakes at an elevation of about 344 m. Rain is nearly the same, 336 mm against 326 mm, but summer afternoons average about 28.3 °C rather than 29.6 °C, and about 8 days a year pass 35 °C rather than 14. The stations show a wider gap: about 4 days at Penticton’s airport against 15.5 at Osoyoos (1991–2020 normals)."
    },
    {
-    "label": "Hope, BC (west of Cascades)",
-    "note": "Annual precipitation 1900 mm vs Osoyoos 330 mm."
+    "placeId": "winthrop-wa",
+    "label": "Winthrop, WA",
+    "note": "About 81 km southwest, in the Methow Valley on the east side of the Cascades and roughly 250 m higher. Summer days are much alike, but winter nights average about −8 °C, snow lies on the ground on about 85 days a year against 27, and the frost-free season is about a month shorter."
+   },
+   {
+    "label": "Hope Slide station, BC (Cascade Mountains)",
+    "note": "About 131 km west, at an elevation of 685 m in the mountains that shelter the Okanagan: 1,220 mm of precipitation and about 288 cm of snowfall a year (1981–2010 normals), close to four times the precipitation at Osoyoos."
    }
   ],
   "scores": {
@@ -225,158 +238,889 @@
    "tradeoff": 52
   },
   "liveSignals": {
-   "costPressure": 70,
-   "accessFriction": 56,
-   "note": "Osoyoos is a high-amenity resort and retirement town where housing is the main lived filter: the 2024 housing-needs report tracks affordability, adequacy, accessibility, and proximity-to-services constraints. Social stress reads moderate rather than severe, but cost and seasonal tourism pressure matter. Access is workable but not metro-deep: BC Transit Route 40 links Osoyoos, Oliver, and Penticton, South Okanagan General Hospital in Oliver provides 24/7 emergency and acute care, and higher-order hospital/airport depth remains north in Penticton/Kelowna.",
+   "costPressure": 60,
+   "accessFriction": 46,
+   "note": "Osoyoos had 5,556 people in 2021, and people aged 65 and over make up about 43% of the town. Only 2,647 of its 3,279 private dwellings were occupied by usual residents that year, a sign of how many are seasonal; the cost figure is an editor’s estimate within Canada that weighs this second-home and retirement demand, not a price index. South Okanagan General Hospital, with an emergency service, is in Oliver, about 18 km away in a straight line; the 140-bed Penticton Regional Hospital is about 51 km away. Penticton’s airport has scheduled flights, about 49 km off, and Kelowna’s larger airport is about 103 km off. A regional bus route links Osoyoos with Penticton, and Highways 3 and 97 cross here.",
    "sources": [
     {
-     "label": "Town of Osoyoos - Housing Needs Report (2024)",
-     "url": "https://www.osoyoos.ca/sites/osoyoos.ca/files/2025-02/Housing%20Needs%20Report%20%282024%29.pdf"
+     "label": "Wikipedia — Osoyoos (2021 census, dwellings, seniors, highways)",
+     "url": "https://en.wikipedia.org/wiki/Osoyoos"
     },
     {
-     "label": "BC Transit - South Okanagan-Similkameen Route 40 Osoyoos/Penticton",
-     "url": "https://www.bctransit.com/south-okanagan-similkameen/schedules-and-maps/riders-guide/"
+     "label": "Wikipedia — South Okanagan General Hospital",
+     "url": "https://en.wikipedia.org/wiki/South_Okanagan_General_Hospital"
     },
     {
-     "label": "Interior Health - South Okanagan General Hospital",
-     "url": "https://www.interiorhealth.ca/locations/south-okanagan-general-hospital"
+     "label": "Wikipedia — Penticton Regional Hospital",
+     "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Hospital"
     },
     {
-     "label": "PHSA - Osoyoos Community Health Profile",
-     "url": "https://communityhealth.phsa.ca/HealthProfiles/HealthReportForPDF/Osoyoos"
+     "label": "Wikipedia — Penticton Regional Airport",
+     "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport"
+    },
+    {
+     "label": "Wikipedia — South Okanagan-Similkameen Transit System",
+     "url": "https://en.wikipedia.org/wiki/South_Okanagan-Similkameen_Transit_System"
     }
    ]
   },
   "relocationFit": [
-   "retirees wanting warm sunny summers",
-   "viticulturalists",
-   "snowbirds within Canada"
+   "retirees who like dry heat",
+   "orchard and vineyard work",
+   "lake life with short winters",
+   "small-town living near the border"
   ],
   "travelFit": [
    "wine country",
-   "lake beach",
-   "dark-sky preserve"
+   "lake beaches",
+   "desert ecology",
+   "Syilx culture",
+   "birdwatching"
   ],
-  "whoWouldLove": "Canadians seeking a genuinely hot-summer, dry, sunny retreat without leaving the country.",
-  "whoMightNot": "People troubled by wildfire smoke; heat-sensitive; those who love forest.",
-  "confidence": "high"
+  "whoWouldLove": "People who want hot, dry summers, a swimming lake and fruit and wine country in a town of about 5,500, and who can live with a hospital in the next town and a regional centre about 50 km away.",
+  "whoMightNot": "Anyone with heart or lung trouble who cannot leave during a smoky August, anyone who wilts above 35 °C, and anyone who wants forest, big-city services or a quiet town in July.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Osoyoos",
+    "role": "hub",
+    "population": "5,556 (2021)",
+    "note": "Southernmost town of the Canadian Okanagan, at the crossing of Highways 3 and 97; its population swells with summer visitors."
+   },
+   {
+    "name": "Osoyoos Indian Band (Osoyoos 1 reserve)",
+    "role": "tribal",
+    "population": "1,426 (2021, reserve)",
+    "note": "A member community of the Okanagan Nation Alliance with about 13,000 ha in the Osoyoos and Oliver area; the band owns Nk’Mip Cellars, a resort, a golf course and the Nk’Mip Desert Cultural Centre."
+   },
+   {
+    "name": "Oliver",
+    "role": "town",
+    "population": "5,094 (2021)",
+    "note": "About 18 km north-northwest on the Okanagan River; founded in 1921 as a settlement for First World War veterans, and home to the area’s hospital."
+   },
+   {
+    "name": "Oroville, Washington",
+    "role": "town",
+    "population": "1,795 (2020)",
+    "note": "About 10 km south-southeast, across the border at the foot of Osoyoos Lake; reached by a 24-hour crossing on Highway 97."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the shrub-steppe at the Osoyoos Desert Centre",
+    "kind": "nature",
+    "season": "spring",
+    "note": "A nature interpretation site of about 27 ha, 3 km north of town off Highway 97, run by the Osoyoos Desert Society, which was founded in 1991. Look for antelope-brush, arrowleaf balsamroot and bitterroot."
+   },
+   {
+    "label": "Visit the Nk’Mip Desert Cultural Centre",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "Owned and run by the Osoyoos Indian Band, about 3 km east-northeast of downtown: a half-buried building with an 80 m rammed-earth wall, exhibits on the Syilx Okanagan people, about 1.5 km of desert paths and a rattlesnake research programme."
+   },
+   {
+    "label": "Swim and walk at sw̓iw̓s Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A narrow spit in Osoyoos Lake, about 2 km southeast of the town centre, known as Haynes Point until 2015 and managed by the Osoyoos Indian Band. It has a lakeshore campground, a wetland path and good birdwatching."
+   },
+   {
+    "label": "See Spotted Lake from the roadside",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Kłlil’xᵂ, about 9 km northwest off Highway 3, dries each summer into coloured mineral pools. It is a sacred medicine lake of the Syilx people, so look from the fence and do not walk out to it."
+   },
+   {
+    "label": "Drive up Anarchist Mountain",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "Highway 3 climbs about 685 m in 18 km of switchbacks east of town, with a view back over the lake and the valley floor."
+   },
+   {
+    "label": "Taste South Okanagan wines",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Black Sage/Osoyoos and Oliver/Golden Mile are two of the Okanagan’s recognised wine districts, with vineyards on the benches between the two towns. Nk’Mip Cellars is on the band’s land at Osoyoos."
+   },
+   {
+    "label": "Watch birds at Vaseux Lake",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "A shallow lake about 29 km north on the Okanagan River, a federal migratory bird sanctuary since 1923, with trumpeter swans and great blue herons."
+   }
+  ]
  },
  "experience": {
-  "feel": "Osoyoos feels like a slice of the Great Basin's dry country carried north into Canada. The Cascades shadow the valley from Pacific moisture, the lake banks heat, and antelope-brush, prickly-pear, and rattlesnakes share the benches with Cabernet vines — the hottest pocket in the country and among its driest.",
+  "feel": "Dry, bright heat in summer and a brief, grey cold in winter. July afternoons average about 31.7 °C, and nights fall to about 15 °C; the summer day–night swing is close to 16 °C. About 326 mm of precipitation falls in a year, and only irrigated ground stays reliably green.",
   "seasons": {
-   "winter": "Short and cold by valley standards — afternoons hovering near freezing, nights near −4°C, a little snow that comes and goes. The desert sleeps under low, often-gray skies.",
-   "spring": "The valley wakes fast: orchards and vineyards blossom, afternoons climb through the teens into the 20s, and the sun returns in force while the benches stay dry.",
-   "summer": "Among the hottest summers in Canada outside the deep interior — afternoons near 31°C under blazing sun, the air tinder-dry, with the warm lake softening mild evenings. Beach-and-vineyard weather at 49° north.",
-   "autumn": "Harvest light: warm, golden days easing through the 20s into the teens, cool nights firming up the wine grapes, and dry skies holding well into October."
+   "winter": "Afternoons average about 3 °C and nights about −4 °C, with damp air that often reads above 80% humidity. Osoyoos West averaged about 44 cm of snowfall a year (1981–2010 normals), most of it in December and January, and snow lies on the ground on about 27 days.",
+   "spring": "Afternoons climb from about 12 °C in March to 23 °C in May. Orchards bloom while frost is still possible: the station’s median last frost is 22 April. May and June are the wettest stretch of the warm season, near 39 mm a month.",
+   "summer": "July and August afternoons average 31 to 32 °C, about 14 days pass 35 °C, and nights drop to about 14 °C. July and August together bring about 28 mm of rain in the grid record, though the town’s station averaged about 56 mm (1991–2020 normals, from a record with gaps). In bad fire years smoke hangs in the valley.",
+   "autumn": "September still averages about 25 °C in the afternoon, with nights near 9 °C while the grapes are picked. October drops to about 16 °C, the first frost comes near mid-month, and by November the days are down to about 7 °C and damper."
   },
-  "travelerFit": "Visitors come for hot-climate wineries, the warmest swimming lake in Canada, and desert ecology found nowhere else in the country.",
-  "residentFit": "It rewards sun-seekers, vintners, and retirees who want a genuine hot-dry summer and a short, manageable winter without leaving Canada.",
-  "texture": "Easy-living summers with a catch: the main things to weigh are intense heat and a long-run drought trend, wildfire in the surrounding hills, and irrigation-dependent water in a desert valley."
+  "travelerFit": "Visitors come for warm-lake swimming, wineries between Osoyoos and Oliver, the desert trails at Nk’Mip and the Osoyoos Desert Centre, and the view from Anarchist Mountain. June and September are cooler than July and August.",
+  "residentFit": "It suits people who like heat and a small lake town with many retirees, and who accept that summer is crowded, that the larger hospital is in Penticton, and that smoke and fire planning belong to every summer.",
+  "texture": "What makes the place attractive is also what strains it. The heat that ripens grapes and warms the lake dries the hills for fire, and the green valley floor depends on water carried by canal and pump through a landscape that would otherwise be shrub-steppe."
  },
  "profile": {
   "citations": [
    {
-    "label": "Environment & Climate Change Canada — Osoyoos West 1991–2020 normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily CAN01125852 (Osoyoos CS, 2 km, 35 overlapping years); no correction needed."
+   },
+   {
+    "label": "Environment and Climate Change Canada — 1991–2020 normals, Osoyoos (climate ID 1125852)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "url": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains",
+    "note": "July mean maximum 31.6 °C; about 15.5 days a year above 35 °C and 53 above 30 °C; median last frost 22 April, first frost 12 October. No snowfall normals and no January or annual precipitation."
    },
    {
-    "label": "Wine Growers British Columbia — South Okanagan regional context",
+    "label": "Environment and Climate Change Canada — 1981–2010 normals, Osoyoos West (climate ID 1125865)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=osoyoos&searchMethod=contains&climate_id=1125865&dispBack=0",
+    "note": "Older period, used for snowfall (43.8 cm a year) and annual precipitation (323.2 mm); data run to 2007."
+   },
+   {
+    "label": "Environment and Climate Change Canada — daily data, Osoyoos CS, June 2021",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2021&Month=6&Day=1",
+    "note": "45.0 °C on 29 June 2021; five days in a row above 40 °C."
+   },
+   {
+    "label": "Environment and Climate Change Canada — daily data, Osoyoos CS, December 2022",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2022&Month=12&Day=1",
+    "note": "−21.8 °C on 22 December 2022."
+   },
+   {
+    "label": "Environment and Climate Change Canada — daily data, Osoyoos CS, January 2024",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2024&Month=1&Day=1",
+    "note": "−22.3 °C on 13 January 2024."
+   },
+   {
+    "label": "Environment and Climate Change Canada — 1991–2020 normals, Penticton (climate ID 1126146)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=penticton&searchMethod=contains",
+    "note": "About 13.7 thunderstorm days and 3.1 days of smoke or haze a year."
+   },
+   {
+    "label": "Environment and Climate Change Canada — 1981–2010 normals, Hope Slide (climate ID 1113581)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=hope&searchMethod=contains&climate_id=1113581&dispBack=0",
+    "note": "1,220 mm of precipitation and 288 cm of snowfall a year at 685 m elevation."
+   },
+   {
+    "label": "Parks Canada — Proposed national park reserve in the South Okanagan-Similkameen",
     "kind": "other",
-    "url": "https://winebc.com/discover-bc-wine-country/okanagan-valley/"
+    "url": "https://parks.canada.ca/pn-np/cnpn-cnnp/okanagan"
    },
    {
-    "label": "Climate Atlas of Canada — Osoyoos profile",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
-   },
-   {
-    "label": "BC Wildfire Service historical fire perimeters",
-    "kind": "oss-data",
-    "url": "https://wildfiresituation.nrs.gov.bc.ca/map"
-   },
-   {
-    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "label": "Wikipedia — Osoyoos",
     "kind": "other",
-    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+    "url": "https://en.wikipedia.org/wiki/Osoyoos"
+   },
+   {
+    "label": "Wikipedia — Osoyoos Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Osoyoos_Lake"
+   },
+   {
+    "label": "Wikipedia — Zosel Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zosel_Dam"
+   },
+   {
+    "label": "Wikipedia — Okanagan Desert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Desert"
+   },
+   {
+    "label": "Wikipedia — sw̓iw̓s Park (Haynes Point)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haynes_Point_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Spotted Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spotted_Lake"
+   },
+   {
+    "label": "Wikipedia — Anarchist Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anarchist_Mountain"
+   },
+   {
+    "label": "Wikipedia — Richter Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Richter_Pass"
+   },
+   {
+    "label": "Wikipedia — Oliver, British Columbia (irrigation canal, settlement)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oliver,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Osoyoos Indian Band",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Osoyoos_Indian_Band"
+   },
+   {
+    "label": "Wikipedia — Clarence Louie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clarence_Louie"
+   },
+   {
+    "label": "Wikipedia — Nk’Mip Desert Cultural Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nk%27Mip_Desert_Cultural_Centre"
+   },
+   {
+    "label": "Wikipedia — Syilx",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Syilx"
+   },
+   {
+    "label": "Wikipedia — Okanagan River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_River"
+   },
+   {
+    "label": "Wikipedia — Okanagan (glacial drift, vineyard leases)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan"
+   },
+   {
+    "label": "Wikipedia — Okanagan Valley (wine region)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Valley_(wine_region)"
+   },
+   {
+    "label": "Wikipedia — Kettle Valley Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kettle_Valley_Railway"
+   },
+   {
+    "label": "Wikipedia — Crotalus oreganus (western rattlesnake)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crotalus_oreganus"
+   },
+   {
+    "label": "Wikipedia — Great Basin spadefoot",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Basin_spadefoot"
+   },
+   {
+    "label": "Wikipedia — South Okanagan—Similkameen National Park Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Okanagan%E2%80%94Similkameen_National_Park_Reserve"
+   },
+   {
+    "label": "Wikipedia — Testalinden Creek (2010 dam failure)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Testalinden_Creek"
+   },
+   {
+    "label": "Wikipedia — Vaseux Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vaseux_Lake"
+   },
+   {
+    "label": "Wikipedia — Oroville, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oroville,_Washington"
+   },
+   {
+    "label": "Wikipedia — 2021 British Columbia wildfires (Nk’Mip Creek fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2003 Okanagan Mountain Park fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2003_Okanagan_Mountain_Park_Fire"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Penticton Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Penticton Regional Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Hospital"
+   },
+   {
+    "label": "Wikipedia — South Okanagan General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Okanagan_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — Kelowna International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelowna_International_Airport"
+   },
+   {
+    "label": "Wikipedia — South Okanagan-Similkameen Transit System",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Okanagan-Similkameen_Transit_System"
+   },
+   {
+    "label": "Global News — Nk’Mip Creek wildfire mapped at 6,800 hectares, July 2021 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/8055286/nkmip-creek-wildfire-6800-hectares"
+   },
+   {
+    "label": "CBC — Osoyoos fights rising floodwaters, May 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.4659658"
+   },
+   {
+    "label": "infotel.ca — Osoyoos Lake rises amid evacuation notices for lakeshore properties (search result)",
+    "kind": "other",
+    "url": "https://infotel.ca/newsitem/osoyoos-lake-rises-amid-evacuation-notices-and-alerts-for-lakeshore-properties/it52471"
+   },
+   {
+    "label": "International Joint Commission — Visualizing the history of floods on Osoyoos Lake (search result)",
+    "kind": "other",
+    "url": "https://www.ijc.org/en/visualizing-history-floods-osoyoos-lake"
+   },
+   {
+    "label": "Castanet — Okanagan’s share of 2026 smoke days rank among worst (search result)",
+    "kind": "other",
+    "url": "https://www.castanet.net/news/Kelowna/630007/Okanagan-s-share-of-2026-smoke-days-rank-among-worst"
+   },
+   {
+    "label": "CBC — Record stone fruit losses in the Okanagan, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/1.7141488"
+   },
+   {
+    "label": "CBC — Cold snap causes catastrophic loss for B.C. wine industry, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/1.7115219"
+   },
+   {
+    "label": "Town of Oliver — Gallagher Lake siphon project background (search result)",
+    "kind": "other",
+    "url": "https://www.oliver.ca/node/447"
+   },
+   {
+    "label": "Wikimedia Commons — File:Osoyoos BC 2008.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Osoyoos_BC_2008.jpg"
    }
   ],
-  "confidenceNotes": "ECCC station data at Osoyoos West and Oliver are extensive; Okanagan valley is among BC's best-studied microclimate gradients.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Osoyoos station (2 km away) within 0.4 °C in temperature and 8% in precipitation over 35 overlapping years. Summer rain is the weak spot: the grid gives about 16 mm for July where the station’s 1991–2020 normal is about 33 mm, a normal drawn from a gauge record with many gaps and a different span of years. Köppen BSk is close to a boundary, because 326 mm sits only a little under the dry-climate limit of about 347 mm for this temperature and seasonality. Snowfall is a 1981–2010 normal from Osoyoos West, whose data there end in 2007; no 1991–2020 snowfall normal exists here. The zone 7a rating is an estimate on the US scale from the coldest night of an average year, not the federal Canadian zone. Soil values, risk levels, cost pressure and scores are editorial. Fire size aside, the 2021 evacuation details, the 2018 flood, smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter summers, longer growing season, increased fire, greater heat-related mortality. Snowpack declines further reduce Okanagan water supply.",
-   "outlook2100": "Canadian wine country expands northward; Osoyoos becomes more like inland California. Water stress is the defining variable.",
+   "outlook2050": "Canada’s land warmed by about 1.7 °C between 1948 and 2016, and a 2015 study expects the number of days on which fires spread in Canada to rise by 35 to 400% by 2050. Here that points to longer, hotter summers with more irrigation demand. No downscaled projection for Osoyoos is used.",
+   "outlook2100": "No local end-of-century projection was opened for this profile. If warming continues, the likely direction is more days above 35 °C, more pressure on lake and canal water, and a longer growing season that still carries the risk of a sudden winter freeze.",
    "keyShifts": [
     {
-     "variable": "Summer extreme heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020 in the grid record."
     },
     {
-     "variable": "Okanagan snowpack",
-     "direction": "down"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "About 15.5 a year at the station in 1991–2020 and about 19 a year in 2021–2026, a short period that includes the 2021 heat dome."
     },
     {
-     "variable": "Wildfire in surrounding ranges",
-     "direction": "up"
+     "variable": "Fire spread days across Canada",
+     "direction": "up",
+     "note": "A 2015 study expects a rise of 35 to 400% by 2050."
     },
     {
-     "variable": "Irrigation demand",
-     "direction": "up"
+     "variable": "Annual precipitation",
+     "direction": "down",
+     "note": "About 4% lower in 1996–2025 than in 1991–2020 in the grid record; too short a comparison to call a lasting trend."
     }
    ],
-   "resilienceNote": "Climate is warming rapidly; irrigation and fire smoke are the structural vulnerabilities."
+   "resilienceNote": "Water and smoke are the constraints. The valley’s farms rely on one old canal system and on lake and river water, and a single rockfall in 2016 was enough to put part of that supply at risk. Heat, smoke and fire tend to arrive together in the same weeks."
   },
   "deepSections": [
    {
     "id": "osoyoos-desert-edge",
-    "title": "Why the desert reaches Canada here",
+    "title": "Dry-country species at 49° north",
     "paragraphs": [
-     "Osoyoos is not dry by accident. Pacific storms lose moisture crossing the Coast Mountains and Cascades, then the Okanagan valley keeps descending toward the Columbia Basin. By the time air reaches the South Okanagan, summer humidity is low, cloud cover is limited, and evapotranspiration outruns rainfall for much of the growing season.",
-     "That mechanism is why the ecology feels abruptly un-Canadian: antelope-brush, bunchgrass, sage, and open talus share space with orchards and vineyards. This is the northern tip of the dry shrub-steppe that runs up from the Columbia Basin."
+     "People call it a desert, though by climate it is semi-arid shrub-steppe, a little wetter than a true desert. Antelope-brush and rabbitbrush dominate, with prickly-pear, bitterroot and mariposa lily between them. This is the northern reach of the Columbia Plateau ecoregion, which continues south through eastern Washington and gives way to other vegetation near Skaha Lake, only a short distance up the valley.",
+     "For its size the area carries a great deal of Canada’s rare wildlife. It is habitat for 30% of British Columbia’s red-listed vertebrates and 46% of the blue-listed ones, and about 80 species found here live nowhere else in the country. Western rattlesnakes and Great Basin spadefoots both reach the northern end of their range in southern British Columbia.",
+     "Much of the lower ground has gone to farms, roads and housing. In July 2019 the governments of Canada and British Columbia and the Syilx/Okanagan Nation signed a memorandum to work toward a national park reserve west of town. Its working boundary covers 273 km² around Mount Kobau, Spotted Lake and Kilpoola; Parks Canada still describes the reserve as proposed."
     ]
    },
    {
     "id": "osoyoos-lake-irrigation",
-    "title": "Warm lake, irrigation and the dry benches",
+    "title": "The canal under the green valley",
     "paragraphs": [
-     "Osoyoos Lake stores heat through summer and softens immediate shoreline nights, but the broader agricultural system depends on managed water. The visible lushness is a human-hydrology layer sitting on top of a semi-desert baseline.",
-     "The distinction matters when choosing land. A lot with irrigation rights and a slope that drains cold air is a different proposition from dry benchland outside the irrigation district."
+     "The farms are a public works project. In January 1919 the province’s South Okanagan Lands Project began building an intake dam below nʕaylintn (McIntyre Bluff), and over eight years crews dug about 37 km of concrete-lined canal south to the border, partly to settle First World War veterans. A long wooden siphon carried the water under what became Oliver. Osoyoos’s west bench received its water in 1927.",
+     "The system is still exposed to the valley walls that feed it. In January 2016 a rockfall at Gallagher Lake damaged a siphon on the canal. The Town of Oliver made a temporary fix, then chose a new route along Highway 97, with work under way and completion expected in spring 2022. For anyone buying land, water rights and the supplier matter as much as slope or view.",
+     "Osoyoos Lake is the other half of the supply, and it is shared. It averages about 14 m deep, with a maximum of 63 m, and Zosel Dam below its Washington end sets normal levels under an international board created in 1946. When snowmelt is heavy the lake can still flood low shoreline, as it did in 1972 and 2018."
     ]
    },
    {
     "id": "osoyoos-wine-bench",
-    "title": "Benchlands, grapes, and heat-unit sorting",
+    "title": "Ripening heat, killing cold",
     "paragraphs": [
-     "The South Okanagan sorts fruit by bench and exposure. Low slopes accumulate heat for red wine grapes and stone fruit, while slightly cooler benches retain enough nighttime relief for acidity and color. Small elevation steps can matter more than the regional map implies.",
-     "This is the Canadian end of a larger Columbia-Basin wine logic: high summer light, low humidity, cold-season chill, and a sharp dependency on irrigation reliability."
+     "Growers come for the heat. The grid gives about 1,530 growing degree days (base 10 °C) against about 1,415 at Penticton, and Okanagan growers plant Merlot, Cabernet Sauvignon and Syrah as well as whites. The Osoyoos Indian Band planted an early commercial vineyard of European grape varieties in the 1970s, and its leased land now supplies about 40% of the wine grapes used in the Okanagan.",
+     "Winter sets the limit. The town’s station fell to −21.8 °C on 22 December 2022 and to −22.3 °C on 13 January 2024. After the second freeze the industry projected losing almost the whole British Columbia grape crop for the year, and growers across the Okanagan reported heavy losses of peaches, apricots and nectarines. Apples came through better.",
+     "Site choice helps on ordinary frosty nights, since cold air drains off slopes and settles low. How large that difference is on any one bench has not been measured for this profile, so a grower should ask for on-site records rather than rely on the town’s averages, which come from a single station near the lake."
     ]
    },
    {
     "id": "osoyoos-risk-water-smoke",
-    "title": "The two binding constraints: water and smoke",
+    "title": "Heat, fire and smoke together",
     "paragraphs": [
-     "The warmth has a cost. Hotter summers increase irrigation demand while regional fire seasons add smoke exposure that can affect health, tourism, and wine quality.",
-     "The lake does not solve any of this. July afternoons average 32°C, only about 330 mm of precipitation falls in a year, and smoke is a regular part of late summer."
+     "Late June 2021 showed how the hazards join up. The town’s station passed 40 °C on five days in a row, from 26 to 30 June, and peaked at 45 °C on the 29th. On 19 July the Nk’Mip Creek fire started about 6 km north of town. It forced evacuations on the reserve and in the rural area and grew to about 19,300 ha.",
+     "Smoke arrives far more often than flames, and it varies widely from year to year. By a Castanet news count, warnings for wildfire smoke covered the Okanagan on 44 days in July and August 2018, 29 in 2023 and 41 in 2026, though the warning system changed that year. Anyone moving here should plan for clean indoor air and a way to leave in a bad week."
     ]
    }
   ]
  },
  "history": {
-  "why": "Pacific storms lose their water on the Coast Mountains and Cascades, then the air sinks and warms as it drops into the Okanagan trench. By Osoyoos the valley floor is low, the benches are open, and summer humidity stays thin. Osoyoos Lake is shallow enough to store heat, so shoreline nights stay milder than sage slopes a kilometre inland. Penticton, fifty kilometres north, is already cooler and a little wetter; Hope, west of the Cascades, takes several times the rain. The gradient is the point: a north-tip desert pocket of antelope-brush and rattlesnakes at 49°N, sitting on irrigation rather than rainfall.",
+  "why": "Pacific storms drop much of their water on the Coast Mountains and the Cascades, and the southern Okanagan lies in the dry air behind them. Osoyoos is at the valley’s lowest point in Canada, about 277 m, so summer warmth collects on open benches with little cloud or rain to temper it. The result is about 326 mm of precipitation a year and July afternoons near 32 °C at 49° north. Penticton, about 52 km up the valley, is about as dry but has roughly half as many days above 35 °C. At the Hope Slide station in the Cascades, close to four times as much precipitation falls. Shrub-steppe from the Columbia Plateau fills the unirrigated ground, and canal water makes the rest green.",
   "history": [
-   "On the highway west of Osoyoos lies one of the strangest sights in Canada: a lake that, as it dries out each summer, breaks up into hundreds of small, round pools, each a different shade of blue, green or yellow, separated by walkways of hardened mineral salts. The Syilx people call it Kłlilxw and have long regarded it as a sacred place of healing. During the First World War, settlers mined its salts, which are rich in magnesium sulphate, for making ammunition. In the 1990s the rancher who owned it planned to turn it into a commercial spa, and the Okanagan Nation campaigned for years to stop him. In 2001 they bought the lake back. Visitors can look at Spotted Lake from the roadside, but only the Syilx may walk among its pools.",
-   "The southern Okanagan valley, a hot, dry trench of sagebrush and antelope-brush that is the northern tip of the Great Basin desert, has been home to the Syilx, or Okanagan people, for thousands of years. They fished for sockeye salmon in the river, gathered bitterroot and saskatoon berries, and crossed the narrows of Osoyoos Lake at a shallow ford. In the early nineteenth century, fur brigades of the Hudson's Bay Company used the valley as a route between the Columbia River and the interior of British Columbia. After the gold rush of 1858, cattle ranchers claimed the grasslands, and reserves were set aside for the Syilx bands.",
-   "The desert bloomed only after water arrived. After the First World War, the British Columbia government built a long irrigation canal down the valley to create farms for returning soldiers, and orchards of apples, peaches, cherries and apricots spread across the benches. Since the 1980s many orchards have given way to vineyards, and the South Okanagan has become one of Canada's best wine regions. The Osoyoos Indian Band, under its long-time chief Clarence Louie, built a remarkable business empire on its reserve land, including Nk'Mip Cellars, which opened in 2002 as the first Indigenous-owned winery in North America."
+   "The name comes from sw̓iw̓s, “narrowing of the waters” in the Syilx language: a place where Osoyoos Lake was narrow and shallow enough to cross on foot or on horseback. The Syilx Okanagan people have lived in this valley for thousands of years, moving with the seasons and wintering in pit houses. At sw̓iw̓s Park, animal remains from an old midden date to between about 3,265 and 4,475 years ago, and obsidian flakes found there came from Oregon, evidence of trade along the Columbia Basin.",
+   "Fur traders of the Pacific Fur Company came up the Okanagan River from 1811, and the Hudson’s Bay Company later drove its pack brigades through the valley. The last brigade passed in 1860, by which time the gold rushes had brought thousands of miners and cattle drovers over the 49th parallel, often into conflict with the Syilx. A customs house opened at Osoyoos in 1861 under John Carmichael Haynes, who went on to build a very large ranch on the grasslands.",
+   "Irrigation changed the valley. The first commercial orchard was planted in 1907, but the west bench had to wait until 1927 for water from the canal known as “The Ditch”. A branch railway was extended from Oliver to Osoyoos in 1944, the village was incorporated in 1946, and the line was abandoned in 1977 after fruit traffic moved to trucks. Many orchards have since been replanted as vineyards."
   ],
-  "deepTitle": "Pocket desert",
+  "deepTitle": "Shallows, salts, vines",
   "deep": [
-   "The antelope-brush grasslands of the South Okanagan are among the most endangered ecosystems in Canada, home to species found nowhere else in the country, including the Great Basin spadefoot toad, the pallid bat, the burrowing owl and the western rattlesnake. Less than half of the original habitat remains, the rest lost to orchards, vineyards and towns. The Nk'Mip Desert Cultural Centre and several protected areas preserve some of what is left.",
-   "Osoyoos Lake is said to be the warmest freshwater lake in Canada, reaching more than 24°C in summer. It straddles the border with Washington State, and the town's beaches and resorts fill with visitors in July and August. The lake's narrows, where the Syilx once forded it, are now crossed by a highway bridge.",
-   "Clarence Louie, chief of the Osoyoos Indian Band since the mid-1980s, became famous across Canada for his blunt insistence that his community should create its own jobs and wealth rather than depend on government. Under his leadership, the band developed a winery, a golf course, a resort, a cultural centre and other businesses, and became one of the most prosperous First Nations in the country.",
-   "Wildfire is the great danger of the valley's hot, dry summers. In 2003 the Okanagan Mountain Park fire burned hundreds of homes in Kelowna, to the north, and in 2021 the Nk'Mip Creek fire burned across the hills near Osoyoos during a record heat wave. Smoke now regularly fills the valley in late summer."
+   "Spotted Lake, Kłlil’xᵂ in the Syilx language, lies about 9 km northwest of town. As it evaporates each summer it breaks into coloured mineral pools rich in magnesium sulphate. The Syilx hold it sacred for its healing waters. Its minerals were used in making ammunition during the First World War, and in 1979 the family that held the land tried to promote a spa there. In October 2001 the First Nations, with federal money covering most of the price, bought 22 ha including the lake.",
+   "Clarence Louie, who began his first term as chief of the Osoyoos Indian Band in 1985, has argued that economic independence starts with jobs. The band set up a development corporation in 1988, and its businesses have come to include a resort, a golf course and Nk’Mip Cellars, described as the first Indigenous-owned winery in North America. The Nk’Mip Desert Cultural Centre followed in 2006, partly buried in the slope behind a rammed-earth wall 80 m long.",
+   "The town and BC Parks call Osoyoos Lake the warmest freshwater lake in Canada, with summer water averaging about 24 °C. It lies in two countries, with Osoyoos on its Canadian shore and Oroville, Washington, at its foot, so its level is an international matter. A lumber company built the first dam in 1927 to hold logs; the present Zosel Dam was finished in 1987 and is run under International Joint Commission rules.",
+   "Fire has marked the hills on every side. In July 2003 a blaze on Anarchist Mountain burned 1,230 ha and two structures, and a month later the Okanagan Mountain Park fire destroyed 239 homes at Kelowna, about 95 km north. In July 2021 the Nk’Mip Creek fire burned the slopes between Osoyoos and Oliver, about three weeks after the hottest day on record in town."
   ]
  },
  "hero": {
   "file": "Osoyoos BC 2008.jpg",
-  "alt": "Osoyoos Lake in the dry South Okanagan pocket-desert valley"
+  "alt": "Aerial view of Osoyoos and Osoyoos Lake between the dry hills of the South Okanagan"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 326 mm a year, dry spell about 43 days, July afternoons near 32 °C, about 14 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 326.4; longestDrySpellDays 42.6; warmestMonthHighC 31.7; daysAbove35C 14.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 176 frost-free days, 1,530 growing degree days, coldest night about −16.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 176; growingDegreeDaysBase10C 1527; coldestNightOfAnAverageYearC -16.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons 0.5 °C warmer and precipitation 4% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.5; annualPrecipDeltaPct -4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "45 °C on 29 June 2021, among five days in a row above 40 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2021&Month=6&Day=1",
+    "quote": "29 | 45.0 | 20.4 | 32.7 | 0.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "15.5 days above 35 °C and 53 above 30 °C a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains",
+    "quote": "> 35 °C | 0.0 | 0.0 | 0.0 | 0.0 | 0.11 | 1.3 | 8.2 | 5.5 | 0.41 | 0.0 | 0.0 | 0.0 | 15.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gusts of 90 km/h or more about once in seven years; record 104 km/h on 28 October 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains",
+    "quote": "Days with Gusts >= 90 km/h | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.05 | 0.0 | 0.05 | 0.04 | 0.0 | 0.14",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last frost 22 April and first 12 October, from 11 years of data",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains",
+    "quote": "May 10 | May 09 | May 08 | Apr 22 | Apr 19 | Apr 18 | Apr 14",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm / experience.seasons.winter",
+    "claim": "About 44 cm of snowfall a year at Osoyoos West, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=osoyoos&searchMethod=contains&climate_id=1125865&dispBack=0",
+    "quote": "Snowfall (cm) | 14.6 | 4.6 | 1.7 | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.1 | 5.7 | 17.0 | 43.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Hope Slide: 1,220 mm of precipitation and 288 cm of snowfall a year, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=hope&searchMethod=contains&climate_id=1113581&dispBack=0",
+    "quote": "Snowfall (cm) | 68.9 | 44.7 | 40.0 | 15.7 | 1.9 | 0.0 | 0.0 | 0.0 | 0.0 | 3.9 | 42.0 | 70.6 | 287.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0] / place.risks.storm",
+    "claim": "Penticton airport: about 4 days above 35 °C and 14 thunderstorm days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=penticton&searchMethod=contains",
+    "quote": "Thunderstorms | 0.0 | 0.0 | 0.17 | 0.73 | 1.6 | 3.7 | 3.4 | 2.5 | 1.1 | 0.43 | 0.07 | 0.0 | 13.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−21.8 °C on 22 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2022&Month=12&Day=1",
+    "quote": "22 | -16.8 | -21.8 | -19.3 | 37.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−22.3 °C on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=1125852&timeframe=2&Year=2024&Month=1&Day=1",
+    "quote": "13 | -16.7 | -22.3 | -19.5 | 37.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Osoyoos Lake is the lowest point of the Okanagan Valley in Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Osoyoos",
+    "quote": "The lake's elevation marks the lowest point in Canada of the Okanagan Valley.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "5,556 people in 2021; 2,647 of 3,279 dwellings occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Osoyoos",
+    "quote": "Osoyoos had a population of 5,556 living in 2,647 of its 3,279 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "South Okanagan General Hospital in Oliver has an emergency service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Okanagan_General_Hospital",
+    "quote": "It operates an emergency service.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Dam failure of 13 June 2010 destroyed five houses and blocked Highway 97",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Testalinden_Creek",
+    "quote": "destroying 5 houses, damaging several farms and blocking British Columbia Highway 97",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Nk’Mip Creek fire, 19 July 2021, about 19,300 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires",
+    "quote": "Nk'Mip Creek Fire | Okanagan-Similkameen | 19,335 ha (47,780 acres) | July 19",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Anarchist Mountain fire of July 2003 burned 1,230 ha and two structures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anarchist_Mountain",
+    "quote": "scorching 1,230 hectares along the mountain. Two structures were lost in the fire.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Working boundary of the proposed national park reserve covers 273 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/cnpn-cnnp/okanagan",
+    "quote": "includes 273 square kilometres of natural and cultural landscapes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Habitat for 30% of red-listed and 46% of blue-listed vertebrates in British Columbia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Desert",
+    "quote": "30% of the Red-listed and 46% of the Blue-listed vertebrates in British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Canal work began in January 1919 and took eight years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oliver,_British_Columbia",
+    "quote": "Over the next eight years the 23 concrete-lined miles of the main canal were dug southward to the boundary.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Reserve land supplies about 40% of Okanagan wine grapes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan",
+    "quote": "is where 40% of wine grapes used in the Okanagan come from",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "First dam built in 1927 by a lumber company; present dam completed in 1987",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zosel_Dam",
+    "quote": "Construction began in 1986 and was completed by 1987",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "First Nations bought 22 ha including Spotted Lake in October 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_Lake",
+    "quote": "struck a deal by purchasing 22 hectares (54 acres) of land",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Midden remains date to 3,265–4,475 years ago; obsidian from Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haynes_Point_Provincial_Park",
+    "quote": "who lived in the area 3,265 – 4,475 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway extended from Oliver to Osoyoos in 1944",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kettle_Valley_Railway",
+    "quote": "the Osoyoos Subdivision was extended another 10 miles to connect Oliver with Osoyoos",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Fire spread days in Canada to rise 35–400% by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "would increase by 35-400% by 2050",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "May 2018 evacuation order for 23 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://infotel.ca/newsitem/osoyoos-lake-rises-amid-evacuation-notices-and-alerts-for-lakeshore-properties/it52471",
+    "quote": "evacuation order for 23 homes and an evacuation alert for more than 100 properties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke warnings on 44 days in 2018, 29 in 2023 and 41 in 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.castanet.net/news/Kelowna/630007/Okanagan-s-share-of-2026-smoke-days-rank-among-worst",
+    "quote": "were issued for 13 days in July and 28 days in August",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "January 2024 freeze badly damaged peaches, apricots and nectarines; apples coped better",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7249339",
+    "quote": "stone fruit trees suffered significant damage, especially peaches, apricots and nectarines",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In June 2010 a small dam on Testalinda Creek, in the hills near Oliver, failed and sent a debris flow over vineyards and the main valley road, damaging more than 16 ha of vines. In January 2016 a rockfall at Gallagher Lake, near Oliver, crushed part of the main irrigation canal’s siphon.",
+    "now": "On 13 June 2010 a neglected dam at the head of Testalinden Creek, near the summit of Mount Kobau, failed and sent a debris flow into the valley south of Oliver. It destroyed five houses, damaged farms and blocked Highway 97. In January 2016 a rockfall at Gallagher Lake, near Oliver, damaged the main irrigation canal’s siphon.",
+    "why": "Official creek name is Testalinden; the five destroyed houses, the most important loss, were missing"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke warnings covered the Okanagan on 44 days in July and August 2018, 29 days in 2023 and 41 days in 2026, though only about nine days in 2024 and two in August 2025.",
+    "now": "A Castanet count, quoting a federal meteorologist, has smoke warnings covering the Okanagan on 44 days in July and August 2018, 29 in 2023 and 41 in 2026.",
+    "why": "2024 and 2025 counts could not be found again; the rest now carry their source in the text"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The longest dry spell of an average year lasts about 43 days. The town’s",
+    "now": "The longest dry spell of an average year lasts about 43 days in the grid record. The town’s",
+    "why": "Basis named"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "Air-quality warnings for wildfire smoke covered the Okanagan on 44 days in July and August 2018, 29 in 2023 and 41 in 2026, but on only about nine days in 2024.",
+    "now": "By a Castanet news count, warnings for wildfire smoke covered the Okanagan on 44 days in July and August 2018, 29 in 2023 and 41 in 2026.",
+    "why": "2024 count could not be found again; source named"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "In January 2016 a rockfall at Gallagher Lake crushed part of the siphon; crews first put in a temporary sleeve, and a new route along Highway 97 was finished in 2022.",
+    "now": "In January 2016 a rockfall at Gallagher Lake damaged a siphon on the canal. The Town of Oliver made a temporary fix, then chose a new route along Highway 97, with work under way and completion expected in spring 2022.",
+    "why": "Sources give April 2022 as the expected completion, not a confirmed one; the sleeve detail was not found"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "and vineyards here grow Merlot, Cabernet Sauvignon and Syrah as well as whites",
+    "now": "and Okanagan growers plant Merlot, Cabernet Sauvignon and Syrah as well as whites",
+    "why": "The source lists these grapes for the Okanagan as a whole"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Western rattlesnakes and Great Basin spadefoots both reach the northern part of their range in British Columbia’s southern Interior.",
+    "now": "Western rattlesnakes and Great Basin spadefoots both reach the northern end of their range in southern British Columbia.",
+    "why": "Matches the ranges given in the two species articles"
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Clarence Louie, first elected chief of the Osoyoos Indian Band in the mid-1980s, has",
+    "now": "Clarence Louie, who began his first term as chief of the Osoyoos Indian Band in 1985, has",
+    "why": "‘First elected chief’ could be read as the band’s first ever; the source gives 1985"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August bring only about 28 mm of rain between them in the grid record.",
+    "now": "July and August together bring about 28 mm of rain in the grid record, though the town’s station averaged about 56 mm (1991–2020 normals, from a record with gaps).",
+    "why": "Grid and station disagree by far more than 15%; the text gave only the dry figure"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and about 8 days a year pass 35 °C rather than 14.",
+    "now": "and about 8 days a year pass 35 °C rather than 14. The stations show a wider gap: about 4 days at Penticton’s airport against 15.5 at Osoyoos (1991–2020 normals).",
+    "why": "Station normals differ from the grid by far more than 15% at Penticton"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 15 a year",
+    "now": "About 15.5 a year",
+    "why": "Same figure as the normals and the heat note"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "from Osoyoos West, now closed; no",
+    "now": "from Osoyoos West, whose data there end in 2007; no",
+    "why": "Closure date not on the opened page; the normals metadata show data to 2007"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest",
+    "now": "smoke-warning counts, the 2024 crop losses, the 2016 rockfall and the soil-survey listing rest",
+    "why": "Complete list of search-only facts"
+   },
+   {
+    "field": "profile.citations[1].url",
+    "was": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains&climate_id=1125852",
+    "now": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=osoyoos&searchMethod=contains",
+    "why": "Old address opened an empty search form; this one shows the normals"
+   },
+   {
+    "field": "profile.citations[2].note",
+    "was": "the station closed in 2009",
+    "now": "data run to 2007",
+    "why": "Closure year not on the page"
+   },
+   {
+    "field": "profile.citations[6].url",
+    "was": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=penticton&searchMethod=contains&climate_id=1126146",
+    "now": "https://climate.weather.gc.ca/climate_normals/station_select_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=penticton&searchMethod=contains",
+    "why": "Old address opened an empty search form; this one shows the normals"
+   },
+   {
+    "field": "profile.citations[7].url",
+    "was": "https://climate.weather.gc.ca/climate_normals/station_select_1981_2010_e.html?searchType=stnName&txtStationName=hope&searchMethod=contains",
+    "now": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=hope&searchMethod=contains&climate_id=1113581&dispBack=0",
+    "why": "Points to the normals table itself"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "−16.5 °C on the coldest night of an average year falls in 7a; the profile must not contradict itself"
+   },
+   {
+    "field": "history.deep.2",
+    "was": "with Osoyoos near its northern part and Oroville",
+    "now": "with Osoyoos on its Canadian shore and Oroville",
+    "why": "The opened articles say only that both towns are on the shore."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "across the Okanagan, and the provincial soil survey of the valley describes a separate Osoyoos series.",
+    "now": "across the Okanagan.",
+    "why": "The soil-survey statement could not be confirmed on an opened page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the 2024 crop losses, the 2016 rockfall and the soil-survey listing rest",
+    "now": "the 2024 crop losses and the 2016 rockfall rest",
+    "why": "The soil-survey statement was removed."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "29 in 2023 and 41 in 2026. Penticton’s",
+    "now": "29 in 2023 and 41 in 2026; the warning system changed in 2026, so the counts are not strictly comparable. Penticton’s",
+    "why": "The repeat search of the same article shows Environment Canada’s caution that a new colour-coded system began in 2026."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "on 44 days in July and August 2018, 29 in 2023 and 41 in 2026. Anyone",
+    "now": "on 44 days in July and August 2018, 29 in 2023 and 41 in 2026, though the warning system changed that year. Anyone",
+    "why": "Same caution as in the smoke note."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Hardiness zone 7a is an estimate from",
+    "now": "Hardiness zone 7a is an estimate on the US scale, not a reading of Canada’s own map, from",
+    "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The zone 7a rating is an estimate from the coldest night of an average year.",
+    "now": "The zone 7a rating is an estimate on the US scale from the coldest night of an average year, not the federal Canadian zone.",
+    "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "About nine smoke-warning days in 2024 and two in August 2025",
+    "why": "Not found again in search; a health-related count needs a source"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Only about nine smoke-warning days in 2024",
+    "why": "Same count, no source found"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Temporary sleeve in the siphon; new route finished in 2022",
+    "why": "Sources give only a temporary fix and an expected completion"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The provincial soil survey of the valley describes a separate Osoyoos series",
+    "why": "It rested on a contents list seen only in a search result, and the survey could not be opened. Its citation was removed too."
+   }
+  ]
  }
 }

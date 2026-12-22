@@ -11,21 +11,20 @@
   "lat": 43.9469,
   "lon": -77.2353,
   "elevationM": 95,
-  "reliefContext": "Peninsula into Lake Ontario; near-island status produces strong lake moderation.",
-  "biome": "Carolinian-boreal transition on limestone",
+  "reliefContext": "A low limestone headland of about 1,050 km² at the eastern end of Lake Ontario, with more than 500 km of shoreline. The Bay of Quinte bounds it on the north and east, and the Murray Canal, finished in 1889, cuts the neck of land that joined it to the mainland in the northwest. Picton stands at an elevation of about 79 m; near Glenora a cliff lifts Lake on the Mountain nearly 62 m above the bay.",
+  "biome": "Farmland, vineyards and orchards on thin soils over limestone, with alvar grassland, freshwater dunes, wetlands and mixed hardwood and conifer woods",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
-   "limestone-karst",
-   "orchard-valley"
+   "limestone-karst"
   ],
   "drivers": [
    "lake-effect",
    "karst-infiltration"
   ],
-  "summaryShort": "Lake-moderated Ontario peninsula where limestone soils, cool nights, and cool-climate vineyards define a rising wine region.",
-  "summaryImmersive": "Prince Edward County is a limestone peninsula, nearly an island, reaching into the eastern end of Lake Ontario. Water on almost every side delays spring and lengthens autumn, and the frost-free season is about 180 days. Summer afternoons average about 25°C and nights about 15°C. The thin soil over limestone drains fast and warms early. Winter is cold, with afternoons around freezing and nights near −8°C, cold enough that growers bury their grapevines in soil each autumn to protect them. About 970 mm of precipitation falls evenly through the year, with about 140 cm of snow. Pinot Noir and Chardonnay are the main wine grapes, and summer drought on shallow soil is the growers' main worry.",
-  "whyDistinct": "Peninsula geometry maximizes lake influence; limestone substrate + thin soils accelerate spring warming.",
+  "summaryShort": "A near-island of limestone farmland in Lake Ontario, where the lake cools spring and summer, stretches autumn, and growers still bury their vines for winter.",
+  "summaryImmersive": "On the south shore of Prince Edward County, August is slightly warmer than July. The lake is the reason: water surrounds this low limestone headland on almost every side, and it heats and cools more slowly than the land. Spring comes late and autumn lingers, with afternoons near 22 °C in September and nights still near 6 °C in October. The record for the farm country in the middle gives about 180 frost-free days and 965 mm of rain and snow a year, spread evenly through the months. Winter is properly cold, with January nights near −9.5 °C and occasional plunges far below that, so many growers bury their vines under soil. The rock drains quickly, and in a dry summer such as 2025 wells and shallow-rooted crops feel it. Visitors crowd the Sandbanks dunes in summer; winter is quiet and windy.",
+  "whyDistinct": "Lake Ontario acts on this peninsula from nearly every side, and the strength of the effect changes over a short distance. At Point Petre, on the open south shore, May afternoons average 14.3 °C, against 18.9 °C at Trenton, about 43 km northwest on the mainland; by November the point is the milder place at night, 1.5 °C against −1.5 °C at Trenton (1991–2020 normals). Within the County, older normals gave about 182 frost-free days at Cressy near the eastern tip and 158 at Mountainview in the north. Under most of it lies limestone with a thin soil cover, which drains fast and holds little water.",
   "climate": {
    "tempHighC": [
     -2.4,
@@ -70,80 +69,97 @@
     70
    ],
    "snowCm": [
-    44,
-    32,
-    20,
-    4,
+    44.3,
+    38.5,
+    22.3,
+    6.3,
     0,
     0,
     0,
     0,
     0,
-    0,
-    6,
-    32
+    0.5,
+    10.3,
+    32.8
    ],
    "annualPrecipMm": 876,
    "frostFreeDays": 170,
-   "hardinessZone": "6b"
+   "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Thin loam over limestone (Hillier loam)",
+   "texture": "Thin clay loam and loam over limestone (Hillier clay loam in the west, Farmington loam on the southeastern points)",
    "drainage": "good",
    "phRange": [
     7.2,
     8.1
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Hillier clay loam, the main vineyard soil in Hillier Ward, is described as thin and stony, a mix of limestone and shale gravel through which vine roots reach the rock beneath. Prince Edward Point has only a thin cover of Farmington loam on bedrock. No published pH was found: the 7.2–8.1 range is an editor’s estimate for soils on limestone, so test any plot."
   },
   "growability": {
    "score": 78,
+   "hardinessZone": "5b",
    "growsWell": [
-    "Pinot Noir",
-    "Chardonnay",
-    "Riesling",
-    "Stone fruit"
+    "Pinot Noir, Chardonnay and Riesling grapes, with winter protection",
+    "Apples",
+    "Tomatoes",
+    "Peas",
+    "Sweet corn",
+    "Barley"
    ],
    "tricky": [
-    "Heat-loving long-season crops"
-   ]
+    "European wine grapes left uncovered through winter",
+    "Shallow-rooted crops without irrigation in a dry summer",
+    "Melons and other crops that need long heat, especially near the cool south shore"
+   ],
+   "orchard": "Apple orchards and vineyards surround Waupoos in the east, and Hillier Ward in the west holds most of the wineries. Pinot Noir and Chardonnay were chosen for the cool climate and limestone; many growers plough soil over the vines in autumn and uncover them in spring.",
+   "homeGarden": "The record gives about 180 frost-free days near the middle of the peninsula, but only about 1,330 growing degree days (base 10 °C), so choose early varieties of tomatoes, peppers and squash. Station normals show frost-free seasons differing by over three weeks within the County. Check soil depth before digging, and plan for summer watering."
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The County is mostly farmland, villages and small woodlots with water on nearly every side, so no large forest fuels surround its towns. That is the editor’s reading of the land cover; dry grass and brush fires remain possible in droughts such as 2025."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Rising water on Lake Ontario and the Bay of Quinte led the County to declare an emergency in May 2017. High water returned in 2019, more slowly, and no emergency was declared. Low shoreline carries the risk; inland ground is far less exposed."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Quinte Conservation declared a Level 3 low-water condition, which it describes as severe drought, on 3 September 2025 and still had it in force in early November. Trenton measured about 107 mm of rain that June to August against a 1991–2020 normal of about 228 mm; thin soil over limestone holds little in reserve."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages no days a year above 35 °C and about eight nights that stay above 20 °C. Shoreline air helps: in 2025 Point Petre reached 30 °C on 3 days while Trenton, on the mainland, did so on 23."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −24.5 °C in the record. On 4 February 2023 Point Petre fell to −28.4 °C and Trenton to −32.1 °C. January nights in the record run about 0.4 °C milder in 1996–2025 than in 1991–2020."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Air quality in nearby Belleville and Kingston hit the highest level of Canada’s Air Quality Health Index on 5–7 June 2023 as smoke from distant wildfires arrived. The Trenton airfield logged smoke in 114 hourly observations between 5 June and 1 July that year."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Point Petre averages about seven days a year with gusts of 90 km/h or more (1991–2020), most of them between October and February; on 23 December 2022 a gust there reached 124 km/h. Trenton, on the mainland, averages about nine days a year with freezing rain or drizzle."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the County is low, gently rolling ground on limestone bedrock. Steep ground is local, such as the cliff below Lake on the Mountain and the limestone cliffs at Prince Edward Point; shoreline erosion is covered under coastal risk."
    },
    "coastal": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "There is no sea here, but Lake Ontario erodes the shore: the Picton Gazette pictured a washout of the shoreline along County Road 12 on Athol Bay during the high water of 2019. Ask about past erosion before buying a waterfront lot."
    }
   },
   "scores": {
@@ -155,105 +171,947 @@
    "tradeoff": 34
   },
   "relocationFit": [
-   "winemakers"
+   "winemakers and small farmers",
+   "long mild autumns",
+   "small-town life near the water",
+   "retirees"
   ],
   "travelFit": [
-   "wine trail",
-   "beaches"
+   "Sandbanks dunes and beaches",
+   "wine touring",
+   "spring and autumn bird migration",
+   "rail-trail cycling",
+   "small towns and theatre"
   ],
-  "whoWouldLove": "Cool-climate wine people.",
-  "whoMightNot": "Those wanting mild winters.",
+  "whoWouldLove": "People who want a rural life close to water, summers cooler than the mainland, long autumns and a serious local food and wine scene, and who are content with small towns and a small hospital.",
+  "whoMightNot": "Anyone who needs a large hospital or scheduled flights nearby, a cheap house, or a dependable well in a dry summer, and anyone worn down by windy winters or packed beaches in July.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 42,
+   "costPressure": 62,
+   "accessFriction": 48,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Prince Edward County",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Picton, Ontario (hospital, roads, ferry)",
+     "url": "https://en.wikipedia.org/wiki/Picton,_Ontario"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Prince Edward County, Ontario (2021 census population and dwellings)",
+     "url": "https://en.wikipedia.org/wiki/Prince_Edward_County,_Ontario"
+    },
+    {
+     "label": "Wikipedia — Kingston, Ontario (end of scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Kingston,_Ontario"
+    },
+    {
+     "label": "CBC News — Rural county affordable-housing report, March 2025 (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.7490107"
     }
-   ]
-  }
+   ],
+   "note": "Prince Edward County Memorial Hospital in Picton has emergency care and 18 inpatient beds; the larger Belleville General Hospital is about 25 km northwest of Picton in a straight line, across the Bay of Quinte. Kingston’s airport lost its scheduled passenger flights when Pascan Aviation paused service in January 2023; unless flights have resumed, flying means a longer trip, usually toward Toronto. Bridges, canal crossings and a year-round ferry link the County to the mainland. Cost pressure is an editor’s estimate within Canada: CBC News reported in March 2025 that a lack of affordable housing was pricing young service workers out."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "niagara-on-the-lake",
+    "label": "Niagara-on-the-Lake, ON",
+    "note": "About 167 km southwest, near the other end of the lake, and Ontario’s older wine country: about 198 frost-free days against about 180 here, January nights near −6.5 °C rather than −9.5 °C, and about 806 mm of rain and snow a year against 965 mm."
+   },
+   {
+    "placeId": "redfield-ny",
+    "label": "Redfield, NY (Tug Hill)",
+    "note": "About 120 km east-southeast, inland from the lake’s far shore at an elevation of about 347 m, on a plateau known for lake-effect snow. It gets about 1,488 mm of rain and snow a year against 965 mm here, and about 158 frost-free days against 180."
+   },
+   {
+    "label": "Trenton, ON",
+    "note": "About 30 km northwest, on the mainland at the head of the Bay of Quinte. Its 1991–2020 normals show the lake’s absence: July afternoons 26.5 °C against 24.0 °C at Point Petre, January nights −11.2 °C against −8.5 °C, and a frost-free season of about 161 days."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Picton",
+    "role": "hub",
+    "population": "4,702 (2016)",
+    "note": "Largest community and former county seat, at the southwestern end of Picton Bay; first settled in the 1780s as Hallowell. It has the hospital, the Regent Theatre and extensive small-craft docks."
+   },
+   {
+    "name": "Wellington",
+    "role": "village",
+    "population": "1,932 (2016)",
+    "note": "On Lake Ontario and West Lake, about 18 km west-southwest of Picton, with a beach at the northern end of the Sandbanks dunes and a museum of the canning trade."
+   },
+   {
+    "name": "Bloomfield",
+    "role": "village",
+    "population": "477 (2021)",
+    "note": "A small village about 8 km west-southwest of Picton on the road to Wellington; an independent municipality until the 1998 amalgamation."
+   },
+   {
+    "name": "Ameliasburgh",
+    "role": "village",
+    "note": "In the northwest beside Roblin Lake, where the poet Al Purdy lived in a cottage for many years; the village holds a fair each September."
+   },
+   {
+    "name": "Milford",
+    "role": "village",
+    "note": "About 8 km south-southeast of Picton on the Black River; founded in 1808 and a busy timber-milling centre until about 1900."
+   },
+   {
+    "name": "Waupoos",
+    "role": "hamlet",
+    "note": "About 11 km east of Picton on Smith Bay, among orchards and vineyards; the modern wine industry has early roots here."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the dunes and swim at Sandbanks Provincial Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A dune system about 8 km long between Lake Ontario and West Lake, with some dunes 25 m high and three beaches. It counted 703,205 visits in 2022 and often fills by mid-morning in season, so arrive early."
+   },
+   {
+    "label": "Stand above the bay at Lake on the Mountain",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A small lake about 7 km east-northeast of Picton, held nearly 62 m above the Bay of Quinte behind a narrow strip of land and a cliff; thought to be a collapsed sinkhole."
+   },
+   {
+    "label": "Watch migrating birds at Prince Edward Point",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "A National Wildlife Area of about 560 ha on the southeastern tip, about 24 km east-southeast of Picton. More than 300 species have been recorded, and an observatory has monitored migration since 1995."
+   },
+   {
+    "label": "Tour the vineyards of Hillier Ward",
+    "kind": "food-drink",
+    "season": "late summer to autumn",
+    "note": "Most County wineries are in the west, on thin Hillier clay loam over limestone. Look for Pinot Noir and Chardonnay, the grapes an early advocate argued would suit its cool climate and limestone."
+   },
+   {
+    "label": "Cycle the Millennium Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The bed of the Prince Edward County Railway, opened between Picton and Trenton in 1879 and closed in the mid-1980s, now a rail trail passing through Wellington."
+   },
+   {
+    "label": "Cross on the Glenora Ferry",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The car ferry on Highway 33 links Glenora with Adolphustown across the Bay of Quinte, on the Loyalist Parkway toward Kingston; a ferry crossing was first set up here in 1802."
+   },
+   {
+    "label": "See the canning exhibits at the Wellington Heritage Museum",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The museum fills a Quaker meeting house built in 1885, and its Douglas A. Crawford collection covers the canning industry that once worked here."
+   },
+   {
+    "label": "Catch a film or play at the Regent Theatre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "An art-deco movie house in downtown Picton that hosts films, plays and musicals through the year."
+   }
+  ]
  },
  "experience": {
-  "feel": "Prince Edward County feels like an island of farmland in Lake Ontario: water on almost every side cools the spring, warms the autumn and stretches the season for its vineyards, while winter brings cold winds off the lake.",
+  "feel": "Island air on farmland: breezy and rarely fierce in summer, slow to warm in spring and slow to cool in autumn. July afternoons average about 26 °C inland and 24 °C at Point Petre on the south shore, while winter brings hard frost and strong west winds off the lake.",
   "seasons": {
-   "winter": "Cold, with wind off the lake: afternoons near 1°C and nights near −8°C. Growers bury their vines in soil each autumn to get them through.",
-   "spring": "Late, because Lake Ontario is cold. Afternoons average 12°C, and the thin limestone soils warm quickly once the sun is high.",
-   "summer": "Lake breezes temper the warm days, which average 25°C, and nights settle near 15°C. The dunes and beaches of Sandbanks fill with visitors.",
-   "autumn": "The lake holds its warmth into October, giving a long, mild harvest. Afternoons average 15°C."
+   "winter": "Afternoons near 0.5 °C and nights near −7.8 °C, under frequent wind; Point Petre averages about 27 km/h in January. Snow is regular, about 155 cm a season at Trenton (1991–2020) and between 145 and 182 cm at stations in the County in older normals, though at Trenton it does not usually lie deep: the average February depth is 9 cm.",
+   "spring": "The cold lake holds spring back, most of all along the shore. Afternoons rise from about 5 °C in March to 18 °C in May, frost can return in May, and migrating birds gather at Prince Edward Point.",
+   "summer": "Afternoons average about 25 °C and nights about 15 °C, with humid air and lake breezes. Rain averages about 233 mm over the season, though 2025 brought less than half the usual amount to nearby Trenton. Sandbanks is crowded.",
+   "autumn": "The lake gives back its heat. September afternoons average about 22 °C and October about 15 °C, and the grape harvest comes in before growers begin to cover their vines. By November, afternoons are near 8 °C and the wind has an edge."
   },
-  "travelerFit": "Sandbanks' beaches and dunes are the main draw, followed by wineries, farm stands and the small towns of Picton, Wellington and Bloomfield.",
-  "residentFit": "Farmers, winemakers and retirees share the county with a growing number of second homes. Winter is quiet, and many businesses close.",
-  "texture": "Hazards are modest. High lake levels flooded shorelines in 2017 and 2019, wells can run low in dry summers, and winter is hard on the vines."
+  "travelerFit": "Come for the dunes and beaches of Sandbanks, the wineries of Hillier and Waupoos, the rail trail, migrating birds at Prince Edward Point, and evenings in Picton, Bloomfield and Wellington; a car is close to essential.",
+  "residentFit": "It suits growers, cooks, artists, remote workers and retirees who like a small, scattered community of about 25,700 people, can absorb high house prices, and are comfortable driving to Belleville or Kingston for larger services.",
+  "texture": "The water that softens the seasons also shapes the drawbacks: high lake levels threatened the shore in 2017 and washed part of it out in 2019, wind is persistent on the points, and the thin soil can go dry within sight of a Great Lake. Summer crowds and part-time homes leave a much quieter place in winter."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Point Petre 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Mountainview (GHCN-Daily CAN0615EMR7, 12.8 km, 27 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Point Petre (6156559)",
+    "kind": "eccc",
+    "note": "August mean 20.5 °C against 20.3 °C in July; wind and gust-day normals. The station publishes no full-year precipitation normal.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6156559"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Trenton (6158875)",
+    "kind": "eccc",
+    "note": "Snowfall 155.0 cm, precipitation 940.5 mm, frost-free period 161 days; monthly snowfall shown for this place.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Mountainview (615EMR7)",
+    "kind": "eccc",
+    "note": "Older period: frost-free 158 days, snowfall 144.8 cm.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=615EMR7"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Cressy (61519JM)",
+    "kind": "eccc",
+    "note": "Older period: frost-free 182 days, snowfall 179.5 cm.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=61519JM"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Trenton (6158875)",
+    "kind": "eccc",
+    "note": "Used only to compare with 1991–2020.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875"
+   },
+   {
+    "label": "ECCC — daily data 2023, Point Petre",
+    "kind": "eccc",
+    "note": "Low of −28.4 °C on 4 February 2023.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6156559&Year=2023&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data 2023, Trenton",
+    "kind": "eccc",
+    "note": "Low of −32.1 °C on 4 February 2023; −1.3 °C on 18 May 2023, when Point Petre stayed at 1.8 °C.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2023&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data 2025, Point Petre",
+    "kind": "eccc",
+    "note": "3 days at 30 °C or more.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6156559&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data 2025, Trenton",
+    "kind": "eccc",
+    "note": "23 days at 30 °C or more; June–August precipitation 106.5 mm.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data 2022, Point Petre",
+    "kind": "eccc",
+    "note": "Gust of 124 km/h on 23 December 2022.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6156559&Year=2022&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — hourly observations June 2023, Trenton",
+    "kind": "eccc",
+    "note": "Smoke reported in 102 hourly observations in June; the July file adds 12.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2023&Month=6&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — hourly observations July 2023, Trenton",
+    "kind": "eccc",
+    "note": "Smoke reported in 12 hourly observations, all on 1 July.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2023&Month=7&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "Wikipedia — Prince Edward County, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_County,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Prince Edward County wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_County_wine"
+   },
+   {
+    "label": "Wikipedia — Sandbanks Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sandbanks_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Lake on the Mountain Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_on_the_Mountain_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Picton, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Picton,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Wellington, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wellington,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Bloomfield, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bloomfield,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Ameliasburgh, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ameliasburgh,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Milford, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milford,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Waupoos, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waupoos,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Carrying Place, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carrying_Place,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Murray Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Murray_Canal"
+   },
+   {
+    "label": "Wikipedia — Bay of Quinte",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Quinte"
+   },
+   {
+    "label": "Wikipedia — Prince Edward Point Bird Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_Point_Bird_Observatory"
+   },
+   {
+    "label": "Wikipedia — Ontario Highway 33 (Glenora Ferry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ontario_Highway_33"
+   },
+   {
+    "label": "Wikipedia — Central Ontario Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Ontario_Railway"
+   },
+   {
+    "label": "Wikipedia — Crawford Purchase",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crawford_Purchase"
+   },
+   {
+    "label": "Wikipedia — Tyendinaga Mohawk Territory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tyendinaga_Mohawk_Territory"
+   },
+   {
+    "label": "Wikipedia — Lake Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Ontario"
+   },
+   {
+    "label": "Wikipedia — Great Lakes (ice cover)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Lakes"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Belleville General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Belleville_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — Kingston, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kingston,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Al Purdy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Al_Purdy"
+   },
+   {
+    "label": "Picton Gazette — Municipality stops short of declaring emergency in relation to flooding, 2019 (search result)",
+    "kind": "other",
+    "url": "https://pictongazette.ca/post/municipality-stops-short-of-declaring-emergency-in-relation-to-flooding"
+   },
+   {
+    "label": "Quinte Conservation — Low water alerts, Prince Edward County (search result)",
+    "kind": "other",
+    "url": "https://quinteconservation.ca/news/low-water-alerts-prince-edward-county/"
+   },
+   {
+    "label": "The Drinks Business — Frost control methods in Canadian vineyards, May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.thedrinksbusiness.com/2026/05/the-battle-of-canadas-frost-control-methods-heats-up/"
+   },
+   {
+    "label": "Government of Ontario — Impacts of cold temperatures on wine grapes (search result)",
+    "kind": "other",
+    "url": "https://www.ontario.ca/page/impacts-cold-temperatures-wine-grapes"
+   },
+   {
+    "label": "Naval Marine Archive — Barley Days (search result)",
+    "kind": "other",
+    "url": "https://navalmarinearchive.com/research/barley_days/bd_page5.html"
+   },
+   {
+    "label": "Visit The County — Exploring Prince Edward County’s agricultural heritage (search result)",
+    "kind": "other",
+    "url": "https://visitthecounty.com/blog/exploring-prince-edward-countys-agricultural-heritage"
+   },
+   {
+    "label": "Wikimedia Commons — File:Limestone shore at Sandbanks Provincial Park.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Limestone_shore_at_Sandbanks_Provincial_Park.jpg"
+   },
+   {
+    "label": "Quinte Conservation — Level 3 low water condition declared, 3 September 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.quinteconservation.ca/news/posts/2025-09-03-low-water-level-3/"
+   },
+   {
+    "label": "Quinte Conservation — Level 3 condition remains in effect, 6 November 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.quinteconservation.ca/news/posts/level-3-low-water-condition-remains-in-effect-for-quinte-watershed/"
+   },
+   {
+    "label": "CBC News — Inaccurate data makes it ‘impossible’ to build affordable housing, rural county says, March 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7490107"
+   },
+   {
+    "label": "South East Health Line — Prince Edward County Memorial Hospital emergency department (search result)",
+    "kind": "other",
+    "url": "https://southeasthealthline.ca/displayService.aspx?id=153113"
+   },
+   {
+    "label": "Wikipedia — Quinte Health",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quinte_Health"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at a point in the middle of the peninsula, checked against Mountainview 12.8 km away and rated high. The shore differs: Point Petre’s 1991–2020 normals are cooler in spring and summer. Monthly snowfall is Trenton’s 1991–2020 normal, from the mainland about 30 km northwest; the County stations found have only 1981–2010 snowfall normals: about 145 cm at Mountainview, 180 cm at Cressy and 182 cm at Picton. The warmest month averages about 21.3 °C, just under the 22 °C limit that would make the Köppen class Dfa instead of Dfb. Hardiness zone 5b is an estimate from the record’s coldest night of an average year on the US scale; Canada maps plant hardiness with its own formula, and the official Canadian zone for the County could not be opened, so its number may differ. Soil pH, risk levels and scores are editorial. Flood, shoreline, drought, vine-uncovering, barley-trade, emergency-care and housing details rest partly on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing season; more extreme rain.",
-   "outlook2100": "Warmer varietal shift.",
+   "outlook2050": "No downscaled projection for the County is used here. The nearby Trenton normals already show the direction: between 1981–2010 and 1991–2020 the yearly mean rose about 0.3 °C, December nights warmed about 0.7 °C, and the frost-free season went from about 158 to 161 days. Canada’s environment department lists longer growing seasons and more heatwaves among the effects of climate change.",
+   "outlook2100": "How far the changes go by 2100 depends on emissions, and no local figure is given here. NOAA’s long record already shows Great Lakes maximum ice cover declining over recent decades. In the editor’s reading, less ice would leave this shore more exposed to winter waves, while warmer winters would ease the strain on vines without removing sudden deep cold.",
    "keyShifts": [
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Winter night temperature",
+     "direction": "up",
+     "note": "January nights in the record ran about 0.4 °C milder in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "Trenton’s average went from about 158 days (1981–2010) to 161 days (1991–2020)."
+    },
+    {
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "NOAA data show a general decline in maximum ice cover over the past few decades."
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up",
+     "note": "A 2015 study projected 35–400% more fire-spread days in Canada by 2050."
     }
    ],
-   "resilienceNote": "Emerging climate advantage for cool-climate wine."
-  }
- },
- "history": {
-  "why": "A near-island in Lake Ontario, cut off in practice by the Murray Canal, sits in lake air on a limestone plateau that warms and drains fast in spring. Cool nights and thin soils favour Pinot Noir, Chardonnay, and Riesling more than inland heat. Lake-effect snow and freeze–thaw still define winter. Inland Quinte is hotter in summer and colder on still spring nights; the County’s benches get Ontario’s thermal mass and a frost delay that is real and incomplete. Peninsula geometry, not a marketing wine trail, is the climate mechanism. Wind machines in May are the honest proof.",
-  "immersive": "Sandbanks’ dunes and the County’s limestone backroads share one lake. On still May mornings the water is a pale sheet and the vineyards on shallow soils are already fighting frost with wind machines. Picton’s harbour and Wellington’s shore sit only a few metres above Ontario, so humidity and lake breeze are daily, not occasional. Winter is still Ontario-cold, just delayed and snowier when the lake is open. This is a working limestone peninsula with beaches, barns, and a young cool-climate wine industry, not a mild-coast transplant.",
-  "feel": "Prince Edward County feels like an island of farms, vineyards and beaches floating in Lake Ontario. Almost entirely surrounded by water, this rolling peninsula of limestone fields, old stone farmhouses, small villages and wineries has become one of Ontario's favourite escapes, with the great sand dunes of Sandbanks at its western edge. The lake moderates the climate: summers are warm and breezy, autumns long, and winters cold and snowy but a little milder than inland.",
-  "seasons": {
-   "winter": "Cold, grey and lake-tempered — afternoons around freezing, nights near −8°C, and snow from storms and lake-effect bands when cold winds cross Lake Ontario. The lake keeps temperatures a little milder than inland Ontario, but the wind across the open fields bites. The wineries and inns are quiet, and the vines are buried in soil to protect them from the cold.",
-   "spring": "Slow and lake-chilled — afternoons rising from about 5°C in March to 18°C by late May, with the lake keeping the shore cool and frost lingering into May. The vineyards bud late, the apple orchards bloom in May, and migrating birds rest on the peninsula on their way north.",
-   "summer": "Warm and breezy — afternoons near 25°C, nights around 15°C, and lake breezes that keep the peninsula comfortable. The beaches and great sand dunes of Sandbanks fill with swimmers, the wineries and farm stands are busy, and cyclists pedal the quiet country roads.",
-   "autumn": "Long and mellow — the lake keeps September afternoons near 22°C and holds off frost into October, while the grape harvest fills the wineries and the maples blaze. By November afternoons cool to about 8°C, and the winds off the lake turn raw."
+   "resilienceNote": "The lake buffers heat, and that is the County’s main advantage. Its weak points are water stored in thin soil and shallow rock, a long erodible shoreline, and vines that still need protection from rare but severe cold."
   },
-  "travelerFit": "Visitors come for the beaches and great sand dunes of Sandbanks, wineries and farm stands along the county roads, cycling the Millennium Trail and the restaurants and galleries of Picton and Wellington.",
-  "residentFit": "It suits winemakers, farmers, chefs, artists and retirees who want a rural, lake-moderated way of life within reach of Toronto, and who accept rising prices and quiet, windy winters.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Kingston (≈60 km E)",
-    "note": "At the eastern end of Lake Ontario, Kingston has a similar climate, slightly colder in winter and windier off the lake."
+    "id": "lake-on-every-side",
+    "title": "What the lake does, in numbers",
+    "paragraphs": [
+     "Point Petre, on the open south shore, has its warmest month in August, 20.5 °C against 20.3 °C in July, in the 1991–2020 normals. Large lakes absorb heat slowly and give it back slowly, and the point shows both halves of that. In May its afternoons average 14.3 °C, against 18.9 °C at Trenton, about 43 km northwest on the mainland.",
+     "In autumn the advantage turns over. November nights average 1.5 °C at Point Petre and −1.5 °C at Trenton, and October nights 7.1 °C against 4.2 °C. On 18 May 2023 Trenton dropped to −1.3 °C while Point Petre stayed at 1.8 °C. The price of that protection is wind: the point averages about 22 km/h over the year, mostly from the west.",
+     "The effect fades inland. In the 1981–2010 normals, Cressy near the eastern tip averaged about 182 frost-free days and Mountainview in the north about 158. The current record for a point in the middle of the County gives about 180. Those periods differ, so treat the comparison as a guide: a grower should measure frost on the actual field."
+    ]
    },
    {
-    "label": "Toronto (≈200 km W)",
-    "note": "The big city is a little warmer year-round, thanks to its size and its more southerly position on the lake."
+    "id": "limestone-and-water",
+    "title": "Limestone, thin soil and dry wells",
+    "paragraphs": [
+     "Limestone bedrock lies close beneath much of the County. In Hillier Ward the vineyard soil is a thin clay loam full of limestone and shale fragments, and vine roots push down into the rock. At Prince Edward Point the cover is thinner still, with alvar, the sparse grassland of nearly bare limestone. Rain drains away quickly, which vines like and wells may not.",
+     "About 965 mm of rain and snow falls in an average year, with no real dry season; the longest dry spell averages about 16 days. A bad summer is another matter. At Trenton, June to August 2025 brought about 107 mm, less than half the normal, and in September Quinte Conservation declared a Level 3 low-water condition, which it describes as severe drought. Rural buyers should ask how a well performed that year.",
+     "Lake on the Mountain shows what water can do to this rock over time. The small lake sits nearly 62 m above the Bay of Quinte and was once thought to have no source or bottom. A 1964 survey found it about 30 m deep. Two small streams and a swamp feed it, and it is believed to occupy a collapsed sinkhole."
+    ]
+   },
+   {
+    "id": "burying-the-vines",
+    "title": "Why the vines are buried",
+    "paragraphs": [
+     "January nights average about −9.5 °C in the record, and the coldest night of an average year is about −24.5 °C. European grapevines can be injured by such cold, so many growers here plough soil over them after harvest, a practice called hilling up, and uncover them in late April or early May. On 4 February 2023 even Point Petre, beside the lake, fell to −28.4 °C.",
+     "Uncovering brings the opposite risk, because late frost can catch new shoots. The lake helps by keeping spring cool, which slows growth near the shore, but the help is uneven across the peninsula. With about 1,330 growing degree days (base 10 °C) in the record, the County suits early-ripening grapes such as Pinot Noir and Chardonnay more than varieties that need long heat.",
+     "The industry is young. Grapes were planted in the nineteenth century, but the first modern commercial vineyard of European varieties, at Waupoos, dates from 1993. Ontario recognised Prince Edward County as a wine region in 2007, and by 2015 there were about 42 commercial wineries."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Prince Edward County is almost an island. Lake Ontario and the Bay of Quinte wrap around a low plateau of limestone, and that water heats and cools far more slowly than the land. Spring and early summer run cool along the shore, autumn stays mild, and summer heat is trimmed: Point Petre’s July afternoons average 24.0 °C, against 26.5 °C at Trenton on the mainland. The same mechanism does not cancel winter, when nights average about −7.8 °C and cold air can still arrive in force. Beneath the fields the rock lies close to the surface, so soils drain quickly, suit vines, and run short of water in a dry summer.",
   "history": [
-   "In the 1860s and 1870s, the farmers of Prince Edward County discovered that their limestone soils and lake-moderated climate grew superb barley, exactly the kind American brewers wanted for beer. Schooners carried the barley across Lake Ontario to Oswego and other New York ports, and the County grew rich; farmers built the grand brick and stone farmhouses that still dot its roads, and the era became known as the Barley Days. Then, in 1890, the United States passed the McKinley Tariff, which placed a heavy duty on imported barley, and the trade collapsed almost overnight. The County turned to canning tomatoes, corn and peas, and by the early twentieth century it had dozens of canning factories and called itself the Garden County of Canada.",
-   "The County, as it is known, is a peninsula almost surrounded by Lake Ontario, and its shores were the territory of the Mississauga people, part of the Anishinaabe, with the Haudenosaunee also using the area. After the American Revolution, Loyalists who had fought for Britain arrived in 1784 and settled the townships, clearing farms and building towns such as Picton and Wellington. The Loyalist heritage is still visible in the County's old houses, churches and cemeteries, and in the names of its roads and villages.",
-   "In the twentieth century, the canning industry declined, and the County's young people moved away. Then, around 2000, winemakers discovered that the limestone soils and cool climate were ideal for growing Pinot Noir and Chardonnay, and dozens of wineries opened; in 2007 Prince Edward County became an official wine region. Artists, chefs and city dwellers followed, and the County is now one of the most popular getaways from Toronto, famous for its wineries, its farm-to-table restaurants and the sand dunes of Sandbanks Provincial Park."
+   "Indigenous people lived on and travelled these shores long before Europeans came. The name Waupoos, in the east, is linked with the Ojibwe word waabooz, “rabbit”, and the name Quinte comes from Kenté, an Iroquoian village near the south shore of the bay, where an early French mission was built. Later this was Mississauga land. In 1783 the Crawford Purchase, made with the Mississaugas in exchange for goods, opened the area to Loyalist settlement, and a further treaty was negotiated at the Carrying Place in 1787.",
+   "Loyalists leaving the United States settled the peninsula in the 1780s. In May 1784 about 20 Mohawk families, also allies of the Crown, landed on the north side of the Bay of Quinte, where Tyendinaga Mohawk Territory continues today. John Graves Simcoe created the county on 16 July 1792 and named it for Prince Edward Augustus, a son of George III. A railway from Picton reached Trenton in 1879, and the Murray Canal, completed in 1889, cut across the isthmus and made the County an island in practice.",
+   "Barley came first. From about 1860 to 1890, a period still called the Barley Days, schooners took County grain across the lake to Oswego, until the trade, already slowing, was undercut by the American tariff of 1890. Farmers turned to dairying and to crops for canning. More than 75 canning factories operated in the County between 1882 and 1996, and at one time it supplied a third of all Canada’s canned produce, by one account, before imports replaced it.",
+   "On 1 January 1998 Picton, Bloomfield, Wellington and seven townships merged into one municipality. By then the modern wine industry had begun at Waupoos, and in 2007 the province recognised Prince Edward County as a wine region. The 2021 census counted 25,704 people. It also found 11,332 of 13,557 private dwellings occupied by usual residents, which leaves about one in six as holiday homes, short-term lets or empty."
   ],
-  "deepTitle": "Barley and dunes",
+  "deepTitle": "Barley, dunes, portage",
   "deep": [
-   "Lake on the Mountain, near the village of Glenora, is a small lake perched about 60 m above the Bay of Quinte, with no obvious source of water. For centuries people wondered how it was fed; the Mohawk believed it was the home of spirits, and settlers thought it might be connected to the Great Lakes by underground channels. Geologists now believe it is fed by underground springs. The view from the lake over the bay below is one of the most striking in Ontario.",
-   "The dunes of Sandbanks Provincial Park are the largest freshwater baymouth bar and dune system in the world, rising more than 25 m above the lake. They were formed by winds blowing sand from the lake bottom onto the shore, and they continue to shift. The park's long, sandy beaches are among the most popular in Ontario.",
-   "Grapevines in Prince Edward County must be protected from the winter cold, which can kill them. Growers bury the vines under soil in the autumn, a technique called hilling, and dig them out again in the spring. The extra work, along with the cool climate and limestone soil, gives the County's wines their distinctive character.",
-   "The County's canning industry once employed thousands of people, and its factories processed tomatoes, peas and corn for markets across Canada. The last canning factories closed in the 1990s, but the County's farm heritage lives on in its farmers' markets, its local produce and its restaurants that celebrate the land."
+   "The dunes at Sandbanks have not always stayed on the shore. In the 1880s, after timber cutting and poor farming loosened the ground, sand drifted inland; it buried the West Point Road in 1881. A reforestation project in the 1920s planted poplar to hold it back from roads and orchards. When a plan of 1964 proposed a paved road through the dunes, protests stopped it, and the provincial park was established in 1970.",
+   "The Carrying Place takes its name from a portage. Long before Europeans arrived, Indigenous travellers carried canoes across the narrow neck between the Bay of Quinte and Weller’s Bay, and the Portage Road there is considered the oldest continuously used road in Ontario. The Murray Canal, begun in 1882 and finished in 1889 after trouble with unstable banks, did the same job for ships over about 8 km.",
+   "In 1940 an airfield was built quickly at Picton, and in April 1941 the Royal Air Force opened No. 31 Bombing and Gunnery School there, part of the British Commonwealth Air Training Plan. The army kept the base after the war until it closed in 1969. Most of the quickly built hangars and other buildings, never meant to last, are still standing, and film crews have used the airfield as a set.",
+   "The poet Al Purdy and his wife Eurithe moved to Ameliasburgh in 1957 and built an A-frame cottage on Roblin Lake, where he preferred to write. The church whose spire is being sheathed in new metal in his poem “Wilderness Gothic” is now part of the village museum, and the library and a road carry the poet’s name. Roblin’s mill itself was moved to Black Creek Pioneer Village in Toronto."
   ]
  },
  "hero": {
   "file": "Limestone shore at Sandbanks Provincial Park.jpg",
-  "alt": "Limestone shore and dunes at Sandbanks in Prince Edward County"
+  "alt": "Limestone shoreline at Sandbanks Provincial Park, Prince Edward County, photographed on 27 July 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights −9.5 °C; about 180 frost-free days; about 965 mm a year; September afternoons near 22 °C, October nights near 6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January lowC -9.5; frostFreeDays 180; annual precipMm 965.2; September highC 22.1; October lowC 6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 0.5/−7.8 °C, summer 25.1/15.1 °C with about 233 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 0.5, meanLowC -7.8; summer meanHighC 25.1, meanLowC 15.1, precipMm 232.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold / growability",
+    "claim": "Coldest night −24.5 °C; 1,330 growing degree days; dry spell 16 days; no days above 35 °C; about eight nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -24.5; growingDegreeDaysBase10C 1329; longestDrySpellDays 15.9; daysAbove35C 0; nightsAbove20C 7.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0–1]",
+    "claim": "Niagara 198 frost-free days and 806 mm; Redfield 158 days and 1,488 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Niagara frostFreeDays 198, precipMm 805.9; Redfield frostFreeDays 158, precipMm 1487.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Point Petre’s warmest month is August, 20.5 against 20.3 °C in July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6156559",
+    "quote": "Daily Average (°C) -4.5 -4.0 -0.3 5.0 10.7 15.9 20.3 20.5 16.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Point Petre: May afternoons 14.3 °C, November nights 1.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6156559",
+    "quote": "Daily Maximum (°C) -0.6 -0.3 3.1 8.5 14.3; Daily Minimum (°C) … 12.8 7.1 1.5 -4.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Point Petre averages about seven days a year with gusts of 90 km/h or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6156559",
+    "quote": "Days with Gusts >= 90 km/h 1.6 0.70 0.35 0.19 0.06 0.0 0.18 0.0 0.32 0.79 0.95 1.6 6.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Trenton averages about nine days a year with freezing rain or drizzle",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875",
+    "quote": "Freezing Rain or Freezing Drizzle 2.7 2.1 1.3 0.40 0.0 0.0 0.0 0.0 0.0 0.0 0.47 1.8 8.9",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter / place.climate.snowCm",
+    "claim": "Trenton snowfall 155 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875",
+    "quote": "Snowfall (cm) 44.3 38.5 22.3 6.3 0.0 0.0 0.0 0.0 0.0 0.5 10.3 32.8 155.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Trenton’s frost-free season was about 158 days in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875",
+    "quote": "Average Length of Frost-Free Period 158 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Trenton’s frost-free season is 161 days in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=6158875",
+    "quote": "Average Length of Frost-Free Period 161 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Cressy averaged about 182 frost-free days in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=61519JM",
+    "quote": "Average Length of Frost-Free Period 182 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mountainview averaged about 158 frost-free days in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=615EMR7",
+    "quote": "Average Length of Frost-Free Period 158 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Point Petre fell to −28.4 °C on 4 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6156559&Year=2023&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "POINT PETRE (AUT) 2023-02-04 Min Temp -28.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Trenton fell to −32.1 °C on 4 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2023&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "TRENTON 2023-02-04 Min Temp -32.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Trenton measured about 107 mm in June–August 2025 and 23 days at 30 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "TRENTON 2025 daily rows: June–August Total Precip sums to 106.5 mm on 92 days; 23 days with Max Temp at or above 30",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of 124 km/h at Point Petre on 23 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6156559&Year=2022&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "POINT PETRE (AUT) 2022-12-23 Spd of Max Gust 124",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Highest air-quality index level in Kingston and Belleville, 5–7 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "Air quality also hit the highest level in Kingston and Belleville, Ontario.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "More than 500 km of shoreline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_County,_Ontario",
+    "quote": "with over 500 kilometres (310 mi) of shoreline",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Three former towns and villages and seven townships merged on 1 January 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_County,_Ontario",
+    "quote": "On January 1, 1998, the Town of Picton, the villages of Bloomfield and Wellington, and the townships of",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lake on the Mountain sits nearly 62 m above the bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_on_the_Mountain_Provincial_Park",
+    "quote": "is located nearly 62 metres (203 ft) above the Bay of Quinte",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Hillier clay loam is thin, with limestone and shale gravel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_County_wine",
+    "quote": "this soil is thin and composed mostly of a mix of limestone and shale gravel",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "First commercial European-variety vineyard, Waupoos, 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_County_wine",
+    "quote": "established the first commercial vinifera vineyard for their Waupoos Estates Winery in 1993",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Dune system about 8 km long, dunes up to 25 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandbanks_Provincial_Park",
+    "quote": "Some dunes can reach 25 metres (82 ft) high. The dune system stretches roughly eight kilometres",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Sand buried the West Point Road in 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sandbanks_Provincial_Park",
+    "quote": "In 1881, the West Point Road was buried under 30 metres (98 ft) of sand",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "More than 300 bird species; 560 ha; observatory since 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_Point_Bird_Observatory",
+    "quote": "Over 300 species of birds have been recorded at Prince Edward Point.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "More than 75 canning factories, 1882–1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wellington,_Ontario",
+    "quote": "more than 75 canning factories operated in Prince Edward County from 1882 to 1996",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "About 20 Mohawk families landed in May 1784",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tyendinaga_Mohawk_Territory",
+    "quote": "On May 22, 1784, about 20 Mohawk families, comprising a total of 100-125 individuals, arrived in the area",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Murray Canal begun 1882, finished 1889",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Murray_Canal",
+    "quote": "Construction was begun in 1882 and because of problems with unstable banks it took until 1889 to complete the canal.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Waupoos is linked with the Ojibwe word for rabbit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Waupoos,_Ontario",
+    "quote": "associated with the Ojibwe word waabooz, meaning \"rabbit\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Al Purdy moved to Roblin Lake in 1957 and built an A-frame",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Al_Purdy",
+    "quote": "where they built an A-frame cottage, and this became his preferred location for writing",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The Picton hospital has 18 inpatient beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quinte_Health",
+    "quote": "has 18 inpatient beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Level 3 low-water condition declared 3 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.quinteconservation.ca/news/posts/2025-09-03-low-water-level-3/",
+    "quote": "QUINTE CONSERVATION DECLARES LEVEL 3 LOW WATER CONDITION",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Shoreline washout along County Road 12 in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://pictongazette.ca/post/municipality-stops-short-of-declaring-emergency-in-relation-to-flooding",
+    "quote": "A washout of shoreline along County Rd 12 on Athol Bay in 2019.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Emergency department in Picton is open around the clock",
+    "verdict": "supported",
+    "sourceUrl": "https://southeasthealthline.ca/displayService.aspx?id=153113",
+    "quote": "open 24 hours a day, 7 days a week",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "in November the order of the nights reverses, 1.5 °C at the point and −1.5 °C at Trenton",
+    "now": "by November the point is the milder place at night, 1.5 °C against −1.5 °C at Trenton",
+    "why": "The sentence compared May afternoons with November nights and called it a reversal of the nights; May nights were 7.0 and 7.3 °C."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "High water on Lake Ontario and the Bay of Quinte in 2017 and 2019 flooded low shoreline, roads and boat launches; the County declared an emergency in 2017, and in August 2019 about a third of Sandbanks Provincial Park was reported under water. Inland ground is far less exposed.",
+    "now": "Rising water on Lake Ontario and the Bay of Quinte led the County to declare an emergency in May 2017. High water returned in 2019, more slowly, and no emergency was declared. Low shoreline carries the risk; inland ground is far less exposed.",
+    "why": "The Sandbanks figure could not be repeated in a new search; the 2017 emergency and 2019 decision were confirmed by several local reports."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Quinte Conservation had its watershed at a Level 3 low-water condition, its severe-drought stage, in October 2025 as residents reported dry wells.",
+    "now": "Quinte Conservation declared a Level 3 low-water condition, which it describes as severe drought, on 3 September 2025 and still had it in force in early November.",
+    "why": "Exact dates found in the conservation authority’s notices; residents’ dry-well reports could not be confirmed as stated."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "high water and strong winds in 2019 washed out shoreline along County Road 12 on Athol Bay, closing it to through traffic. A shoreline management plan followed for the County after the 2017 and 2019 high water.",
+    "now": "the Picton Gazette pictured a washout of the shoreline along County Road 12 on Athol Bay during the high water of 2019. Ask about past erosion before buying a waterfront lot.",
+    "why": "The road closure and the plan’s cause could not be repeated; the washout was confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "local reporting describes prices as out of reach for most households.",
+    "now": "CBC News reported in March 2025 that a lack of affordable housing was pricing young service workers out.",
+    "why": "The “most households” wording could not be confirmed; replaced with an attributed, dated report."
+   },
+   {
+    "field": "place.liveSignals.note (flights)",
+    "was": "when Pascan Aviation paused service in January 2023, so flying usually means a trip toward Toronto.",
+    "now": "when Pascan Aviation paused service in January 2023; unless flights have resumed, flying means a longer trip, usually toward Toronto.",
+    "why": "The source records a pause of undetermined length, not a permanent end."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Largest community and seat of the County council, at the head of Picton Bay",
+    "now": "Largest community and former county seat, at the southwestern end of Picton Bay",
+    "why": "The article calls Picton the former seat."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "the grapes the region was planned around.",
+    "now": "the grapes an early advocate argued would suit its cool climate and limestone.",
+    "why": "The source credits this idea to one advocate, Geoff Heinricks, not to a regional plan."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "a crossing has run here since 1802.",
+    "now": "a ferry crossing was first set up here in 1802.",
+    "why": "The source says early services were sporadic."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "at an elevation of about 347 m: on a plateau known for lake-effect snow.",
+    "now": "at an elevation of about 347 m, on a plateau known for lake-effect snow.",
+    "why": "Punctuation."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 155 cm a season at Trenton (1991–2020), though it does not usually lie deep: the average February depth there is 9 cm.",
+    "now": "about 155 cm a season at Trenton (1991–2020) and between 145 and 182 cm at stations in the County in older normals, though at Trenton it does not usually lie deep: the average February depth is 9 cm.",
+    "why": "Adds the County’s own station figures."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the two County stations with snowfall normals have only 1981–2010 figures, 145 cm and 180 cm.",
+    "now": "the County stations found have only 1981–2010 snowfall normals: about 145 cm at Mountainview, 180 cm at Cressy and 182 cm at Picton.",
+    "why": "Picton also has a 1981–2010 snowfall normal."
+   },
+   {
+    "field": "profile.confidenceNotes (sources)",
+    "was": "Flood, drought, vine-burying, barley-trade and housing details",
+    "now": "Flood, shoreline, drought, vine-uncovering, barley-trade, emergency-care and housing details",
+    "why": "Matches the remaining search-based details."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "Canada’s environment department expects such trends, with longer growing seasons and more heatwaves, to continue.",
+    "now": "Canada’s environment department lists longer growing seasons and more heatwaves among the effects of climate change.",
+    "why": "The source lists impacts; it does not say these station trends will continue."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "uncover them around the end of April.",
+    "now": "uncover them in late April or early May.",
+    "why": "Sources give a window, not a single date."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "and by October Quinte Conservation was reporting its most severe low-water level.",
+    "now": "and in September Quinte Conservation declared a Level 3 low-water condition, which it describes as severe drought.",
+    "why": "Date of the declaration was 3 September 2025."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "began settling the peninsula in 1784. The same year about 20 Mohawk families",
+    "now": "settled the peninsula in the 1780s. In May 1784 about 20 Mohawk families",
+    "why": "Sources give the 1780s, or 1783 at Waupoos, not 1784, for the peninsula."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "until the American tariff of 1890 undercut the trade.",
+    "now": "until the trade, already slowing, was undercut by the American tariff of 1890.",
+    "why": "A local history says the decline began before the tariff."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "which leaves about one in six as second homes, rentals or empty.",
+    "now": "which leaves about one in six as holiday homes, short-term lets or empty.",
+    "why": "Ordinary rentals count as occupied by usual residents."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "on 9 May 2017, lifted that July.",
+    "now": "in May 2017.",
+    "why": "Reports give 8 and 9 May for the declaration, and the lifting date could not be confirmed (one report points to 22 June)."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "closed in 1985",
+    "now": "closed in the mid-1980s",
+    "why": "Wikipedia’s Wellington article gives 1985 and its Central Ontario Railway article 1984."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "In the dry summer of 2025 a winemaker told CBC News of watering vines by hand.",
+    "now": "(removed)",
+    "why": "It rested on a single search-result title that was never opened."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Canada maps plant hardiness with its own formula, so zone numbers may differ.",
+    "now": "Canada maps plant hardiness with its own formula, and the official Canadian zone for the County could not be opened, so its number may differ.",
+    "why": "The note did not say that the federal map had not been checked."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About a third of Sandbanks Provincial Park was under water in August 2019",
+    "why": "Search snippet that a repeat search did not reproduce; a safety and water claim."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Residents reported dry wells in October 2025",
+    "why": "The notices ask residents to report dry wells; no opened or repeated source says how many did."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "County Road 12 was closed to through traffic; a shoreline management plan followed the high water",
+    "why": "Search snippets that could not be repeated."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The LeVescounte Mounds in the County are about 2,000 years old",
+    "why": "Sources conflict on the place: Wikipedia’s Point Peninsula article puts the LeVesconte mound at Campbellford, outside the County."
+   }
+  ]
  }
 }

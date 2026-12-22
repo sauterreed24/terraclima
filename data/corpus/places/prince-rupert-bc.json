@@ -10,22 +10,21 @@
   "name": "Prince Rupert",
   "lat": 54.315,
   "lon": -130.3208,
-  "elevationM": 35,
-  "reliefContext": "Kaien Island at the foot of the Coast Mountains' fjord country; one of the wettest places in North America.",
-  "biome": "Coastal temperate rainforest",
-  "koppen": "Cfb (hyper-oceanic)",
+  "elevationM": 40,
+  "reliefContext": "Prince Rupert spreads along the northwestern shore of Kaien Island, just north of the mouth of the Skeena River and joined to the mainland by a short bridge. The island’s central ridge rises to Mount Hays, 708 m, with the Coast Mountains to the east, while Digby Island on the seaward side shelters the harbour.",
+  "biome": "Coastal temperate rainforest of western hemlock, Sitka spruce, western redcedar and amabilis fir, with muskeg and stunted shore pine where the ground stays wet",
+  "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
-   "fjord-inlet",
    "cool-summer-maritime"
   ],
   "drivers": [
    "orographic-lift",
    "marine-layer"
   ],
-  "summaryShort": "Canada's rainiest city — well over 2,000 mm of annual precipitation and a fjord-harbor climate that stays between 2 and 16°C year-round.",
-  "summaryImmersive": "Prince Rupert sits on Kaien Island near the mouth of the Skeena River, where Pacific storms meet the Coast Mountains. It is one of the wettest and cloudiest cities in Canada. Well over 2000 mm of precipitation falls in a year, rain comes in every month, and October and November are the wettest. The ocean keeps the temperature in a narrow range: winter afternoons reach about 6°C and nights hover around freezing, while summer afternoons reach only about 16°C. Snow is light and soon washed away. Rainforest of cedar, hemlock and spruce comes down to the water. People who need sun find the grey months hard.",
-  "whyDistinct": "Direct Pacific exposure plus Coast Mountain orographic lift produces extreme precipitation; fjord positions buffer temperature.",
+  "summaryShort": "A rail-and-container port on a rainforest island, where Pacific storms meet the Coast Mountains and an August afternoon averages about 17 °C.",
+  "summaryImmersive": "On 28 December 2025 the airport gauge caught 126 mm of rain, and another 69 mm the next day; flooding then closed the one highway out. That is Prince Rupert’s climate at full stretch, but the ordinary version is wet too. The gridded record gives about 2,108 mm a year, and the older gauges in and around the city caught more. October and November are wettest; June and July, at just under 100 mm each, are the driest months. The sea keeps the range narrow: winter afternoons average near 6 °C with nights just below freezing, and summer afternoons near 16 °C. Hemlock, spruce and cedar cover the slopes, and muskeg fills the hollows. The city works as a port, with trains, container ships, fishing boats and ferries to Haida Gwaii and Alaska. The price is grey weather, a long road to Terrace and a worn-out water system.",
+  "whyDistinct": "Rain here depends on how far you stand from the open coast. The airport, on Digby Island to seaward, averaged about 2,619 mm a year in the 1981–2010 normals; three gauges on the city side, roughly 7 to 13 km to the east, averaged between about 2,940 and 3,060 mm. The likely reason is lift: moist Pacific air starts to climb over Kaien Island’s ridge and the Coast Mountains behind it. The same ocean holds the seasons close together, with about 12 °C between the average afternoon of the coldest month and that of the warmest. When the flow turns and Arctic air drains from the northeast, the rain stops, the sky clears and the temperature drops well below freezing.",
   "climate": {
    "tempHighC": [
     4.6,
@@ -102,61 +101,78 @@
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Organic over bedrock / thin till",
+   "texture": "Organic muskeg soils over glaciomarine clay, some glacial till and bedrock",
    "drainage": "poor",
    "phRange": [
     4.4,
     5.4
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Kaien Island is mostly damp muskeg over solid bedrock, chiefly amphibolite. Glaciomarine clays have weathered into organic soils called fibrisols, with some glacial till, colluvium and alluvium. The pH range is an editor’s estimate for wet, peaty rainforest ground, not a published local figure; test before planting. Early railway builders found the ground costly to develop."
   },
   "growability": {
    "score": 30,
    "hardinessZone": "7b",
    "growsWell": [
-    "Moss-tolerant",
-    "Cool brassicas"
+    "Kale, cabbage and other cool-season brassicas",
+    "Lettuce and spinach",
+    "Peas",
+    "Potatoes in raised, well-drained beds",
+    "Salmonberry and salal, both native to the island’s forest"
    ],
    "tricky": [
-    "Almost everything heat-loving"
-   ]
+    "Tomatoes, peppers, squash and maize outdoors, with only about 383 growing degree days (base 10 °C) a year",
+    "Anything that rots in waterlogged peat",
+    "Fruit that needs sun and warmth to ripen, when the warmest month averages about 17 °C in the afternoon"
+   ],
+   "orchard": "There is no evidence here of commercial orchards on the island, and the numbers argue against them: about 383 growing degree days a year, wet peaty soil and rain on most days. Terrace, inland up the Skeena, is where the region’s settlers grew apples, pears, plums and cherries.",
+   "homeGarden": "Work with cool-season crops in raised beds, with drainage as the first job and a greenhouse or tunnel for anything that wants heat. The grid gives about 220 frost-free days, but the airport’s 1981–2010 normals give 161, from an average last frost on 3 May to a first on 12 October, so plan for the shorter season on open ground."
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls in every month, about 96 mm even in June, and the longest dry spell of an average year lasts about 14 days, so the rainforest around the city rarely dries enough to carry fire."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 28–29 December 2025 the airport recorded about 194 mm of rain in two days, and flooding then closed Highway 16 between Prince Rupert and Terrace; access was restored by 31 December. In the editor’s reading the hazard lies mostly in streams, slopes and the road, as the city sits on a rocky island above the sea."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Dry spells are rare but real: from 2 May to 4 June 2015 the airport logged only about 2.4 mm, with one day’s reading missing. The larger water worry is pipes, since the city declared a local emergency over main breaks on 17 December 2022."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day in the record passes 35 °C. The airport reached 31.1 °C on 18 June 2004, and its newer station read 30.0 °C on 27 June 2021."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −11 °C in the station-corrected record. Arctic outbreaks go lower: the airport fell to −24.4 °C on 4 January 1965 and −19.2 °C on 17 January 2012."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Frequent rain and Pacific air clear the sky for most of the summer, with about 341 mm falling from June to August. Smoke from fires elsewhere in the province can still arrive, but no local count of smoke days was found, so this level is an editorial estimate."
    },
    "storm": {
     "level": "high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Pacific gales are a normal part of the cold half of the year. The airport’s strongest gust from 1962 to 1996 was 137 km/h, on 28 November 1968; the newer station recorded 106 km/h on 27 April 2015 and 100 km/h on 5 November 2026."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "On 22 November 1957 a debris avalanche after heavy rain buried three houses below Mount Oldfield and killed seven people. In March 2026 a landslide derailed a train near Port Edward, and an early slide at the North Pacific Cannery killed at least nine people."
    },
    "coastal": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Lax Kw’alaams, about 27 km up the coast, is losing shoreline at a consistently high rate to rising sea level, storm surges and wind. This is also a tsunami coast: an advisory covered British Columbia after the Kamchatka earthquake of July 2025, with waves forecast under 30 cm. Docks and low waterfront are the exposed parts."
    }
   },
   "scores": {
@@ -169,100 +185,956 @@
   },
   "liveSignals": {
    "costPressure": 38,
-   "accessFriction": 78,
-   "note": "Skeena-end port with notoriously dark, wet weather (about 2,100 mm a year, ~110 sun-days), small economy, and limited specialty-medical access — care often requires Terrace or Vancouver.",
+   "accessFriction": 60,
+   "note": "Prince Rupert is a city of 12,300 (2021) with its own hospital, though a shortage of doctors closed its emergency department on several nights in March 2024, so check the current service. The 78-bed regional hospital is in Terrace, about 150 km away by Highway 16, a road that storms can close. The airport is on Digby Island, reached by ferry, with scheduled flights to Vancouver; ferries and a train three times a week add other ways out. The cost figure is an editor’s estimate within Canada: the population fell from its early-1990s peak, but port growth and a large bill for replacing old water mains pull the other way.",
    "sources": [
     {
-     "label": "ECCC normals — Prince Rupert",
-     "url": "https://climate.weather.gc.ca/"
+     "label": "Wikipedia — Prince Rupert, British Columbia (population, airport, ferries, rail)",
+     "url": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia"
     },
     {
-     "label": "Climate Atlas of Canada — gridded projections and normals",
-     "url": "https://climateatlas.ca/"
+     "label": "Wikipedia — Ksyen Regional Hospital, Terrace",
+     "url": "https://en.wikipedia.org/wiki/Ksyen_Regional_Hospital"
+    },
+    {
+     "label": "Wikipedia — Prince Rupert Airport",
+     "url": "https://en.wikipedia.org/wiki/Prince_Rupert_Airport"
+    },
+    {
+     "label": "Global News — Prince Rupert emergency department closed for a third night, March 2024 (search result)",
+     "url": "https://globalnews.ca/news/10372504/prince-rupert-emergency-department-closed-third-night"
+    },
+    {
+     "label": "The Northern View — local state of emergency over water breaks, December 2022 (search result)",
+     "url": "https://www.thenorthernview.com/news/local-state-of-emergency-declared-by-prince-rupert-city-council-5997569"
     }
    ]
   },
   "relocationFit": [
-   "hyper-maritime devotees"
+   "port, rail and marine work",
+   "people who like cool summers",
+   "anglers and boaters",
+   "regional city with its own hospital"
   ],
   "travelFit": [
-   "Skeena fishing",
-   "BC Ferries terminus"
+   "ferries to Haida Gwaii and Alaska",
+   "Khutzeymateen grizzly tours",
+   "salmon-cannery history",
+   "Northwest Coast art and history",
+   "rail journey to Jasper"
   ],
-  "whoWouldLove": "Those who want to live in a coastal cloud.",
-  "whoMightNot": "Sun-needing humans.",
-  "confidence": "high"
+  "whoWouldLove": "People drawn to boats, fishing, rainforest and port work, who like a cool 16 °C summer afternoon and can enjoy a wet week as much as the bright one that follows.",
+  "whoMightNot": "Anyone whose mood depends on winter sun, anyone who wants tomatoes and warm evenings, and anyone who needs frequent specialist care or a road that stays open in every storm.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Terrace, BC",
+    "note": "About 114 km east-northeast, up the Skeena behind the coast. Its airport’s 1991–2020 normals give July afternoons near 21.5 °C, January nights near −5 °C and about 1,338 mm a year, roughly half of what Prince Rupert’s airport gauge caught in 1981–2010. Snow is the other difference: about 328 cm a year against about 92 cm."
+   },
+   {
+    "placeId": "haida-gwaii-bc",
+    "label": "Haida Gwaii, BC",
+    "note": "About 165 km southwest, across Hecate Strait. The grid shows a slightly milder version of the same ocean climate: winter nights near 2 °C rather than just below freezing, about 256 frost-free days against 220, and about 2,025 mm of precipitation a year."
+   },
+   {
+    "label": "Ketchikan, Alaska",
+    "note": "About 142 km northwest, over the border on Revillagigedo Island. Its airport’s 1991–2020 normals give about 3,798 mm of precipitation a year, wetter than any Prince Rupert gauge, with July afternoons a little warmer, near 18 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Prince Rupert",
+    "role": "hub",
+    "population": "12,300 (2021)",
+    "note": "Incorporated on 10 March 1910 as the Pacific end of the Grand Trunk Pacific Railway; it holds the region’s port, hospital, ferry terminals and rail station."
+   },
+   {
+    "name": "Port Edward",
+    "role": "town",
+    "population": "470 (2021)",
+    "note": "About 11 km south, near the mouth of the Skeena, on the mainland side; the preserved North Pacific Cannery stands within the district."
+   },
+   {
+    "name": "Metlakatla",
+    "role": "village",
+    "note": "Ts’msyen village about 8 km west-northwest at Metlakatla Pass, which was designated a National Historic Site in 1972."
+   },
+   {
+    "name": "Lax Kw’alaams",
+    "role": "village",
+    "population": "1,000 (2016)",
+    "note": "Formerly Port Simpson, about 27 km north-northwest and reached only by ferry or water taxi; the Hudson’s Bay Company moved its fort here in 1834."
+   },
+   {
+    "name": "Dodge Cove",
+    "role": "village",
+    "population": "40 (2021)",
+    "note": "Small community on Digby Island, across the harbour from the city and on the same island as the airport."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Museum of Northern British Columbia",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Housed in a large cedar longhouse and founded in 1924, it concentrates on the art and history of the Ts’msyen, Haida, Tlingit and Kwakwaka’wakw."
+   },
+   {
+    "label": "Tour the North Pacific Cannery",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A salmon cannery founded in 1889, about 15 km south-southeast near Port Edward; 25 buildings can be toured, including the canning loft and the bunkhouses. It closed as a plant in 1981."
+   },
+   {
+    "label": "Watch grizzlies in the Khutzeymateen",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Protected in 1994 as Canada’s first area created specifically for grizzly bears, northeast of the city. People go with guided boat or floatplane tours and watch from the water, because going ashore is forbidden."
+   },
+   {
+    "label": "Paddle and walk at Diana Lake",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A 233 ha provincial park about 14 km southeast, off Highway 16, with a creekside nature trail through rainforest and the MacDonald Trail, which crosses blanket bogs on the way up MacDonald Peak. The park has no drinking water, so carry your own."
+   },
+   {
+    "label": "Ride the train up the Skeena",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Via Rail’s train leaves three times a week for Jasper by way of Terrace and Prince George, runs in daylight and stops overnight in Prince George."
+   },
+   {
+    "label": "Cross to Haida Gwaii or Alaska by ferry",
+    "kind": "water",
+    "season": "year-round",
+    "note": "BC Ferries sails to Haida Gwaii and to Port Hardy, and Alaska Marine Highway ferries serve Ketchikan and beyond. Check current sailings, which change with the season."
+   },
+   {
+    "label": "Stop at Exchamsiks River Provincial Park",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 67 km east on the north bank of the Skeena; mostly easy trails run under one of the last known unlogged stands of coastal old-growth Sitka spruce and salmonberry."
+   }
+  ]
  },
  "experience": {
-  "feel": "Prince Rupert feels like Canada's rainiest city made habitable — well over 2,000 mm of annual precipitation where Pacific storms slam the Coast Mountains, summer highs rarely exceed 18°C, fog and drizzle define the sensory character, and the Skeena-end harbor keeps temperatures between 2 and 17°C year-round.",
+  "feel": "Mild, damp and dim, with the sea never far off. Afternoons average about 5 °C in December and 17 °C in August, humidity sits above 80% in every month, and about 2,108 mm of rain and melted snow falls in the gridded record.",
   "seasons": {
-   "winter": "Mild and soaking — highs near 5°C, nights near 0°C, and rain that falls as steady drizzle rather than bursts; snow at sea level is rare.",
-   "spring": "Still wet, brightening — highs climbing through the single digits, salmon season beginning on the Skeena, and the first clear afternoons that reveal the fjord country.",
-   "summer": "Cool and overcast — highs near 17°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
-   "autumn": "The big rains return — October can exceed 380 mm, gales rake Kaien Island, and the historic cannery character reasserts itself."
+   "winter": "Afternoons near 6 °C and nights near −0.4 °C, with about 628 mm of precipitation from December to February. Most falls as rain, but snow does come: the airport averaged about 92 cm a year in 1981–2010, usually melting within days. The December solstice brings little more than seven hours of daylight.",
+   "spring": "Afternoons rise from about 7 °C in March to 13 °C in May, and nights stay cool. Rain eases to about 102 mm in May, which was also the sunniest month at the airport, with about 171 hours in the 1981–2010 normals.",
+   "summer": "Afternoons average about 16 °C and nights about 10 °C. June and July are the driest months, at about 96 and 98 mm; August is already wetter, near 147 mm. The airport reached 25 °C on only 25 days between May 1962 and March 2006.",
+   "autumn": "Rain builds quickly, from about 207 mm in September to about 254 mm in October and 251 mm in November, the wettest pair of the year. Gales return, and afternoons slip from about 15 °C to 8 °C."
   },
-  "travelerFit": "Visitors come for Skeena fishing, BC Ferries gateway trips, and the experience of hyper-maritime North Coast life.",
-  "residentFit": "It rewards hyper-maritime devotees who accept ~110 sun-days a year and Terrace or Vancouver for specialty care.",
-  "texture": "A real-tradeoff place: access friction and limited specialty medical access dominate — sun-needing humans need a different atlas pin."
+  "travelerFit": "It suits travellers who come for the journey as much as the town: ferries to Haida Gwaii and Alaska, the Skeena train, grizzly tours to the Khutzeymateen and a preserved cannery village. Pack for rain in any month.",
+  "residentFit": "It suits people with work at the port, on the water or in the region’s services, who want a small city with a hospital and an airport and can live with long grey spells, one highway and patchy access to specialists.",
+  "texture": "The harbour that made the city is deep, sheltered and free of ice, and the same mountains and ocean that shape it bring the rain, the slides and the closed road. Prosperity has come and gone with fish, pulp and freight, and the port has grown while the pipes under the streets grew old."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Prince Rupert 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Prince Rupert airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature corrected to GHCN-Daily CAN01066481 (Prince Rupert A, 8.4 km, 15 overlapping years); precipitation not corrected.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Prince Rupert A (airport)",
+    "kind": "eccc",
+    "note": "About 2,619 mm and 92 cm of snowfall a year; sunshine, frost dates, gusts and extremes. Based on observations to 2006.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066481&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Prince Rupert Mont Circ",
+    "kind": "eccc",
+    "note": "About 3,060 mm a year on the northeastern side of the city.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066488&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Prince Rupert R Park",
+    "kind": "eccc",
+    "note": "About 2,943 mm a year; shorter record, to 1997.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066492&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Prince Rupert Shawatlans",
+    "kind": "eccc",
+    "note": "About 3,027 mm a year; shorter record, to 1999.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066493&dispBack=0"
+   },
+   {
+    "label": "ECCC — daily data, Prince Rupert (airport station since 2010), 2025 file",
+    "kind": "eccc",
+    "note": "126 mm on 28 December and 69 mm on 29 December 2025; the same address with other years gives 2011–2026.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2025&Month=1&Day=1&timeframe=2"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Prince Rupert A (CAN01066481), 1962–2006",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01066481.csv"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Terrace",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1068130&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ketchikan Intl AP (USW00025325)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00025325.csv"
+   },
+   {
+    "label": "Wikipedia — Prince Rupert, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Kaien Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaien_Island"
+   },
+   {
+    "label": "Wikipedia — Port of Prince Rupert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Prince_Rupert"
+   },
+   {
+    "label": "Wikipedia — Grand Trunk Pacific Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Trunk_Pacific_Railway"
+   },
+   {
+    "label": "Wikipedia — Charles Melville Hays",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Melville_Hays"
+   },
+   {
+    "label": "Wikipedia — Tsimshian",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tsimshian"
+   },
+   {
+    "label": "Wikipedia — Metlakatla, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metlakatla,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Lax Kwʼalaams",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lax_Kw%CA%BCalaams"
+   },
+   {
+    "label": "Wikipedia — Port Edward, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Edward,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — North Pacific Cannery National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Pacific_Cannery_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Khutzeymateen Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Khutzeymateen_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Diana Lake Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diana_Lake_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Exchamsiks River Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Exchamsiks_River_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Museum of Northern British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Museum_of_Northern_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Jasper–Prince Rupert train",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jasper%E2%80%93Prince_Rupert_train"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 16",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_16"
+   },
+   {
+    "label": "Wikipedia — Digby Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Digby_Island"
+   },
+   {
+    "label": "Wikipedia — Terrace, British Columbia (agriculture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Terrace,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — 2025 Kamchatka earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Kamchatka_earthquake"
+   },
+   {
+    "label": "Wikipedia — Ksyen Regional Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ksyen_Regional_Hospital"
+   },
+   {
+    "label": "Terrace Standard — sole survivor of the 1957 Prince Rupert mudslide has died (search result)",
+    "kind": "other",
+    "url": "https://www.terracestandard.com/news/miracle-baby-sole-survivor-of-1957-prince-rupert-mudslide-has-died/"
+   },
+   {
+    "label": "Global News — torrential rain shuts highways on B.C.’s north coast, December 2025 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/11594453/torrential-rain-bc-highways-north-coast/"
+   },
+   {
+    "label": "CTV News — mudslide derailment shuts rail line serving Prince Rupert port, March 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.ctvnews.ca/vancouver/article/mudslide-derailment-shuts-down-rail-line-serving-prince-rupert-port/"
+   },
+   {
+    "label": "The Northern View — local state of emergency over water main breaks, December 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.thenorthernview.com/news/local-state-of-emergency-declared-by-prince-rupert-city-council-5997569"
+   },
+   {
+    "label": "Canada’s Changing Climate Report 2019, Figure 7.16 — relative sea-level change along Canadian coasts (search result)",
+    "kind": "other",
+    "url": "https://changingclimate.ca/CCCR2019/chapter/7-0/7-5/7-5-2/7-5-2-4/figure-7-16-4/"
+   },
+   {
+    "label": "CBC News — staffing closures at the Prince Rupert emergency department (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-bc-hospital-er-staffing-wait-epileptic-seizure-1.7149965"
+   },
+   {
+    "label": "Global News — Prince Rupert emergency department closed for a third night, March 2024 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/10372504/prince-rupert-emergency-department-closed-third-night"
+   },
+   {
+    "label": "CBC News — water main crisis puts Prince Rupert under boil-water notice (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/prince-rupert-bc-boil-water-main-breaks-1.7000126"
+   },
+   {
+    "label": "Global News — B.C. north coast highways reopening after flooding, December 2025 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/11595615/bc-flooding-highway-reopening-haida-gwaii-north-coast"
+   },
+   {
+    "label": "Wikipedia — Prince Rupert Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Rupert_Airport"
+   },
+   {
+    "label": "Wikimedia Commons — Panorama over Cow Bay Marina (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_over_Cow_Bay_Marina_-_Prince_Rupert_-_British_Columbia_-_Canada.jpg"
+   },
+   {
+    "label": "City of Prince Rupert — Boil water notice in effect, 1 November 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.princerupert.ca/node/1655"
+   },
+   {
+    "label": "City of Prince Rupert — Boil water notice to continue 4–6 weeks, January 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.princerupert.ca/node/1486"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Prince Rupert airport; precipitation is uncorrected. The grid’s 2,108 mm a year is about 20% below the airport’s 1981–2010 normal of 2,619 mm and further below the city gauges, so read it as a cautious figure: a 1 km cell and sparse stations can miss local rain, and the periods differ. The newer airport station averaged about 2,421 mm in 2019–2025, its most complete recent years. No 1991–2020 normals are published for Prince Rupert. The Köppen code is Cfb, with exactly four months averaging 10 °C or more, so it lies close to the cooler Cfc. The hardiness zone is an editor’s estimate, not the Canadian federal map value, which was not opened: airport lows averaged about −14 °C in 1996–2005, which fits 7b, but the grid’s −11 °C would suggest 8a. Soil pH, scores and risk levels are editorial. The 1957 slide, the 2025 road closure, the 2026 derailment, the water emergency and boil-water notices, the emergency-department closures and the national sea-level range rest on search results.",
   "climateChange": {
-   "outlook2050": "Slightly warmer, more erratic.",
-   "outlook2100": "Sea level pressing harbor.",
+   "outlook2050": "No downscaled projection for Prince Rupert is used here. The measured direction is towards milder winters: at the airport, December–February nights averaged about −2.2 °C in 1963–1982 and about −0.6 °C in 1984–2003. More of the winter’s precipitation is therefore likely to arrive as rain, while cold snaps such as January 2012 still occur.",
+   "outlook2100": "No confirmed local figure is given here. Canada’s 2019 climate assessment puts relative sea-level change along the country’s coasts by 2100, under high emissions, anywhere from a fall of 84 cm to a rise of 93 cm, depending largely on whether the land itself is rising or sinking. Any rise at Prince Rupert would reach docks and low waterfront first.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "Airport December–February lows rose about 1.6 °C between 1963–1982 and 1984–2003."
+    },
+    {
+     "variable": "Relative sea level",
+     "direction": "up",
+     "note": "Rising sea level is already named as a cause of rapid shoreline erosion at Lax Kw’alaams, about 27 km to the north; no local projection was confirmed."
+    },
+    {
+     "variable": "Summer afternoons",
+     "direction": "up",
+     "note": "The grid’s June–August afternoons ran about 0.1 °C warmer in 1996–2025 than in 1991–2020, a small change."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "down",
+     "note": "About 4% less in 1996–2025 than in 1991–2020 in the grid; too short a comparison to call a trend."
     }
    ],
-   "resilienceNote": "Temperature regime remarkably stable."
-  }
+   "resilienceNote": "Cool summers and plentiful rain protect the city from most heat and fire. Its weak points are physical links: steep wet slopes, a highway and railway squeezed beside the Skeena, and ageing water mains. A storm like that of December 2025 tests all of them at once."
+  },
+  "deepSections": [
+   {
+    "id": "four-gauges",
+    "title": "Four rain gauges, one wet city",
+    "paragraphs": [
+     "Ask how much it rains in Prince Rupert and the answer depends on the gauge. In the 1981–2010 normals the airport on Digby Island averaged about 2,619 mm a year. The Mont Circ gauge, about 10 km to the east-northeast, averaged about 3,060 mm, roughly 17% more. Two other city-side gauges, listed as R Park and Shawatlans, fell between them, though their records are shorter.",
+     "The pattern fits lift. Pacific air reaches Digby Island almost at sea level, then meets Kaien Island’s ridge and the Coast Mountains. That explanation is inferred from terrain and the gauges, not from a dedicated study. The atlas grid, at about 2,108 mm, is drier than all four, partly because its period is later and partly because a smooth 1 km map can miss local rain.",
+     "Rain is also frequent. The airport recorded measurable precipitation on about 244 days in an average year of 1981–2010, and on about 24 days in October alone. Bright sunshine added up to about 1,242 hours a year, from about 171 in May to 32 in December. Dry weeks do come: the grid’s longest dry spell in an average year is about 14 days."
+    ]
+   },
+   {
+    "id": "arctic-air",
+    "title": "When the wind comes from the interior",
+    "paragraphs": [
+     "Most of the year the ocean is in charge, and temperatures barely move: the grid’s average swing between afternoon and night is about 6 °C in both summer and winter. The exceptions come from the northeast, when cold Arctic air from the interior reaches the coast. The rain stops, the sky clears, and the city feels a different kind of winter for a few days.",
+     "The airport’s lowest reading, −24.4 °C, came on 4 January 1965. The newer station fell to −19.2 °C on 17 January 2012 and to −17.8 °C on 26 December 2021. In an ordinary year the coldest night is closer to −11 °C in the station-corrected record. Heavy snow is possible too: about 40 cm fell at the airport in a single day on 20 January 1973.",
+     "A winter emergency can also be a plumbing one. On 17 December 2022 the council declared a local state of emergency after a run of water main breaks; the airport reached −16.3 °C three days later, though no source opened here blames the cold. Boil-water notices have followed: one ran from late November 2024 into 2025, and another, for the whole city, took effect on 1 November 2025 because of work to replace the mains. Before buying or renting, ask the city about current notices and which mains have been replaced."
+    ]
+   },
+   {
+    "id": "one-road",
+    "title": "One road and a steep valley",
+    "paragraphs": [
+     "Prince Rupert is the end of the line. Highway 16 follows the Skeena for about 150 km to Terrace through the Coast Mountains, and the railway shares the valley. When a storm stalled over the coast on 28–29 December 2025, the airport recorded about 194 mm in two days. Flooding then closed the highway in both directions between the two cities, and access was restored by 31 December.",
+     "Slopes are the older danger. On 22 November 1957, after hours of heavy rain, a debris avalanche came down below Mount Oldfield, buried three houses and killed seven people. On 16 March 2026 a mudslide derailed a freight train near Port Edward. Anyone choosing a lot should look uphill as well as at the view, and ask the city what is known about the slope.",
+     "The other ways out depend on water or weather. The airport lies on Digby Island, so airline passengers begin or end the trip with a ferry ride; seaplanes to nearby villages use Seal Cove, on the city’s own island. BC Ferries and the Alaska Marine Highway sail from the city, and a passenger train runs three times a week. It makes sense to keep some food, medicine and slack in your plans for the days when the road is shut."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Prince Rupert occupies Kaien Island where Pacific storms hit the Coast Mountains at the Skeena mouth. Orographic lift wrings out some of the heaviest rain in North America; fjord walls keep temperatures between about 2 and 16°C most of the year. Sunshine hours are few. Fog and low cloud are the visual climate. Terrace, upriver, is a little more interior. The Haida Gwaii crossing is even more oceanic. This is a harbour climate built for fish and rail, not for gardens that want heat.",
-  "immersive": "Rain on Prince Rupert is not an event. It is the default, beading on yellow cedar, filling gutters, turning the harbour into a grey plane under mountains that disappear by noon. Winter rarely commits to a hard freeze; summer rarely commits to 20°C. The air smells of salt, diesel, and wet forest. When the cloud lifts, the fjord is suddenly enormous. People who stay are usually tied to the port, the fishery, or a decision that sun is negotiable. Everyone else is on the ferry or the plane before the next front.",
+  "why": "Prince Rupert stands where moist Pacific air first meets high ground. Digby Island lies to seaward, then Kaien Island with Mount Hays, then the Coast Mountains, so storms begin to drop their rain over the city. The gridded record gives about 2,108 mm a year, and the older city gauges averaged about 3,000 mm. The ocean evens out the year: afternoons average about 5 °C in December and 17 °C in August. Skies are often grey, and autumn is wettest. Inland at Terrace, summers are warmer and winters snowier. Across Hecate Strait, Haida Gwaii is a little milder still. The harbour is deep and stays free of ice, which is why a railway ended here, but the wet peat and bedrock made it a hard place to build.",
+  "immersive": "Rain is the usual background here, dripping from cedar and hemlock, running down the streets towards the harbour and hiding the mountains by the hour. Winter seldom freezes hard for long, and summer seldom passes 20 °C. Low cloud makes the water look wide; then the ceiling lifts and there are islands, ridges and ships at anchor. Working boats, freight trains and ferries give the waterfront its rhythm. A clear northeast wind in January brings the opposite: bright sky, hard frost and a view that reaches far beyond the harbour.",
   "seasons": {
-   "winter": "Mild, dark and drenched — afternoons near 5°C, nights just above freezing, and Pacific storms that bring torrential rain and gales almost continuously; more than 600 mm of rain can fall in the winter months. Snow comes occasionally but rarely lasts. Days are short, barely seven hours of light at the solstice, and the city lights reflect in wet streets.",
-   "summer": "Cool, misty and green — afternoons near 17°C, nights around 11°C, and rain that eases but never quite stops. Sunny days are precious and spectacular, revealing the snowy peaks around the harbour. Cruise ships call, salmon fishing boats crowd the harbour, and humpback whales feed in the channels."
+   "winter": "Dark, mild and wet, with afternoons near 6 °C and nights just below freezing. About 628 mm falls from December to February, mostly as rain, with snow that usually melts within days. Gales come from the southeast. Daylight shrinks to little more than seven hours at the solstice, and now and then Arctic air brings a few days of hard, clear cold.",
+   "summer": "Cool and green, with afternoons near 16 °C and nights around 10 °C. June and July are the driest months, though each still brings just under 100 mm. Clear days show the ridges around the harbour. Cruise ships call, fishing boats work the salmon runs, and wildlife tours leave for whales and grizzly bears."
   },
   "contrasts": [
    {
-    "label": "Terrace (≈145 km E, up the Skeena)",
-    "note": "Inland behind the Coast Mountains, Terrace gets hotter summers and colder, much snowier winters, with roughly half of Prince Rupert's rain."
+    "label": "Terrace (about 114 km east-northeast, up the Skeena)",
+    "note": "Behind the coast, Terrace has warmer summers and much snowier winters, and its airport gauge catches about half as much precipitation as Prince Rupert’s airport did in 1981–2010."
    },
    {
-    "label": "Ketchikan, Alaska (≈150 km N)",
-    "note": "Just across the border, Ketchikan is even wetter, with nearly four metres of rain a year."
+    "label": "Ketchikan, Alaska (about 142 km northwest)",
+    "note": "Over the border, Ketchikan is wetter again, with about 3,798 mm of precipitation a year in its airport’s 1991–2020 normals."
    }
   ],
   "history": [
-   "In April 1912 Charles Melville Hays, the president of the Grand Trunk Railway, boarded the Titanic in Southampton to return to North America. He had been in London trying to raise money to complete his great project, a transcontinental railway across northern Canada ending at a new port called Prince Rupert, which he believed would rival Vancouver and become the gateway to Asia. Hays was among those who died when the ship sank on 15 April. Without his leadership and with costs soaring, the Grand Trunk Pacific was completed in 1914 but soon went bankrupt, and Prince Rupert never became the great city he had dreamed of.",
-   "Kaien Island and the mouth of the Skeena River are the territory of the Ts'msyen, or Tsimshian, people, whose villages and trading networks extended along the coast and up the river for thousands of years. They harvested salmon, eulachon and halibut, and carved towering totem poles and canoes from cedar. In the 1860s a missionary named William Duncan established a model Christian village at Metlakatla, near the future city. In 1905 Hays chose Kaien Island as the terminus of his railway, and the name Prince Rupert, after the first governor of the Hudson's Bay Company, was chosen through a national naming contest.",
-   "Prince Rupert grew as a fishing and canning town, and during the Second World War it became a busy military port, shipping troops and supplies to Alaska and the Aleutian Islands. In the twenty-first century, its deep, ice-free harbour, the closest major port in North America to Asia, has finally begun to fulfil Hays's dream: a container terminal opened in 2007, and the port now ships grain, coal and containers across the Pacific. It is also known as Canada's rainiest city."
+   "People have lived around Prince Rupert Harbour for at least 5,000 years. The Ts’msyen (Tsimshian) kept winter villages on its islands and at Metlakatla Pass, and moved to summer villages on the lower Skeena when the salmon returned. In 1834 the Hudson’s Bay Company moved its fort to what is now Lax Kw’alaams, and nine tribes settled around it. The smallpox epidemic of 1862 killed many; that same year the missionary William Duncan founded a Christian village at Metlakatla. A 2016 genetic study linked people who lived at the harbour 1,000 to 6,000 years ago with members of today’s Ts’msyen communities.",
+   "The city was a railway’s idea. The Grand Trunk Pacific, promoted by Charles Melville Hays, chose Kaien Island for its Pacific terminus, bought about 57 km² of First Nations reserve land and received another 40 km² from the province. Surveying and clearing began in 1906 on muskeg and bedrock. A national contest with a prize of 250 dollars produced the name of Prince Rupert of the Rhine, first governor of the Hudson’s Bay Company, and the city was incorporated on 10 March 1910.",
+   "Hays had been in London seeking money for the railway in April 1912, and he died when the Titanic sank on 15 April. The last spike went in on 7 April 1914, near Fort Fraser, but traffic never matched the plan, and by 1919 the company was bankrupt and in government hands. The grand hotel designed for the waterfront never rose above its foundations. The town lived instead on halibut and salmon, and in the Second World War it became a supply port for Alaska and the Pacific.",
+   "After the war came a pulp mill, sawmills and terminals for grain and coal, and the population peaked at about 18,000 in the early 1990s. In the summer of 1958, anger at police treatment of Indigenous people, after officers beat two young women, turned into a riot of up to 1,000 people. Fishing and forestry both slumped in the 1990s, and the pulp mill on Watson Island went bankrupt in 2001. A container terminal opened in 2007, and the harbour is now Canada’s third-busiest by containers and tonnage; the city counted 12,300 people in 2021."
   ],
-  "deepTitle": "Hays's port",
+  "deepTitle": "Halibut, bears, ferry",
   "deep": [
-   "The contest to name Prince Rupert in 1906 offered a prize of 250 dollars and drew thousands of entries. The winning name was submitted by Eleanor MacDonald of Winnipeg, who suggested honouring Prince Rupert of the Rhine, a nephew of King Charles I and the first governor of the Hudson's Bay Company. Other people had suggested the same name, but she won the prize.",
-   "The North Pacific Cannery at Port Edward, just south of Prince Rupert, operated from 1889 to 1981 and is the oldest surviving salmon cannery village on the west coast of North America. Its workers included Indigenous, Japanese, Chinese and European families, each living in separate housing. It is now a national historic site and museum.",
-   "The Khutzeymateen Grizzly Bear Sanctuary, north of Prince Rupert, was the first area in Canada protected specifically for grizzly bears, established in 1994. It can be reached only by boat or floatplane, and visitors watch the bears from boats as they feed on sedges and salmon along the inlet.",
-   "Prince Rupert receives well over 2,000 mm of rain in a typical year, and on some days it rains for twenty-four hours without stopping. The city has embraced its weather with the nickname City of Rainbows. Its moss-covered forests and lush gardens thrive in the wet, mild climate."
+   "Prince Rupert was considered the halibut capital of the world from 1912, when the Canadian Fish and Cold Storage plant opened, until the early 1980s. Salmon had its own shoreline: the North Pacific Cannery near Port Edward was founded in 1889, stopped canning in 1968 and closed in 1981. Its surviving buildings include separate First Nations, Japanese and European housing, a plain record of how the workforce was divided.",
+   "In July 1997 Canadian fishermen blockaded the Alaska Marine Highway ferry Malaspina and kept it in port at Prince Rupert, a protest in the dispute between Alaska and British Columbia over salmon fishing rights. Quarrels over the border waters were not new: a long dispute over fishing rights from Dixon Entrance to Hecate Strait had already led to the formation of a 54-40 or Fight Society.",
+   "In October 1982 the wildlife biologist Wayne McCrory followed an anonymous tip about an unusual valley northeast of Prince Rupert that was marked for logging. What he and two bear researchers saw began a long campaign. The Khutzeymateen was protected on 15 August 1994, the first area in Canada created specifically for grizzly bears, and was opened two days later by Prince Philip with 13 Ts’msyen hereditary chiefs.",
+   "The United States Army built a staging base at Port Edward in 1942, with two wharves, rail connections and room for 10,000 troops. About 35,000 troops and civilian workers embarked there for the Aleutians and the Pacific, and a large ammunition depot stood on nearby Watson Island. The highway from Terrace, long promised by local politicians, opened on 4 September 1944, once both countries saw it as necessary for defence."
   ]
  },
  "hero": {
   "file": "Panorama over Cow Bay Marina - Prince Rupert - British Columbia - Canada.jpg",
-  "alt": "Cow Bay Marina and the coastal mountains of Prince Rupert harbour on the North Coast"
+  "alt": "Panorama over Cow Bay Marina in Prince Rupert, photographed on 28 July 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 2,108 mm a year in the grid; June and July just under 100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 2107.6; June 96.1, July 98.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 6 °C, nights near −0.4 °C, about 628 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5.6, meanLowC -0.4, precipMm 628.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 383 growing degree days and 220 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 220; growingDegreeDaysBase10C 383",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Longest dry spell of an average year about 14 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 13.7; June precipMm 96.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Haida Gwaii: nights near 2 °C, 256 frost-free days, about 2,025 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "haida-gwaii-bc winter meanLowC 2.4; frostFreeDays 256; annual precipMm 2024.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport averaged about 2,619 mm in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066481&dispBack=0",
+    "quote": "Precipitation (mm) 276.3 185.6 199.6 172.4 137.6 108.8 118.7 169.1 266.3 373.6 317.0 294.2 2619.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Mont Circ averaged about 3,060 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066488&dispBack=0",
+    "quote": "Precipitation (mm) 327.7 220.9 234.8 211.2 160.3 126.8 127.0 176.8 296.5 431.7 375.5 370.6 3059.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "R Park about 2,943 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066492&dispBack=0",
+    "quote": "Precipitation (mm) 314.1 238.1 242.8 216.2 153.9 131.8 115.7 155.5 242.8 406.4 383.5 342.5 2943.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Shawatlans about 3,027 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066493&dispBack=0",
+    "quote": "Precipitation (mm) 317.8 238.3 198.4 197.8 153.3 132.8 127.9 174.4 278.2 441.1 378.8 387.9 3026.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Strongest gust 137 km/h on 28 November 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066481&dispBack=0",
+    "quote": "Maximum Gust Speed (km/h) 115 113 113 109 96 76 64 70 96 135 137 133",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "161 frost-free days, 3 May to 12 October",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066481&dispBack=0",
+    "quote": "Average Length of Frost-Free Period 161 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "About 1,242 hours of bright sunshine a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=prince+rupert&searchMethod=contains&climate_id=1066481&dispBack=0",
+    "quote": "Total Hours 40.1 65.2 103.0 145.8 171.1 154.5 149.7 149.7 115.7 72.4 43.0 32.1 1242.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "126 mm on 28 December and 69 mm on 29 December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2025&Month=1&Day=1&timeframe=2",
+    "quote": "2025-12-28 Total Precip (mm) 125.8; 2025-12-29 Total Precip (mm) 68.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−19.2 °C on 17 January 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2012&Month=1&Day=1&timeframe=2",
+    "quote": "2012-01-17 Min Temp (°C) -19.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "30.0 °C on 27 June 2021 at the newer station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2021&Month=1&Day=1&timeframe=2",
+    "quote": "2021-06-27 Max Temp (°C) 30.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "100 km/h on 5 November 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2026&Month=1&Day=1&timeframe=2",
+    "quote": "2026-11-05 Spd of Max Gust (km/h) 100",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 2.4 mm from 2 May to 4 June 2015, one reading missing",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2015&Month=1&Day=1&timeframe=2",
+    "quote": "2015-05-02 0.8; 2015-05-10 0.5; 2015-05-24 0.6; 2015-06-04 0.5; 2015-05-07 missing",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−24.4 °C on 4 January 1965; 31.1 °C on 18 June 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01066481.csv",
+    "quote": "1965-01-04 TMIN -244; 2004-06-18 TMAX 311",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "claim": "December–February lows rose about 1.6 °C between 1963–1982 and 1984–2003",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01066481.csv",
+    "quote": "mean of DJF TMIN: -2.22 (1963–1982), -0.59 (1984–2003)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Terrace: about 1,338 mm and 328 cm of snowfall a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1068130&dispBack=0",
+    "quote": "Snowfall (cm) 91.5 47.4 34.6 5.0 0.6 0.0 0.0 0.0 0.0 4.6 54.6 89.5 327.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "claim": "Ketchikan: about 3,798 mm a year, July afternoons near 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00025325.csv",
+    "quote": "sum of MLY-PRCP-NORMAL 3798 mm; July MLY-TMAX-NORMAL 18.1 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "City elevation 40 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia",
+    "quote": "Elevation 40 m (130 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Hays, 708 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaien_Island",
+    "quote": "The dominant central peak is Mount Hays, reaching 708 m",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "At least 5,000 years of occupation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia",
+    "quote": "occupation of the Prince Rupert Harbour area spans at least 5,000 years",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "57 km² reserve purchase and 40 km² provincial grant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia",
+    "quote": "The GTP purchased the 57 km2 (14,000-acre) First Nations reserve, and received a 40 km2",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Hays was in London seeking money in April 1912",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Melville_Hays",
+    "quote": "In April 1912, Hays was in London soliciting financial support for the GTP.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "The hotel never rose above its foundations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Trunk_Pacific_Railway",
+    "quote": "did not proceed beyond the foundations, laid in 1910",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Third-busiest port by containers and tonnage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_of_Prince_Rupert",
+    "quote": "third busiest seaport in Canada by container volume and cargo tonnage",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Pulp mill bankrupt in 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Edward,_British_Columbia",
+    "quote": "the Skeena Cellulose pulp mill filed for bankruptcy in 2001",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "July 1997 blockade of the ferry Malaspina",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia",
+    "quote": "In July 1997, Canadian fishermen blockaded the Alaska Marine Highway ferry M/V Malaspina",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "First area in Canada created specifically for grizzly bears",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Khutzeymateen_Provincial_Park",
+    "quote": "The park is the first area in Canada created specifically to protect grizzly bears and their habitat.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Port Edward base for 10,000 troops; 35,000 embarked",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Edward,_British_Columbia",
+    "quote": "oversaw the embarkation of 35,000 troops and civilian workers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Early slide at the North Pacific Cannery killed at least nine people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Pacific_Cannery_National_Historic_Site",
+    "quote": "A landslide destroys First Nations housing killing at least nine people",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Rapid shoreline erosion at Lax Kw’alaams",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lax_Kw%CA%BCalaams",
+    "quote": "experiencing a consistently high rate of erosion along its shoreline, caused by a rise in sea level, storm surges, and strong winds",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Tsunami advisory for British Columbia, July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Kamchatka_earthquake",
+    "quote": "issued an advisory for British Columbia and the Pacific coastline",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "claim": "No drinking water at Diana Lake park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diana_Lake_Provincial_Park",
+    "quote": "This park does not have access to drinkable water.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "78-bed regional hospital in Terrace",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ksyen_Regional_Hospital",
+    "quote": "is a 78-bed regional medical facility located in Terrace, British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport reached by ferry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert_Airport",
+    "quote": "located on Digby Island, which is only accessible by ferry from the city of Prince Rupert",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Local emergency declared 17 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/9357557/increased-water-main-breaks-prompt-local-emergency-in-prince-rupert-b-c",
+    "quote": "Local officials declared a state of emergency on Dec. 17, 2022, after several water main breaks that week",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "City-wide boil-water notice from 1 November 2025, linked to construction",
+    "verdict": "supported",
+    "sourceUrl": "https://www.princerupert.ca/node/1655",
+    "quote": "a boil water notice took effect for all of Prince Rupert until further notice (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "1957 slide: seven dead",
+    "verdict": "supported",
+    "sourceUrl": "https://www.terracestandard.com/news/miracle-baby-sole-survivor-of-1957-prince-rupert-mudslide-has-died/",
+    "quote": "lone survivor after a mudslide that killed her parents, baby brother and four others",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "National relative sea-level range under high emissions",
+    "verdict": "supported",
+    "sourceUrl": "https://changingclimate.ca/CCCR2019/chapter/7-0/7-5/7-5-2/7-5-2-4/figure-7-16-4/",
+    "quote": "Values range from a sea-level fall of 84 cm to a sea-level rise of 93 cm",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.elevationM",
+    "was": "35",
+    "now": "40",
+    "why": "35 m is the airport’s elevation on Digby Island; the city’s published elevation is 40 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "flooding closed the one highway out",
+    "now": "flooding then closed the one highway out",
+    "why": "Reports place the closure as running through 30 December, after the two wettest days."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and flooding closed Highway 16 between Prince Rupert and Terrace.",
+    "now": "and flooding then closed Highway 16 between Prince Rupert and Terrace; access was restored by 31 December.",
+    "why": "Closure timing made exact from the reports."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "the airport recorded about 194 mm in two days, and flooding closed the highway in both directions between the two cities before it reopened.",
+    "now": "the airport recorded about 194 mm in two days. Flooding then closed the highway in both directions between the two cities, and access was restored by 31 December.",
+    "why": "Closure timing made exact from the reports."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and slides have repeatedly closed the highway along the Skeena.",
+    "now": "and an early slide at the North Pacific Cannery killed at least nine people.",
+    "why": "No source supported repeated highway closures by slides; replaced with a documented slide."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Canada’s climate assessment projects relative sea level at Prince Rupert to rise by more than 50 cm by 2100 under high emissions, which matters for docks and low waterfront. Most of the city stands well above the tide, but this is a tsunami coast: British Columbia issued an advisory after the Kamchatka earthquake of July 2025.",
+    "now": "Lax Kw’alaams, about 27 km up the coast, is losing shoreline at a consistently high rate to rising sea level, storm surges and wind. This is also a tsunami coast: an advisory covered British Columbia after the Kamchatka earthquake of July 2025, with waves forecast under 30 cm. Docks and low waterfront are the exposed parts.",
+    "why": "The Prince Rupert sea-level figure could not be found again in a repeat search; replaced with an opened source."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with its own hospital, whose rebuilt emergency department opened in September 2025 after staff shortages had forced temporary closures.",
+    "now": "with its own hospital, though a shortage of doctors closed its emergency department on several nights in March 2024, so check the current service.",
+    "why": "The September 2025 opening could not be confirmed; the March 2024 closures were."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "thin till and bedrock",
+    "now": "some glacial till and bedrock",
+    "why": "The source says “some” till, not thin till."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "short trails run",
+    "now": "mostly easy trails run",
+    "why": "The source calls the trails easily navigable, not short."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Reports describe frequent boil-water notices and a plan to replace about 26 km of high-risk pipe, with costs higher than first expected.",
+    "now": "CBC News later reported the whole city on a boil-water notice after several severe breaks in its ageing pipes. Before buying or renting, ask the city about current notices and which mains have been replaced.",
+    "why": "The 26 km of pipe and the cost overrun could not be found again; the later citywide notice was."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "In March 2026 a slide derailed a train near Port Edward.",
+    "now": "On 16 March 2026 a mudslide derailed a freight train near Port Edward.",
+    "why": "Date and type made specific."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "so every flight begins or ends with a short ferry ride.",
+    "now": "so airline passengers begin or end the trip with a ferry ride; seaplanes to nearby villages use Seal Cove, on the city’s own island.",
+    "why": "Not every flight uses Digby Island: the Seal Cove seaplane base has scheduled flights."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "In practice a household here keeps food, medicine and flexible plans for the days when the road is shut.",
+    "now": "It makes sense to keep some food, medicine and slack in your plans for the days when the road is shut.",
+    "why": "No source describes what households here do; reworded as advice."
+   },
+   {
+    "field": "history.history.3",
+    "was": "and the pulp mill closed. A container",
+    "now": "and the pulp mill on Watson Island went bankrupt in 2001. A container",
+    "why": "Dated: the mill filed for bankruptcy in 2001, not in the 1990s."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Canada’s climate assessment projects relative sea level at Prince Rupert to rise by more than 50 cm by 2100 under a high-emissions path; other studies give lower and higher figures. The effect would fall first on docks, low waterfront and storm-tide levels, since most of the city stands on higher rock.",
+    "now": "No confirmed local figure is given here. Canada’s 2019 climate assessment puts relative sea-level change along the country’s coasts by 2100, under high emissions, anywhere from a fall of 84 cm to a rise of 93 cm, depending largely on whether the land itself is rising or sinking. Any rise at Prince Rupert would reach docks and low waterfront first.",
+    "why": "The local figure could not be found again; replaced with the national range from the same assessment."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "More than 50 cm by 2100 under high emissions in the national assessment (search result).",
+    "now": "Rising sea level is already named as a cause of rapid shoreline erosion at Lax Kw’alaams, about 27 km to the north; no local projection was confirmed.",
+    "why": "The local figure could not be found again; replaced with an opened source."
+   },
+   {
+    "field": "place.confidence",
+    "was": "medium",
+    "now": "moderate",
+    "why": "“medium” is not an allowed value."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"hyper-maritime\", \"fjord-inlet\", \"cool-summer-maritime\"]",
+    "now": "[\"hyper-maritime\", \"cool-summer-maritime\"]",
+    "why": "No source calls the harbour a fjord; it is sheltered by islands."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "CBC News later reported the whole city on a boil-water notice after several severe breaks in its ageing pipes. Before buying or renting, ask the city about current notices and which mains have been replaced.",
+    "now": "Boil-water notices have followed: one ran from late November 2024 into 2025, and another, for the whole city, took effect on 1 November 2025 because of work to replace the mains. Before buying or renting, ask the city about current notices and which mains have been replaced.",
+    "why": "The earlier statement was undated; the City’s own notices give dates and a cause."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an editor’s estimate:",
+    "now": "The hardiness zone is an editor’s estimate, not the Canadian federal map value, which was not opened:",
+    "why": "States what the zone is based on."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the water emergency, the",
+    "now": "the water emergency and boil-water notices, the",
+    "why": "Adds the notices to the list of search-only facts."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.coastal.note / profile.climateChange",
+    "claim": "Relative sea level at Prince Rupert to rise by more than 50 cm by 2100",
+    "why": "Not found in a repeat search and the report could not be opened."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Rebuilt emergency department opened in September 2025",
+    "why": "Not found in a repeat search."
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Plan to replace about 26 km of high-risk pipe at higher cost than expected",
+    "why": "Not found in a repeat search; a water and cost fact."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slides have repeatedly closed the highway along the Skeena",
+    "why": "No source found."
+   },
+   {
+    "field": "place.settlementsWithinZone (Metlakatla population)",
+    "claim": "117 (1983)",
+    "why": "A figure from 1983 is too old to describe the village now."
+   }
+  ]
  }
 }

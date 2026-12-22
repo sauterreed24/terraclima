@@ -11,20 +11,19 @@
   "lat": 49.0968,
   "lon": -116.5135,
   "elevationM": 600,
-  "reliefContext": "Broad valley between the Selkirks and Purcells; fertile floor with wetland complex.",
-  "biome": "Interior cedar-hemlock",
-  "koppen": "Dfb / BSk transition",
+  "reliefContext": "Creston stands on rolling benchland at about 600 m, just east of the Kootenay River floodplain and about 12 km north of the United States border. The Selkirk Mountains rise west of the flats and the steep west-facing scarps of the Purcells to the east; the river winds north across the flats into Kootenay Lake, whose surface lies at 532 m.",
+  "biome": "A meeting of dry and wet interior forest: ponderosa pine toward the south edge of town, western hemlock and redcedar to the north, Douglas-fir throughout, and marsh on the river flats",
+  "koppen": "Dsb",
   "archetypes": [
-   "orchard-valley",
-   "river-valley-moderation"
+   "orchard-valley"
   ],
   "drivers": [
-   "river-moderation",
-   "rain-shadow"
+   "rain-shadow",
+   "cold-air-drainage"
   ],
-  "summaryShort": "A quiet BC orchard valley with fertile soils and protected climate — Kootenay fruit country.",
-  "summaryImmersive": "Creston lies at about 600 m in a broad valley between the Selkirk and Purcell mountains, at the south end of Kootenay Lake. The ranges to the west take some of the rain, and the valley gets about 630 mm of precipitation a year, most of it from November to January. Summer is warm and fairly dry, with afternoons near 27°C and cool nights. Winter is mild for the British Columbia interior, with afternoons just above freezing and nights near −5°C. Deep silt soils and long summer days support cherries, apples and grain, and the valley floor holds a large wetland. Wildfire smoke is the main summer drawback.",
-  "whyDistinct": "Valley position between Selkirks and Purcells provides partial shelter and fertile alluvial soils.",
+  "summaryShort": "A cherry and apple town on benches above the diked Kootenay River flats, warm in summer, damp in winter, and exposed to smoke and sudden January cold.",
+  "summaryImmersive": "Orchards fill the benches around Creston and grain and hay the flat land below, with a large marsh running north to Kootenay Lake. The town sits at about 600 m between the Selkirk and Purcell mountains. About 633 mm of precipitation falls in an average year, with November the wettest month and July and August the driest. July afternoons average about 29 °C and nights drop to near 13 °C. Winter is milder than at Cranbrook, with afternoons near 2 °C and nights near −5 °C, but Arctic air can break in: the town’s station fell to −27.5 °C on 13 January 2024, in a cold spell that damaged cherry buds. The farmland on the flats depends on dikes, and summer brings fire smoke and tight water supplies. The large regional hospital and scheduled flights are more than 100 km away by road.",
+  "whyDistinct": "Creston lies on a gradient between a wetter west and a drier east. The atlas record gives it about 633 mm of precipitation a year, against about 826 mm at Nelson, deeper in the Selkirks, while Cranbrook, east of the Purcells, normally gets about 386 mm. The Selkirks appear to take some of the Pacific moisture first; that is an inference from these totals, not a measurement. Height matters too: the valley is about 340 m lower than Cranbrook’s airport, and its average last spring frost falls on 22 April rather than 18 May. On the benches cold air can drain away toward the flats, and the frost dates apply where that drainage is good.",
   "climate": {
    "tempHighC": [
     -1.2,
@@ -70,65 +69,83 @@
    ],
    "annualPrecipMm": 502,
    "frostFreeDays": 155,
-   "hardinessZone": "5b"
+   "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Silt loam on lake-bottom deposits",
+   "texture": "Silt loam, on benchland around the town and on river floodplain below it",
    "drainage": "moderate",
    "phRange": [
     6.2,
-    7
+    7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Silt loam is the most common texture. Floodplain soils are dark and mostly poorly drained, and make excellent pasture and grain land once drained. Some bench soils are brown and work easily; others are grey, low in organic matter, and sit on heavy, limy subsoil. The pH range is an editor’s estimate, so test each lot."
   },
   "growability": {
    "score": 80,
+   "hardinessZone": "6b",
    "growsWell": [
-    "Apples (heritage)",
     "Cherries",
-    "Hardy grapes",
-    "Grain"
+    "Apples",
+    "Wine grapes on warm bench sites",
+    "Grain on the diked flats",
+    "Hay and pasture",
+    "Tomatoes, beans and squash after the last frost"
    ],
    "tricky": [
-    "Heat lovers"
-   ]
+    "Cherry buds in a sudden January freeze after mild weather",
+    "Low ground that collects cold air on clear spring nights",
+    "Lawns and shallow-rooted crops in July and August without irrigation",
+    "Long-season melons and peppers without a warm, sheltered spot"
+   ],
+   "orchard": "Apple and cherry orchards were well established by the 1920s, and Erickson, just east of town, still has many of both along with two wineries. The cold spell of January 2024 damaged cherry buds; the president of the BC Cherry Association said growers in some Creston and Okanagan areas struggled to find any live ones.",
+   "homeGarden": "The atlas record gives about 170 frost-free days and about 1,145 growing degree days (base 10 °C). Creston’s 1991–2020 normals put the average last spring frost on 22 April and the first autumn frost on 18 October. Plan for summer watering limits. Zone 6b is an estimate on the US scale, not Canada’s own rating, from a coldest night of about −18 °C in an average year."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Forest rises on both sides of the valley. Lightning started the Blazed Creek fire in August 2018, about 26 km northwest of Creston by the provincial government’s account, and about 2 km north of Highway 3, the road over Kootenay Pass. The town has a wildfire resiliency plan dated 2023."
    },
    "flood": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "The town is on a bench, but the flats rely on dikes, which failed in the floods of 1938 and 1948. Spring floods once raised Kootenay Lake by as much as 8 m; such swings are no longer common below Libby Dam, completed upstream in 1975. The dams reduce the risk but do not remove it, so ask the regional district about flood risk before buying on the flats."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "July and August together bring only about 48 mm, and the longest dry spell averages about 30 days. In late June 2021 the regional district put Erickson on stage 3 limits, which banned lawn watering, and it describes Arrow Creek, the source for both Erickson and Creston, as prone to low flows in drought years."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "About 5 days a year pass 35 °C in the atlas record. From 26 June to 2 July 2021 the town’s station reached 35 °C or more on seven days running, with a peak of 39 °C on 30 June."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −18 °C. Arctic outbreaks go lower: the station fell from a daytime 3 °C on 10 January 2024 to −27.5 °C on 13 January, and its record is −32.8 °C, set on 3 January 1924."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 20 August 2018 wildfire smoke filled the interior of British Columbia, and that season’s smoke cancelled flights in the province. No local count of smoke days was found, so the level is an editor’s judgement."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Creston’s climate normals show no days with gusts of 90 km/h or more in the years measured, 1995–2018. Heavy snow is the main storm hazard: 44 cm fell on 17 November 1996, snow lay 82 cm deep that 30 December, and 43 cm fell on 12 February 2019."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on rolling benchland and the farms on flat ground. Steep slopes at the valley edge are less secure: rockslides wrecked trains near Wynndel in 1906 and 1941."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The valley is hundreds of kilometres inland, so there is no sea flooding or storm surge."
    }
   },
   "scores": {
@@ -140,103 +157,854 @@
    "tradeoff": 32
   },
   "relocationFit": [
-   "small-farm families"
+   "small-scale fruit growers",
+   "retirees who want a small town",
+   "people who can work around smoke and long drives"
   ],
   "travelFit": [
-   "wildlife area",
-   "orchards"
+   "wetland birdwatching",
+   "fruit stands in season",
+   "Kootenay Lake road trips",
+   "the high road over Kootenay Pass"
   ],
-  "whoWouldLove": "Quiet Kootenay folk.",
-  "whoMightNot": "Urbanites.",
+  "whoWouldLove": "People who want orchards, a marsh full of birds and a small town with its own hospital, and who like warm, fairly dry summers with cool nights and a winter milder than Cranbrook’s.",
+  "whoMightNot": "Anyone who needs a large hospital or regular flights close by, who has trouble breathing in smoke, or who dislikes damp winters with rain, wet snow and few warm days from November to February.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 56,
+   "note": "Creston has a hospital, but the region’s largest, East Kootenay Regional Hospital, is in Cranbrook, about 105 km by road. Scheduled flights leave from north of Cranbrook or from Castlegar, about 124 km by road over Kootenay Pass, where weather can close the highway. The town’s own airfield serves small aircraft and medical flights. No current housing price was found in an opened source, so the cost score is an editor’s estimate for a small interior town.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Creston",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Creston, British Columbia (population, road distances)",
+     "url": "https://en.wikipedia.org/wiki/Creston,_British_Columbia"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — List of hospitals in British Columbia",
+     "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_British_Columbia"
+    },
+    {
+     "label": "Wikipedia — Cranbrook, British Columbia (regional hospital, airport)",
+     "url": "https://en.wikipedia.org/wiki/Cranbrook,_British_Columbia"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "nelson-bc",
+    "label": "Nelson, BC",
+    "note": "About 72 km northwest on the west arm of Kootenay Lake. Temperatures are much the same, but the atlas record gives Nelson about 826 mm of precipitation a year against Creston’s 633 mm, and slightly milder winter nights."
+   },
+   {
+    "label": "Cranbrook, BC",
+    "note": "About 72 km northeast, beyond the Purcells, with its airport at 940 m. It is drier, about 386 mm a year, and colder: January nights average near −10 °C and the average last spring frost is 18 May (1991–2020)."
+   },
+   {
+    "label": "Kootenay Pass",
+    "note": "About 39 km west on Highway 3 at 1,775 m, about 1,175 m higher than the town. It is kept open year-round, but bad weather and avalanche control often close it for a time."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Creston",
+    "role": "hub",
+    "population": "5,583 (2021)",
+    "note": "The valley’s service town, with the Creston Valley Hospital, a brewery and two landmark grain elevators; it was incorporated as a village in 1924 and a town in 1966."
+   },
+   {
+    "name": "Yaqan Nuʔkiy (Lower Kootenay First Nation)",
+    "role": "tribal",
+    "population": "255 (2025)",
+    "note": "A community of the Ktunaxa Nation on the Kootenay River, with its own school teaching Ktunaxa language and culture and a large wetland restoration under way."
+   },
+   {
+    "name": "Erickson",
+    "role": "village",
+    "note": "Just east of Creston on Highway 3, with cherry and apple orchards, two wineries and more than ten fruit stands along its two main roads."
+   },
+   {
+    "name": "Wynndel",
+    "role": "village",
+    "note": "About 10 km north-northwest beside Duck Creek on Highway 3A, called Duck Creek until the railway renamed its stop in 1927; the Dewdney Trail came through here in 1865."
+   },
+   {
+    "name": "Lister",
+    "role": "village",
+    "note": "About 6 km southeast near the border, founded as Camp Lister for soldiers returning from the First World War. It is the closest community to Bountiful, a settlement of two fundamentalist Mormon groups."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch birds in the Creston Valley Wildlife Management Area",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "About 69 km² of marsh and lake on the river flats, a Ramsar wetland since 1994. Geese, swans and ducks pass through, and an interpretation centre stands about 11 km west of town off Highway 3."
+   },
+   {
+    "label": "Stop at the Erickson fruit stands",
+    "kind": "food-drink",
+    "season": "summer and autumn",
+    "note": "More than ten stands line Highway 3 and Erickson Road just east of town, among cherry and apple orchards."
+   },
+   {
+    "label": "Drive up to Kootenay Pass and Bridal Lake",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The highway summit at 1,775 m lies in Stagleap Provincial Park, habitat for endangered mountain caribou. Check road conditions first outside summer."
+   },
+   {
+    "label": "Take the Kootenay Lake ferry",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Highway 3A follows the lake’s east shore to Kootenay Bay, about 70 km north-northwest of Creston, where a toll-free ferry crosses to Balfour on the way to Nelson."
+   },
+   {
+    "label": "See the downtown grain elevators",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The surviving elevators date from 1935 and 1936. The Columbia Basin Trust bought them in 2018 with a view to restoring them."
+   },
+   {
+    "label": "Join the Blossom Festival",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Creston’s yearly orchard-blossom festival was first held in 1942; check the town’s calendar for this year’s dates."
+   }
+  ]
  },
  "experience": {
-  "feel": "Creston feels like orchard country reclaimed from a river marsh. On the broad Kootenay River flats, walled by the Selkirks to the west and the Purcells to the east, summers run hot and dry, with July afternoons near 29°C ripening cherries on the benches, while winters settle in grey and damp under low valley cloud.",
+  "feel": "Warm, dry afternoons and cool nights in high summer; damp, chilly and mostly just above freezing by day in winter. July afternoons average about 29 °C and nights about 13 °C, while January air averages about 86% humidity and rain or snow falls on about half the days.",
   "seasons": {
-   "winter": "Gray and damp under low valley cloud, with afternoons near 2°C and nights near −5°C. Snow comes and goes on the flats while the Selkirks and Purcells keep theirs.",
-   "spring": "Blossom opens on the orchard benches in late April and May as afternoons climb to about 14°C on average. Waterfowl crowd the Kootenay River wetlands on their way north.",
-   "summer": "Cherries ripen in July. Afternoons run hot and dry, near 27°C, nights cool to about 11°C, and July and August see little rain.",
-   "autumn": "Apples come in through September and October under clear skies. Afternoons average 14°C; by November the rain and the valley cloud are back."
+   "winter": "Afternoons near 2 °C and nights near −5 °C. The town’s station averages about 45 cm of snow in January and 47 cm in December, but rain falls in every winter month too, so the snow comes and goes. Arctic air brings the few truly bitter nights.",
+   "spring": "Afternoons rise from about 9 °C in March to 20 °C in May. The average last frost is 22 April, close to when trees leaf out, and geese and swans move through the marshes.",
+   "summer": "June is still showery, with about 61 mm of rain. July and August turn dry, with afternoons near 29 °C and nights of 12 to 13 °C. A few days pass 35 °C, and smoke can spoil the view.",
+   "autumn": "September stays warm, near 22 °C by day. By November afternoons reach only about 5 °C, and that month is the wettest of the year at about 87 mm. The average first frost is 18 October."
   },
-  "travelerFit": "Travelers stop for fruit stands, the marsh boardwalks of the Creston Valley wildlife area, and a quiet base between Kootenay Lake and the Rockies.",
-  "residentFit": "Small-scale growers, retirees and people after a slow Kootenay town do well here. The nearest larger towns are an hour or more away, one of them over a high pass.",
-  "texture": "Summer's risk is wildfire and its smoke, as across the southern interior, and some Augusts are hazy for weeks. Winters are mild but short on sun."
+  "travelerFit": "Come for birds in the marshes, fruit stands in Erickson, and two fine drives: west over Kootenay Pass, or north along Kootenay Lake to the free ferry.",
+  "residentFit": "It suits growers, retirees and people who want a small town with a hospital and a working farm economy, and who accept long drives for specialists, flights and larger shops.",
+  "texture": "The bench climate that ripens cherries has sharp edges. Heat reached 39 °C in 2021, a January freeze damaged buds in 2024, Arrow Creek runs low in dry years, and the fields below depend on their dikes."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Creston CDA",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN01142160 (Creston, 0.3 km, 31 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Creston (climate ID 1142160)",
+    "kind": "eccc",
+    "note": "Annual precipitation 689.0 mm, snowfall 151.1 cm; average last spring frost 22 April, first autumn frost 18 October.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=creston&searchMethod=contains&climate_id=1142160&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Cranbrook (climate ID 1152102)",
+    "kind": "eccc",
+    "note": "Annual precipitation 385.5 mm; average last spring frost 18 May.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=cranbrook&searchMethod=contains&climate_id=1152102&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Creston (CAN01142160), 1912–2024",
+    "kind": "noaa",
+    "note": "Daily readings for June–July 2021 and January 2024, and the 1924 record low.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv"
+   },
+   {
+    "label": "Wikipedia — Creston, British Columbia (history, soils, flora, climate, distances)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creston,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Creston Valley Wildlife Management Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creston_Valley_Wildlife_Management_Area"
+   },
+   {
+    "label": "Wikipedia — Kootenay River (canal, dams, wetlands)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_River"
+   },
+   {
+    "label": "Wikipedia — Kootenay Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_Lake"
+   },
+   {
+    "label": "Wikipedia — Libby Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Libby_Dam"
+   },
+   {
+    "label": "Wikipedia — Baillie-Grohman Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baillie-Grohman_Canal"
+   },
+   {
+    "label": "Wikipedia — William Adolf Baillie-Grohman",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Adolf_Baillie-Grohman"
+   },
+   {
+    "label": "Wikipedia — Lower Kootenay First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lower_Kootenay_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Sturgeon-nosed canoe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sturgeon-nosed_canoe"
+   },
+   {
+    "label": "Wikipedia — Kootenay Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_Pass"
+   },
+   {
+    "label": "Wikipedia — Stagleap Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stagleap_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Kootenay Lake ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kootenay_Lake_ferry"
+   },
+   {
+    "label": "Wikipedia — Kokanee beer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kokanee_beer"
+   },
+   {
+    "label": "Wikipedia — Erickson, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erickson,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Wynndel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wynndel"
+   },
+   {
+    "label": "Wikipedia — Lister, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lister,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Bountiful, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bountiful,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Creston Aerodrome",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creston_Aerodrome"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Cranbrook, British Columbia (hospital, airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cranbrook,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — West Kootenay Regional Airport (Castlegar)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Kootenay_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — 2018 British Columbia wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_British_Columbia_wildfires"
+   },
+   {
+    "label": "Wikimedia Commons — File:Duck Lake and Kootenay Lake aerial.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Duck_Lake_and_Kootenay_Lake_aerial.jpg"
+   },
+   {
+    "label": "CTV News — B.C. cherry growers ‘reeling’ after January cold snap (search result)",
+    "kind": "other",
+    "url": "https://bc.ctvnews.ca/b-c-cherry-growers-reeling-after-january-cold-snap-that-damaged-buds-1.6768972"
+   },
+   {
+    "label": "Regional District of Central Kootenay — Stage 3 water measures, Erickson, 2021 (search result)",
+    "kind": "other",
+    "url": "https://rdck.ca/EN/meta/news/news-archives/2021-news-archive-1/stage-3-water-conservation-measures-in-effect-for-the-erickson-water-system.html"
+   },
+   {
+    "label": "Government of British Columbia — Blazed Creek fire, 2018 (search result)",
+    "kind": "other",
+    "url": "https://news.gov.bc.ca/releases/2018FLNR0217-001563"
+   },
+   {
+    "label": "Climate scenario sheet, Kootenay-Boundary region (search result)",
+    "kind": "other",
+    "note": "Creston summer precipitation down about 13% by 2050 from a 1971–2000 baseline of 133 mm; spring up about 11% from 156 mm.",
+    "url": "https://www.bcclimatechangeadaptation.ca/app/uploads/Climate-Scenario-Kootenay-Boundary.pdf"
+   },
+   {
+    "label": "Creston Valley Advance — Blazed Creek fire continues to burn, 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.crestonvalleyadvance.ca/news/blazed-creek-fire-continues-to-burn-5253314"
+   },
+   {
+    "label": "Castlegar News — wildfire visible from Highway 3 between Salmo and Creston, 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.castlegarnews.com/news/wildfire-visible-from-hwy-3-between-salmo-and-creston-4713132"
+   },
+   {
+    "label": "Town of Creston — Community Wildfire Resiliency Plan, 2023 (search result)",
+    "kind": "other",
+    "url": "https://em.creston.ca/wp-content/uploads/2026/04/Community-Wildfire-Resiliency-Plan-2023.pdf"
+   },
+   {
+    "label": "Regional District of Central Kootenay — Erickson water system (search result)",
+    "kind": "other",
+    "url": "https://www.rdck.ca/EN/main/services/water/rdck-water-systems/erickson-water-system.html"
+   },
+   {
+    "label": "Regional District of Central Kootenay — Erickson reduced to Stage 2, August 2021 (search result)",
+    "kind": "other",
+    "url": "https://rdck.ca/EN/meta/news/news-archives/2021-news-archive-1/stage-3-water-conservation-measures-in-the-erickson-water-system-reduced-to-stage-2.html"
+   },
+   {
+    "label": "Regional District of Central Kootenay — request for proposal, Creston Valley flood management (search result)",
+    "kind": "other",
+    "url": "https://rdck.ca/EN/main/administration/bids-tenders/request-for-proposal-creston-valley-flood-management.html"
+   },
+   {
+    "label": "Pacific Climate Impacts Consortium — climate summary, Kootenay/Boundary region (search result)",
+    "kind": "other",
+    "url": "https://www.pacificclimate.org/sites/default/files/publications/Climate_Summary-Kootenay-Boundary.pdf"
+   },
+   {
+    "label": "Wikipedia — Duncan Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duncan_Dam"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025; they agree with the Creston station within 0.6 °C on average and within 9% for precipitation. The station’s 1991–2020 normals are a little wetter (689 mm a year). Snowfall and the dated extremes are from the town station (610 m). The temperature normals and frost dates come from an automatic station on higher ground (641 m), and the frost dates rest on 15 years between 1995 and 2017. Köppen Dsb is computed from the record with the 0 °C line; with a −3 °C line it would be Csb. Wikipedia gives Cfb or Dfb and says the town just misses a dry-summer class. Wikipedia gives a June record of 41.4 °C, higher than the town station’s 39 °C in 2021. The rain-shadow effect and cold-air drainage are inferred, not measured. The hardiness zone is an estimate on the US scale, near the 6b/7a line, and not a reading of Canada’s own hardiness map. Soil pH, risk levels and scores are editorial. Water limits, the dike repair request, the Blazed Creek fire, cherry losses and precipitation projections rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer, drier summers.",
-   "outlook2100": "More fire.",
+   "outlook2050": "A climate sheet for the Kootenay and Boundary region projects about 13% less summer precipitation at Creston by 2050, from a 1971–2000 baseline of 133 mm, and about 11% more in spring. A separate regional summary gives a smaller summer decrease, about 6%, for the whole region. For growers, drier summers would mean more irrigation in the months when supply is already tight.",
+   "outlook2100": "No late-century figure for Creston was found, so none is given here. If summers keep getting warmer and drier, the strain would fall first on Arrow Creek’s summer flow, on orchard irrigation and on summer air.",
    "keyShifts": [
     {
-     "variable": "Fire",
-     "direction": "up"
+     "variable": "Summer precipitation",
+     "direction": "down",
+     "note": "About 13% less by 2050 than in 1971–2000."
+    },
+    {
+     "variable": "Spring precipitation",
+     "direction": "up",
+     "note": "About 11% more by 2050 than in 1971–2000."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Agricultural valley with good adaptation options."
-  }
+   "resilienceNote": "Good soils, a river and a small population help. The weak points are specific: a water system that leans on one creek, old dikes below, and orchards that a single winter night can set back a year."
+  },
+  "deepSections": [
+   {
+    "id": "between-wet-and-dry",
+    "title": "Between wet mountains and a dry trench",
+    "paragraphs": [
+     "Precipitation changes quickly across this corner of British Columbia, and Creston sits in the middle of the change. The atlas record gives about 633 mm a year here and about 826 mm at Nelson. The 1991–2020 station normals are about 689 mm for Creston and 386 mm for Cranbrook, on the far side of the Purcells.",
+     "The trees show the same gradient within a single town. Western hemlock, which needs moisture, grows near Creston’s northern boundary, while sun-loving ponderosa pine becomes more common toward the southern one. Douglas-fir grows throughout. Wikipedia’s account of the town describes the local precipitation gradient as rather steep, so rain at one address may not match the station.",
+     "Winter is the wet season, with about 87 mm in November and 81 mm in December in the atlas record, partly as snow. The station averages about 151 cm of snowfall a year and has at least 5 cm of snow on the ground on about 53 days. Pacific air keeps most January afternoons above freezing until Arctic air pushes in."
+    ]
+   },
+   {
+    "id": "river-behind-dikes",
+    "title": "A river held behind dikes",
+    "paragraphs": [
+     "The Kootenay once spread over these flats in early summer, fed by mountain snow. Crews first diked it in 1893, and the next spring’s flood undid much of the work. Settlers and a power company rebuilt that year and reclaimed about 3,100 ha, but the dikes decayed, annual floods came back, and later dikes gave way in 1938 and 1948.",
+     "Upstream storage changed the river. Duncan Dam, on a tributary, was raised in 1967, and Libby Dam in Montana, completed in 1975, now holds back much of the spring rise. Extreme swings are no longer common downstream of it. The dikes still matter: the regional district has asked engineers to plan repairs on four dike sections in the valley.",
+     "Drainage had a cost. The flats are reported to have supported more than a million migratory birds a year before the river was diked and many wetlands became fields. The Yaqan Nuʔkiy are reversing some of that on reserve land, where a project covering 517 ha had removed more than 2 km of dikes by June 2025 to reconnect old waterways."
+    ]
+   },
+   {
+    "id": "orchard-margins",
+    "title": "What the orchards have to survive",
+    "paragraphs": [
+     "On paper the season is generous. The average frost-free period in the 1991–2020 normals is 179 days, against about 170 in the atlas record for 1996–2025, and orchards sit on benches where cold air can drain away. Cranbrook’s average last spring frost comes almost four weeks later, on 18 May. That difference helps explain why fruit became the valley’s trade.",
+     "January 2024 showed the limit. The station reached 3 °C on 9 and 10 January, then fell to −21 °C on the 12th and −27.5 °C on the 13th. The president of the BC Cherry Association said the mild early winter had made the damage worse, and that growers in some Okanagan and Creston areas struggled to find any live buds.",
+     "Heat is the opposite test. From 26 June to 2 July 2021 the station reached at least 35 °C every day, and when the 2024 freeze came the association’s president said growers were still recovering from that heat dome. Water adds a third limit: Erickson’s system, fed by Arrow Creek, was under stage 3 restrictions from late June to late August 2021."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Creston occupies a broad valley between the Selkirks and Purcells, a partial rain shadow with long summer days and a floor of silt left by the Kootenay River. The river's old flood regime built the soil; dykes and dams now suppress that flood, which is why orchards and grain can occupy former wetland. It is not the Okanagan's heat, and not the West Kootenay's deep-lake gloom. Fertile, sheltered, and still frost-prone, the valley is orchard country by hydrology as much as by sunshine.",
-  "immersive": "Morning on the Creston flats can be a low fog over grain and wetland, the Purcells a wall to the east, the Selkirks to the west. By afternoon the valley is bright and agricultural, cherries dark on the benches, hawks over the reclaimed marsh. Winter is colder than Nelson's lake shore, with inversion nights that pool on the floor. The Wildlife Management Area's boardwalks make the old floodplain visible again: this quiet fruit district is a drained wetland held in place by pumps, dykes, and a river that no longer behaves as it did.",
-  "feel": "Creston feels like a fertile basket set between mountain ranges. In the broad, flat valley of the Kootenay River in southeastern British Columbia, just north of the American border, orchards, farms and one of Canada's most important wetlands spread across the valley floor, ringed by the forested Selkirk and Purcell mountains. The climate is a mild version of the interior: summers hot, sunny and dry enough to ripen cherries and peaches, winters cold and grey with moderate snow, and spring and autumn alive with migrating birds.",
+  "why": "Creston’s climate comes from where it sits: low in a north–south valley, between the Selkirks and the Purcells, with Pacific air arriving from the west and Arctic air as an occasional visitor. The atlas record gives about 633 mm of precipitation a year, with a dry July and August and a wet November and December. That is less than Nelson and well above Cranbrook. The low floor keeps winter afternoons near 2 °C and gives about 170 frost-free days. Glacial and river sediment supplied the silt; benches above the flats supplied places where cold air could drain away from the fruit trees; dikes and upstream dams supplied dry fields.",
+  "immersive": "The valley works on two levels. On the benches are the town, the orchards and the highway fruit stands. Below them the Kootenay River winds north through diked fields of grain and hay, then through marsh and Duck Lake into Kootenay Lake. The Selkirks stand to the west and the scarps of the Purcells, mistakenly called the Skimmerhorns, to the east. In July the air is dry and the evenings cool quickly; in November rain or snow falls on about half the days. Birds follow the water, and swans and geese stop over on their way through.",
+  "feel": "Creston is a small farm town with mountains on both sides and a river plain at its feet. Summer days are warm, near 29 °C in July, and nights are cool enough to sleep. Winters are damp and grey more often than bitter, with a yearly average of about 151 cm of snow at the station that melts and returns. Orchards, grain fields, a brewery and a protected marsh lie within a few kilometres of one another.",
   "seasons": {
-   "winter": "Cold and often grey — afternoons near 2°C, nights a few degrees below freezing, and moderate snow that lingers on the valley floor, while the surrounding mountains collect far more. Fog and low cloud settle in the valley on still days. Tundra swans and other waterfowl gather on the open water of the wetlands.",
-   "spring": "Blossom and birdsong — afternoons warming from about 9°C in March to 20°C by late May, cherry and apple orchards bursting into bloom, and the wetlands filling with migrating ducks, geese and swans. The Kootenay River rises with the snowmelt, and late frosts are a risk on clear nights.",
-   "summer": "Hot, sunny and dry — afternoons near 28°C and sometimes above 35°C, nights cooling to around 11°C, and fruit stands piled with cherries in July and peaches and apples later. Thunderstorms build over the mountains in the afternoons, and wildfire smoke can fill the valley in August.",
-   "autumn": "Harvest and migration — September afternoons near 22°C, with apples and pears coming off the trees, cooling to about 5°C by November as the rains return and low cloud settles into the valley. Tens of thousands of ducks, geese and swans stop in the wetlands on their way south."
+   "winter": "Afternoons average near 2 °C and nights near −5 °C, with both rain and snow. Snow lies at least 5 cm deep on about 53 days a year. Short Arctic outbreaks can bring −20 °C or colder, though not every year.",
+   "spring": "March afternoons near 9 °C give way to 20 °C in May. Buds open in April, when late frost is still a risk, and geese and swans rest on the marshes.",
+   "summer": "June often stays showery. Then July and August bring about 48 mm between them, with afternoons near 29 °C. The longest dry spell of an average year runs about 30 days, and wildfire smoke may drift in.",
+   "autumn": "September afternoons near 22 °C cool to about 13 °C in October. The first frost usually comes in mid-October, and November is the wettest month."
   },
   "contrasts": [
    {
-    "label": "Kootenay Pass (≈40 km W, ≈1,170 m higher)",
-    "note": "On the highway over the Selkirks, one of the highest passes in Canada, snow piles metres deep and the road is often closed in winter storms."
+    "label": "Kootenay Pass (≈39 km W, ≈1,175 m higher)",
+    "note": "Highway 3 crosses the Selkirks here at 1,775 m. Crews trigger avalanches by remote control to keep it open, and it still closes often in bad weather."
    },
    {
-    "label": "Nelson (≈80 km NW)",
-    "note": "Deeper in the Selkirk Mountains, Nelson gets more rain and snow and slightly cooler summers."
+    "label": "Nelson (≈72 km NW)",
+    "note": "Much the same temperatures, but about 30% more precipitation in the atlas record, on the west arm of Kootenay Lake."
    }
   ],
   "history": [
-   "The Ktunaxa people of the Creston Valley built a canoe unlike any other in North America. Made of a frame covered in pine or birch bark, it had long, pointed ends that sloped down into the water at both bow and stern, a shape known as the sturgeon-nose canoe. Its design was so stable in rough water and so easy to handle in the marshes that it was perfectly suited to the shallow lakes and wetlands of the Kootenay. Strangely, the only other people known to have built canoes of the same shape lived along the Amur River, on the other side of the Pacific in Siberia, and how the two traditions came to resemble each other remains a mystery.",
-   "The Yaqan Nukiy, the Lower Kootenay Band of the Ktunaxa Nation, lived along the slow, winding Kootenay River where it spreads into wetlands south of Kootenay Lake, fishing, hunting and harvesting roots and berries. In the 1880s an Austrian-English adventurer named William Baillie-Grohman tried to drain the wetlands for farming by diverting part of the Kootenay River into the Columbia through a canal he built at Canal Flats, far to the north. The scheme failed, and the canal was used by only a couple of boats. In the twentieth century, settlers built dykes along the river and drained much of the floodplain, turning it into fields of grain and orchards.",
-   "Creston grew as a fruit-growing and farming town, shipping cherries, apples and grain across Canada. In 1968 the province created the Creston Valley Wildlife Management Area to protect the remaining wetlands, the first of its kind in British Columbia, and it has become one of the most important stopovers for migrating birds in the interior. The town is also home to the brewery that makes Kokanee beer, named after the landlocked salmon of the region's lakes."
+   "The Yaqan Nuʔkiy, the Lower Kootenay community of the Ktunaxa Nation, have lived here since time immemorial; their name means “where the rock stands”. People paddled across the flooded flats to gather wild rice, and hunted, fished and picked berries. Later, children from the community were required by law to attend St. Eugene’s Mission residential school, which closed in the 1970s. Today the community runs its own school, where Ktunaxa language and culture are taught, and is restoring wetlands on its land.",
+   "The Dewdney Trail came through in 1865. In 1882 the Anglo-Austrian hunter William Baillie-Grohman camped nearby and saw farmland in the flooded flats. In 1891 three settlers took up the land where the town stands. The Canadian Pacific Railway arrived in 1898, and one of the three, Fred Little, chose the name Creston after the town in Iowa where he had worked for a railway. Before that the place had been called Fred Little’s Ranch, the Eighth Siding and Fisher.",
+   "Fruit, grain and lumber built the town. Apple and cherry orchards were well established by the 1920s, and veterans of the First World War opened farms on the flats to the south. Creston became a village in 1924 and a town in 1966. A sawmill ran until 1981, and a box factory served the fruit and berry growers. The road over Kootenay Pass opened in October 1963 and drew traffic away from the lake ferry, and train passengers were gone a year later.",
+   "Protecting the marsh took longer than draining it. Conservationists, biologists and residents pressed for nearly 26 years before the province created the Creston Valley Wildlife Management Area in 1968. It was listed as a wetland of international importance in 1994. Dikes and control works there now even out the yearly swing between flood and drought, and managers draw marshes down from time to time so that cattails and reed canary grass do not take over."
   ],
   "deepTitle": "Sturgeon-nose canoes",
   "deep": [
-   "The Creston Valley Wildlife Management Area covers some 7,000 hectares of marshes, lakes and river channels at the south end of Kootenay Lake. More than 300 species of birds have been recorded there, including ospreys and herons, and the wetlands also shelter the endangered northern leopard frog. Boardwalks and canoe routes allow visitors to explore the wetlands.",
-   "Baillie-Grohman's canal at Canal Flats was completed in 1889 but was never really used, because the government, fearing floods downstream, insisted on locks that made it nearly impassable. Only a couple of steamers ever passed through it, and one had to be dismantled to fit. His grand plans to drain the Kootenay flats came to nothing, but he wrote vivid books about hunting and travelling in the region.",
-   "The Ktunaxa language is an isolate, unrelated to any other language in the world, and the Ktunaxa people's territory spans the mountains of southeastern British Columbia, Alberta, Montana and Idaho. The Yaqan Nukiy community near Creston has worked to restore wetlands and bring back species such as the white sturgeon, which once thrived in the Kootenay River.",
-   "Creston's orchards benefit from the valley's sheltered location and hot summers, but they are vulnerable to late spring frosts. The town's Blossom Festival celebrates the flowering of the orchards each spring, and fruit stands along the highway sell cherries, peaches and apples in summer and autumn."
+   "Ktunaxa, Sinixt and Kalispel builders made a bark canoe whose ends point downward and forward, like a sturgeon’s snout. The Ktunaxa word for it is yaqsuʔmiⱡ. In 1827 the botanist David Douglas described Sinixt canoes on the Arrow Lakes, bark outside and sewn with cedar root, light enough to carry on the shoulder. The shape stands apart from other North American canoes, but craft of similar design were found on the Amur River in Siberia in the nineteenth century.",
+   "Baillie-Grohman’s plan to dry the Creston flats began far upstream, where the Kootenay passes within about 2 km of Columbia Lake. He wanted to turn part of the river into the Columbia. The province refused the diversion but tied his land grant to building a shipping canal there, dug by Chinese labourers and finished in 1889. Steamboats went through it only three times. On the last trip, in 1902, a captain blew up a makeshift dam so that his boat could ride the surge.",
+   "The marshes north and west of town are home to animals that are scarce or absent elsewhere in the province. The Creston Valley Wildlife Management Area covers about 69 km², including Duck Lake at about 15 km². It holds British Columbia’s only breeding site for Forster’s terns and the province’s last population of northern leopard frogs. More than 265 bird species have been recorded in the valley, and birds of prey winter there.",
+   "Beer brewed here travels far beyond the valley, across western Canada and into the northwestern United States. Interior Breweries opened its Creston plant around 1960; it became Columbia Brewing in 1972 and passed to Labatt in 1974. Its Kokanee lager takes its name from the Kokanee Glacier, also in the Kootenays. The brewery kept its own rail spur in 1990, when most of the other track in town was lifted."
   ]
  },
  "hero": {
   "file": "Duck Lake and Kootenay Lake aerial.jpg",
-  "alt": "Creston Valley farmland meeting Duck Lake and snowy Kootenay ranges"
+  "alt": "Aerial view of Duck Lake, lower left, and Kootenay Lake, British Columbia, photographed in May 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "633 mm a year, November wettest, July–August driest; July 29 °C by day, 13 °C by night",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 633.1; July highC 29.3, lowC 12.6; November precipMm 86.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "170 frost-free days, 1,145 degree days, coldest night about −18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 170; growingDegreeDaysBase10C 1145; coldestNightOfAnAverageYearC -18",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Nelson about 826 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nelson-bc annual precipMm 826.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 22 April, first frost 18 October, 179 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=creston&searchMethod=contains&climate_id=1142160&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 179 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "151 cm of snow a year; 45 cm in January, 47 cm in December",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=creston&searchMethod=contains&climate_id=1142160&dispBack=0",
+    "quote": "Snowfall (cm) | 44.8 | 21.4 | 12.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cranbrook 386 mm a year, last frost 18 May",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=cranbrook&searchMethod=contains&climate_id=1152102&dispBack=0",
+    "quote": "Average Date of Last Spring Frost | May 18",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "35 °C or more every day from 26 June to 2 July 2021, peak 39 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv",
+    "quote": "2021-06-30 TMAX 390; 2021-06-26 TMAX 350",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−27.5 °C on 13 January 2024; record −32.8 °C on 3 January 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv",
+    "quote": "2024-01-13 TMIN -275; 1924-01-03 TMIN -328",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "44 cm of snow on 17 November 1996, 43 cm on 12 February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv",
+    "quote": "1996-11-17 SNOW 440; 2019-02-12 SNOW 430",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cranbrook 105 km and Castlegar 124 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "By road, Creston is roughly equidistant between Cranbrook",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Silt loam; floodplain dark and poorly drained",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "Silt loam is the most common soil texture at Creston.",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Hemlock to the north, ponderosa pine to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "The moisture-loving western hemlock grows near the town's northern boundary",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Orchards established by the 1920s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "Apple and cherry orchards were well established by the 1920s.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Dikes failed in 1938 and 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "succumbed to floods in 1938 and 1948",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Creston named after Creston, Iowa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+    "quote": "Fred Little selected the name after Creston, Iowa",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Freshets raised the lake by up to 8 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_River",
+    "quote": "spring freshets once raised the level of the lake by up to 8 metres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Over a million migratory birds a year before diking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_River",
+    "quote": "once supported over 1 million migratory birds every year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "517 ha restoration; more than 2 km of dikes removed by June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lower_Kootenay_First_Nation",
+    "quote": "more than 2 kilometres (1.2 mi) of dikes have been removed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Created in 1968 after nearly 26 years of effort",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston_Valley_Wildlife_Management_Area",
+    "quote": "This followed nearly 26 years of persistence",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Only breeding site of Forster’s tern in the province",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creston_Valley_Wildlife_Management_Area",
+    "quote": "both the only breeding site of the Forster's tern",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Kootenay Pass open year-round but often closed for avalanche control",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Pass",
+    "quote": "it is frequently closed in bad weather for avalanche control",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Canal used three times; dynamited in 1902",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baillie-Grohman_Canal",
+    "quote": "being used only three times during its entire existence",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Similar canoes on the Amur River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sturgeon-nosed_canoe",
+    "quote": "craft of similar design were discovered in the Amur River region",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "More than ten fruit stands in Erickson",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erickson,_British_Columbia",
+    "quote": "over 10 fruit stands scattered along the two main roads",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Rockslide derailments near Wynndel in 1906 and 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wynndel",
+    "quote": "A rockslide caused a locomotive, tender, and two cars to derail.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Toll-free ferry between Kootenay Bay and Balfour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kootenay_Lake",
+    "quote": "The Kootenay Lake ferry is a year-round toll-free ferry",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Blazed Creek fire about 26 km northwest of Creston, 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2018FLNR0217-001563",
+    "quote": "about 26 kilometres northwest of Creston and two kilometres north of Highway 3",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "5b",
+    "now": "6b",
+    "why": "The two hardiness fields disagreed; the record’s coldest night of an average year, −18 °C, falls in 6b on the US scale. The app shows this field as authored."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Winter is mild for the interior of British Columbia, with",
+    "now": "Winter is milder than at Cranbrook, with",
+    "why": "No source calls the winter mild for the interior; the normals only show it milder than Cranbrook, and Nelson is slightly milder still."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "a winter that is mild by interior standards",
+    "now": "a winter milder than Cranbrook’s",
+    "why": "No source calls the winter mild for the interior; the normals only show it milder than Cranbrook, and Nelson is slightly milder still."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In 2018 the BC Wildfire Service reported the Blazed Creek fire, about 35 ha, some 26 km northwest of Creston, and it has also fought a 280 ha fire at Kid Creek, about 20 km to the northeast. The town has an evacuation plan and a public alert system.",
+    "now": "Lightning started the Blazed Creek fire in August 2018, about 26 km northwest of Creston by the provincial government’s account; later reports put it above 5,000 ha. The town has a wildfire resiliency plan dated 2023.",
+    "why": "35 ha was only the size in an early bulletin; later reports give 5,188 ha and more, so the figure hid how large the fire became. Kid Creek’s size could not be confirmed (another notice says 450 ha)."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Libby Dam, completed upstream in 1975, has since tamed the spring rise. A 2023 engineering review for the regional district found that most of the valley’s dike sections rated very high risk lie in the Creston Diking District, and estimated that a 200-year flood would overtop the 1960s dike by about 0.8 m.",
+    "now": "Spring floods once raised Kootenay Lake by as much as 8 m; such swings are no longer common below Libby Dam, completed upstream in 1975. The dams reduce the risk but do not remove it, so ask the regional district about flood risk before buying on the flats.",
+    "why": "The dike rating and the overtopping depth rest on a snippet; the repeat search did not confirm the district or the age of the dike. Replaced with facts from the opened Kootenay River article."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In 2021 Erickson went to stage 3 limits, which ban lawn watering, while one official called the Arrow Creek supply a 100-year low; stage 2 limits returned there in July 2024.",
+    "now": "In late June 2021 the regional district put Erickson on stage 3 limits, which banned lawn watering, and it describes Arrow Creek, the source for both Erickson and Creston, as prone to low flows in drought years.",
+    "why": "The 100-year low and the July 2024 limits could not be found again; the 2021 limits were confirmed in a repeat search."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "On 20 August 2018 wildfire smoke filled the interior of British Columbia. A federal air quality warning covered the Creston area on 10 August 2026, and the town links rising heat to more wildfire. No local count of smoke days was found.",
+    "now": "On 20 August 2018 wildfire smoke filled the interior of British Columbia, and that season’s smoke cancelled flights in the province. No local count of smoke days was found, so the level is an editor’s judgement.",
+    "why": "The August 2026 warning was cited to a page that changes daily and cannot be checked."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The 1991–2020 station normals record no days with gusts of 90 km/h or more.",
+    "now": "Creston’s climate normals show no days with gusts of 90 km/h or more in the years measured, 1995–2018.",
+    "why": "The wind series behind the 1991–2020 normals covers 1995–2018 only."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The cold spell of January 2024 damaged a large share of cherry buds; the head of the BC Cherry Association said growers in the Creston area struggled to find live ones.",
+    "now": "The cold spell of January 2024 damaged cherry buds; the president of the BC Cherry Association said growers in some Creston and Okanagan areas struggled to find any live ones.",
+    "why": "No source gives Creston’s share; the statement covered some areas."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "At the town’s station the average last spring frost falls on 22 April and the first autumn frost on 18 October (1991–2020).",
+    "now": "Creston’s 1991–2020 normals put the average last spring frost on 22 April and the first autumn frost on 18 October.",
+    "why": "The frost dates come from the automatic station on higher ground, not the town station used for the daily records."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The town’s housing report describes rising home prices and rents; no current price was found, so the cost score is an editor’s estimate for a small interior town.",
+    "now": "No current housing price was found in an opened source, so the cost score is an editor’s estimate for a small interior town.",
+    "why": "Known only from a search snippet; this check could not find it again, and it is a fact people act on."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "was": "208 members",
+    "now": "255 (2025)",
+    "why": "The same article’s dated figure is newer than its undated one."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "first known as a railway stop; the Dewdney Trail came through here in 1865",
+    "now": "called Duck Creek until the railway renamed its stop in 1927; the Dewdney Trail came through here in 1865",
+    "why": "The place had a trading post and settlers before the railway; the opened article gives the 1927 renaming."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Snow lies on the ground on about 53 days a year.",
+    "now": "Snow lies at least 5 cm deep on about 53 days a year.",
+    "why": "53 days is the count for 5 cm or more; the normals give about 71 days for 1 cm or more."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The dikes still matter: a 2023 engineering review estimated that a 200-year flood would overtop the 1960s dike by about 0.8 m, and the regional district has sought plans for repairs on four sections.",
+    "now": "Extreme swings are no longer common downstream of it. The dikes still matter: the regional district has asked engineers to plan repairs on four dike sections in the valley.",
+    "why": "The overtopping figure rests on a snippet and the dike it refers to is unclear; the repair request was confirmed in a repeat search."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The BC Cherry Association said trees had no time to harden after the mild spell, and its president reported that growers in the Okanagan and Creston areas struggled to find live buds.",
+    "now": "The president of the BC Cherry Association said the mild early winter had made the damage worse, and that growers in some Okanagan and Creston areas struggled to find any live buds.",
+    "why": "Reworded to what the reports found in the repeat search say."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and growers blamed that heat dome for crop losses of its own. Water adds a third limit: Erickson’s system, fed by Arrow Creek, was under stage 3 restrictions in 2021 and stage 2 in July 2024.",
+    "now": "and when the 2024 freeze came the association’s president said growers were still recovering from that heat dome. Water adds a third limit: Erickson’s system, fed by Arrow Creek, was under stage 3 restrictions from late June to late August 2021.",
+    "why": "The reports speak of recovery, not of separate losses; the 2024 limits could not be confirmed."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "slope down and forward to a point under the water, like a sturgeon’s snout",
+    "now": "point downward and forward, like a sturgeon’s snout",
+    "why": "No source says the point sits under the water."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "animals that are scarce elsewhere in Canada",
+    "now": "animals that are scarce or absent elsewhere in the province",
+    "why": "The source’s claims about the tern and the frog are for British Columbia, not Canada."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Beer is the valley’s best-travelled product.",
+    "now": "Beer brewed here travels far beyond the valley, across western Canada and into the northwestern United States.",
+    "why": "Superlative without a source; the opened article gives the sales area."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "A regional climate sheet projects about 13% less summer precipitation at Creston by 2050, from a 1971–2000 baseline of 133 mm, and about 11% more in spring. The town expects higher average temperatures and more hot days. For growers that points to more irrigation in the months when supply is already tight.",
+    "now": "A climate sheet for the Kootenay and Boundary region projects about 13% less summer precipitation at Creston by 2050, from a 1971–2000 baseline of 133 mm, and about 11% more in spring. A separate regional summary gives a smaller summer decrease, about 6%, for the whole region. For growers, drier summers would mean more irrigation in the months when supply is already tight.",
+    "why": "The town’s own statements could not be found again; the second regional figure shows how uncertain the drop is."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "No late-century figure for Creston was found, so none is given here. The direction the town describes, with more heat, wildfire and drought, would put further strain on water supply and summer air, and flood planning for the dikes already takes climate projections into account.",
+    "now": "No late-century figure for Creston was found, so none is given here. If summers keep getting warmer and drier, the strain would fall first on Arrow Creek’s summer flow, on orchard irrigation and on summer air.",
+    "why": "Removed what the town was said to describe; the rest is marked as conditional."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Good soils, a river and a small population help. The weak points are specific: a water system that leans on one creek, 1960s dikes below, and orchards that a single winter night can set back a year.",
+    "now": "Good soils, a river and a small population help. The weak points are specific: a water system that leans on one creek, old dikes below, and orchards that a single winter night can set back a year.",
+    "why": "The age of the present dikes could not be confirmed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Snowfall, frost dates and extremes are from the station.",
+    "now": "Snowfall and the dated extremes are from the town station (610 m). The temperature normals and frost dates come from an automatic station on higher ground (641 m), and the frost dates rest on 15 years between 1995 and 2017.",
+    "why": "The normals page lists two stations; the frost dates are from the second and from 15 years only."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "A second, automatic station and the town report readings above 40 °C in 2021, higher than the 39 °C used here.",
+    "now": "Wikipedia gives a June record of 41.4 °C, higher than the town station’s 39 °C in 2021.",
+    "why": "Only the Wikipedia record was opened; the town’s report was not."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "by the provincial government’s account; later reports put it above 5,000 ha.",
+    "now": "by the provincial government’s account, and about 2 km north of Highway 3, the road over Kootenay Pass.",
+    "why": "No size could be confirmed: the figures came from search results that disagreed, and a repeat search returned none."
+   },
+   {
+    "field": "place.risks.flood.level",
+    "was": "elevated",
+    "now": "moderate",
+    "why": "The level had been raised on a dike review that was later removed as unconfirmed. What remains is dike failures in 1938 and 1948, upstream dams since 1967 and 1975, and a town that stands on a bench."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the US scale, near the 6b/7a line.",
+    "now": "The hardiness zone is an estimate on the US scale, near the 6b/7a line, and not a reading of Canada’s own hardiness map.",
+    "why": "Canada rates zones differently and its map could not be opened."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6b is an estimate on the US scale,",
+    "now": "Zone 6b is an estimate on the US scale, not Canada’s own rating,",
+    "why": "Labelled so that it is not read as the federal zone."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "The town links higher temperatures to more wildfire events",
+    "why": "Search snippet that could not be found again; no local projection of wildfire was opened."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A 280 ha fire at Kid Creek; the town has an evacuation plan and a public alert system",
+    "why": "Known only from a search snippet; this check could not find it again, and it is a fact people act on."
+   },
+   {
+    "field": "place.risks.flood.note / profile.deepSections[1]",
+    "claim": "Most very-high-risk dike sections are in the Creston Diking District; a 200-year flood would overtop the 1960s dike by about 0.8 m",
+    "why": "Known only from a search snippet; this check could not find it again, and it is a fact people act on."
+   },
+   {
+    "field": "place.risks.drought.note / profile.deepSections[2]",
+    "claim": "Arrow Creek at a 100-year low in 2021; stage 2 limits in Erickson in July 2024",
+    "why": "Known only from a search snippet; this check could not find it again, and it is a fact people act on."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town’s housing report describes rising home prices and rents",
+    "why": "Known only from a search snippet; this check could not find it again, and it is a fact people act on."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "A federal air quality warning covered the Creston area on 10 August 2026",
+    "why": "Cited to a live weather page whose content changes; not verifiable."
+   }
+  ]
  }
 }

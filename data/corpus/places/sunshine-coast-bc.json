@@ -10,21 +10,22 @@
   "name": "Sunshine Coast (Sechelt)",
   "lat": 49.4756,
   "lon": -123.7539,
-  "elevationM": 40,
-  "reliefContext": "Strait of Georgia coast, partially rain-shadowed by Vancouver Island's central range.",
-  "biome": "Coastal Douglas-fir",
+  "elevationM": 8,
+  "reliefContext": "Sechelt sits on an isthmus less than 1.2 km long between the Strait of Georgia and the head of Sechelt Inlet. A coastal lowland rises quickly to steep-sided mountains: Tetrahedron Peak, in the provincial park about 18 km to the northeast, reaches an elevation of 1,727 m. Howe Sound lies to the southeast and Jervis Inlet to the northwest, and no road rounds either.",
+  "biome": "Coastal temperate rainforest of Douglas-fir, western hemlock and cedar, drier near the strait and wetter toward the mountains",
   "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
-   "cool-summer-maritime"
+   "cool-summer-maritime",
+   "fjord-inlet"
   ],
   "drivers": [
    "rain-shadow",
-   "marine-layer"
+   "orographic-lift"
   ],
-  "summaryShort": "Aptly named — a rain-shadow pocket on mainland BC with ~30% more sun than Vancouver.",
-  "summaryImmersive": "The Sunshine Coast is the stretch of mainland shore northwest of Vancouver, around Gibsons and Sechelt, reached only by ferry. The mountains of Vancouver Island take some of the rain before storms cross the Strait of Georgia, and the name, coined to sell land, is fair in summer. July and August are dry and mild, with afternoons near 22°C. Winter is grey, wet and gentle, with afternoons near 7°C and nights near 3°C. About 1330 mm of rain falls in a year, most of it from October to March. The frost-free season is more than nine months. In recent dry summers the water supply has run short.",
-  "whyDistinct": "Vancouver Island's Beaufort Range casts a meaningful rain shadow on the mainland's adjacent coast.",
+  "summaryShort": "A ferry-linked strip of mainland shore northwest of Vancouver, where rainfall triples between the open strait and the mountains and dry summers strain the water supply.",
+  "summaryImmersive": "No road leads here. Cars cross Howe Sound by ferry, then follow one curving highway past Gibsons and Roberts Creek to Sechelt, on a neck of land between the Strait of Georgia and a fjord. Winters are mild, dark and wet, with afternoons near 7 °C; summers are gentle, with afternoons near 22 °C and little rain. Where you stand decides how wet it gets. Gauges on Merry Island, out in the strait, catch about 1,000 mm a year, Gibsons about 1,350 mm, and Port Mellon, up Howe Sound, more than 3,000 mm. The name oversells the light, since Merry Island’s sunshine hours are close to those at Vancouver’s airport. It also hides a problem: in 2022 a dry summer and autumn ran the main reservoir so low that a local state of emergency was declared.",
+  "whyDistinct": "The coast lies between the mountains of Vancouver Island, which wring rain from Pacific storms before they reach the strait, and the Coast Mountains, which make the air rise and rain again. The low shore catches the drier middle of that sequence. Counting only days when all four gauges reported between 2008 and 2025, and weighting by month, the yearly rate was about 940 mm at Merry Island in the strait, 980 mm at Sechelt’s airport, 1,290 mm at Gibsons and 3,100 mm at Port Mellon, only about 31 km from Merry Island. Reading that gradient as rain shadow followed by lift is an inference from the terrain and the gauges.",
   "climate": {
    "tempHighC": [
     6.6,
@@ -98,65 +99,81 @@
    ],
    "annualPrecipMm": 1245,
    "frostFreeDays": 220,
-   "hardinessZone": "8a"
+   "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Sandy loam",
+   "texture": "Gravelly sandy loam over glacial till and outwash (editor’s estimate)",
    "drainage": "good",
    "phRange": [
-    5.6,
+    5.2,
     6.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "Most soils in the lowlands around the Salish Sea formed on glacial till, glacial outwash and lake deposits, and Sechelt has one of the largest open-pit gravel quarries in North America. No soil survey for the town was opened, so the texture, drainage, water holding and the pH range of 5.2–6.4 are an editor’s estimates. Test a plot before planting, and expect coarse ground to dry out fast in July."
   },
   "growability": {
    "score": 72,
    "growsWell": [
-    "Apples",
-    "Pears",
-    "Grapes",
-    "Mediterranean herbs"
+    "Apples and pears",
+    "Kale, leeks and other overwintering greens",
+    "Potatoes, garlic and root vegetables",
+    "Blueberries and raspberries",
+    "Lavender and other herbs"
    ],
    "tricky": [
-    "Heat lovers"
-   ]
+    "Melons, peppers and other heat lovers: only about 1,049 growing degree days (base 10 °C) a year",
+    "Anything on shallow or gravelly ground without summer water, which can be restricted",
+    "Tender plants on inland benches, where frost comes weeks earlier than on the shore"
+   ],
+   "hardinessZone": "8b",
+   "orchard": "No survey of local orchards was opened, so this rests on the frost record: apples and pears suit the long mild season, but late-ripening fruit and grapes have little heat to work with, and trees need water through a dry spell that averages about 27 days.",
+   "homeGarden": "Near the water, frost is rare: Gibsons’ median last freeze in 1996–2025 fell in late February. At Sechelt’s airport, at an elevation of 86 m, it fell around the end of March in 2008–2025, and the first autumn freeze came around 10 November. Cool-season vegetables do well; plan for storage tanks or drip lines, because outdoor watering has been restricted in drought."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Old Sechelt Mine fire, discovered near Sechelt on 2 July 2015, grew to about 400 ha, led to an evacuation order at Carlson Point and killed a contract tree faller."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The atmospheric river of 13–15 November 2021 brought about 99 mm to Gibsons in two days, washed out roads and culverts at Roberts Creek and Halfmoon Bay, and led the regional district to declare a state of local emergency. The damage recorded was at creeks and culverts."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Sechelt’s airport recorded about 33 mm of rain from 1 July to 16 October 2022. The Chapman water system stayed under its strictest, Stage 4, limits from 31 August to 13 December, and a local state of emergency was declared on 17 October."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Sechelt’s airport reached 40.8 °C on 28 June 2021, while Merry Island, out in the strait, stopped at 33.5 °C. Such heat is rare: the airport averages about five days a year at 30 °C or more (2008–2025), and Gibsons fewer than one."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −8 °C at Sechelt’s airport (2008–2025) and about −5 °C in the town’s grid record. The airport’s lowest reading is −12.4 °C, on 20 December 2008."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In August 2018 severe wildfire smoke covered much of British Columbia, and local fires such as the one of July 2015 add their own. No count of smoke days for Sechelt was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "October to March brings about 74% of the year’s rain. Gibsons recorded 72.8 mm on 18 October 2024, the wettest day in a record that begins in 1961, and Merry Island had about 39 cm of snow on 29 December 1996."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Sechelt’s Seawatch subdivision was evacuated in 2019 because of the risk of sinkholes, and the storm of November 2021 set off debris flows along the coast. Check the ground history of any lot near a bluff, ravine or steep creek."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Sechelt has about 35 km of shoreline, and the town’s published elevation is only 8 m, on a narrow isthmus with salt water on both sides. No dated local surge damage was found; low waterfront lots deserve a site-specific check."
    }
   },
   "scores": {
@@ -169,100 +186,820 @@
   },
   "liveSignals": {
    "costPressure": 58,
-   "accessFriction": 48,
-   "note": "Ferry-linked Sunshine Coast housing runs below Metro Vancouver but still tight; Gibsons/Sechelt groceries and specialist care often mean a Vancouver-bound trip.",
+   "accessFriction": 55,
+   "note": "Sechelt (10,847 people in 2021) has its own hospital, courthouse and shops, but the way to Vancouver is a 25-minute drive to Langdale and a 40-minute ferry to Horseshoe Bay. The local airfield takes private and charter flights. In summer 2026 floatplanes ran scheduled flights from Porpoise Bay to Nanaimo and Vancouver; in other months the nearest scheduled flights are at Vancouver, or at Powell River beyond a second ferry. Of the regional district’s 17,982 dwellings, 14,935 had usual residents in 2021. Cost pressure is an editor’s estimate, set at the middle to upper part of the range within Canada because a regional assessment in 2020 found housing harder to find and to afford.",
    "sources": [
     {
-     "label": "BC Assessment — property assessments",
-     "url": "https://www2.gov.bc.ca/gov/content/government/property-taxes-taxes/assessment-bc"
+     "label": "Wikipedia — Sechelt (hospital, services, ferry and drive times)",
+     "url": "https://en.wikipedia.org/wiki/Sechelt"
     },
     {
-     "label": "BC Ferries — Sunshine Coast schedules",
-     "url": "https://www.bcferries.com/"
+     "label": "Wikipedia — Sunshine Coast (British Columbia) (airports and ferries)",
+     "url": "https://en.wikipedia.org/wiki/Sunshine_Coast_(British_Columbia)"
+    },
+    {
+     "label": "Wikipedia — Sunshine Coast Regional District (2021 census dwellings)",
+     "url": "https://en.wikipedia.org/wiki/Sunshine_Coast_Regional_District"
+    },
+    {
+     "label": "Coast Reporter — Assessment shows housing is getting harder to find and harder to afford (search result)",
+     "url": "https://www.coastreporter.net/local-news/assessment-shows-housing-is-getting-harder-to-find-and-harder-to-afford-3417428"
+    },
+    {
+     "label": "Harbour Air — Routes and schedules guide, 2026 (search result)",
+     "url": "https://harbourairteam.freshdesk.com/support/solutions/articles/158000407774-harbour-air-routes-schedules-guide-2026-"
     }
    ]
   },
   "relocationFit": [
-   "remote workers",
-   "retirees"
+   "ferry-tolerant remote workers",
+   "retirees wanting mild winters near a hospital",
+   "small-town coastal life"
   ],
   "travelFit": [
-   "Pacific shoulder-season"
+   "tidal rapids",
+   "kayaking on sheltered inlets",
+   "forest walks",
+   "shíshálh culture",
+   "artists’ studios"
   ],
-  "whoWouldLove": "BC coastal dreamers.",
-  "whoMightNot": "Those needing heat or urban services.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want mild winters, cool summer nights, forest and sheltered salt water close to a working town with a hospital, and who are content to plan their city trips around a sailing.",
+  "whoMightNot": "Anyone who needs Vancouver at short notice, who moves for sunshine and expects a bright winter, or who wants a thirsty garden: watering can be restricted just when it is driest.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "qualicum-bc",
+    "label": "Qualicum Beach, BC",
+    "note": "About 52 km west-southwest, across the strait on Vancouver Island: somewhat drier, at about 1,118 mm a year, with colder winter nights and about 198 frost-free days against 288."
+   },
+   {
+    "placeId": "squamish-bc",
+    "label": "Squamish, BC",
+    "note": "About 50 km east-northeast, at the head of Howe Sound: far wetter, at about 2,240 mm a year, with warmer July and August afternoons near 25 °C and about 224 frost-free days. It has the road to Vancouver that Sechelt lacks."
+   },
+   {
+    "placeId": "tofino-bc",
+    "label": "Tofino, BC",
+    "note": "About 160 km west-southwest, on Vancouver Island’s open Pacific side: more than twice the rain, at about 3,048 mm a year, and cooler summers, with the warmest month’s afternoons near 19 °C."
+   },
+   {
+    "label": "Vancouver, BC",
+    "note": "The city centre is about 52 km east-southeast, across Howe Sound. Its airport recorded about 1,938 hours of sunshine a year in 1981–2010, slightly more than Merry Island’s 1,894."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Sechelt",
+    "role": "hub",
+    "population": "10,847 (2021)",
+    "note": "Called ch’atlich in she shashishalhem. Home to the hospital, the regional district offices and the airfield, on the isthmus between Trail Bay and Porpoise Bay."
+   },
+   {
+    "name": "shíshálh Nation Government District",
+    "role": "tribal",
+    "population": "765 (2021)",
+    "note": "The self-governing lands of the shíshálh Nation, immediately east of downtown Sechelt, with the tems swiya Museum, a shopping centre and a cinema."
+   },
+   {
+    "name": "Gibsons",
+    "role": "town",
+    "population": "4,758 (2021)",
+    "note": "About 20 km east-southeast, near the Langdale ferry. It has a harbour district and a highway shopping strip, and many residents work in Greater Vancouver."
+   },
+   {
+    "name": "Roberts Creek",
+    "role": "village",
+    "population": "1,867 (2016, designated place)",
+    "note": "Called xwesam in she shashishalhem. An unincorporated community about 10 km southeast, roughly halfway along the road to Gibsons, with a small centre near the beach."
+   },
+   {
+    "name": "Halfmoon Bay",
+    "role": "village",
+    "population": "about 2,800, including seasonal residents",
+    "note": "Called xwilkway in she shashishalhem. A bay community about 13 km west-northwest, sheltered by South Thormanby Island."
+   },
+   {
+    "name": "Pender Harbour",
+    "role": "village",
+    "population": "under 3,000",
+    "note": "Called ḵalpilin in she shashishalhem. A maze of coves about 26 km northwest that takes in Madeira Park, Garden Bay and Irvines Landing; more than 40% of property owners live elsewhere."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch the tide run at Skookumchuck Narrows",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The rapids are about 31 km north-northwest, protected in a provincial park. Currents can exceed 30 km/h, with standing waves and whirlpools; check a current table, because the show depends on the tide."
+   },
+   {
+    "label": "Visit the tems swiya Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The shíshálh Nation owns and runs this museum of its history and culture, in its administrative complex just east of downtown Sechelt."
+   },
+   {
+    "label": "Walk the Hidden Groves",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Old-growth forest beside the Sandy Hook neighbourhood, 6 km from downtown Sechelt, with marked trails that range from short accessible loops to walks of several kilometres."
+   },
+   {
+    "label": "Swim or paddle at Porpoise Bay Provincial Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "Sandy beach and second-growth forest about 4 km north of downtown on Sechelt Inlet. Chum and coho salmon may be seen spawning in its waterways."
+   },
+   {
+    "label": "Hike in Tetrahedron Provincial Park",
+    "kind": "trail",
+    "season": "summer to early autumn",
+    "note": "High country about 18 km northeast around Tetrahedron Peak, at an elevation of 1,727 m. The park was created in 1995 to protect the headwaters of Chapman and Gray creeks from logging."
+   },
+   {
+    "label": "See Molly’s Reach and the Persephone in Gibsons",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The café building and the restored tug from The Beachcombers stand near each other in lower Gibsons. The building, put up in 1934 as a hardware store, was reported operating as a café in January 2026."
+   },
+   {
+    "label": "Follow the purple flags to artists’ studios",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Flags along Highway 101 and side streets mark studios of painters, potters and glassblowers that welcome visitors."
+   }
+  ]
  },
  "experience": {
-  "feel": "The Sunshine Coast feels like BC's Mediterranean pocket — a ferry-linked mainland coast in the rain shadow of Vancouver Island where sun hours run ~30% above Vancouver, winters stay mild, summers warm enough for grapes and olives on the margin, and the ferry schedule is as real a constraint as the marine layer.",
+  "feel": "Soft, damp and green for much of the year, then suddenly dry. July afternoons reach about 23 °C with humidity near 71%, nights stay near 15 °C by the water, and only about 32 mm of rain falls in the month; November brings about 203 mm.",
   "seasons": {
-   "winter": "Mild and bright for the coast — highs near 7°C, nights near 3°C, less rain than the city, and the occasional clear spell that makes the name ring true.",
-   "spring": "Green and shoulder-perfect — highs climbing through the low teens, wildflowers on the bluffs, and the first warm afternoons that draw weekenders from the mainland.",
-   "summer": "Dry-side warm — highs near 22°C, irrigation on farms and vineyards, and the rare BC coast summer where a sweater is optional in the afternoon.",
-   "autumn": "First rains and color — October storms return moisture, maples turn along the inlets, and the ferry queues lengthen again as the season shifts."
+   "winter": "Afternoons near 7 °C and nights near 3 °C, under cloud more often than not: Merry Island gets only about a fifth of possible sunshine in December and January. Rain is steady, about 191 mm in January, and snow lies in town on a day or two in an average year.",
+   "spring": "Afternoons rise from about 10 °C in March to 17 °C in May, and rain halves from about 131 mm to 67 mm. Shoreline gardens are usually past frost by March, while the benches above town can still freeze late in the month.",
+   "summer": "Afternoons near 22 °C and nights near 14 °C, with about 121 mm of rain from June through August. The longest dry spell of an average year lasts about 27 days, and water restrictions are part of the season.",
+   "autumn": "September still reaches about 19 °C, then the storms return: rain doubles from about 77 mm in September to 158 mm in October. Salmon spawn in the creeks, and heavy downpours can wash out small roads."
   },
-  "travelerFit": "Visitors come for Pacific shoulder-season escapes, farm tours, and the 'almost Mediterranean' BC coast.",
-  "residentFit": "It rewards remote workers and retirees who accept ferry logistics and Vancouver as the specialty-care anchor.",
-  "texture": "It asks for a few compromises: ferry access friction and moderate wildfire smoke from the interior are the main filters behind the sunnier baseline."
+  "travelerFit": "It suits travellers who like slow coastal trips: tidal rapids timed to the tables, kayaking on Sechelt Inlet, forest trails, the tems swiya Museum and studio visits, all strung along one highway from the ferry.",
+  "residentFit": "It suits people who can work locally or remotely and want a small town with a hospital, schools and a mild climate, and who accept that every off-coast trip needs a boat or a plane.",
+  "texture": "The highway shows how life works here. Traffic comes in waves as each ferry unloads, two lanes curve between scattered communities, and there is no road out if sailings stop. The reward is quiet; the price is planning."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Sechelt",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only; no station correction has been applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "NOAA NCEI GHCN-Daily — Sechelt AUT, Environment Canada station 1047172 (CAN01047172), 2007–2026",
+    "kind": "eccc",
+    "note": "Precipitation and temperature means were computed for this profile from the station’s daily values that passed quality control. About 1,010 mm a year in 2008–2025; record high 40.8 °C on 28 June 2021.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01047172.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Merry Island Lightstation, Environment Canada station 1045100 (CAN01045100)",
+    "kind": "eccc",
+    "note": "Precipitation and temperature means were computed for this profile from the station’s daily values that passed quality control. About 997 mm a year in 1991–2020; about 18 cm of snowfall.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01045100.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Gibsons Gower Point, Environment Canada station 1043152 (CAN01043152)",
+    "kind": "eccc",
+    "note": "Precipitation and temperature means were computed for this profile from the station’s daily values that passed quality control. About 1,354 mm a year in 1991–2020; about 28 cm of snowfall.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01043152.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Port Mellon, Environment Canada station (CAN01046332), 2006–2026",
+    "kind": "eccc",
+    "note": "Precipitation and temperature means were computed for this profile from the station’s daily values that passed quality control. About 3,150 mm a year in 2008–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01046332.csv"
+   },
+   {
+    "label": "Wikipedia — Sechelt (Merry Island climate normals 1981–2010, services, Seawatch, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sechelt"
+   },
+   {
+    "label": "Wikipedia — Vancouver (airport climate normals; sunshine 1981–2010)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vancouver"
+   },
+   {
+    "label": "Wikipedia — Vancouver Island (rain shadow of the island’s mountains)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vancouver_Island"
+   },
+   {
+    "label": "Wikipedia — Sunshine Coast (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sunshine_Coast_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Sunshine Coast Regional District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sunshine_Coast_Regional_District"
+   },
+   {
+    "label": "Wikipedia — shíshálh Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sh%C3%ADsh%C3%A1lh_Nation"
+   },
+   {
+    "label": "Wikipedia — shíshálh Nation Government District (2021 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sechelt_Indian_Government_District"
+   },
+   {
+    "label": "Wikipedia — Canadian Indian residential school gravesites",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_gravesites"
+   },
+   {
+    "label": "Wikipedia — St. Augustine’s Indian Residential School (dates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Augustine%27s_Indian_Residential_School"
+   },
+   {
+    "label": "Wikipedia — Gibsons, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gibsons,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Roberts Creek, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roberts_Creek,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Halfmoon Bay, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halfmoon_Bay,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Pender Harbour, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pender_Harbour,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Port Mellon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Mellon"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 101 (route, ferry traffic, fixed-link study)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_101"
+   },
+   {
+    "label": "Wikipedia — Sechelt Inlet",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sechelt_Inlet"
+   },
+   {
+    "label": "Wikipedia — Skookumchuck Narrows",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skookumchuck_Narrows"
+   },
+   {
+    "label": "Wikipedia — Skookumchuck Narrows Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skookumchuck_Narrows_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Porpoise Bay Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Porpoise_Bay_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Tetrahedron Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tetrahedron_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — The Beachcombers",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Beachcombers"
+   },
+   {
+    "label": "Wikipedia — Georgia Depression (glacial soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Georgia_Depression"
+   },
+   {
+    "label": "Wikipedia — 2021 Western North America heat wave",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave"
+   },
+   {
+    "label": "Wikipedia — 2018 British Columbia wildfires (smoke)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_British_Columbia_wildfires"
+   },
+   {
+    "label": "CBC — Sunshine Coast faces “very dire situation” with historic low water supply levels, October 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6606445"
+   },
+   {
+    "label": "Global News — Sunshine Coast drought emergency, October 2022 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/9205042/sunshine-coast-drought-emergency"
+   },
+   {
+    "label": "Sunshine Coast Regional District — 2022 Utility Services Annual Report (search result)",
+    "kind": "other",
+    "url": "https://scrd.ca/wp-content/uploads/2022-Utility-Services-Annual-Report.pdf"
+   },
+   {
+    "label": "Coast Reporter — Road repairs from 2021 storms under way on the Sunshine Coast (search result)",
+    "kind": "other",
+    "url": "https://coastreporter.net/local-news/road-repairs-from-2021-storms-under-way-on-the-sunshine-coast-9393257"
+   },
+   {
+    "label": "Coast Reporter — How the SCRD’s state of emergency looks on 1 December 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.coastreporter.net/local-news/how-the-scrds-state-of-emergency-looks-on-dec-1-4820583"
+   },
+   {
+    "label": "Global News — Tree faller who died at the Sechelt fire identified, July 2015 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/2093317/update-tree-faller-who-died-while-working-at-sechelt-fire-identified"
+   },
+   {
+    "label": "ILR Today — Carlson Point (Old Sechelt Mine) wildfire contained at 400 hectares (search result)",
+    "kind": "other",
+    "url": "https://ilrtoday.ca/carlson-point-aka-old-sechelt-mine-wildfire-100-contained-at-400-hectares/"
+   },
+   {
+    "label": "Coast Reporter — Assessment shows housing is getting harder to find and harder to afford (search result)",
+    "kind": "other",
+    "url": "https://www.coastreporter.net/local-news/assessment-shows-housing-is-getting-harder-to-find-and-harder-to-afford-3417428"
+   },
+   {
+    "label": "Wikimedia Commons — Sechelt Inlet Sunset (hero photo, 7 August 2008)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sechelt_Inlet_Sunset_(2751310034).jpg"
+   },
+   {
+    "label": "Wikipedia — Harbour Air (scheduled floatplanes to Sechelt)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harbour_Air"
+   },
+   {
+    "label": "Harbour Air — Routes and schedules guide, 2026 (search result)",
+    "kind": "other",
+    "url": "https://harbourairteam.freshdesk.com/support/solutions/articles/158000407774-harbour-air-routes-schedules-guide-2026-"
+   },
+   {
+    "label": "Coast Reporter — Seawatch covenant protects Sechelt from claims, B.C. appeals court rules (search result)",
+    "kind": "other",
+    "url": "https://coastreporter.net/local-news/seawatch-covenant-protects-sechelt-from-claims-bc-appeals-court-rules-4473753"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Monthly figures are Daymet 1 km grid means for 1996–2025 with no station correction, and the validation is rated low. The grid gives about 1,330 mm of rain a year at Sechelt, about 30% more than the 1,010 mm recorded at the town’s airport in 2008–2025, and its nights are milder than the airport’s; treat the town’s true rainfall as lying between the two. Station figures were computed for this profile from quality-controlled daily values and are not official normals. Sunshine hours are 1981–2010 normals. The grid climate is Köppen Csb, as is the Wikipedia description of the coast’s lowlands, but the Sechelt article gives Cfb. The hardiness zone is an estimate: the airport’s average coldest night, about −8 °C, points to 8b, while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened. Soil values, risk levels, access and cost scores are editorial. The 2015 fire, 2021 storm and 2022 drought details rest mostly on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer, drier summers; irrigation demand up.",
-   "outlook2100": "Mediterranean drift.",
+   "outlook2050": "No downscaled projection for Sechelt was opened. A study of the June 2021 heat wave projected that heat of that kind could become a one-in-ten-year event if the world warms 2 °C above pre-industrial levels. For a town that touched 40.8 °C in that event, this is the sharpest known change.",
+   "outlook2100": "No local late-century figure is used here. In the editor’s reading the lasting question is storage: the winter rain is plentiful, but the coast has to hold enough of it to cross a dry season that can run into October.",
    "keyShifts": [
     {
-     "variable": "Summer drought",
-     "direction": "up"
+     "variable": "Extreme heat events",
+     "direction": "up",
+     "note": "Human-caused warming made a heat wave like that of June 2021 at least 150 times more likely, according to a rapid attribution analysis."
+    },
+    {
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Summer rain",
+     "direction": "down",
+     "note": "The grid’s June–August total is about 121 mm for 1996–2025 against about 139 mm for 1991–2020. The two periods overlap, so this is an early sign and not a trend test."
     }
    ],
-   "resilienceNote": "Moderate resilience."
-  }
+   "resilienceNote": "The sea tempers most heat and cold, and the wet season is dependable. The weak points are practical: a drinking-water supply that reached a state of emergency in 2022, creek crossings that wash out, and a single ferry route toward the city."
+  },
+  "deepSections": [
+   {
+    "id": "rain-gradient",
+    "title": "Three times the rain in 31 km",
+    "paragraphs": [
+     "Four Environment Canada gauges show how steeply the rain climbs. Counting only days when all four reported between 2008 and 2025, and weighting by month, the yearly rate was about 940 mm at Merry Island in the strait, 980 mm at Sechelt’s airport, 1,290 mm at Gower Point in Gibsons and 3,100 mm at Port Mellon. Each gauge’s own longer average runs a little higher. Merry Island and Port Mellon are about 31 km apart.",
+     "The terrain offers the explanation. Vancouver Island’s mountains shelter the lands to their east, so storms reach the strait with less to give. Then the Coast Mountains lift the same air. Port Mellon sits on Howe Sound with high ground around it, and on a single day, 6 February 2015, its gauge caught about 193 mm. This reading is inferred from position and rainfall, not measured directly.",
+     "The town’s own number is uncertain. The 1 km grid behind the monthly charts puts Sechelt at about 1,330 mm a year, about 30% above the airport gauge. The gauge has gaps and a shorter record, and the grid has to spread a steep gradient across small cells. Anyone sizing a rain tank or a drain should look at the nearest station."
+    ]
+   },
+   {
+    "id": "sunshine-name",
+    "title": "What the name gets wrong, and right",
+    "paragraphs": [
+     "The name suggests far more sun than Vancouver gets, but the instruments do not show it. In the 1981–2010 normals, Merry Island recorded about 1,894 hours of sunshine a year and Vancouver’s airport about 1,938. December and January at Merry Island see only about 20% of possible sunshine, so newcomers should expect a grey winter like the city’s.",
+     "Summer earns the name. Merry Island averages about 282 hours of sunshine in July and 271 in August, close to 60% of what is possible, and the grid gives Sechelt only about 32 mm of rain in July. The sea keeps the heat in check: on 28 June 2021 the island stopped at 33.5 °C while the airport, about 14 km east, reached 40.8 °C.",
+     "Nights show the same divide. In 1991–2020 Merry Island averaged about 9 nights a year at or below freezing. At the airport, on a bench at an elevation of 86 m, the average for 2008–2025 is about 53. A shoreline garden and one a few kilometres inland can therefore differ by a month at each end of the frost season."
+    ]
+   },
+   {
+    "id": "water-supply",
+    "title": "A rainforest that runs short of water",
+    "paragraphs": [
+     "The coast’s wettest months are its least thirsty ones. About 74% of the year’s rain falls from October to March, and the Chapman water system, which in 2022 was reported to supply about 90% of the area’s homes and businesses, has to stretch storage through the rest. Tetrahedron Provincial Park was created in 1995 largely to keep logging out of the headwaters of Chapman and Gray creeks.",
+     "In 2022 the rains came late. Sechelt’s airport recorded about 33 mm from 1 July to 16 October. The regional district ran its strictest restrictions, Stage 4, from 31 August to 13 December, used siphons to draw on Chapman Lake, and declared a state of local emergency on 17 October, together with the District of Sechelt and the shíshálh Nation. An order the next day barred large non-essential commercial users from drawing on the Chapman system.",
+     "Gibsons was outside that order and ran its own Stage 3 restrictions, a reminder that water security here changes with the address. Before buying, ask which system serves the property, whether it has a well or storage, and what each restriction stage bans. A garden, a market farm or a rental suite can all depend on the answer."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Vancouver Island's Beaufort Range stands between the open Pacific and this stretch of the Strait of Georgia, so Sechelt receives more sun and less rain than Vancouver or the outer Island. It is still a Csb coast: wet winters, dry-ish summers, marine air year-round. The Sunshine Coast name is relative, not Californian. Ferries are part of the climate in practice, because the weather that closes Horseshoe Bay or Langdale rewrites the week. Mildness is real. So is the marine cloud that tourists omit from the brochure.",
-  "immersive": "Sechelt sits on a low isthmus between the Strait of Georgia and Sechelt Inlet, the water never far, arbutus peeling on south rock, Douglas-fir holding the back slopes. Winters are dark-green and wet without being Tofino-wet; summers can run weeks of high cloud and then a dry spell that browns the moss. The ferry wake at Langdale is the region's metronome. People who move here for sun discover a milder, brighter Vancouver rather than a new climate class, and they discover that groceries, specialists, and many jobs still live on the other side of a sailing.",
+  "why": "Sechelt stands on low ground between two mountain barriers. Vancouver Island takes the first share of rain from Pacific storms, the strait spreads mild sea air along the shore, and the Coast Mountains force the air up again a short distance inland. The result is a steep gradient: about 1,000 mm of rain a year on Merry Island and more than 3,000 mm at Port Mellon. The same sea keeps winter afternoons near 7 °C and summer ones near 22 °C in the grid record. Summer high pressure shuts off most of the rain for weeks, which is when the shortage of stored water shows.",
+  "immersive": "The land narrows at Sechelt until less than 1.2 km separates two kinds of salt water. On one side Trail Bay opens to the strait; on the other Porpoise Bay is the quiet end of a fjord whose only mouth is a tidal race far to the north. Douglas-fir, hemlock and cedar cover the slopes behind. Winter is close, grey and mild. Summer brings long light evenings and creeks that shrink over their stones. The day’s rhythm comes from the ferry, felt even here as a pulse of cars on the highway.",
   "seasons": {
-   "winter": "Mild, grey and wet — afternoons near 7°C, nights just above freezing, and Pacific storms that bring heavy rain, though a little less than the North Shore mountains across the water. Snow falls occasionally but rarely lasts at sea level. Storms can delay the ferries, the only link to Vancouver, and the forests drip with rain.",
-   "summer": "Warm, sunny and gentle — afternoons near 22°C, nights around 14°C, and long dry spells with more sunshine than Vancouver, thanks to the rain shadow of Vancouver Island. The ocean warms enough for swimming in sheltered bays, and kayakers explore the inlets while orcas and seals swim past."
+   "winter": "Mild, grey and wet. Afternoons sit near 7 °C and nights near 3 °C by the water, colder on the benches. Snow comes some winters and seldom stays: the Gibsons station averaged about 28 cm a year in 1991–2020, and the grid shows snow on the ground on only a day or two.",
+   "summer": "Dry and temperate. Afternoons average near 22 °C and nights near 14 °C, and July and August together bring about 67 mm of rain. It is the season for paddling the inlets and for watching the reservoir level; hot spells are short but, as June 2021 showed, no longer unthinkable."
   },
   "contrasts": [
    {
-    "label": "North Shore mountains above Vancouver (≈35 km E)",
-    "note": "Rising straight from the sea into the path of Pacific storms, the North Shore gets well over half again as much rain, and much more snow up high."
+    "label": "Port Mellon (≈20 km ENE, on Howe Sound)",
+    "note": "About 3,150 mm of rain a year in 2008–2025, roughly three times the figure at Sechelt’s airport, where the mountains meet the sound."
    },
    {
-    "label": "Vancouver (≈30 km SE, across Howe Sound)",
-    "note": "The big city across the water has a similar mild climate, a little rainier and cloudier than the Sunshine Coast."
+    "label": "Vancouver (≈52 km ESE, across Howe Sound)",
+    "note": "Similar temperatures and slightly more recorded sunshine at its airport, with city services and international flights, and no ferry needed to reach them."
    }
   ],
   "history": [
-   "From 1972 to 1990, the town of Gibsons on the Sunshine Coast was the setting for The Beachcombers, a Canadian television series about a log salvager named Nick Adonidas and his rival, Relic, who chased logs that had broken loose from booms in the waters of Howe Sound. The show ran for 387 episodes and was broadcast in dozens of countries, making it one of the longest-running dramatic series in Canadian television history. Its fictional café, Molly's Reach, was a real building on the Gibsons waterfront, and it still operates as a restaurant, drawing fans from around the world.",
-   "The Sunshine Coast is the traditional territory of the shíshálh, or Sechelt, Nation and the Sḵwx̱wú7mesh, or Squamish, Nation. The shíshálh lived in villages along the inlets, including Pender Harbour, and fished, hunted and gathered along a coast of deep fjords and forested mountains. In the late nineteenth century, missionaries, loggers and fishermen arrived, and settlers founded towns such as Gibsons, named after George Gibson, a retired naval officer who settled there in 1886. In the 1920s a settler named Harry Roberts painted the words Sunshine Belt on the side of his store at Roberts Creek, an early version of the region's sunny name.",
-   "It is not an island, but it might as well be: no road connects it to the rest of British Columbia, and the only ways in by car are ferries, from Horseshoe Bay near Vancouver or from Vancouver Island via Powell River and the Saltery Bay–Earls Cove crossing. That isolation has kept its towns small and its pace slow. In 1986 the shíshálh Nation became the first Indigenous nation in Canada to leave the Indian Act and govern itself, gaining ownership of its lands. Today the coast is home to retirees, artists, commuters and holiday-makers drawn by its mild climate and quiet coves."
+   "This is the swiya, or territory, of the shíshálh Nation, which reaches from xwesam (Roberts Creek) to x̱enichen at the head of Jervis Inlet; the land around Gibsons belongs to the traditional territory of the Sḵwx̱wú7mesh Úxwumixw, whose oral history places the people’s origin there after a great flood. Four main shíshálh settlements stood at ḵalpilin (Pender Harbour), ts’unay, x̱enichen and tewankw near Porpoise Bay. Smallpox and other diseases brought by Europeans sharply reduced the population.",
+   "Europeans began settling around Sechelt in the 1860s, and sawmills and wharves followed as logging and fishing grew. The Oblates of Mary Immaculate established a Catholic mission, and St. Augustine’s Indian Residential School operated in Sechelt from 1904 to 1975. On 20 April 2023 the shíshálh Nation announced that ground-penetrating radar and survivors’ accounts had identified 40 unmarked children’s graves near its site. George Gibson and his sons founded the settlement that became Gibsons in 1886.",
+   "In 1986 the shíshálh Nation became the first Indigenous government in Canada to regain self-government, under its own federal act, which brought 33 former reserve parcels into a government district with powers to make laws and levy taxes. A 2018 agreement with British Columbia added land transfers and shared decisions on forestry and moorage. Since 2020, road signs along Highway 101 have carried she shashishalhem names beside the English ones.",
+   "Highway and ferry service turned a steamship coast into one that could be reached by car, and growth followed. The district recorded 32,170 residents in 2021, up 7.3% in five years, while Gibsons had a median age of 56. Logging and fishing gave way to construction, services, retail and tourism. The older economy took another blow on 20 August 2026, when Domtar announced the indefinite idling of the Port Mellon pulp mill, until then the region’s largest employer."
   ],
-  "deepTitle": "Beachcombers' coast",
+  "deepTitle": "Logs, rapids, ferries",
   "deep": [
-   "The Skookumchuck Narrows, at the entrance to Sechelt Inlet, have some of the fastest tidal rapids in the world. When the tide changes, water rushes through the narrow passage at up to about 30 km/h, creating whirlpools and standing waves that draw expert kayakers and surfers. Visitors walk through the forest to watch the rapids from the rocks.",
-   "The shíshálh Nation's self-government agreement of 1986 was a landmark for Indigenous rights in Canada. Under the Sechelt Indian Band Self-Government Act, the nation gained the power to make its own laws and to own its lands outright, rather than having them held in trust by the federal government. It became a model for other First Nations seeking to govern themselves.",
-   "Logging was the Sunshine Coast's main industry for much of the twentieth century. Logs were cut in the forests above the inlets, floated down to the sea and gathered into booms, which were towed by tugboats to the mills. Logs that broke free from the booms were valuable, and beachcombers collected them for a reward, as in the television series.",
-   "More sunshine falls here than in Vancouver because it lies partly in the rain shadow of the mountains of Vancouver Island, which catch some of the rain from Pacific storms. Its summers are notably dry and sunny, and it has become a popular retreat for people seeking a milder, quieter life near the city."
+   "At Skookumchuck Narrows the whole tide of Sechelt Inlet and its two side inlets has to pass through one gap. The water levels on either side can differ by more than 2 m, and currents can exceed 30 km/h. The name comes from Chinook Jargon, the old coastal trade language, and means strong water.",
+   "The Beachcombers ran on CBC Television from 1972 to 1990, with more than 350 episodes about a log salvager in Gibsons who chased timber lost from booms and barges. Pat John, who played Jesse Jim, was a member of the shíshálh Nation. Molly’s Reach, the café of the series, was a former hardware store that became a real café only after filming ended.",
+   "Could a bridge replace the ferry? A provincial study launched in 2015 looked at four links, including suspension bridges across Howe Sound by way of Anvil Island and a road along its western shore. All were judged feasible, but in December 2017 the government said it would go no further, citing technical and financial problems.",
+   "Sechelt’s Seawatch subdivision was built in 2006 and evacuated in 2019 because of the risk of sinkholes. Fourteen homeowners, the district, the province and the developer have since fought over responsibility in court. The B.C. Court of Appeal found that covenants on the land titles release the district from claims by the owners who sued."
   ]
  },
  "hero": {
   "file": "Sechelt Inlet Sunset (2751310034).jpg",
   "alt": "Sunset over Sechelt Inlet on British Columbia's Sunshine Coast"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 7 °C, nights near 3 °C, about 191 mm in January, snow on the ground a day or two",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 7.1, meanLowC 2.6; January precipMm 190.6; snowpackDays 1.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 22 °C, nights near 14 °C, about 121 mm, dry spell about 27 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 21.6, meanLowC 14, precipMm 120.9; longestDrySpellDays 27.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "About 1,049 growing degree days, base 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1049; frostFreeDays 288",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean below 22 °C, coldest above 0 °C, dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 22.5, lowC 14.9; July precipMm 31.6 against November 203.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "40.8 °C at Sechelt’s airport on 28 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01047172.csv",
+    "quote": "CAN01047172 SECHELT AUT 2021-06-28 TMAX 408 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Airport low of −12.4 °C on 20 December 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01047172.csv",
+    "quote": "CAN01047172 SECHELT AUT 2008-12-20 TMIN -124 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "72.8 mm at Gibsons on 18 October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01043152.csv",
+    "quote": "CAN01043152 GIBSONS GOWER POINT 2024-10-18 PRCP 728 (tenths of a millimetre)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 39 cm of snow at Merry Island on 29 December 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01045100.csv",
+    "quote": "CAN01045100 MERRY ISLAND LIGHTSTATION 1996-12-29 SNOW 390 (millimetres)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "About 193 mm at Port Mellon on 6 February 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01046332.csv",
+    "quote": "CAN01046332 PORT MELLON 2015-02-06 PRCP 1927 (tenths of a millimetre)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "40-minute ferry and 25-minute drive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt",
+    "quote": "40-minute ferry trip between Horseshoe Bay and Langdale",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Seawatch evacuated in 2019 over sinkhole risk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt",
+    "quote": "the Seawatch subdivision was evacuated due to a risk of sinkholes",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Hidden Groves: old growth beside Sandy Hook, 6 km from downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt",
+    "quote": "area of old growth forest adjoins the Sandy Hook neighbourhood",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Isthmus less than 1.2 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt_Inlet",
+    "quote": "The isthmus is less than 1.2 km",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tetrahedron Peak reaches 1,727 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tetrahedron_Provincial_Park",
+    "quote": "Tetrahedron Peak, at an elevation of 1727 metres",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Water levels differ by more than 2 m at the narrows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skookumchuck_Narrows",
+    "quote": "can exceed 2 m (6 ft 7 in) in height",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Fixed-link study dropped in December 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_101",
+    "quote": "announced in December 2017 that the study would not move forward",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "St. Augustine’s school, 1904–1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Augustine%27s_Indian_Residential_School",
+    "quote": "from 1904 to 1975, which was part of the Canadian Indian residential school system",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "40 unmarked graves announced 20 April 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_gravesites",
+    "quote": "announced the discovery of 40 unmarked children's graves near the site",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Self-government in 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sh%C3%ADsh%C3%A1lh_Nation",
+    "quote": "became the first indigenous government in Canada to regain self-government",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Port Mellon mill idled, 20 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Mellon",
+    "quote": "Domtar announced the \"indefinite idling\" of the pulp mill",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "32,170 residents in 2021, up 7.3%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunshine_Coast_Regional_District",
+    "quote": "a change of 7.3% from its 2016 population of 29,970",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Series ran 1972–1990, over 350 episodes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Beachcombers",
+    "quote": "ran on CBC Television from October 1, 1972, to December 12, 1990",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "Heat wave at least 150 times more likely",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_Western_North_America_heat_wave",
+    "quote": "increased the likelihood of such a heat wave at least 150-fold",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "claim": "765 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt_Indian_Government_District",
+    "quote": "had a population of 765 living in 333 of its 377 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Stage 4 from 31 August to 13 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://scrd.ca/wp-content/uploads/2022-Utility-Services-Annual-Report.pdf",
+    "quote": "returned to Stage 1 for the Chapman system on December 13, 2022",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Floatplanes fly scheduled services to Sechelt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harbour_Air",
+    "quote": "airline specializes in routes between Vancouver, Nanaimo, Victoria, Sechelt, Comox, Whistler and the Gulf Islands",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "On days when all four gauges reported between 2008 and 2025, the yearly rate was about 970 mm at Merry Island in the strait, 1,010 mm at Sechelt’s airport, 1,330 mm at Gibsons and 3,190 mm at Port Mellon",
+    "now": "Counting only days when all four gauges reported between 2008 and 2025, and weighting by month, the yearly rate was about 940 mm at Merry Island in the strait, 980 mm at Sechelt’s airport, 1,290 mm at Gibsons and 3,100 mm at Port Mellon",
+    "why": "Rates recomputed from the four NCEI daily files. A plain mean over the shared days counts wet months too often, because more shared days fall in October and December; the figures are now weighted by month."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "the yearly rate was about 970 mm at Merry Island in the strait, 1,010 mm at Sechelt’s airport, 1,330 mm at Gower Point in Gibsons and 3,190 mm at Port Mellon.",
+    "now": "and weighting by month, the yearly rate was about 940 mm at Merry Island in the strait, 980 mm at Sechelt’s airport, 1,290 mm at Gower Point in Gibsons and 3,100 mm at Port Mellon. Each gauge’s own longer average runs a little higher.",
+    "why": "Rates recomputed from the four NCEI daily files. A plain mean over the shared days counts wet months too often, because more shared days fall in October and December; the figures are now weighted by month."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Four Environment Canada gauges draw the climate better than any slogan.",
+    "now": "Four Environment Canada gauges show how steeply the rain climbs.",
+    "why": "Marketing tone."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "median last freeze in 1996–2025 was 27 February. At Sechelt’s airport, at an elevation of 86 m, it was 29 March in 2008–2025, and the first autumn freeze came on 9 November.",
+    "now": "median last freeze in 1996–2025 fell in late February. At Sechelt’s airport, at an elevation of 86 m, it fell around the end of March in 2008–2025, and the first autumn freeze came around 10 November.",
+    "why": "The exact day moves between 29 March and 2 April with the rule used for incomplete years, so a single date was false precision."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "its wettest day since 1961",
+    "now": "the wettest day in a record that begins in 1961",
+    "why": "The Gibsons station record starts in October 1961; the old wording implied a wetter day in 1961."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "averages five or six days a year",
+    "now": "averages about five days a year",
+    "why": "Recomputed from NCEI daily values: 5.3 days a year at 30 °C or more in 2008–2025."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": " forced a week-long evacuation order at Carlson Point",
+    "now": " led to an evacuation order at Carlson Point",
+    "why": "No source found states how long the order lasted; a provincial bulletin of 17 July 2015 still listed one."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "declared in mid-October",
+    "now": "declared on 17 October",
+    "why": "Reports give the date the declarations took effect."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "summers can empty the reservoir",
+    "now": "dry summers strain the water supply",
+    "why": "The reservoir was drawn very low in 2022; no source says it was emptied."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "a drinking-water supply that has already come close to running out",
+    "now": "a drinking-water supply that reached a state of emergency in 2022",
+    "why": "“Close to running out” is stronger than the sources found."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "which serves about 20,000 people,",
+    "now": "which in 2022 was reported to supply about 90% of the area’s homes and businesses,",
+    "why": "A repeat search did not find the figure of 20,000 people; it did return the 90% share in reporting on the 2022 emergency."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "declared a state of local emergency in mid-October as officials feared the supply would last only into November.",
+    "now": "declared a state of local emergency on 17 October, together with the District of Sechelt and the shíshálh Nation. The order barred breweries, water bottlers and other non-essential commercial users from drawing water.",
+    "why": "The November forecast could not be found again; replaced with the date, the three governments and the content of the order."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Gibsons was outside that emergency order, a reminder",
+    "now": "Gibsons was outside that order and ran its own Stage 3 restrictions, a reminder",
+    "why": "Detail added from reports of the October 2022 declarations."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Brochure claims of far more sun than Vancouver do not survive the instruments.",
+    "now": "The name suggests far more sun than Vancouver gets, but the instruments do not show it.",
+    "why": "No brochure was cited for the claim."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "operated in Sechelt from 1912 to 1975",
+    "now": "operated in Sechelt from 1904 to 1975",
+    "why": "The article on the school gives its opening as 28 July 1904, with yearly enrolment from 1905; the 1912 date came from a summary table."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "was": "767 (2021, in part)",
+    "now": "765 (2021)",
+    "why": "The district’s own article gives the 2021 census count for the whole district as 765; 767 for a part of it cannot be right."
+   },
+   {
+    "field": "place.drivers",
+    "was": "rain-shadow, marine-layer, orographic-lift",
+    "now": "rain-shadow, orographic-lift",
+    "why": "Nothing in the text or sources shows a marine cloud layer; the profile shows rain shadow and lift."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The local airfield takes private and charter flights; scheduled flights leave from Powell River, beyond a second ferry, or Vancouver.",
+    "now": "The local airfield takes private and charter flights. In summer 2026 floatplanes ran scheduled flights from Porpoise Bay to Nanaimo and Vancouver; in other months the nearest scheduled flights are at Vancouver, or at Powell River beyond a second ferry.",
+    "why": "The old sentence left out Harbour Air’s scheduled floatplanes to Sechelt."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "≈19 km ENE",
+    "now": "≈20 km ENE",
+    "why": "Recomputed: the Port Mellon gauge and settlement lie 20 km from the profile’s point."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Covenants on the land titles, which released the district from claims, were found valid.",
+    "now": "The B.C. Court of Appeal found that covenants on the land titles release the district from claims by the owners who sued.",
+    "why": "Names the court and limits the ruling to its parties; a lower court had first ruled the other way."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The order barred breweries, water bottlers and other non-essential commercial users from drawing water.",
+    "now": "An order the next day barred large non-essential commercial users from drawing on the Chapman system.",
+    "why": "The search results describe large non-essential commercial uses from 18 October; the named trades could not be confirmed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "while Wikipedia gives 9a for the shore and 8b inland.",
+    "now": "while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened.",
+    "why": "States why the federal zone is not used."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "officials feared the supply would last only into November",
+    "why": "A water-safety claim that a repeat search could not confirm."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The evacuation order lasted a week",
+    "why": "No source found gives its length."
+   }
+  ]
  }
 }

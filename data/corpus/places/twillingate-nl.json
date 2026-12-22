@@ -11,22 +11,20 @@
   "lat": 49.6667,
   "lon": -54.7667,
   "elevationM": 12,
-  "reliefContext": "Notre Dame Bay on Newfoundland's northeast coast; directly exposed to the Labrador Current.",
-  "biome": "Boreal coastal barrens",
+  "reliefContext": "The town spreads over two rocky islands in Notre Dame Bay, off Newfoundland's northeast coast, and wraps around a sheltered harbour. Much of it sits near sea level, with higher ground at its centre. The cliffs at Long Point, about 3 km northwest, face the open Atlantic, and the light there stands about 100 m above the sea.",
+  "biome": "Boreal coast: rock and thin soil on the exposed headlands, forest on sheltered ground toward the head of the bay",
   "koppen": "Dfb",
   "archetypes": [
-   "cool-summer-maritime",
-   "hyper-maritime",
-   "fog-belt-coast"
+   "cool-summer-maritime"
   ],
   "drivers": [
    "marine-layer",
    "polar-jet-exposure",
    "continentality"
   ],
-  "summaryShort": "'Iceberg Alley' — a coast so cooled by the Labrador Current that icebergs drift past in May, and summer highs average just 21°C while winters only dip to −10°C.",
-  "summaryImmersive": "Twillingate sits on the northeast coast of Newfoundland directly in the path of the Labrador Current, which carries Arctic water — and icebergs calved from Greenland — southward every spring. The current keeps coastal waters near freezing into June, making this one of the coolest-summer coasts in eastern North America. Fog is chronic in early summer as warm air meets the cold sea. Winters, paradoxically, are relatively mild for the latitude because the sea stays open most of the season, though Arctic pack ice can drift in late in winter. Iceberg viewing is so reliable in May and June that 'Iceberg Alley' is now a local brand. Whale encounters — humpbacks, minkes, fin whales — are the summer counterpart.",
-  "whyDistinct": "Labrador Current + cold-side Gulf Stream boundary position + exposed outer-coast geometry. The annual temperature range is remarkably narrow (a spread of ~25°C) given the high latitude, and fog/precipitation regimes are fundamentally maritime.",
+  "summaryShort": "An island town in Notre Dame Bay where Greenland icebergs drift past in late spring, summer afternoons average near 19 °C and strong gales are frequent in winter.",
+  "summaryImmersive": "In late May, when gardens farther south are planted, Twillingate may still be watching ice. The Labrador Current carries bergs calved from Greenland's glaciers down this coast, and the same cold water holds May afternoons near 10 °C. Summer arrives late and stays mild: June to August afternoons average about 19 °C, nights about 10 °C, and August nights are the warmest of the year. Winter is long rather than extreme, with afternoons just below freezing, snow on the ground for about 157 days, and wind. The headland weather station counts about 22 days a year with gusts of 90 km/h or more. The town lived on cod until the 1992 moratorium and now leans on summer visitors, some fishing and local services. A small hospital stands in town; Gander, about an hour and a half by road, has the larger one and the scheduled flights.",
+  "whyDistinct": "Cold water makes the difference, and Gander, about 80 km south on the interior, shows how much. In the 1991–2020 normals of the two weather stations, May afternoons average 8.7 °C at Twillingate and 11.7 °C at Gander, because the sea off Notre Dame Bay is still cold from winter and the Labrador Current. By January the sea works the other way: nights average −7.7 °C here against −10.4 °C inland. The exposed headland also takes far more wind, with about 22 days a year of gusts at 90 km/h or more against about 5 at Gander. The sea does not make winter mild, though: westerly winds prevail from December to February, off the island rather than the open ocean.",
   "climate": {
    "tempHighC": [
     -3,
@@ -104,61 +102,79 @@
    "diurnalSummerC": 7
   },
   "soil": {
-   "texture": "Thin podzol over Precambrian rock; rocky",
+   "texture": "Thin, stony till over bedrock",
    "drainage": "good",
    "phRange": [
     4.8,
     5.8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "A provincial geochemistry survey sampled in 2017, covering part of New World Island and nearby shores but with only two samples on the Twillingate islands, found mainly soils less than 0.5 m deep over bedrock (search result). Around Gander, on the same side of the island, the soils are stony loam to silt loam, podzolic or gleysolic. The pH range of 4.8–5.8 is an editor's estimate, so test the ground before planting."
   },
   "growability": {
    "score": 32,
    "growsWell": [
-    "Hardy berries",
-    "Cool-season greens",
-    "Potatoes (traditional)"
+    "Potatoes",
+    "Turnips",
+    "Carrots",
+    "Wild blueberries",
+    "Partridgeberries (lingonberries)",
+    "Bakeapples (cloudberries), wild on boggy ground"
    ],
    "tricky": [
-    "Most warm-season crops"
-   ]
+    "Tomatoes, peppers, corn and squash without a greenhouse or tunnel",
+    "Anything tender set out before June: the median last frost is 23 May",
+    "Tall or brittle plants on ground open to the wind"
+   ],
+   "orchard": "This is berry country rather than orchard country: about 610 growing degree days (base 10 °C) is little heat for tree fruit. A winery in a former school at Twillingate makes wine from berries instead, including wild blueberries (search result).",
+   "homeGarden": "The frost-free season is long for so cool a place, about 160 days, and the station's median runs from 23 May to 1 November (12 years, 2005–2019). Heat is what runs short. Potatoes, turnips and carrots suit it, and nearby Boyd's Cove once grew them for the Notre Dame Bay area. Plan on raised beds, added lime and shelter from the wind.",
+   "hardinessZone": "5a"
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "A fire that started on 19 July 2025 near Musgrave Harbour, about 63 km east-southeast on the same coast, grew past 1,500 ha. Rain in every month keeps the risk low here, but Route 340 is the one road off the islands."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The wettest five days of an average year bring about 78 mm. The station's largest daily total in the 1991–2020 record is 76 mm, on 27 December 2004. The low streets by the harbour are more exposed to the sea than to a river."
    },
    "drought": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "About 1,217 mm of rain and melted snow falls in a year, no month averages less than about 80 mm, and the longest dry spell of an average year lasts about 12 days."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day reaches 35 °C in the average year. The station's 1991–2020 normals give one day above 30 °C about every three years, though it recorded 34.9 °C on 12 August 2025."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19.6 °C. Wind makes it worse: wind chill falls below −20 on about 30 days a year (1991–2020), and reached −42.5 on 9 February 1994."
    },
    "smoke": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No smoke count exists for the town in the sources used. Gander airport, about 81 km south, reports smoke or haze on about 1.5 days a year in its 1991–2020 normals."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "About 22 days a year bring gusts of 90 km/h or more at the headland station (1991–2020). Its strongest gust, 165 km/h, came on 16 February 2001, and Hurricane Igor brought 132 km/h on 21 September 2010."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No landslide record for the town turned up in the sources used. The slopes to watch are the sea cliffs around Long Point, where the light stands about 100 m above the water."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town's main north and south sides lie near sea level, and in nine of the twelve months the station's strongest gust on record came from the north or northeast, off open water (1991–2020). In April 2017 pack ice outside the harbour kept local crab boats from their grounds (search result)."
    }
   },
   "scores": {
@@ -170,114 +186,868 @@
    "tradeoff": 60
   },
   "liveSignals": {
-   "costPressure": 42,
-   "accessFriction": 72,
-   "note": "Housing is modest but year-round work is thin; the causeway road to Gander and St. John's flights are the usual anchors for groceries, care, and specialists.",
+   "costPressure": 30,
+   "accessFriction": 62,
+   "note": "The town had 2,121 people in 2021, down 3.4% since 2016, and 1,007 of its 1,302 private dwellings were lived in year-round, so the housing-cost score is an editor's estimate of low pressure by Canadian standards. The Notre Dame Bay Memorial Health Centre is a small hospital in town. Its emergency department has closed for short periods since 2022 and has at times been covered by video, as on 22–23 April 2025 (search result), so check service updates before relying on it. The larger 92-bed hospital and scheduled flights are in Gander, about 1.5 hours by road. Route 340 and its causeways are the one road link.",
    "sources": [
     {
-     "label": "ECCC — Gander / Twillingate climate reference",
-     "url": "https://climate.weather.gc.ca/"
+     "label": "Wikipedia — Twillingate (population, dwellings, hospital, road times)",
+     "url": "https://en.wikipedia.org/wiki/Twillingate"
     },
     {
-     "label": "Marine Atlantic — Newfoundland ferry schedules",
-     "url": "https://www.marineatlantic.ca/"
+     "label": "Wikipedia — Newfoundland and Labrador Route 340 (road link and causeways)",
+     "url": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador_Route_340"
+    },
+    {
+     "label": "Wikipedia — Gander International Airport (scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Gander_International_Airport"
+    },
+    {
+     "label": "Central Health — temporary emergency closure at Twillingate, 2022 (search result)",
+     "url": "https://www.centralhealth.nl.ca/post/temporary-closure-of-emergency-services-and-virtual-er-at-notre-dame-bay-memorial-health-centre"
+    },
+    {
+     "label": "NL Health Services — virtual emergency cover at Twillingate (search result)",
+     "url": "https://nlhealthservices.ca/news/updated-temporary-virtual-er-at-notre-dame-bay-memorial-health-centre/"
     }
    ]
   },
   "relocationFit": [
-   "maritime-climate purists",
-   "iceberg obsessives"
+   "cool summers",
+   "small-town coastal living",
+   "people used to wind and snow"
   ],
   "travelFit": [
-   "iceberg viewing (May–Jun)",
-   "whale watching (Jun–Aug)",
-   "cod jigging"
+   "iceberg watching in late May and June",
+   "humpback whales in summer",
+   "coastal walks",
+   "outport history and museums"
   ],
-  "whoWouldLove": "Anyone who wants to watch icebergs from their porch.",
-  "whoMightNot": "Those who need warm summers.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who prefer a cool summer to a hot one, like open sea, rock and weather, and want a small coastal town that has its own hospital, schools and arena, with neighbours close by and a city far away.",
+  "whoMightNot": "Anyone who needs hot summers, an early spring or calm days, who wants to grow tomatoes outdoors, or who depends on specialists, frequent flights or year-round work close at hand.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Gander (inland)",
+    "note": "About 80 km south, away from the sea. In the 1991–2020 station normals its June afternoons average 17.0 °C against 14.3 °C at Twillingate, its January nights −10.4 °C against −7.7 °C, and it has about 5 days a year of gusts at 90 km/h or more against 22."
+   },
+   {
+    "placeId": "st-johns-nl",
+    "label": "St. John's, NL",
+    "note": "About 278 km southeast, a city with similar summers, near 19 °C by day. Winter afternoons there average about 1 °C rather than just below freezing, snow lies on about 126 days against 157, and a year brings about 1,379 mm of rain and melted snow against 1,217 mm."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Twillingate",
+    "role": "hub",
+    "population": "2,121 (2021)",
+    "note": "The service town for the islands, with a hospital, two schools and an arena; it takes in older communities such as Back Harbour, Bayview, Durrell and Wild Cove."
+   },
+   {
+    "name": "Crow Head",
+    "role": "village",
+    "population": "156 (2021)",
+    "note": "A separate small town at the tip of the north island, about 3 km northwest, and home to the Long Point Lighthouse."
+   },
+   {
+    "name": "Durrell",
+    "role": "village",
+    "note": "Part of the Town of Twillingate, on the south island about 2 km east-southeast; its museum keeps a polar bear that once came ashore on the island."
+   },
+   {
+    "name": "Moreton's Harbour",
+    "role": "hamlet",
+    "population": "111 (2021)",
+    "note": "A community on neighbouring New World Island, named with Fogo and Twillingate in the chorus of the folk song “I's the B'y”."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch for icebergs from Long Point",
+    "kind": "vista",
+    "season": "late May and early June",
+    "note": "The lighthouse, completed in 1876, stands about 3 km northwest at Crow Head, with its light about 100 m above the sea. Icebergs are most common in late May and early June, but numbers change from year to year."
+   },
+   {
+    "label": "Look for humpback whales",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Humpbacks can be seen offshore, from the headlands or a boat; bring warm layers, because June afternoons average only about 16 °C."
+   },
+   {
+    "label": "Walk the Top of Twillingate trail",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "The path starts off Bayview Street and climbs to the highest point in town."
+   },
+   {
+    "label": "Visit the Twillingate and Durrell museums",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The Twillingate Museum shows Maritime Archaic artifacts collected at Back Harbour in 1967, and the Durrell Museum covers local life; check hours before you go."
+   },
+   {
+    "label": "Go to the Fish, Fun and Folk Festival",
+    "kind": "culture",
+    "season": "late July",
+    "note": "The town's yearly festival, at the end of July, brings music, dancing, a parade and fireworks."
+   },
+   {
+    "label": "See the Beothuk site at Boyd's Cove",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 26 km south-southeast, on Route 340. The interpretation centre stands by the pit houses of a Beothuk settlement, a National Historic Site since 1995."
+   },
+   {
+    "label": "Camp at Dildo Run Provincial Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "On New World Island, about 15 km south, with 55 campsites, picnic sites that look over the water and a 1.3 km forest trail."
+   }
+  ]
  },
  "experience": {
-  "feel": "Twillingate feels like the North Atlantic's front step. The Labrador Current carries Greenland icebergs past the lighthouse each spring and keeps the sea near freezing into early summer, so warmth arrives late and fog rolls in readily; July and August afternoons only reach about 21°C, while winters are long, snowy and gale-driven, with afternoons just below freezing.",
+  "feel": "Cool and windy, with the sea close on every side. July and August afternoons reach about 21 °C and nights drop to about 12 °C, but a cold wind off the water can undo that at any time: at the headland station, 3 June 2018 never got above 0.1 °C.",
   "seasons": {
-   "winter": "Snow, wind and sea ice. Afternoons average just under freezing and nights −7°C, about 275 cm of snow falls over the three months, and pack ice can fill the harbors.",
-   "spring": "Spring in name only. Afternoons average 5°C, pack ice drifts by, and icebergs from Greenland begin to appear offshore in May.",
-   "summer": "Cool and bright between fog banks, about 19°C by day and 10°C at night. Icebergs last into July in good years, and humpbacks feed close to shore.",
-   "autumn": "Mild for a while, as the sea gives back its heat. Afternoons average 11°C, berries ripen on the barrens, and the gales return by November."
+   "winter": "Afternoons average just under freezing and nights about −7 °C. The headland station's average speed is about 30 km/h from December to February. Snow builds up through March, and pack ice can press in from the north.",
+   "spring": "Late and slow. Afternoons climb from about 1 °C in March to 10 °C in May, and in a snowy year there can still be more than 100 cm on the ground in early April. Icebergs drift by as the land thaws.",
+   "summer": "Afternoons average about 19 °C and nights about 10 °C over the season. June is still cool at about 16 °C; July and August are warmer, about 21 °C, and heat above 30 °C is rare. Whales feed offshore.",
+   "autumn": "The sea gives back its heat, so September afternoons still reach about 17 °C and the first frost usually waits until about 1 November. November is the wettest month, about 120 mm, as the gales return."
   },
-  "travelerFit": "Visitors come in June and July for icebergs and whales, and for the lighthouse at Long Point, coastal trails, and outport music and food.",
-  "residentFit": "A fishing outport that now lives partly on a short tourist season. It suits people at home with wind, quiet winters and distance from services.",
-  "texture": "Winter storms bring heavy snow, high winds and occasional surge. The season for most work is short, and the nearest larger town is Gander, over an hour away."
+  "travelerFit": "Come in late May or June for the best chance of icebergs, or in July and August for whales, walking and the festival. Bring a windproof layer in any month and allow time for the drive: the town is about 1.5 hours from Gander.",
+  "residentFit": "It suits people who like a small, close community and can fill a long winter. Work leans on tourism, crab and lobster fishing, construction and services, and residents drive to Gander for flights and for hospital care the town cannot give.",
+  "texture": "The road, the wind and the season shape daily life. Route 340 is the one way off the islands, winter gales are frequent, and visitors come mostly in summer. In return there is a hospital, two schools and an arena in a town of about 2,100."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Gander A / Twillingate climate reference",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN08404025 (Twillingate AUT, 3 km, 27 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Twillingate",
+    "kind": "eccc",
+    "note": "Temperature, wind, gust, wind chill, frost and extreme-value tables; no monthly snowfall normal is published.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Gander",
+    "kind": "eccc",
+    "note": "Snowfall 443.4 cm a year, smoke or haze 1.5 days, fog 73.8 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Twillingate (AUT), CAN08404025",
+    "kind": "noaa",
+    "note": "Highest temperature 34.9 °C on 12 August 2025; snow depth 119 cm on 2 April 2017; gust 132 km/h on 21 September 2010.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv"
+   },
+   {
+    "label": "Wikipedia — Twillingate (history, population, services, festival)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Twillingate"
+   },
+   {
+    "label": "Wikipedia — Twillingate Islands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Twillingate_Islands"
+   },
+   {
+    "label": "Wikipedia — Long Point Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Long_Point_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Crow Head",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crow_Head"
+   },
+   {
+    "label": "Wikipedia — Durrell, Newfoundland and Labrador",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durrell,_Newfoundland_and_Labrador"
+   },
+   {
+    "label": "Wikipedia — Moreton's Harbour",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moreton%27s_Harbour"
+   },
+   {
+    "label": "Wikipedia — New World Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_World_Island"
+   },
+   {
+    "label": "Wikipedia — Newfoundland and Labrador Route 340",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador_Route_340"
+   },
+   {
+    "label": "Wikipedia — Gander (hospital, soils, coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gander,_Newfoundland_and_Labrador"
+   },
+   {
+    "label": "Wikipedia — Gander International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gander_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Labrador Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Labrador_Current"
+   },
+   {
+    "label": "Wikipedia — Iceberg",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iceberg"
+   },
+   {
+    "label": "Wikipedia — Iceberg Alley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iceberg_Alley"
+   },
+   {
+    "label": "Wikipedia — Boyd's Cove (Beothuk site, farming)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boyd%27s_Cove"
+   },
+   {
+    "label": "Wikipedia — Beothuk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beothuk"
+   },
+   {
+    "label": "Wikipedia — Demasduit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Demasduit"
+   },
+   {
+    "label": "Wikipedia — Shanawdithit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shanawdithit"
+   },
+   {
+    "label": "Wikipedia — William Epps Cormack (Boeothick Institution)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Epps_Cormack"
+   },
+   {
+    "label": "Wikipedia — Georgina Stirling",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Georgina_Stirling"
+   },
+   {
+    "label": "Wikipedia — Collapse of the Atlantic northwest cod fishery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada (sea level, 2017 pack ice)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Climate change in Newfoundland and Labrador",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Newfoundland_and_Labrador"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires (Musgrave Harbour fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Musgrave Harbour (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Musgrave_Harbour"
+   },
+   {
+    "label": "Wikipedia — Hurricane Igor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Igor"
+   },
+   {
+    "label": "Wikipedia — Dildo Run Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dildo_Run_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Kraft Hockeyville",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kraft_Hockeyville"
+   },
+   {
+    "label": "Wikipedia — Vaccinium vitis-idaea (partridgeberry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea"
+   },
+   {
+    "label": "Wikipedia — Bakeapple (cloudberry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bakeapple"
+   },
+   {
+    "label": "Government of Newfoundland and Labrador — surficial geochemistry survey, Twillingate and Comfort Cove map areas (search result)",
+    "kind": "other",
+    "url": "https://www.gov.nl.ca/iet/mines-geoscience-reports-maps-docs-open-file-002E-1989/"
+   },
+   {
+    "label": "The Telegram — No relief in view for Twillingate fishermen, 22 April 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/the-telegram-st-johns/20170422/282849370864817"
+   },
+   {
+    "label": "Central Health — temporary emergency closure at Twillingate, 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.centralhealth.nl.ca/post/temporary-closure-of-emergency-services-and-virtual-er-at-notre-dame-bay-memorial-health-centre"
+   },
+   {
+    "label": "Visit Twillingate — Auk Island Winery (search result)",
+    "kind": "other",
+    "url": "https://visittwillingate.com/aukisland"
+   },
+   {
+    "label": "NL Health Services — virtual emergency cover at Twillingate (search result)",
+    "kind": "other",
+    "url": "https://nlhealthservices.ca/news/updated-temporary-virtual-er-at-notre-dame-bay-memorial-health-centre/"
+   },
+   {
+    "label": "PlantMaps — Twillingate climate data, zone 5a (search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/f/ca/newfoundland-and-labrador/twillingate/climate-data"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo, Back Harbour, Twillingate",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lonely_Road_-_Back_Harbour_-_Twillingate_-_Newfoundlad.JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Twillingate weather station 3 km away, which agrees within 0.7 °C on average for temperature and 11% for precipitation. Figures called station normals are Environment and Climate Change Canada's for 1991–2020. That station stands about 90 m up on an exposed headland, so its May and July afternoons run about 1.4 °C cooler than the grid at the town, its frosts are similar (the frost medians rest on 12 years, 2005–2019), and its coldest nights are less severe. The climate code is Dfb, close to the Dfc boundary: June averages about 11.2 °C in the grid but only 10.2 °C at the station, against a threshold of 10 °C. No 1991–2020 snowfall normal is published for Twillingate, so the monthly snowfall bars are an older editorial estimate; Gander's 443 cm a year is the nearest measured figure found. No fog count for the town was found either. The hardiness zone, 5a, comes from a third-party listing (search result), because the federal Canadian map could not be opened; the coldest nights alone would suggest a warmer zone. Soil pH, housing-cost score, risk levels and other scores are editors' estimates. The 2017 ice, soil depth, hospital closure and winery details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Modest summer warming; Labrador Current weakening in some projections, which could substantially change this microclimate.",
-   "outlook2100": "If the current regime shifts, this coast could warm significantly; iceberg season shortening.",
+   "outlook2050": "The record already leans warmer: in 1996–2025, June–August afternoons ran about 0.6 °C warmer and January nights about 0.8 °C warmer than in 1991–2020. No downscaled projection for Twillingate is used here, and how the Labrador Current will respond is left open.",
+   "outlook2100": "Coastal flooding is expected to increase in many parts of Canada as sea level rises, by an amount that depends on whether the land is rising or sinking. Low harbour frontage and causeways are the places to watch at Twillingate. No local sea-level figure was found.",
    "keyShifts": [
     {
-     "variable": "Sea temperature",
-     "direction": "up"
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "January nights in 1996–2025 averaged about 0.8 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Iceberg frequency",
-     "direction": "mixed"
+     "variable": "Coastal flooding",
+     "direction": "up",
+     "note": "Expected to increase in many areas of Canada as sea level rises."
     },
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Spring sea ice and icebergs",
+     "direction": "mixed",
+     "note": "A warming Arctic makes ice more mobile: thick pack ice reached northern Newfoundland in May and June 2017 and trapped boats and ferries."
+    },
+    {
+     "variable": "Forest fires",
+     "direction": "up",
+     "note": "More frequent fires are expected across the province."
     }
    ],
-   "resilienceNote": "The Labrador Current is the defining feature — its future is the climate's future."
-  }
- },
- "history": {
-  "why": "Notre Dame Bay sits in the Labrador Current’s path, so icebergs, fog, and near-freezing water in June are normal. Pack ice drifts in some late winters, but open water for most of the season keeps winter milder than the island interior. The annual range is narrow for the latitude. Fog in early summer is warm air over cold water. Gander and the Exploits interior freeze harder and heat more; this shore stays in a cool maritime band that gardens potatoes, berries, and greens rather than corn. This is Iceberg Alley as a current, not as a brand, and the current is why the growing season never much resembled the rest of Canada.",
-  "feel": "Twillingate feels like the edge of the North Atlantic, a fishing outport of brightly painted houses scattered across rocky islands and coves, where giant icebergs drift past the lighthouse each spring. The cold Labrador Current keeps summers cool and often foggy, and winters long, snowy and stormy. When the sun comes out on a calm summer day, with a humpback whale breaching in the bay and an iceberg glittering offshore, few places on earth feel so wild and beautiful.",
-  "seasons": {
-   "winter": "Long, snowy and stormy — afternoons just below freezing, nights near −7°C, and heavy snow, more than two and a half metres over the season, driven by gales off the Atlantic. Sea ice drifts down from the north in late winter, locking the harbours. The community hunkers down, and snowmobiles are the main way to get around.",
-   "spring": "Late, cold and iceberg-strewn — afternoons warming from about 0°C in March to 10°C by late May, with snow lingering into April and the first icebergs arriving from Greenland in April and May. The sea ice breaks up, and fog banks roll in off the cold water.",
-   "summer": "Cool and bright — afternoons near 19°C, nights around 10°C, and a mix of fog and brilliant sunshine. Icebergs still drift past into June, humpback and minke whales feed in the bays, and puffins and other seabirds nest on the cliffs. The Fish, Fun and Folk Festival fills the town in July.",
-   "autumn": "Mild then wild — September afternoons near 16°C, the barrens turning red and gold, and the first big storms arriving in October. The tourists leave, the fishing boats are hauled out, and the first snow comes in November."
+   "resilienceNote": "Cold water limits summer heat and rain comes in every month, so heat and drought are minor worries. The weak points are at the shore and on the road: low harbour frontage, storm waves and a single route over causeways."
   },
-  "travelerFit": "Visitors come to see icebergs drifting down Iceberg Alley in May and June, humpback whales in summer, the Long Point Lighthouse, cod fishing trips and the music and fish and brewis of the outport kitchens.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Gander (≈90 km S, inland)",
-    "note": "Away from the cold sea, Gander's summers run a few degrees warmer and its winters colder, with less fog."
+    "id": "cold-water",
+    "title": "A spring held back by the sea",
+    "paragraphs": [
+     "The Labrador Current brings Arctic water south along Labrador and around Newfoundland, and in spring and early summer it carries icebergs from Greenland's glaciers with it. Beside that water the land warms slowly. The 1991–2020 normals for the Twillingate station put May afternoons about 3 °C cooler than at Gander, about 80 km south. By July the gap has narrowed to about 1.9 °C.",
+     "The sea pays the debt back later. August nights, near 13 °C, are the warmest of the year, October afternoons are as warm as those in May, and the median first frost at the station falls on 1 November. That gives a frost-free season of about 160 days. It is long but not hot: the grid counts only about 610 growing degree days above 10 °C."
+    ]
    },
    {
-    "label": "St. John's (≈250 km SE)",
-    "note": "On the Avalon Peninsula, St. John's is even more exposed to Atlantic storms, with more freezing rain and slightly milder winters."
+    "id": "wind",
+    "title": "Wind on the headland",
+    "paragraphs": [
+     "The weather station stands on a headland about 3 km northwest of the map point used for the town, about 90 m above the sea, and what it records is a windy place. Its average wind speed over the year is about 25 km/h, rising to about 31 km/h in January. Gusts of 90 km/h or more come on about 22 days a year, most often in January, December and February.",
+     "The strongest gust in the 1991–2020 record is 165 km/h, on 16 February 2001, from the north. Tropical systems can add to the count: as Hurricane Igor struck eastern Newfoundland on 21 September 2010 the station recorded 132 km/h, though the worst flooding was on the Bonavista and Burin peninsulas. Streets around the sheltered harbour should feel less than the headland does, but no station measures the difference."
+    ]
+   },
+   {
+    "id": "snow-ice",
+    "title": "Snow, pack ice and icebergs",
+    "paragraphs": [
+     "Snow lies on the ground for about 157 days in an average year of the gridded record. No recent monthly snowfall normal is published for Twillingate; Gander, inland, averages about 443 cm a year. Depth at the Twillingate station has reached 120 cm more than once, in March 2014 and again in March 2017, and it still measured 119 cm on 2 April 2017.",
+     "Sea ice and icebergs are different things. Pack ice is frozen sea, pushed south in late winter and spring; icebergs are pieces of Greenland's glaciers and are most common here in late May and early June. Both vary greatly from year to year. In April 2017 kilometres of pack ice lay outside the harbour and kept some crab boats in port, according to a newspaper report seen only as a search result."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Twillingate's climate is set by the water around it. The Labrador Current flows south from the Arctic past Newfoundland, so the sea in Notre Dame Bay starts each summer cold. Air crossing that water stays cool, which is why afternoons here average about 10 °C in May and only reach 21 °C in July. In autumn the slow-cooling sea delays the first frost until about the start of November. Winter still belongs to the continent: the prevailing wind is from the west, and the average night from December to February is about −7 °C. Gander, about 80 km south, warms faster in spring and freezes harder in January. The result on the islands is a long, cool growing season that suits potatoes, turnips and berries better than corn.",
   "history": [
-   "In the 1880s the Twillingate doctor's daughter, Georgina Stirling, went abroad to study singing in Paris and Milan. She had a remarkable voice, and under the stage name Marie Toulinguet — the old French name for her home islands — she sang in opera houses in Europe and America, including, by local tradition, at La Scala in Milan. She became known as the Nightingale of the North. Her career was cut short when she lost her voice, and she returned to Twillingate, where she lived quietly until her death in 1935. Her story, of a girl from a remote outport who sang on the great stages of Europe, is still told with pride in the town.",
-   "People have lived on Twillingate's coves for thousands of years; archaeologists have found tools left by Maritime Archaic people from about 3,500 years ago, and later the Beothuk hunted seals and fished for salmon along this coast. French fishermen named the islands Toulinguet, after a point in Brittany, and in the eighteenth century English merchants from Poole, especially John Slade, built Twillingate into the main fishing centre of the northeast coast. In 1819 a Beothuk woman named Demasduit was captured by settlers, and her husband was killed trying to rescue her; she was brought to Twillingate and named Mary March, and she died of tuberculosis the following year, as the Beothuk people faded toward extinction.",
-   "For two centuries, Twillingate lived on the cod fishery and the seal hunt, its merchants sending schooners to the Labrador coast each summer to catch and salt cod. The Long Point Lighthouse was built on the cliffs above the sea in 1876. When the cod fishery collapsed and was closed in 1992, Twillingate lost much of its economy, and many young people left. Today the town has turned to tourism, attracting visitors who come to watch the icebergs, whales and seabirds of what is known as Iceberg Alley."
+   "The earliest people known to have lived around Twillingate were the Maritime Archaic, about 3,500 years ago; the town museum holds artifacts collected at Back Harbour in 1967. The Beothuk lived along this bay later. At Boyd's Cove, about 26 km south-southeast, archaeologists excavated the pit houses of a Beothuk settlement from the late 17th or early 18th century. Its people reworked iron nails left by European fishing crews into projectile points and tools.",
+   "French crews may have fished here as early as 1500, and the name comes from the French Toulinguet. Settlers from England's West Country arrived in the 17th century, and the sheltered harbour close to rich fishing grounds made the place a trade and service centre for Labrador and the northern shore fisheries for more than two hundred years. Its own newspaper, the Twillingate Sun, ran from the 1880s to the 1950s.",
+   "In March 1819 an armed party led by John Peyton Jr. seized Demasduit, a Beothuk woman, at what is now Beothuk Lake and killed her husband, Nonosabasut, as he tried to win her release. Her infant son died two days later. She was taken to Twillingate, where she lived for a time with the Anglican priest John Leigh, who called her Mary March. Attempts to return her to her people failed, and she died of tuberculosis on 8 January 1820 at Ship Cove, now Botwood.",
+   "Cod carried the town until 2 July 1992, when Canada announced a moratorium on northern cod. The closure put more than 35,000 fishers and plant workers out of work across Newfoundland. Twillingate turned to summer visitors, while some boats kept on with crab and lobster. The population fell from 2,611 in 2001 to 2,121 in 2021. A limited commercial cod fishery reopened off the province in 2024."
   ],
-  "deepTitle": "Iceberg Alley",
+  "deepTitle": "Song, study and light",
   "deep": [
-   "The icebergs that drift past Twillingate each spring break off glaciers in western Greenland and travel south on the Labrador Current, a journey that can take two or three years. Some are larger than a city block and contain ice that is more than ten thousand years old. Local businesses harvest small pieces of icebergs to make vodka, beer and bottled water.",
-   "Demasduit's capture was part of the tragic last chapter of the Beothuk. She was taken from her camp at Red Indian Lake, and the settlers who held her hoped to use her to make contact with her people. She was treated kindly in Twillingate and taught some English, but she died before she could be returned home. Her body was carried back to Red Indian Lake and left there. Her niece, Shanawdithit, the last known Beothuk, died in St. John's in 1829.",
-   "The merchant houses of Poole, in southern England, dominated the Newfoundland fishery in the eighteenth century, sending ships each spring with supplies and taking back salted cod to sell in Europe. John Slade, one of the most successful, made Twillingate his base, and his company's records give historians a detailed picture of life in the early outport.",
-   "The Long Point Lighthouse stands on a cliff about 100 m above the sea at the tip of the North Twillingate Island, one of the best places in Newfoundland to watch icebergs and whales. The lighthouse was built in 1876 and is still in operation, and its keepers' house is now a museum."
+   "Georgina Stirling, born in Twillingate on 3 April 1867, played the church organ here at fifteen and went on to study singing in Paris. She performed in Europe and the United States as Marie Toulinguet, a stage name taken from the old French name of her home, and was called the Nightingale of the North. A throat ailment cut her career short. She came back to live with her sister Rose and died in Twillingate on 21 April 1935.",
+   "William Epps Cormack, who had crossed the interior of Newfoundland in 1822 with the Mi'kmaw hunter Joseph Sylvester, founded the Boeothick Institution at Twillingate on 2 October 1827. It set out to make contact with the Beothuk and record their history, but its search parties found no one. Shanawdithit, Demasduit's niece and the last known Beothuk, spent part of the winter of 1828–1829 with Cormack in St. John's, and her drawings are a main record of her people. She died in June 1829.",
+   "The remains of Demasduit and Nonosabasut were later taken to Scotland and held in a museum there. Chief Mi'sel Joe of the Miawpukek First Nation began pressing for their return in 2015, other Indigenous leaders joined him, and in 2020 they came back to Newfoundland after 191 years in Scotland.",
+   "The Long Point Lighthouse was completed in 1876 on the headland beyond Crow Head. Its brick tower, encased in concrete, is 15 m high, and the light still works, about 100 m above the sea.",
+   "In August 2020 Twillingate was named the winner of Kraft Hockeyville Canada, and the prize paid for upgrades to the George Hawkins Memorial Arena. The town's minor hockey team is the Twillingate/New World Island Combines."
   ]
  },
  "hero": {
   "file": "Lonely Road - Back Harbour - Twillingate - Newfoundlad.JPG",
-  "alt": "A harbour road meeting the sea at Twillingate on Newfoundland's iceberg coast"
+  "alt": "A quiet road leading to the shore at Back Harbour, Twillingate, photographed on 29 July 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June to August afternoons about 19 °C, nights about 10 °C; snow on the ground about 157 days; winter afternoons just below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 19.3, meanLowC 10.3; snowpackDays 157.1; winter meanHighC -0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 160 frost-free days and 610 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 160; growingDegreeDaysBase10C 610",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 1,217 mm a year, no month below about 80 mm, longest dry spell about 12 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1216.8; May precipMm 80.9; longestDrySpellDays 12",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −19.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -19.6; coldestMonthLowC -9.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "St. John's: summer afternoons about 19 °C, winter about 1 °C, snow on about 126 days, 1,379 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "st-johns-nl summer meanHighC 19.2; winter meanHighC 1.4; snowpackDays 125.9; annual precipMm 1379",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons ran 0.6 °C and January nights 0.8 °C warmer than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.6; janLowDeltaC 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station May afternoons average 8.7 °C, June 14.3 °C, July 19.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Daily Maximum (°C) | -2.3 | -2.8 | -0.6 | 3.9 | 8.7 | 14.3 | 19.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gander May afternoons average 11.7 °C, June 17.0 °C, July 21.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0",
+    "quote": "Daily Maximum (°C) | -2.8 | -2.7 | 0.3 | 5.4 | 11.7 | 17.0 | 21.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −7.7 °C at Twillingate",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Daily Minimum (°C) | -7.7 | -8.7 | -6.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −10.4 °C at Gander",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0",
+    "quote": "Daily Minimum (°C) | -10.4 | -10.9 | -7.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 22 days a year with gusts of 90 km/h or more, most in January, December and February",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Days with Gusts >= 90 km/h | 4.5 | 3.1 | 2.5 | 1.4 | 0.56 | 0.22 | 0.26 | 0.27 | 1.5 | 2.2 | 1.9 | 3.8 | 22.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "About 5 days a year with such gusts at Gander",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0",
+    "quote": "0.13 | 0.22 | 0.22 | 0.95 | 4.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Record gust 165 km/h on 16 February 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Extreme Gust Speed (km/h) | 133 | 165 | 146",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Strongest gust came from the north or northeast in nine of twelve months",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Direction of Extreme Gust Speed | NE | N | N | N | NW | NW | S | N | N | N | N | NE",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Wind chill below −20 on about 30 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Days with Wind Chill < -20 | 8.8 | 11.6 | 6.1 | 0.18 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.08 | 3.0 | 29.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last frost 23 May, first frost 1 November",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+    "quote": "Probability of first temperature in fall | Oct 22 | Oct 27 | Oct 29 | Nov 01",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Gander averages about 443 cm of snowfall a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0",
+    "quote": "12.4 | 29.7 | 80.2 | 443.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke or haze about 1.5 days a year at Gander",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8401700&dispBack=0",
+    "quote": "Smoke or Haze | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "34.9 °C on 12 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+    "quote": "\"CAN08404025\",\"2025-08-12\",\"49.6833\",\"-54.8\",\"92.3\",\"TWILLINGATE AUT, NL CA\",\"    0\",\",,C\",,,\"  349\",\",,C\",\"  188\",\",,C\",\"  269\",\",,C\",,,,",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Largest daily total 76 mm on 27 December 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+    "quote": "\"CAN08404025\",\"2004-12-27\",\"49.6833\",\"-54.8\",\"92.3\",\"TWILLINGATE AUT, NL CA\",\"  760\",\",,C\",\"   90\",\",,C\",\"   12\",\",,C\",\" -112\",\",,C\",\"  -50\",\",,C\",,,,",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "132 km/h gust on 21 September 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+    "quote": "\"CAN08404025\",\"2010-09-21\",\"49.6833\",\"-54.8\",\"92.3\",\"TWILLINGATE AUT, NL CA\",,,,,\"  105\",\",,C\",\"   61\",\",,C\",\"   83\",\",,C\",\"  340\",\",,C\",\"  367\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Snow depth 119 cm on 2 April 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+    "quote": "\"CAN08404025\",\"2017-04-02\",\"49.6833\",\"-54.8\",\"92.3\",\"TWILLINGATE AUT, NL CA\",\"    0\",\",,C\",\" 1190\",\",,C\",\"  -10\",\",,C\",\"  -80\",\",,C\",\"  -45\",\",,C\",\"   60\",\",,C\",\"  128\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "3 June 2018 did not rise above 0.1 °C at the headland station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+    "quote": "\"CAN08404025\",\"2018-06-03\",\"49.6833\",\"-54.8\",\"92.3\",\"TWILLINGATE AUT, NL CA\",\"   87\",\",,C\",,,\"    1\",\",,C\",\"  -20\",\",,C\",\"   -9\",\",,C\",\"  350\",\",,C\",\"  278\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2,121 people in 2021; 1,007 of 1,302 dwellings lived in; down 3.4% since 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twillingate",
+    "quote": "population of 2,121 living in 1,007 of its 1,302 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gander about 1.5 hours by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twillingate",
+    "quote": "approximately 1.5 hours from Gander",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital with 92 beds in Gander",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gander,_Newfoundland_and_Labrador",
+    "quote": "rated beds capacity of 92",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Route 340 is the one road link",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador_Route_340",
+    "quote": "Route 340 is the only road connection that New World Island and Twillingate Islands have",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Icebergs most common in late May and early June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twillingate",
+    "quote": "Icebergs can be found most commonly in late May and early June",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The light at Long Point stands about 100 m above the sea; tower 15 m, completed 1876",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Long_Point_Lighthouse",
+    "quote": "Focal height | 101 metres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fire near Musgrave Harbour from 19 July 2025 passed 1,500 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "town of Musgrave Harbour on July 19",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Dildo Run has 55 campsites and a 1.3 km forest trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dildo_Run_Provincial_Park",
+    "quote": "There are 55 campsites",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Maritime Archaic people lived here about 3,500 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twillingate",
+    "quote": "who occupied the area 3,500 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Beothuk pit houses of the late 17th or early 18th century at Boyd's Cove",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boyd%27s_Cove",
+    "quote": "Beothuk pit houses dating from the late 17th or the early 18th century",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Demasduit was taken to Twillingate and lived with the priest John Leigh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Demasduit",
+    "quote": "Demasduit was taken to Twillingate and for a time lived with the Anglican priest there",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The 1992 moratorium put more than 35,000 people out of work",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery",
+    "quote": "Over 35,000 fishermen and plant workers",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cormack founded the Boeothick Institution at Twillingate on 2 October 1827",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_Epps_Cormack",
+    "quote": "on 2 October 1827 at Twillingate",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Georgina Stirling returned to Twillingate and died there on 21 April 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Georgina_Stirling",
+    "quote": "where she eventually died on April 21, 1935",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Hockeyville prize paid for upgrades to the arena",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kraft_Hockeyville",
+    "quote": "to upgrade George Hawkins Memorial Arena",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "Dense ice in May and June 2017 trapped boats and ferries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "In May and June 2017 dense ice",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Pack ice kept local crab boats in port in April 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pressreader.com/canada/the-telegram-st-johns/20170422/282849370864817",
+    "quote": "No relief in view for Twillingate fishermen",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Thin soils over bedrock in the provincial survey",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gov.nl.ca/iet/mines-geoscience-reports-maps-docs-open-file-002E-1989/",
+    "quote": "most of the samples were taken from thin (<0.5 m) B, B/C and C-horizon soils overlying bedrock",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "cool-summer-maritime, hyper-maritime, fog-belt-coast",
+    "now": "cool-summer-maritime",
+    "why": "The tag hyper-maritime means winter afternoons of 5–10 °C and rare hard frost, but the record shows afternoons just below freezing. Fog-belt-coast needs evidence of summer fog, and none was found for the town."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "and gales blow through much of the winter.",
+    "now": "and strong gales are frequent in winter.",
+    "why": "The station counts about 11 of its 22 yearly days with gusts of 90 km/h or more from December to February: frequent, not continuous."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "westerly winds prevail from December to February, and the editor's reading is that they bring cold air from across the island.",
+    "now": "westerly winds prevail from December to February, off the island rather than the open ocean.",
+    "why": "Commentary about the profile removed; the wind direction is from the station normals."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "A provincial geochemistry survey of the Twillingate map area sampled mostly soils less than 0.5 m deep over bedrock (search result).",
+    "now": "A provincial geochemistry survey sampled in 2017, covering part of New World Island and nearby shores but with only two samples on the Twillingate islands, found mainly soils less than 0.5 m deep over bedrock (search result).",
+    "why": "The repeated search shows the survey hardly covered the islands themselves."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Much of the town's harbour frontage is near sea level, and storm photographs have shown water around sheds and wharves and across roads at Twillingate (undated search result).",
+    "now": "The town's main north and south sides lie near sea level, and in nine of the twelve months the station's strongest gust on record came from the north or northeast, off open water (1991–2020).",
+    "why": "The undated storm photographs could not be opened or dated; replaced with the elevation passage and the station wind table."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The Notre Dame Bay Memorial Health Care Centre is in town, but its emergency room has closed at times for lack of staff, as in June 2022 (search result).",
+    "now": "The Notre Dame Bay Memorial Health Centre is a small hospital in town. The health authority announced a temporary closure of its emergency department in June 2022 (search result), so check its service updates before relying on it.",
+    "why": "The notice was found again in a repeated search, but the reason given was not visible, and one dated notice does not show how often it happens."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 2 km east;",
+    "now": "about 2 km east-southeast;",
+    "why": "Recomputed from coordinates: bearing 108 degrees."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Cool, bright and windy, with the sea in every view.",
+    "now": "Cool and windy, with the sea close on every side.",
+    "why": "No sunshine record supports \"bright\"; \"in every view\" was marketing."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and many visitors come in the same few weeks.",
+    "now": "and visitors come mostly in summer.",
+    "why": "The source gives a summer season, not a few weeks."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 92 m above the sea",
+    "now": "about 90 m above the sea",
+    "why": "ECCC lists the station at 87.5 m and GHCN-Daily at 92.3 m."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "the station's median runs from 23 May to 1 November.",
+    "now": "the station's median runs from 23 May to 1 November (12 years, 2005–2019).",
+    "why": "The normals page bases the frost dates on 12 years, not the full period."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "the prize paid for upgrades to the George Hawkins Arena, home of the minor hockey team the islands share with New World Island.",
+    "now": "the prize paid for upgrades to the George Hawkins Memorial Arena. The town's minor hockey team is the Twillingate/New World Island Combines.",
+    "why": "No source says the arena is the team's home; the arena's full name restored."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The health authority announced a temporary closure of its emergency department in June 2022 (search result), so check its service updates before relying on it.",
+    "now": "Its emergency department has closed for short periods since 2022 and has at times been covered by video, as on 22–23 April 2025 (search result), so check service updates before relying on it.",
+    "why": "The 2022 closure was one of several; later notices show repeated closures and virtual cover."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "in March 2020 they came back",
+    "now": "in 2020 they came back",
+    "why": "The page opened gives the year only."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 5a, soil pH,",
+    "now": "The hardiness zone, 5a, comes from a third-party listing (search result), because the federal Canadian map could not be opened; the coldest nights alone would suggest a warmer zone. Soil pH,",
+    "why": "Says where the zone comes from and why it looks cold for the record."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(none)",
+    "now": "5a",
+    "why": "Same zone as place.climate, so the two fields agree."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Storm photographs have shown water around sheds and wharves and across roads at Twillingate",
+    "why": "Undated search result that could not be opened; a flood-safety claim needs a source somebody read."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The emergency room closed for lack of staff",
+    "why": "The reason was not visible in the repeated search result for the June 2022 notice."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Summer rentals may tighten supply",
+    "why": "Housing-cost speculation with no source."
+   }
+  ]
  }
 }

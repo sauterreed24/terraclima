@@ -11,22 +11,21 @@
   "lat": 62.454,
   "lon": -114.3718,
   "elevationM": 206,
-  "reliefContext": "Great Slave Lake's north shore; on the Canadian Shield; subarctic continental.",
-  "biome": "Boreal-taiga transition",
-  "koppen": "Dfc",
+  "reliefContext": "Yellowknife stands on the rocky, gently rolling western shore of Yellowknife Bay, on the north side of Great Slave Lake and about 455 km south of the Arctic Circle. Ice scoured this part of the Canadian Shield down to rock, leaving many small lakes between low outcrops; hills around Frame Lake, in the middle of the city, crest at an elevation of about 207 m.",
+  "biome": "Taiga Shield: spruce and birch among bare, lichen-covered bedrock, small lakes and peatland",
+  "koppen": "Dsc",
   "archetypes": [
    "subarctic-continental",
-   "lake-moderated",
-   "frost-hollow"
+   "lake-moderated"
   ],
   "drivers": [
    "continentality",
-   "polar-jet-exposure",
-   "cold-air-drainage"
+   "rain-shadow",
+   "lake-effect"
   ],
-  "summaryShort": "One of the coldest capitals in the world — winter means drop to −26°C, summer days reach 22°C, and the aurora runs 240 nights a year.",
-  "summaryImmersive": "Yellowknife sits on bare rock on the north shore of Great Slave Lake, at about 62° north. Winter is long, dark and very cold: afternoons average about −18°C and nights about −27°C, and colder spells come every year. The air is dry and the sky often clear, which makes this one of the most reliable places in the world to see the aurora. The lake is frozen for about half the year. Summer is short and bright, with afternoons near 20°C and daylight nearly all night. Only about 290 mm of precipitation falls in a year. Wildfire is the summer risk. The whole city was evacuated in August 2023.",
-  "whyDistinct": "Deep continental subarctic position with major freshwater lake moderation only during ice-free months.",
+  "summaryShort": "The Northwest Territories’ capital on bare Shield rock beside Great Slave Lake: January nights near −28 °C, bright short summers, frequent aurora, and one highway out.",
+  "summaryImmersive": "In June, twilight never quite ends over Yellowknife; in December the city gets about five hours of daylight. It stands on ice-scoured Shield rock on the north side of Great Slave Lake, far inland and in the rain shadow of mountains to the west. Winter afternoons average about −18 °C and nights about −27 °C, and only about 288 mm of precipitation falls in a year. Summer afternoons average near 20 °C. Gold built the town in the 1930s, the territorial government settled in from 1967, and diamonds carried it after the last gold mine closed in 2004. The trade-offs are cold, tight housing, smoke and distance: a single highway leads south, and in August 2023 the whole city was ordered out as wildfire came within about 16 km.",
+  "whyDistinct": "Yellowknife is a deep-continental winter city with a big lake at its door, and the lake matters only while it is open. In autumn, open water is the likely source of the low cloud and snow that make November the airport’s snowiest month, about 37 cm (1991–2020); once the lake has frozen it no longer gives up much heat, skies clear and cold settles in. In summer the pattern is kinder than the latitude suggests. The airport averages 119 days between the last spring and first autumn frost, against 103 at Hay River and 98 at Fort Smith, both farther south. The short, light nights and the lake are possible reasons, but Hay River stands on the same lake, so the cause is not settled.",
   "climate": {
    "tempHighC": [
     -21.9,
@@ -71,80 +70,97 @@
     21
    ],
    "snowCm": [
-    22,
-    18,
-    20,
-    14,
-    8,
+    21.7,
+    16.1,
+    19.2,
+    9.9,
+    4.5,
     0,
     0,
     0,
-    6,
-    30,
-    32,
-    26
+    3.0,
+    20.1,
+    36.9,
+    23.7
    ],
    "annualPrecipMm": 289,
    "frostFreeDays": 100,
-   "hardinessZone": "2a"
+   "hardinessZone": "1b"
   },
   "soil": {
-   "texture": "Thin till over Shield bedrock",
+   "texture": "Thin, stony soil over bare Shield bedrock, with lake silt, clay and peat in the hollows",
    "drainage": "moderate",
    "phRange": [
     5.6,
     6.6
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Glaciers left much of the ground as bare rock. Between the outcrops lie silt and clay settled in glacial Lake McConnell, and peat under black spruce; those pockets often hold permafrost, while the bedrock knobs do not. Old gold-ore roasting also spread arsenic across the area. The pH range is an editor’s estimate, so test the soil on any lot."
   },
   "growability": {
    "score": 24,
-   "hardinessZone": "2a",
+   "hardinessZone": "1b",
    "growsWell": [
-    "Tundra-hardy greens",
-    "Short-season potatoes"
+    "Potatoes",
+    "Carrots",
+    "Lettuce",
+    "Peas",
+    "Kale",
+    "Rhubarb"
    ],
    "tricky": [
-    "Almost everything"
-   ]
+    "Tomatoes and other heat-loving crops without a greenhouse",
+    "Any crop set out before the airport’s average last frost on 24 May, or left out after 21 September",
+    "Deep-rooted plants where bedrock lies at or near the surface"
+   ],
+   "orchard": "This is not commercial fruit country: the coldest night of an average year reaches about −40 °C, and warmth above 10 °C adds up to only about 456 growing degree days. The Yellowknife Community Garden Collective does keep one community orchard alongside its six gardens.",
+   "homeGarden": "Raised beds are common because the ground is rocky with little topsoil. The airport averages 119 frost-free days (1991–2020), and long June and July light helps leafy and root crops. The territorial government says garden vegetables grown in the city are safe to eat despite the legacy of arsenic, and advises washing or peeling them to remove soil."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2014 and 2023 massive fire seasons."
+    "note": "On 16 August 2023 Yellowknife, Ndilǫ, Dettah and the Ingraham Trail were ordered to evacuate, about 22,000 people. The fire was about 16 km away the next day; the order was lifted on 6 September. Forest and a single highway south make the exposure lasting."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Most of the city stands on rock above the bay. Lake level does swing: territorial reports describe a record high for the season in June 2022 and a record low in July 2023. The airport’s wettest day on record brought 82.8 mm, on 15 August 1973."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Dry years here and upstream in northern Alberta and British Columbia took Great Slave Lake from a record high for June in 2022 to a record low for July in 2023. Low flow cut output from the Snare hydro plants, so the city leaned on diesel power. The dry spell also preceded the 2023 fires."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport reached 32.6 °C on 2 August 2021, its record, but days above 30 °C come about once in four years (1991–2020) and the grid shows no days above 35 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport averages about 44 nights a year below −30 °C and 5.6 below −40 °C (1991–2020); its record is −51.2 °C, on 31 January 1947. Nights at or below −40 °C were more than twice as common in 1961–1990."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport logged smoke or haze on about eight days a year in 1991–2020, nearly all from June to August. Fire seasons vary widely: in August 2023 smoke closed highways elsewhere in the territory during the evacuations."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Wind and thunder are modest: about five thunderstorm days a year and a record gust of 113 km/h, on 23 November 1956. About 155 cm of snow falls in a year (1991–2020), usually in small amounts, and freezing rain or drizzle comes on about six days."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The ground is low, rolling rock, so slides are unlikely. The problem is settling: permafrost in the silt, clay and peat between outcrops means roads generally need regrading and resurfacing every 10 to 20 years."
    },
    "coastal": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland on a freshwater lake, far from any sea coast; lake level is covered under flood and drought."
    }
   },
   "scores": {
@@ -156,109 +172,856 @@
    "tradeoff": 72
   },
   "relocationFit": [
-   "aurora-centric life",
-   "northern service workers"
+   "territorial and federal government work",
+   "health and northern service careers",
+   "people at ease with cold and dark"
   ],
   "travelFit": [
-   "aurora",
-   "ice road"
+   "aurora viewing",
+   "ice road and snow castle",
+   "lake and Shield trails",
+   "northern history and museums"
   ],
-  "whoWouldLove": "Northern dreamers.",
-  "whoMightNot": "Cold-sensitive anyone.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a small capital with a hospital and an airport, work in government or northern services, lakes and rock at the end of the street, long June light, and frequent aurora once dark returns.",
+  "whoMightNot": "Anyone worn down by five-hour December days and nights below −30 °C, renters without housing arranged, people with lung conditions in a smoky summer, and anyone who needs a larger city within a day’s easy drive.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 78,
+   "costPressure": 78,
+   "accessFriction": 50,
+   "note": "Access: the city has the territory’s largest hospital, with 100 beds, and an airport with scheduled flights that handled 618,177 passengers in 2025, but one highway leads south and Edmonton is about 990 km away in a straight line. Cost: an editor’s estimate within Canada. Cabin Radio, citing a federal housing report, put the rental vacancy rate at 1.3% and said about one in five residents could not afford the median market rent in 2025.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Yellowknife",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Stanton Territorial Hospital",
+     "url": "https://en.wikipedia.org/wiki/Stanton_Territorial_Hospital"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Yellowknife Airport (passengers, services)",
+     "url": "https://en.wikipedia.org/wiki/Yellowknife_Airport"
+    },
+    {
+     "label": "Wikipedia — Yellowknife Highway",
+     "url": "https://en.wikipedia.org/wiki/Yellowknife_Highway"
+    },
+    {
+     "label": "Cabin Radio — Yellowknife housing, vacancy and affordability (search result)",
+     "url": "https://cabinradio.ca/303003/news/yellowknife/does-your-experience-of-housing-in-yellowknife-sound-like-this/"
+    },
+    {
+     "label": "CMHC — Why housing is still hard to find in Canada’s North, 2026 (search result)",
+     "url": "https://www.cmhc-schl.gc.ca/observer/2026/why-housing-still-hard-to-find-canadas-north"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "whitehorse-yt",
+    "label": "Whitehorse, YT",
+    "note": "Almost due west, about 1,106 km away, at a similar latitude and with nearly the same yearly precipitation, about 285 mm. Winter there is far milder: nights average about −18 °C against Yellowknife’s −27 °C. Summer nights are cooler, near 7 °C rather than 9 °C."
+   },
+   {
+    "placeId": "inuvik-nt",
+    "label": "Inuvik, NT",
+    "note": "To the northwest, about 1,103 km away and above the Arctic Circle. Winter nights are only about 2 °C colder than Yellowknife’s, but the frost-free season is shorter, about 93 days against 113, and the year is drier, about 207 mm."
+   },
+   {
+    "label": "Hay River, NT",
+    "note": "About 198 km south-southwest across Great Slave Lake. Its airport’s January nights average −25.8 °C against −29.4 °C at Yellowknife (1991–2020), yet its July nights are cooler, 11.5 °C against 12.6 °C, and its frost-free season is 16 days shorter."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Yellowknife",
+    "role": "hub",
+    "population": "20,340 (2021)",
+    "note": "Capital since 1967, with the territorial legislature, the main hospital and the airport; known in Tłı̨chǫ as Sǫǫ̀mbak’è, “where the money is”."
+   },
+   {
+    "name": "Ndilǫ",
+    "role": "village",
+    "population": "321 (2016 estimate)",
+    "note": "Yellowknives Dene community on the tip of Latham Island, at the northern edge of the city, about 3 km northeast of downtown; the name means “end of the island”."
+   },
+   {
+    "name": "Dettah",
+    "role": "village",
+    "population": "192 (2021)",
+    "note": "Yellowknives Dene community across the bay, about 6 km southeast: a 6.5 km ice road in winter, or a 27 km drive by the Ingraham Trail."
+   },
+   {
+    "name": "Behchokǫ̀",
+    "role": "village",
+    "population": "1,746 (2021)",
+    "note": "Tłı̨chǫ community at the northwest tip of the lake, about 94 km west-northwest in a straight line, on the Yellowknife Highway; described as the largest Dene community in Canada."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch for the aurora along the Ingraham Trail",
+    "kind": "stargazing",
+    "season": "mid-August to early April",
+    "note": "The highway running about 70 km east to Tibbitt Lake is the main viewing area outside the city. October and November are the cloudiest months at the airport, so late winter gives better odds of clear sky."
+   },
+   {
+    "label": "Walk to Cameron Falls",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The trailhead is about 46 km along the Ingraham Trail, among a string of lakes and small territorial parks used for paddling and camping."
+   },
+   {
+    "label": "Visit the Prince of Wales Northern Heritage Centre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The territorial museum and archives, opened in 1979 on Frame Lake just north of downtown, keeps objects and records of the peoples and cultures of the Northwest Territories."
+   },
+   {
+    "label": "Circle Frame Lake on foot",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "A partly paved path of about 5.5 km passes bare rock, taiga, City Hall and the legislature. Come for the walk: decaying plants have starved the lake of oxygen, and residents gave up swimming there decades ago."
+   },
+   {
+    "label": "See the Snowking’s castle on Yellowknife Bay",
+    "kind": "seasonal",
+    "season": "March",
+    "note": "Built from snow and ice almost every year since 1996, the castle hosts concerts, art shows and children’s theatre through March."
+   },
+   {
+    "label": "Explore Old Town and the Wildcat Cafe",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The first townsite, on a rocky peninsula, keeps mining-camp cabins and a floatplane base. The log-built Wildcat Cafe opened in 1937 and still serves as a summer restaurant."
+   },
+   {
+    "label": "Travel the Dettah ice road",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The 6.5 km road crosses frozen Yellowknife Bay to the Dene community of Dettah. Check the territorial highway report for its status, and treat Dettah as somebody’s home, not a sight."
+   }
+  ]
  },
  "experience": {
-  "feel": "Yellowknife feels like a frontier city built on bare granite beside a lake that freezes over. Once Great Slave Lake ices up it no longer softens the cold, so January nights average about −28°C through long, aurora-lit darkness; then the light swings back, June and July bring days that barely end and afternoons near 22°C, and the dry continental air yields only about 290 mm of precipitation a year.",
+  "feel": "Dry, bright cold for much of the year, then a short, light-filled summer. January nights average about −28 °C and snow lies on the ground about 220 days; by July afternoons average 21.5 °C, nights stay near 11 °C, and twilight lasts all night until the middle of the month.",
   "seasons": {
-   "winter": "Dark, dry and very cold: afternoons average −18°C and nights −27°C. The lake ice grows thick enough for an ice road to Dettah, and aurora is visible on most clear nights.",
-   "spring": "Bright and still frozen. Afternoons average right at freezing, the snow glares under long daylight, and the lake ice lasts into late May or June.",
-   "summer": "No real darkness in June, warm days near 20°C, and nights near 9°C. Houseboats float on Yellowknife Bay, and the mosquitoes are fierce.",
-   "autumn": "Over quickly. Birch turn yellow in early September, aurora returns with the dark, and by October afternoons hover near 2°C with snow on the ground."
+   "winter": "Afternoons average about −18 °C and nights about −27 °C, and the airport drops below −40 °C on five or six nights a year (1991–2020). Ice fog can form on the coldest mornings. The bay freezes hard enough for an ice road to Dettah.",
+   "spring": "Light returns faster than warmth. March afternoons still average about −11 °C and nights −23 °C, but May reaches about 10 °C. The airport’s snow is deepest in March, about 41 cm, and the last frost falls around 24 May.",
+   "summer": "Afternoons near 20 °C and nights near 9 °C, with up to 20 hours of daylight in June. August is the wettest month, about 46 mm, and smoke is possible whenever the surrounding forest burns.",
+   "autumn": "September afternoons average about 12 °C, October only about 2 °C. The first snow comes around 3 October, and cloud thickens while the lake is still open. November is the airport’s snowiest month, about 37 cm (1991–2020)."
   },
-  "travelerFit": "Visitors come mainly for the aurora, in late summer and again in deep winter, and for fishing, paddling and the ice road.",
-  "residentFit": "A government and mining city, far from any other. It suits people who earn northern wages and are at ease with cold and dark.",
-  "texture": "Cold is the constant. Wildfire is the newer threat: in August 2023 the entire city was evacuated as fires approached. Everything costs more this far north."
+  "travelerFit": "Come from mid-August to early April for aurora, in March for the snow castle and returning light, or in June and July for paddling, trails and nights without darkness. Allow for smoke in summer and spare days for cloud.",
+  "residentFit": "It suits people with a job lined up in government, health, transport or trades who like a compact city with real services, and who can afford a tight rental market and long trips to anywhere bigger.",
+  "texture": "Yellowknife has more services than its size suggests because everything else is so far away. That distance is also the risk: one road, one main hydro system and a fire season that emptied the city in 2023, while the diamond mines that replaced gold are now closing."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Yellowknife AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Uncorrected grid; closest in agreement with Yellowknife airport.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Yellowknife Airport",
+    "kind": "eccc",
+    "note": "January −21.6 / −29.4 °C, July 21.5 / 12.6 °C, 293.9 mm of precipitation and 155 cm of snowfall a year; frost, fog, cloud, smoke and extremes.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Hay River",
+    "kind": "eccc",
+    "note": "Frost-free period 103 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2202400"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Fort Smith",
+    "kind": "eccc",
+    "note": "Frost-free period 98 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2202200"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Yellowknife A, 1942–2013",
+    "kind": "noaa",
+    "note": "Yearly coldest nights and counts of nights at or below −40 °C, computed for this profile.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02204100.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Yellowknife A, 2013–2026",
+    "kind": "noaa",
+    "note": "Continues the airport series; includes the 32.6 °C record of 2 August 2021.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02204101.csv"
+   },
+   {
+    "label": "Wikipedia — Yellowknife",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellowknife"
+   },
+   {
+    "label": "Wikipedia — Great Slave Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Slave_Lake"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (Northwest Territories)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Giant Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Giant_Mine"
+   },
+   {
+    "label": "Wikipedia — Con Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Con_Mine"
+   },
+   {
+    "label": "Wikipedia — Ekati Diamond Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ekati_Diamond_Mine"
+   },
+   {
+    "label": "Wikipedia — Diavik Diamond Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diavik_Diamond_Mine"
+   },
+   {
+    "label": "Wikipedia — Tibbitt to Contwoyto Winter Road",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tibbitt_to_Contwoyto_Winter_Road"
+   },
+   {
+    "label": "Wikipedia — Yellowknives",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellowknives"
+   },
+   {
+    "label": "Wikipedia — Akaitcho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Akaitcho"
+   },
+   {
+    "label": "Wikipedia — Kosmos 954",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kosmos_954"
+   },
+   {
+    "label": "Wikipedia — Dettah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dettah"
+   },
+   {
+    "label": "Wikipedia — Ndilǫ",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ndil%C7%AB"
+   },
+   {
+    "label": "Wikipedia — Behchokǫ̀",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Behchok%C7%AB%CC%80"
+   },
+   {
+    "label": "Wikipedia — Ingraham Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ingraham_Trail"
+   },
+   {
+    "label": "Wikipedia — Frame Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frame_Lake"
+   },
+   {
+    "label": "Wikipedia — Prince of Wales Northern Heritage Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_Northern_Heritage_Centre"
+   },
+   {
+    "label": "Wikipedia — Snowking Winter Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snowking_Winter_Festival"
+   },
+   {
+    "label": "Wikipedia — The Wildcat Cafe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Wildcat_Cafe"
+   },
+   {
+    "label": "Wikipedia — Yellowknife Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellowknife_Highway"
+   },
+   {
+    "label": "Wikipedia — Snare River (hydro system)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snare_River"
+   },
+   {
+    "label": "Wikipedia — Lake McConnell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_McConnell"
+   },
+   {
+    "label": "Wikipedia — History of Northwest Territories capital cities",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Northwest_Territories_capital_cities"
+   },
+   {
+    "label": "Cabin Radio — Great Slave Lake water levels at record low (search result)",
+    "kind": "other",
+    "url": "https://cabinradio.ca/160102/news/environment/great-slave-lake-water-levels-at-record-low/"
+   },
+   {
+    "label": "CBC — Low water in N.W.T. means less hydro power, more diesel (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/low-water-nwt-hydro-power-diesel-generation-1.6922020"
+   },
+   {
+    "label": "CBC — Great Slave Lake so low that some houseboats won’t float (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/lite/story/1.7202783"
+   },
+   {
+    "label": "GeoQuébec 2015 — permafrost studies around Yellowknife (search result)",
+    "kind": "academic",
+    "url": "https://members.cgs.ca/documents/conference2015/GeoQuebec/papers/115.pdf"
+   },
+   {
+    "label": "Government of the Northwest Territories — arsenic in the Yellowknife area (search result)",
+    "kind": "other",
+    "url": "https://www.gov.nt.ca/ecc/en/services/monitoring-legacy-arsenic-yellowknife-area"
+   },
+   {
+    "label": "Cabin Radio — what local gardeners grow (search result)",
+    "kind": "other",
+    "url": "https://cabinradio.ca/250853/news/yellowknife/its-really-easy-to-grow-things-start-with-something-little/"
+   },
+   {
+    "label": "City of Yellowknife — community gardens (search result)",
+    "kind": "other",
+    "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/community-gardens"
+   },
+   {
+    "label": "Destination Canada — aurora in Yellowknife, month by month (search result)",
+    "kind": "other",
+    "url": "https://travel.destinationcanada.com/en-us/things-to-do/the-best-time-to-see-the-aurora-in-yellowknife-a-month-by-month-guide"
+   },
+   {
+    "label": "Natural Resources Canada — Canada’s plant hardiness zone maps get an update, 2025 (search result)",
+    "kind": "other",
+    "note": "Yellowknife moved from zone 0b to zone 1b in the 1991–2020 federal map.",
+    "url": "https://natural-resources.canada.ca/stories/simply-science/zone-canada-s-plant-hardiness-zone-maps-website-get-update"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Unless a station is named, climate figures are uncorrected Daymet grid means for 1996–2025. Stations near the city disagree with one another about nights and winter afternoons, so none was used to correct the grid; the airport, about 4 km west, agrees with it best. Even so, the airport’s 1991–2020 normals are about 2 °C colder on January afternoons and about 1.5 °C warmer on July nights, while yearly precipitation is nearly the same (294 mm against 288 mm). The hardiness zone, 1b, is Canada’s federal zone from the 2025 update, seen in a search result; it weighs several climate measures and is not the same as a zone read from winter lows alone. The Köppen code is computed from the grid: April’s 9.8 mm is just under a third of October’s 30.2 mm, which gives Dsc. The airport normals give Dfc, and summer is the wettest season. The published elevation, 206 m, matches the airport; the waterfront is lower and the grid cell is set at 250 m. The lake’s part in autumn cloud and snow and in the long frost-free season is inferred. Soil pH, risk levels, scores and cost pressure are editorial. Permafrost, drought, garden, housing and aurora-season details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Rapid winter warming; permafrost degradation.",
-   "outlook2100": "Major ecosystem shifts.",
+   "outlook2050": "No downscaled projection for Yellowknife is used here. The measured direction is clear: the airport’s yearly mean temperature rose about 1.3 °C between 1961–1990 and 1991–2020, and winter nights warmed about 2.7 °C. In the editor’s reading, milder winters mean less certain ice for winter roads and more settling where frozen silt and peat thaw.",
+   "outlook2100": "Not projected here. If the warming already measured continues, the ground between the rock knobs, lake ice and the boreal forest are the parts of this place most exposed. The rock beneath much of the city does not depend on frozen ground, while roads and lots on silt, clay and peat do.",
    "keyShifts": [
     {
-     "variable": "Permafrost",
-     "direction": "down"
+     "variable": "Winter night temperature",
+     "direction": "up",
+     "note": "December–February nights at the airport averaged about −29.9 °C in 1961–1990 and about −27.2 °C in 1991–2020 (GHCN-Daily)."
     },
     {
-     "variable": "Winter cold",
-     "direction": "down"
+     "variable": "Nights at or below −40 °C",
+     "direction": "down",
+     "note": "From about 13 a year in 1961–1990 to between five and six in 1991–2020 at the airport (GHCN-Daily)."
+    },
+    {
+     "variable": "Permafrost in silt, clay and peat",
+     "direction": "down",
+     "note": "Studies near Yellowknife report patchy permafrost, generally under 50 m thick and warmer than −2 °C, so little warming is needed for thaw (search result)."
+    },
+    {
+     "variable": "Winter-road reliability",
+     "direction": "down",
+     "note": "In 2006 the road to the mines froze late and thawed early, and supplies had to be flown in; the downward direction is an editor’s inference from warmer winters."
     }
    ],
-   "resilienceNote": "Most rapidly warming climate region in North America."
-  }
- },
- "history": {
-  "why": "Great Slave Lake is a thermal flywheel only while it is open. Once ice locks the north arm, Yellowknife is a dry continental subarctic station at 62° north, with January darkness and severe cold. Short, warm summers and a huge annual range follow. Shield bedrock and lake fetch shape wind and ice fog. Aurora frequency is a sky consequence of that dry, dark winter, not a separate climate. Inland muskeg without the lake is even harsher in autumn; the locked lake is why January feels fully continental. Open-water autumn and locked-ice winter are two different towns on the same rocks.",
-  "immersive": "Old Town’s rock and ice roads sit on Shield knobs that drop straight into Great Slave Lake, and in January the lake is a white plain rather than a moderating sea. Woodsmoke and ice fog hang on still mornings; the sun sketches a low arc and leaves. Summer reverses the script: long light, warm afternoons, and mosquitoes in every muskeg pocket. Dettah’s lights across the ice are a reminder that this is Dene water first. The aurora is statistically generous here because the air is dry and the nights are long, not because the cold is decorative.",
-  "feel": "Yellowknife feels like a frontier city on the edge of the Arctic. The capital of the Northwest Territories stands on the rocky shore of Great Slave Lake, among stunted spruce and ancient granite, where gold miners, Dene families, bush pilots and government workers live in a mix of glass offices, houseboats and the shacks of Old Town. The climate is extreme: winters are long, dark and brutally cold, with some of the best northern lights on earth, and summers short but bright, with the sun barely setting in June.",
-  "seasons": {
-   "winter": "Brutally cold and dark — afternoons near −18°C, nights near −27°C, and cold snaps that drop the thermometer below −40°C. The days shrink to about five hours of light around the solstice, but the long nights are lit by the aurora borealis, which dances overhead on most clear nights. Great Slave Lake freezes thick enough to carry ice roads, and houseboats on the bay are locked in the ice.",
-   "spring": "Late but bright — afternoons rising from about −10°C in March to 15°C by late May, with sunshine returning in force and snow lingering into May. March and April bring long, sunny days of snowmobiling and ice fishing, while the ice on the lake doesn't break up until June.",
-   "summer": "Short, warm and endless — afternoons near 20°C, nights around 10°C, and nearly twenty hours of daylight around the summer solstice, when the sun barely sets. Boaters and paddlers take to the lake, and the town celebrates with festivals. Wildfire smoke is a growing threat.",
-   "autumn": "Brief and colourful — September afternoons near 12°C, the tundra and birches turning gold and red, and the first snow by early October. The aurora returns as the nights lengthen, and the lake begins to freeze by late November."
+   "resilienceNote": "The city’s weak points are single links. One highway leads south, one river’s hydro plants supply most power, and forest surrounds the edge. The low water that began in 2022 and the 2023 evacuation tested all three; the airport and the Jackfish diesel plant were the back-up."
   },
-  "travelerFit": "Visitors come for some of the best aurora viewing on earth from late August to April, dog sledding, the ice road across Great Slave Lake in winter, the houseboats and fish fry of Old Town and the midnight sun in June.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Fort Smith (≈300 km S, on the Alberta border)",
-    "note": "Further south, Fort Smith's summers are warmer and its winters a little milder, though still bitterly cold."
+    "id": "open-lake-frozen-lake",
+    "title": "Open lake, frozen lake",
+    "paragraphs": [
+     "Great Slave Lake is about 469 km long and up to 614 m deep in its East Arm, the deepest water in North America. It is at least partly frozen for about eight months in an average year. Yellowknife therefore lives with two neighbours: open water that stores summer heat, and a white plain that behaves much like land.",
+     "The hand-over shows in the airport’s 1991–2020 normals. October and November skies are mostly overcast about 73% of the time, against about 42% in March. Fog peaks in October, and November brings about 37 cm of snow, more than any other month. Moist air from the still-open lake is the likely cause; that link is inferred, not measured here.",
+     "Then the supply shuts off. January and February together bring only about 30 mm of precipitation in the grid record, and nights average about −28 °C. The snow that has fallen stays: the airport’s average depth is 41 cm in March, and the last snowfall of spring comes around 9 May."
+    ]
    },
    {
-    "label": "Inuvik (≈1,100 km NW, above the Arctic Circle)",
-    "note": "In the far north, Inuvik has colder winters with weeks of polar night and a true midnight sun in summer."
+    "id": "a-long-season-for-the-latitude",
+    "title": "A long season for the latitude",
+    "paragraphs": [
+     "Yellowknife’s growing season is short but steadier than the map suggests. In the 1991–2020 normals the airport’s last spring frost falls on 24 May and its first autumn frost on 21 September, 119 days apart. Hay River, on the south shore, averages 103 days, and Fort Smith, about 303 km south-southeast, averages 98.",
+     "Milder summer nights go with it. July lows average 12.6 °C at Yellowknife airport, 11.5 °C at Hay River and 11.1 °C at Fort Smith, although Fort Smith’s July afternoons are about 2 °C warmer. The 1 km grid puts Yellowknife’s July nights lower, near 11 °C, and its frost-free season at 113 days, so treat the exact figure with care.",
+     "Soil is the harder limit. Bedrock is at the surface in many places, topsoil is thin, and gardeners commonly build raised beds. Local gardeners report potatoes, carrots, lettuce, peas and rhubarb, while tomatoes are safer under glass. The grid counts about 456 growing degree days above 10 °C, little for any heat-loving crop."
+    ]
+   },
+   {
+    "id": "fire-drought-one-road",
+    "title": "Fire, drought and one road",
+    "paragraphs": [
+     "By 15 August 2023 more than 230 wildfires were burning in the Northwest Territories. The next evening Yellowknife, Ndilǫ, Dettah and the Ingraham Trail were ordered out. By 19 August about 87% of the city had left, by road and by air, and roughly 2,600 people remained, about 1,000 of them essential workers. The order was lifted on 6 September.",
+     "The fires came in a second dry year. Great Slave Lake went from a record high for June 2022 to a record low for July 2023, and in 2024 CBC reported water too low to float some houseboats. The Snare River plants, about 140 km northwest, and the smaller Bluefish plant normally supply nearly all the city’s power; low flow pushed the city onto diesel.",
+     "The road is better than it was. Highway 3 first reached Yellowknife in 1960, and until the Deh Cho Bridge opened on 30 November 2012 it depended on a ferry or an ice crossing over the Mackenzie River, with a break of several weeks in spring. It remains the city’s one road link to the rest of Canada."
+    ]
+   },
+   {
+    "id": "arsenic-and-ground-ice",
+    "title": "What lies under the city",
+    "paragraphs": [
+     "The rock under Yellowknife belongs to the Canadian Shield, and its gold lay in a greenstone belt with arsenic-bearing arsenopyrite. Roasting that ore released arsenic trioxide, at first straight into the air. The Giant Mine, about 5 km north, still holds 237,000 tonnes of the dust in sealed chambers, which the federal plan approved in 2014 will keep frozen.",
+     "Between the rock knobs the ground is different: fine silt and clay from glacial Lake McConnell, and peat under open black spruce. Permafrost survives in those pockets but not beneath bedrock outcrops, so neighbouring lots can behave quite differently. Roads built over frozen ground generally have to be regraded and resurfaced every 10 to 20 years."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Yellowknife’s climate comes from distance and from one large lake. The Pacific is on the far side of mountains to the west, so the air arrives dry, about 288 mm of precipitation a year, and the low winter sun gives almost no heat: December has about five hours of daylight. Great Slave Lake softens the edges of that. While it is open it probably keeps autumn nights milder and feeds the cloud and snow of October and November. Once it is frozen, little stands between the city and full continental cold. Summer reverses the balance, with up to 20 hours of daylight in June. January nights and July afternoons differ by about 50 °C.",
+  "immersive": "Old Town climbs a knob of bare rock above Yellowknife Bay, with floatplanes on the water in summer and trucks on the ice in winter. Houseboats lie around Jolliffe Island, and across the bay is Dettah, a Yellowknives Dene community on ground long used as a fishing camp. In December the sun is up for about five hours. By June it sets only briefly and twilight fills the gap. Spruce and birch grow wherever there is soil, and lichen covers the rock where there is none.",
+  "feel": "Yellowknife is a government city with a mining town still visible inside it. About 20,000 people live among lakes and outcrops, with offices and a few towers downtown, log buildings in Old Town, and houseboats on the bay. About a quarter of residents are Indigenous, and the Yellowknives Dene communities of Ndilǫ and Dettah are close neighbours. Winters are long and very cold; summers are brief and bright enough to play golf through the night.",
+  "seasons": {
+   "winter": "Afternoons near −18 °C and nights near −27 °C, with about 44 nights a year at the airport below −30 °C (1991–2020). Daylight shrinks to about five hours around the solstice. The bay becomes a road, a building site for the snow castle and a front yard for the houseboats.",
+   "spring": "Afternoons climb from about −11 °C in March to about 10 °C in May. The sun is strong on the snow, which can still be deep in April, and the ice road to Dettah closes as the bay softens. The last snowfall comes around 9 May on average.",
+   "summer": "Afternoons near 20 °C, nights near 9 °C, and twilight all night from late May to mid-July. People take to the lakes along the Ingraham Trail, and the Old Town Ramble & Ride festival fills the August long weekend. In dry years smoke can spoil weeks of it.",
+   "autumn": "Birch and small shrubs turn as September afternoons fall to about 12 °C. The aurora returns with the dark, but cloud builds through October, when afternoons reach only about 2 °C, and snow is usually on the ground by November."
+  },
+  "travelerFit": "Aurora is the main draw from mid-August to early April. Tourism bodies speak of up to 240 active nights a year in the territory, a ceiling that takes no account of cloud, so stay several nights. Summer offers lake country, Old Town and the territorial museum; March adds the snow castle.",
+  "contrasts": [
+   {
+    "label": "Fort Smith (about 303 km south-southeast, near the Alberta border)",
+    "note": "Fort Smith’s airport is wetter, about 360 mm a year against 294 mm, and warmer by day, with July afternoons near 23.6 °C (1991–2020). It holds both territorial temperature records: −57.2 °C in 1917 and 39.9 °C in 2021."
+   },
+   {
+    "label": "Inuvik (about 1,103 km northwest, above the Arctic Circle)",
+    "note": "Inuvik’s winter nights average about −28 °C, only slightly colder than Yellowknife’s, but May is still about 3 °C cooler by day, frost-free days number about 93, and the midwinter sun does not rise at all."
    }
   ],
   "history": [
-   "On 24 January 1978, a Soviet satellite called Kosmos 954 fell out of orbit and broke up over northern Canada, scattering radioactive debris across a long swathe of the Northwest Territories, from Great Slave Lake east into the Barrens. The satellite had been powered by a small nuclear reactor. Canadian and American teams launched Operation Morning Light, searching the frozen wilderness by plane and on foot in temperatures far below zero, and recovered dozens of radioactive fragments, some of them dangerously hot. Canada billed the Soviet Union for the cleanup, which eventually paid about half. Yellowknife, as the base for the search, briefly found itself at the centre of a Cold War drama.",
-   "The Dene shore of Great Slave Lake was home to the T'atsaot'ine, known to traders as the Yellowknives for the copper knives they made, and to the Tłı̨chǫ, or Dogrib, people. A Yellowknives leader named Akaitcho guided the British explorer John Franklin on his first Arctic expedition in 1820. Gold was found on the shore of Yellowknife Bay in the 1930s, and prospectors and mining companies rushed in; the Con Mine opened in 1938 and the Giant Mine in 1948, and the town grew around them. In 1967 Yellowknife became the capital of the Northwest Territories.",
-   "The gold mines closed in the early 2000s, but by then diamonds had been discovered in the Barrens north of Yellowknife, and the city became the supply base for some of the world's richest diamond mines, reached in winter by ice roads hundreds of kilometres long. In August 2023, as wildfires approached, the entire city of about 20,000 people was evacuated, by road and air, in one of the largest evacuations in northern Canadian history; the fires stopped short, and residents returned weeks later. Today Yellowknife is a government and mining city, and a destination for visitors from around the world who come to see the northern lights."
+   "The shores of Great Slave Lake have been peopled since the ice withdrew, and the bay is the home of the Yellowknives Dene, the T’atsaot’ine, whom traders named for their copper tools. The North West Company set up a post near the entrance to Yellowknife Bay in 1789. In 1820 the Yellowknives leader Akaitcho agreed to guide and hunt for John Franklin’s first overland expedition, and the next year his people brought food to its starving survivors.",
+   "A prospector bound for the Klondike noticed gold at Yellowknife Bay in 1898, but the rush came only in the mid-1930s, once aircraft could reach the lake. The Con Mine poured its first brick on 5 September 1938, and the town had about 1,000 people by 1940. War emptied the mines; a rich find at the Giant property in 1944 filled them again, and a new townsite was laid out above the crowded Old Town in 1945 and 1946.",
+   "Yellowknife became the territorial capital on 18 September 1967, chosen over four other communities for its central location and transport links. In January 1978 the Soviet satellite Kosmos 954, powered by a nuclear reactor, broke up over the North and scattered debris from Great Slave Lake to Baker Lake. Canadian and American teams recovered twelve large pieces, ten of them radioactive. Canada billed the Soviet Union, which eventually paid about half.",
+   "In September 1992, during a bitter labour dispute, a bomb planted in the Giant Mine killed nine workers. The last gold mine closed in 2004, by which time diamonds found about 300 km to the northeast in 1991 had given the city a second mining economy. That chapter is now ending as well: Diavik stopped production in March 2026, and in July 2026 a court put the Ekati mine into receivership to be shut down and reclaimed."
   ],
   "deepTitle": "Gold and diamonds",
   "deep": [
-   "The Giant Mine left one of the worst environmental legacies in Canada. Roasting the gold ore released arsenic, and about 237,000 tonnes of toxic arsenic trioxide dust was stored in underground chambers. To keep it from leaking into the groundwater and Great Slave Lake, the government is freezing the ground around the chambers, a solution that will need to be maintained indefinitely. The cleanup is expected to cost billions of dollars.",
-   "Diamonds were discovered north of Yellowknife in 1991 by two prospectors, Chuck Fipke and Stewart Blusson, after years of searching for the tiny indicator minerals that trace diamond-bearing rock. The Ekati mine opened in 1998, followed by others, making Canada one of the world's leading diamond producers. The mines are supplied by winter ice roads, built across frozen lakes, which featured in the television series Ice Road Truckers.",
-   "Yellowknife sits under the auroral oval, a ring around the North Pole where the northern lights are most frequent, and visitors can see them on about 240 nights a year. Thousands of tourists, many from Japan and China, come each winter to watch the lights from heated cabins and teepees outside the city.",
-   "The houseboats of Yellowknife Bay are home to a small, independent community that lives on the water in summer and on the ice in winter, reaching shore by boat, snowmobile or on foot. The Old Town, on a rocky peninsula, preserves the cabins and shacks of the gold-rush era, and the bush planes that serve the North take off from the bay."
+   "The Giant Mine worked from 1948 to 2004 and left 237,000 tonnes of arsenic trioxide dust in 15 underground chambers. The compound dissolves in water, and flooding could carry it toward Yellowknife Bay. The federal plan freezes the ground around the chambers to keep water out. The Yellowknives Dene First Nation has pressed for an apology, compensation and a share of the clean-up contracts.",
+   "Chuck Fipke and Stewart Blusson spent almost ten years following indicator minerals before they found the first diamond-bearing pipe near Lac de Gras. Ekati opened there in October 1998 and Diavik began production in 2003. Fuel and equipment came up a winter road from the end of the Ingraham Trail, most of it over frozen lakes, which at its peak in 2007 carried 10,922 loads north.",
+   "The houseboats around Jolliffe Island have been lived in, off the grid, since 1978. They lie outside the city’s tax boundary while their residents use its services, which has led to lawsuits and friction. In winter the boats are locked in ice. In 2024, after two years of falling water, CBC reported the lake was so low that some would not float.",
+   "The Wildcat Cafe, a log building in Old Town, opened in 1937. Mah Gow, the first Chinese resident on record in Yellowknife, ran it from 1942 until illness closed it in 1951. Residents saved the cabin from demolition, reopened it in 1979 and saw it rebuilt log by log from 2011; it welcomed diners again in June 2013."
   ]
  },
  "hero": {
   "file": "Prince of Wales Northern Heritage Centre, Yellowknife, NT, from city hall.jpg",
   "alt": "Frame Lake and the Prince of Wales Northern Heritage Centre on a summer day in Yellowknife, Northwest Territories"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter about −18 / −27 °C, summer near 20 °C by day, about 288 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -17.9, meanLowC -26.6; summer meanHighC 19.5; annual precipMm 288.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January nights about −28 °C; July 21.5 °C by day and about 11 °C by night; about 220 days of snow cover",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January lowC -28.1; July highC 21.5, lowC 11.1; snowpackDays 220.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Coldest night about −40 °C; about 456 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -40.4; growingDegreeDaysBase10C 456; frostFreeDays 113",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "November is the snowiest month at the airport, about 37 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100",
+    "quote": "Snowfall (cm) 21.7 16.1 19.2 9.9 4.5 0.0 0.0 0.0 3.0 20.1 36.9 23.7 155.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport: last frost 24 May, first 21 September, 119 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100",
+    "quote": "Average Length of Frost-Free Period 119 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Hay River averages 103 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2202400",
+    "quote": "Average Length of Frost-Free Period 103 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Fort Smith averages 98 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2202200",
+    "quote": "Average Length of Frost-Free Period 98 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "5.6 nights a year below −40 °C at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100",
+    "quote": "< -40 °C 3.1 1.1 0.52 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.83 5.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke or haze on about eight days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100",
+    "quote": "Smoke or Haze 0.0 0.0 0.0 0.0 0.14 1.6 3.3 2.6 0.15 0.10 0.0 0.0 7.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About five thunderstorm days a year; freezing rain or drizzle on about six",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=yellowknife&searchMethod=contains&dispBack=0&climate_id=2204100",
+    "quote": "Freezing Rain or Freezing Drizzle … 6.3; Thunderstorms … 5.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest day 82.8 mm, 15 August 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02204100.csv",
+    "quote": "DATE 1973-08-15, PRCP 828 (tenths of mm), highest of 1942–2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 32.6 °C on 2 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02204101.csv",
+    "quote": "DATE 2021-08-02, TMAX 326 (tenths of °C), highest of 1942–2026",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Winter nights −29.9 to −27.2 °C; nights at or below −40 °C about 13 to between five and six",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02204100.csv",
+    "quote": "Computed from daily TMIN: 1961–1990 −29.92 °C and 13.3 nights; 1991–2020 −27.19 °C and 5.5 nights",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Evacuation order of 16 August 2023, about 22,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "evacuation orders were issued for Yellowknife, N’dilo, Dettah, and Ingraham Trail, affecting an estimated 22,000 people",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 87% had left by 19 August, 2,600 remaining, 1,000 essential workers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "with only 2,600 of the original 20,000 remaining, 1,000 of which were essential workers",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Five hours of daylight in December, up to 20 in June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellowknife",
+    "quote": "five hours of daylight in December to 20 hours in June",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Roads need regrading and resurfacing every 10 to 20 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellowknife",
+    "quote": "generally requires that roads be regraded and resurfaced every 10 to 20 years",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "237,000 tonnes of arsenic trioxide in 15 chambers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant_Mine",
+    "quote": "The arsenic trioxide dust is stored in 15 stope or rock chambers that have been sealed with concrete",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Ekati placed in receivership in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ekati_Diamond_Mine",
+    "quote": "applied for and was granted a receivership order over the mine",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Diavik stopped production in March 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tibbitt_to_Contwoyto_Winter_Road",
+    "quote": "Rio Tinto announced that the Diavik diamond mine had ceased production after 23 years of operations",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Capital since 18 September 1967, chosen over four others",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Northwest_Territories_capital_cities",
+    "quote": "Yellowknife officially became the capital on September 18, 1967, after the Carrothers commission chose it for its central location",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Kosmos 954: twelve large pieces recovered, ten radioactive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kosmos_954",
+    "quote": "recover twelve large pieces of the satellite, ten of which were radioactive",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Trading post at the entrance to Yellowknife Bay, 1789",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Behchok%C7%AB%CC%80",
+    "quote": "at the entrance of Yellowknife Bay, established in 1789 by the North West Company",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[0]",
+    "claim": "Fort Smith holds both territorial temperature records",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Smith,_Northwest_Territories",
+    "quote": "These are both the hottest and coldest temperatures ever recorded in the Northwest Territories",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "100-bed hospital, the largest in the territory",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanton_Territorial_Hospital",
+    "quote": "The current 100-bed hospital building opened in 2019, the largest hospital in the territory",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "618,177 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellowknife_Airport",
+    "quote": "In 2025, the airport handled 618,177 passengers and 45,737 aircraft movements",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Great Slave Lake fell to a record low for the time of year in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://cabinradio.ca/160102/news/environment/great-slave-lake-water-levels-at-record-low/",
+    "quote": "great slave lake water levels at record low",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Vacancy 1.3%; about one in five could not afford the median market rent in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://cabinradio.ca/303003/news/yellowknife/does-your-experience-of-housing-in-yellowknife-sound-like-this/",
+    "quote": "could not afford the median market rental unit in 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Territorial government says city garden vegetables are safe to eat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gov.nt.ca/ecc/en/services/monitoring-legacy-arsenic-yellowknife-area",
+    "quote": "safe to eat garden vegetables grown near Yellowknife, Ndilǫ and Dettah",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 400 km south of the Arctic Circle",
+    "now": "about 455 km south of the Arctic Circle",
+    "why": "Great-circle distance from the city's own coordinates is 457 km; Wikipedia rounds to 400 km."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The lake and the short, light nights are the probable reasons, though no study separating the two was found.",
+    "now": "The short, light nights and the lake are possible reasons, but Hay River stands on the same lake, so the cause is not settled.",
+    "why": "The lake cannot alone explain a longer season than Hay River, which is also on its shore."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The territorial government says garden vegetables grown in the city are safe to eat despite the legacy of arsenic; washing and peeling them is still sensible.",
+    "now": "The territorial government says garden vegetables grown in the city are safe to eat despite the legacy of arsenic, and advises washing or peeling them to remove soil.",
+    "why": "The washing advice was unattributed; a repeated search shows it is the territorial government's own."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "A drought that began in summer 2022 lasted through 2023 and 2024, drew Great Slave Lake to record lows and cut flow to the Snare hydro plants, so the city leaned on diesel power.",
+    "now": "Dry years here and upstream in northern Alberta and British Columbia took Great Slave Lake from a record high for June in 2022 to a record low for July in 2023. Low flow cut output from the Snare hydro plants, so the city leaned on diesel power.",
+    "why": "The repeated search supports the lake levels, upstream cause and diesel use, not a local drought running through the whole of 2024."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Come from late August to early April for aurora",
+    "now": "Come from mid-August to early April for aurora",
+    "why": "Destination Canada's guide gives mid-August as the start of the season."
+   },
+   {
+    "field": "history.travelerFit",
+    "was": "from late August to early April",
+    "now": "from mid-August to early April",
+    "why": "Same season correction."
+   },
+   {
+    "field": "place.thingsToDo.0.season",
+    "was": "late August to early April",
+    "now": "mid-August to early April",
+    "why": "Same season correction."
+   },
+   {
+    "field": "experience.feel",
+    "was": "the sky never goes fully dark until the middle of the month",
+    "now": "twilight lasts all night until the middle of the month",
+    "why": "The source describes civil twilight lasting all night until mid-July; the sky does not go fully dark straight after that."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "rose about 1.4 °C between 1961–1990 and 1991–2020, and winter nights warmed about 2.6 °C",
+    "now": "rose about 1.3 °C between 1961–1990 and 1991–2020, and winter nights warmed about 2.7 °C",
+    "why": "Recomputed from GHCN-Daily: yearly mean −5.21 to −3.89 °C; December–February nights −29.92 to −27.19 °C. The old 2.6 also disagreed with the profile's own −29.9 and −27.2."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The 2022–2024 drought and the 2023 evacuation tested all three",
+    "now": "The low water that began in 2022 and the 2023 evacuation tested all three",
+    "why": "Matches the drought evidence that could be repeated."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Warm nights make the difference.",
+    "now": "Milder summer nights go with it.",
+    "why": "July lows are measured, but that they cause the longer season is not shown."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "The fires followed a drought that began in the summer of 2022.",
+    "now": "The fires came in a second dry year.",
+    "why": "No repeatable source for a start date of summer 2022 for a local drought; the lake was at a record high that June."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "The Snare River plants, about 140 km northwest, normally supply nearly all the region’s power;",
+    "now": "The Snare River plants, about 140 km northwest, and the smaller Bluefish plant normally supply nearly all the city’s power;",
+    "why": "Wikipedia credits the combined Snare and Bluefish systems, not Snare alone."
+   },
+   {
+    "field": "history.why",
+    "was": "While it is open it keeps autumn nights milder, and it probably feeds",
+    "now": "While it is open it probably keeps autumn nights milder and feeds",
+    "why": "The lake's effect on autumn nights is inferred, as the confidence notes say."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "In 2024, after two years of drought, CBC reported",
+    "now": "In 2024, after two years of falling water, CBC reported",
+    "why": "Consistent with the evidence on lake level."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and it sits close to the 2b/3a boundary in the grid.",
+    "now": "and it sits close to the 2b/3a boundary in the grid and near the 2a/2b boundary at the airport.",
+    "why": "−42.3 °C is about half a degree from the lower edge of zone 2b."
+   },
+   {
+    "field": "profile.citations",
+    "was": "https://members.cgs.ca/documents/conference2015/GeoQuebec/papers/236.pdf",
+    "now": "https://members.cgs.ca/documents/conference2015/GeoQuebec/papers/115.pdf",
+    "why": "The repeated search supports the permafrost statements from paper 115."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Dfc",
+    "now": "Dsc",
+    "why": "Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "2b",
+    "now": "1b",
+    "why": "The federal Canadian zone replaces an estimate on the US minimum-temperature scale (search result for the Natural Resources Canada update of July 2025)."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "2b",
+    "now": "1b",
+    "why": "The federal Canadian zone replaces an estimate on the US minimum-temperature scale (search result for the Natural Resources Canada update of July 2025)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 2b, is an estimate: it converts the coldest night of an average year, −40.4 °C in the grid and about −42.3 °C at the airport, to the plant-hardiness scale, and it sits close to the 2b/3a boundary in the grid and near the 2a/2b boundary at the airport.",
+    "now": "The hardiness zone, 1b, is Canada’s federal zone from the 2025 update, seen in a search result; it weighs several climate measures and is not the same as a zone read from winter lows alone. The Köppen code is computed from the grid: April’s 9.8 mm is just under a third of October’s 30.2 mm, which gives Dsc. The airport normals give Dfc, and summer is the wettest season.",
+    "why": "The federal Canadian zone replaces an estimate on the US minimum-temperature scale (search result for the Natural Resources Canada update of July 2025). Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "[\"Potatoes\", \"Carrots\", \"Lettuce and spinach\", \"Kale\", \"Cabbage\", \"Rhubarb\"]",
+    "now": "[\"Potatoes\", \"Carrots\", \"Lettuce\", \"Peas\", \"Kale\", \"Rhubarb\"]",
+    "why": "The crop list rested on one snippet; a repeated search supported carrots, lettuce, peas, potatoes, rhubarb, kale and greenhouse tomatoes, but not the crops removed."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "Tomatoes, cucumbers and basil, which local growers keep in greenhouses",
+    "now": "Tomatoes and other heat-loving crops without a greenhouse",
+    "why": "The crop list rested on one snippet; a repeated search supported carrots, lettuce, peas, potatoes, rhubarb, kale and greenhouse tomatoes, but not the crops removed."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Potatoes, carrots, lettuce, kale and cabbage manage outdoors, while tomatoes, cucumbers and basil go under glass.",
+    "now": "Local gardeners report potatoes, carrots, lettuce, peas and rhubarb, while tomatoes are safer under glass.",
+    "why": "The crop list rested on one snippet; a repeated search supported carrots, lettuce, peas, potatoes, rhubarb, kale and greenhouse tomatoes, but not the crops removed."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "covers the histories of the Dene, Inuvialuit, Inuit and Métis.",
+    "now": "keeps objects and records of the peoples and cultures of the Northwest Territories.",
+    "why": "The cited article describes the collection as covering the peoples and cultures of the territory and does not list the four groups."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "About 1,106 km west at a similar latitude and with",
+    "now": "Almost due west, about 1,106 km away, at a similar latitude and with",
+    "why": "Reworded so the distance is read correctly by the bearing check; the figure is unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "About 1,103 km northwest, above the Arctic Circle.",
+    "now": "To the northwest, about 1,103 km away and above the Arctic Circle.",
+    "why": "Reworded so the distance is read correctly by the bearing check; the figure is unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "claim": "Peatland ground temperatures between about −0.2 and −1.9 °C",
+    "why": "A repeated search did not find these two readings; replaced with the general limit a 2015 conference paper gives."
+   }
+  ]
  }
 }

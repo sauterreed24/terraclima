@@ -11,21 +11,20 @@
   "lat": 46.2382,
   "lon": -63.1311,
   "elevationM": 20,
-  "reliefContext": "Island capital on Gulf of St. Lawrence; surrounded by warming water in summer, ice in winter.",
-  "biome": "Mixed farmland and coastal forest",
+  "reliefContext": "Charlottetown stands on a harbour where three rivers meet, on the south shore of Prince Edward Island, and rises from sea level to about 49 m. The harbour opens onto the shallow Northumberland Strait; the open Gulf of St. Lawrence lies along the north shore, about 20 km away.",
+  "biome": "Potato, grain and hay farmland with pockets of Acadian mixed forest and tidal river shore",
   "koppen": "Dfb",
   "archetypes": [
    "cool-summer-maritime",
    "hurricane-coast"
   ],
   "drivers": [
-   "marine-layer",
-   "hurricane-track",
-   "sea-breeze"
+   "continentality",
+   "hurricane-track"
   ],
-  "summaryShort": "Canada's smallest province — red soil, potatoes, and breezy summers that rarely exceed 27°C.",
-  "summaryImmersive": "Charlottetown is the capital of Prince Edward Island, a low island of red soil in the Gulf of St. Lawrence. The Gulf sets the seasons. It freezes in winter, so spring is late and foggy while the ice melts, and it warms slowly, so summer is mild, with afternoons near 23°C and steady breezes. Autumn stays mild longer than on the mainland. Winter is snowy and windy, with afternoons just below freezing and nights near −8°C. About 1170 mm of precipitation falls in a year, with the most in October and November. Autumn storms, including the remains of hurricanes, are the main hazard on a low shoreline.",
-  "whyDistinct": "Island geography with Gulf ice and melt strongly modulates seasonal lag versus mainland New Brunswick.",
+  "summaryShort": "Prince Edward Island’s harbour capital, where shallow water that freezes in winter brings a late spring, a mild autumn and deep snow, and autumn storms can cut the power island-wide.",
+  "summaryImmersive": "Charlottetown sits where three rivers widen into a harbour on the south shore of Prince Edward Island, with red potato fields starting at the edge of the city. The water around the island sets the calendar. It is ice-covered for much of the winter, so the sea stops softening the cold and January nights average about −10 °C. The ice melts late, which holds April afternoons near 8 °C. By July the shallow strait is warm, afternoons average about 24 °C, and heat above 30 °C is rare. Rain and snow are spread through the year, about 1,170 mm in all, with the most from October to December, and the airport averages about 285 cm of snowfall. The hard edge is wind. In September 2022 Post-Tropical Storm Fiona gusted to 134 km/h at the airport and left 95 per cent of the island’s customers without power.",
+  "whyDistinct": "Set the airport’s 1991–2020 normals beside those of Moncton, about 130 km west on the mainland, and the island effect shows. Charlottetown’s July afternoons are about 1.5 °C cooler and its January nights about 1.8 °C milder, and the average frost-free period lasts 153 days against 135. The water works as a delay more than a shield: it holds April back and keeps September nights about 1.9 °C warmer than Moncton’s. The effect fails in midwinter, when the Northumberland Strait and the Gulf of St. Lawrence freeze over, so a place surrounded by sea still has a continental winter. Inside the island the city is also a compromise: at East Point, on the exposed eastern tip, May afternoons average 10.5 °C against 14.2 °C at Charlottetown airport.",
   "climate": {
    "tempHighC": [
     -3,
@@ -88,61 +87,78 @@
    "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Iron-rich red sandstone-derived loam",
-   "drainage": "moderate",
+   "texture": "Deep fine sandy loam over glacial till from red sandstone (Charlottetown series)",
+   "drainage": "good",
    "phRange": [
     5.5,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Charlottetown series, a podzol that occurs only on Prince Edward Island and is its designated provincial soil, is well drained, holds moisture well and warms quickly in spring. It is strongly acidic until limed; the 5.5–6.5 range is an editor’s estimate for limed ground, and natural surface layers can be more acidic. Growers value the acidity because it keeps potatoes free of scab."
   },
   "growability": {
    "score": 62,
+   "hardinessZone": "5b",
    "growsWell": [
     "Potatoes",
-    "Grains",
-    "Brassicas"
+    "Oats and other small grains",
+    "Soybeans",
+    "Hay and clover",
+    "Cabbage, carrots, peas and other cool-season vegetables"
    ],
    "tricky": [
-    "Long-season corn"
-   ]
+    "Long-season corn, peppers and melons, with only about 1,000 growing degree days (base 10 °C)",
+    "Seedlings set out before the airport’s average last frost, 17 May",
+    "Crops without irrigation in a dry August such as 2025"
+   ],
+   "orchard": "Winter sets the limit for fruit trees: the coldest night of an average year is about −23 °C, and the airport fell to −27.1 °C on 4 February 2023. That points to cold-hardy apples, on a site sheltered from the wind.",
+   "homeGarden": "The average last frost at the airport is 17 May and the average first is 18 October. Start tomatoes and squash indoors, give them a wall or windbreak, and test the soil before liming, since vegetables want less acidity than potatoes do. Zone 5b is the Canadian federal zone for the city on the map updated in 2025 (search result)."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Measurable rain or snow falls on about 181 days a year at the airport (1991–2020), and farmland and suburbs surround the city, so large fires are unlikely. Dry spells do happen: August 2025 brought only about 12 mm of rain."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport recorded 128.8 mm of rain on 2 September 2021, more than any day in its record from 1943 to 2020, when the highest was 106.4 mm in October 1967. Cloudbursts are the inland flood risk; storm surge on the harbour is counted under coastal."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "August 2025 brought about 12 mm of rain to the airport against a normal of 96 mm, and Statistics Canada put the province’s potato crop 15.9 per cent lower that year. The city depends on groundwater and had supply difficulties in 2011, 2012 and 2013."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about one day a year above 30 °C (1991–2020) and none above 35 °C. The hot spell of August 2025 peaked at 33.9 °C on the 12th, just short of the airport’s August record of 34.4 °C from 1944."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport fell to −27.1 °C on 4 February 2023, and about six nights a year drop below −20 °C (1991–2020). January nights in 1996–2025 average about 0.8 °C milder than in 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Airport observers noted smoke or haze on about five days a year in the 1991–2020 normals, nearly all between June and September. Distant fires upwind are the likelier source, an inference from the island’s damp climate and farmland rather than a measurement."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fiona gusted to 134 km/h at the airport on 24 September 2022, and Juan, by then a tropical storm, to an estimated 139 km/h on 29 September 2003. White Juan dropped 74.4 cm of snow on 19 February 2004, a one-day record at the airport."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city rises no more than about 49 m above the sea and has no steep hillsides. Falling ground on the island is a matter of sandstone sea cliffs worn by waves, counted under coastal."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A 2006 federal study put the rise in sea level at Charlottetown at about 32 cm over the 20th century. Juan’s waves damaged boats and sea walls on the waterfront in 2003, and a 2025 city report put more than 550 downtown buildings at risk by the end of the century."
    }
   },
   "scores": {
@@ -155,16 +171,24 @@
   },
   "liveSignals": {
    "costPressure": 48,
-   "accessFriction": 36,
-   "note": "Charlottetown has PEI's strongest service base, but island logistics, seasonal housing pressure, and coastal storm diligence still matter.",
+   "accessFriction": 28,
+   "note": "The province’s largest hospital, with 243 beds, is in the city, and the airport about 6 km north, the one that airlines serve on the island, handled 391,086 passengers in 2025. The mainland is reached by the Confederation Bridge, about 47 km west, or by a seasonal ferry. The cost figure is an editor’s estimate: a tight rental market, with 1.6 per cent of apartments vacant in 2025 according to WorkPEI, against home values below the national median in the census.",
    "sources": [
     {
-     "label": "City of Charlottetown - municipal services",
-     "url": "https://www.charlottetown.ca/"
+     "label": "Wikipedia — Queen Elizabeth Hospital (Charlottetown)",
+     "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Hospital_(Charlottetown)"
     },
     {
-     "label": "Government of PEI - erosion and flooding",
-     "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/erosion-and-flooding"
+     "label": "Wikipedia — Charlottetown Airport",
+     "url": "https://en.wikipedia.org/wiki/Charlottetown_Airport"
+    },
+    {
+     "label": "Wikipedia — Confederation Bridge",
+     "url": "https://en.wikipedia.org/wiki/Confederation_Bridge"
+    },
+    {
+     "label": "WorkPEI — vacancy rate analysis, December 2025 (search result)",
+     "url": "https://workpei.ca/vacancy-rate"
     }
    ]
   },
@@ -172,157 +196,1038 @@
    {
     "name": "Charlottetown",
     "role": "hub",
-    "population": "~40,000 city",
-    "note": "Island capital, university, hospital, port, airport, and province-scale service center."
+    "population": "38,809 (2021)",
+    "note": "Provincial capital, home to the legislature, the University of Prince Edward Island, the Queen Elizabeth Hospital and the federal veterans’ affairs headquarters."
    },
    {
     "name": "Stratford",
     "role": "town",
-    "note": "Harbour-adjacent residential contrast with bridge access and slightly different exposure."
+    "population": "10,927 (2021)",
+    "note": "Across the Hillsborough River by a four-lane bridge, about 4 km southeast, on a peninsula between the estuary, the harbour and Hillsborough Bay."
    },
    {
     "name": "Cornwall",
     "role": "town",
-    "note": "West-side service and commuting contrast with a more suburban island feel."
+    "population": "6,574 (2021)",
+    "note": "Immediately west of the city on the Trans-Canada Highway; its population grew 22.9 per cent between 2016 and 2021."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Victoria Park waterfront",
-    "kind": "urban",
-    "season": "summer",
-    "note": "Reads sea breeze, harbour humidity, and walkable service access in one loop."
+    "label": "See Province House",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The 1847 legislature where the Charlottetown Conference met in September 1864. It closed for conservation work in 2015 and reopened in October 2026 as the seat of the legislature, with a public gallery. In December 2026 Parks Canada was not offering tours inside, so check before going."
    },
    {
-    "label": "North shore beach day",
+    "label": "See a show at the Confederation Centre of the Arts",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Opened in 1964 for the conference’s centennial, it hosts the summer Charlottetown Festival. Anne of Green Gables – The Musical now plays every second year, so check which season it is."
+   },
+   {
+    "label": "Walk Skmaqn–Port-la-Joye–Fort Amherst",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Grassy earthworks across the harbour, about 5 km south in a straight line, with 6 km of trails. The French settled here in 1720, and Mi'kmaq and French leaders met here each year to renew their alliance."
+   },
+   {
+    "label": "Swim in Prince Edward Island National Park",
     "kind": "water",
     "season": "summer",
-    "note": "Shows how Gulf water softens heat while keeping wind and erosion in the decision."
+    "note": "Beaches, dunes and red cliffs along the north shore, about 20 km north. Stay on the boardwalks: Parks Canada says as few as ten footsteps can destroy a colony of the marram grass that holds the dunes together."
    },
    {
-    "label": "Fall harvest route",
-    "kind": "food-drink",
-    "season": "autumn",
-    "note": "Red soil, potatoes, orchards, and farm roads make the island growing climate visible."
+    "label": "Visit Green Gables at Cavendish",
+    "kind": "culture",
+    "season": "summer",
+    "note": "About 34 km northwest. The farm belonged to cousins of Lucy Maud Montgomery and has two trails, Haunted Wood and Balsam Hollow."
    },
    {
-    "label": "Winter bridge-and-storm check",
-    "kind": "seasonal",
-    "season": "winter",
-    "note": "A practical read on wind, drifting snow, ferry/bridge backups, and wet-cold tolerance."
+    "label": "Cycle the Confederation Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "An easy branch of about 8 km runs from Charlottetown to the main trail at Royalty Junction, on railway lines abandoned at the end of 1989; the whole system is about 273 km long."
    }
   ],
   "relocationFit": [
-   "small-town families",
+   "small-city families",
+   "provincial public servants",
+   "students",
    "farmers"
   ],
   "travelFit": [
    "Green Gables",
-   "beaches",
-   "lobster"
+   "north-shore beaches",
+   "Confederation history",
+   "summer theatre"
   ],
-  "whoWouldLove": "Quiet island life with maritime seasons.",
-  "whoMightNot": "Urban nightlife seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a small capital with a hospital, a university and theatre, farmland at the city’s edge and Gulf beaches about 20 km away, and summers that seldom pass 30 °C.",
+  "whoMightNot": "Anyone who wants an early spring, dislikes shovelling through a 285 cm snow year, or would find it hard to sit out a storm with the power off and the bridge restricted.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "halifax-ns",
+    "label": "Halifax, NS",
+    "note": "About 180 km south, on open Atlantic water that softens winter more: about 184 frost-free days against 169, winter nights near −6.5 °C rather than −8.4 °C, and wetter, with about 1,449 mm of precipitation a year against 1,172 mm. Summer afternoons are much the same."
+   },
+   {
+    "placeId": "wolfville-ns",
+    "label": "Wolfville & the Annapolis Valley, NS",
+    "note": "About 160 km southwest. Summer afternoons there average about 23.5 °C against 22.6 °C and the gap between day and night is wider, yet the frost-free season is slightly shorter, at about 160 days against 169."
+   },
+   {
+    "label": "Moncton, NB",
+    "note": "About 130 km west on the mainland. In the 1991–2020 station normals July afternoons average 25.1 °C against 23.6 °C at Charlottetown airport, January nights −13.3 °C against −11.5 °C, and the frost-free period 135 days against 153."
+   }
+  ]
  },
  "experience": {
-  "feel": "Charlottetown feels like a small island capital that runs on the Gulf of St. Lawrence's schedule. The shallow Gulf warms through summer, keeping July afternoons breezy and near 24°C and stretching autumn out over the red potato fields; then it ices over, and winter turns long, snowy and wind-driven, with nights near −10°C and drifts across open country.",
+  "feel": "Mild and breezy in July, white and raw in February. Afternoons average about 24 °C at midsummer and about −2 °C at midwinter, and the seasons run late: April is still cold, while September feels like an extension of summer.",
   "seasons": {
-   "winter": "Snowy and windy, with afternoons just under freezing and nights near −8°C. Once ice forms in the strait the sea stops softening the cold, and drifting snow closes rural roads.",
-   "spring": "Slow, because the Gulf of St. Lawrence is full of melting ice. Afternoons average only 8°C, and the red fields are not usually worked until May.",
-   "summer": "Afternoons near 23°C, nights near 13°C, and a sea breeze from one shore or the other. The shallow water off the north-shore beaches is warm enough for easy swimming by late July.",
-   "autumn": "Long and mild for the latitude as the Gulf releases its heat. Afternoons average 14°C, the potato harvest runs through October, and post-tropical storms occasionally track through."
+   "winter": "Afternoons near 2 °C in December, then just below freezing, with nights near −8 °C as ice covers the strait and the Gulf. The airport averages 73 cm of snowfall in January alone (1991–2020), and snow lies on the ground on most days from January to March.",
+   "spring": "Slow, because sea ice usually lingers into late April or early May. Afternoons climb from about 2 °C in March to 14 °C in May, and fog is most frequent then, on about four days a month at the airport.",
+   "summer": "Afternoons near 23 °C and nights near 13 °C, warmest in late July and August. The strait is shallow, and in places its water reaches 25 °C, so sea swimming is comfortable in late summer.",
+   "autumn": "September afternoons still average about 20 °C, and the first frost at the airport comes on average on 18 October. October and November are the wettest months, about 119 and 124 mm, and tropical storms on their way north are most likely to matter now."
   },
-  "travelerFit": "Visitors come for the red-sand beaches, the Green Gables sites at Cavendish, lobster suppers and the small harborfront capital. July and August are the season.",
-  "residentFit": "It suits families and retirees who want a small, slow island city with farm country at the door, and who take long winters and a seasonal economy as part of the deal.",
-  "texture": "Post-tropical storms are the main hazard: Fiona in 2022 brought down trees and power lines across the island and cut back the dunes. The soft sandstone shore erodes in every big storm."
+  "travelerFit": "Summer visitors get beaches, theatre and Confederation history within a short drive of one walkable centre. Outside July and August expect cooler weather and quieter resorts; Cavendish has only a small year-round population.",
+  "residentFit": "It suits people who want provincial-capital services in a city of about 40,000 and can live with snow, a late spring, a tight rental market and one bridge to the mainland.",
+  "texture": "Being an island is a practical matter here. Most electricity comes from New Brunswick through cables under the strait, tap water comes from wells, and the road to the mainland is a single 12.9 km bridge. All of it works well until a storm like Fiona or Juan tests it."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC - Charlottetown climate data",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Charlottetown airport (CAN08300300), 5.6 km away, over 21 shared years; no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Charlottetown (Airport)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "note": "Yearly precipitation 1,135.7 mm, snowfall 284.8 cm, frost-free period 153 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0"
    },
    {
-    "label": "City of Charlottetown - municipal services",
-    "kind": "other",
-    "url": "https://www.charlottetown.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Moncton",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8103200&dispBack=0"
    },
    {
-    "label": "Government of PEI - erosion and flooding",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, East Point",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300418&dispBack=0"
+   },
+   {
+    "label": "ECCC — daily data, Charlottetown, September 2022 (Fiona)",
+    "kind": "eccc",
+    "note": "Gusts of 131 and 134 km/h and 83.6 mm of rain on 23 and 24 September.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2022&Month=9&Day=24"
+   },
+   {
+    "label": "ECCC — daily data, Charlottetown, August 2025",
+    "kind": "eccc",
+    "note": "High of 33.9 °C on 12 August; about 12 mm of rain in the month.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2025&Month=8&Day=12"
+   },
+   {
+    "label": "ECCC — daily data, Charlottetown, September 2021",
+    "kind": "eccc",
+    "note": "128.8 mm of rain on 2 September.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2021&Month=9&Day=2"
+   },
+   {
+    "label": "ECCC — daily data, Charlottetown, February 2023",
+    "kind": "eccc",
+    "note": "Low of −27.1 °C on 4 February.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2023&Month=2&Day=4"
+   },
+   {
+    "label": "ECCC — daily data, Charlottetown A, September 2003 (Juan)",
+    "kind": "eccc",
+    "note": "Gust of 139 km/h on 29 September, flagged as estimated.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300300&timeframe=2&Year=2003&Month=9&Day=29"
+   },
+   {
+    "label": "Parks Canada — Prince Edward Island National Park, environment",
     "kind": "other",
-    "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/erosion-and-flooding"
+    "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/nature/environnement-environment"
+   },
+   {
+    "label": "Parks Canada — Skmaqn–Port-la-Joye–Fort Amherst National Historic Site",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/pe/skmaqn"
+   },
+   {
+    "label": "Parks Canada — Province House, culture and history",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/pe/provincehouse/culture"
+   },
+   {
+    "label": "Parks Canada — Green Gables Heritage Place",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/pe/greengables"
+   },
+   {
+    "label": "Wikipedia — Charlottetown",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlottetown"
+   },
+   {
+    "label": "Wikipedia — Prince Edward Island (economy, water supply, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_Island"
+   },
+   {
+    "label": "Wikipedia — Geography of Prince Edward Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_Prince_Edward_Island"
+   },
+   {
+    "label": "Wikipedia — Northumberland Strait",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Northumberland_Strait"
+   },
+   {
+    "label": "Wikipedia — Hurricane Fiona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Fiona"
+   },
+   {
+    "label": "Wikipedia — Hurricane Juan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Juan"
+   },
+   {
+    "label": "Wikipedia — White Juan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Juan"
+   },
+   {
+    "label": "Wikipedia — Confederation Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Confederation_Bridge"
+   },
+   {
+    "label": "Wikipedia — Charlottetown Conference",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlottetown_Conference"
+   },
+   {
+    "label": "Wikipedia — Province House (Prince Edward Island)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Province_House_(Prince_Edward_Island)"
+   },
+   {
+    "label": "Wikipedia — Confederation Centre of the Arts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Confederation_Centre_of_the_Arts"
+   },
+   {
+    "label": "Wikipedia — Charlottetown Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlottetown_Festival"
+   },
+   {
+    "label": "Wikipedia — Skmaqn–Port-la-Joye–Fort Amherst",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skmaqn–Port-la-Joye–Fort_Amherst"
+   },
+   {
+    "label": "Wikipedia — Raid on Charlottetown (1775)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Raid_on_Charlottetown_(1775)"
+   },
+   {
+    "label": "Wikipedia — Tenant League",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tenant_League"
+   },
+   {
+    "label": "Wikipedia — Prince Edward Island Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_Island_Railway"
+   },
+   {
+    "label": "Wikipedia — Hillsborough River Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hillsborough_River_Bridge"
+   },
+   {
+    "label": "Wikipedia — Anne of Green Gables",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anne_of_Green_Gables"
+   },
+   {
+    "label": "Wikipedia — Cavendish, Prince Edward Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cavendish,_Prince_Edward_Island"
+   },
+   {
+    "label": "Wikipedia — Confederation Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Confederation_Trail"
+   },
+   {
+    "label": "Wikipedia — Charlottetown (soil series)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlottetown_(soil_series)"
+   },
+   {
+    "label": "Wikipedia — Queen Elizabeth Hospital (Charlottetown)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Hospital_(Charlottetown)"
+   },
+   {
+    "label": "Wikipedia — Charlottetown Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlottetown_Airport"
+   },
+   {
+    "label": "Wikipedia — Stratford, Prince Edward Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stratford,_Prince_Edward_Island"
+   },
+   {
+    "label": "Wikipedia — Cornwall, Prince Edward Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cornwall,_Prince_Edward_Island"
+   },
+   {
+    "label": "Wikipedia — Moncton (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moncton"
+   },
+   {
+    "label": "CBC News — Charlottetown sea-level rise and climate report, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-charlottetown-climate-action-report-1.7472174"
+   },
+   {
+    "label": "Government of PEI — Climate Change Risk Assessment, 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/climate-change-risk-assessment"
+   },
+   {
+    "label": "Environment Canada — backgrounder on the 2006 PEI sea-level study (search result)",
+    "kind": "eccc",
+    "url": "https://bac-lac.wayback.archive-it.org/web/20061209120254/http:/www.atl.ec.gc.ca/press/01-09-06c_back.html"
+   },
+   {
+    "label": "Statistics Canada — Canadian potato production, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/251205/dq251205f-eng.htm"
+   },
+   {
+    "label": "Parks Canada — Province House, plan your visit",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/pe/provincehouse/visit"
+   },
+   {
+    "label": "Wikipedia — Veterans Affairs Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veterans_Affairs_Canada"
+   },
+   {
+    "label": "Wikipedia — Northumberland Ferries Limited",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Northumberland_Ferries_Limited"
+   },
+   {
+    "label": "CBC News — P.E.I. plant hardiness zones on the 2025 federal map (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7624075"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures come from the Daymet grid for 1996–2025, checked against Charlottetown airport. The airport’s own 1991–2020 normals run about 1.6 °C colder on January nights and give 153 frost-free days against the grid’s 169; the airport stands inland and higher than the harbour and the periods differ, so both are quoted with their source. Hardiness 5b is Natural Resources Canada’s zone on the 2025 map, as reported by CBC (search result); it is not a US zone, which would use winter cold alone and falls on the 5b/6a line here. The rental vacancy, sea-level, downtown-building and potato-crop figures and the ranking in the provincial risk assessment come from search results whose pages were not opened.",
   "climateChange": {
-   "outlook2050": "Coastal erosion on north shore; warmer Gulf waters.",
-   "outlook2100": "Sea-level rise threatens low-lying farms.",
+   "outlook2050": "The province’s 2021 climate risk assessment, which looks ahead to 2050, ranks coastal erosion among the most significant hazards. For the city this mostly means higher water in the harbour during storms and faster wear on soft sandstone banks.",
+   "outlook2100": "A 2025 city report says more than 550 downtown buildings could be at risk by the end of the century, up from about 200 in a 2020 study. The land around Charlottetown is also slowly sinking, so the sea gains on it faster than the global rise alone would suggest.",
    "keyShifts": [
     {
-     "variable": "Ice duration",
-     "direction": "down"
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "Up about 32 cm at Charlottetown over the 20th century, according to a 2006 federal study, partly because the land itself is sinking."
+    },
+    {
+     "variable": "Shore erosion",
+     "direction": "up",
+     "note": "Soft sandstone and dunes wear back in storms; Fiona caused severe dune erosion in the national park in 2022."
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "January nights in 1996–2025 average about 0.8 °C milder than in 1991–2020."
     }
    ],
-   "resilienceNote": "Island infrastructure is exposed to storms."
+   "resilienceNote": "Much of the city stands clear of the water, on ground rising to about 49 m, and summer heat is modest. The weak points are the downtown waterfront, storm damage to the power supply, reliance on groundwater, and dependence on one bridge and undersea power cables."
   },
   "deepSections": [
    {
-    "id": "charlottetown-island-service-anchor",
-    "title": "The island's capital and service town",
+    "id": "charlottetown-island-services",
+    "title": "One small city that serves an island",
     "paragraphs": [
-     "Charlottetown has about 40,000 people and is the capital of Prince Edward Island. The island's main hospital, its university, the provincial government and the airport are all here, and the centre is small enough to walk.",
-     "That matters most in winter. January and February afternoons average −2°C and nights −10°C, snow drifts across the open farmland, and country roads can be blocked for a day or two after a storm. In town, shops and medical care stay within reach. The Confederation Bridge to New Brunswick restricts high-sided vehicles in strong wind."
+     "Charlottetown had 38,809 people in 2021 and its wider census area about half the province. The Queen Elizabeth Hospital, opened in 1982 with 243 beds, takes specialist referrals from across the island. The university dates from 1969, when two older colleges merged, and the national headquarters of the veterans’ affairs department moved here in the early 1980s.",
+     "What the city cannot make, it imports across the strait. The Confederation Bridge carries the Trans-Canada Highway to New Brunswick, and its speed limit changes with the wind and weather. A car ferry from Wood Islands to Nova Scotia runs only in the ice-free months. Most of the island’s electricity comes from New Brunswick through cables under the seabed, first laid in 1977, with two larger ones completed in 2017.",
+     "Water is closer to home. Every tap on Prince Edward Island runs on groundwater. The city draws on thirteen wells in three wellfields, mostly in the Winter River watershed, and had difficulty with supply in 2011, 2012 and 2013 before meters were installed. A dry summer such as 2025 puts farms and households on the same aquifers."
     ]
    },
    {
-    "id": "charlottetown-seasonal-lag-and-coast",
-    "title": "A late spring, a long autumn and a soft coastline",
+    "id": "charlottetown-ice-calendar",
+    "title": "How sea ice moves the calendar",
     "paragraphs": [
-     "The southern Gulf of St. Lawrence freezes over in winter, and ice lingers offshore into April. Spring is late and cool as a result: April afternoons average 8°C. The water then warms through summer and holds its heat, so September afternoons still average 20°C and the first frosts come late.",
-     "The island is made of soft red sandstone, and its shores erode readily. Post-tropical storm Fiona in September 2022 cut metres off dunes and cliffs and brought down trees across the province. For any property near the water, check the elevation, the distance from the bank and the erosion history."
+     "The Northumberland Strait is only 17 to 65 m deep, so it warms and cools quickly. Between December and April ice covers it and the Gulf of St. Lawrence. Ice and snow give off little heat, which is why January nights at the airport average −11.5 °C (1991–2020) in a city with the sea on its doorstep.",
+     "Melting takes most of April. The airport’s average last frost falls on 17 May, and afternoons do not average above 14 °C until that month. The delay pays off later: September nights at the airport average 10.0 °C, against 8.1 °C at Moncton, and the first autumn frost waits until about 18 October. Gardeners lose May and gain most of October."
+    ]
+   },
+   {
+    "id": "charlottetown-storms-soft-shore",
+    "title": "Autumn storms and a soft shore",
+    "paragraphs": [
+     "Juan, weakened from a hurricane to a tropical storm, crossed the island in under an hour on 29 September 2003, breaking boats and sea walls on Charlottetown’s waterfront and felling old street trees. During Fiona, on 23 and 24 September 2022, the airport recorded about 84 mm of rain and gusts above 130 km/h on both days, and 95 per cent of the island’s customers lost power.",
+     "The rock offers little resistance. The island is built of layered red sandstone about 285 million years old, coloured by hematite, or rusted iron, and waves wear it away easily. Fiona badly eroded the dunes of the national park. Before buying near the water, compare old and new air photographs of the bank and ask how high the water came during Fiona in September 2022."
     ]
    }
   ]
  },
  "history": {
-  "why": "Prince Edward Island is a sandbar in the Gulf of St. Lawrence: water warms the summer and, when the Gulf ices, winter turns windy and continental again. Seasonal lag versus mainland New Brunswick is the island effect. Red sandstone soils drain and erode. Tropical remnants and nor’easters both find the shore. Charlottetown’s harbour is a slightly sheltered version of that Gulf climate, not a different one. Summers stay mild and windy rather than hot; winters bring drift and a wind that makes the Confederation Bridge a weather report. The capital’s services do not cancel Gulf ice.",
-  "immersive": "Red soil on a wet tire, a southwest breeze off the harbour, and potato blossom in July — Charlottetown’s summer is mild and windy rather than hot. North-shore beaches can feel cooler than a mainland heat wave because the Gulf is right there. Winter reverses it: drift, freeze, and a wind that makes the Confederation Bridge a weather report. Spring fog is common. This is a small capital on an island that still farms, with a climate you feel in the soil colour and the salt, not only on a thermometer.",
-  "feel": "Charlottetown feels like a small, gracious capital set in a garden by the sea. Prince Edward Island's rolling fields of red soil, potatoes and grain run right up to the edge of town, and the harbour opens into the warm, shallow waters of the Gulf of St. Lawrence. Summers are mild, breezy and green, with some of the warmest ocean water north of the Carolinas, while winters are long, cold and snowy, with the gulf freezing over and storms sweeping across the island.",
+  "why": "Prince Edward Island lies in the southern Gulf of St. Lawrence, about 13 km from the mainland at the narrowest crossing, and the water between is shallow. Shallow water changes temperature fast. It warms enough by late summer to hold frost off until mid-October, then freezes over, and once ice covers it the island has a continental winter with cold nights and lying snow. The melt takes until late April or May and holds spring back. Charlottetown, on a south-shore harbour, is more sheltered than the capes, but storms moving up the Atlantic coast in autumn and winter still reach it with wind, rain and heavy snow.",
+  "immersive": "Red soil shows wherever the ground is turned, and in July the potato fields around the city are in leaf. Down at the harbour three rivers come together below the old street grid that surveyors laid out between 1768 and 1771. A summer afternoon here is mild rather than hot. By February the same view is white: the river mouths freeze, snow lies through March, and the drive to the mainland depends on what the wind is doing at the bridge.",
+  "feel": "Charlottetown is a small capital with farmland at its edges and an experimental farm in its middle. Victorian houses fill the original grid of five hundred lots, the waterfront’s old railway lands have become parks, and the legislature is a short walk from the wharf. Summer brings cruise ships and theatre crowds. Winter is long and quieter, with the harbour iced and about 285 cm of snow in an average year at the airport.",
   "seasons": {
-   "winter": "Cold, snowy and windswept — afternoons just below freezing, nights near −8°C, and storms that bring heavy snow and drifting across the open fields. The Gulf of St. Lawrence freezes over, and ice piles up along the shores. The Confederation Bridge sometimes closes in high winds.",
-   "spring": "Late and cool — afternoons warming from about 1°C in March to 15°C by late May, with the sea ice breaking up in April and fog common along the coast. Farmers begin planting potatoes in May, turning the fields red.",
-   "summer": "Warm and breezy — afternoons near 23°C, nights around 14°C, and sea breezes that keep the island comfortable. The beaches on the north shore, with water warmer than most of Atlantic Canada, fill with swimmers, and the theatres stage the musical Anne of Green Gables.",
-   "autumn": "Mild and mellow — the warm gulf keeps September afternoons near 19°C, the potato harvest fills the fields, and the trees turn colour in October. Storms grow stronger, and the remnants of hurricanes sometimes sweep across the island."
+   "winter": "Afternoons average about 2 °C in December and nearly −2 °C in January and February, and winter nights average near −8 °C. The airport has snow on the ground on about 27 days in each of January, February and March, and the wind over open fields makes it drift.",
+   "spring": "Late and grey at first. March afternoons average about 2 °C and May about 14 °C, with the ice usually gone by late April or early May. The last frost at the airport falls on average on 17 May.",
+   "summer": "The most settled part of the year, with July and August afternoons near 24 °C and nights near 15 °C. The airport passes 20 °C on about 25 days in each of those months but passes 30 °C on about one day in the whole year.",
+   "autumn": "Warm water carries summer into September, with afternoons near 20 °C. October falls to about 14 °C and November to about 7 °C, as rain picks up and the season’s strongest storms, Juan and Fiona among them, have come in late September."
   },
-  "travelerFit": "Visitors come for the red-sand beaches of Prince Edward Island, Green Gables and the world of Anne of Green Gables, lobster suppers and mussels, golf, and the Confederation Trail across the island.",
-  "residentFit": "It suits families, retirees and newcomers who want a small, friendly capital surrounded by farms and beaches, and who accept snowy winters, the occasional post-tropical storm and a slower pace of life.",
+  "travelerFit": "Come for the place where Confederation was first discussed, for the Anne of Green Gables country around Cavendish, and for north-shore beaches. The weather is most reliable in July and August.",
+  "residentFit": "Good for people who want a capital’s hospital, university and government jobs in a small city, and who will keep a few days’ supplies in the house for storm season.",
   "contrasts": [
    {
-    "label": "Moncton, New Brunswick (≈110 km SW, on the mainland)",
-    "note": "Away from the moderating sea, Moncton's summers run a little warmer and its winters colder."
+    "label": "Moncton, New Brunswick (about 130 km west)",
+    "note": "Mainland city with warmer July afternoons, colder January nights and, in the 1991–2020 normals, a frost-free period about 18 days shorter."
    },
    {
-    "label": "The north shore beaches (≈30 km N)",
-    "note": "Along the Gulf of St. Lawrence, the sand dunes and beaches are breezier, with warm water in summer and pack ice in winter."
+    "label": "East Point (the island’s eastern tip)",
+    "note": "Surrounded by cold water in spring: May afternoons average 10.5 °C there in the 1991–2020 normals against 14.2 °C at Charlottetown airport."
    }
   ],
   "history": [
-   "In September 1864, delegates from the British colonies of Nova Scotia, New Brunswick and Prince Edward Island gathered in Charlottetown to discuss uniting the three Maritime colonies. Politicians from the Province of Canada, including John A. Macdonald, asked to join, and arrived on the steamer Queen Victoria, reportedly with a large supply of champagne. They found the town so full of visitors for a travelling circus that there were few rooms to be had. Over a week of meetings, dinners and balls, the Canadians persuaded the Maritimers to consider a much bigger union, which became the Dominion of Canada in 1867. Charlottetown is now proudly called the birthplace of Confederation. Prince Edward Island itself, however, refused to join at first, and entered Canada only in 1873, when it was nearly bankrupt from building a railway.",
-   "The Mi'kmaq call the island Epekwitk, cradled on the waves, and in their stories the spirit Glooscap shaped it from red clay. The French named it Île Saint-Jean and settled Acadian farmers there; in 1758 the British deported most of them. In 1767 the British government divided the entire island into 67 lots and gave them away by lottery to absentee landlords in Britain, who charged tenant farmers rent for more than a century. The Land Question, the farmers' long struggle to own their land, dominated the island's politics until the 1870s, when the government bought out the landlords.",
-   "Charlottetown grew as a small port and the capital of the island, a city of churches, wooden houses and tree-lined streets. In 1908 Lucy Maud Montgomery, who grew up in Cavendish on the north shore, published Anne of Green Gables, which became one of the best-loved books in the world and made the island famous. In 1997 the Confederation Bridge, almost 13 km long, connected the island to the mainland, ending its dependence on ferries. Today Charlottetown is a small capital of about 40,000 people, with a lively waterfront, a university and a busy summer of festivals."
+   "The island is part of the homeland of the Mi'kmaq, who call it Epekwitk, usually translated as cradled on the waves. In one of their stories the Great Spirit made it by setting dark red, crescent-shaped clay on the blue waters. In 1720 the French founded Port-la-Joye across the harbour from the present city, and Mi'kmaq and French leaders met there each year to renew their alliance. The Mi'kmaq name Skmaqn, the waiting place, was added to the site’s official title in 2018. In 1758 a British force took the settlement and deported about 3,000 Acadians. Some 700 of them drowned when their ships sank.",
+   "Captain Samuel Holland chose the site of Charlottetown in his survey of 1764, and it was named for Queen Charlotte and made the colony’s capital a year later. In 1767 the island was divided into 67 lots and handed out by lottery to supporters of King George III, most of whom stayed in Britain and collected rent. Tenants fought the system for generations. In 1864 they formed the Tenant League and refused to pay, and troops were later sent against them. The remaining estates were bought out only after the island joined Canada.",
+   "In September 1864 delegates from Nova Scotia, New Brunswick and Prince Edward Island met at Province House to discuss a union of the Maritime colonies. Politicians from the Province of Canada asked to join and arrived by steamship to find the hotels full, because a circus was in town, so many of them slept aboard. They persuaded most of the others to consider a wider union, and Canada was created in 1867. The island itself held out until 1873, when debts from building its railway pushed it to join.",
+   "For more than a century afterwards the mainland was a boat ride away. Iceboats carried mail and passengers over the winter strait until an icebreaking rail ferry took over in the 1910s. In a plebiscite in January 1988, 59.4 per cent voted for a fixed link after a bitter debate, and the 12.9 km Confederation Bridge opened on 31 May 1997. By then the railway was gone, abandoned at the end of 1989. Charlottetown absorbed its suburbs in 1995 and had 38,809 people at the 2021 census."
   ],
   "deepTitle": "Confederation cradle",
   "deep": [
-   "The Charlottetown Conference was held in Province House, the island's legislature, which was completed in 1847 and is a national historic site. Its Confederation Chamber, where the delegates met, has been preserved as it was in 1864. A building beside it, the Confederation Centre of the Arts, opened in 1964 for the conference's hundredth anniversary.",
-   "Anne of Green Gables tells the story of an orphaned girl with red hair and a vivid imagination who is adopted by an elderly brother and sister on a farm in Avonlea, a fictional village based on Cavendish. The book has been translated into dozens of languages, and it is especially popular in Japan. Thousands of visitors each year visit Green Gables, the farmhouse that inspired the story, now part of a national park.",
-   "Prince Edward Island's red soil gets its colour from iron oxide, rust, in the sandstone that forms the island. The soil is ideal for growing potatoes, and the island produces about a quarter of Canada's potatoes. The red cliffs and beaches, eroding into the sea, give the island its distinctive look, and the island is slowly shrinking as the waves wear away its shores.",
-   "The Confederation Bridge, which opened in 1997, crosses the Northumberland Strait between Prince Edward Island and New Brunswick. It is one of the longest bridges in the world over ice-covered water, built to withstand the moving ice that fills the strait in winter. Before it opened, islanders depended on ferries, and the decision to build the bridge was hotly debated in a plebiscite."
+   "Province House was designed by Isaac Smith, a self-taught architect from Yorkshire, and opened in January 1847. The room where the 1864 delegates met faces the Confederation Centre of the Arts, opened by Queen Elizabeth II in 1964 for the centennial. The old legislature closed for repairs in 2015, and the work ran years past its first schedule before the building reopened in October 2026.",
+   "On 17 November 1775 two American privateer captains landed at Charlottetown with a dozen men, plundered the governor’s house, took the colony’s silver seal and carried off the acting governor, Phillips Callbeck. George Washington, who had sent them after ships bound for Quebec, was displeased and set the officials free.",
+   "Lucy Maud Montgomery was raised by her grandparents at Cavendish and published Anne of Green Gables in 1908. It has been translated into at least 36 languages and has been part of the Japanese school curriculum since 1952. The farmhouse that inspired the book’s setting was taken into the new national park in 1937.",
+   "The first bridge over the Hillsborough River, opened in 1905, was second-hand: its iron spans came by barge from two railway bridges at Miramichi, New Brunswick. Before that, people crossed to Charlottetown by ferry in summer and by horse-drawn sleigh over the ice in winter. The present road bridge dates from 1962 and was widened to four lanes in 1995."
   ]
  },
  "hero": {
   "file": "Charlottetown Harbour, Prince Edward Island.jpg",
-  "alt": "Boats moored along the waterfront of Charlottetown Harbour, Prince Edward Island"
+  "alt": "Boats moored along the waterfront of Charlottetown Harbour, Prince Edward Island, photographed in May 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights about −10 °C, April afternoons near 8 °C, July afternoons about 24 °C, about 1,170 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January lowC -9.9; April highC 7.6; July highC 24.1; annual precipMm 1171.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "169 frost-free days, winter nights near −8.4 °C, summer afternoons 22.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 169; winter meanLowC -8.4; summer meanHighC 22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0",
+    "claim": "Halifax: 184 frost-free days, winter nights −6.5 °C, about 1,449 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "halifax-ns: frostFreeDays 184; winter meanLowC -6.5; annual precipMm 1449.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.1",
+    "claim": "Wolfville: summer afternoons 23.5 °C, 160 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wolfville-ns: summer meanHighC 23.5; frostFreeDays 160",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "January nights 0.8 °C milder in 1996–2025; coldest night of an average year about −23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "janLowDeltaC 0.8; coldestNightOfAnAverageYearC -23",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "About 1,000 growing degree days, base 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 996 per year",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall 73 cm in January and about 285 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Snowfall (cm) | 73.2 | 61.7 | 41.9 | 21.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Charlottetown July afternoons 23.6 °C and May 14.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Daily Maximum (°C) | -3.0 | -2.9 | 1.4 | 7.3 | 14.2 | 19.5 | 23.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −11.5 °C and September nights 10.0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Daily Minimum (°C) | -11.5 | -11.6 | -6.5 | -1.4 | 3.9 | 9.6 | 14.4 | 14.1 | 10.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moncton July afternoons 25.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8103200&dispBack=0",
+    "quote": "Daily Maximum (°C) | -3.5 | -2.5 | 2.2 | 8.6 | 16.1 | 21.3 | 25.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moncton January nights −13.3 °C, September nights 8.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8103200&dispBack=0",
+    "quote": "Daily Minimum (°C) | -13.3 | -12.7 | -7.4 | -1.5 | 3.9 | 9.2 | 13.4 | 12.7 | 8.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moncton frost-free period 135 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8103200&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 135 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "East Point May afternoons 10.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300418&dispBack=0",
+    "quote": "Daily Maximum (°C) | -1.5 | -2.2 | 0.2 | 4.7 | 10.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 17 May, first 18 October, 153 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Average Date of Last Spring Frost | May 17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Measurable precipitation on about 181 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": ">= 0.2 mm | 19.4 | 15.7 | 16.3 | 14.8 | 13.7 | 12.6 | 13.0 | 11.3 | 12.6 | 15.7 | 16.7 | 19.4 | 181.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke or haze on about five days a year, mostly June to September",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Smoke or Haze | 0.07 | 0.0 | 0.0 | 0.0 | 0.0 | 0.80 | 1.6 | 1.7 | 0.69 | 0.23 | 0.10 | 0.0 | 5.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About one day a year above 30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "> 30 °C | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.09 | 0.32 | 0.50 | 0.14 | 0.0 | 0.0 | 0.0 | 1.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About six nights a year below −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "< -20 °C | 2.9 | 2.4 | 0.41 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.17 | 5.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Fiona gust of 134 km/h at the airport on 24 September 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2022&Month=9&Day=24",
+    "quote": "2022-09-24, Spd of Max Gust (km/h): 134",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Juan gust of 139 km/h, flagged estimated, on 29 September 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300300&timeframe=2&Year=2003&Month=9&Day=29",
+    "quote": "2003-09-29, Spd of Max Gust (km/h): 139, Flag: E",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "74.4 cm of snow on 19 February 2004, a one-day record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Juan",
+    "quote": "Charlottetown also broke their all time daily snowfall record with 74.4 centimetres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "128.8 mm on 2 September 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2021&Month=9&Day=2",
+    "quote": "2021-09-02, Total Precip (mm): 128.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Earlier daily record 106.4 mm in October 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Extreme Daily Precipitation (mm) | 74.4 | 74.4 | 44.2 | 58.7 | 70.4 | 86.3 | 74.0 | 94.8 | 65.4 | 106.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 12 mm of rain in August 2025; high of 33.9 °C on 12 August",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2025&Month=8&Day=12",
+    "quote": "August 2025 Total Precip sums to 12.2 mm; 2025-08-12 Max Temp 33.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Potato crop 15.9 per cent lower in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/251205/dq251205f-eng.htm",
+    "quote": "PEI's potato output fell 15.9% in 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−27.1 °C on 4 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2023&Month=2&Day=4",
+    "quote": "2023-02-04, Min Temp (°C): -27.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Fiona left 95 per cent of island customers without power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Fiona",
+    "quote": "80% of all Nova Scotia customers and 95% of Prince Edward Island customers",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Juan was a tropical storm over the island and crossed it in under an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Juan",
+    "quote": "Juan had diminished to a tropical storm as it moved over Prince Edward Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Juan’s waves damaged boats and sea walls on Charlottetown’s waterfront",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Juan",
+    "quote": "its waterfront sustained heavy wave damage to pleasure craft and sea walls",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "About 32 cm of sea-level rise at Charlottetown in the 20th century",
+    "verdict": "supported",
+    "sourceUrl": "https://bac-lac.wayback.archive-it.org/web/20061209120254/http:/www.atl.ec.gc.ca/press/01-09-06c_back.html",
+    "quote": "mean sea level at Charlottetown rising 32 cm over the 20th century",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "More than 550 downtown buildings at risk by the end of the century, up from about 200",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/news/canada/prince-edward-island/pei-charlottetown-climate-action-report-1.7472174",
+    "quote": "could put more than 550 downtown buildings at risk by the end of the century",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "City stands where three rivers meet on the south shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown",
+    "quote": "formed by the confluence of three rivers in the central part of the island's south shore",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Charlottetown series: provincial soil, well drained, warms quickly, strongly acidic unless limed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown_(soil_series)",
+    "quote": "It has good moisture-holding capacity and is well drained",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Strait is 17 to 65 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northumberland_Strait",
+    "quote": "varies in depth between 17 and 65 metres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Ice covers the strait and Gulf between December and April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northumberland_Strait",
+    "quote": "During the winter months between December and April, sea ice covers the entire strait",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Sea ice lingers into late April or early May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_Prince_Edward_Island",
+    "quote": "until the sea ice has melted, usually in late April or early May",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Thirteen wells in three wellfields supply the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_Island",
+    "quote": "extracted from thirteen wells in three wellfields",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Supply difficulties in 2011, 2012 and 2013 before meters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_Island",
+    "quote": "had difficulty in each of 2011, 2012 and 2013 with its supply, until water meters were installed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Most electricity comes from New Brunswick by undersea cable",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northumberland_Strait",
+    "quote": "since the mid-1970s the majority of Prince Edward Island's electricity has been purchased from NB Power",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "The Wood Islands ferry is seasonal because of sea ice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northumberland_Ferries_Limited",
+    "quote": "operates only between May and December on account of heavy sea ice",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Queen Elizabeth Hospital: 243 beds, largest in the province",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Hospital_(Charlottetown)",
+    "quote": "a 243-bed acute care hospital located in Charlottetown",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "391,086 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown_Airport",
+    "quote": "2025 | 391,086 | 4.8%",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1.6 per cent apartment vacancy in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://workpei.ca/vacancy-rate",
+    "quote": "vacancy rate increased in Charlottetown to 1.6%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo.0",
+    "claim": "Legislature back in Province House, public gallery open, no Parks Canada tours at present",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/pe/provincehouse/visit",
+    "quote": "Parks Canada is not currently offering on-site tours or interpretation of Province House",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Province House reopened in October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Province_House_(Prince_Edward_Island)",
+    "quote": "Province House re-opened on October 24, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.2",
+    "claim": "6 km of trails at Skmaqn–Port-la-Joye–Fort Amherst",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/pe/skmaqn",
+    "quote": "boasts a trail system spanning 6 kilometres",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3",
+    "claim": "Ten footsteps can destroy a marram grass colony",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/pe/pei-ipe/nature/environnement-environment",
+    "quote": "as few as ten footsteps to destroy a marram grass colony",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Sandstone about 285 million years old, easily eroded",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/pe/pei-ipe/nature/environnement-environment",
+    "quote": "the soft sandstone is easily eroded by the waves",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "claim": "Anne musical staged every second year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown_Festival",
+    "quote": "the musical would from then on be staged every second year",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.5",
+    "claim": "8 km easy branch from Royalty Junction to Charlottetown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confederation_Trail",
+    "quote": "Royalty Junction to Charlottetown (8 km easy)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "About 3,000 Acadians deported, some 700 drowned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skmaqn–Port-la-Joye–Fort_Amherst",
+    "quote": "700 deportees drowned due to their ships sinking",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "67 lots allocated by lottery in 1767; Tenant League of 1864",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tenant_League",
+    "quote": "King George III divided the island into 67 lots, which he allocated to his supporters by lottery",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "A circus left hotels full; many delegates slept aboard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown_Conference",
+    "quote": "a sizeable proportion of the Canadian delegates remained aboard the Queen Victoria",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "59.4 per cent for a fixed link in 1988; bridge opened 31 May 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confederation_Bridge",
+    "quote": "The result was 59.4% (in total percentage) in favour of the fixed link",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Raid of 17 November 1775 by two parties of six men; silver seal taken",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Raid_on_Charlottetown_(1775)",
+    "quote": "both captains landed with two parties of six men each",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "First Hillsborough bridge of 1905 reused Miramichi spans; current bridge 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hillsborough_River_Bridge",
+    "quote": "incorporated iron spans from two bridges in Miramichi, New Brunswick",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Charlottetown stays in Canadian zone 5b on the 2025 federal map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7624075",
+    "quote": "Charlottetown saw no change; it remains a 5B",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Sea level at Charlottetown rose about 36 cm from 1911 to 2011. A surge on 21 January 2000 passed the previous high-water record by 0.39 m, and a 2025 city report put",
+    "now": "A 2006 federal study put the rise in sea level at Charlottetown at about 32 cm over the 20th century. Juan’s waves damaged boats and sea walls on the waterfront in 2003, and a 2025 city report put",
+    "why": "Neither the 36 cm nor the 0.39 m figure could be found again; a federal backgrounder gives 32 cm, and the Juan damage is on an opened page."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "Up about 36 cm at Charlottetown from 1911 to 2011, with about 59 cm more estimated by 2080 compared with 2006.",
+    "now": "Up about 32 cm at Charlottetown over the 20th century, according to a 2006 federal study, partly because the land itself is sinking.",
+    "why": "The 36 cm and 59 cm figures could not be found again; the federal backgrounder gives 32 cm and names land subsidence."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The province’s 2025 risk assessment, which looks ahead to 2050, ranks",
+    "now": "The province’s 2021 climate risk assessment, which looks ahead to 2050, ranks",
+    "why": "The assessment was released in fall 2021; 2025 is only the date on its web page."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "ask how high the harbour came in January 2000 and September 2022",
+    "now": "ask how high the water came during Fiona in September 2022",
+    "why": "The January 2000 surge record rested on a search result that could not be found again."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "to 139 km/h on 29 September 2003",
+    "now": "to an estimated 139 km/h on 29 September 2003",
+    "why": "ECCC flags the 2003 daily gust value as estimated."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the airport about 6 km north, the only one on the island with scheduled passenger flights, handled",
+    "now": "the airport about 6 km north, the one that airlines serve on the island, handled",
+    "why": "The opened page says airlines serve Charlottetown and Summerside is for general aviation; it does not state an absence of scheduled flights."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with 1.6 per cent of apartments vacant in 2025,",
+    "now": "with 1.6 per cent of apartments vacant in 2025 according to WorkPEI,",
+    "why": "The figure is known from a search result, so the text now names its source."
+   },
+   {
+    "field": "place.thingsToDo.0.label",
+    "was": "Tour Province House",
+    "now": "See Province House",
+    "why": "Parks Canada states it is not currently offering tours or interpretation there."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "It closed for conservation work in 2015 and reopened in October 2026; check Parks Canada before going.",
+    "now": "It closed for conservation work in 2015 and reopened in October 2026 as the seat of the legislature, with a public gallery. In December 2026 Parks Canada was not offering tours inside, so check before going.",
+    "why": "The visit page says the legislature has moved back, the public gallery is open and there are no Parks Canada tours at present."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "the national headquarters of the veterans’ affairs department moved here in 1983",
+    "now": "the national headquarters of the veterans’ affairs department moved here in the early 1980s",
+    "why": "Opened pages disagree: the city article says 1983, the department’s article says since 1980."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "swimming is comfortable by Atlantic Canadian standards",
+    "now": "sea swimming is comfortable in late summer",
+    "why": "A regional comparison no opened page supports in those terms."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Housing, sea-level and potato-crop figures come from search results whose pages were not opened.",
+    "now": "The rental vacancy, sea-level, downtown-building and potato-crop figures and the ranking in the provincial risk assessment come from search results whose pages were not opened.",
+    "why": "The list of search-only figures was incomplete."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "Most of the island’s electricity has come from New Brunswick since the 1970s, through cables under the seabed replaced in 2017.",
+    "now": "Most of the island’s electricity comes from New Brunswick through cables under the seabed, first laid in 1977, with two larger ones completed in 2017.",
+    "why": "Sources disagree on whether the 2017 cables replaced or joined the 1977 pair."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Afternoons average just below 0 °C from December to February and nights near −8 °C.",
+    "now": "Afternoons average about 2 °C in December and nearly −2 °C in January and February, and winter nights average near −8 °C.",
+    "why": "December afternoons average 2.0 °C on the data sheet, above freezing."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons just below freezing and nights near −8 °C, with the strait and the Gulf under ice.",
+    "now": "Afternoons near 2 °C in December, then just below freezing, with nights near −8 °C as ice covers the strait and the Gulf.",
+    "why": "December afternoons average 2.0 °C on the data sheet."
+   },
+   {
+    "field": "history.history.1",
+    "was": "and refused to pay, and troops were sent against them in 1866.",
+    "now": "and refused to pay, and troops were later sent against them.",
+    "why": "The league’s article dates the troops to 1866 while putting the clashes in 1865; the year is not needed."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "The farmhouse that lent its name to the book was taken",
+    "now": "The farmhouse that inspired the book’s setting was taken",
+    "why": "Parks Canada says the farm inspired the setting; it does not say the house gave the book its name."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 5b is an estimate; the coldest-night figure sits on the edge of 6a.",
+    "now": "Zone 5b is the Canadian federal zone for the city on the map updated in 2025 (search result).",
+    "why": "CBC reported in September 2025 that the new Natural Resources Canada map keeps Charlottetown at 5b."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 5b is an estimate, and the grid’s coldest-night figure sits on the 5b/6a boundary. The part sea breezes play in cooling summer is inferred from the setting.",
+    "now": "Hardiness 5b is Natural Resources Canada’s zone on the 2025 map, as reported by CBC (search result); it is not a US zone, which would use winter cold alone and falls on the 5b/6a line here.",
+    "why": "The official Canadian zone was found; the sea-breeze tag was removed."
+   },
+   {
+    "field": "place.drivers",
+    "was": "continentality, sea-breeze, hurricane-track",
+    "now": "continentality, hurricane-track",
+    "why": "No opened source measures or describes a sea breeze at Charlottetown."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "A city climate report estimates about 59 cm of sea-level rise by 2080 compared with 2006.",
+    "why": "The search result could not be repeated and no opened page gives the figure."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "More than 35,000 islanders were on the waiting list for a family doctor or nurse practitioner in August 2025.",
+    "why": "A health-access figure somebody would act on, known only from a search result."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "No figures for commercial orchards or vineyards near the city were found.",
+    "why": "A remark about how the profile was researched, not about the place."
+   }
+  ]
  }
 }

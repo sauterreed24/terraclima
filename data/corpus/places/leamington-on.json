@@ -11,20 +11,18 @@
   "lat": 42.0523,
   "lon": -82.5975,
   "elevationM": 183,
-  "reliefContext": "Canada's southernmost mainland, on Lake Erie's north shore.",
-  "biome": "Carolinian forest remnants",
-  "koppen": "Dfa (warmest Dfa in Canada)",
+  "reliefContext": "Leamington stands on nearly flat farmland on the north shore of Lake Erie’s western basin, with a low ridge about 10–15 m high near the town and neighbouring Kingsville. Point Pelee, a sandspit of beach, forest and marsh, runs south into the lake and ends at the southernmost point of mainland Canada. Low ground just north of the national park lies below lake level behind dikes.",
+  "biome": "Farmland and greenhouses in Canada’s Carolinian (eastern deciduous forest) zone, with marsh, swamp forest and sand savannah surviving at Point Pelee",
+  "koppen": "Dfa",
   "archetypes": [
-   "lake-moderated",
-   "orchard-valley"
+   "lake-moderated"
   ],
   "drivers": [
-   "lake-effect",
-   "river-moderation"
+   "lake-effect"
   ],
-  "summaryShort": "Canada's southernmost mainland town — Lake Erie moderation produces hot summers, mild winters, and the country's warmest growing season.",
-  "summaryImmersive": "Leamington lies on the north shore of Lake Erie at 42° north, the same latitude as northern California, beside Point Pelee, the southern tip of mainland Canada. Low latitude and the warm, shallow lake give it the warmest growing season in the country. Summer afternoons average about 26°C and nights about 17°C, and the frost-free season lasts about 195 days. Winter is mild for Ontario, with afternoons just above freezing and about 125 cm of snow. About 900 mm of precipitation falls evenly through the year. Field tomatoes made the town's name, and it now has one of the largest concentrations of greenhouses in North America. Summer thunderstorms are the main weather risk.",
-  "whyDistinct": "Southernmost Canadian latitude plus Lake Erie moderation produces the country's most southerly climate regime.",
+  "summaryShort": "Tomato and greenhouse town on Lake Erie’s north shore, where the water softens summer heat and delays frost, but high-water storms eat at the coast.",
+  "summaryImmersive": "In May, songbirds that have flown all night over Lake Erie drop onto Point Pelee, the sandspit where mainland Canada ends. Leamington, just inland, has the same warm-lake climate and a much busier landscape: tomato fields, greenhouses and a former Heinz plant. July afternoons average about 27 °C and nights 18 °C, and the grid record gives about 195 frost-free days. January nights average −6.5 °C, and Kingsville, the nearest long-running station, measures about 85 cm of snow a year. About 906 mm of precipitation is spread over all twelve months. The lake that delays the frost also threatens the coast. In April 2018 wind and waves reportedly damaged about 300 structures in the municipality, and land beside the national park lies below lake level behind ageing dikes.",
+  "whyDistinct": "Lake Erie’s western basin is only about 7–9 m deep, so it warms well in summer and gives that heat back slowly in autumn. Two stations show the effect. In the 1991–2020 normals, Kingsville, near the shore, has July afternoons averaging 27.0 °C and nights 18.7 °C; Windsor, away from Lake Erie to the northwest, averages 28.3 °C and 18.0 °C. Windsor passes 30 °C on about 24 days a year and Kingsville on about 8. Snowfall differs as much, about 140 cm against 85 cm. Leamington therefore trades some of Windsor’s heat for warmer nights and less snow, while Point Pelee, almost surrounded by water, warms more slowly in spring than the land behind it.",
   "climate": {
    "tempHighC": [
     -0.4,
@@ -69,81 +67,96 @@
     76
    ],
    "snowCm": [
-    40,
-    32,
-    18,
-    2,
+    30.1,
+    17.4,
+    17.2,
+    1.9,
     0,
     0,
     0,
     0,
     0,
-    0,
-    6,
-    28
+    0.1,
+    3.0,
+    15.5
    ],
    "annualPrecipMm": 906,
    "frostFreeDays": 180,
    "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Deep clay loam on lakebed sediment",
+   "texture": "Clay-based soils across most of the county, with sandier ground along the shore and on the Point Pelee spit",
    "drainage": "moderate",
    "phRange": [
     6.4,
     7.4
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Essex County is described as largely clay, with sandy soils along its beaches and shores; Point Pelee’s mineral soils are mapped as rapidly drained Eastport sand. The pH range, drainage and water-holding ratings are an editor’s estimate for the clay land, so test any lot."
   },
   "growability": {
    "score": 86,
    "hardinessZone": "7a",
    "growsWell": [
-    "Tomatoes (greenhouse)",
-    "Peaches",
+    "Field tomatoes",
+    "Greenhouse tomatoes, cucumbers and peppers",
     "Wine grapes",
-    "Peppers"
+    "Soybeans and winter wheat"
    ],
    "tricky": [
-    "Short-season cold-adapted"
-   ]
+    "Peaches and other tender fruit wood in a hard winter: Kingsville fell to −27 °C in January 2014",
+    "Heat-loving plants set out early, because the cold lake slows spring and freezes have come in May",
+    "Low or clay ground without drainage",
+    "Cool-season greens in July, when nights average about 18 °C"
+   ],
+   "orchard": "Grapes are the best-documented perennial crop: the Lake Erie North Shore wine region covers this coast, and Pelee Island has about 200 ha of vineyard. Winters limit tender fruit. The coldest night of an average year is about −18.7 °C, but Kingsville reached −27 °C in 2014 and −24 °C in 2015.",
+   "homeGarden": "About 195 frost-free days and 1,601 growing degree days (base 10 °C) give tomatoes, peppers, squash and melons a long run. Kingsville’s record includes freezes on 13 May 2013 and 9 May 2020, so keep covers ready. The listed zone 7a is an estimate on the Canadian scale; by the US method, measured winter lows sit nearer 6b."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Most of the county is cultivated and less than 5% of it has native forest cover. The dated local case is a marsh fire at Point Pelee on 29 March 2017, which burned over 125 ha in 15 hours before rain put it out."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Parks Canada says land just north of Point Pelee lies below the level of Lake Erie behind an ageing dike system, with the threat of a breach rising as the lake rises. CBC reported shoreline roads in east Leamington under water and impassable in April 2019."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 17 days. Rain falls in every month, but Pelee Island and Point Pelee are described as having few wet days for Ontario, with drought-like conditions every four or five years."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Lake air limits the peaks: Kingsville passes 30 °C on about 8 days a year (1991–2020), and the grid record averages no days above 35 °C. Humidity and about 22 nights a year above 20 °C are the harder part. Kingsville’s 1991–2020 peak was 36 °C, on 30 June 1996."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −18.7 °C. Kingsville fell to −29 °C on 19 January 1994, its lowest reading in records from 1968 to 2020, and to −27 °C on 6 January 2014."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The source is distant forest fire rather than local flame. On 5–7 June 2023, smoke from Canadian wildfires took air quality across most of southern Ontario to the worst level on the national health index. No count of smoke days for Leamington was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "An F1 tornado crossed southern Essex County before dawn on 6 June 2010 and damaged Leamington’s marina and other landmarks, without deaths or direct injuries. Parks Canada reports more frequent, intense storms along this shore, and Windsor’s 1991–2020 normals count about 31 thunderstorm days a year."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The county is mostly flat farmland, with one low ridge about 10–15 m high near Leamington and Kingsville. Shoreline erosion, covered under coastal risk, is the ground movement that matters here."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Wind and waves on 14–16 April 2018 damaged about 300 structures along Leamington’s shore, by the mayor’s count in press reports. At Point Pelee the beaches shrank from 82 ha to 17 ha between 1931 and 2017, and Parks Canada expects climate change to intensify the erosion."
    }
   },
   "scores": {
@@ -155,102 +168,856 @@
    "tradeoff": 32
   },
   "relocationFit": [
-   "greenhouse farmers"
+   "greenhouse and farm work",
+   "small town with its own hospital",
+   "long growing season",
+   "within reach of Windsor"
   ],
   "travelFit": [
-   "Point Pelee birding"
+   "spring bird migration",
+   "autumn monarchs",
+   "marsh boardwalk and paddling",
+   "dark-sky nights",
+   "Pelee Island ferry"
   ],
-  "whoWouldLove": "Those drawn to Canada's warmest growing season.",
-  "whoMightNot": "Mountain-lovers.",
+  "whoWouldLove": "Growers, birders and people who want a working town with a hospital, humid lake summers, about 195 frost-free days, and a national park at the end of the road.",
+  "whoMightNot": "Anyone who wants hills, dry summer air or dark skies in town, anyone who relies on public transport to reach a city, and buyers drawn to a low lakefront lot without allowing for floods and erosion.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 42,
+   "costPressure": 48,
+   "accessFriction": 32,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Leamington",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Leamington, Ontario (population, hospital, transport, economy)",
+     "url": "https://en.wikipedia.org/wiki/Leamington,_Ontario"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Municipality of Leamington — Boarding house study (search result)",
+     "url": "https://www.leamington.ca/media/yalkjmky/leamington-boarding-house-study-with-executive-summary_-sept-18.pdf"
+    },
+    {
+     "label": "Wikipedia — Windsor International Airport (scheduled airlines)",
+     "url": "https://en.wikipedia.org/wiki/Windsor_International_Airport"
     }
-   ]
-  }
+   ],
+   "note": "Leamington had 29,680 people in 2021 and has its own hospital, Erie Shores HealthCare; larger hospitals are in Windsor, about 46 km northwest. Windsor’s airport, about 39 km northwest, has scheduled flights to Toronto and Ottawa. Highway 3 leads to Windsor and Highway 77 to Highway 401; the public bus to Windsor ended in April 2026. The cost score is an editor’s estimate within Canada: the mayor cited a local housing shortage around 2020, during a debate over boarding houses for seasonal workers, but no current price series was checked."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "put-in-bay-oh",
+    "label": "Put-in-Bay, OH",
+    "note": "About 48 km south-southwest across the lake, on South Bass Island: the atlas record gives about 202 frost-free days against Leamington’s 195 and July afternoons near 28 °C rather than 27 °C, with almost the same precipitation. Living there means depending on boats and small aircraft."
+   },
+   {
+    "placeId": "niagara-on-the-lake",
+    "label": "Niagara-on-the-Lake, ON",
+    "note": "About 318 km east-northeast on Lake Ontario, and a close climatic match: about 198 frost-free days and July afternoons near 28 °C, but about 100 mm less precipitation a year. Summer nights above 20 °C are fewer there, about 14 a year against 22."
+   },
+   {
+    "label": "Windsor, ON",
+    "note": "About 46 km northwest and away from Lake Erie: the 1991–2020 station normals show July afternoons about 1.3 °C warmer than at Kingsville, three times as many days above 30 °C, and about 140 cm of snow a year against 85 cm."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Leamington",
+    "role": "hub",
+    "population": "29,680 (2021, municipality)",
+    "note": "Greenhouse, food-processing and hospital town on Highway 3; the municipality has included the former Mersea Township since 1999."
+   },
+   {
+    "name": "Kingsville",
+    "role": "town",
+    "population": "22,119 (2021)",
+    "note": "About 11 km west on the same shore, with greenhouses, the Jack Miner Bird Sanctuary and the other mainland dock for the Pelee Island ferry."
+   },
+   {
+    "name": "Wheatley",
+    "role": "village",
+    "population": "2,868 (2016)",
+    "note": "Commercial fishing port about 12 km east-northeast in Chatham-Kent. A gas explosion in the town centre on 26 August 2021 seriously injured seven people."
+   },
+   {
+    "name": "Pelee Island",
+    "role": "village",
+    "population": "230 (2021)",
+    "note": "Farming and vineyard island about 31 km south, reached by seasonal ferry and, when the boats stop, by air."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch spring migration at Point Pelee",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "Songbird migration peaks in May, and more than 390 bird species have been recorded in the Point Pelee birding area. Tired migrants often reach land at the Tip in the early morning."
+   },
+   {
+    "label": "Walk to the Tip",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A 1 km loop leads to the southernmost point of mainland Canada, on a sandbar that waves keep reshaping. Swimming there is prohibited, and Parks Canada warns against walking on the winter ice piles."
+   },
+   {
+    "label": "Follow the Marsh Boardwalk",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A 1 km loop with an observation tower crosses cattail mats and open ponds in a Ramsar wetland. Canoes and kayaks can go farther, by a channel to Lake Pond."
+   },
+   {
+    "label": "Look for monarchs",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "Monarchs move south from late August to mid-October and wait at the point when wind, rain or cold stops them crossing. The Tip just before sunset or early in the morning is best."
+   },
+   {
+    "label": "Stargaze in the dark-sky preserve",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Point Pelee has been a dark-sky preserve since 2006, and the park opens late on selected nights; check its calendar for dates."
+   },
+   {
+    "label": "Take the ferry to Pelee Island",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "The crossing takes about an hour and a half to two hours. Boats use Leamington for part of the season and Kingsville for the rest, so check the dock before setting out."
+   },
+   {
+    "label": "Visit the Jack Miner Bird Sanctuary",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "In neighbouring Kingsville, the refuge of the conservationist who also pushed for a national park at Point Pelee."
+   }
+  ]
  },
  "experience": {
-  "feel": "Leamington feels like Canada's southern porch, with Lake Erie at the foot of its fields. On the lake's north shore beside Point Pelee, the southernmost tip of mainland Canada, the warm, shallow lake holds summer heat into autumn and stretches the frost-free season to about 195 days, enough for tomatoes, peaches and kilometres of greenhouses; July afternoons near 27°C are humid, and January nights average a fairly mild −6°C by Canadian standards.",
+  "feel": "Summer air here is warm and close: July afternoons average about 27 °C, nights 18 °C, and relative humidity about 75%. The lake trims the hottest hours and holds on to the night warmth. In spring it does the opposite, sending cold air over fields that are ready to plant.",
   "seasons": {
-   "winter": "Milder than the rest of Ontario, though not gentle: afternoons average 1°C and nights −5°C. The lake keeps the worst cold away until it freezes.",
-   "spring": "Songbirds crossing Lake Erie make first landfall at Point Pelee in May, sometimes in great numbers. Afternoons average 13°C, held down by the cold lake.",
-   "summer": "Humid and warm, with afternoons near 26°C and nights near 17°C. Field tomatoes ripen, and thunderstorms roll across the flat county.",
-   "autumn": "The lake's stored heat delays frost into late October. Afternoons average 16°C, and monarch butterflies gather at the tip of Point Pelee before crossing south."
+   "winter": "Afternoons average about 1.4 °C and nights −5 °C, so snow and thaw alternate. Kingsville averages about 85 cm of snow a year (1991–2020), and the grid shows snow on the ground on about 57 days a year. Ice piles at the Tip are dangerous to walk on.",
+   "spring": "Afternoons climb from about 6 °C in March to 19 °C in May, held back near the water by a cold lake. April is the wettest month, at about 92 mm, and songbird migration peaks in May.",
+   "summer": "Afternoons average about 26 °C and nights 17 °C, with about 22 nights a year staying above 20 °C. Humidity makes it feel warmer. Rain is steady, about 254 mm over the season, and often comes with thunderstorms.",
+   "autumn": "September afternoons still average 23 °C, easing to 9 °C in November. The lake cools more slowly than the land, which delays frost on the shore. Monarchs gather at Point Pelee until the wind lets them cross."
   },
-  "travelerFit": "Birders come in May for the Point Pelee migration; others come for the marsh boardwalk, the beaches and the ferry to Pelee Island.",
-  "residentFit": "Farming and greenhouse work drive the town. It suits people who want Canada's longest growing season and a small lakeside community.",
-  "texture": "Shoreline flooding and erosion are the pressing issue on this low coast when Lake Erie runs high. Summer storms can be strong."
+  "travelerFit": "Birders have the strongest reason to come, in May above all. Other visitors can walk the marsh boardwalk and the Tip, paddle, see the stars from a dark-sky preserve, or take the ferry to Pelee Island.",
+  "residentFit": "It suits people with work in greenhouses, farming, food processing or health care who want a small multilingual town with its own hospital. Expect to drive to Windsor for specialist care, flights and big-city services.",
+  "texture": "The landscape is industrial as well as rural. Greenhouse lights once coloured the night sky so strongly that the municipality passed bylaws to dim them, a short drive from a dark-sky preserve. On the low eastern shore, flooding and erosion come with the lake view."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Leamington / Harrow AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against Kingsville (generated climate record)",
+    "kind": "daymet",
+    "note": "Compared with GHCN-Daily CAN06134190 (Kingsville MOE, 6.4 km, 28 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Kingsville",
+    "kind": "eccc",
+    "note": "July high 27.0 °C and low 18.7 °C; 85.1 cm of snow and 841.6 mm of precipitation a year, both from 22 years of data.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kingsville&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6134190&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Windsor",
+    "kind": "eccc",
+    "note": "July high 28.3 °C; 24.1 days a year above 30 °C; 139.8 cm of snow; 30.6 thunderstorm days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=windsor&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6139525&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Harrow",
+    "kind": "eccc",
+    "note": "Average frost-free period 180 days, 25 April to 23 October, from 15 years of data.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=harrow&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6133360&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Toronto (City)",
+    "kind": "eccc",
+    "note": "Average frost-free period 208 days; January low −6.7 °C.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Kingsville MOE (CAN06134190)",
+    "kind": "noaa",
+    "note": "Daily extremes, May freezes, and an average yearly minimum of about −18.8 °C over 26 years from 1991 to 2020 with at least 20 readings in each of January, February and December.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06134190.csv"
+   },
+   {
+    "label": "Parks Canada — Point Pelee National Park management plan",
+    "kind": "other",
+    "note": "Beach loss from 82 to 17 ha, land below lake level, ageing dikes, First Nations’ territory.",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management"
+   },
+   {
+    "label": "Parks Canada — Point Pelee climate and the Carolinian zone",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/nature/enviro/climat-climate"
+   },
+   {
+    "label": "Parks Canada — Songbird migration at Point Pelee",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/nature/faune-wildlife/migration"
+   },
+   {
+    "label": "Parks Canada — Bird watching at Point Pelee",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/activ/oiseaux-birds"
+   },
+   {
+    "label": "Parks Canada — Monarch butterflies",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/nature/faune-wildlife/monarque-monarch"
+   },
+   {
+    "label": "Parks Canada — Point Pelee trails",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/activ/randonnee-hiking"
+   },
+   {
+    "label": "Parks Canada — Canoeing and kayaking at Point Pelee",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/activ/pagayez-paddling"
+   },
+   {
+    "label": "Parks Canada — Swimming at Point Pelee",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/activ/baignade-swimming"
+   },
+   {
+    "label": "Parks Canada — Winter safety at Point Pelee",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/securite-safety/hiver-winter"
+   },
+   {
+    "label": "Parks Canada — Dark sky nights",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/activ/sky-ciel"
+   },
+   {
+    "label": "Parks Canada — The Coastie Initiative (erosion rate)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/nature/conservation/coastie"
+   },
+   {
+    "label": "Wikipedia — Leamington, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leamington,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Point Pelee National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Pelee_National_Park"
+   },
+   {
+    "label": "Wikipedia — Pelee, Ontario (Pelee Island)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pelee,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Kingsville, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kingsville,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Wheatley, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wheatley,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Essex County, Ontario (soils, relief)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Essex_County,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Caldwell First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caldwell_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Lake Erie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+   },
+   {
+    "label": "Wikipedia — Heinz (Leamington plant, French’s ketchup)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/H._J._Heinz_Company"
+   },
+   {
+    "label": "Wikipedia — Southwestern Ontario (greenhouse sector)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southwestern_Ontario"
+   },
+   {
+    "label": "Wikipedia — Middle Island (Lake Erie)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Island_(Lake_Erie)"
+   },
+   {
+    "label": "Wikipedia — Battle of Pelee Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pelee_Island"
+   },
+   {
+    "label": "Wikipedia — Jack Miner",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jack_Miner"
+   },
+   {
+    "label": "Wikipedia — Windsor International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Windsor_International_Airport"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Yahoo News — Leamington mayor hopes for provincial help after 300 structures damaged, April 2018 (search result)",
+    "kind": "other",
+    "url": "https://ca.news.yahoo.com/leamington-mayor-hopes-provincial-help-225801535.html"
+   },
+   {
+    "label": "CBC — Flood-ravaged Leamington deemed not a disaster by province, 2018 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/windsor/flood-ravaged-leamington-deemed-not-a-disaster-by-province-1.4658378"
+   },
+   {
+    "label": "CBC — Spring 2019 flooding in Windsor-Essex (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/windsor/spring-2019-flooding-erca-windsor-essex-1.5183070"
+   },
+   {
+    "label": "CTV Windsor — Leamington and growers reach compromise on light bylaw, 2022 (search result)",
+    "kind": "other",
+    "url": "https://windsor.ctvnews.ca/municipality-of-leamington-and-ogvg-reach-compromise-new-light-reduction-bylaw-passes-1.5955255"
+   },
+   {
+    "label": "Municipality of Leamington — Boarding house study (search result)",
+    "kind": "other",
+    "url": "https://www.leamington.ca/media/yalkjmky/leamington-boarding-house-study-with-executive-summary_-sept-18.pdf"
+   },
+   {
+    "label": "CBC — Boarding house policy and housing shortage in Leamington (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/windsor/new-policy-boarding-houses-leamington-1.5701405"
+   },
+   {
+    "label": "CBC — Windsor heat projections, Intact Centre report (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/windsor/windsor-city-heat-report-1.6427236"
+   },
+   {
+    "label": "Wikimedia Commons — Point Pelee National Park beach, looking north (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Point_Pelee_National_Park_beach,_looking_north.jpg"
+   },
+   {
+    "label": "National Observer — heat projections range for Windsor, Intact Centre report (search result)",
+    "kind": "other",
+    "url": "https://nationalobserver.com/comment/68336"
+   },
+   {
+    "label": "Municipality of Leamington — Leamington to Windsor (LTW) transit service discontinued, April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.leamington.ca/ltw"
+   },
+   {
+    "label": "Global News — 1991–2020 plant hardiness zones map of Canada, Windsor area (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/11354127/1991-2020-plant-hardiness-zones-map-canada"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Kingsville station, 6.4 km west, within 0.2 °C on monthly temperature and 6% on precipitation. Snowfall is Kingsville’s 1991–2020 normal, built from 22 years. Frost-free length varies by site and method: 195 days in the grid, 180 at Harrow and 197 at Windsor in the station normals. The Köppen code Dfa sits near two limits, with a January mean of −3.3 °C (−3 °C separates it from Cfa in one common scheme) and a July mean of 22.6 °C (22 °C separates it from Dfb). Zone 7a is an estimate on the Canadian scale: the federal map could not be opened, but Global News reported that its 1991–2020 update put the Windsor area at 7b, up from 7a. By the US method the average coldest nights in the grid and at Kingsville, −18.7 °C and −18.8 °C, would fall in 6b. Soil chemistry, risk levels and scores are editorial. The 2018 and 2019 shoreline damage, light bylaw, housing and Windsor heat projection rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing seasons; more intense rain.",
-   "outlook2100": "Continued warming.",
+   "outlook2050": "A University of Waterloo Intact Centre report, as covered by CBC, projects about 79 days a year of 30 °C heat in Windsor by the 2050s, against about 22 in recent history; other coverage of the report gives a range of 60 to 79. No projection for Leamington was found. Kingsville has had about a third as many such days as Windsor, so the lake should still take the edge off, though by how much is unknown.",
+   "outlook2100": "Parks Canada says that losses at current projected rates could put the Tip exhibit area at Point Pelee at risk within 50 to 100 years. Future lake levels are uncertain in both directions, but high water combined with stronger storms would press hardest on the beaches and on land behind the dikes.",
    "keyShifts": [
     {
-     "variable": "Heat waves",
-     "direction": "up"
+     "variable": "Shoreline erosion at Point Pelee",
+     "direction": "up",
+     "note": "Beach area fell 79% between 1931 and 2017, and more than 12 ha of park shoreline went in about a decade (Parks Canada)."
+    },
+    {
+     "variable": "Days of 30 °C heat",
+     "direction": "up",
+     "note": "Windsor is projected to go from about 22 days a year to between 60 and 79 by mid-century; the lakeshore starts from a lower base."
+    },
+    {
+     "variable": "Summer afternoon warmth",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Agricultural advantage may strengthen."
-  }
+   "resilienceNote": "The clearest exposure is the low eastern shore, where homes, farms and marsh depend on dikes and on how high the lake stands."
+  },
+  "deepSections": [
+   {
+    "id": "what-the-lake-does",
+    "title": "What the lake does to the weather",
+    "paragraphs": [
+     "Large bodies of water are slow to heat and slow to cool, and Parks Canada credits that effect, along with latitude, for the southern plants that survive at Point Pelee. The sheet of water off Leamington is shallow, so it warms more in summer than the deeper Great Lakes. It is also quick to freeze, and once ice covers it the lake warms the shore much less.",
+     "Station normals for 1991–2020 put numbers on the difference. Kingsville averages 27.0 °C on July afternoons and Windsor 28.3 °C, but Kingsville’s nights are the warmer by about 0.7 °C. December nights average −2.5 °C at Kingsville and −3.5 °C at Windsor. In April the balance reverses by day: Kingsville reaches only 12.4 °C, Windsor 14.0 °C.",
+     "The same data temper a popular claim. Leamington’s growing season is long for Canada but not the longest measured: Toronto’s downtown station averages 208 frost-free days, where the grid gives Leamington 195 and Harrow’s station, farther west in the county, averages 180. City heat helps Toronto; on the farmland here, distance from the shore and the lie of the ground matter."
+    ]
+   },
+   {
+    "id": "living-behind-the-dikes",
+    "title": "A coast that is moving",
+    "paragraphs": [
+     "Point Pelee is made of sand and gravel on the move. Parks Canada reports that aerial photographs show its beaches shrinking from 82 ha in 1931 to 17 ha in 2017. Erosion is natural here, but hardened shorelines, a shortage of sand and blocked drift have sped it up, and record high water in recent years made it worse. Since 2000 the park has lost about 2 ha a year.",
+     "The risk continues beyond the park gate. The land just to the north sits below the lake’s surface behind dikes that Parks Canada calls ageing and deteriorating. A breach would have serious economic, social and environmental consequences, the management plan says, and higher lake levels make one more likely.",
+     "Recent storms have shown how this works. On 14–16 April 2018, press reports say, wind and high water damaged about 300 structures along Leamington’s shore; the province ruled that the damage did not qualify for its disaster relief programme. In April 2019 CBC reported flooded, impassable roads in the east of the municipality. Anyone looking at a lakefront property should ask about flood history, dike condition and insurance."
+    ]
+   },
+   {
+    "id": "glass-light-and-labour",
+    "title": "Glass, light and labour",
+    "paragraphs": [
+     "Leamington and Kingsville hold what Wikipedia’s regional article calls the largest concentration of commercial greenhouses in North America, growing tomatoes, cucumbers, peppers, flowers, berries and cannabis. One published figure for the area is 797 ha of greenhouse vegetables. Sandy soils, mild winters and low energy costs are given as reasons the industry settled here.",
+     "Lamps for winter crops tinted the night sky purple, yellow and orange. Leamington brought in a light-abatement bylaw that took effect in 2021 and replaced it with a compromise worked out with growers in 2022. The matter is unusually pointed here, because Point Pelee is a dark-sky preserve; the park itself works to limit artificial light.",
+     "The work depends on people who come from elsewhere, most of them from Mexico and the Caribbean on seasonal programmes. A Mexican consulate and Mexican and Jamaican shops serve them. Housing is the strain: in about 2020 the mayor defended shared worker houses on the ground that the area was short of homes, while an advocate argued the policy did little for workers’ safety."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Lake Erie stores summer heat into autumn and delays hard freeze along this 42° north shore, at the same latitude as California's northern border. That thermal lag, plus clay-loam lakebed soils, is why frost-free weeks stretch longer here than almost anywhere else in Canada east of the Rockies. The same water that lengthens the season also feeds lake-effect snow squalls and severe-storm tracks off the warm, shallow basin. Greenhouse glass now treats the lake as both a light well and a heat-exchange bath.",
-  "immersive": "Monarchs stack in Point Pelee’s hackberry and cedar before the lake crossing, and the same narrow spit funnels warblers in May. Leamington’s fields sit on the Carolinian fringe: peach orchards, tomato rows, and kilometre after kilometre of greenhouse glass that glow at night. Lake Erie keeps nights milder than inland Essex in January and holds warmth into October, which is why outdoor crops and heated ranges share one shoreline. The honest cost is humidity, lake-effect squalls, and a storm fetch that can turn a summer afternoon into a severe-weather watch. This is Canada’s warmest growing season, not a postcard beach town.",
-  "feel": "Leamington feels like the sunniest, greenest corner of Canada. On the north shore of Lake Erie, at the southern tip of the country, it is surrounded by flat, fertile farmland and vast greenhouses that glow at night, and at its doorstep Point Pelee juts out into the lake, a long spit of marsh, forest and sand that is the southernmost point of mainland Canada. The lake and the latitude give it the warmest growing season in the country: summers are hot and humid, autumns long and mild, and winters damp and grey but milder than almost anywhere east of the Rockies.",
+  "why": "Lake Erie explains both the crops and the hazards. The western basin averages under 10 m deep, so it warms well by late summer and returns that heat through autumn, when frost would otherwise arrive. In spring the cold water holds the shore back. Stations show the result: Kingsville’s July afternoons average about 1.3 °C cooler than Windsor’s, its nights are warmer, and its yearly snowfall is about 85 cm against 140 cm (1991–2020). Latitude 42° north does the rest. The shallow basin also responds fast to wind, so waves build quickly, and high water carries them onto a low shore of sand, clay and dikes.",
+  "immersive": "Leamington’s flat fields end at a lake that looks like a sea. South of town the road follows a sandspit where cedar savannah, swamp forest and cattail marsh have outlasted almost all the woodland of Essex County; less than 5 percent of the county has native forest cover. In May warblers rest there after a night over open water. In September monarchs wait for a kind wind. Inland, glasshouses line the roads and seasonal workers from Mexico and Jamaica have changed the shops and the sound of the streets. The town’s own history has a harder side too, from a First Nation burned out of its homes to a warning that Black visitors should be gone by dark.",
+  "feel": "Humidity softens the light over flat fields and glass, and the lake is never far off. July afternoons average about 27 °C and the nights stay near 18 °C. Autumn is slow to turn cold, with September afternoons still about 23 °C. Winter alternates between thin snow and thaw, and spring near the shore can feel later than the calendar says.",
   "seasons": {
-   "winter": "Mild for Canada, but grey and damp — afternoons just above freezing, nights near −5°C, and frequent cloud off Lake Erie, with occasional lake-effect snow when cold winds blow across open water. The glow of thousands of hectares of greenhouses lights up the winter night sky, where tomatoes and cucumbers grow all year.",
-   "spring": "Cool, damp and then bursting — afternoons rising from about 6°C in March to 19°C by late May, the lake keeping spring chilly and frost lingering into April. In May, warblers and other songbirds pour into Point Pelee after crossing Lake Erie, in one of the greatest bird migrations in North America.",
-   "summer": "Hot, humid and long — afternoons near 27°C, nights around 17°C, and the longest, warmest growing season in Canada. Thunderstorms roll in off the lake on muggy afternoons. Field tomatoes ripen by the truckload, and the beaches of Point Pelee fill with swimmers.",
-   "autumn": "Long and mellow — the warm lake keeps September afternoons near 23°C and holds off frost into late October. Monarch butterflies gather by the thousands at the tip of Point Pelee before crossing the lake on their way to Mexico, and the tomato harvest winds down."
+   "winter": "January afternoons average just below freezing and nights −6.5 °C. Harder cold arrives in bursts: Kingsville recorded −27 °C on 6 January 2014. The area lies outside the main snowbelts, and cover comes and goes.",
+   "spring": "Daily highs rise from about 6 °C in March to 13 °C in April and 19 °C in May. Kingsville still froze on 13 May in 2013, so growers watch clear nights while birders watch for southerly winds meeting a front.",
+   "summer": "June to August brings about 254 mm of rain, warm nights and afternoons in the mid-twenties. Kingsville passes 30 °C on about 8 days a year (1991–2020). Field tomatoes ripen in the heat, and beaches on both sides of Point Pelee draw swimmers.",
+   "autumn": "October afternoons average about 16 °C and nights 8 °C. Lake warmth carries the season on; Harrow’s average first frost, farther west in the county, is 23 October, and Windsor’s is 1 November."
   },
   "contrasts": [
    {
-    "label": "Point Pelee (≈10 km S, the tip of the mainland)",
-    "note": "Jutting into Lake Erie, the point is even more strongly moderated by the water, with cooler summer afternoons and milder winter nights."
+    "label": "Point Pelee National Park (≈12 km SE)",
+    "note": "The spit is almost surrounded by water. Its 1981–2010 station record shows cooler springs than inland and only about 4 to 8 days a year above 30 °C."
    },
    {
-    "label": "Toronto (≈300 km NE)",
-    "note": "Further north and east, Toronto has colder winters, more snow and a growing season about three weeks shorter."
+    "label": "Toronto (≈317 km NE)",
+    "note": "The downtown station’s 1991–2020 normals are close to Kingsville’s, with January lows near −7 °C at both, but its frost-free period averages 208 days, helped by the city’s own warmth."
    }
   ],
   "history": [
-   "In 2014 the H.J. Heinz Company closed the ketchup factory it had run in Leamington for more than a century, putting hundreds of people out of work in a town that called itself the Tomato Capital of Canada. Two years later, a man from Ontario posted on social media that the French's company was now making its ketchup with Leamington tomatoes, processed in the old Heinz plant, and urged Canadians to switch brands. The post went viral. Canadians cleared French's ketchup off the shelves, stores struggled to keep it in stock, and the little ketchup war became a national story about loyalty to local farmers.",
-   "Leamington lies on the north shore of Lake Erie, at the southern tip of the Canadian mainland, in the traditional territory of the Caldwell First Nation, Anishinaabe people who lived at Point Pelee and along the lakeshore for generations. Settlers began farming the rich soils of the lake plain in the early nineteenth century, and the town, named after Leamington Spa in England, was incorporated in 1890. Its warm climate, the mildest in Ontario, made it ideal for growing tobacco, fruit and especially tomatoes, and early in the twentieth century Heinz opened its plant in the town.",
-   "Waves of immigrants shaped Leamington: German-speaking Mennonites, Italians, Portuguese and Lebanese families, and more recently Mexican Mennonites and seasonal workers from Mexico and the Caribbean who now keep the farms and greenhouses running. Since the 1960s Leamington and the neighbouring town of Kingsville have built the largest concentration of commercial greenhouses in North America, growing tomatoes, cucumbers and peppers all year round. Point Pelee National Park, established in 1918 on a sandy spit just south of town, protects a rare Carolinian forest and marshes, and is one of the best places in North America to watch migrating birds and butterflies."
+   "People have lived at Point Pelee for at least 6,000 years, and Parks Canada recognises it as part of the traditional territory of the Caldwell and Walpole Island First Nations. A 1790 treaty ceded a large tract that included the point, but the Caldwell people neither signed it nor benefited from it. They fought beside the British in the War of 1812 and were promised land at the point. In the 1920s police burned homes there to force families out. Members approved a land claim settlement in 2010, and in November 2020 the Nation took possession of 80 ha in Leamington for a reserve.",
+   "The town began as a crossroads settlement known as Wilkinson Corners, then Gainesville or Gainesborough after the mill owner William Gaines. A post office opened in 1854, the name came from Royal Leamington Spa in England, and the village was incorporated in 1874. Lumber came before tomatoes, and docks served a rich fishery. It was also a sundown town: in 1930 town administrators ordered a group of Black parishioners visiting Seacliff Park to leave Leamington.",
+   "Heinz opened a plant in a former tobacco factory in 1908, and tomatoes gave the town its nickname, the Tomato Capital of Canada. In November 2013 the company announced the plant would close the next year, with about 740 jobs lost. Highbury Canco took over in 2014 and kept about 250 people at work. When French’s began making ketchup with Leamington tomatoes, Canadian shoppers rallied to it, and Heinz’s share of the national market slipped from 84 to 76 percent.",
+   "Immigration and glass have reshaped the place. Mennonites with roots in Russia, along with Italian, Portuguese and Lebanese families, settled here, and seasonal workers now come mainly from Mexico and the Caribbean. Tobacco, once an important crop, declined in the 1960s, and greenhouse growing became a mainstay. In 1999 the town merged with the surrounding Township of Mersea, and by 2021 the municipality counted 29,680 people."
   ],
-  "deepTitle": "Tomato capital",
+  "deepTitle": "Birds, ice, ketchup",
   "deep": [
-   "Point Pelee is a long, narrow spit of sand that stretches about 10 km into Lake Erie, ending in a sharp point that is the southernmost tip of mainland Canada. It lies at the same latitude as northern California, and its Carolinian forest of hackberry, sassafras and black walnut is home to species found nowhere else in Canada. In spring, exhausted songbirds crossing the lake land here by the thousands, and birdwatchers gather to see them.",
-   "Pelee Island, a short ferry ride from Leamington, is the southernmost inhabited place in Canada, and Middle Island, a tiny island nearby, marks the southernmost point of the country. During Prohibition, Pelee Island's location made it a centre for smuggling liquor into the United States. In the 1860s the island was home to Canada's first commercial winery, and vineyards still cover much of it today.",
-   "Leamington's tomato tourist booth, a giant red tomato on the main street, welcomes visitors to the self-styled Tomato Capital of Canada. The town's processing plant still makes tomato products under new owners, and the region's greenhouses cover more than a thousand hectares, lighting the night sky with a pinkish glow that can be seen from far away.",
-   "The Caldwell First Nation spent nearly two centuries without a reserve after their land was taken in the early nineteenth century. In 2010 they reached a settlement with the federal government, and in recent years they have acquired land near Leamington and established their own community, ending a long struggle for a homeland."
+   "Point Pelee became a national park in 1918 after birdwatchers, hunters and the conservationist Jack Miner argued for it, and it was the first Canadian national park set up for conservation. The name is older: two French priests, Dollier and Galinée, passed in 1670, and pelée means “bald”, for the treeless eastern side. Hunting did not fully stop at once. Duck shooting went on in the park until 1989.",
+   "Lake ice once carried an army. On 26 February 1838, during the Patriot War, about 300 men crossed the frozen lake and seized Pelee Island. On 3 March British regulars, volunteer cavalry from St. Thomas and First Nations warriors met them on the ice off the island’s southwestern shore and broke them in a short fight that killed five on the British side and more among the raiders.",
+   "Middle Island, just south of Pelee Island, is the southernmost land in Canada. During US Prohibition it was a way station for liquor, and the gangster Joe Roscoe built a seven-bedroom clubhouse there with a casino in the bedrock basement. Conservationists bought the island in 1999, and it joined Point Pelee National Park in 2000.",
+   "The tip of Point Pelee does not hold still. In March 2006 storm waves washed the sand point away, leaving only a platform beneath the water. By October 2007 the lake had dropped enough to uncover it again, reaching at least a kilometre out in a curve. It has lengthened, shortened and at times come loose ever since."
   ]
  },
  "hero": {
   "file": "Point Pelee National Park beach, looking north.jpg",
   "alt": "Lake Erie surf and wooded shoreline at Point Pelee near Leamington"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 27 °C and 18 °C; January nights −6.5 °C; 906 mm; about 195 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.2, lowC 18; January lowC -6.5; annual precipMm 906; frostFreeDays 195",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 1.4 °C and −5 °C; snow on the ground 57 days; summer rain 254 mm; 22 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.4, meanLowC -5.1; snowpackDays 57.2; summer precipMm 254.2; nightsAbove20C 21.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "1,601 growing degree days; coldest night of an average year −18.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1601; coldestNightOfAnAverageYearC -18.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Kingsville July high 27.0 °C, low 18.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kingsville&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6134190&dispBack=0",
+    "quote": "Daily Maximum (°C) | -0.4 | 0.6 | 5.7 | 12.4 | 19.3 | 24.6 | 27.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Kingsville snowfall 85.1 cm a year, with the monthly values shown",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kingsville&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6134190&dispBack=0",
+    "quote": "Snowfall (cm) | 30.1 | 17.4 | 17.2 | 1.9 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.1 | 3.0 | 15.5 | 85.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Windsor passes 30 °C on about 24 days a year and has about 140 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=windsor&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6139525&dispBack=0",
+    "quote": "> 30 °C | 0.0 | 0.0 | 0.0 | 0.07 | 1.6 | 5.8 | 9.2 | 5.4 | 1.8 | 0.20 | 0.0 | 0.0 | 24.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Windsor counts about 31 thunderstorm days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=windsor&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6139525&dispBack=0",
+    "quote": "Thunderstorms | 0.23 | 0.47 | 1.2 | 2.8 | 4.7 | 5.2 | 6.7 | 4.2 | 3.3 | 1.2 | 0.57 | 0.07 | 30.6",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "Harrow’s frost-free period is 180 days, with first frost about 23 October",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=harrow&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6133360&dispBack=0",
+    "quote": "Average Date of First Fall Frost | Oct 23",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Toronto’s downtown station averages 208 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 208 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Kingsville fell to −29 °C on 19 January 1994 and −27 °C on 6 January 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06134190.csv",
+    "quote": "1994-01-19 TMIN -290; 2014-01-06 TMIN -270 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Land north of the park lies below lake level behind ageing dikes",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management",
+    "quote": "are below the elevation of Lake Erie and are protected from flooding by an aging dike system",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Beaches shrank from 82 ha to 17 ha between 1931 and 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management",
+    "quote": "the area of the park’s beaches has decreased by 79% (from 82 to 17 hectares)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "The Tip exhibit area could be at risk within 50 to 100 years",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management",
+    "quote": "the Tip Exhibit Area could be at risk within the next 50-100 years",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Less than 5% native forest cover in Essex County",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management",
+    "quote": "which contains less than 5% native forest cover",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The park has lost about 2 ha a year since 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/nature/conservation/coastie",
+    "quote": "has lost an average area of 2 hectares per year to erosion",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Monarchs are best seen at the Tip before sunset or early in the morning",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/nature/faune-wildlife/monarque-monarch",
+    "quote": "best viewed at the Tip just before sunset or in the early morning",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "More than 390 bird species recorded",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/activ/oiseaux-birds",
+    "quote": "More than 390 species of birds have been recorded in the Point Pelee Birding Area",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Dark-sky preserve since 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/activ/sky-ciel",
+    "quote": "was designated as a Dark Sky Preserve (DSP)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Marsh fire on 29 March 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Pelee_National_Park",
+    "quote": "burned over 125 hectares (310 acres) of marsh habitat",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Storm waves removed the sand point in March 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Point_Pelee_National_Park",
+    "quote": "high winds caused waves that washed away the sand point",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "F1 tornado of 6 June 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leamington,_Ontario",
+    "quote": "creating considerable damage, but no loss of life or any direct injuries",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "A group of Black visitors to Seacliff Park was ordered to leave Leamington in 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leamington,_Ontario",
+    "quote": "were ordered to leave Leamington by several town administrators",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The Caldwell people neither signed nor benefited from the 1790 treaty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caldwell_First_Nation",
+    "quote": "the Caldwell First Nation neither signed nor benefited from that treaty",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "80 ha taken into possession in November 2020 for a reserve",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caldwell_First_Nation",
+    "quote": "took possession of an 80-hectare property in Leamington, Ontario, for a reserve",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Heinz began in a former tobacco factory in 1908; market share later fell from 84 to 76 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H._J._Heinz_Company",
+    "quote": "Heinz's market share in Canada dropping from 84 to 76%",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The raid of February–March 1838",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pelee_Island",
+    "quote": "allowed 300 Canadian and American Patriots under the command of Major Lester Hoadley to take Pelee Island",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Joe Roscoe’s clubhouse and casino on Middle Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Island_(Lake_Erie)",
+    "quote": "The basement held a casino, carved out of solid bedrock",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Wheatley explosion injured seven",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wheatley,_Ontario",
+    "quote": "a gas explosion occurred which destroyed buildings and seriously injured seven people",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drought-like conditions every four or five years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pelee,_Ontario",
+    "quote": "drought-like conditions occur every 4–5 years",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Windsor’s airport has scheduled flights to Toronto",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Windsor_International_Airport",
+    "quote": "Air Canada Express | Toronto–Pearson",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "About 300 structures damaged in April 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://ca.news.yahoo.com/leamington-mayor-hopes-provincial-help-225801535.html",
+    "quote": "Leamington mayor hopes for provincial help after 300 structures damaged by storm and waves",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "About 79 days of 30 °C heat in Windsor by the 2050s",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/windsor/windsor-city-heat-report-1.6427236",
+    "quote": "Windsor could see 30 C days 79 times a year by the 2050s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The bus between Leamington and Windsor ended in April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.leamington.ca/ltw",
+    "quote": "Municipality of Leamington Announces Discontinuation of Leamington to Windsor Transit Service",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "under 6% of its native forest remains",
+    "now": "less than 5% of it has native forest cover",
+    "why": "Parks Canada’s management plan gives less than 5% native forest cover for the county; the profile carried two other figures (under 6%, and about three percent wooded) that read as a contradiction."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about three percent of the county is still wooded",
+    "now": "less than 5 percent of the county has native forest cover",
+    "why": "Parks Canada’s management plan gives less than 5% native forest cover for the county; the profile carried two other figures (under 6%, and about three percent wooded) that read as a contradiction."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "west-northwest",
+    "now": "west",
+    "why": "The town centre lies almost due west; Wikipedia’s rounded coordinate is for the wider municipality."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "Harrow’s average first frost, away from the shore, is 23 October",
+    "now": "Harrow’s average first frost, farther west in the county, is 23 October",
+    "why": "Harrow is only a few kilometres from the lake, so “away from the shore” misled; it is farther west in the same county."
+   },
+   {
+    "field": "history.history.3",
+    "was": "Immigration and glass reshaped the place in the twentieth century.",
+    "now": "Immigration and glass have reshaped the place.",
+    "why": "The source gives no century for these arrivals."
+   },
+   {
+    "field": "history.why",
+    "was": "building steep waves",
+    "now": "so waves build quickly",
+    "why": "The source says waves build very quickly, not that they are steep."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Wind and waves on 14–15 April 2018 damaged about 300 structures along Leamington’s shore.",
+    "now": "Wind and waves on 14–16 April 2018 damaged about 300 structures along Leamington’s shore, by the mayor’s count in press reports.",
+    "why": "CBC’s stories describe the storm as running from 14 to 16 April; the count comes from press coverage, now attributed."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "On 14–15 April 2018, wind and high water damaged about 300 structures along Leamington’s shore; the province did not class it as a disaster for relief purposes. In April 2019 flooding closed roads in the east of the municipality.",
+    "now": "On 14–16 April 2018, press reports say, wind and high water damaged about 300 structures along Leamington’s shore; the province ruled that the damage did not qualify for its disaster relief programme. In April 2019 CBC reported flooded, impassable roads in the east of the municipality.",
+    "why": "CBC’s stories describe the storm as running from 14 to 16 April; the count comes from press coverage, now attributed."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "In April 2018 wind and waves damaged about 300 structures in the municipality",
+    "now": "In April 2018 wind and waves reportedly damaged about 300 structures in the municipality",
+    "why": "CBC’s stories describe the storm as running from 14 to 16 April; the count comes from press coverage, now attributed."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Shoreline roads in east Leamington flooded in April 2019.",
+    "now": "CBC reported shoreline roads in east Leamington under water and impassable in April 2019.",
+    "why": "The claim rests on press coverage, so the text now names it."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Windsor’s 1991–2020 normals",
+    "now": "Parks Canada reports more frequent, intense storms along this shore, and Windsor’s 1991–2020 normals",
+    "why": "The worsening trend had no support in the note."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "against about 22 in recent history.",
+    "now": "against about 22 in recent history; other coverage of the report gives a range of 60 to 79.",
+    "why": "Coverage of the same report differs: CBC gives about 79 days, another outlet a range of 60 to 79 by mid-century."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "Windsor is projected to go from about 22 to 79 days a year by the 2050s",
+    "now": "Windsor is projected to go from about 22 days a year to between 60 and 79 by mid-century",
+    "why": "Coverage of the same report differs: CBC gives about 79 days, another outlet a range of 60 to 79 by mid-century."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a local housing shortage around 2020, when the town needed beds for thousands of seasonal workers, but",
+    "now": "a local housing shortage around 2020, during a debate over boarding houses for seasonal workers, but",
+    "why": "No source found gave a number of workers."
+   },
+   {
+    "field": "profile.citations.5.note",
+    "was": "over 23 winter-complete years from 1991 to 2019",
+    "now": "over 26 years from 1991 to 2020 with at least 20 readings in each of January, February and December",
+    "why": "Recomputed from the station file; the average holds, but 26 years meet a stated completeness rule."
+   },
+   {
+    "field": "history.history.1",
+    "was": "ordered a group of visiting Black parishioners out of Seacliff Park.",
+    "now": "ordered a group of Black parishioners visiting Seacliff Park to leave Leamington.",
+    "why": "The source says they were ordered to leave the town, not only the park."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "British regulars, local cavalry and",
+    "now": "British regulars, volunteer cavalry from St. Thomas and",
+    "why": "The cavalry were the St. Thomas Volunteer Cavalry from about 141 km away, not local men."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Highway 77 to Highway 401.",
+    "now": "Highway 77 to Highway 401; the public bus to Windsor ended in April 2026.",
+    "why": "The loss of the regional bus is the fact behind the warning about public transport, and the profile did not state it."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The listed zone 7a is an estimate: measured winter lows sit nearer 6b.",
+    "now": "The listed zone 7a is an estimate on the Canadian scale; by the US method, measured winter lows sit nearer 6b.",
+    "why": "Canada’s map uses its own method, so the zone is now labelled as Canadian."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 7a is an estimate, since the US map does not cover Canada; the average",
+    "now": "Zone 7a is an estimate on the Canadian scale: the federal map could not be opened, but Global News reported that its 1991–2020 update put the Windsor area at 7b, up from 7a. By the US method the average",
+    "why": "Gives the basis for the Canadian zone and separates it from the US method."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town needed beds for thousands of seasonal workers",
+    "why": "No opened page or search result gave the number."
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The Mennonite, Italian, Portuguese and Lebanese arrivals date to the twentieth century",
+    "why": "The Wikipedia article names the groups without dating their arrival."
+   }
+  ]
  }
 }

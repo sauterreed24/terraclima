@@ -11,23 +11,23 @@
   "lat": 49.4952,
   "lon": -119.5935,
   "elevationM": 344,
-  "reliefContext": "Isthmus between Skaha and Okanagan Lakes in the deep Okanagan rain-shadow valley.",
-  "biome": "Interior ponderosa-bunchgrass",
-  "koppen": "BSk / Dfb margin",
+  "reliefContext": "Penticton fills the flat neck of land between the south end of Okanagan Lake and the north end of Skaha Lake, about 7 km from shore to shore. Silt terraces and orchard benches rise on both sides. The Okanagan Highland lies to the east and the Thompson Plateau, with Apex Mountain, to the west.",
+  "biome": "Dry valley of ponderosa pine and grassland, close to the northern limit of the Columbia Plateau shrub-steppe",
+  "koppen": "BSk",
   "archetypes": [
    "rain-shadow-sanctuary",
    "orchard-valley",
    "lake-moderated",
-   "mediterranean-pocket"
+   "basin-inversion"
   ],
   "drivers": [
    "rain-shadow",
    "lake-effect",
-   "river-moderation"
+   "inversion"
   ],
-  "summaryShort": "Canada's only desert-adjacent fruit region — hot dry summers, two big lakes, and a full four-season climate.",
-  "summaryImmersive": "Penticton lies on a strip of land between Okanagan Lake and Skaha Lake, in one of the driest valleys in Canada. The Coast and Cascade ranges take most of the Pacific rain, and only about 340 mm of precipitation falls in a year. Summer is hot and sunny, with afternoons near 28°C and nights near 13°C. The two lakes soften winter, when afternoons average about 3°C, nights about −3°C and only about 55 cm of snow falls. That mildness is what allows peaches, apricots and wine grapes at 49° north. The hillsides are ponderosa pine and sagebrush. Wildfire and smoke are the serious summer risks.",
-  "whyDistinct": "Interior rain-shadow produces true semi-desert conditions; deep lakes moderate and extend the growing season; the combination is unique north of the US border.",
+  "summaryShort": "A dry-valley city on the neck of land between two lakes, with hot summers for beaches and vineyards and winters under a lid of valley cloud.",
+  "summaryImmersive": "Stand on the beach at the north end of Penticton and Okanagan Lake runs away for 135 km; cross town and Skaha Lake begins. The city fills the flat ground between them, in the rain shadow of the Cascades, and only about 336 mm of rain and snow falls in a year. Summer afternoons average 28 °C and nights 13 °C, and on about eight days a year the heat passes 35 °C. Peaches, apricots, cherries and wine grapes grow on the old lake terraces. Winter is mild for the Canadian interior, near 3 °C by day and −3 °C at night, but it is grey: inversions hold cloud over the valley for much of December and January. The hazards are real. Wildfire smoke settles here in bad summers, and in January 2024 a few nights of deep cold ruined most of the valley’s grape crop and badly damaged its peaches and apricots.",
+  "whyDistinct": "Two things meet here. The Cascades to the southwest take much of the moisture from Pacific weather, which leaves the valley floor semi-arid. The city also sits between two deep lakes, and Okanagan Lake is listed as having frozen only in the winters of 1906–07 and 1949–50, so open water lies beside the town in most cold spells. The record fits that picture: Osoyoos, about 52 km farther south and lower, has hotter summers, yet its January nights average about −4 °C against Penticton’s −3.5 °C and its frost-free season is about a week shorter. That the lakes cause the difference is the editor’s inference, not a measurement. The same enclosed valley traps cloud in winter and smoke in summer.",
   "climate": {
    "tempHighC": [
     0.2,
@@ -72,18 +72,18 @@
     28
    ],
    "snowCm": [
-    18,
-    8,
-    2,
+    19.1,
+    8.6,
+    5.2,
+    0.6,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    6,
-    20
+    0.2,
+    7.5,
+    20.4
    ],
    "humidity": [
     80,
@@ -115,68 +115,82 @@
    ],
    "annualPrecipMm": 302,
    "frostFreeDays": 175,
-   "hardinessZone": "6b"
+   "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Silt loam over glaciolacustrine sediment",
+   "texture": "Glacial-lake silt on the terraces and bluffs, with delta and stream deposits near the creeks",
    "drainage": "good",
    "phRange": [
     6.8,
     7.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "At the end of the last glaciation, lakes along the melting ice collected deltas and thick silt, which now form the white cliffs around the southern end of Okanagan Lake; the terraces left by glacial Lake Penticton carry much of the valley’s fruit. The silt weakens when it is wetted, so irrigation and drainage near a bluff edge need care. The drainage class and the pH range are an editor’s estimate, and a soil test should settle any lot."
   },
   "growability": {
    "score": 84,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "growsWell": [
     "Wine grapes",
     "Peaches",
-    "Apples",
     "Apricots",
-    "Cherries"
+    "Cherries",
+    "Apples",
+    "Pears and plums"
    ],
    "tricky": [
-    "Humidity lovers"
-   ]
+    "Peaches, apricots and grapevines in a winter like January 2024, when the airport fell to −27.6 °C",
+    "Anything unirrigated through a dry spell that averages about 34 days in a year",
+    "Tender crops set out early: the frost-free season averages about 183 days"
+   ],
+   "orchard": "Orchards on the Naramata side have grown peaches, plums, pears, cherries, apricots and apples, and Kaleden was the valley’s largest apricot producer by 1918. Vineyards have since replaced many fruit trees. The cold of January 2024 was the reminder of the limit: the growers’ association reported serious damage to peaches, apricots and nectarines, and an industry report projected a British Columbia grape and wine crop 97–99 percent below normal.",
+   "homeGarden": "About 183 frost-free days and roughly 1,415 growing degree days (base 10 °C) suit tomatoes, peppers, squash and melons with steady watering, since July and August bring only about 20 mm of rain each in the record and 27–28 mm at the airport (1991–2020). Zone 7a is an estimate on the US scale, not Canada’s own rating, from the record’s coldest night of an average year, about −16 °C; the coldest nights on record are far lower."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2003, 2023 severe seasons."
+    "note": "The Christie Mountain fire started near Okanagan Falls on 18 August 2020, put 319 properties in the Heritage Hills area south of the city under evacuation order and nearly 3,700 in southeast Penticton on alert, and destroyed one home. To the north, the lightning-caused Okanagan Mountain Park fire of August 2003 burned 25,912 ha and 239 homes."
    },
    "flood": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Okanagan Lake peaked at about 343.3 m above sea level in June 2017, after a May in which the airport measured 88.5 mm of rain, more than twice its normal. Outflow is set at the dam in Penticton, and its operator said that year that opening it further would flood areas downstream."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The province raised the local drought rating from Level 4 to Level 5, the highest, on 30 July 2026, according to the city, which asked its irrigation customers to cut use and warned of Stage 3 restrictions that summer. In an average year the longest dry spell lasts about 34 days."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about eight days a year above 35 °C. The airport reached 44.2 °C on 30 June 2021, its highest reading and the fifth straight day above 37 °C, and June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −16 °C, but the airport fell to −27.6 °C on 13 January 2024, its lowest reading, in a cold snap that ruined most of the valley’s grape crop and badly damaged its stone fruit. It also reached −22.3 °C on 22 December 2022."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Weather observers at Penticton airport recorded smoke on 20 days in August 2018, 13 days in August 2017, 10 in August 2021 and 12 in August 2023. The valley walls that hold winter cloud can hold smoke as well."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Snow is the usual storm: the airport averages about 62 cm a year (1991–2020) and measured 35 cm in December 2022, with 11.8 cm of it on the 20th. The wettest five days of an average year bring only about 32 mm."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The silt bluffs along the lakes can slump or open sinkholes when wetted by leaks, irrigation or drainage. In Summerland, up the lake, a silt bluff collapsed in 1970, destroying three homes and killing a man, and in Penticton ground movement and mud flows on Lakeside Road affected six property owners between 1996 and 1998."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland, behind the Coast and Cascade ranges; the only shores are those of the lakes, so there is no tide or storm-surge exposure."
    }
   },
   "scores": {
@@ -188,114 +202,1038 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "winemakers",
-   "orchardists",
-   "retirees"
+   "retirees",
+   "fruit growers and winemakers",
+   "lake swimmers and paddlers",
+   "people who want a hospital in a small city"
   ],
   "travelFit": [
-   "wine trail",
-   "beaches"
+   "lake beaches",
+   "wineries",
+   "rail-trail cycling",
+   "rock climbing",
+   "skiing at Apex"
   ],
-  "whoWouldLove": "Sun-desiring Canadians.",
-  "whoMightNot": "Fire-averse.",
+  "whoWouldLove": "People who want hot, dry summers between two swimmable lakes, orchards and vineyards on the edge of town, and a small city with its own hospital and airport.",
+  "whoMightNot": "Anyone whose lungs cannot take a smoky August, anyone who needs winter sun, and growers or homeowners who cannot plan for fire, watering limits and an occasional killing freeze.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 72,
-   "accessFriction": 58,
+   "accessFriction": 36,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Penticton",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Penticton (census, economy, transport)",
+     "url": "https://en.wikipedia.org/wiki/Penticton"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Penticton Regional Hospital",
+     "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Hospital"
+    },
+    {
+     "label": "Wikipedia — Penticton Regional Airport",
+     "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport"
     }
-   ]
-  }
+   ],
+   "note": "A city of 36,885 (2021) with a 140-bed general hospital, six bus routes and an airport about 4 km south of downtown that has scheduled flights to Vancouver and Calgary. Kelowna International, about 54 km north-northeast in a straight line, has far more. Vancouver is about five hours away by highway. The cost figure is an editor’s estimate within Canada: demand from retirees and holidaymakers is strong and flat land is scarce between the lakes, while tourism and fruit work are seasonal."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "osoyoos-bc",
+    "label": "Osoyoos, BC",
+    "note": "About 52 km south near the United States border, at an elevation of about 277 m: hotter, with July afternoons near 32 °C against 30 °C and about 14 days a year above 35 °C against eight, but with about 176 frost-free days against 183."
+   },
+   {
+    "placeId": "summerland-bc",
+    "label": "Summerland, BC",
+    "note": "About 13 km north-northwest on the west side of Okanagan Lake, on benches at an elevation of about 453 m: about 1 °C cooler, with about 175 frost-free days and about four days a year above 35 °C."
+   },
+   {
+    "label": "Apex Mountain",
+    "note": "About 25 km west-southwest on the Thompson Plateau, with a base at an elevation of about 1,575 m and a summit at 2,178 m. The resort reports about 6 m of snowfall a year, roughly ten times what Penticton airport measures."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Penticton",
+    "role": "hub",
+    "population": "36,885 (2021)",
+    "note": "Seat of the Regional District of Okanagan-Similkameen, a city since 1948, with the area’s hospital and airport."
+   },
+   {
+    "name": "Naramata",
+    "role": "village",
+    "population": "1,628 (2021)",
+    "note": "About 10 km north on the eastern shore of Okanagan Lake; the Syilx name for the area means “Eagle’s House”, and its bench of orchards is now largely wineries and vineyards."
+   },
+   {
+    "name": "Kaleden",
+    "role": "village",
+    "population": "1,186 (2021)",
+    "note": "About 11 km south on the western shore of Skaha Lake, laid out in 1909 around an irrigation scheme; its produce has shifted from tree fruit to grapes."
+   },
+   {
+    "name": "Summerland",
+    "role": "town",
+    "population": "12,042 (2021)",
+    "note": "About 13 km north-northwest on the west side of Okanagan Lake, incorporated in 1906 and ringed by orchards and wineries."
+   },
+   {
+    "name": "Okanagan Falls",
+    "role": "town",
+    "population": "about 2,200",
+    "note": "About 16 km south at the foot of Skaha Lake; residents voted in 2025 to incorporate, and it became a district municipality on 6 November 2026."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Go aboard the SS Sicamous",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The 1914 sternwheeler rests on the beach at Lakeshore Drive West as a museum, beside the smaller SS Naramata and other lake vessels. Check the society’s site before you go."
+   },
+   {
+    "label": "Float the Okanagan River channel",
+    "kind": "water",
+    "season": "summer",
+    "note": "Swimmers on inner tubes drift down the straightened river from Okanagan Lake toward Skaha Lake. Check water and lake conditions in a high-water year."
+   },
+   {
+    "label": "Ride the Kettle Valley Rail Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The old railway grade, now part of the Trans Canada Trail, climbs from the city along the hillside above Naramata, with tunnels and rock ovens left by the builders."
+   },
+   {
+    "label": "Climb or walk at Skaha Bluffs",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A provincial park of 489 ha about 6 km south-southeast of downtown, with more than 1,200 documented climbing routes among ponderosa pines above Skaha Lake."
+   },
+   {
+    "label": "Taste along the Naramata Bench",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Vineyards, wineries, cideries and fruit stands line the benches on the road up the eastern shore of Okanagan Lake."
+   },
+   {
+    "label": "Ski at Apex Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The resort about 25 km west-southwest has 603 m of vertical, and the Nickel Plate Nordic Centre near it has cross-country and snowshoe trails."
+   },
+   {
+    "label": "See the White Lake radio observatory",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Dominion Radio Astrophysical Observatory, founded in 1960 about 19 km south, has a self-guided tour in daylight hours and is home to the CHIME telescope."
+   }
+  ]
  },
  "experience": {
-  "feel": "Penticton feels like a desert town between two lakes: on the isthmus between Okanagan and Skaha lakes, deep in the valley's rain shadow, summers are hot and dry, the lakes soften the winters, and vineyards and orchards climb the benches above town.",
+  "feel": "Hot, dry and bright in summer, still and grey in winter. July afternoons average 30 °C and nights fall about 15 °C below them, so evenings by either lake are comfortable. Only about 336 mm of rain and snow falls in a year, spread thinly across every season, with June the wettest month.",
   "seasons": {
-   "winter": "Gray and mild for the interior, with afternoons near 3°C and nights near −3°C. Snow in town is light; Apex Mountain above has the skiing.",
-   "spring": "Blossom moves up the benches through April, and afternoons average 16°C. The lakes are still cold, and the hills are briefly green.",
-   "summer": "Beach season on two lakes: hot, dry afternoons near 28°C, nights near 13°C, and people floating down the channel between Okanagan and Skaha lakes.",
-   "autumn": "Harvest on the Naramata Bench. Afternoons average 15°C, mornings are crisp, and the valley cloud returns in November."
+   "winter": "Mild for the interior and short of sun: afternoons near 3 °C, nights near −3 °C, and weeks when inversions keep a sheet of cloud over the valley. The airport averages about 62 cm of snowfall a year (1991–2020), nearly two-thirds of it in December and January.",
+   "spring": "Afternoons climb from about 11 °C in March to 22 °C in May while the orchards bloom and balsamroot flowers on the dry hills. Nights in April still average about 3 °C, so frost matters to growers.",
+   "summer": "Afternoons near 28 °C and nights near 13 °C, warmest in July, with about eight days a year above 35 °C. People float the river channel and fill the beaches at both ends of town; in a bad fire year, smoke can hide the hills.",
+   "autumn": "September still reaches about 23 °C, good for the beach and the grape harvest. October drops to about 15 °C and November to about 7 °C, when the valley cloud begins to settle in for the winter."
   },
-  "travelerFit": "Visitors come for the beaches, the wineries of the Naramata Bench, cycling on the Kettle Valley Rail Trail, and rock climbing at the Skaha Bluffs.",
-  "residentFit": "It attracts retirees, growers and winemakers. Winters are easy by Canadian standards; work is seasonal and housing is tight.",
-  "texture": "Fire season is the main risk. Blazes on the surrounding hills have forced evacuations in several recent summers, and smoke can sit in the valley for weeks."
+  "travelerFit": "Visitors come for beaches on two lakes, the wineries of the Naramata Bench, cycling on the Kettle Valley Rail Trail, climbing at Skaha Bluffs, and skiing at Apex in winter. June to September is hottest; August carries the greatest smoke risk.",
+  "residentFit": "It suits retirees, growers and people who want a small city with a hospital, an airport and a lake at each end. The median age was 52.4 in 2016, well above Canada’s 41.2. Tourism, wine and fruit are prominent here, and that work follows the seasons.",
+  "texture": "What makes the valley pleasant also makes it hard at times. Dry air brings beach weather and fire weather together, the valley walls hold cloud in January and smoke in August, and the mild winters that let peaches grow can be broken by one deep freeze, as in January 2024."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Penticton 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Penticton A (GHCN-Daily CAN01126150, 3.6 km, 20 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Penticton (history, climate, population; airport 1991–2020 normals tabulated from ECCC)",
+    "kind": "other",
+    "note": "Monthly snowfall normals total about 61.6 cm; sunshine figures there are 1981–2010.",
+    "url": "https://en.wikipedia.org/wiki/Penticton"
+   },
+   {
+    "label": "ECCC — Daily data, Penticton (climate ID 1126146), June 2021",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "note": "44.2 °C on 30 June 2021.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2021&Month=6&Day=1"
    },
    {
-    "label": "BCMAF terroir reports",
-    "kind": "other"
+    "label": "ECCC — Daily data, Penticton (climate ID 1126146), January 2024",
+    "kind": "eccc",
+    "note": "−27.6 °C on 13 January 2024.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2024&Month=1&Day=1"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Daily data, Penticton (climate ID 1126146), December 2022",
+    "kind": "eccc",
+    "note": "−22.3 °C on 22 December; 35 cm of snow in the month, 11.8 cm on the 20th.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2022&Month=12&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Penticton (climate ID 1126146), May 2017",
+    "kind": "eccc",
+    "note": "88.5 mm of rain in the month.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2017&Month=5&Day=1"
+   },
+   {
+    "label": "ECCC — Hourly data, Penticton, August 2018 (smoke observations)",
+    "kind": "eccc",
+    "note": "Smoke reported in at least one hour on 20 days; the same file for August 2017 gives 13 days, 2021 gives 10 and 2023 gives 12.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50269&Year=2018&Month=8&Day=14&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "Wikipedia — Okanagan (geology, climate, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan"
+   },
+   {
+    "label": "Wikipedia — Okanagan Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Lake"
+   },
+   {
+    "label": "Wikipedia — Skaha Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skaha_Lake"
+   },
+   {
+    "label": "Wikipedia — Okanogan River (channelized since the mid-1950s in Canada)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanogan_River"
+   },
+   {
+    "label": "Wikipedia — Okanagan Desert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Desert"
+   },
+   {
+    "label": "Wikipedia — Penticton Indian Band",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Indian_Band"
+   },
+   {
+    "label": "Wikipedia — Penticton Regional Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Hospital"
+   },
+   {
+    "label": "Wikipedia — Penticton Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Kettle Valley Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kettle_Valley_Railway"
+   },
+   {
+    "label": "Wikipedia — Kettle Valley Rail Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kettle_Valley_Rail_Trail"
+   },
+   {
+    "label": "Wikipedia — Sicamous (sternwheeler)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sicamous_(sternwheeler)"
+   },
+   {
+    "label": "Wikipedia — SS Aberdeen (1893)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/SS_Aberdeen_(1893)"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 3 (Hope–Princeton opening, 1949)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3"
+   },
+   {
+    "label": "Wikipedia — Balsamorhiza sagittata (range and Okanagan name)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Balsamorhiza_sagittata"
+   },
+   {
+    "label": "Wikipedia — Penticton Vees (senior)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Penticton_Vees_(senior)"
+   },
+   {
+    "label": "Wikipedia — 1955 Ice Hockey World Championships",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1955_Ice_Hockey_World_Championships"
+   },
+   {
+    "label": "Wikipedia — 2003 Okanagan Mountain Park fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2003_Okanagan_Mountain_Park_fire"
+   },
+   {
+    "label": "Wikipedia — Naramata",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naramata"
+   },
+   {
+    "label": "Wikipedia — Kaleden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaleden"
+   },
+   {
+    "label": "Wikipedia — Okanagan Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Falls"
+   },
+   {
+    "label": "Wikipedia — Summerland, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Summerland,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Apex Mountain Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apex_Mountain_Resort"
+   },
+   {
+    "label": "Wikipedia — Skaha Bluffs Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skaha_Bluffs_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Dominion Radio Astrophysical Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dominion_Radio_Astrophysical_Observatory"
+   },
+   {
+    "label": "CBC — More than 300 properties evacuated, thousands on alert, August 2020 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/lite/story/1.5691459"
+   },
+   {
+    "label": "RDOS — Evacuation order in effect, 23 August 2020 (Christie Mountain, 319 properties) (search result)",
+    "kind": "other",
+    "url": "https://www.rdos.bc.ca/newsandevents/rdos-news/hot-topics/article/3149"
+   },
+   {
+    "label": "Penticton Herald — Spring flooding the top story of 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/penticton-herald/20171229/281565176137055",
+    "note": "Gives a lake peak of 343.27 m on 8 June 2017; Castanet gives 343.25 m."
+   },
+   {
+    "label": "KelownaNow — Okanagan Lake is draining at maximum capacity, 2017 (search result)",
+    "kind": "other",
+    "url": "https://kelownanow.com/watercooler/news/news/Kelowna/Okanagan_Lake_is_currently_draining_at_maximum_capacity"
+   },
+   {
+    "label": "City of Penticton — North irrigation system notice, 18 August 2026 (Drought Level 5 from 30 July 2026) (search result)",
+    "kind": "other",
+    "url": "https://www.penticton.ca/sites/default/files/2026-08/Water%20Messaging%20to%20North%20Irrigation%20System%20August%2018_2026.pdf"
+   },
+   {
+    "label": "City of Penticton — Heading toward Stage 3 water restrictions, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.penticton.ca/city-hall/news-alerts/penticton-heading-toward-stage-3-water-restrictions-without-immediate"
+   },
+   {
+    "label": "CBC — Cold snap causes catastrophic loss for B.C. wine industry, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7115219"
+   },
+   {
+    "label": "CBC — Okanagan fruit farmers switch crops, 2024 (stone-fruit damage) (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7249339"
+   },
+   {
+    "label": "RDOS — Greater West Bench geotechnical review, December 2021 (silt bluffs, sinkholes) (search result)",
+    "kind": "other",
+    "url": "https://www.rdos.bc.ca/assets/PLANNING/AreaF/2019/GeotechReview/GWBReportv20211222.pdf"
+   },
+   {
+    "label": "Geohazards in the South Okanagan (Summerland 1970; Lakeside Road, 1996–1998) (search result)",
+    "kind": "other",
+    "url": "https://damfailures.org/wp-content/uploads/2021/09/Geohazards-in-the-South-Okanagan.pdf"
+   },
+   {
+    "label": "RDOS — Climate Projections for the Okanagan Region, 2020 summary (search result)",
+    "kind": "other",
+    "url": "https://energyhub.rdos.bc.ca/rdos-energy-and-climate-plans/climate-projections-for-the-okanagan-region"
+   },
+   {
+    "label": "Wikimedia Commons — File:Penticton Okanagan Beach Lakeshore.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Penticton_Okanagan_Beach_Lakeshore.jpg"
+   },
+   {
+    "label": "Keremeos Review — Past landslides have devastated Summerland (1970 collapse) (search result)",
+    "kind": "other",
+    "url": "https://www.keremeosreview.com/news/past-landslides-have-devastated-summerland/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Penticton airport (3.6 km away, 20 overlapping years) and used without correction; the validation is rated high. The airport’s 1991–2020 normals, read from a table that cites ECCC, agree closely over the year, about 344 mm against 336 mm, with July afternoons near 29 °C against 30 °C. July and August are the exception: the airport averages 28 and 27 mm of rain, the record about 20 and 19 mm, partly because the periods differ. The climate code BSk sits on a boundary: rain and snow fall only a few millimetres below the semi-arid limit computed from the record, so a slightly wetter period would read as a humid climate instead. Hardiness zone 7a is estimated on the US scale from the coldest night of an average year, and is not a reading of Canada’s own hardiness map. The moderating role of the lakes is inferred from lake-ice history and neighbouring records. Soil drainage and pH, risk levels and scores are editorial. Details of the 2020 evacuations, the 2017 lake level, drought levels, crop losses, silt-bluff hazards and climate projections rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer summers; more fire smoke; wine region expanding.",
-   "outlook2100": "Heat stress on orchards.",
+   "outlook2050": "A 2020 study for the three Okanagan regional districts expects warmer temperatures all year, considerably hotter summers and a longer growing season by the 2050s. For the regional district’s valley bottom, a summary puts the hottest day of the year near 40.2 °C, up from 35.8 °C in the study’s baseline.",
+   "outlook2100": "The same summary puts the hottest day near 42.8 °C by the 2080s. That is about 7 °C hotter than the baseline, and the summary warns that cooling buildings would take much more energy. The study gives regional figures, not a forecast for Penticton itself.",
    "keyShifts": [
     {
-     "variable": "Fire smoke",
-     "direction": "up"
+     "variable": "Hottest day of the year",
+     "direction": "up",
+     "note": "From 35.8 °C in the study’s baseline to about 40.2 °C in the 2050s for the regional valley bottom."
     },
     {
      "variable": "Growing season",
-     "direction": "up"
+     "direction": "up",
+     "note": "A longer season is expected, though January 2024 showed that one freeze can still cancel a crop."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020 in the record."
     }
    ],
-   "resilienceNote": "Exceptional soils and water access buffer agriculture."
-  }
- },
- "history": {
-  "why": "Penticton occupies the isthmus between Okanagan and Skaha lakes in a deep Interior rain shadow. Two large lakes store heat and blunt winter; the valley's aridity produces ponderosa, sage, and a summer that can feel Southwestern at 49°N. Osoyoos is hotter and drier still; Kelowna is bigger and less desert-edged. The combination of lake mass and rain-shadow drought is the whole mechanism. Without the lakes this would be a cold desert steppe. Without the rain shadow it would not ripen wine grapes.",
-  "immersive": "On the channel between the lakes, summer is beach towels, irrigation hiss, and a heat that collects on the asphalt before the water knocks it back at night. Hillsides are open ponderosa and bunchgrass, not coastal forest. Winter is short, grey, and lake-moderated, with the occasional cold snap that tests the tender fruit. The town is a service grid on an isthmus, not a hidden village. Smoke in late summer can erase the hills that the climate otherwise puts on display.",
-  "feel": "Penticton feels like a beach town in the middle of the mountains. It sits on a narrow strip of land between two lakes, Okanagan to the north and Skaha to the south, with dry, sage-covered hills rising on either side and vineyards and orchards on the benches. Summers are hot, sunny and long, made for floating the channel between the lakes, while winters are cold, cloudy and quiet. The town's name comes from a Syilx word for a place to stay forever.",
-  "seasons": {
-   "winter": "Cold, grey and quiet — afternoons near 3°C, nights a few degrees below freezing, and long spells of low cloud trapped in the valley by inversions, while the ski hill at Apex Mountain above sits in brilliant sunshine. Light snow comes and goes, and the lakes stay open.",
-   "spring": "Fresh and blossoming — afternoons warming from about 11°C in March to 22°C by late May, orchards and vineyards waking up, and hillsides dotted with yellow balsamroot flowers. Showers are brief, and the beaches begin to fill by late May.",
-   "summer": "Hot, dry and sunny — afternoons near 30°C and often well above 35°C, nights cooling to about 14°C, and very little rain. Thousands of people float down the channel between the lakes on inner tubes, the beaches are packed, and peaches ripen for the August peach festival. Wildfire smoke can fill the valley.",
-   "autumn": "Harvest season — September afternoons near 23°C, warm enough for the beach, as grapes are picked on the Naramata Bench and the fall wine festival fills the valley in early October. By November afternoons cool to about 7°C, and the first valley fog and grey skies of winter settle in."
+   "resilienceNote": "The lakes give the city a large nearby store of water, but the Level 5 drought of 2026 shows that supply still has limits. In the editor’s reading, orchards, lawns and fish will compete harder for water as summers get hotter, and smoke will depend on fires well beyond the valley."
   },
-  "travelerFit": "Visitors come for the beaches on two lakes, floating the channel between them on inner tubes, the wineries of the Naramata Bench, the Ironman-style triathlons and rock climbing at Skaha Bluffs.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Apex Mountain (≈20 km W, ≈1,500 m higher)",
-    "note": "Up at the ski resort, winters are snowy and sunny above the valley's inversion clouds, and summers run far cooler."
+    "id": "between-two-lakes",
+    "title": "The neck of land between two lakes",
+    "paragraphs": [
+     "Okanagan Lake is about 135 km long, 4 to 5 km wide and up to 232 m deep, a trench cut by repeated glaciations. Its outlet is at Penticton, where the Okanagan River leaves through a canal, crosses the city and enters Skaha Lake, which is much smaller, about 12 km long. The Canadian part of the river has been channelized since the mid-1950s, and a dam at Penticton sets how much water leaves the big lake.",
+     "Water that deep is slow to cool. Okanagan Lake is listed as having frozen only in 1906–07 and 1949–50, while the shallower Skaha Lake last formed thick ice in the mid-1990s and in 2014. The station record is consistent with some shelter: January nights average about −3.5 °C, and Osoyoos, lower and farther south, averages about −4 °C. How far the effect reaches up the benches has not been measured here."
+    ]
    },
    {
-    "label": "Osoyoos (≈50 km S)",
-    "note": "At the southern end of the valley, in Canada's pocket desert, summers are hotter and drier still."
+    "id": "winter-lid-summer-sky",
+    "title": "Winter under cloud, summer under sun",
+    "paragraphs": [
+     "Penticton is dry, yet it is not a place of steady sun. In winter colder air fills the valley floor beneath warmer, moister air, and a layer of cloud forms where the two meet. In the 1981–2010 normals the sun shone for only about 13 percent of the possible hours in December and January, against about 63 percent in August. The ski hill at Apex, more than 1,200 m higher, can sit above that layer.",
+     "The day–night swing tells the same story in temperature. In summer afternoons run about 15 °C above the nights, which helps the beach crowd sleep and suits the grapes. In winter the gap shrinks to about 6 °C. Snow is modest: the airport averages about 62 cm a year (1991–2020), and the grid shows snow on the ground on about 25 days."
+    ]
+   },
+   {
+    "id": "freeze-that-took-the-fruit",
+    "title": "The freeze that took the fruit",
+    "paragraphs": [
+     "On 11 January 2024 the airport fell to −18.7 °C, after two days when afternoons had been close to 4 °C. The next two nights reached −22.9 °C and −27.6 °C, the lowest temperature in a record that begins in 1907. An average year’s coldest night is about −16 °C, so vines and fruit trees planted for that climate met cold about 11 °C lower.",
+     "An industry report projected British Columbia’s 2024 grape and wine production at 97–99 percent below normal, and the fruit growers’ association reported serious damage to stone-fruit trees, peaches, apricots and nectarines above all. It followed another hard spell, −22.3 °C on 22 December 2022. For a buyer weighing an orchard or a vineyard, the lesson is that the average winter is mild and the rare one decides the crop."
+    ]
+   },
+   {
+    "id": "fire-smoke-and-water",
+    "title": "Fire, smoke and water",
+    "paragraphs": [
+     "On 18 August 2020, a day when the airport reached 37.5 °C, the Christie Mountain fire started near Okanagan Falls. The regional district ordered 319 properties in the Heritage Hills area to leave, and nearly 3,700 in southeast Penticton were told to be ready. One home burned, and the city’s alert was lifted on 24 August. In 2003 the Okanagan Mountain Park fire, farther north, had forced 27,000 people from their homes.",
+     "Smoke is the more frequent visitor. Observers at the airport noted it on 20 days in August 2018 and on 12 in August 2023. Water runs to both extremes: Okanagan Lake peaked at about 343.3 m above sea level in June 2017, and the province raised the local drought rating to its highest level in July 2026. A household here needs a fire plan, clean indoor air and a garden that can live on less."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Penticton lies on flat ground between Okanagan and Skaha lakes, in a valley that the Cascades shelter from Pacific rain. About 336 mm of rain and snow falls in a year, close to the line between semi-arid and wetter climates, so fruit needs irrigation and the hills carry open pine and grass. Deep water on both sides fits the mild winter in the record, with January nights averaging −3.5 °C. Old lake terraces give growers sloping silt ground above the valley floor. The same walls that shelter the town close it in: winter inversions keep cloud over the lakes, and summer smoke can stay for days. Osoyoos, farther south, is hotter and has a slightly shorter frost-free season.",
+  "immersive": "In July the river channel fills with people drifting south on inner tubes past beaches, orchards and dry pine slopes, and nights cool about 15 °C below the afternoon high. By December the colour has gone: cloud sits on the valley, Okanagan Lake usually stays open and dark, and a short drive up toward Apex may lead out into sun. Smoke in a bad August can do the same in reverse, hiding hills that the dry air usually shows sharply.",
+  "feel": "A beach town in a dry inland valley, with sand at both ends of the city and terraces of vines and fruit trees between the water and the pine hills. Summers are hot and long; winters are cool, cloudy and quiet. The name comes from the Syilx word snpintktn, often given as “a place to stay forever” and tied to the water that flows out of Okanagan Lake all year.",
+  "seasons": {
+   "winter": "Cool, grey and quiet, with afternoons near 3 °C, nights a few degrees below freezing and long spells of cloud held in the valley by inversions. Skiers head for Apex, where the slopes reach 2,178 m. Snow in town comes and goes: it lies on about 25 days in an average year.",
+   "spring": "Afternoons warm from about 11 °C in March to 22 °C in May. Fruit blossom opens on the benches and yellow balsamroot on the dry slopes. May and June are the wettest months, with a little over 40 mm each, much of it in showers.",
+   "summer": "July afternoons average 30 °C and nights 15 °C, and July and August bring only about 20 mm of rain each. The beaches and the river channel are busy, cherries give way to peaches, and wildfire smoke can fill the valley in August.",
+   "autumn": "September afternoons near 23 °C keep the lakes in use while grapes are picked on the Naramata Bench. By November the average afternoon is about 7 °C, rain turns at times to snow, and the grey season begins."
+  },
+  "travelerFit": "Visitors come for beaches on two lakes, tubing down the river channel between them, the wineries of the Naramata Bench, the old railway grade above it, and rock climbing at Skaha Bluffs. The final Penticton Ironman was held in 2024.",
+  "contrasts": [
+   {
+    "label": "Apex Mountain (≈25 km WSW, ≈1,200 m higher at the base)",
+    "note": "The ski resort reports about 6 m of snowfall a year against about 62 cm at Penticton airport, and it can stand above the valley’s winter cloud."
+   },
+   {
+    "label": "Osoyoos (≈52 km S)",
+    "note": "Near the southern end of the valley in British Columbia, with hotter afternoons, about 32 °C in July, and about twice as many days above 35 °C."
    }
   ],
   "history": [
-   "In March 1955 a team of amateur hockey players from Penticton, the Vees — named after the Okanagan's peach varieties, the Valiant, Vedette and Veteran — travelled to West Germany to represent Canada at the World Ice Hockey Championship. The Soviet Union had shocked Canada by winning the previous year's tournament, and the nation was desperate for revenge. In the final game, the Vees, led by the Warwick brothers, beat the Soviets 5–0. Back home, Canadians who had listened on the radio celebrated in the streets, and the team returned to a heroes' welcome in Penticton. It remains one of the most celebrated wins in the history of Canadian hockey.",
-   "The Syilx, or Okanagan, people called this place snpintktn, a place where people lived year-round, because fish, game, roots and berries were so plentiful between the two lakes. The Penticton Indian Band still lives on its reserve just southwest of the city. In the 1860s an Irish rancher named Thomas Ellis built a cattle empire that covered much of the southern Okanagan. In 1905 his estate was sold and subdivided into irrigated orchard lots, and in the early twentieth century Penticton became the headquarters of the Kettle Valley Railway, which linked the Okanagan to the coast and the Kootenays.",
-   "Sternwheelers once carried passengers and fruit up and down Okanagan Lake, and the last of them, the SS Sicamous, built in 1914, is now beached on the shore at Penticton as a museum. After the Second World War, highways replaced the railways and the lake boats, and Penticton became a resort town, famous for its beaches, its peach festival and, from 1983 to 2012, the Ironman Canada triathlon. Today the vineyards of the Naramata Bench, just north of the city, are among the best in Canada."
+   "Syilx people, also called Okanagan, have long lived between these two lakes, and their word snpintktn gave the city its name. It is commonly translated as a place to stay forever; other accounts link it to the river that flows out of Okanagan Lake in every season. In winter Syilx families lived in semi-permanent villages of pit houses, and in warmer months they moved to fish, hunt and gather; the Naramata bench was one seasonal camp. Their descendants here form the Penticton Indian Band, Sn̓pin̓tktn̓, a member of the Okanagan Nation Alliance, whose main reserve lies beside the city.",
+   "Thomas Ellis, an Irish rancher, came in the 1860s, built a cattle empire and planted fruit trees. He sold part of the land in 1892, the sternwheeler Aberdeen began running on the lake in 1893, and orchards followed. Penticton became a district municipality on 31 December 1908. The Kettle Valley Railway chose it as headquarters in 1910 and opened in 1915, joining the southern Interior to the main line toward the coast. Passenger trains ended in January 1964, and much of the grade is now a trail.",
+   "In 1939 the federal government expropriated land from the Penticton Indian Band under the War Measures Act to build the airport, and when a transfer of ownership was planned in March 1999, band members protested at the airfield, later blocked the road, and said they would not give up their claim. Penticton became a city in May 1948, and the Hope–Princeton highway, opened on 2 November 1949, drew traffic from the railway. The population grew from 5,777 in 1941 to 10,548 in 1951 and 36,885 in 2021, with tourism, wine and retirement now prominent beside fruit."
   ],
-  "deepTitle": "Peaches and Vees",
+  "deepTitle": "Peaches, Vees, paddles",
   "deep": [
-   "The Penticton Vees' victory in 1955 is still celebrated as one of the great moments in Canadian hockey history. The team was a senior amateur club made up of local players and a few veterans, and they had won the Allan Cup, the national senior championship, to earn the right to represent Canada. The final game was played in Krefeld, West Germany, before a crowd that included many Canadian soldiers stationed in Europe.",
-   "The SS Sicamous was one of the largest sternwheelers on the inland lakes of British Columbia, with elegant cabins, a dining room and a promenade deck. It carried passengers, mail and fruit until 1936, when roads and railways made it obsolete. The city of Penticton bought it in 1949 for one dollar and has restored it as a heritage museum.",
-   "Every summer thousands of people float down the Okanagan River Channel, a straightened stretch of the river between Okanagan and Skaha lakes, on inner tubes and air mattresses. The trip takes a couple of hours, and buses carry the floaters back to the start. The channel was built in the 1950s for flood control, replacing the winding natural river.",
-   "The Naramata Bench, a strip of vineyards and orchards on the eastern shore of Okanagan Lake, has some of the most celebrated wineries in British Columbia. Its hot, dry summers, cool nights and long autumns allow grapes to ripen fully while keeping their acidity, and its lake views draw visitors from around the world."
+   "The Penticton Vees, named after varieties of peach grown in the valley, were a senior amateur hockey team that won the Allan Cup in 1954 by beating the Sudbury Wolves in seven games. They were then chosen to represent Canada at the 1955 world championship in West Germany. On 6 March 1955, in Krefeld, they met an unbeaten Soviet team in the last game and won 5–0, Canada’s sixteenth world title. The team folded in the 1960–61 season; its name passed to the city’s junior club.",
+   "The SS Sicamous was built for the Canadian Pacific Railway at Okanagan Landing in the winter of 1913–14, from a hull and engines made in Ontario and shipped west on seventeen railcars. She carried passengers and freight until the mid-1930s, when roads, the railway and the Depression had taken her trade. The Penticton Gyro Club bought her for one dollar, and by 1951 she was on the beach at Penticton, where she has served as a dance hall, a restaurant and, since restoration began in the late 1980s, a museum.",
+   "Glacial Lake Penticton filled this valley at the end of the ice age. As its level dropped in stages it left the terraces where fruit and vines now grow, and its silt forms the pale cliffs near the south end of Okanagan Lake. South of Skaha Lake the outflow was squeezed between Mount McLellan and Peach Cliff, and a giant spillway marks the place at today’s Okanagan Falls. The falls that gave that town its name are gone, drowned behind a small dam.",
+   "The hills about 19 km south of the city hide a quiet scientific site. The Dominion Radio Astrophysical Observatory was founded in 1960 near White Lake, and its 26 m dish took part in the first successful radio observations that linked widely separated telescopes into one instrument. A newer telescope there, CHIME, uses four cylinders, each 100 m long, to map hydrogen across a large part of the universe’s history."
   ]
  },
  "hero": {
   "file": "Penticton Okanagan Beach Lakeshore.jpg",
-  "alt": "Lakeshore Drive and Okanagan Beach lit up at dusk on Okanagan Lake, Penticton, British Columbia"
+  "alt": "Lakeshore Drive and Okanagan Beach on Okanagan Lake in Penticton, British Columbia"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 336 mm a year; summer 28 and 13 °C, winter near 3 and −3 °C; about eight days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 336; summer meanHighC 28.3, meanLowC 13.4; winter meanHighC 2.7, meanLowC -3.4; daysAbove35C 7.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 183 frost-free days, 1,415 degree days, coldest night near −16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 183; growingDegreeDaysBase10C 1415; coldestNightOfAnAverageYearC -16.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Osoyoos: July near 32 °C, 14 days above 35 °C, 176 frost-free days, January nights −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "osoyoos-bc: warmestMonthHighC 31.7; daysAbove35C 14.2; frostFreeDays 176; coldestMonthLowC -4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Summerland: about 1 °C cooler, 175 frost-free days, four days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summerland-bc: warmestMonthHighC 29.1; frostFreeDays 175; daysAbove35C 3.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March 11, May 22, September 23, October 15, November 7 °C; snow on the ground about 25 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 10.6, May 21.6, Sep 23.2, Oct 14.6, Nov 6.7; snowpackDays 25.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "44.2 °C on 30 June 2021, fifth straight day above 37 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2021&Month=6&Day=1",
+    "quote": "26: 37.5; 27: 40.5; 28: 42.5; 29: 41.3; 30: 44.2 (Max Temp)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "−18.7, −22.9 and −27.6 °C on 11–13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2024&Month=1&Day=1",
+    "quote": "11: -18.7; 12: -22.9; 13: -27.6 (Min Temp)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "35 cm of snow in December 2022, 11.8 cm on the 20th; −22.3 °C on the 22nd",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2022&Month=12&Day=1",
+    "quote": "Total Snow sum 35.0; day 20 11.8; day 22 Min Temp -22.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "88.5 mm of rain in May 2017, more than twice the 38.2 mm normal",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2017&Month=5&Day=1",
+    "quote": "Total Rain sum 88.5 for May 2017",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "37.5 °C on 18 August 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2020&Month=8&Day=1",
+    "quote": "day 18 Max Temp 37.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke reported on 20 days in August 2018; 13, 10 and 12 days in August 2017, 2021 and 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50269&Year=2018&Month=8&Day=14&timeframe=1&submit=Download+Data",
+    "quote": "Weather column contains “Smoke” on 20 separate days",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 62 cm of snow a year (1991–2020); records from 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton",
+    "quote": "1991−2020 normals, extremes 1907−present … Average snowfall … 61.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "13 percent of possible sunshine in December and January, 62.6 in August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton",
+    "quote": "varying between a low of 13 per cent in December and January to 62.6 per cent in August",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Median age 52.4 against 41.2 nationally in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton",
+    "quote": "The median age is 52.4, much higher than the national median age of 41.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "District municipality on 31 December 1908",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton",
+    "quote": "Penticton was incorporated as a district municipality on December 31, 1908",
+    "via": "opened"
+   },
+   {
+    "field": "history.travelerFit",
+    "claim": "Final Penticton Ironman in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton",
+    "quote": "the final Penticton Ironman was held in 2024",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Okanagan Lake 135 km long, 4–5 km wide, canal to Skaha Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Lake",
+    "quote": "exits the lake's south end via a canal through the city of Penticton to Skaha Lake",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Terraces of glacial Lake Penticton used for fruit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Lake",
+    "quote": "These terraces are now used extensively for agriculture such as fruit cultivation",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Silt deposits form white cliffs at the south end of the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan",
+    "quote": "white cliffs that are particularly prominent along the southern end of Okanagan Lake",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "River channelized since the mid-1950s in Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanogan_River",
+    "quote": "The Canadian portion of the river has been channelized since the mid-1950s",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "140-bed hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton_Regional_Hospital",
+    "quote": "is a 140-bed hospital located in Penticton, British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Scheduled flights to Vancouver and Calgary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport",
+    "quote": "The airport has scheduled flights to Vancouver International Airport and Calgary International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Airport land expropriated in 1939 under the War Measures Act",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport",
+    "quote": "expropriated from the band in 1939 under the War Measures Act",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Hope–Princeton highway opened on 2 November 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3",
+    "quote": "on November 2, 1949, the Hope-Princeton Highway through Allison Pass and Sunday Summit was opened",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Aberdeen ran on the lake from 1893",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SS_Aberdeen_(1893)",
+    "quote": "from Okanagan Landing to Penticton from 1893 to 1919",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Last passenger train in January 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kettle_Valley_Railway",
+    "quote": "the last passenger train operated in January 1964",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Vees beat the unbeaten Soviet team 5–0 for Canada’s 16th title",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1955_Ice_Hockey_World_Championships",
+    "quote": "This time Canada won 5–0, giving the Soviets the silver medal",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Named after peach varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Penticton_Vees_(senior)",
+    "quote": "named for the victory, valiant, and vidette varieties of peaches grown in the Okanagan Valley",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Sicamous shipped on seventeen railcars and sold for one dollar in 1951",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sicamous_(sternwheeler)",
+    "quote": "the Penticton Gyro Club purchased the ship for one dollar",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Glacial Lake Penticton’s discharge squeezed between Mount McLellan and Peach Cliff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Falls",
+    "quote": "constrained between Mount McLellan to the west and Peach Cliff to the east",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Okanagan Falls incorporated on 6 November 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Falls",
+    "quote": "officially incorporated as the District of Okanagan Falls on November 6, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Naramata bench orchards giving way to vineyards and wineries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naramata",
+    "quote": "is rapidly being supplanted by vineyards and wineries",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Kaleden the largest apricot producer by 1918",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaleden",
+    "quote": "By 1918, Kaleden had become the largest producer of apricots in the valley",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Apex summit 2,178 m, about 6 m of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apex_Mountain_Resort",
+    "quote": "receives an average of 600 cm (20 ft) of snow a year",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Observatory founded in 1960; CHIME cylinders 100 m long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dominion_Radio_Astrophysical_Observatory",
+    "quote": "four cylindrical reflector antennas, each 100 metres long and 20 metres wide",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2003 fire: 25,912 ha, 239 homes, 27,000 evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2003_Okanagan_Mountain_Park_fire",
+    "quote": "forced the evacuation of 27,000 residents, consuming 239 homes",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "319 properties under evacuation order in Heritage Hills",
+    "verdict": "supported",
+    "sourceUrl": "https://www.rdos.bc.ca/newsandevents/rdos-news/hot-topics/article/3149",
+    "quote": "remains in effect for 319 properties in the Heritage Hills area south of Penticton",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drought rating raised to Level 5 on 30 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.penticton.ca/sites/default/files/2026-08/Water%20Messaging%20to%20North%20Irrigation%20System%20August%2018_2026.pdf",
+    "quote": "the province increased the local drought classification from Level 4 to Level 5 on July 30, 2026",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A silt bluff collapse in lower Summerland killed a man in 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://www.keremeosreview.com/news/past-landslides-have-devastated-summerland/",
+    "quote": "Sudden collapse of a silt bluff in lower Summerland in 1970 killed a man",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "2024 grape and wine production projected 97–99 percent below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7115219",
+    "quote": "projected to be 97-99% lower than usual in 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Hottest valley-bottom day 35.8, 40.2 and 42.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://energyhub.rdos.bc.ca/rdos-energy-and-climate-plans/climate-projections-for-the-okanagan-region",
+    "quote": "The hottest day in the RDOS valley bottom is now 35.8 C, which will increase to 40.2 by 2050 and 42.8 by 2080",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Photo of Lakeshore Drive and Okanagan Beach, Penticton",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penticton_Okanagan_Beach_Lakeshore.jpg",
+    "quote": "Lakeshore Drive and Okanagan Beach on Okanagan Lake in Penticton British Columbia",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "The record’s coldest night of an average year, −16.4 °C, falls in the 7a band, and growability already said 7a."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Okanagan Lake has frozen over completely only in the winters of 1906–07 and 1949–50",
+    "now": "Okanagan Lake is listed as having frozen only in the winters of 1906–07 and 1949–50",
+    "why": "Wikipedia lists the frozen winters in a table; it does not describe complete cover or say that nothing froze since."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "is recorded as freezing over only in 1906–07 and 1949–50, while shallower Skaha Lake last froze in February 2014",
+    "now": "is listed as having frozen only in 1906–07 and 1949–50, while shallower Skaha Lake is listed for February 2014",
+    "why": "Wikipedia lists the frozen winters in a table; it does not describe complete cover or say that nothing froze since."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a few nights of deep cold ruined most of the valley’s grape and soft-fruit crop",
+    "now": "a few nights of deep cold ruined most of the valley’s grape crop and badly damaged its peaches and apricots",
+    "why": "Reports give over 90 percent for the wineries’ harvest; for stone fruit they describe serious, uneven damage."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "ruined most of the valley’s grape and soft-fruit crop",
+    "now": "ruined most of the valley’s grape crop and badly damaged its stone fruit",
+    "why": "Same correction as in the summary."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "growers estimated they lost about 90 percent of their stone fruit, and an industry report",
+    "now": "the growers’ association reported serious damage to peaches, apricots and nectarines, and an industry report",
+    "why": "The 90 percent figure for stone fruit could not be found again; the damage itself is widely reported."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and growers estimated that about 90 percent of their stone fruit was gone",
+    "now": "and the fruit growers’ association reported serious damage to stone-fruit trees, peaches, apricots and nectarines above all",
+    "why": "The 90 percent figure for stone fruit could not be found again."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "since July and August bring only about 20 mm of rain each",
+    "now": "since July and August bring only about 20 mm of rain each in the record and 27–28 mm at the airport (1991–2020)",
+    "why": "Grid and station differ by more than 15 percent in these two months, which has to be said."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Christie Mountain fire started on 18 August 2020 on the east side of Skaha Lake, forced 319 properties in the Heritage Hills area to evacuate and put more than 3,700, many in southeast Penticton, on alert.",
+    "now": "The Christie Mountain fire started near Okanagan Falls on 18 August 2020, put 319 properties in the Heritage Hills area south of the city under evacuation order and nearly 3,700 in southeast Penticton on alert, and destroyed one home.",
+    "why": "The city’s alert covered 3,669 properties, all in its southeast; reports place the start near Okanagan Falls."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "the Christie Mountain fire started on the east side of Skaha Lake. The regional district ordered 319 properties in the Heritage Hills area to leave, and more than 3,700, many in southeast Penticton, were told to be ready. Most of the order had been lifted by 25 August.",
+    "now": "the Christie Mountain fire started near Okanagan Falls. The regional district ordered 319 properties in the Heritage Hills area to leave, and nearly 3,700 in southeast Penticton were told to be ready. One home burned, and the city’s alert was lifted on 24 August.",
+    "why": "Counts, start point and the lifting date brought into line with the reports."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Outflow is set at the dam in Penticton, and the river channel below it limits how fast high water can drain.",
+    "now": "Outflow is set at the dam in Penticton, and its operator said that year that opening it further would flood areas downstream.",
+    "why": "The limit is now stated as reported and attributed, not as an engineering fact."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The province placed the Okanagan at Drought Level 5, its highest level, in August 2023 and again on 30 July 2026, and the city sent water-use notices to its irrigation customers that summer.",
+    "now": "The province raised the local drought rating from Level 4 to Level 5, the highest, on 30 July 2026, according to the city, which asked its irrigation customers to cut use and warned of Stage 3 restrictions that summer.",
+    "why": "The August 2023 Level 5 could not be confirmed from a page or a repeated search; the July 2026 classification could."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "the province put the basin at its highest drought level in August 2023 and again in July 2026",
+    "now": "the province raised the local drought rating to its highest level in July 2026",
+    "why": "The August 2023 Level 5 could not be confirmed from a page or a repeated search; the July 2026 classification could."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "the drought declarations of 2023 and 2026 show",
+    "now": "the Level 5 drought of 2026 shows",
+    "why": "The August 2023 Level 5 could not be confirmed from a page or a repeated search; the July 2026 classification could. Drier summers were not confirmed either."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "as summers dry",
+    "now": "as summers get hotter",
+    "why": "The August 2023 Level 5 could not be confirmed from a page or a repeated search; the July 2026 classification could. Drier summers were not confirmed either."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "south-southeast near",
+    "now": "south near",
+    "why": "The bearing computed from the coordinates is 170°, which is south."
+   },
+   {
+    "field": "history.contrasts.1.label",
+    "was": "SSE",
+    "now": "S",
+    "why": "The bearing computed from the coordinates is 170°, which is south."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "with a ski village at an elevation of about 1,575 m and lifts to 2,178 m",
+    "now": "with a base at an elevation of about 1,575 m and a summit at 2,178 m",
+    "why": "The source gives base and summit elevations, not a village or lift-top elevation."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "about 20 km south",
+    "now": "about 19 km south",
+    "why": "Recomputed: 19.5 km at 186°."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "The hills southwest of the city hide",
+    "now": "The hills about 19 km south of the city hide",
+    "why": "The observatory lies at 186° from the city, which is south, as the visit note already said."
+   },
+   {
+    "field": "history.immersive",
+    "was": "the lakes stay open and dark",
+    "now": "Okanagan Lake usually stays open and dark",
+    "why": "Skaha Lake is listed as frozen in February 2014, so “the lakes” was too broad."
+   },
+   {
+    "field": "history.history.1",
+    "was": "He sold part of the land in 1892, the year the sternwheeler Aberdeen began running on the lake, and orchard lots followed.",
+    "now": "He sold part of the land in 1892, the sternwheeler Aberdeen began running on the lake in 1893, and orchards followed.",
+    "why": "The ship’s own article gives service from 1893; 1892 is when construction was authorised."
+   },
+   {
+    "field": "history.history.2",
+    "was": "band members blocked the road in protest and said",
+    "now": "band members protested at the airfield, later blocked the road, and said",
+    "why": "Order of events follows the airport article; three highway and park articles date the road to 1949, not 1948."
+   },
+   {
+    "field": "history.history.2",
+    "was": "The road from Hope to Princeton opened in 1948, the year Penticton became a city, and drew traffic from the railway.",
+    "now": "Penticton became a city in May 1948, and the Hope–Princeton highway, opened on 2 November 1949, drew traffic from the railway.",
+    "why": "Order of events follows the airport article; three highway and park articles date the road to 1949, not 1948."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "expects warmer temperatures in every season",
+    "now": "expects warmer temperatures all year",
+    "why": "Wording kept to what the study’s summary says."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "The study expects drier summers and wetter weather in every other season, with warmer winters affecting the snowpack. It gives",
+    "now": "That is about 7 °C hotter than the baseline, and the summary warns that cooling buildings would take much more energy. The study gives",
+    "why": "The seasonal rain and snowpack statements could not be confirmed; replaced with what the summary says."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so a slightly wetter period would read as humid continental",
+    "now": "so a slightly wetter period would read as a humid climate instead",
+    "why": "The humid type depends on the winter threshold used; the summer rain gap between grid and station needed stating."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agree closely: about 344 mm a year against 336 mm, and July afternoons near 29 °C against 30 °C.",
+    "now": "agree closely over the year, about 344 mm against 336 mm, with July afternoons near 29 °C against 30 °C. July and August are the exception: the airport averages 28 and 27 mm of rain, the record about 20 and 19 mm, partly because the periods differ.",
+    "why": "The humid type depends on the winter threshold used; the summer rain gap between grid and station needed stating."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lakeshore Drive and Okanagan Beach lit up at dusk on Okanagan Lake, Penticton, British Columbia",
+    "now": "Lakeshore Drive and Okanagan Beach on Okanagan Lake in Penticton, British Columbia",
+    "why": "The file page names the scene but not the light, and the image itself could not be opened."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "while shallower Skaha Lake is listed for February 2014",
+    "now": "while the shallower Skaha Lake last formed thick ice in the mid-1990s and in 2014",
+    "why": "The article’s text also gives the mid-1990s; its summary box lists only 2014."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "A slide during construction of the lakeshore road to Summerland killed three workers in 1913, and ground movement",
+    "now": "In Summerland, up the lake, a silt bluff collapsed in 1970, destroying three homes and killing a man, and in Penticton ground movement",
+    "why": "The 1913 slide rested on one snippet and a repeat search found no other record of it; the 1970 collapse is reported by two sources."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 7a is an estimate from",
+    "now": "Zone 7a is an estimate on the US scale, not Canada’s own rating, from",
+    "why": "Labelled so that it is not read as the federal zone."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 7a is estimated from the coldest night of an average year.",
+    "now": "Hardiness zone 7a is estimated on the US scale from the coldest night of an average year, and is not a reading of Canada’s own hardiness map.",
+    "why": "Same label."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summers are expected to be drier and every other season wetter.",
+    "why": "Not confirmed in the pages or searches available; a water projection should not rest on that."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Growers estimated they lost about 90 percent of their stone fruit",
+    "why": "No repeatable source for the percentage."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drought Level 5 in August 2023",
+    "why": "The August 2023 Level 5 could not be confirmed from a page or a repeated search; the July 2026 classification could."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "claim": "Most of the order had been lifted by 25 August",
+    "why": "Reports conflict on when the last order ended; the date the city’s alert was lifted is used."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A 1913 slide on the lakeshore road killed three workers",
+    "why": "One search snippet only; a repeat search found no second account."
+   }
+  ]
  }
 }

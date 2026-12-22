@@ -11,8 +11,8 @@
   "lat": 49.153,
   "lon": -125.9066,
   "elevationM": 10,
-  "reliefContext": "Exposed outer coast of Vancouver Island; full Pacific exposure with no shelter.",
-  "biome": "Temperate rainforest",
+  "reliefContext": "Tofino stands at the tip of the low Esowista Peninsula, on the southern edge of Clayoquot Sound, about 10 m above the sea. Open Pacific lies to the west. Lone Cone rises to 742 m on Meares Island about 6 km to the north, and the island’s inlets and mountains lie behind it.",
+  "biome": "Coastal temperate rainforest of western hemlock, western red cedar, amabilis fir and Sitka spruce, in the hypermaritime part of the Coastal Western Hemlock zone",
   "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
@@ -22,9 +22,9 @@
    "marine-layer",
    "orographic-lift"
   ],
-  "summaryShort": "One of the most ocean-dominated climates in North America — 3000+ mm of rain and almost no seasonal swing.",
-  "summaryImmersive": "Tofino sits on the outer coast of Vancouver Island, fully exposed to the Pacific. About 3050 mm of rain falls in a year, and November, December and January each bring more than 400 mm. Winter storms arrive with heavy surf and gale-force wind, and watching them has become a reason to visit. The ocean keeps the temperature in a narrow range: winter afternoons average about 8°C and summer afternoons only about 18°C. Summer is the drier season, though fog is common in August. Old-growth cedar, hemlock and spruce grow down to the beaches. The town is small, costly to live in and a long drive from a hospital.",
-  "whyDistinct": "Full Pacific exposure + coastal orographic lift + no rain-shadow shelter produces the maximum Canadian expression of hyper-maritime climate.",
+  "summaryShort": "A rainforest surf town at the end of Highway 4, where the open Pacific brings about 3,050 mm of rain a year and August afternoons average only about 19 °C.",
+  "summaryImmersive": "Highway 4 ends at a wharf in Tofino, and past it there is only Clayoquot Sound: inlets, forested islands and the open Pacific. About 3,050 mm of rain falls in a year, roughly three-quarters of it from October to March, and November, December and January each bring more than 400 mm. The ocean keeps the range narrow. Afternoons average about 8 °C in winter and 18 °C in summer, and nights below freezing are few. August is the warmest month and also a foggy one. Hemlock, cedar and spruce cover the land that has not been cleared, and the people who have lived here longest are the Tla-o-qui-aht, whose village of Opitsaht faces the town across the harbour. Tofino has its own hospital, a busy visitor economy, a water supply that has run short in drought, and one road out, which was shut for more than two weeks in June 2023.",
+  "whyDistinct": "Storms and sea air reach Tofino straight off the Pacific, with no mountains to the west to dry them. The peaks of Vancouver Island stand behind the town, so it gets the wet side of the island’s rain shadow: about 3,050 mm a year, against about 755 mm in Victoria on the sheltered side. The same exposure flattens the temperature. The warmest month’s afternoons are only about 11 °C warmer than the coldest month’s. In summer the sea is still cold, 7 to 14 °C by Parks Canada’s figures, so when the rain eases, fog often takes its place.",
   "climate": {
    "tempHighC": [
     7.1,
@@ -99,69 +99,86 @@
    "annualPrecipMm": 3480,
    "frostFreeDays": 270,
    "gdd10": 800,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "chillHours": 1400,
    "diurnalSummerC": 6,
    "diurnalWinterC": 4
   },
   "soil": {
-   "texture": "Deep organic loam over glacial till; acidic",
+   "texture": "Acidic organic layer over leached rainforest mineral soil; sandier close to the beaches (editor’s estimate)",
    "drainage": "moderate",
    "phRange": [
     4.6,
     5.6
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "No soil survey for the town was opened, so texture, drainage and the pH range of 4.6–5.6 are an editor’s estimate. They follow the general pattern: podzols form under conifers in cool, humid climates, where organic matter breaks down slowly into an acidic surface layer and nutrients are washed out. Test a lot, and look at how it drains in November."
   },
   "growability": {
    "score": 52,
+   "hardinessZone": "9a",
    "growsWell": [
-    "Rainforest natives",
-    "Salal",
-    "Cool-season leafy greens",
-    "Hardy apples"
+    "Kale, cabbage and other brassicas",
+    "Lettuce, spinach and chard",
+    "Peas",
+    "Potatoes in raised or well-drained beds",
+    "Salal, deer fern and sword fern",
+    "Western red cedar, western hemlock and Sitka spruce"
    ],
    "tricky": [
-    "Heat lovers",
-    "Mediterranean drylovers"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse, because August afternoons average only about 19 °C",
+    "Peaches, grapes and other fruit that needs summer heat",
+    "Mediterranean herbs in wet, acidic ground",
+    "Watering in a dry August, when the town may restrict water use"
+   ],
+   "orchard": "Fruit is a gamble here. The grid gives only about 640 growing degree days (base 10 °C) a year, and fog and drizzle can come in any summer month. Ada Annie Rae-Arthur, known as Cougar Annie, did keep a nursery and orchard at Boat Basin, about 50 km to the northwest in Clayoquot Sound, and sold bulbs and plants by mail.",
+   "homeGarden": "Cold is not the limit: the grid gives about 247 frost-free days and a coldest night of an average year near −4.4 °C, about zone 9a on the US scale (an estimate; Canada’s own zones are worked out differently). Heat and drainage are. Leafy greens, peas and brassicas suit the cool summer; raise the beds, add lime where a soil test calls for it, and store winter rain for the dry spell of about 22 days that comes in an average year."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Even July averages about 64 mm of rain, which keeps the forest damp most summers. The nearer threat is to the road: the Cameron Bluffs wildfire, east of Port Alberni, closed Highway 4 from 6 to 23 June 2023."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The wettest five days of an average year bring about 237 mm. On 28 January 2018 the airport recorded 231 mm in one day, and in November 2021 about 860 mm in the month."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "A drought in August 2006 forced a total ban on water use, and hotels and restaurants had to close over the Labour Day weekend. Reservoirs and a treatment plant were added later, but the District’s Water Master Plan still finds a deficit in raw water. Check the District’s current water-use rules, because they change with the season."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C in an average year. The exception was the heat dome: the airport reached 35.0 °C on 27 June 2021, and the published record is 35.4 °C the next day. On 29 June its high was 18.5 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −4.4 °C in the grid. The airport fell to −10.0 °C on 27 December 2021; its record low is −15.0 °C, on 30 January 1969."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport’s weather observers logged no smoke at all in July, August or September from 1998 to 2013. That record stops before the big fire seasons of recent years, so treat it as a baseline and not a promise."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Winter storms come straight off the Pacific. The airport’s 1981–2010 normals list a record gust of 130 km/h, on 13 December 1968, and Parks Canada warns of hurricane-force winds, prolonged heavy rain and logs rolling in the surf."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is on low ground, but its road is not. On 23 January 2020 a blast on rain-soaked Kennedy Hill brought down more rock than planned, and Highway 4 failed, cutting off Tofino and Ucluelet to general traffic for nearly three days. Around the Sound, a multi-year study covers more than 2,000 km² of land to find ground prone to landslides and erosion."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "A great Cascadia earthquake, like the one of 26 January 1700, could send a tsunami, and one study puts Tofino at risk of sinking 1 to 2 m against the sea. The District’s evacuation brochure sets 20 m above sea level as the height to reach. A 2018 modelling study found most people at Chesterman Beach, Cox Bay and MacKenzie Beach would need more than 20 minutes to get out."
    }
   },
   "scores": {
@@ -174,135 +191,908 @@
   },
   "liveSignals": {
    "costPressure": 84,
-   "accessFriction": 70,
-   "note": "Tofino housing has been one of BC's most extreme tourism-driven markets; only Highway 4 in (frequent washouts), no major airport, full-service medical on the mainland.",
+   "accessFriction": 66,
+   "note": "Highway 4 is the only road: about 162 km to Highway 19 at Qualicum Beach, and about 124 km to central Port Alberni, where West Coast General Hospital serves this coast. Tofino General Hospital is in town. The airport, about 13 km southeast, has flights to Vancouver, some of them seasonal, and summer fog can delay them. The population grew 27.9 percent from 2016 to 2021, to 2,516, in a town with 1,205 private dwellings and very heavy visitor demand; the cost figure is an editor’s estimate of pressure within Canada.",
    "sources": [
     {
-     "label": "BC Stats — Alberni-Clayoquot housing",
-     "url": "https://www2.gov.bc.ca/gov/content/data/statistics"
+     "label": "Wikipedia — Tofino (census, transport, health, water)",
+     "url": "https://en.wikipedia.org/wiki/Tofino"
     },
     {
-     "label": "ECCC — Tofino climate normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — British Columbia Highway 4 (route and distances)",
+     "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4"
+    },
+    {
+     "label": "Wikipedia — Tofino–Long Beach Airport",
+     "url": "https://en.wikipedia.org/wiki/Tofino-Long_Beach_Airport"
+    },
+    {
+     "label": "District of Tofino — Water system update: planning for long-term supply (search result)",
+     "url": "https://tofino.ca/water-system-update-planning-for-long-term-supply/"
     }
    ]
   },
   "relocationFit": [
-   "surfers",
-   "rainforest people"
+   "year-round surfers",
+   "people who like cool, wet weather",
+   "tourism and marine work"
   ],
   "travelFit": [
+   "surfing",
    "storm watching",
-   "surfing"
+   "whale watching",
+   "boat trips in Clayoquot Sound",
+   "rainforest walks"
   ],
-  "whoWouldLove": "Ocean-obsessed souls.",
-  "whoMightNot": "Sun lovers; cost-sensitive relocators; anyone whose work or family logistics cannot survive a Highway-4 closure.",
-  "confidence": "high"
+  "whoWouldLove": "People who surf in a thick wetsuit all year, like rain on the roof and forest close by, would rather have cool summers than warm ones, and are content with a small town built around visitors.",
+  "whoMightNot": "Anyone who needs sun and heat, steady specialist medical care or a dependable drive out, and anyone moving without housing already arranged. Long grey spells and a tsunami plan are part of living here.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "tofino-ucluelet-corridor",
+    "label": "Ucluelet, BC",
+    "note": "About 35 km southeast at the other end of the peninsula road, and much the same climate: about 3,060 mm of rain and August afternoons near 19 °C. The difference is the setting, a harbour town of 2,066 people by Barkley Sound instead of Clayoquot Sound."
+   },
+   {
+    "placeId": "qualicum-bc",
+    "label": "Qualicum Beach, BC",
+    "note": "About 109 km east, on the sheltered side of the island where Highway 4 begins: about 1,118 mm of rain a year, afternoons near 24 °C in July and August, and about 65 frost nights against Tofino’s 25."
+   },
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 203 km east-southeast, in the rain shadow: about 755 mm of rain a year, a quarter of Tofino’s. July there brings about 11 mm, against about 64 mm here."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Tofino",
+    "role": "hub",
+    "population": "2,516 (2021)",
+    "note": "District at the tip of the Esowista Peninsula and the end of Highway 4, with the hospital, the harbour and the water taxis for the Sound."
+   },
+   {
+    "name": "Opitsaht",
+    "role": "tribal",
+    "population": "174 (2006)",
+    "note": "Main village of the Tla-o-qui-aht First Nations, on Meares Island about 2 km north across the harbour, believed to have been lived in for at least 2,000 years. Boats are the only way in."
+   },
+   {
+    "name": "Ahousaht (Maaqtusiis)",
+    "role": "tribal",
+    "population": "760 on Flores Island (2021)",
+    "note": "Home community of the Ahousaht First Nation, about 19 km northwest, reached by water taxi or floatplane."
+   },
+   {
+    "name": "Hot Springs Cove",
+    "role": "hamlet",
+    "note": "Small year-round settlement about 35 km northwest on Sydney Inlet, reached by boat or floatplane; its post office closed in 1974."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Take a water taxi to Meares Island",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Old-growth forest with giant cedars, across the harbour from town. The Tla-o-qui-aht declared the island a Tribal Park in 1984 to stop it being logged."
+   },
+   {
+    "label": "Surf Cox Bay or Chesterman Beach",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Beaches between the town and the national park. Winter surf is for experienced surfers and summer is gentler. The water runs 7 to 14 °C, there are no lifeguards at park-area beaches, and rip currents are mapped at Cox Bay."
+   },
+   {
+    "label": "Watch a winter storm",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "November to January are the wettest months, each with more than 400 mm. Stay well back: high tides, big waves and rolling logs are the danger Parks Canada names."
+   },
+   {
+    "label": "Go to the hot springs at Nism̓aakqin Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Ramsay Hot Springs, about 34 km northwest, reached by boat or floatplane, in the park called Maquinna until March 2025. The new name means “our land that we care for” in Nuu-chah-nulth."
+   },
+   {
+    "label": "Look for grey whales",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "Thousands pass on their migration, and the Pacific Rim Whale Festival marks it each March. These are open waters: six people died when a whale-watching boat capsized off Tofino in October 2015."
+   },
+   {
+    "label": "Walk the Wild Side Trail on Flores Island",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A hiking route on the outer side of the island by Ahousaht, about 19 km northwest, reached by water taxi or seaplane from Tofino."
+   },
+   {
+    "label": "Fly to Cougar Annie’s garden",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The restored homestead garden at Boat Basin, cleared from the rainforest after 1915. It is open only on a limited, seasonal basis; check before planning the trip."
+   }
+  ]
  },
  "experience": {
-  "feel": "Tofino feels like the Pacific at full volume — 3300 mm of rain a year, winter storms that shake the windows, and a temperature range so narrow that January and July differ by only about 9°C.",
+  "feel": "Mild, wet and close to the sea. Even in August the average afternoon is only about 19 °C, humidity sits near 86 percent, and fog may hang over the beaches. In November about 447 mm of rain falls in a month and the surf is what you hear.",
   "seasons": {
-   "winter": "Storm season — afternoons near 7°C, nights near 3°C, and some of the continent's most dramatic wave-watching as 10 m swells hammer the outer coast. Rain is constant and the forest is soaked green.",
-   "spring": "Still wet but brightening — surf season ramps up, whale migrations pass offshore, and the first dry-ish stretches appear in late May.",
-   "summer": "Cool and fog-prone — highs near 17°C, damp mornings, and long evenings on the beach that feel more like autumn than summer anywhere else.",
-   "autumn": "The second storm season — rainfall surges again in October and November, the town quiets after tourist peak, and the rainforest returns to its default state of perpetual drizzle."
+   "winter": "Afternoons near 8 °C, nights near 3 °C and about 1,130 mm of rain from December to February. Storms roll in one after another, and people come to watch. Snow is rare and brief: the airport averaged about 33 cm a year in 1981–2010.",
+   "spring": "Afternoons climb from about 10 °C in March to 15 °C in May while the monthly rain falls from about 343 mm to 125 mm. Grey whales pass offshore on their migration, and the town celebrates them in March.",
+   "summer": "Cool and often foggy, about 18 °C by day and 11 °C at night. July is the driest month and still brings about 64 mm. This is the crowded season, and in dry years the one when water runs short.",
+   "autumn": "September is still gentle, near 18 °C in the afternoon. Then the rain comes back hard: about 343 mm in October and 447 mm in November, the wettest month of the year."
   },
-  "travelerFit": "Visitors come for storm-watching, surfing, whale watching, and the raw outer-coast experience that no sheltered inner-coast town can replicate.",
-  "residentFit": "It rewards surfers, rainforest people, and ocean-obsessed souls who can tolerate Highway 4 washouts, tourism-driven housing costs, and mainland medical access.",
-  "texture": "A genuine hyper-maritime life on the edge of the continent — the main things to weigh are relentless rain, extreme housing pressure, and a single road in that closes when the coast erodes."
+  "travelerFit": "Tofino suits visitors who come for surf, storms, whales and boat trips into Clayoquot Sound and who pack for rain in any month. Book early for summer, and check Highway 4 before the drive.",
+  "residentFit": "It suits people with work and housing lined up who want surf and forest at the door. Everyday care is available at the town’s hospital; bigger needs mean Port Alberni, about 124 km by road, or beyond.",
+  "texture": "A small town hosts very large numbers of visitors, on one road and a limited water supply. Highway 4 was shut to general traffic for nearly three days in January 2020 and for more than two weeks in June 2023. Winters are dark and wet, and the low beaches lie in the path of a tsunami."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Tofino A 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Tofino A (GHCN-Daily CAN01038205, about 13 km away, 32 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Tofino A",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Airport station. Precipitation 3,271 mm and snowfall 33 cm a year; about 48 nights a year at or below freezing; record gust 130 km/h.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=tofino&searchMethod=contains&climate_id=1038205&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada — Pacific coast profiles",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — daily data, Tofino A, 2021",
+    "kind": "eccc",
+    "note": "35.0 °C on 27 June 2021; −10.0 °C on 27 December 2021; about 860 mm in November 2021, with one day missing. 28 June 2021 is also missing.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2021&Month=1&Day=1&timeframe=2&submit=Download+Data"
    },
    {
-    "label": "Canadian Disaster Database — Pacific coastal storm context",
+    "label": "ECCC — daily data, Tofino A, 2018",
+    "kind": "eccc",
+    "note": "231.0 mm on 28 January 2018.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2018&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — hourly observations, Tofino A, August 2010",
+    "kind": "eccc",
+    "note": "One of the monthly files behind the fog-day and smoke counts for 1998–2013; change the year and month for the others.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2010&Month=8&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Tofino A, 1942–2023",
+    "kind": "noaa",
+    "note": "Daily file used to rank the 2018 rain day.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038205.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Ucluelet Kennedy Camp",
+    "kind": "noaa",
+    "note": "193.8 mm on 28 January 2018, which supports the Tofino reading.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Vancouver Intl A",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=vancouver&searchMethod=contains&climate_id=1108447&dispBack=0"
+   },
+   {
+    "label": "Parks Canada — Surfing, Pacific Rim National Park Reserve",
     "kind": "other",
-    "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/cndn-dsstr-dtbs/index-en.aspx"
+    "note": "Water temperature, season and beach hazards.",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/surf"
+   },
+   {
+    "label": "Parks Canada — Safety and guidelines, Pacific Rim National Park Reserve",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/securite-safety"
+   },
+   {
+    "label": "Parks Canada — Rainforest in Canada! Where?",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/foret-pluviale-rainforest"
+   },
+   {
+    "label": "Parks Canada — Discover the seashore (upwelling and summer fog)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/littoral-marin-shoreline"
+   },
+   {
+    "label": "Wikipedia — Tofino (history, water, transport, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tofino"
+   },
+   {
+    "label": "Wikipedia — Clayoquot Sound",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clayoquot_Sound"
+   },
+   {
+    "label": "Wikipedia — Clayoquot protests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clayoquot_protests"
+   },
+   {
+    "label": "Wikipedia — Clayoquot Sound Biosphere Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clayoquot_Sound_Biosphere_Reserve"
+   },
+   {
+    "label": "Wikipedia — Tla-o-qui-aht First Nations",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tla-o-qui-aht_First_Nations"
+   },
+   {
+    "label": "Wikipedia — Opitsaht",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Opitsaht"
+   },
+   {
+    "label": "Wikipedia — Ahousaht First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ahousaht_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Flores Island (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Flores_Island_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Meares Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meares_Island"
+   },
+   {
+    "label": "Wikipedia — Lone Cone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lone_Cone"
+   },
+   {
+    "label": "Wikipedia — Hot Springs Cove",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hot_Springs_Cove"
+   },
+   {
+    "label": "Wikipedia — Nism̓aakqin Marine Provincial Park and Protected Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maquinna_Marine_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Tonquin (1807 ship)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)"
+   },
+   {
+    "label": "Wikipedia — Cougar Annie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cougar_Annie"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 4",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4"
+   },
+   {
+    "label": "Wikipedia — Tofino–Long Beach Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tofino-Long_Beach_Airport"
+   },
+   {
+    "label": "Wikipedia — Port Alberni (hospital, climate)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Alberni"
+   },
+   {
+    "label": "Wikipedia — Ucluelet (census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ucluelet"
+   },
+   {
+    "label": "Wikipedia — Vancouver Island (rain shadow)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vancouver_Island"
+   },
+   {
+    "label": "Wikipedia — Biogeoclimatic zones of British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biogeoclimatic_zones_of_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Podzol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Podzol"
+   },
+   {
+    "label": "Wikipedia — 1700 Cascadia earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake"
+   },
+   {
+    "label": "Wikipedia — 1964 Alaska earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
+   },
+   {
+    "label": "District of Tofino — Water system update: planning for long-term supply (search result)",
+    "kind": "other",
+    "url": "https://tofino.ca/water-system-update-planning-for-long-term-supply/"
+   },
+   {
+    "label": "District of Tofino — Tsunami evacuation brochure (search result)",
+    "kind": "other",
+    "url": "https://tofino.ca/wp-content/uploads/2021/12/Tsunami-Evacuation-Brochure.pdf"
+   },
+   {
+    "label": "Capital Daily — The one thing that could save Tofino (2018 evacuation study) (search result)",
+    "kind": "other",
+    "url": "https://www.capitaldaily.ca/news/tofino-tsunami-evacuation-tower-big-one-earthquake-seismic"
+   },
+   {
+    "label": "Government of British Columbia — Highway 4 reopening, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://news.gov.bc.ca/releases/2023MOTI0087-001015"
+   },
+   {
+    "label": "CBC — Tofino, Ucluelet cut off after rock-blasting mishap, January 2020 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/tofino-ucluelet-highway-4-road-construction-rock-blasting-1.5437531"
+   },
+   {
+    "label": "Government of British Columbia — Highway 4 at Kennedy Hill, January 2020 (search result)",
+    "kind": "other",
+    "url": "https://news.gov.bc.ca/releases/2020TRAN0012-000118"
+   },
+   {
+    "label": "District of Tofino — Limits to Growth policy (search result)",
+    "kind": "other",
+    "url": "https://tofino.ca/?p=10231"
+   },
+   {
+    "label": "Government of British Columbia — Change in sea level in B.C., 1910–2014 (search result)",
+    "kind": "other",
+    "url": "https://www.env.gov.bc.ca/soe/indicators/climate-change/sea-level.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Tofino sunset blue hour.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Tofino_sunset_blue_hour.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport station about 13 km southeast (32 overlapping years); the validation is rated high and no correction was needed. The airport’s 1981–2010 normals are about 7 percent wetter (3,271 mm) and count more frost, about 48 nights a year against 25 in the grid for the town. Those normals are the latest that opened with figures; the 1991–2020 page for this station showed none. Fog and smoke counts are the editor’s tally of the airport’s hourly weather reports for 1998–2013. The hardiness zone, 9a, is an estimate on the US scale from the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport; it is not Canada’s federal zone. Soil texture and pH are estimates, risk levels and scores are editorial, and the highway closures, the tsunami-evacuation height and times, the District’s water planning and the sea-level trend rest on search results and not on opened pages. The airport’s daily file has no reading for 28 June 2021, when the published record of 35.4 °C was set.",
   "climateChange": {
-   "outlook2050": "Warmer winters; possibly slightly drier summers.",
-   "outlook2100": "Sea level rise is the defining issue.",
+   "outlook2050": "No projection made for Tofino is used here. In the measured record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 and the year’s rain was about 2.4 percent lower, which is within ordinary variation. The nearer concern is supply: the District’s Water Master Plan calls for another water source and more treatment capacity by 2043.",
+   "outlook2100": "Sea level is the long question. The land here is rising, and the Tofino gauge fell by about 12.4 cm per century over 1910–2014 while other gauges in the province rose. If the ocean rises faster than the land, that advantage goes, and one study finds that a great earthquake could suddenly drop the coast here by 1 to 2 m.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Local sea level",
+     "direction": "mixed",
+     "note": "Down about 12.4 cm per century at the Tofino gauge over 1910–2014, because the land is rising; global sea level is going the other way."
     },
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Margin in the summer water supply",
+     "direction": "down",
+     "note": "The District’s Water Master Plan finds a deficit in the raw water supply."
+    },
+    {
+     "variable": "Summer afternoon warmth",
+     "direction": "up",
+     "note": "About 0.2 °C warmer in 1996–2025 than in 1991–2020 in the grid record."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "About 2.4 percent lower in 1996–2025 than in 1991–2020, a small change on a very wet base."
     }
    ],
-   "resilienceNote": "Hyper-maritime climate buffers heat extremes excellently."
+   "resilienceNote": "The cold ocean is a strong brake on heat, and even the June 2021 heat dome lasted only days here. The weak points are the things a small town depends on: one highway over steep ground, a water supply that has failed in drought, and hotels and homes close to the beaches."
   },
   "deepSections": [
    {
     "id": "tofino-open-pacific",
-    "title": "Open-Pacific exposure",
+    "title": "Rain straight off the Pacific",
     "paragraphs": [
-     "Tofino faces the Pacific without the inner-coast buffers that protect Vancouver, Victoria, or the Gulf Islands. Winter storms arrive with long fetch, high wave energy, and enough moisture to make rainforest the default vegetation.",
-     "The same exposure that makes storm-watching dramatic also keeps summer heat muted. Air has recently crossed cold water before it reaches town."
+     "Tofino faces the ocean with no mountains to the west, and the island’s high ground stands behind it. Winter storms cross the town first and rise over the peaks after that. The grid record gives about 3,050 mm a year, with about 447 mm in November alone. On the far side of the island, Qualicum Beach gets about 1,118 mm and Victoria about 755 mm.",
+     "Averages hide the big days. On 28 January 2018 the airport recorded 231 mm, the most for any day in a station file that runs from 1942 to June 2023, and a gauge near Ucluelet caught about 194 mm on the same date. In the airport’s 1981–2010 normals, about 208 days a year have measurable precipitation and about 44 bring 25 mm or more.",
+     "Summer is a real change. From June to August the total is about 252 mm, July averages about 64 mm, and the longest dry spell of an average year runs about 22 days. That is enough for a forest this wet, but the town’s reservoirs have to carry it through the same weeks that bring the most visitors."
     ]
    },
    {
-    "id": "tofino-rainforest-water",
-    "title": "Rainforest hydrology and soil",
+    "id": "tofino-cold-water-and-fog",
+    "title": "Cold water and August fog",
     "paragraphs": [
-     "High rainfall, acidic organic soils, and conifer canopy produce a water-rich landscape that is excellent for rainforest species and poor for drought-loving plants. Drainage and root disease matter more than irrigation for many home gardens.",
-     "When looking at land, check the stability of the slope and the access in the wet season."
+     "The sea sets the temperature. Parks Canada puts the water at 7 to 14 °C, summer included, and describes upwelling that carries nutrient-rich water into the shallows. Air that has crossed that water stays cool. August, the warmest month, averages about 19 °C in the afternoon and 12 °C at night, and winter nights average just under 3 °C.",
+     "Fog is the other result. In the airport’s hourly reports for 1998–2013, observers noted fog at some point on about 22 days of an average August, against about 15 days in January. It is commonest in the morning, when it can hold up flights. The 1981–2010 normals give about 227 hours of bright sunshine in July and about 57 in December.",
+     "Small distances matter on the frost side too. The airport lies about 13 km down the coast, and its 1981–2010 normals count about 48 nights a year at or below freezing. The grid for the town shows about 25. The periods and methods differ, so the gap is a hint about local ground, not a measurement of it."
     ]
    },
    {
-    "id": "tofino-heat-resilience",
-    "title": "Cool in a heat wave, exposed in a storm",
+    "id": "tofino-one-road-one-supply",
+    "title": "One road, one water supply, one warning",
     "paragraphs": [
-     "Tofino stays cool when the rest of the region is hot. Even regional heat events arrive diluted by ocean air compared with inland Vancouver Island or the Lower Mainland.",
-     "The cool air comes with exposure to storms, erosion and tsunami. August afternoons average 19°C, and the year's rain comes to about 3000 mm."
+     "Until 1959 people reached Tofino by boat, by air or on a gated logging road. Highway 4 changed that, but it is still the only way to drive in, winding past Kennedy Lake and over Sutton Pass. A blast on Kennedy Hill damaged it in January 2020 and cut the coast off to general traffic for nearly three days. In June 2023 a wildfire at Cameron Lake, on the far side of Port Alberni, closed it from the 6th to the 23rd.",
+     "The town’s water comes from reservoirs on Meares Island, fed by rain on the slopes around them. In August 2006 the supply ran short in a severe drought, and the mayor ordered a total ban on use. Storage and treatment were added, yet the District still reports more demand than supply. In 2026 the District said new or larger connections must fit what the system can supply. Ask about this before buying land.",
+     "The third constraint is under the sea. The Cascadia fault last broke in a great earthquake on 26 January 1700, and one study puts Tofino at risk of dropping 1 to 2 m in another. The District’s brochure sets 20 m above sea level as the height to reach, and its evacuation map shows the zones and assembly areas. Anyone choosing a house near the beaches should walk the route first."
     ]
    }
   ]
  },
  "history": {
-  "why": "Nothing stands between Tofino and the open North Pacific. Winter storms arrive with open-ocean fetch, orographic lift on Vancouver Island's spine, and no rain-shadow shelter. Annual precipitation exceeds 3000 mm. January and July mean highs differ by only about 9°C because the ocean sets the thermostat. Victoria, in the Olympic lee, is a different climate class; even Ucluelet, a short drive south, is slightly more inlet-sheltered. The hyper-maritime pattern is the whole story, not a scenic overlay. Storm surge, Highway 4 closures, and housing cost are how that story is lived.",
-  "immersive": "A winter afternoon on Chesterman Beach is wind, salt, and a sky that does not so much rain as occupy the air. Swells stack against the outer reefs; Sitka spruce lean inland; the temperature sits in a narrow band that makes January feel less like a Canadian winter than a long, loud March. Summer is cool and often fog-bound, the ocean still in charge. People come for surf and storm-watching, then discover that errands, school, and clinic visits all run through a single mountain highway that washes out. The rainforest is not a backdrop. It is the hydrology made visible, dripping from every surface, filling ditches, and reminding anyone who gardens that drainage matters more than drought.",
+  "why": "Tofino sits at the tip of a low peninsula with the open Pacific to the west and the mountains of Vancouver Island behind it. Storms arrive with their rain intact, so the town gets about 3,050 mm a year, four times as much as Victoria in the rain shadow. The ocean keeps the seasons close together: afternoons average about 8 °C in January and 19 °C in August, and frost is light. In summer the cold sea sends in fog instead of heat. The rest of life here follows from the same position: rainforest to the water’s edge, surf all year, one road out, and a coast that has to plan for tsunamis.",
+  "immersive": "Chesterman Beach on a January afternoon is grey water, grey sky and about 8 °C. Rain comes in on the wind, and big waves can lift the logs along the tideline, so the place to watch is well back. By August the same beach may spend the morning in fog, with surfers in thick wetsuits because the water is still cold. Turn around and the other Tofino is a short way off: a sheltered harbour with floatplanes, water taxis to Ahousaht and Hot Springs Cove, and Lone Cone rising beyond Opitsaht across the water. The town has its own hospital, and the one that serves the wider west coast is over the mountains in Port Alberni. The forest takes the rain without fuss. The road and the town’s reservoirs have a harder time with it, too much in November and too little in a dry August.",
   "seasons": {
-   "summer": "Cool, misty and occasionally glorious — afternoons near 18°C, nights around 11°C, and mornings that often begin in thick sea fog that may or may not burn off by noon. Rain eases off, but drizzle is never far away. When the sun breaks through, the long beaches fill with surfers, the rainforest steams, and grey whales feed just offshore."
+   "summer": "Cool, often misty, and the busiest time of year. Afternoons average about 18 °C and nights about 11 °C, and fog is common in the mornings. July brings about 64 mm of rain, the least of any month. On clear days the beaches fill with surfers, and boats leave the harbour for whales, bears and the hot springs."
   },
   "contrasts": [
    {
-    "label": "Port Alberni (≈90 km E, at the head of an inlet)",
-    "note": "Inland behind the mountains, summer afternoons can run 10°C warmer, and the town gets far less fog."
+    "label": "Port Alberni (≈81 km E, at the head of an inlet)",
+    "note": "Behind the mountains and away from the cold sea. In the 1981–2010 normals its August afternoons average about 25.5 °C, roughly 6 °C warmer than at Tofino’s airport, and it gets about 1,907 mm of precipitation a year against 3,271 mm."
    },
    {
-    "label": "Vancouver (≈190 km E, across the Strait of Georgia)",
-    "note": "Sheltered by Vancouver Island, Vancouver gets less than half of Tofino's rain and noticeably warmer summers."
+    "label": "Vancouver (≈203 km E, across the Strait of Georgia)",
+    "note": "Sheltered by Vancouver Island. Its airport records about 1,189 mm of precipitation a year (1981–2010), against 3,271 mm at Tofino’s, and its summers are warmer."
    }
   ],
   "history": [
-   "In June 1811 the Tonquin, a ship sent by the New York fur magnate John Jacob Astor to trade for sea-otter pelts, anchored in Clayoquot Sound near today's Tofino. Its captain, Jonathan Thorn, was a hot-tempered naval officer with little patience for bargaining. When a Tla-o-qui-aht chief pressed him over prices, Thorn lost his temper and struck him in the face with a pelt. The next morning, warriors came aboard as if to trade, then attacked, killing most of the crew. The following day, as people swarmed over the ship to loot it, the Tonquin blew up in a huge explosion — probably set off by a wounded crewman who lit the gunpowder magazine — killing many of those on board. The wreck has never been conclusively found.",
-   "Clayoquot Sound, a maze of inlets, islands and rainforest on the west coast of Vancouver Island, is the territory of the Tla-o-qui-aht and other Nuu-chah-nulth nations, who have lived here for thousands of years, hunting whales from cedar canoes, fishing salmon and herring and building great plank houses. Spanish explorers named the area after the hydrographer Vicente Tofiño in 1792. Settlers from Norway, Britain, China and Japan arrived in the 1890s to fish and log, but the area stayed remote until a gravel road was pushed through from the east coast of the island in 1959.",
-   "In the 1960s and 1970s, surfers and counterculture drifters discovered the long beaches south of Tofino, and in 1970 Pacific Rim National Park Reserve was created to protect them. In 1984 the Tla-o-qui-aht declared Meares Island, across the harbour from Tofino, a tribal park to stop it being logged. In the summer of 1993, protesters blockaded logging roads in Clayoquot Sound to stop the clear-cutting of ancient forests; more than 800 people were arrested, at the time the largest act of civil disobedience in Canadian history. In 2000 the sound became a UNESCO biosphere reserve, and Tofino is now Canada's surfing capital."
+   "Clayoquot Sound belongs to the territories of Nuu-chah-nulth nations: the Hesquiaht in the north, the Ahousaht in the middle and the Tla-o-qui-aht in the south. People have lived here for thousands of years, on salmon, whales and cedar, and Opitsaht, across the harbour from Tofino, is believed to have been occupied for at least 2,000. The Tla-o-qui-aht grew out of smaller groups around Kennedy Lake who joined to take the Esowista Peninsula, where the town now stands.",
+   "The sea-otter trade brought ships and trouble. In 1792 the American captain Robert Gray had Opitsaht, with about 200 carved houses, destroyed by his ship’s cannon. In June 1811 the Tonquin, owned by John Jacob Astor’s Pacific Fur Company, anchored in the Sound. Its captain, Jonathan Thorn, struck the elder Nookamis in the face with a pelt. Warriors killed most of the crew on 15 June, and the next day the ship’s powder magazine exploded, killing perhaps 100 people who had come aboard.",
+   "Galiano and Valdés named Tofino Inlet in 1792 for the Spanish admiral Vicente Tofiño, who had taught Galiano mapmaking. A trading post opened on Stubbs Island in 1854, and settlers of English, Scottish and Norwegian descent came to the peninsula from the 1890s. The town took its name from the inlet; the post office opened in 1909 and the municipality was formed in 1932. A residential school for Indigenous children opened on Meares Island in 1900, and the government moved it to Tofino in 1971.",
+   "The road from Port Alberni opened to the public on 22 August 1959, and surfers and young travellers followed it to the beaches. Pacific Rim National Park opened next door in 1971. In 1993, after the province allowed logging on 62 percent of Clayoquot Sound, thousands came to block the trucks at the Kennedy River Bridge. Clayoquot Sound became a UNESCO biosphere reserve in 2000, and tourism has since replaced fishing and logging as the town’s main work."
   ],
-  "deepTitle": "Surf and rainforest",
+  "deepTitle": "Furs, cedar, blockades",
   "deep": [
-   "The fate of the Tonquin became one of the most famous stories of the Pacific fur trade. Most of what is known comes from an interpreter from the Quinault nation who survived and told the story later. The disaster ended Astor's plans to dominate the trade on the northwest coast, and for decades few European ships ventured into Clayoquot Sound.",
-   "The protests of 1993, known as the War in the Woods, began after the British Columbia government decided to allow logging in two-thirds of Clayoquot Sound. Protesters gathered at the Kennedy River bridge every morning to block the logging trucks, and the arrests drew international attention. The government later created a scientific panel that recommended more careful logging, and much of the sound's old-growth forest now stands protected.",
-   "Tofino's rainforest is home to giant western red cedars, some more than a thousand years old, and Sitka spruces that rise more than 70 m. The forest floor is thick with moss and ferns, and the trees drip with rain for much of the year. Meares Island's Big Tree Trail leads visitors to some of the largest cedars in the world.",
-   "Winter storms along the outer coast are so spectacular that storm watching has become a tourist season of its own. Waves 6 m high or more come crashing against the rocks at Cox Bay and Chesterman Beach, and visitors gather in hotels with big windows to watch. Tofino's surf is best in the stormy months, when the swells roll in from the open Pacific."
+   "What is known of the Tonquin’s end comes from one man, Joseachal, a Quinault interpreter who survived, made his way back to Fort Astoria and told the story there. The crew had tried to buy pelts at a rate the Tla-o-qui-aht thought too low, and Thorn lost his temper. The ship’s name survives at Tonquin Beach in Tofino. In 2003 an anchor of the right type was raised from Templar Channel, just south of the town; it may be the ship’s.",
+   "By the 1930s nearly one hundred Japanese Canadians lived in Tofino, more than a third of the town, many of them fishing families from Steveston. After Pearl Harbor the federal government seized their boats. On 15 March 1942, ninety-five people were taken from the government wharf aboard the steamer Princess Maquinna, and none came back to live. In 1947 the council passed a resolution meant to keep “orientals” out. The mayor formally apologized in 2019.",
+   "The fight over the forest began on Meares Island, where the province had approved logging in 1983. On 21 April 1984 the chief councillor Moses Martin declared the island a Tribal Park, and that November a flotilla kept a logging crew from landing. In 1985 the BC Court of Appeal halted the logging until Indigenous title claims were settled. Since June 2024 two conservancies have covered a large part of the island.",
+   "The summer of 1993 is remembered as the War in the Woods. Protesters gathered at the Kennedy River Bridge each morning; 309 were arrested on 9 August alone, and one count puts the total at 932. Many loggers in Tofino and Ucluelet saw their living at stake, and more than 5,000 people joined a rally for them. A scientific panel later proposed an end to clear-cutting in the Sound, and by 1997 logging had fallen to about a tenth of its 1991 volume.",
+   "At Boat Basin, near the northern end of the Sound, Ada Annie Rae-Arthur settled in 1915 and stayed for more than 65 years. She cleared about 2 ha of rainforest, planted a garden, sold bulbs by mail, ran a store and post office, and shot cougars for the bounty, which gave her the name Cougar Annie. Her supplies came on the Princess Maquinna. A friend, Peter Buckland, spent nearly fifteen years restoring the garden after her death in 1985."
   ]
  },
  "hero": {
   "file": "Tofino sunset blue hour.jpg",
-  "alt": "Pink blue-hour sky over the tidal flats and forested islets of Tofino"
+  "alt": "Dusk at Tofino, British Columbia, photographed on 26 June 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 3,050 mm a year, about three-quarters from October to March; more than 400 mm in each of November, December and January; summer afternoons about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 3048.1; Nov 447.4, Dec 415, Jan 441.9; summer meanHighC 18.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons near 8 °C and nights near 3 °C with about 1,130 mm; July about 64 mm; October about 343 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.1, meanLowC 2.7, precipMm 1129.7; July 63.7; October 342.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 640 growing degree days, 247 frost-free days, a coldest night near −4.4 °C and a dry spell of about 22 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 639; frostFreeDays 247; coldestNightOfAnAverageYearC -4.4; longestDrySpellDays 22.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Qualicum Beach about 1,118 mm and 65 frost nights; Victoria about 755 mm, July about 11 mm; Ucluelet about 3,060 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "qualicum-bc precipMm 1117.6, frostDays 64.7; victoria-bc precipMm 755.1, July 10.6; corridor precipMm 3061.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "231 mm at the airport on 28 January 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2018&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "TOFINO A 2018-01-28 Total Precip (mm) 231.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "35.0 °C on 27 June 2021 and 18.5 °C on 29 June; −10.0 °C on 27 December; about 860 mm in November with one day missing",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2021&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "2021-06-27 Max Temp 35.0; 2021-06-29 Max Temp 18.5; 2021-12-27 Min Temp -10.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "The published record high is 35.4 °C on 28 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+    "quote": "The highest temperature ever recorded in Tofino was",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Record gust 130 km/h on 13 December 1968; 3,271 mm and 33 cm of snow a year in 1981–2010; about 48 nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=tofino&searchMethod=contains&climate_id=1038205&dispBack=0",
+    "quote": "Maximum Gust Speed (km/h) 129 111 108 95 90 80 80 74 113 113 117 130",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "231 mm is the largest daily total in the station file from 1942 to June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038205.csv",
+    "quote": "TOFINO A, BC CA; 2018-01-28; PRCP 2310 (largest value in the file)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "About 194 mm near Ucluelet on the same date",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv",
+    "quote": "UCLUELET KENNEDY CAMP, BC CA; 2018-01-28; PRCP 1938",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Fog noted on about 22 days of an average August and 15 of an average January, 1998–2013; no smoke July to September (recounted from the 64 monthly files)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=277&Year=2010&Month=8&Day=1&timeframe=1&submit=Download+Data",
+    "quote": "Weather column contains Fog on 22 days in August 2010",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Water from 7 to 14 °C, no lifeguards, winter surf for experienced surfers",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/surf",
+    "quote": "Winter surf conditions tend to be for experienced surfers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Hurricane-force winds, prolonged heavy rain and rolling logs",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/securite-safety",
+    "quote": "Extreme weather conditions include prolonged and heavy rainfall, hurricane force winds and dense, wet fog",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Upwelling carries nutrient-rich water into the shallows",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/nature/littoral-marin-shoreline",
+    "quote": "Upwelling currents bring nutrient-rich water to shallower areas",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The August 2006 drought brought a total ban on water use and closed hotels and restaurants over Labour Day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+    "quote": "a severe drought forced mayor John Fraser to declare a total water-use ban",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The Water Master Plan finds a raw-water deficit",
+    "verdict": "supported",
+    "sourceUrl": "https://tofino.ca/water-system-update-planning-for-long-term-supply/",
+    "quote": "identifies a deficit in the District's current raw water supply",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Highway 4 closed from 6 to 23 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2023MOTI0087-001015",
+    "quote": "closed since June 6 due to the Cameron Bluffs wildfire near Port Alberni",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The 23 January 2020 blast at Kennedy Hill damaged Highway 4 and cut off Tofino and Ucluelet",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2020TRAN0012-000118",
+    "quote": "an unexpectedly large volume of rock onto rain-saturated ground",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "20 m above sea level is the height the District sets for evacuation",
+    "verdict": "supported",
+    "sourceUrl": "https://tofino.ca/wp-content/uploads/2021/12/Tsunami-Evacuation-Brochure.pdf",
+    "quote": "20 metres above sea level as the recommended tsunami evacuation elevation",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Most people at the three beaches would need more than 20 minutes to get out, in a 2018 modelling study",
+    "verdict": "supported",
+    "sourceUrl": "https://www.capitaldaily.ca/news/tofino-tsunami-evacuation-tower-big-one-earthquake-seismic",
+    "quote": "would require more than 20 minutes to escape",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Tofino is at risk of a 1 to 2 m drop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+    "quote": "It postulated that cities on the west coast of Vancouver Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Highway 4 is 162 km long and passes central Port Alberni at km 37.74, about 124 km from Tofino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4",
+    "quote": "Highway 4 western terminus; km=161.60; Gertrude Street – City Centre km=37.74",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Population 2,516 in 2021, up from 1,967; 1,205 private dwellings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+    "quote": "living in 945 of its 1,205 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "West Coast General Hospital in Port Alberni serves Tofino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Alberni",
+    "quote": "provides services to west coast communities like Bamfield, Tofino, and Ucluelet",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Maquinna park was renamed Nism̓aakqin in March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maquinna_Marine_Provincial_Park",
+    "quote": "The Maquinna Marine Park was renamed Nism̓aakqin Park in March 2025",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Gray had Opitsaht destroyed by ship’s cannon; about 200 carved houses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Opitsaht",
+    "quote": "the village contained 200 ornately carved buildings typical of Nuu-chah-nulth villages",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Thorn struck Nookamis with a pelt; the ship blew up on 16 June 1811",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)",
+    "quote": "the explosion may have killed more than 100 natives",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Ninety-five Japanese Canadians were taken away on 15 March 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+    "quote": "were evacuated from the government wharf aboard the coastal steamer",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "More than 5,000 people joined the rally for the loggers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clayoquot_protests",
+    "quote": "More than 5,000 people came to support the workers and logging community",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Peter Buckland spent nearly fifteen years restoring Cougar Annie’s garden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cougar_Annie",
+    "quote": "spent nearly fifteen years restoring the garden",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "The average coldest night of the year points to zone 9a on the US scale",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual: coldestNightOfAnAverageYearC -4.4; validation confidence high",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Tofino has a small hospital, a busy visitor economy, too little water in dry summers, and one road out, which has closed for days at a time.",
+    "now": "Tofino has its own hospital, a busy visitor economy, a water supply that has run short in drought, and one road out, which was shut for more than two weeks in June 2023.",
+    "why": "No opened page calls the hospital small; the water statement now matches the documented 2006 shortage; the closure is dated."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "the Cameron Lake Bluffs wildfire near Port Alberni closed Highway 4",
+    "now": "the Cameron Bluffs wildfire, east of Port Alberni, closed Highway 4",
+    "why": "The provincial release names it the Cameron Bluffs wildfire; the position explains which part of the road was shut."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Reservoirs and a treatment plant were added later, but the District’s Water Master Plan still finds a deficit in raw water, and a Stage 1 conservation notice took effect on 12 May 2026.",
+    "now": "Reservoirs and a treatment plant were added later, but the District’s Water Master Plan still finds a deficit in raw water. Check the District’s current water-use rules, because they change with the season.",
+    "why": "The search now also returns a District notice titled “Water Conservation Stage 1 Lifted”, so the May 2026 notice was out of date and misleading."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the airport reached 35.0 °C on 27 June 2021, and two days later its high was 18.5 °C.",
+    "now": "the airport reached 35.0 °C on 27 June 2021, and the published record is 35.4 °C the next day. On 29 June its high was 18.5 °C.",
+    "why": "Wikipedia gives the all-time record as 35.4 °C on 28 June 2021, the day missing from the daily file; leaving it out understated the peak."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Prevailing air comes off the ocean, and the airport’s weather observers logged no smoke at all",
+    "now": "The airport’s weather observers logged no smoke at all",
+    "why": "No opened page was cited for the prevailing wind; the smoke count was recomputed from the hourly files and is right."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "could send a tsunami and drop this coast by 1 to 2 m. The District advises going to ground at least 20 m above the sea. In a 2018 study most people at Chesterman Beach, Cox Bay and MacKenzie Beach needed more than 20 minutes to get out.",
+    "now": "could send a tsunami, and one study puts Tofino at risk of sinking 1 to 2 m against the sea. The District’s evacuation brochure sets 20 m above sea level as the height to reach. A 2018 modelling study found most people at Chesterman Beach, Cox Bay and MacKenzie Beach would need more than 20 minutes to get out.",
+    "why": "Attributed: the 1 to 2 m comes from a study cited by Wikipedia, the 20 m from the District brochure, and the 20 minutes from computer modelling, not a drill."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The airport, about 11 km southeast,",
+    "now": "The airport, about 13 km southeast,",
+    "why": "Computed 12.6 km from the coordinates; the file also said 13 km elsewhere and now agrees with itself."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "12.5 km,",
+    "now": "about 13 km away,",
+    "why": "Same distance written one way."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "12.5 km southeast",
+    "now": "about 13 km southeast",
+    "why": "Same distance written one way."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the water, highway, tsunami-evacuation, housing and sea-level details rest on search results and not on opened pages.",
+    "now": "the highway closures, the tsunami-evacuation height and times, the District’s water planning and the sea-level trend rest on search results and not on opened pages. The airport’s daily file has no reading for 28 June 2021, when the published record of 35.4 °C was set.",
+    "why": "Matches what the text still uses."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "and a great earthquake could drop the coast by 1 to 2 m in minutes.",
+    "now": "and one study finds that a great earthquake could suddenly drop the coast here by 1 to 2 m.",
+    "why": "Attributed to the study; “in minutes” was not in the source."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "creeks that run low in August, and beaches with houses and hotels at tsunami level.",
+    "now": "a water supply that has failed in drought, and hotels and homes close to the beaches.",
+    "why": "No source describes creeks running low; the 2006 shortage is documented."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The District cites drier and busier summers, and its master plan finds a raw-water deficit.",
+    "now": "The District’s Water Master Plan finds a deficit in the raw water supply.",
+    "why": "The repeat search confirmed the deficit, not the wording about drier and busier summers."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "and barely enough for a town that lives on creeks and fills with visitors at the same time.",
+    "now": "but the town’s reservoirs have to carry it through the same weeks that bring the most visitors.",
+    "why": "No source for “lives on creeks”; the supply is stored in reservoirs on Meares Island."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "and describes upwelling that brings deep, nutrient-rich water toward the shore.",
+    "now": "and describes upwelling that carries nutrient-rich water into the shallows.",
+    "why": "The page says “nutrient-rich water to shallower areas”; it does not say deep."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The town’s water comes from creeks on Meares Island.",
+    "now": "The town’s water comes from reservoirs on Meares Island, fed by rain on the slopes around them.",
+    "why": "The Clayoquot protests article says the water is sourced from reservoirs fed by rain in the watershed."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "It limited new development from December 2024 and repealed that policy in February 2026, while keeping controls on new connections.",
+    "now": "In 2026 the District said new or larger connections must fit what the system can supply. Ask about this before buying land.",
+    "why": "The February 2026 repeal could not be confirmed; the District’s March 2026 post supports the connection test."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and the coast here could drop 1 to 2 m in the next one. The District sends people to ground at least 20 m above the sea, with the community hall as its safe place. Anyone",
+    "now": "and one study puts Tofino at risk of dropping 1 to 2 m in another. The District’s brochure sets 20 m above sea level as the height to reach, and its evacuation map shows the zones and assembly areas. Anyone",
+    "why": "A repeat search did not confirm the community hall as the assembly point, a safety fact people would act on; readers are sent to the District’s map."
+   },
+   {
+    "field": "history.immersive",
+    "was": "The hospital that serves the whole west coast is over the mountains in Port Alberni.",
+    "now": "The town has its own hospital, and the one that serves the wider west coast is over the mountains in Port Alberni.",
+    "why": "The old line read as if Tofino had no hospital."
+   },
+   {
+    "field": "history.immersive",
+    "was": "The ditches, the road and the town’s reservoirs have a harder time with it,",
+    "now": "The road and the town’s reservoirs have a harder time with it,",
+    "why": "No source for the ditches."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "cutting off Tofino and Ucluelet for about two days",
+    "now": "cutting off Tofino and Ucluelet to general traffic for nearly three days",
+    "why": "The blast was early on Thursday 23 January and general single-lane traffic resumed on the evening of Saturday 25 January; only limited essential travel was let through before that."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Highway 4 closed for about two days in January 2020",
+    "now": "Highway 4 was shut to general traffic for nearly three days in January 2020",
+    "why": "The blast was early on Thursday 23 January and general single-lane traffic resumed on the evening of Saturday 25 January; only limited essential travel was let through before that."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "cut the coast off for about two days",
+    "now": "cut the coast off to general traffic for nearly three days",
+    "why": "The blast was early on Thursday 23 January and general single-lane traffic resumed on the evening of Saturday 25 January; only limited essential travel was let through before that."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "Its council adopted a Limits to Growth policy in December 2024, and in 2026 the District said new or larger connections",
+    "now": "In 2026 the District said new or larger connections",
+    "why": "An earlier search reported the policy repealed in February 2026, so giving only its adoption could mislead a buyer."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 8b, is a cautious estimate, since the average coldest night points nearer 9a.",
+    "now": "The hardiness zone, 9a, is an estimate on the US scale from the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport; it is not Canada’s federal zone.",
+    "why": "The average coldest night is −4.4 °C in the grid and −5.5 °C at the airport (27 years within 1991–2020), and both fall in 9a on the US scale. The federal zone page could not be opened."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "a coldest night of an average year near −4.4 °C.",
+    "now": "a coldest night of an average year near −4.4 °C, about zone 9a on the US scale (an estimate; Canada’s own zones are worked out differently).",
+    "why": "The average coldest night is −4.4 °C in the grid and −5.5 °C at the airport (27 years within 1991–2020), and both fall in 9a on the US scale. The federal zone page could not be opened."
+   },
+   {
+    "field": "place.climate.hardinessZone, place.growability.hardinessZone",
+    "was": "8b (climate only)",
+    "now": "9a",
+    "why": "The average coldest night is −4.4 °C in the grid and −5.5 °C at the airport (27 years within 1991–2020), and both fall in 9a on the US scale. The federal zone page could not be opened."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Pink evening sky over calm water and small islands at Tofino, photographed on 26 June 2017",
+    "now": "Dusk at Tofino, British Columbia, photographed on 26 June 2017",
+    "why": "The file page gives only the place, the blue-hour title and the time; the image could not be opened to confirm the colours, water and islands."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": " There is no large river in town; creeks, ditches and low ground are where the water goes.",
+    "why": "No source describes the town’s rivers, creeks or ditches; an absence needs a source."
+   },
+   {
+    "field": "place.liveSignals.sources / profile.citations",
+    "claim": "CMHC — 37 new affordable rental homes coming to Tofino, 2023",
+    "why": "Not repeated in this check, and no statement in the text used it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "The community hall is the District’s safe place in a tsunami",
+    "why": "A repeat search did not confirm it; a safety fact needs a source."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "A Stage 1 conservation notice took effect on 12 May 2026",
+    "why": "A later District notice says Stage 1 was lifted."
+   }
+  ]
  }
 }
