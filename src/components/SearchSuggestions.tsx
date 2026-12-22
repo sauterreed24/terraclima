@@ -98,10 +98,11 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
       const names = offer ? [
         offer.limits.minWinterLowC == null ? "" : `Average winter low above ${fmtTemp(offer.limits.minWinterLowC, temp)}`,
         offer.limits.maxSummerHighC == null ? "" : `Average summer high under ${fmtTemp(offer.limits.maxSummerHighC, temp)}`,
+        offer.limits.maxHousingPressure == null ? "" : `Housing pressure ${offer.limits.maxHousingPressure} or less`,
         ...offer.presets.map(id => PRESET_LABELS[id]),
       ].filter(Boolean).join(" + ") : "";
       return [{
-        lead: `Search only matches words.${wish.cost ? " For cost, look at Housing on each card." : ""}${offer ? " To go by the climate figures instead:" : ""}`,
+        lead: `Search only matches words.${offer ? " To go by the figures instead:" : ""}`,
         picks: offer ? [{
           label: `${names}${offer.search ? ` in “${offer.search}”` : ""} · ${places(offer.count)}`,
           go: () => onUseWish(offer),

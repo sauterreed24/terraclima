@@ -66,7 +66,7 @@ describe("SearchSuggestions", () => {
     expect(mixed.onUseWish).toHaveBeenCalledWith(expect.objectContaining({ limits: { maxSummerHighC: 26 }, search: "oregon" }));
     cleanup();
     show("cheap", 3);
-    expect(screen.getByRole("group")).toHaveTextContent("For cost, look at Housing on each card.");
+    expect(screen.getByRole("group")).toHaveTextContent("Housing pressure 35 or less");
     expect(screen.queryByRole("button")).not.toBeInTheDocument();
   });
 

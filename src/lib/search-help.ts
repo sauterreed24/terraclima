@@ -68,11 +68,13 @@ export function standInFor(city: MissingCity): Place {
 }
 
 /** Limits that answer a wish more strictly than the must-have of the same name: "Mild winters" lets in 236 places. */
-export interface SearchLimits { minWinterLowC?: number; maxSummerHighC?: number }
+export interface SearchLimits { minWinterLowC?: number; maxSummerHighC?: number; maxHousingPressure?: number }
 const WARM_WINTER: SearchLimits = { minWinterLowC: 0 };
 const COOL_SUMMER: SearchLimits = { maxSummerHighC: 26 };
+/** Easier on housing than most of the atlas: a value the Housing pressure control lists. */
+const EASY_HOUSING: SearchLimits = { maxHousingPressure: 35 };
 
-const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | "cost" | null][] = [
+const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | null][] = [
   [/\b(?:no|not|without|less) (?:too |so |very )?snowy(?: winters?)?\b/g, WARM_WINTER],
   // The opposite of a must-have ("not near the ocean") has no filter; never offer the must-have itself.
   [/\b(?:no|not|without|less) (?:too |so |very |a |the )*(?:dry|sunny|quiet|small towns?|(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)|(?:mild|warm|cool) (?:winters?|summers?)|(?:four|4) seasons|gardening)\b/g, null],
@@ -87,7 +89,7 @@ const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | "cost" | null][
   [/\b(?:lots of|heavy) snow\b|\bsnowy(?: winters?)?\b/g, "snow-country"],
   [/\b(?:no|low|less|without) (?:(?:wild)?fires?(?: smoke)?|smoke)\b/g, "low-fire-smoke"],
   [/\bgardening\b/g, "gardenable"],
-  [/\b(?:cheap|cheaper|affordable|inexpensive|low cost|low rent)\b/g, "cost"],
+  [/\b(?:cheap|cheaper|affordable|inexpensive|low cost|low rent)\b/g, EASY_HOUSING],
   [/\bhot (?:in )?(?:the )?summers?\b|\b(?:no|not|without)\b(?= \S)/g, null],
 ];
 const FILLER = /\b(?:no|not|without|like|i|we|want|need|live|to|a|an|the|and|but|or|with|in|for|of|near|very|too|really|place|places|somewhere|town|towns|city)\b/g;
@@ -97,8 +99,6 @@ export interface SearchWish {
   limits: SearchLimits;
   /** The words that are not a wish ("oregon" in "cool summers oregon"). */
   rest: string;
-  /** Asked for a low price, which no must-have covers. */
-  cost: boolean;
 }
 
 /** A climate or lifestyle wish in the query, which a word search answers badly ("no snow" finds snowbelts). */
@@ -108,18 +108,16 @@ export function searchWish(query: string): SearchWish | null {
   if (rest.includes(" ") && PLACES.some(p => getPlaceSearchFields(p).locality.includes(` ${rest} `))) return null;
   const presets = new Set<LiveFitPresetId>();
   const limits: SearchLimits = {};
-  let cost = false;
   let any = false;
   for (const [pattern, preset] of WISHES) {
     const next = rest.replace(pattern, " ").replace(/ +/g, " ");
     if (next === rest) continue;
     rest = next;
     any = true;
-    if (preset === "cost") cost = true;
-    else if (typeof preset === "string") presets.add(preset);
+    if (typeof preset === "string") presets.add(preset);
     else if (preset) Object.assign(limits, preset);
   }
-  return any ? { presets: [...presets], limits, rest: rest.replace(FILLER, " ").replace(/ +/g, " ").trim(), cost } : null;
+  return any ? { presets: [...presets], limits, rest: rest.replace(FILLER, " ").replace(/ +/g, " ").trim() } : null;
 }
 
 /** The labels of the must-haves (`LIVE_FIT_PRESETS`, copied so its module stays in the first-load chunk; a test compares them). */

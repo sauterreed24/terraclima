@@ -65,7 +65,7 @@ describe("wishes", () => {
     ["not too hot", [], COOL, ""],
     ["cool summers oregon", [], COOL, "oregon"],
     ["sunny", ["sunny-winters"], {}, ""],
-    ["near the ocean cheap", ["coastal-buffer"], {}, ""],
+    ["near the ocean cheap", ["coastal-buffer"], { maxHousingPressure: 35 }, ""],
     ["quiet small town in oregon", ["quiet-small-town"], {}, "oregon"],
     ["no humidity", ["dry-air"], {}, ""],
     ["warm all year", [], WARM, ""],
