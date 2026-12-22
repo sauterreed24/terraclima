@@ -45,6 +45,14 @@ describe("lifestyle-bundles geography scope", () => {
     expect(narrowed.archetypes).toEqual(new Set());
   });
 
+  it("Mexico / Southwest matches a real choice of places, and its older links keep the goal's name", () => {
+    const bundle = lifestyleBundleById("mexico-southwest")!;
+    const scoped = applyBundle("mexico-southwest", createEmptyFilterState());
+    expect(applyFilters(PLACES, scoped).length).toBeGreaterThanOrEqual(5);
+    expect(isBundleActive(bundle, bundle.ranking, { ...scoped, maxSummerHighC: 26 })).toBe(true);
+    expect(isBundleActive(bundle, bundle.ranking, { ...scoped, maxSummerHighC: 30 })).toBe(false);
+  });
+
   it("still needs the exact scope for a goal that sets one", () => {
     const bundle = lifestyleBundleById("mexico-southwest")!;
     const scoped = applyBundle("mexico-southwest", createEmptyFilterState());

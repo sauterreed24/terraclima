@@ -52,6 +52,9 @@ describe("parseSearchQuery", () => {
       tokens: [{ text: "rain shadow", phrase: true }, { text: "sunny", phrase: false }],
     });
     expect(parseSearchQuery("the").tokens.map(t => t.text)).toEqual(["the"]);
+    // State codes that are also little words count only after a comma, at the end.
+    expect(parseSearchQuery("Bend, OR").tokens.map(t => t.text)).toEqual(["bend", "oregon"]);
+    expect(parseSearchQuery("warm, dry or sunny").tokens.map(t => t.text)).toEqual(["warm", "dry", "sunny"]);
   });
 });
 

@@ -22,6 +22,8 @@ export interface LifestyleBundle extends LiveFitLimits {
   presets: LiveFitPresetId[];
   countries?: Country[];
   archetypes?: MicroclimateArchetype[];
+  /** The summer cap this goal had before round 31, so older shared links still show its name. */
+  formerSummerHighC?: number;
 }
 
 export const LIFESTYLE_BUNDLE_GROUPS: readonly LifestyleBundleGroup[] = [
@@ -127,7 +129,8 @@ export const LIFESTYLE_BUNDLES: readonly LifestyleBundle[] = [
       "monsoon-edge",
       "mild-winter-foothills",
     ],
-    maxSummerHighC: 26,
+    maxSummerHighC: 32,
+    formerSummerHighC: 26,
     minWinterLowC: -5,
   },
   {
@@ -210,7 +213,8 @@ export function isBundleActive(bundle: LifestyleBundle, ranking: RankingProfile,
     (!bundle.countries || sameStringSet(filters.countries, bundle.countries)) &&
     (!bundle.archetypes || sameStringSet(filters.archetypes, bundle.archetypes)) &&
     samePresetSet(filters.fitPresets, bundle.presets) &&
-    LIVE_FIT_LIMIT_KEYS.every(key => filters[key] === bundle[key]);
+    LIVE_FIT_LIMIT_KEYS.every(key => filters[key] === bundle[key]
+      || (key === "maxSummerHighC" && bundle.formerSummerHighC !== undefined && filters[key] === bundle.formerSummerHighC));
 }
 
 /**

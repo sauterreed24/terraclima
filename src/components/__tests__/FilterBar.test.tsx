@@ -236,14 +236,14 @@ describe("FilterBar lifestyle bundles", () => {
 
     const mexicoPath = screen.getByRole("button", { name: /Mexico \/ Southwest/ });
     expect(mexicoPath).toHaveTextContent("Best shoulder seasons");
-    expect(mexicoPath).toHaveTextContent(`Dry · Mild · summer <= 79${DEG}F · winter 23${DEG}F+`);
+    expect(mexicoPath).toHaveTextContent(`Dry · Mild · summer <= 90${DEG}F · winter 23${DEG}F+`);
     expect(mexicoPath).toHaveTextContent("Scope");
     expect(mexicoPath).toHaveTextContent("U.S. + Mexico");
     expect(mexicoPath).toHaveTextContent("Eternal-Spring Highland + Volcanic Upland + Sky-Island Refuge + 3 more");
     const mexicoAppliesId = mexicoPath.getAttribute("aria-describedby")?.split(" ").find(id => id.endsWith("-applies"));
     expect(document.getElementById(mexicoAppliesId!)).toHaveAttribute(
       "aria-label",
-      `Mexico / Southwest sets: Rank: Best shoulder seasons · Fit: Dry · Fit: Mild · Region: U.S. + Mexico · Terrain: Eternal-Spring Highland + Volcanic Upland + Sky-Island Refuge + High-Desert Escape + Monsoon-Edge Zone + Mild-Winter Foothills · Summer <= 79${DEG}F · Winter >= 23${DEG}F`,
+      `Mexico / Southwest sets: Rank: Best shoulder seasons · Fit: Dry · Fit: Mild · Region: U.S. + Mexico · Terrain: Eternal-Spring Highland + Volcanic Upland + Sky-Island Refuge + High-Desert Escape + Monsoon-Edge Zone + Mild-Winter Foothills · Summer <= 90${DEG}F · Winter >= 23${DEG}F`,
     );
 
     cleanup();
@@ -486,7 +486,7 @@ describe("FilterBar lifestyle bundles", () => {
       "mild-winter-foothills",
     ]));
     expect(next.fitPresets).toEqual(new Set(["dry-air", "mild-winters"]));
-    expect(next.maxSummerHighC).toBe(26);
+    expect(next.maxSummerHighC).toBe(32);
     expect(next.minWinterLowC).toBe(-5);
     expect(next.minGrowability).toBeUndefined();
     expect(next.maxFireRisk).toBeUndefined();

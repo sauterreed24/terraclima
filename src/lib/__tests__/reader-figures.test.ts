@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { placeTextClues } from "../place-text-clues";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { withSiteHistoryDeepSections } from "../../data/site-history/apply";
 import housingPressureJson from "../../data/generated/research/housing-pressure-by-id.json";
@@ -174,7 +175,8 @@ describe("housing and access figures", () => {
 
   it("treats a remoteness default nobody wrote a note for as missing", () => {
     for (const place of PLACES) {
-      if (place.country === "USA" || place.liveSignals?.note?.trim()) continue;
+      // First load carries only whether a note was written (the note itself loads with the profile).
+      if (place.country === "USA" || placeTextClues(place).livedNote) continue;
       expect(effectiveAccessRemoteness(place.liveSignals), place.id).toBeUndefined();
       expect(place.liveSignals?.accessFriction, place.id).toBeUndefined();
       expect(Number.isFinite(livedFrictionScore(place))).toBe(true);

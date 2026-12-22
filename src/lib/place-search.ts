@@ -122,8 +122,11 @@ export interface ParsedSearchQuery {
  * of the USA and British Columbia are swapped here rather than indexed as aliases, because their first
  * letters are what people type for Estado de México and Colorado.
  */
+/** State and province codes that are also little words: "Bend, OR" means Oregon, "salt or pepper" does not. */
+const COMMA_CODES: Readonly<Record<string, string>> = { or: "oregon", in: "indiana", on: "ontario" };
+
 export function parseSearchQuery(raw: string | null | undefined): ParsedSearchQuery {
-  const input = raw ?? "";
+  const input = (raw ?? "").replace(/,\s*(or|in|on)\s*$/i, (_m, code: string) => `, ${COMMA_CODES[code.toLowerCase()]}`);
   const tokens: SearchToken[] = [];
   const seen = new Set<string>();
   const push = (text: string, phrase: boolean) => {

@@ -1275,7 +1275,7 @@ async function section2050(browser: Browser) {
         const p = PLACES.find(x => lower.includes(x.name.toLowerCase()) && lower.includes(x.region.toLowerCase()));
         if (!p) { errs.push(`${scn} card: place not found`); continue; }
         const ref = ref2050(p.id, scn);
-        const sh = num(/SUMMER HIGH\s*(-?[\d]+)°F/i.exec(text)?.[1]); const wl = num(/WINTER LOW\s*([\-−]?[\d]+)°F/i.exec(text)?.[1]);
+        const sh = num(/SUMMER HIGH\s*(-?[\d]+)°F/i.exec(text)?.[1]); const wl = num(/WINTER LOW\s*([-−]?[\d]+)°F/i.exec(text)?.[1]);
         for (const [label, shown, want] of [["summer high", sh, ref.fut.sh * 1.8 + 32], ["winter low", wl, ref.fut.wl * 1.8 + 32]] as const) {
           n++;
           if (shown == null || Math.abs(shown - want) > 0.51) errs.push(`${scn} ${p.id} card ${label}: shown ${shown}, rules give ${want.toFixed(2)}`);
