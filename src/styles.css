@@ -8571,6 +8571,7 @@
   }
   .tc-evidence-summary__toggle {
     display: flex;
+    flex-wrap: wrap;
     width: 100%;
     align-items: flex-start;
     justify-content: space-between;
@@ -8605,12 +8606,8 @@
     align-items: center;
     justify-content: flex-end;
     gap: 0.35rem;
-    flex-shrink: 0;
   }
   @media (max-width: 480px) {
-    .tc-evidence-summary__toggle {
-      flex-wrap: wrap;
-    }
     .tc-evidence-summary__toggle-lead,
     .tc-evidence-summary__toggle-meta {
       flex: 1 1 100%;
