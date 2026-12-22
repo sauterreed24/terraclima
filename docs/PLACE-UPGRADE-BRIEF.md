@@ -65,7 +65,8 @@ somebody opened, and a reader can say what makes this place unlike the country a
 
 ### Limits the tests enforce
 `history.deepTitle` is a tab-sized label of 4–22 characters ("Bats, springs, granite"); every
-`history.history` and `history.deep` paragraph runs past 80 characters.
+`history.history` and `history.deep` paragraph runs past 80 characters, and each
+`history.history` paragraph is at least 50 words (200 in all).
 
 ### Tags and codes
 Correct these yourself when the profile's own evidence settles them, and say why in the report
