@@ -5,7 +5,8 @@
   "Each delta is the mean station-minus-grid difference for that calendar month over every day both reported, 1991–2025 (scripts/climate-data/station-bias.ts); the precipitation ratio is station total ÷ grid total over the same days and scales every month alike.",
   "Selection: a GHCN-Daily station within 15 km and 100 m of elevation of the climate anchor with at least 15 usable years (11 for Marfa), a material gap (mean |ΔT| ≥ 1.2°C, a month ≥ 2°C, or rainfall off by more than 20%), and no disagreeing nearby station. Mexican and other places where nearby stations disagree keep the uncorrected grid.",
   "precipFromYear limits the precipitation ratio to the years after a grid lost the station it tracked: Whitehorse matched Whitehorse A until 2012, then drifted half again too wet against its successor gauge, Whitehorse Auto (per-year paired totals in the diagnostics).",
-  "Lone Pine is a reviewed regional stand-in (regionalStandIn): it has no long-record gauge of its own, and Independence, 25 km up the same Owens Valley floor, is the nearest. A stand-in may sit up to 30 km away, must be within 100 m of elevation, and corrects precipitation only. Independence measures 139 mm a year and Bishop Airport, farther up the valley, 133 mm; the uncorrected grid gave Lone Pine 255 mm."
+  "Lone Pine is a reviewed regional stand-in (regionalStandIn): it has no long-record gauge of its own, and Independence, 25 km up the same Owens Valley floor, is the nearest. A stand-in may sit up to 30 km away, must be within 100 m of elevation, and corrects precipitation only. Independence measures 139 mm a year and Bishop Airport, farther up the valley, 133 mm; the uncorrected grid gave Lone Pine 255 mm.",
+  "Night-only corrections (tmaxDeltaC all zero) are used where the frost season is wrong but afternoons agree with the grid or two stations disagree about them: Ojai, Jackson, Prescott and Port Townsend. A monthly mean shift cannot reproduce the coldest still nights, so the frost-free season still runs longer than the station’s own where cold air pools (Ojai 267 against 235 days, Jackson 77 against about 46)."
  ],
  "period": "1991-2025",
  "corrections": {
@@ -965,7 +966,35 @@
     "elevationDeltaM": -8,
     "usableYears": 31
    },
-   "reason": "Town station; the grid overstates valley-floor precipitation.",
+   "reason": "Town station on the cold valley floor; the grid overstates precipitation there and misses part of the night cold. Jackson Hole airport and Moose, on the same floor, also read colder nights than the grid. Afternoons agree within 0.6 °C and stay on the grid.",
+   "tmaxDeltaC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tminDeltaC": [
+    -1,
+    -0.4,
+    0.3,
+    0.1,
+    -0.6,
+    -0.5,
+    -1.2,
+    -1.3,
+    -1.6,
+    -1.3,
+    -0.5,
+    -0.6
+   ],
    "precipRatio": 0.77
   },
   "atlin-lake-bc": {
@@ -1896,7 +1925,35 @@
     "elevationDeltaM": 1,
     "usableYears": 14
    },
-   "reason": "Town station; rain-shadow drier than the grid (Coupeville and Sequim agree).",
+   "reason": "Town station on the bluff above the bay, 0.2 km away (14 usable years, to 2009); the rain shadow is drier than the grid (Coupeville and Sequim agree), and the sea keeps nights milder than the grid shows (Coupeville agrees in direction). Afternoons agree within 0.4 °C and stay on the grid.",
+   "tmaxDeltaC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tminDeltaC": [
+    1.5,
+    1.6,
+    1.4,
+    1.1,
+    0.8,
+    0.6,
+    0.4,
+    0.7,
+    1.1,
+    1.5,
+    1.6,
+    1.5
+   ],
    "precipRatio": 0.76
   },
   "honolulu-hi": {
@@ -2631,6 +2688,90 @@
    },
    "reason": "Kyle Canyon fire station, 1 km west of the village; the grid is too dry on the Spring Mountains, and the Rainbow Canyon SNOTEL and Lee Canyon both agree (+23 and +25 %). Temperatures stay on the grid: the fire station's nights run about 1.5 °C colder, but the Rainbow Canyon and Kyle Canyon stations read warmer.",
    "precipRatio": 1.25
+  },
+  "ojai-ca": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00046399",
+    "name": "OJAI",
+    "lat": 34.4478,
+    "lon": -119.2275,
+    "elevationM": 227.1,
+    "distanceKm": 1.4,
+    "elevationDeltaM": 0,
+    "usableYears": 29
+   },
+   "reason": "Town station on the valley floor, recording since 1905; the grid misses the cold night air there and showed 5 frost nights a year against the station’s 31. Night temperatures only: the station’s afternoons run warmer than the grid, but a fire-weather station 260 m from it reads cooler, so afternoons stay on the grid. That second station also reads colder nights than the grid, by less.",
+   "tmaxDeltaC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tminDeltaC": [
+    -2.3,
+    -2,
+    -1.7,
+    -1.6,
+    -1.3,
+    -1.3,
+    -1.3,
+    -1.4,
+    -1.6,
+    -2,
+    -2.4,
+    -2.3
+   ]
+  },
+  "prescott-az": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00026796",
+    "name": "PRESCOTT",
+    "lat": 34.5706,
+    "lon": -112.4322,
+    "elevationM": 1586.5,
+    "distanceKm": 4.8,
+    "elevationDeltaM": -49,
+    "usableYears": 33
+   },
+   "reason": "The city’s long-record station, northeast of the centre; the grid’s nights are too warm, most of all in winter. The Iron Springs station, 180 m above town, and Prescott airport in winter also read colder nights than the grid. Afternoons agree within 0.5 °C and stay on the grid.",
+   "tmaxDeltaC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tminDeltaC": [
+    -2.2,
+    -1.8,
+    -1.3,
+    -0.9,
+    -0.8,
+    -0.9,
+    -0.5,
+    -0.5,
+    -1.1,
+    -1.7,
+    -2.1,
+    -2.1
+   ]
   }
  }
 }

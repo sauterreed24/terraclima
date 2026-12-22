@@ -1,6 +1,6 @@
 # Climate Data V2 Audit Report
 
-Generated: 2026-12-22T18:20:39.576Z
+Generated: 2026-12-22T18:34:44.369Z
 
 ## Coverage
 - Authored places: 275
@@ -8,12 +8,12 @@ Generated: 2026-12-22T18:20:39.576Z
 - Missing: none
 
 ## Validation status
-- validated: 206
-- grid-only: 51
+- validated: 208
+- grid-only: 49
 - reviewed-exception: 18
 
 ## Shadow diff (authored vs Daymet 1996–2025)
-- Temperature outliers (|Δ| > 2°C annual high or low): **68**
+- Temperature outliers (|Δ| > 2°C annual high or low): **67**
 - Precipitation outliers (|bias| > 30%): **17**
 - Elevation outliers (|Δ| > 250 m): **0**
 
@@ -50,8 +50,8 @@ Authored-vs-Daymet outliers are **not** auto-corrected. Runtime uses Daymet 1996
 - mammoth-lakes-ca
 - fort-davis-tx
 - marfa-tx
-- prescott-az
 - cloudcroft-nm
+- crested-butte-co
 - hood-river-gorge
 - redfield-ny
 - stanley-id

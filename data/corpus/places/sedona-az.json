@@ -185,7 +185,7 @@
    {
     "placeId": "prescott-az",
     "label": "Prescott, AZ",
-    "note": "About 74 km west-southwest, at an elevation of about 1,620 m: winter nights near −2 °C and summer afternoons near 31 °C in the atlas record, cooler than Sedona and, by Extension’s account, more prone to losing fruit to late freezes."
+    "note": "About 74 km west-southwest, at an elevation of about 1,620 m: winter nights near −4 °C and summer afternoons near 31 °C in the atlas record, cooler than Sedona and, by Extension’s account, more prone to losing fruit to late freezes."
    },
    {
     "label": "Cottonwood, AZ",
@@ -712,10 +712,10 @@
    },
    {
     "field": "place.nearbyContrasts (Prescott)",
-    "claim": "Prescott winter nights near −2 °C, summer afternoons near 31 °C",
+    "claim": "Prescott winter nights near −4 °C, summer afternoons near 31 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "Prescott sheet: winter mean low −2.0 °C, summer mean high 31.0 °C",
+    "quote": "Prescott sheet: winter mean low −4.0 °C, summer mean high 31.0 °C",
     "via": "datasheet"
    },
    {
@@ -1329,6 +1329,12 @@
     "was": "push desert vegetation to higher elevations",
     "now": "extend the Sonoran and Chihuahuan deserts to higher elevations",
     "why": "EPA wording."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "winter nights near −2 °C and summer afternoons near 31 °C",
+    "now": "winter nights near −4 °C and summer afternoons near 31 °C",
+    "why": "Prescott’s night temperatures are now corrected to its city station."
    }
   ],
   "removed": [

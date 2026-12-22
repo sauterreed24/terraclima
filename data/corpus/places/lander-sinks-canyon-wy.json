@@ -222,7 +222,7 @@
    {
     "placeId": "jackson-wy",
     "label": "Jackson, WY",
-    "note": "About 180 km west-northwest, across the Continental Divide in a high valley: about 84 frost-free days against Lander’s 134, and July nights near 7 °C against about 13 °C."
+    "note": "About 180 km west-northwest, across the Continental Divide in a high valley: about 77 frost-free days against Lander’s 134, and July nights near 6 °C against about 13 °C."
    }
   ],
   "scores": {
@@ -1013,6 +1013,12 @@
     "was": "when Riverton’s labor unit closed in 2016.",
     "now": "when Riverton’s labor unit closed in 2016. A community hospital with labor beds has been under construction in Riverton, due to be finished in late 2026.",
     "why": "The planned hospital may change where births happen; its opening was not confirmed."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "about 84 frost-free days against Lander’s 134, and July nights near 7 °C",
+    "now": "about 77 frost-free days against Lander’s 134, and July nights near 6 °C",
+    "why": "Jackson’s night temperatures are now corrected to its town station."
    }
   ],
   "removed": [

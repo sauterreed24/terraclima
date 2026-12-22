@@ -213,7 +213,7 @@
    {
     "placeId": "norfolk-ct",
     "label": "Norfolk, CT",
-    "note": "About 56 km south, in the Connecticut highlands and about 110 m higher. Winter nights are nearly the same, about −9 °C, but Norfolk is wetter, with about 1,470 mm a year against 1,280 mm, and its July afternoons are about 1 °C cooler."
+    "note": "About 51 km south, in the Connecticut highlands and about 58 m higher. Winter nights are nearly the same, near −8.5 °C, but Norfolk is wetter, with about 1,416 mm a year against 1,282 mm, and its July afternoons are about 0.6 °C cooler."
    },
    {
     "label": "Albany, NY",
@@ -717,10 +717,10 @@
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Norfolk wetter, about 1,470 mm, July afternoon 1 °C cooler, similar winter nights",
+    "claim": "Norfolk wetter, about 1,416 mm, July afternoon 0.6 °C cooler, similar winter nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "norfolk-ct sheet: annual precipMm 1472; July highC 25.9; winter meanLowC -8.6; authoredM 427",
+    "quote": "norfolk-ct sheet: annual precipMm 1416; July highC 26.5; winter meanLowC -8.4; authoredM 375",
     "via": "datasheet"
    },
    {
@@ -1050,6 +1050,12 @@
     "was": "the 2024 fire, the orchard losses, housing",
     "now": "the 2024 fire, housing",
     "why": "The orchard-loss statement was removed."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 56 km south, in the Connecticut highlands and about 110 m higher. Winter nights are nearly the same, about −9 °C, but Norfolk is wetter, with about 1,470 mm a year against 1,280 mm, and its July afternoons are about 1 °C cooler.",
+    "now": "About 51 km south, in the Connecticut highlands and about 58 m higher. Winter nights are nearly the same, near −8.5 °C, but Norfolk is wetter, with about 1,416 mm a year against 1,282 mm, and its July afternoons are about 0.6 °C cooler.",
+    "why": "Norfolk’s map point moved to its village, so its own grid cell now gives these figures."
    }
   ],
   "removed": [

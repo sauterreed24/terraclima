@@ -2012,16 +2012,16 @@
           "lat": 41.9725,
           "lon": -73.2208,
           "elevationM": 408.4,
-          "distanceKm": 3.3,
-          "elevationDeltaM": -19,
+          "distanceKm": 2.8,
+          "elevationDeltaM": 33,
           "usableYears": 34,
           "monthCompletenessMin": 0.8
         }
       ],
       "bias": {
-        "annualTempMaeC": 0.5
+        "annualTempMaeC": 0.6
       },
-      "notes": "Daymet grid checked against GHCN-Daily USC00065445 (NORFOLK 2 SW, 3.3 km, 34 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+      "notes": "Daymet grid checked against GHCN-Daily USC00065445 (NORFOLK 2 SW, 2.8 km, 34 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 3 %. No correction needed; grid values shown."
     },
     "oakland-md": {
       "status": "validated",

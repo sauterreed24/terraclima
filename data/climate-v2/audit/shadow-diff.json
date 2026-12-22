@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:20:39.576Z",
+  "generatedAt": "2026-12-22T18:34:44.369Z",
   "placeCount": 275,
   "generatedCount": 275,
   "missing": [],
@@ -159,18 +159,6 @@
       "authoredLow": -0.9,
       "daymetLow": -2.73,
       "validation": "validated"
-    },
-    {
-      "id": "prescott-az",
-      "name": "Prescott",
-      "country": "USA",
-      "dHigh": 0.7,
-      "dLow": 2.07,
-      "authoredHigh": 30.27,
-      "daymetHigh": 30.97,
-      "authoredLow": -4.03,
-      "daymetLow": -1.97,
-      "validation": "grid-only"
     },
     {
       "id": "cloudcroft-nm",
@@ -964,8 +952,8 @@
   "exactSolarArrayDupGroups": 0,
   "unexplained": [],
   "validationCounts": {
-    "validated": 206,
-    "gridOnly": 51,
+    "validated": 208,
+    "gridOnly": 49,
     "reviewedException": 18
   }
 }

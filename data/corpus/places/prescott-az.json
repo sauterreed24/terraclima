@@ -24,8 +24,8 @@
    "monsoon-lift"
   ],
   "summaryShort": "Arizona's mile-high pine-belt town: July afternoons average about 32°C while Phoenix, 1300 m below, averages about 41°C, and monsoon thunderstorms arrive from July to September.",
-  "summaryImmersive": "Prescott sits at 1,621 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, the monsoon brings thunderstorms and about 40% of the year's 460 mm of precipitation. Winter brings afternoons near 12°C, nights just below freezing and light snow that usually melts quickly. May and June are warm and very dry, with about 10 mm of rain each, and the largest recent fires near the city all started in June. Wildfire, smoke and an overdrawn groundwater supply are the main risks.",
-  "whyDistinct": "Elevation does most of the work. Prescott sits about 1300 m above Phoenix, and air is cooler at that height, so July afternoons run about 10°C cooler than on the desert floor. The North American Monsoon also reaches the city from July to September, and those three months bring about 200 mm of rain here against about 60 mm at Phoenix. Dry air lets nights cool about 15°C below the afternoon high, and winter is cold enough for light snow that usually melts quickly.",
+  "summaryImmersive": "Prescott sits at 1,621 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, the monsoon brings thunderstorms and about 40% of the year's 460 mm of precipitation. Winter brings afternoons near 12°C, nights near −4°C and light snow that usually melts quickly. May and June are warm and very dry, with about 10 mm of rain each, and the largest recent fires near the city all started in June. Wildfire, smoke and an overdrawn groundwater supply are the main risks.",
+  "whyDistinct": "Elevation does most of the work. Prescott sits about 1300 m above Phoenix, and air is cooler at that height, so July afternoons run about 10°C cooler than on the desert floor. The North American Monsoon also reaches the city from July to September, and those three months bring about 200 mm of rain here against about 60 mm at Phoenix. Dry air lets nights cool about 16°C below the afternoon high, and winter is cold enough for light snow that usually melts quickly.",
   "climate": {
    "tempHighC": [
     10.4,
@@ -71,7 +71,7 @@
    ],
    "annualPrecipMm": 494,
    "frostFreeDays": 180,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b"
   },
   "soil": {
    "texture": "Granitic sandy loam",
@@ -85,7 +85,7 @@
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
     "Apples",
     "Cherries",
@@ -94,8 +94,8 @@
    "tricky": [
     "Citrus"
    ],
-   "orchard": "With about 93 frost days a year, temperate fruit trees get a real cold season; late frost is the hazard, because the station's average freeze season runs from 21 October to 1 May and can catch early blossom.",
-   "homeGarden": "About 200 frost-free days on the grid suit tomatoes, squash and beans, but May and June bring only about 10 mm of rain each with humidity near 20–25%, so beds need irrigation and mulch until the monsoon arrives in July."
+   "orchard": "With about 125 frost days a year, temperate fruit trees get a real cold season; late frost is the hazard, because the station's average freeze season runs from 21 October to 1 May and can catch early blossom.",
+   "homeGarden": "About 180 frost-free days in the climate record suit tomatoes, squash and beans, but May and June bring only about 10 mm of rain each with humidity near 20–25%, so beds need irrigation and mulch until the monsoon arrives in July."
   },
   "risks": {
    "wildfire": {
@@ -120,7 +120,7 @@
    "extremeCold": {
     "level": "moderate",
     "trend": "improving",
-    "note": "The grid shows about 93 frost days a year and the station record low is −29°C (1937). Afternoons nearly always thaw, but hard overnight freezes are routine from late October to the start of May."
+    "note": "The climate record shows about 125 frost days a year and the station record low is −29°C (1937). Afternoons nearly always thaw, but hard overnight freezes are routine from late October to the start of May."
    },
    "smoke": {
     "level": "elevated",
@@ -260,7 +260,7 @@
    {
     "placeId": "sedona-az",
     "label": "Sedona (about 290 m lower)",
-    "note": "Summer afternoons average about 35°C against Prescott's 31°C, and winter nights sit near freezing rather than a couple of degrees below it. Annual precipitation is about the same."
+    "note": "Summer afternoons average about 35°C against Prescott's 31°C, and winter nights sit near freezing rather than about 4°C below it. Annual precipitation is about the same."
    },
    {
     "placeId": "flagstaff-az",
@@ -276,10 +276,10 @@
  "experience": {
   "feel": "Prescott feels like Arizona's mile-high pine escape — 1,621 m beside the Bradshaw Mountains, in the transition zone between desert and conifer forest, where summer highs stay near 31°C while Phoenix averages about 41°C, and monsoon thunderstorms arrive in July and August.",
   "seasons": {
-   "winter": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, about 93 frost days a year, and light snow that usually melts away quickly.",
+   "winter": "Real winter by Arizona standards — afternoons near 12°C, nights near −4°C, about 125 frost days a year, and light snow that usually melts away quickly.",
    "spring": "Dry and steadily warmer — afternoons climb from about 16°C in March to about 25°C in May, May brings only about 10 mm of rain, and nights can still freeze until about 1 May.",
    "summer": "The refuge season — highs near 31°C against about 41°C in Phoenix, monsoon thunderstorms from July, and the Frontier Days rodeo in the days before 4 July, when visitors nearly double the number of people in town.",
-   "autumn": "Drier and cooler — afternoons average about 22°C, the monsoon season officially ends on 15 September, and freezing nights return from late October, with November lows near 1°C."
+   "autumn": "Drier and cooler — afternoons average about 22°C, the monsoon season officially ends on 15 September, and freezing nights return from late October, with November lows near −1°C."
   },
   "travelerFit": "Visitors come for historic Whiskey Row, trails on Thumb Butte and through the Granite Dells, and a mile-high summer climate about 10°C cooler than Phoenix.",
   "residentFit": "It suits retirees and people leaving the desert heat who want four seasons without leaving Arizona — the 2020 census put the median age at 60.2 — if they accept wildfire exposure and an unsettled groundwater future.",
@@ -288,8 +288,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means (atlas data sheet)",
-    "kind": "daymet"
+    "label": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means, night temperatures corrected to the Prescott station (atlas data sheet)",
+    "kind": "daymet",
+    "note": "Night temperatures corrected to GHCN-Daily USC00026796 (Prescott, 4.8 km, 33 overlapping years); afternoons and precipitation are the grid’s own."
    },
    {
     "label": "Wikipedia — Prescott, Arizona (geography, station climate record, flood history)",
@@ -465,9 +466,21 @@
     "label": "Wikipedia — Joseph R. Walker",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Joseph_R._Walker"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+    "kind": "usda",
+    "note": "Prescott is shaded 7b (−15 to −12.2 °C).",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Prescott (USC00026796)",
+    "kind": "noaa",
+    "note": "Station at an elevation of about 1,587 m; median last freeze 30 April, first freeze 20 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00026796.csv"
    }
   ],
-  "confidenceNotes": "Climate figures are 1996–2025 means from the Daymet 1 km grid for the cell containing the town, which sits about 42 m above the town's published elevation, and have not yet been validated against a station. Snowfall, record temperatures and freeze dates are quoted from the Prescott station record as published on Wikipedia, and Phoenix figures from the Sky Harbor 1991–2020 normals. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections. Groundwater and Doce Fire details were read from search results of agency and news pages. The 2025 safe-yield outcome was not confirmed.",
+  "confidenceNotes": "Climate figures are 1996–2025 means from the Daymet 1 km grid for the cell containing the town, which sits about 42 m above the town's published elevation, with night temperatures corrected month by month to the Prescott station (GHCN-Daily USC00026796), about 4.8 km northeast. Its 1991–2020 normals give a median of 172 days between freezes against 181 in the record. Zone 7b is read from the 2023 USDA state map and agrees with the coldest night of an average year, about −12.5°C. Snowfall, record temperatures and freeze dates are quoted from the Prescott station record as published on Wikipedia, and Phoenix figures from the Sky Harbor 1991–2020 normals. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections. Groundwater and Doce Fire details were read from search results of agency and news pages. The 2025 safe-yield outcome was not confirmed.",
   "climateChange": {
    "outlook2050": "Warmer summers, lengthening fire season.",
    "outlook2100": "Pine-belt stress.",
@@ -500,9 +513,9 @@
     "id": "height-and-monsoon",
     "title": "How height and the monsoon shape the year",
     "paragraphs": [
-     "Prescott's climate starts with altitude. At 1,621 m it sits about 1300 m above Phoenix, and July afternoons average about 32°C here against about 41°C at Phoenix Sky Harbor. Dry air matters as much as height: June humidity averages near 21%, and summer nights fall about 15°C below the afternoon high, to 15–17°C. Only about eight days a year pass 35°C and about three nights stay above 20°C.",
+     "Prescott's climate starts with altitude. At 1,621 m it sits about 1300 m above Phoenix, and July afternoons average about 32°C here against about 41°C at Phoenix Sky Harbor. Dry air matters as much as height: June humidity averages near 21%, and summer nights fall about 16°C below the afternoon high, to 15–16°C in July and August. Only about eight days a year pass 35°C and about two nights stay above 20°C.",
      "Rain arrives in two seasons with a gap between. December to March bring about 170 mm, some of it as snow; the station averages about 26 cm of snowfall a season, and snow cover usually melts away quickly. April to June is the dry gap, with about 35 mm in three months and dry spells that average about two months. Then the monsoon arrives, and July to September deliver about 200 mm, more than 40% of the year's 460 mm, much of it in thunderstorms.",
-     "The result is a year with four recognisable seasons. Winter afternoons average about 12°C with nights near −2°C, and the grid counts about 93 frost days. The same data put snow on the ground for only four or five days a year, and the station record agrees that snowfall is typically light and melts quickly, so snow here is an occasional event and not a season."
+     "The result is a year with four recognisable seasons. Winter afternoons average about 12°C with nights near −4°C, and the record counts about 125 frost days. The same data put snow on the ground for only four or five days a year, and the station record agrees that snowfall is typically light and melts quickly, so snow here is an occasional event and not a season."
     ]
    },
    {
@@ -528,7 +541,7 @@
     "title": "What grows in the transition zone",
     "paragraphs": [
      "Prescott lies where desert and mountain plant communities overlap. The Forest Service describes the Thumb Butte area, at about 1740–1920 m, as transition zone between the Sonoran Desert to the south and conifer forest to the north, with ponderosa pine, pinyon pine, scrub oak, manzanita, yucca and cactus growing together. Granite Mountain carries montane conifer forest, pinyon and juniper woodland and interior chaparral on one massif.",
-     "For gardeners the limits are frost at one end and drought in the middle. The grid gives about 200 frost-free days and roughly 2000 growing degree days above 10°C, enough for most temperate vegetables and fruit. But the station's average freeze season lasts until 1 May, late enough to catch fruit blossom, and May and June together bring only about 20 mm of rain. Irrigation in early summer is a necessity, in a place where water is the scarce resource."
+     "For gardeners the limits are frost at one end and drought in the middle. The climate record gives about 180 frost-free days and roughly 1890 growing degree days above 10°C, enough for most temperate vegetables and fruit. But the station's average freeze season lasts until 1 May, late enough to catch fruit blossom, and May and June together bring only about 20 mm of rain. Irrigation in early summer is a necessity, in a place where water is the scarce resource."
     ]
    }
   ]
@@ -598,7 +611,7 @@
     "claim": "Summer afternoons average about 31°C and nights about 15°C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "seasonal summer meanHighC 31, meanLowC 15.4",
+    "quote": "seasonal summer meanHighC 31, meanLowC 14.7",
     "via": "datasheet"
    },
    {
@@ -611,10 +624,10 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Winter afternoons near 12°C, nights just below freezing",
+    "claim": "Winter afternoons near 12°C, nights near −4°C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "seasonal winter meanHighC 11.9, meanLowC -2",
+    "quote": "seasonal winter meanHighC 11.9, meanLowC -4",
     "via": "datasheet"
    },
    {
@@ -643,10 +656,10 @@
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Nights cool about 15°C below the afternoon high in summer",
+    "claim": "Nights cool about 16°C below the afternoon high in summer",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "data sheet annual summerDayNightSwingC = 15.6 °C",
+    "quote": "data sheet annual summerDayNightSwingC = 16.2 °C",
     "via": "datasheet"
    },
    {
@@ -683,7 +696,7 @@
    },
    {
     "field": "place.growability.orchard",
-    "claim": "Average freeze season runs 21 October to 1 May; about 93 frost days",
+    "claim": "Average freeze season runs 21 October to 1 May; about 125 frost days",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
     "quote": "The average season for freezing temperatures is October 21 through May 1",
@@ -691,10 +704,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 200 frost-free days; June humidity near 20–25%",
+    "claim": "About 180 frost-free days; June humidity near 20–25%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual frostFreeDays 204; humidityPct May 25.4, June 20.7",
+    "quote": "annual frostFreeDays 181; humidityPct May 25.4, June 21",
     "via": "datasheet"
    },
    {
@@ -771,7 +784,7 @@
    },
    {
     "field": "place.risks.extremeCold.note",
-    "claim": "Station record low −29°C in 1937; about 93 frost days",
+    "claim": "Station record low −29°C in 1937; about 125 frost days",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
     "quote": "The coldest low was measured in 1937 and stood at −21 °F (−29 °C)",
@@ -947,10 +960,10 @@
    },
    {
     "field": "experience.seasons.autumn",
-    "claim": "Autumn afternoons about 22°C; November lows near 1°C",
+    "claim": "Autumn afternoons about 22°C; November lows near −1°C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "seasonal autumn meanHighC 22.1; monthly lowC November 1.2",
+    "quote": "seasonal autumn meanHighC 22.1; monthly lowC November -0.9",
     "via": "datasheet"
    },
    {
@@ -963,10 +976,10 @@
    },
    {
     "field": "profile.deepSections[0].paragraphs[0]",
-    "claim": "June humidity near 21%; about eight days above 35°C and three nights above 20°C",
+    "claim": "June humidity near 21%; about eight days above 35°C and two nights above 20°C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "humidityPct June 20.7; daysAbove35C 8.3; nightsAbove20C 3",
+    "quote": "humidityPct June 21; daysAbove35C 8.3; nightsAbove20C 1.7",
     "via": "datasheet"
    },
    {
@@ -987,10 +1000,10 @@
    },
    {
     "field": "profile.deepSections[0].paragraphs[2]",
-    "claim": "About 93 frost days; snow on the ground four or five days a year",
+    "claim": "About 125 frost days; snow on the ground four or five days a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual frostDays 92.8; snowpackDays 4.5",
+    "quote": "annual frostDays 124.9; snowpackDays 4.5",
     "via": "datasheet"
    },
    {
@@ -1091,10 +1104,10 @@
    },
    {
     "field": "profile.deepSections[3].paragraphs[1]",
-    "claim": "About 2000 growing degree days above 10°C; May and June together about 20 mm",
+    "claim": "About 1890 growing degree days above 10°C; May and June together about 20 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "growingDegreeDaysBase10C 2002; precipMm May 9.4, June 11.9",
+    "quote": "growingDegreeDaysBase10C 1891; precipMm May 9.4, June 11.9",
     "via": "datasheet"
    },
    {
@@ -1240,6 +1253,22 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire",
     "quote": "A three-mile (4.8 km) path leads from a parking area on Highway 89 up to an observation deck",
     "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map shades Prescott 7b (colour read against the legend)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Arizona … 7b 5 to 10 °F, −15 to −12.2 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station median of 172 days between freezes, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00026796.csv",
+    "quote": "PRESCOTT, AZ US: ANN-TMIN-PRBGSL-T32FP50 172.0; PRBLST 04/30; PRBFST 10/20",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1602,6 +1631,96 @@
     "was": "Climate figures are 1996–2025 means from the Daymet 1 km grid for the cell containing the town, which sits about 27 m above the authored elevation, and have not yet been validated against a station. Snowfall, record temperatures and freeze dates are quoted from the Prescott station record as published on Wikipedia, and Phoenix figures from the Sky Harbor 1991–2020 normals. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections. Groundwater and Doce Fire details were read from search results of agency and news pages. The 2025 safe-yield outcome was not confirmed.",
     "now": "Climate figures are 1996–2025 means from the Daymet 1 km grid for the cell containing the town, which sits about 42 m above the town's published elevation, and have not yet been validated against a station. Snowfall, record temperatures and freeze dates are quoted from the Prescott station record as published on Wikipedia, and Phoenix figures from the Sky Harbor 1991–2020 normals. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections. Groundwater and Doce Fire details were read from search results of agency and news pages. The 2025 safe-yield outcome was not confirmed.",
     "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor. Published elevation 1,621 m (5,319 ft, GNIS); differences recomputed from infobox elevations (Sedona 1,330 m, Flagstaff 2,079 m, Phoenix 331 m; the old Sedona figure was 260 m against 306 m even from 1,636 m); grid cell 1,663 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "nights just below freezing and light snow",
+    "now": "nights near −4°C and light snow",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "nights cool about 15°C below the afternoon high",
+    "now": "nights cool about 16°C below the afternoon high",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "With about 93 frost days a year",
+    "now": "With about 125 frost days a year",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 200 frost-free days on the grid suit",
+    "now": "About 180 frost-free days in the climate record suit",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid shows about 93 frost days a year",
+    "now": "The climate record shows about 125 frost days a year",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "near freezing rather than a couple of degrees below it",
+    "now": "near freezing rather than about 4°C below it",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near −2°C, about 93 frost days a year",
+    "now": "nights near −4°C, about 125 frost days a year",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "November lows near 1°C",
+    "now": "November lows near −1°C",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "fall about 15°C below the afternoon high, to 15–17°C",
+    "now": "fall about 16°C below the afternoon high, to 15–16°C in July and August",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about three nights stay above 20°C",
+    "now": "about two nights stay above 20°C",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "with nights near −2°C, and the grid counts about 93 frost days",
+    "now": "with nights near −4°C, and the record counts about 125 frost days",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "The grid gives about 200 frost-free days and roughly 2000 growing degree days",
+    "now": "The climate record gives about 180 frost-free days and roughly 1890 growing degree days",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and have not yet been validated against a station.",
+    "now": "with night temperatures corrected month by month to the Prescott station (GHCN-Daily USC00026796), about 4.8 km northeast. Its 1991–2020 normals give a median of 172 days between freezes against 181 in the record. Zone 7b is read from the 2023 USDA state map and agrees with the coldest night of an average year, about −12.5°C.",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means (atlas data sheet)",
+    "now": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means, night temperatures corrected to the Prescott station (atlas data sheet)",
+    "why": "Night temperatures in the climate record are now corrected to the Prescott station (USC00026796, 4.8 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "7a",
+    "now": "7b",
+    "why": "The 2023 USDA Arizona map shades Prescott 7b, not 7a, and the corrected coldest night of an average year (−12.5 °C) and the station’s (−13.3 °C) both fall in 7b."
    }
   ],
   "removed": [

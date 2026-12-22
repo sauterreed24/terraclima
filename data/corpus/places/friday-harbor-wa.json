@@ -217,7 +217,7 @@
    {
     "placeId": "port-townsend-wa",
     "label": "Port Townsend, WA",
-    "note": "About 50 km south-southeast, on the Olympic Peninsula: almost the same rainfall, about 471 mm, but slightly colder winter nights, near 2 °C, and about 29 frost nights a year against 19 on the same grid. It can also be reached by road."
+    "note": "About 50 km south-southeast, on the Olympic Peninsula: almost the same rainfall, about 471 mm, and similar winter nights, near 3 °C, with about 14 frost nights a year there after correction to its town station against 19 on the grid here. It can also be reached by road."
    },
    {
     "label": "Seattle, WA",
@@ -743,10 +743,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Port Townsend about 471 mm and 29 frost nights; Victoria about 755 mm",
+    "claim": "Port Townsend about 471 mm and 14 frost nights; Victoria about 755 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "port-townsend-wa precipMm 470.5, frostDays 28.8; victoria-bc precipMm 755.1",
+    "quote": "port-townsend-wa precipMm 470.5, frostDays 14.1; victoria-bc precipMm 755.1",
     "via": "datasheet"
    },
    {
@@ -1198,6 +1198,12 @@
     "was": "The University of Washington zoologist Trevor Kincaid founded the marine station at Friday Harbor in 1904. Osamu Shimomura harvested jellyfish from the town’s docks and isolated the proteins behind their glow; green fluorescent protein, discovered at the laboratories in 1962, is now a standard marker in biology. The laboratories lie about 1 km north of the harbour and still teach marine science to students from around the world.",
     "now": "The University of Washington zoologist Trevor Kincaid founded the marine station at Friday Harbor in 1904. Osamu Shimomura collected jellyfish there over many summers and isolated the proteins behind their glow; green fluorescent protein, discovered there in 1962, is now a standard marker in biology. The laboratories lie about 1 km north of the harbour and still teach marine science to students from around the world.",
     "why": "The source has the jellyfish collected at the laboratories over many summers, not from the town’s docks."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "but slightly colder winter nights, near 2 °C, and about 29 frost nights a year against 19 on the same grid",
+    "now": "and similar winter nights, near 3 °C, with about 14 frost nights a year there after correction to its town station against 19 on the grid here",
+    "why": "Port Townsend’s night temperatures are now corrected to its town station, which the sea keeps milder."
    }
   ],
   "removed": [

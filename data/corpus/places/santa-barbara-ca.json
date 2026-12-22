@@ -26,7 +26,7 @@
   ],
   "summaryShort": "Santa Barbara faces south across its channel beneath the east–west Santa Ynez Mountains: nearly frost-free winters, summer afternoons near 24 °C, and a sundowner wind that drives wildfire.",
   "summaryImmersive": "When downtown sits near 19 °C on a clear winter afternoon, the chaparral-covered ridge of the Santa Ynez Mountains stands so close behind the rooftops that it seems to close off the north. That ridge is the point. Santa Barbara lies on the longest south-facing stretch of the West Coast outside Alaska, so the prevailing westerlies run along the shore and the sea tempers both seasons: summer afternoons average about 24 °C, winter nights about 8 °C, and the 1 km grid finds no frost in an average year. Rain is a winter affair, about 510 mm a year, and summer is almost dry. The same mountains also turn against the city. On some evenings northerly sundowner winds pour down the slopes, hot and dry, and drive fires into the foothill neighbourhoods; in January 2018 heavy rain on freshly burned slopes sent debris flows through Montecito, killing 23 people.",
-  "whyDistinct": "The coast here runs east–west, so the prevailing westerlies blow along the shore rather than onto it, and sideshore and light onshore breezes keep summer afternoons mild and winter nights soft. Directly behind the city the east–west Santa Ynez Mountains, with several peaks above an elevation of 1,200 m, do two more things: southerly storm winds are lifted over them, which can raise rainfall above that of other coastal towns, and when the pressure gradient runs from north to south the air spills down the south face, warming and drying as it descends — the sundowner. In the same grid, Ojai, about 42 km east and inland, averages summer afternoons near 30 °C and about five frost nights a year; Santa Barbara averages 24 °C and none.",
+  "whyDistinct": "The coast here runs east–west, so the prevailing westerlies blow along the shore rather than onto it, and sideshore and light onshore breezes keep summer afternoons mild and winter nights soft. Directly behind the city the east–west Santa Ynez Mountains, with several peaks above an elevation of 1,200 m, do two more things: southerly storm winds are lifted over them, which can raise rainfall above that of other coastal towns, and when the pressure gradient runs from north to south the air spills down the south face, warming and drying as it descends — the sundowner. In the same climate record, Ojai, about 42 km east and inland, averages summer afternoons near 30 °C and about 25 frost nights a year; Santa Barbara averages 24 °C and none.",
   "climate": {
    "tempHighC": [
     18,
@@ -196,7 +196,7 @@
    {
     "placeId": "ojai-ca",
     "label": "Ojai, California",
-    "note": "An inland valley about 42 km east: in the same grid its summer afternoons average near 30 °C, winter nights near 5 °C, and it sees about five frost nights and 13 days above 35 °C a year; Santa Barbara sees none and under one."
+    "note": "An inland valley about 42 km east: in the same climate record its summer afternoons average near 30 °C, winter nights near 2 °C, and it sees about 25 frost nights and 13 days above 35 °C a year; Santa Barbara sees none and under one."
    },
    {
     "label": "Solvang and the Santa Ynez Valley",
@@ -464,7 +464,7 @@
     "url": "https://sustainability.santabarbaraca.gov/sites/default/files/2026-06/2026-06-04%20Sustainability%20Council%20Committee%20Waterfront%20Adaptation%20Plan%20Staff%20REport.pdf"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the downtown Santa Barbara station (GHCN-Daily USC00047902, 1.3 km away, 30 overlapping years), which runs sea-cooled in the afternoon and milder at night than the raw grid; freezing-night and record figures are that station’s own. Sunshine and marine-layer frequency are not measured here. The mechanism (shore orientation, orographic lift, sundowners) is from published descriptions; the Ojai contrast is grid against grid. Hazard levels, scores, soil pH, organic matter and water holding are editorial estimates.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the downtown Santa Barbara station (GHCN-Daily USC00047902, 1.3 km away, 30 overlapping years), which runs sea-cooled in the afternoon and milder at night than the raw grid; freezing-night and record figures are that station’s own. Sunshine and marine-layer frequency are not measured here. The mechanism (shore orientation, orographic lift, sundowners) is from published descriptions; the Ojai contrast sets two station-corrected grid records side by side, and Ojai’s is corrected at night only. Hazard levels, scores, soil pH, organic matter and water holding are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA expects California to keep warming, with longer dry spells that make droughts more severe and higher temperatures that raise the severity, frequency and extent of wildfires. Locally the change so far is small: the grid’s 1996–2025 summer afternoons are about 0.2 °C warmer than its 1991–2020 means. No downscaled projection for the city is used here.",
    "outlook2100": "EPA expects California seas about 0.3–1.2 m higher within a century; the city’s 2021 sea-level rise plan maps the areas exposed to seas up to about 2 m higher. How the marine layer and sundowner winds will change is not known from the sources consulted.",
@@ -498,7 +498,7 @@
     "title": "A south-facing shore under an east–west wall",
     "paragraphs": [
      "Santa Barbara sits on the longest south-facing section of coastline on the West Coast of the United States outside Alaska. Because the shore runs parallel to the prevailing westerlies, the wind tends to slide along the coast rather than blow straight onto it, and sideshore and light onshore breezes moderate the temperature, giving warmer winters and cooler summers than places farther inland.",
-     "The grid shows how much that matters over a short distance. Downtown, summer afternoons average 24.2 °C and winter nights 8.3 °C, with no frost in an average year and fewer than one day a year above 35 °C. Ojai, an inland valley about 42 km east, averages summer afternoons of 29.6 °C, winter nights of 4.5 °C, about five frost nights and 13 days above 35 °C. The downtown station itself averages 0.4 freezing nights a year over 1991–2020.",
+     "The grid shows how much that matters over a short distance. Downtown, summer afternoons average 24.2 °C and winter nights 8.3 °C, with no frost in an average year and fewer than one day a year above 35 °C. Ojai, an inland valley about 42 km east, averages summer afternoons of 29.6 °C, winter nights of 2.3 °C, about 25 frost nights and 13 days above 35 °C. The downtown station itself averages 0.4 freezing nights a year over 1991–2020.",
      "The mountains behind the city are part of the same mechanism. The Santa Ynez Mountains are one of the few entirely east–west ranges in the United States, a fault block uplifted over the last five million years, with La Cumbre Peak, at an elevation of 1,215 m, standing above the city. When winter storms arrive with southerly flow, moist air is pushed up their face and rainfall can exceed that of other coastal towns."
     ]
    },
@@ -674,10 +674,10 @@
    },
    {
     "field": "place.localContrast",
-    "claim": "Ojai summer afternoons 29.6 °C, winter nights 4.5 °C, 5.3 frost nights, 13 days above 35 °C",
+    "claim": "Ojai summer afternoons 29.6 °C, winter nights 2.3 °C, 24.6 frost nights, 13 days above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "Ojai: summer meanHighC 29.6; winter meanLowC 4.5; frostDays 5.3; daysAbove35C 13",
+    "quote": "Ojai: summer meanHighC 29.6; winter meanLowC 2.3; frostDays 24.6; daysAbove35C 13",
     "via": "datasheet"
    },
    {
@@ -1201,6 +1201,30 @@
     "was": "peaks rising above 1,200 m",
     "now": "peaks above an elevation of 1,200 m",
     "why": "Unit phrasing with an elevation cue."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "In the same grid, Ojai, about 42 km east and inland, averages summer afternoons near 30 °C and about five frost nights a year",
+    "now": "In the same climate record, Ojai, about 42 km east and inland, averages summer afternoons near 30 °C and about 25 frost nights a year",
+    "why": "Ojai’s night temperatures are now corrected to its town station, which records far more frost than the raw grid."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "in the same grid its summer afternoons average near 30 °C, winter nights near 5 °C, and it sees about five frost nights",
+    "now": "in the same climate record its summer afternoons average near 30 °C, winter nights near 2 °C, and it sees about 25 frost nights",
+    "why": "Ojai’s night temperatures are now corrected to its town station, which records far more frost than the raw grid."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "winter nights of 4.5 °C, about five frost nights",
+    "now": "winter nights of 2.3 °C, about 25 frost nights",
+    "why": "Ojai’s night temperatures are now corrected to its town station, which records far more frost than the raw grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the Ojai contrast is grid against grid",
+    "now": "the Ojai contrast sets two station-corrected grid records side by side, and Ojai’s is corrected at night only",
+    "why": "Ojai’s night temperatures are now corrected to its town station, which records far more frost than the raw grid."
    }
   ],
   "removed": [

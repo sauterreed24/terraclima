@@ -285,8 +285,8 @@
    },
    {
     "placeId": "norfolk-ct",
-    "label": "Norfolk (northwest Connecticut hills, about 430 m)",
-    "note": "Away from the water and far higher, Norfolk's winter afternoons average about 1°C and nights −9°C, snow lies about 156 days against 46, frost comes on about 155 nights, and yearly precipitation is near 1,470 mm against Mystic's 1,200 mm."
+    "label": "Norfolk (northwest Connecticut hills, about 375 m)",
+    "note": "Away from the water and far higher, Norfolk's winter afternoons average about 1°C and nights −8°C, snow lies about 151 days against 46, frost comes on about 153 nights, and yearly precipitation is near 1,416 mm against Mystic's 1,200 mm."
    }
   ]
  },
@@ -613,7 +613,7 @@
     "claim": "snow lies for about six weeks a year against roughly five months in the northwest hills",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "snowpackDays 45.7 for mystic-ct; snowpackDays 156.2 for norfolk-ct",
+    "quote": "snowpackDays 45.7 for mystic-ct; snowpackDays 151 for norfolk-ct",
     "via": "datasheet"
    },
    {
@@ -650,10 +650,10 @@
    },
    {
     "field": "place.nearbyContrasts[1].note",
-    "claim": "Norfolk winter afternoons about 1°C and nights −9°C, about 155 frost nights, near 1,470 mm",
+    "claim": "Norfolk winter afternoons about 1°C and nights −8°C, about 153 frost nights, near 1,416 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "norfolk-ct winter meanHighC 0.7, meanLowC -8.6, frostDays 154.7, precipMm 1472",
+    "quote": "norfolk-ct winter meanHighC 1.2, meanLowC -8.4, frostDays 153.1, precipMm 1416",
     "via": "datasheet"
    },
    {
@@ -1353,6 +1353,18 @@
     "was": "null",
     "now": "[15, 21, 10, 2, 0, 0, 0, 0, 0, 0, 1, 13]",
     "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00063207 (NCEI)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].label",
+    "was": "northwest Connecticut hills, about 430 m",
+    "now": "northwest Connecticut hills, about 375 m",
+    "why": "Norfolk’s map point moved to its village, so its own grid cell now gives these figures."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1°C and nights −9°C, snow lies about 156 days against 46, frost comes on about 155 nights, and yearly precipitation is near 1,470 mm",
+    "now": "about 1°C and nights −8°C, snow lies about 151 days against 46, frost comes on about 153 nights, and yearly precipitation is near 1,416 mm",
+    "why": "Norfolk’s map point moved to its village, so its own grid cell now gives these figures."
    }
   ],
   "removed": [

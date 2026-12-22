@@ -480,7 +480,7 @@
     "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
    }
   ],
-  "confidenceNotes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown. The winter shade and cold-air funnelling are the park’s own interpretive statements; the depth of any cold pool is inference from terrain, and no modern floor-to-rim temperature network was found. The hardiness zone was read from the 2023 state map image and agrees with the grid’s coldest night of an average year, about −10.5°C. Soil is described from search results only, and its pH range is an editor’s estimate. Hazard levels and scores are editorial.",
+  "confidenceNotes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown. The grid cell averages about 1,447 m, some 239 m above the 1,208 m listed for the valley floor, probably because it takes in part of the walls; the station agreement suggests that this matters little to the monthly figures. The winter shade and cold-air funnelling are the park’s own interpretive statements; the depth of any cold pool is inference from terrain, and no modern floor-to-rim temperature network was found. The hardiness zone was read from the 2023 state map image and agrees with the grid’s coldest night of an average year, about −10.5°C. Soil is described from search results only, and its pH range is an editor’s estimate. Hazard levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "The park reports that it warmed at about 0.9°C per century from 1895 to 2016 and about 1.9°C per century from 1950 to 2010, and that valley night minimums rose about 4°C from 1915 to 2012. It projects 19% more fires a year in 2020–2049 than in 1984–2005, while April snowpack below about 2,600 m is already declining across the Sierra Nevada.",
    "outlook2100": "Without a major cut in emissions, the park projects average temperatures 3.7–5.7°C higher between 2000 and 2100, days above 32°C rising from about 12 a year to 48, Merced basin snowpack down by about half, and snowmelt arriving about a month earlier, so the waterfalls would peak sooner and dry earlier.",
@@ -1180,6 +1180,14 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
     "quote": "View of the valley of Yosemite (from Tunnel View)… Links befindet sich der El Capitan, in der Mitte der Half Dome und rechts ist der Bridalveil Fall",
     "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell about 1,447 m, 239 m above the published 1,208 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet gridCellM 1447; listed elevation of the profile 1,208 m",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1362,6 +1370,12 @@
     "was": "smoke from the Creek Fire, burning south of the park, closed the entire park",
     "now": "smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park",
     "why": "Third pass (round 15): the NPS closure release names no fire, and ABC30 reported smoke from both the Creek Fire and the SQF Complex, so the closure is not credited to the Creek Fire alone."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No correction needed; grid values shown.",
+    "now": "No correction needed; grid values shown. The grid cell averages about 1,447 m, some 239 m above the 1,208 m listed for the valley floor, probably because it takes in part of the walls; the station agreement suggests that this matters little to the monthly figures.",
+    "why": "Stated because the grid cell and the published elevation differ by more than 200 m."
    }
   ],
   "removed": [

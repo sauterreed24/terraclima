@@ -204,7 +204,7 @@
    {
     "placeId": "jackson-wy",
     "label": "Jackson, WY",
-    "note": "About 39 km southeast, over the Tetons, at an elevation of about 1,900 m: the atlas record gives Jackson colder winter nights (near −13 °C), about 84 frost-free days against about 103 here, and a coldest night of an average year near −28 °C."
+    "note": "About 39 km southeast, over the Tetons, at an elevation of about 1,900 m: the atlas record gives Jackson colder winter nights (near −13 °C), about 77 frost-free days against about 103 here, and a coldest night of an average year near −29 °C."
    },
    {
     "label": "Grand Targhee Resort, WY",
@@ -1083,10 +1083,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Jackson winter nights near −13 °C, 84 frost-free days, coldest night near −28 °C (atlas datasheet for jackson-wy)",
+    "claim": "Jackson winter nights near −13 °C, 77 frost-free days, coldest night near −29 °C (atlas datasheet for jackson-wy)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jackson-wy winter meanLowC −12.7; frostFreeDays 84; coldestNightOfAnAverageYearC −28.3",
+    "quote": "jackson-wy winter meanLowC −13.3; frostFreeDays 77; coldestNightOfAnAverageYearC −29",
     "via": "datasheet"
    }
   ],
@@ -1204,6 +1204,12 @@
     "was": "Driggs and the floor of Teton Valley, Idaho, photographed in August 2006",
     "now": "Part of Driggs, the largest town in Teton Valley, Idaho, photographed in August 2006",
     "why": "Commons description: ‘The largest town in Teton Valley (whats shown isn't all of it)’, taken 31 August 2006."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 84 frost-free days against about 103 here, and a coldest night of an average year near −28 °C",
+    "now": "about 77 frost-free days against about 103 here, and a coldest night of an average year near −29 °C",
+    "why": "Jackson’s night temperatures are now corrected to its town station."
    }
   ],
   "removed": [

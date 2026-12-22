@@ -220,7 +220,7 @@
    {
     "placeId": "port-townsend-wa",
     "label": "Port Townsend, WA",
-    "note": "About 26 km east, also in the rain shadow: the atlas record gives about 470 mm a year and about 243 frost-free days, against about 205 at Sequim, where winter nights fall a little lower."
+    "note": "About 26 km east, also in the rain shadow: the atlas record gives about 470 mm a year and about 289 frost-free days, against about 205 at Sequim, where winter nights run about 3.5 °C colder."
    },
    {
     "placeId": "victoria-bc",
@@ -999,10 +999,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Port Townsend about 470 mm, 243 frost-free days; 26.4 km east",
+    "claim": "Port Townsend about 470 mm, 289 frost-free days; 26.4 km east",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "port-townsend-wa precip 470.5; frostFreeDays 243; winter low 1.8",
+    "quote": "port-townsend-wa precip 470.5; frostFreeDays 289; winter low 3.4",
     "via": "datasheet"
    },
    {
@@ -1590,6 +1590,12 @@
     "was": "Port Angeles, about 28 km west-northwest,",
     "now": "Port Angeles, about 28 km west,",
     "why": "Third pass (round 19): 28 km at 281°, just inside west on the 16-point compass."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 243 frost-free days, against about 205 at Sequim, where winter nights fall a little lower",
+    "now": "about 289 frost-free days, against about 205 at Sequim, where winter nights run about 3.5 °C colder",
+    "why": "Port Townsend’s night temperatures are now corrected to its town station, which the sea keeps milder."
    }
   ],
   "removed": []
