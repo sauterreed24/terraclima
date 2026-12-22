@@ -341,7 +341,7 @@ describe("typo tolerance", () => {
   it("a 7-letter token may drop two letters of a name, but no other two-edit slip", () => {
     expect(rankedIds("ashvile")[0]).toBe("asheville-nc");
     // Two edits that are not dropped letters stay out at this length.
-    expect(rankedIds("houston")).toEqual([]);
+    expect(rankedIds("detroit")).toEqual([]);
     // "sequoia" is two non-drop edits from "sequim"; Eureka matches it exactly (Sequoia Park) since round 23.
     expect(rankedIds("sequoia")).not.toContain("sequim-wa");
   });

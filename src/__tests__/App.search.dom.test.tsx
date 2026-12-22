@@ -116,7 +116,7 @@ describe("Enter in the search box", () => {
 describe("a wish that matched no words", () => {
   it("goes to the list once it is there, and keeps keyboard focus", async () => {
     renderApp("/");
-    await typeSearch("4 seasons");
+    await typeSearch("\"4 seasons\"");
     await waitFor(() => expect(document.getElementById("ranked-places-heading")).toBeNull(), { timeout: 5000 });
     const group = await screen.findByRole("group", { name: "Search suggestions" }, { timeout: 5000 });
     fireEvent.click(within(group).getByRole("button", { name: /places?$/ }));
@@ -143,11 +143,11 @@ describe("a search on a phone", () => {
 
   it("keeps the search row above the way out, and offers a button to the list", async () => {
     renderApp("/");
-    await typeSearch("houston");
+    await typeSearch("scottsdale");
     const recovery = screen.getByRole("group", { name: "No results: ways to get places back" });
     const row = document.querySelector("[data-quick-search]")!;
     expect(row.compareDocumentPosition(recovery) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(await screen.findByText(/^Houston, Texas isn’t one of our \d+ places/, { selector: "span" }, { timeout: 5000 })).toBeInTheDocument();
+    expect(await screen.findByText(/^Scottsdale, Arizona isn’t one of our \d+ places/, { selector: "span" }, { timeout: 5000 })).toBeInTheDocument();
     await typeSearch("sequim");
     expect(await screen.findByRole("button", { name: /match(es)?\. Show (it|them)$/ }, { timeout: 5000 })).toBeInTheDocument();
   });

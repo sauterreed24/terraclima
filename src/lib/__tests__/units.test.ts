@@ -187,6 +187,26 @@ describe("localizeProse — temperatures", () => {
 });
 
 describe("localizeProse — distances", () => {
+  it("converts growing degree days together with their base (round 31)", () => {
+    const f = (s: string) => localizeProse(s, "F", "imperial");
+    expect(f("about 1,440 growing degree days (base 10 °C)")).toBe("about 2,590 growing degree days (base 50°F)");
+    expect(f("roughly 800 to 930 growing degree days (base 10 °C)")).toBe("roughly 1,440 to 1,670 growing degree days (base 50°F)");
+    expect(f("about 569 growing degree days (base 10 °C), against about 774 at Driggs")).toBe("about 1,020 growing degree days (base 50°F), against about 1,390 at Driggs");
+    expect(f("820 growing degree days (base 10 °C) and about 236 frost-free days")).toBe("1,480 growing degree days (base 50°F) and about 236 frost-free days");
+    expect(localizeProse("about 1,440 growing degree days (base 10 °C)", "C", "metric")).toContain("1,440");
+  });
+
+  it("converts metres wherever they stand, not only beside a height word (round 31)", () => {
+    const f = (s: string) => localizeProse(s, "F", "imperial");
+    expect(f("against about 1.2 m at Spokane’s airport")).toBe("against about 4 ft at Spokane’s airport");
+    expect(f("average retreat of about 0.23 m a year from 1886 to 2018 and 0.49 m a year from 2011 to 2018"))
+      .toBe("average retreat of about 0.8 ft a year from 1886 to 2018 and 1.6 ft a year from 2011 to 2018");
+    expect(f("2.83 m, just past the 2.80 m of 6 March 1962")).toBe("9.3 ft, just past the 9.2 ft of 6 March 1962");
+    expect(f("a base about 300 by 315 m")).toBe("a base about 984 by 1,033 ft");
+    expect(f("in 2018 and 50 mm in 2019")).toBe("in 2018 and 2 inches in 2019");
+    expect(f("winds of 5 m/s over 20 m² for $5 m")).toBe("winds of 5 m/s over 20 m² for $5 m");
+  });
+
   it("converts kilometres in a clearly distance context", () => {
     // Under-10 mile output is rendered with one decimal (10 km ≈ 6.2 mi).
     expect(localizeProse("Drive 10 km north.", "F", "imperial")).toContain("6 mi");
@@ -235,7 +255,7 @@ describe("localizeProse — distances", () => {
     expect(L("a kilometre-long beach")).toBe("a half-mile-long beach");
     expect(L("roughly 50,000 km² — the largest")).toContain("19,000 square miles");
     expect(L("Metres of snow fall")).toBe("Feet of snow fall");
-    expect(L("pine forests 2000–3000 m in the Sierra")).toBe("pine forests 2000–3000 m in the Sierra");
+    expect(L("pine forests 2000–3000 m in the Sierra")).toBe("pine forests 6,600–9,800 ft in the Sierra");
     expect(L("raised $300 m in bonds")).toBe("raised $300 m in bonds");
     expect(L("5 kg/ha")).toBe("5 kg/ha");
     expect(L("0.4°C milder January low")).toBe("0.7°F milder January low");

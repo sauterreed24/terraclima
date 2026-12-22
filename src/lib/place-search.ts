@@ -276,9 +276,10 @@ function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number
     // Alta) says little about the place itself: it ranks no higher than the headline, below places
     // classified by the word. An unfinished town name ("dougla", "templ") is not such a word and
     // keeps the locality tier, so partial typing still finds the town's place.
-    const nearbyTownPrefixOnly =
-      !token.phrase && !fieldHas(fields.locality, token, true) && !fieldHas(fields.ownLocality, token, false);
-    if (!nearbyTownPrefixOnly || !isDescriptiveWord(token.text)) return SEARCH_TIER.locality;
+    // The same goes for one word of a longer town name: "desert" is not what Mount Desert, Maine is.
+    const partOfNearbyTownOnly =
+      !token.phrase && !fields.locality.includes(`  ${token.text}  `) && !fieldHas(fields.ownLocality, token, false);
+    if (!partOfNearbyTownOnly || !isDescriptiveWord(token.text)) return SEARCH_TIER.locality;
     if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
     return SEARCH_TIER.headline;
   }

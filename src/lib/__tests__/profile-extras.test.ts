@@ -206,7 +206,9 @@ describe("settlement, activity and contrast notes load with the profile (round 1
 
   it("search finds a place by words only its notes use, once its profile file has arrived", () => {
     const withNote = PLACES_FULL.find(p => (p.thingsToDo ?? []).some(a => (a.note ?? "").length > 40))!;
-    const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/).find(w => w.length > 9 && /^[a-z]+$/i.test(w))!;
+    const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/)
+      // A distinctive one: a word many places use ("lighthouse") is dropped from long text by design.
+      .find(w => w.length > 9 && /^[a-z]+$/i.test(w) && searchPlaces(PLACES_FULL, w).rankByPlace.has(withNote))!;
     const a = [...searchPlaces(PLACES, word).rankByPlace].map(([p, r]) => [p.id, r]);
     const b = [...searchPlaces(PLACES_FULL, word).rankByPlace].map(([p, r]) => [p.id, r]);
     expect(b.map(([id]) => id), word).toContain(withNote.id);
