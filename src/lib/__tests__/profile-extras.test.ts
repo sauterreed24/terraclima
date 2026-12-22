@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { PLACES, getPlaceSearchFields, normalizeSearchText } from "../../data/places";
 import { PLACES_FULL } from "../../data/places.full";
-import { readerSourceNote, withProfileExtras } from "../../data/profile-extras/registry";
+import { withProfileExtras } from "../../data/profile-extras/registry";
 import statsJson from "../../data/profile-extras/stats.json";
 import { computeProfileFieldGroups, computeProfileStats, reviewDatesFrom } from "../profile-stats-compute";
 import receipts from "../../data/generated/research/receipts.json";
@@ -73,7 +73,7 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
     // One stock source note is corrected on the way to the reader.
     PLACES.forEach((p, i) => {
       const full = PLACES_FULL[i]!;
-      const shown = full.confidenceNotes ? { ...full, confidenceNotes: readerSourceNote(full.confidenceNotes) } : full;
+      const shown = full;
       expect(values(withProfileExtras(p)), p.id).toEqual(values(shown));
     });
   });

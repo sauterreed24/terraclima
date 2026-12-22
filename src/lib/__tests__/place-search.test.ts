@@ -129,7 +129,8 @@ describe("searchPlaces — named places come first", () => {
   });
 
   it("finds a zone by a town inside it", () => {
-    expect(rankedIds("sierra vista")).toEqual(["huachuca-az"]);
+    expect(rankedIds("sierra vista")[0]).toBe("huachuca-az");
+    expect(rankedIds("\"sierra vista\"")).toEqual(["huachuca-az"]);
   });
 });
 

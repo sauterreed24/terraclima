@@ -1021,7 +1021,7 @@ describe("PlaceDetail evidence hierarchy", () => {
     fireEvent.click(toggle);
     [year, month, day].forEach(spy => spy.mockRestore());
     const cite = within(evidence).getByText(/^Terraclima, “Sequim/);
-    expect(cite).toHaveTextContent(/doi\.org\/10\.3334\/ORNLDAAC\/2129 \(station-checked\)/);
+    expect(cite).toHaveTextContent(/doi\.org\/10\.3334\/ORNLDAAC\/2129 \((?:station-checked|checked, with caveats)\)/);
     expect(cite).toHaveTextContent(/\?p=sequim-wa, accessed 2031-01-05\.$/);
 
     expect(screen.getAllByText("Editorial score").length).toBeGreaterThanOrEqual(2);

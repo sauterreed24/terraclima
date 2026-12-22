@@ -4,7 +4,6 @@ import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { withSiteHistoryDeepSections } from "../../data/site-history/apply";
 import housingPressureJson from "../../data/generated/research/housing-pressure-by-id.json";
 import profileAuthoredJson from "../../data/generated/corpus/profile-authored.json";
-import { readerSourceNote } from "../../data/profile-extras/registry";
 import type { Place } from "../../types";
 import { getBioclimCardSignal } from "../atlas-corpus-stats";
 import { computeBestMonths } from "../best-months";
@@ -16,7 +15,7 @@ import { livedFrictionScore } from "../livability-score";
 import { buildAtAGlanceTiles } from "../place-at-a-glance";
 import { scorePlaceFeel } from "../place-feel";
 import { synthesizePlaceSignals } from "../place-signals";
-import { effectiveAccessRemoteness, housingPressurePercentile } from "../research/lived-indicators";
+import { dropUnsourcedAccess, effectiveAccessRemoteness, housingPressurePercentile } from "../research/lived-indicators";
 import { rankPlaces } from "../scoring";
 import { buildCompareDecisionProfiles, buildCompareDecisionRead } from "../compare-finalist-verdict";
 import { buildCompareCoachRecommendations } from "../compare-workbench-coach";
@@ -181,7 +180,10 @@ describe("housing and access figures", () => {
       expect(place.liveSignals?.accessFriction, place.id).toBeUndefined();
       expect(Number.isFinite(livedFrictionScore(place))).toBe(true);
     }
-    expect(effectiveAccessRemoteness(at("monterrey-mx").liveSignals)).toBeUndefined();
+    // Every place has a note now; the rule still guards the next one added without.
+    const bare = dropUnsourcedAccess({ costPressure: 45, accessFriction: 62 }, "Mexico", false);
+    expect(effectiveAccessRemoteness(bare)).toBeUndefined();
+    expect(effectiveAccessRemoteness(dropUnsourcedAccess({ costPressure: 45, accessFriction: 62 }, "Mexico", true))).toBe(62);
     expect(effectiveAccessRemoteness(at("tofino-bc").liveSignals)).toBeGreaterThan(50);
   });
 });
@@ -221,14 +223,10 @@ describe("confidence and source wording", () => {
     }
   });
 
-  it("credits the shorter entries' climate figures to Daymet", () => {
-    const stock = Object.values(PROFILE_AUTHORED).filter(p => p.confidenceNotes?.includes("published normals (NOAA"));
-    expect(stock.length).toBeGreaterThan(0);
-    for (const { confidenceNotes } of stock) {
-      expect(readerSourceNote(confidenceNotes!)).toMatch(/Daymet/);
-      expect(readerSourceNote(confidenceNotes!)).not.toMatch(/NOAA|PRISM/);
+  it("keeps no stock source note: every place says how its own figures were checked", () => {
+    for (const [id, { confidenceNotes }] of Object.entries(PROFILE_AUTHORED)) {
+      expect(confidenceNotes ?? "", id).not.toMatch(/Tier C entry|published normals \(NOAA/);
     }
-    expect(readerSourceNote("Written for this place.")).toBe("Written for this place.");
   });
 
   it("says humidity is estimated and the growing season comes from daily data", () => {
@@ -243,19 +241,20 @@ describe("confidence and source wording", () => {
 });
 
 describe("a dropped figure is named as missing everywhere", () => {
-  const visitPlan = (...ids: string[]) => exportShortlistAsMarkdown(ids.map(at)).body;
+  // Every place has an access figure now; drop it from two, as for a new place without a note.
+  const bare = (id: string): Place => ({ ...at(id), liveSignals: { ...at(id).liveSignals, accessFriction: undefined, accessRemotenessIndex: undefined } });
 
   it("does not claim access data for a place with only a housing figure", () => {
-    expect(missingLivedFigures(at("toluca-mx").liveSignals)).toBe("access");
+    expect(missingLivedFigures(bare("toluca-mx").liveSignals)).toBe("access");
     expect(missingLivedFigures(at("tofino-bc").liveSignals)).toBeNull();
     expect(missingLivedFigures(undefined)).toBe("cost or access");
     expect(livedFiguresFact(at("tofino-bc").liveSignals)).toBe("cost and access data");
 
-    const plan = visitPlan("toluca-mx");
+    const plan = exportShortlistAsMarkdown([bare("toluca-mx")]).body;
     expect(plan).toMatch(/- Sources: .*housing figure, no access data/);
     expect(plan).toMatch(/- Gaps: .*missing access data/);
 
-    const profiles = buildCompareDecisionProfiles([at("toluca-mx"), at("monterrey-mx")]);
+    const profiles = buildCompareDecisionProfiles([bare("toluca-mx"), bare("monterrey-mx")]);
     const sources = buildCompareDecisionRead(profiles)!.verificationChecklist.find(i => i.id === "source-gap")!;
     expect(sources.proof).toContain("access data");
     // A foil that takes the other coach rows, so Toluca is the evidence row.
@@ -266,7 +265,7 @@ describe("a dropped figure is named as missing everywhere", () => {
   });
 
   it("says in the visit plan that the confidence is in the written sources", () => {
-    const plan = visitPlan("tucson-az");
+    const plan = exportShortlistAsMarkdown([at("tucson-az")]).body;
     expect(plan).toMatch(/confidence in the written sources/);
     expect(plan).not.toMatch(/-confidence entry|Sources: \w+ confidence;/);
   });

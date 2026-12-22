@@ -44,8 +44,13 @@ describe("crops", () => {
     expect(cropWordsOf(["Sweet cherries (l'Acadie) and wine grapes"])).toEqual(expect.arrayContaining(["cherry", "wine"]));
   });
 
-  it.each([["peach", "peaches"], ["cherry", "cherries"], ["apple", "apples"], ["tomato", "tomatoes"], ["wine", "wines"], ["olive", "olives"]])(
+  it.each([["peach", "peaches"], ["cherry", "cherries"], ["apple", "apples"], ["tomato", "tomatoes"], ["wine", "wines"]])(
     "%s and %s give the same list", (one, many) => expect(ids(many)).toEqual(ids(one)));
+
+  it("olive and olives give the same list, before the towns “olive” begins (Oliver)", () => {
+    const many = ids("olives");
+    expect(ids("olive").slice(0, many.length)).toEqual(many);
+  });
 });
 
 describe("hardiness zones", () => {
@@ -117,8 +122,10 @@ describe("French and Spanish names of provinces and countries", () => {
     ["Île-du-Prince-Édouard", "Prince Edward Island"], ["Nouveau-Brunswick", "New Brunswick"],
     ["Territoires du Nord-Ouest", "Northwest Territories"],
   ])("%s", (query, region) => {
-    expect([...regions(query)]).toEqual([region]);
-    expect(ids(query).length).toBe(PLACES.filter(p => p.region === region).length);
+    // The whole province first; a neighbour whose text names it (Banff and British Columbia) may follow.
+    const inside = PLACES.filter(p => p.region === region).length;
+    expect(new Set(ids(query).slice(0, inside).map(id => PLACES_BY_ID[id]!.region))).toEqual(new Set([region]));
+    expect(PLACES.filter(p => p.region === region && !ids(query).includes(p.id))).toEqual([]);
   });
 
   it("countries, and the capital's nearest places", () => {

@@ -554,7 +554,8 @@ describe("CompareView", () => {
   });
 
   it("says when a place has a housing figure but no access figure", () => {
-    renderCompare({ places: [PLACES.find(p => p.id === "toluca-mx")!, PLACES[0]!], onOpenPlace: vi.fn() });
+    const toluca = PLACES.find(p => p.id === "toluca-mx")!;
+    renderCompare({ places: [{ ...toluca, liveSignals: { ...toluca.liveSignals, accessFriction: undefined, accessRemotenessIndex: undefined } }, PLACES[0]!], onOpenPlace: vi.fn() });
 
     const readiness = screen.getByLabelText("How well sourced");
     expect(readiness).toHaveTextContent("housing figure, no access data");
