@@ -10,23 +10,20 @@
   "name": "Gaspé Peninsula Tip",
   "lat": 48.8313,
   "lon": -64.4857,
-  "elevationM": 10,
-  "reliefContext": "Tip of the Gaspé Peninsula, where Appalachian ridges drop into the Gulf of St. Lawrence.",
-  "biome": "Boreal-Acadian transition with salt-spray flora",
-  "koppen": "Dfb (maritime-modified)",
+  "elevationM": 34,
+  "reliefContext": "Gaspé stands where the York River meets Gaspé Bay, in a valley open to the sea on the east and closed by highlands on the west. Across the bay the Forillon peninsula, the end of the Appalachians here, drops into the Gulf of St. Lawrence in cliffs up to 200 m high.",
+  "biome": "Boreal and mixed forest (balsam fir, birch, sugar maple) with sea cliffs and salt marsh",
+  "koppen": "Dfb",
   "archetypes": [
-   "cool-summer-maritime",
-   "hyper-maritime",
    "fjord-inlet"
   ],
   "drivers": [
-   "marine-layer",
-   "orographic-lift",
+   "sea-breeze",
    "continentality"
   ],
-  "summaryShort": "Where the Appalachians meet the Gulf — a maritime peninsula with cool foggy summers and hard Atlantic winters.",
-  "summaryImmersive": "The town of Gaspé sits near the eastern tip of the Gaspé Peninsula, where the Appalachian ridges run out into the Gulf of St. Lawrence. The Gulf is cold for most of the year. Summer afternoons average about 22°C, nights are cool, and fog is common along the outer shore. Winter is long, windy and snowy: afternoons average about −4°C, nights about −14°C, and about 320 cm of snow falls. Even so, the sea makes it milder than inland Quebec at the same latitude. About 1200 mm of precipitation falls through the year. The frost-free season lasts about 130 days. Autumn and winter storms off the Gulf are the main hazard.",
-  "whyDistinct": "Maritime modification of otherwise boreal climate produces an Atlantic-temperate character with cool-summer signature.",
+  "summaryShort": "A Gulf of St. Lawrence port with a continental winter: mild summers on a sheltered bay, and about 385 cm of snow a year.",
+  "summaryImmersive": "Gaspé looks like a sea town and winters like an inland one. It sits at the mouth of the York River on Gaspé Bay, near the eastern tip of its peninsula, but for most of the year the prevailing wind comes from the west, off the land. January and February nights average near −16 °C, and the airport’s 1991–2020 normals give about 385 cm of snow a year. From May to July the wind turns easterly, off the bay. July afternoons then average near 24 °C and nights near 11 °C. Rain or snow comes in every month, about 1,203 mm a year in all. Forillon National Park lies inside the city limits, across the bay, with whales offshore and the last cliffs of the Appalachians. The hard edges are storms, a retreating shoreline, a pressing need for affordable homes and a very long road to any larger city.",
+  "whyDistinct": "Salt water surrounds the tip of the peninsula, yet the town’s climate is still humid continental. At the airport the most frequent wind is westerly in nine months of the year, so cold air from the interior reaches the bay, and sea ice covers the Gulf in January and February. The easterly winds of May to July bring air in off the water instead, and the station’s fog days peak in July. The bay valley opens east to the sea and ends west in highlands. Storms crossing the Gulf can unload on it for days: the airport logged 213 mm of precipitation on 14 and 15 December 2010, and 74 cm of snow on 19 January 2007.",
   "climate": {
    "tempHighC": [
     -5.3,
@@ -71,18 +68,18 @@
     96
    ],
    "snowCm": [
-    72,
-    54,
-    48,
-    24,
-    2,
+    79.6,
+    74.3,
+    79.2,
+    38.5,
+    5.4,
     0,
     0,
     0,
     0,
-    6,
-    40,
-    74
+    4.4,
+    31.5,
+    72.4
    ],
    "humidity": [
     80,
@@ -100,65 +97,80 @@
    ],
    "annualPrecipMm": 1086,
    "frostFreeDays": 120,
-   "hardinessZone": "4b"
+   "hardinessZone": "4a"
   },
   "soil": {
-   "texture": "Thin till over sedimentary bedrock",
+   "texture": "Thin, stony soils on Appalachian slopes, with deeper ground in the river valleys (editor’s estimate)",
    "drainage": "moderate",
    "phRange": [
     5.2,
     6.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "No soil survey sheet for the town could be opened, so texture, drainage and the pH range are an editor’s estimate, based on the conifer and mixed forest that covers 97% of Forillon. Parks Canada describes the peninsula as too hilly for large-scale farming, except in the Anse-au-Griffon valley. Test the soil of any lot before planting."
   },
   "growability": {
    "score": 44,
-   "hardinessZone": "4b",
+   "hardinessZone": "4a",
    "growsWell": [
-    "Berries",
-    "Potatoes",
-    "Short-season veg"
+    "Potatoes, carrots and other root vegetables",
+    "Cabbage, peas and leafy greens through the mild summer",
+    "Hay and hardy grains on valley ground",
+    "Hardy apples in a sheltered yard"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Tomatoes, peppers and squash without a tunnel or an early start indoors",
+    "Anything tender planted out before the average last frost, about 4 June at the airport",
+    "Peaches and other fruit that needs a long, hot summer"
+   ],
+   "orchard": "This is not an orchard district. Apple trees still stand in the old fields of the fishing families at Grande-Grave, which shows that hardy kinds survive on the bay shore, but about 645 growing degree days (base 10 °C) is too little heat for peaches or most wine grapes.",
+   "homeGarden": "Plan for a short season. The airport’s normals put the average last spring frost on 4 June and the first autumn frost on 17 September, about 104 days, while the smoother grid record gives about 130. Cool-season vegetables suit it, and families in the Anse-au-Griffon valley lived largely on grain, vegetables and cattle around 1900. Two published lists of Quebec hardiness zones put the town in zone 4a."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Rain or snow falls on about 165 days a year at the airport (1991–2020), and no large fire near the town turned up in the sources read. The forest is still fuel: it covers 97% of Forillon, and in 2023 a flash drought helped burn about 52,000 km² of Quebec."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In the night of 8 to 9 August 2007 about 110 mm of rain fell in twelve hours and the river at Rivière-au-Renard, inside the city limits, left its bed on a high tide. Two people died, and damage to infrastructure ran to tens of millions of dollars. The airport also recorded 213 mm on 14 and 15 December 2010."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No month averages less than about 89 mm of precipitation in the grid record, and the longest dry spell of an average year lasts about 14 days."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The airport tops 30 °C on about four days a year (1991–2020), and an average year has no day above 35 °C. The station’s record is 36.0 °C, on 27 June 2003."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "About 27 nights a year fall below −20 °C at the airport (1991–2020), and the coldest night of an average year is near −27.7 °C in the grid record. The airport’s lowest reading is −35.5 °C, on 22 January 1984; an older Gaspé station read −41.7 °C on 26 January 1897."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport notes smoke or haze on about 3.5 days a year (1991–2020). Among the Quebec towns evacuated because of the fires of June 2023 was Chibougamau, about 725 km to the west. Westerly winds are the most frequent here for nine months of the year, so distant smoke can arrive."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport recorded 74 cm of snow on 19 January 2007, a snow depth of 244 cm on 11 March 1995 and a gust of 122 km/h on 7 April 1989. Snowfalls of 25 cm or more in one day come about three times a year (1991–2020)."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Cliffs, not hillsides in town, are the main concern. The Forillon coast has cliffs up to 200 m high that the sea keeps wearing back, and visitors to Percé Rock are now advised to stay at least 500 m away because of the risk of landslides."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "At Cap-des-Rosiers part of the shore road was abandoned in 2011 after its stone wall was breached, and Parks Canada later removed about 1,600 m of road and rock from the beach. It expects the tip of the Penouille sand spit to be under water by 2050."
    }
   },
   "scores": {
@@ -170,105 +182,941 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "maritime romantics"
+   "health-care and public-sector workers",
+   "French speakers, with a long-standing English-speaking minority",
+   "people who fish, sail or ski cross-country",
+   "those who accept distance"
   ],
   "travelFit": [
-   "Forillon",
-   "fishing villages"
+   "Forillon National Park",
+   "whale watching",
+   "seabird cliffs and the gannets of Bonaventure Island",
+   "salmon rivers",
+   "Mi’gmaq and cod-fishing history"
   ],
-  "whoWouldLove": "Those who want wild Atlantic Canada.",
-  "whoMightNot": "Anyone needing warmth.",
+  "whoWouldLove": "People who want sea cliffs, whales and salmon rivers close to a working town with its own hospital and airport, and who take real pleasure in deep snow and a mild summer.",
+  "whoMightNot": "Anyone who needs big-city services close at hand, a long growing season or a wide choice of housing, or who finds it hard to be stormbound in winter.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 58,
-   "accessFriction": 56,
+   "costPressure": 50,
+   "accessFriction": 48,
+   "note": "Gaspé, with 15,063 people in 2021, has a regional hospital, the city’s main employer, and an airport with scheduled flights to Québec City and Montréal. The city of Rimouski is about 300 km to the west in a straight line, or about 350 km by the published figure, and passenger trains stopped serving Gaspé over a decade ago because of unsafe track, though Via Rail said in March 2026 that it was studying a partial return. The cost figure is an editor’s estimate within Canada: it sits mid-scale because no current rent or vacancy figure for the town was found, while a government release of August 2024 called the need for affordable homes in the area pressing.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Gaspé",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Gaspé, Quebec (population, hospital, roads, rail)",
+     "url": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Michel-Pouliot Gaspé Airport (airlines and destinations)",
+     "url": "https://en.wikipedia.org/wiki/Michel-Pouliot_Gasp%C3%A9_Airport"
+    },
+    {
+     "label": "CNW — Construction starts on 32 social and affordable homes in Gaspé, 26 August 2024 (search result)",
+     "url": "https://newswire.ca/fr/news-releases/une-premiere-pelletee-de-terre-pour-32-logements-sociaux-et-abordables-a-gaspe-834312103.html"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "baie-saint-paul-qc",
+    "label": "Baie-Saint-Paul, QC",
+    "note": "About 472 km west-southwest, up the St. Lawrence estuary. Winters are much alike, but summer nights there average about 12 °C against 9 °C, the grid record gives about 165 frost-free days against Gaspé’s 130, and the year is drier, about 1,015 mm against 1,203 mm."
+   },
+   {
+    "label": "Murdochville, QC",
+    "note": "About 76 km west, a former copper-mining town in the hills at 535 m. An undated climate table gives it January afternoons near −9 °C and July afternoons near 21 °C, both cooler than on the bay. It had 643 people in 2021 and now lives partly from wind power and skiing."
+   },
+   {
+    "label": "Mont Jacques-Cartier and the Chic-Choc Mountains",
+    "note": "About 108 km west. At 1,268 m this is the highest summit of the Canadian Appalachians, in a park whose climate is classed as subarctic, with alpine tundra and the last woodland caribou south of the St. Lawrence."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Gaspé",
+    "role": "hub",
+    "population": "15,063 (2021, whole city)",
+    "note": "The city covers the bay, Forillon and part of the north shore. Only 3,848 people lived in the central built-up area in 2021."
+   },
+   {
+    "name": "Rivière-au-Renard",
+    "role": "village",
+    "population": "about 3,000 (undated)",
+    "note": "A port about 19 km north-northeast on the Gulf shore, settled in the 1790s by French-Canadian and Irish families and part of Gaspé since 1971. The flood of August 2007 killed two people here."
+   },
+   {
+    "name": "L’Anse-au-Griffon",
+    "role": "village",
+    "note": "About 18 km northeast, on the north shore of the Forillon peninsula. Its valley was the area’s farmland, and the merchant John Le Boutillier’s house of 1860 still stands."
+   },
+   {
+    "name": "Cap-des-Rosiers",
+    "role": "village",
+    "note": "A village on the outer coast beside the national park, with a lighthouse and a beach where an eroding road has been taken out."
+   },
+   {
+    "name": "Nation Micmac de Gespeg",
+    "role": "tribal",
+    "population": "2,215 registered members (2026)",
+    "note": "A Mi’gmaq First Nation with its headquarters in Gaspé. Nearly all its members live off reserve, and since 2024 it has shared in the governance of Forillon."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Land’s End at Cap Gaspé",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The Les Graves trail crosses woods and old fields above the bay to a lighthouse on a 95 m cliff, about 8 km return from L’Anse-aux-Amérindiens. The International Appalachian Trail also ends here."
+   },
+   {
+    "label": "Climb the Mont-Saint-Alban tower",
+    "kind": "vista",
+    "season": "summer to autumn",
+    "note": "The lookout stands at 285 m in Forillon, with the sea on both sides. The path from Petit-Gaspé is gentler than the steep one from Cap-Bon-Ami."
+   },
+   {
+    "label": "Look for whales off Forillon",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Six species of whales, dolphins and porpoises are regular visitors, among them minke, humpback, fin and blue whales. They come to feed in the rich water of the Gaspé Current."
+   },
+   {
+    "label": "Explore the Penouille sand spit",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A lichen-floored taiga forest grows almost at sea level here, next to a salt marsh with an observation hide. Stay on the trail and boardwalk, as the ground cover is fragile."
+   },
+   {
+    "label": "See the gannets of Bonaventure Island",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Boats from Percé, about 39 km south-southeast, reach the island, where 51,700 pairs of northern gannets were counted in 2011. Percé Rock is on the way; keep the advised 500 m from its foot."
+   },
+   {
+    "label": "Visit Grande-Grave",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Houses, fields and the Hyman & Sons general store recall the cod-fishing village that stood here before the park. Some buildings close at times for safety, so check with the park."
+   },
+   {
+    "label": "Fish for Atlantic salmon",
+    "kind": "water",
+    "season": "summer",
+    "note": "The York, Dartmouth and Saint-Jean rivers reach the sea around the town. A guide is not required, but check the current licence and river rules."
+   },
+   {
+    "label": "Ski the La Vallée and Le Portage trails",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Volunteers maintain these Forillon trails for skis, snowshoes and fat bikes. La Vallée runs 9.2 km return on fairly flat ground sheltered from the wind."
+   }
+  ]
  },
  "experience": {
-  "feel": "Gaspé feels like the place where the mainland gives up. The last Appalachian ridges run out into the Gulf of St. Lawrence at Forillon, and the cold Gulf sets the terms: summers are cool and bright, with July afternoons near 24°C, and winters are long and snowy, with about 320 cm in a typical year.",
+  "feel": "Deep snow and a west wind for half the year, then a short, mild summer with salt air from the bay. July afternoons average near 24 °C and nights near 11 °C, so most summer evenings call for a sweater.",
   "seasons": {
-   "winter": "Deep snow and steady cold. Afternoons average −4°C and nights −14°C, about 200 cm falls from December to February, and ice fills the bay.",
-   "spring": "Slow and raw. Snow lasts into April, afternoons average only 7°C, and drifting ice in the Gulf keeps the coast cold into May.",
-   "summer": "Cool and clear, about 22°C by day and 9°C at night. Whales feed off Forillon, gannets crowd Bonaventure Island down the coast, and the sea is too cold for most swimmers.",
-   "autumn": "Color comes early, by late September, on the hills behind the bay. Afternoons average 12°C, and autumn storms arrive with strong wind off the Gulf."
+   "winter": "Afternoons average about −4 °C and nights about −14 °C. The airport receives about 226 cm of snow from December to February (1991–2020). The port stays open all year, with an icebreaker’s help at times.",
+   "spring": "Winter holds through March, when about 79 cm of snow still falls at the airport. Afternoons climb from about 0 °C in March to 14 °C in May, and the last frost comes, on average, in early June.",
+   "summer": "Afternoons near 22 °C and nights near 9 °C, with about 287 mm of rain spread over the season. The wind is often easterly in June and July, and the airport’s fog days peak at about five in July.",
+   "autumn": "September afternoons still average about 19 °C, but the first frost at the airport comes, on average, around 17 September. October is the wettest month, with about 126 mm, and by December snow lies on most days."
   },
-  "travelerFit": "Travelers come for Forillon National Park, whale watching, salmon rivers and the coastal road around the peninsula, with Percé Rock about an hour south.",
-  "residentFit": "Life here suits people attached to the sea and to a small French-speaking regional town, and prepared for a long winter far from Quebec's cities.",
-  "texture": "Autumn and winter storms bring surge and erosion to the shoreline roads, a problem that grows as winter sea ice thins. Distance is the other cost: Quebec City is a full day's drive."
+  "travelerFit": "Most visitors come in summer for Forillon’s cliffs and trails, whales, seabirds and salmon rivers, then follow Route 132 south to Percé Rock and Bonaventure Island, about 40 km away in a straight line.",
+  "residentFit": "It suits people who want a small regional centre with a hospital, schools in French and English, and the sea and forest close by, and who can plan trips, supplies and appointments around distance and weather.",
+  "texture": "The sea is the view and also the problem. Parks Canada has already pulled a road back from the beach at Cap-des-Rosiers, winter ice protects the shore for less of the season than it did, and a government release of 2024 called the need for affordable homes pressing."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Gaspé AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Gaspé airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily CAN07052605 (Gaspé A, 6.1 km, 21 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Gaspé (composite of the airport stations)",
+    "kind": "eccc",
+    "note": "Precipitation about 1,161 mm and snowfall about 385 cm a year; fog on about 28 days; average last frost 4 June and first frost 17 September (from 1991–2012 data).",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Gaspé A (CAN07052605), 1968–2013",
+    "kind": "noaa",
+    "note": "102.0 mm on 14 December 2010 and 111.0 mm on 15 December 2010; 74.0 cm of snow on 19 January 2007; 69.6 mm on 8 August 2007.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN07052605.csv"
+   },
+   {
+    "label": "Parks Canada — Forillon: coastal ecosystem restoration",
+    "kind": "other",
+    "note": "Sea level, sea ice, Penouille and the Carricks memorial.",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal"
+   },
+   {
+    "label": "Parks Canada — Final report: Cap-des-Rosiers natural dynamics restoration (2021)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal/rapport-report"
+   },
+   {
+    "label": "Parks Canada — Forillon: geology",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/environnement-environment/geologie"
+   },
+   {
+    "label": "Parks Canada — Forillon: marine environment",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/environnement-environment/marine"
+   },
+   {
+    "label": "Parks Canada — Forillon: the forest",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/flore-flora/forets-trees"
+   },
+   {
+    "label": "Parks Canada — Forillon: Arctic-alpine plants",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/nature/flore-flora/alpine-arctic"
+   },
+   {
+    "label": "Parks Canada — Forillon: hiking",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/activ/randonnee-hiking"
+   },
+   {
+    "label": "Parks Canada — Forillon: winter activities",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/activ/hiver-winter"
+   },
+   {
+    "label": "Parks Canada — Forillon: the Mi’gmaq and their ancestors",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/premiers-first"
+   },
+   {
+    "label": "Parks Canada — Forillon: the French Regime",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/regime-french-francais"
+   },
+   {
+    "label": "Parks Canada — Forillon: the English Regime",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/regime-english-anglais"
+   },
+   {
+    "label": "Parks Canada — Grande-Grave, a typical Gaspé fishing village",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/grande-grave-morue-cod"
+   },
+   {
+    "label": "Parks Canada — L’Anse-au-Griffon valley",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/anse-au-griffon"
+   },
+   {
+    "label": "Parks Canada — Cape Gaspé lighthouse",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/cap-gaspe"
+   },
+   {
+    "label": "Parks Canada — Context to the creation of Forillon National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/culture/contexte-creation-forillon"
+   },
+   {
+    "label": "Parks Canada — Rights and Reconciliation Agreement, Forillon (3 April 2024)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/qc/forillon/info/accord-agreement"
+   },
+   {
+    "label": "Wikipedia — Gaspé, Quebec",
+    "kind": "other",
+    "note": "Population, history, economy and transport; the climate table repeats the 1991–2020 airport normals. Its elevation figure is footnoted to the airport’s climate normals.",
+    "url": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Michel-Pouliot Gaspé Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michel-Pouliot_Gasp%C3%A9_Airport"
+   },
+   {
+    "label": "Wikipedia — Gaspé Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gasp%C3%A9_Bay"
+   },
+   {
+    "label": "Wikipedia — Gulf of St. Lawrence",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_of_St._Lawrence"
+   },
+   {
+    "label": "Wikipedia — Forillon National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Forillon_National_Park"
+   },
+   {
+    "label": "Wikipedia — Rivière-au-Renard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rivi%C3%A8re-au-Renard"
+   },
+   {
+    "label": "Wikipedia — L’Anse-au-Griffon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/L%27Anse-au-Griffon,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Micmac Nation of Gespeg",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Micmac_Nation_of_Gespeg"
+   },
+   {
+    "label": "Wikipedia — Donnacona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Donnacona"
+   },
+   {
+    "label": "Wikipedia — Charles Robin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Robin"
+   },
+   {
+    "label": "Wikipedia — Paspébiac",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pasp%C3%A9biac"
+   },
+   {
+    "label": "Wikipedia — Fort Ramsay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Ramsay"
+   },
+   {
+    "label": "Wikipedia — Percé Rock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Perc%C3%A9_Rock"
+   },
+   {
+    "label": "Wikipedia — Percé, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Perc%C3%A9,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Bonaventure Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonaventure_Island"
+   },
+   {
+    "label": "Wikipedia — Cross of Gaspé",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cross_of_Gasp%C3%A9"
+   },
+   {
+    "label": "Wikipedia — Collapse of the Atlantic northwest cod fishery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery"
+   },
+   {
+    "label": "Wikipedia — Murdochville",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Murdochville"
+   },
+   {
+    "label": "Wikipedia — Mount Jacques-Cartier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Jacques-Cartier"
+   },
+   {
+    "label": "Wikipedia — Gaspésie National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gasp%C3%A9sie_National_Park"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Le Soleil — Rivière-au-Renard, ten years after the floods, 5 August 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.lesoleil.com/2017/08/05/riviere-au-renard-10ans-apres-les-inondations-55e7498dbccebf42a52246e2fa24270f/"
+   },
+   {
+    "label": "Quebec Public Security — Report on the August 2007 flood (search result)",
+    "kind": "other",
+    "url": "https://www.jeunesse.securitepublique.gouv.qc.ca/fileadmin/fichiers/enseignants/outils_pedagogiques/3e_cycle/RAPPORT_EVENEMENT.pdf"
+   },
+   {
+    "label": "M.-A. Lelièvre, GeoHazards 4 — study of the August 2007 flood at Rivière-au-Renard (search result)",
+    "kind": "academic",
+    "url": "https://cgs.ca/docs/geohazards/GeoHazards4/geohazard/alea/Lelievre.pdf"
+   },
+   {
+    "label": "CMHC — Federal contribution to housing construction in Gaspé, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.cmhc-schl.gc.ca/salle-de-presse/news-releases/2024/gouvernement-federal-contribue-construction-logements-gaspe"
+   },
+   {
+    "label": "CNW — Construction starts on 32 social and affordable homes in Gaspé, 26 August 2024 (search result)",
+    "kind": "other",
+    "url": "https://newswire.ca/fr/news-releases/une-premiere-pelletee-de-terre-pour-32-logements-sociaux-et-abordables-a-gaspe-834312103.html"
+   },
+   {
+    "label": "Botanix — Plant hardiness zones in Quebec (Gaspé listed as 4a; search result)",
+    "kind": "other",
+    "url": "https://botanix.com/en/blogs/experts/plant-hardiness-zones-in-quebec"
+   },
+   {
+    "label": "Wikimedia Commons — File:Rocher Percé – Percé, QC – (2018-07-19).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocher_Perc%C3%A9_%E2%80%93_Perc%C3%A9,_QC_%E2%80%93_(2018-07-19).jpg"
+   },
+   {
+    "label": "Passion Jardins — Hardiness zones of Quebec (Gaspé listed as 4a; search result)",
+    "kind": "other",
+    "url": "https://passionjardins.com/en/blog/hardiness-zones-of-quebec"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Gaspé airport (6.1 km south of the point, 21 overlapping years); the validation is rated high. Snowfall, fog, wind and frost dates are the airport’s ECCC normals for 1991–2020, except that the frost dates use 1991–2012. Elevation: 34 m is the only published figure found, but it is not a height for the town centre. Wikipedia takes its 34.1 m from the climate normals of Gaspé airport, about 6 km south of the town. The 63 m grid cell is the one that covers the town: it averages a square kilometre around the point. The town begins at the waterfront, so the cell probably takes in higher ground behind it. The older 10 m had no source and would suit only the lowest streets. 34 m is kept as a working figure between the two, not a surveyed height. The grid gives about 130 frost-free days and the airport about 104. The periods and methods differ, and the airport lies low in the valley, so gardeners should trust the shorter figure. The Köppen code Dfb rests on four months with means above 10 °C, June to September; September, near 12 °C, is the margin. The hardiness zone, 4a, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare. Soil values, risk levels and scores are editorial. The 2007 flood, the housing details and the 4a zone rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Milder winters; stronger storms.",
-   "outlook2100": "Sea-level pressure on coast.",
+   "outlook2050": "Parks Canada expects the tip of the Penouille sand spit, where a service building already had to be moved, to be completely under water by 2050. It also reports that ice often no longer protects the shore before early January, so early-winter storms do more damage. No downscaled projection for Gaspé is used here.",
+   "outlook2100": "No figure for the late century was found for the town. Parks Canada describes sea level as rising and sea ice as shrinking, which means the shore road, harbours and low beaches would keep facing storms with less protection. That is a direction, not a forecast.",
    "keyShifts": [
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Shore-protecting winter ice",
+     "direction": "down",
+     "note": "A Université du Québec à Rimouski researcher told Parks Canada that there is often no ice before early January."
+    },
+    {
+     "variable": "Sea level and storm flooding",
+     "direction": "up",
+     "note": "The tip of the Penouille spit is projected to be under water by 2050."
+    },
+    {
+     "variable": "January night temperatures",
+     "direction": "up",
+     "note": "In the corrected record, January nights in 1996–2025 averaged about 1.0 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Summer afternoon temperatures",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Wind and storm exposure is primary concern."
-  }
- },
- "history": {
-  "why": "Gulf of St. Lawrence water stays cold well into summer, so Gaspé’s tip keeps fog, wind, and cool afternoons that an inland 48° latitude station would not. Appalachian ridges wring extra snow and rain from Atlantic systems. Winter is still long; the sea only blunts the worst continental outbreaks. Forillon’s cliffs and Gaspé Bay’s fetch make wind the daily variable. This is maritime-modified Dfb, not a generic Québec interior winter.",
-  "immersive": "Salt spray and boreal krummholz meet on Forillon’s headlands, where the Appalachians finally drop into the Gulf. Summer fog can sit on Gaspé Bay for days while the Chic-Chocs, a few valleys inland, are already in bright sun. Winter storms arrive as wind-driven snow and ice, not as a quiet boreal hush. Cap-des-Rosiers and the bay villages still smell of tide and diesel. The peninsula’s eastern tip is one of eastern Canada’s sharpest land-sea climate borders: cool, wet, and windy enough that gardens and fishing stages have always shared the same short season.",
-  "feel": "Gaspé feels like the end of the road in eastern Quebec, a place where the Appalachian Mountains finally run into the sea. Sheer cliffs drop into the Gulf of St. Lawrence, fishing villages cling to the coves, and the cold ocean keeps summers cool and often foggy, while winters are long, snowy and stormy. The light is clear and the air smells of salt and spruce; whales feed in the bay, and seabirds wheel around the great rock at Percé.",
-  "seasons": {
-   "winter": "Long, cold and snowy — afternoons near −4°C, nights near −14°C, and storms off the Gulf that bring heavy snow and fierce winds. The bay freezes, the villages hunker down, and snowmobiles replace cars on many trails. The mountains inland collect deep snow for skiers.",
-   "spring": "Late and grudging — afternoons warming from about 0°C in March to 12°C by late May, with snow on the ground into April and ice lingering in the Gulf. Fog rolls in off the cold water, and the first whales return to the bay in May.",
-   "summer": "Cool, bright and foggy by turns — afternoons near 20°C, nights around 11°C, and sea fog that can roll in suddenly from the Gulf. Visitors flock to Percé, the gannet colony on Bonaventure Island and the cliffs of Forillon, where whales feed close to shore.",
-   "autumn": "Crisp and colourful — September afternoons near 17°C, the forests turning red and gold against the sea, and the first storms of the season rolling in. Fishing boats bring in the last catch, and the first snow falls in the mountains by late October."
+   "resilienceNote": "Mild summers and steady rain are in the town’s favour. The weak points are its edges: shore roads, low harbours and small steep rivers. Forillon shows one answer, which is to move the road and let the beach work, but homes and Route 132 are harder to move."
   },
-  "travelerFit": "Visitors come for Forillon National Park at the end of the Appalachians, the Percé Rock and the gannet colony of Bonaventure Island, whale watching, seafood and the fishing villages of the Gaspé coast.",
-  "residentFit": "It suits people who love the sea and the quiet, including fishermen, artists and remote workers, and who can live with long, snowy winters, a short tourist season and great distances from Quebec City and Montreal.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Chic-Choc Mountains (≈150 km W, ≈1,250 m higher)",
-    "note": "In the Gaspésie's high mountains, snow lingers into June, the summits are alpine tundra, and the last caribou herd south of the St. Lawrence survives."
+    "id": "sea-town-inland-winter",
+    "title": "A sea town with an inland winter",
+    "paragraphs": [
+     "A map suggests an ocean climate, but the thermometer disagrees. January afternoons average about −5 °C and nights about −16 °C, against July’s 24 °C and 11 °C. The airport’s 1991–2020 normals show why the sea counts for less than it might: the most frequent wind is from the west in every month except May, June and July, and over most of the year that is air from the land.",
+     "The Gulf itself changes with the season. It has some of the warmest summer surface water in Atlantic Canada, yet it also grows the region’s largest area of winter sea ice, which covers it in January and February. In the editor’s reading, that ice cuts the town off from the water’s warmth just when it would help most, though no measurement of the effect was found.",
+     "Fog is less constant here than the coast’s reputation suggests. The airport averages about 28 fog days a year, with five in July, the highest month. The station lies in the valley, well back from the outer cliffs, so its count should not be taken as the count for Cap Gaspé or Cap-des-Rosiers, for which no fog record was found."
+    ]
    },
    {
-    "label": "Quebec City (≈600 km W, inland up the river)",
-    "note": "Up the St. Lawrence, summers run several degrees hotter, and winters are colder but less stormy."
+    "id": "snow-and-rain-by-the-storm",
+    "title": "Snow and rain by the storm",
+    "paragraphs": [
+     "Snow makes up a large share of the year. The airport averages about 385 cm (1991–2020), with more than 70 cm in each month from December to March, and at least 1 cm lies on the ground on about 150 days. The deepest cover on record there was 244 cm, on 11 March 1995. One day, 19 January 2007, brought 74 cm.",
+     "Rain can be just as heavy. On 14 and 15 December 2010 the airport measured 213 mm in two days, with temperatures above freezing, and on 24 April 1980 it measured 144 mm in one day. October is the wettest month on average, but the figures show that no season is safe from a soaking.",
+     "The worst recent flood was very local. In the night of 8 to 9 August 2007 about 110 mm of rain fell in twelve hours, and the river at Rivière-au-Renard rose on a high tide with wind from the sea. Two people died. The airport, about 25 km to the south, recorded only about 79 mm over the two days. A later study blamed debris jams, gravel in the riverbed and damaged banks as well as the rain."
+    ]
+   },
+   {
+    "id": "a-coast-learning-to-move",
+    "title": "A coast learning to move",
+    "paragraphs": [
+     "For most of a century the road at Cap-des-Rosiers ran along the upper beach. Built in 1926, it soon needed timber cribs, then a rock wall about 2 km long in 1980 and concrete in the 1990s. Damage grew worse from the mid-1990s, and in 2011 a stretch was abandoned after the rock was breached and a high-voltage cable was damaged.",
+     "Parks Canada then changed course. Between 2015 and 2021 it took out about 1,600 m of road and rock, moved the through traffic to a road in the forest and let the beach rebuild itself. Capelin have spawning ground there again. About 400 m of rock had to stay to protect Highway 132 and the harbour, a reminder that retreat has limits.",
+     "The storms also uncovered the past. In 1847 the brig Carricks, carrying Irish emigrants away from famine, was wrecked off Cap-des-Rosiers, and 139 of its 187 passengers drowned. A storm in 2011 exposed the bones of three children on the beach. An archaeological dig in 2016 found 18 more people, and the memorial now stands further inland."
+    ]
+   },
+   {
+    "id": "work-housing-and-the-road",
+    "title": "Work, housing and the long road",
+    "paragraphs": [
+     "Gaspé is the working centre of the peninsula’s tip. The regional hospital is the city’s main employer, tourism matters a great deal, and a factory makes wind-turbine blades. About 87% of residents gave French as their mother tongue in 2021 and about 10% English, and there are schools in both languages. The median age was 50.4, so this is an older town.",
+     "Distance shapes daily life. Published distances are about 350 km to Rimouski and 650 km to Québec City. Route 132 follows the coast, and Route 198 cuts through the mountains by way of Murdochville. Scheduled flights link the airport with Québec City and Montréal. The passenger train stopped running to Gaspé because of unsafe track, and its return was still being studied in March 2026.",
+     "Housing is worth checking before anything else. When work began on 32 social and affordable homes in Gaspé in August 2024, the government release called the area’s need for affordable homes pressing. No current vacancy rate for the town was found, so ask locally before accepting a job. Low ground by the shore or a small river deserves a careful look before buying."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Gaspé sits at the head of a deep bay near the end of its peninsula, where the Appalachians run out into the Gulf of St. Lawrence. The sea is close, but the prevailing wind is westerly for nine months of the year, so winter arrives over land: January nights average near −16 °C and the airport receives about 385 cm of snow a year (1991–2020). From May to July the wind is more often easterly, off the bay, and July afternoons stay near 24 °C. Rain and snow are spread through the year, about 1,203 mm in all, and much of the trouble comes from single storms that bring deep snow, heavy rain or high seas.",
   "history": [
-   "On 24 July 1534, the French explorer Jacques Cartier, on his first voyage to North America, landed on the shore of Gaspé Bay and planted a wooden cross about 10 m tall, bearing a shield with the fleur-de-lis and the words Long live the King of France. He was claiming the land for France. Watching was a party of Iroquoian people from Stadacona, near today's Quebec City, who had come to the bay to fish; their leader, Donnacona, made it clear by gestures that the land was his, and that the strangers should not have erected the cross without permission. Cartier persuaded, or forced, two of Donnacona's sons to sail back to France with him. The landing is remembered as the birthplace of New France, and a granite cross stands near the spot in Gaspé today.",
-   "The Mi'gmaq call this land Gespe'gewa'gi, the last land, and it forms one of the seven districts of their traditional territory; the Mi'gmaq communities of Gespeg, Gesgapegiag and Listuguj still live on the peninsula. Long before Cartier, Basque, Breton and Norman fishermen crossed the Atlantic to catch the cod that swarmed in these waters. After the British conquest of New France in 1760, merchants from the island of Jersey, led by Charles Robin, built a fishing empire on the Gaspé coast, buying salted cod from local fishermen and exporting it to Europe and the Caribbean.",
-   "For centuries the peninsula's villages lived on the cod fishery, and Gaspé grew into the region's port and commercial centre. In 1970 the federal government created Forillon National Park on the peninsula's tip, expropriating about two hundred families from their homes and villages, a painful episode still remembered in the region. The cod fishery collapsed in the early 1990s, and Gaspé turned to tourism, attracting visitors to its cliffs, whales and the famous pierced rock at Percé. In 2024 the Mi'gmaq of Gespeg and the government signed an agreement to share the management of the park."
+   "The Mi’gmaq call their ancestral territory Gespe’gewa’gi, and the name Gaspé most likely comes from their word for the end of the land. Stone tools at Penouille, across the bay from the town, suggest that people used the place between 9,000 and 6,000 years ago. Basque, French, Portuguese and Spanish crews began crossing the Atlantic to fish for cod off the peninsula in the 16th century, arriving in spring and sailing home in autumn.",
+   "Jacques Cartier sheltered in the bay from a storm in July 1534. On 24 July he put up a cross about 9 m tall and claimed the land for the king of France; exactly where it stood is not known. An Iroquoian fishing party was there too, and its leader protested from a boat, by speech and signs. Many accounts identify him as Donnacona, chief of Stadacona, though the 16th-century report does not say so directly. Cartier sailed for France with two men of the party, Domagaya and Taignoagny, and brought them back the next year.",
+   "British troops under General Wolfe burned the fishing stations on the Forillon shore of the bay in 1758. After the war, soldiers, Loyalists and merchants from Jersey settled the coast, and cod ran the economy. The firms advanced goods on credit against the catch, which kept many families tied to them. Gaspé became a village municipality in 1855, was a duty-free port from 1861 to 1866 and got its railway by 1911, but Montréal and Halifax took the ocean trade it had hoped for.",
+   "Forillon National Park was created in 1970, the first national park in Quebec. Some 225 families had to leave their homes, nearly 1,200 landowners lost woodlots or fields, and the Mi’gmaq lost free access to their territory. The House of Commons apologised to the expropriated families in 2011. In April 2024 the Nation Micmac de Gespeg and Canada signed a 25-year agreement to share governance of the park through a joint committee of six."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Cod, cross and convoys",
   "deep": [
-   "Percé Rock, a huge limestone block about 400 m long and nearly 90 m high, rises from the sea off the village of Percé, south of Gaspé. Waves have carved an arch through it, which gives it its name, the pierced rock. At low tide, visitors can walk out to the rock along a sandbar. The rock is slowly crumbling; a second arch collapsed in 1845.",
-   "Bonaventure Island, a short boat ride from Percé, is home to one of the largest colonies of northern gannets in the world, more than 100,000 birds nesting on its cliffs each summer. Visitors can walk among the nesting birds and watch them dive into the sea from great heights to catch fish.",
-   "The Robin company, founded by Charles Robin of Jersey in the 1760s, controlled much of the Gaspé fishery for more than a century. It advanced supplies to fishermen on credit and bought their catch at prices it set, leaving many families permanently in debt. The company's buildings at Paspébiac are now a historic site.",
-   "The Forillon expropriations of 1970 forced families out of villages such as Grande-Grave, Petit-Gaspé and Cap-des-Rosiers, many of whom had lived there for generations. Former residents and their descendants have long campaigned for recognition of the injustice. Today the park's restored buildings at Grande-Grave tell the story of the fishing families who once lived there."
+   "The Royal Canadian Navy opened HMCS Fort Ramsay at Sandy Beach, on the south shore of the bay, on 1 May 1942. A submarine net and shore batteries guarded the anchorage. German U-boats were seen in the Gulf within about a week, and the Battle of the St. Lawrence followed. Censors kept the sinkings out of the news while bodies and debris washed ashore along the coast. The base closed in 1946 and is now a port terminal.",
+   "Grande-Grave, on the Forillon shore, was one of the leading fishing stations at the tip of the peninsula. The Janvrin company of Jersey set up there in 1798, and William Hyman, a Jewish merchant from Russia, followed in 1845. In the second half of the 19th century more than 400 people lived there. They salted and dried cod for Italy, Spain and the Caribbean, a product known as the Gaspé Cure.",
+   "Charles Robin of Jersey traded cod from the peninsula from the 1760s and made Paspébiac, on Chaleur Bay, his headquarters. Ships carried dried fish out to the West Indies and South America, then sugar and rum to Europe, and came back with manufactured goods. A fire in 1964 destroyed most of the original Robin buildings; those that remain on the sandbar form a historic site.",
+   "The granite cross on Gaspé’s waterfront was put up in 1934 for the 400th anniversary of Cartier’s landing. It was cut from a single block at Rivière-à-Pierre, travelled on two rail cars, went on to Gaspé by ship and was drawn from the wharf on rollers by a tractor, then raised with pulleys, cables and many horses. It has since stood in three places in the town, and moved to its present site in 2012."
   ]
  },
  "hero": {
   "file": "Rocher Percé – Percé, QC – (2018-07-19).jpg",
-  "alt": "Percé Rock at the Gaspé Peninsula tip in the Gulf of St. Lawrence"
+  "alt": "Percé Rock in the Gulf of St. Lawrence, seen from the southwest in July 2018"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about −4/−14 °C, summer about 22/9 °C with 287 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -3.6, meanLowC -13.9; summer meanHighC 22.2, meanLowC 9.4, precipMm 286.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January and February nights near −16 °C, July 24/11 °C, about 1,203 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan -15.7, Feb -15.9; Jul highC 23.6, lowC 11; annual precipMm 1203.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 130 frost-free days in the grid record and 645 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 130; growingDegreeDaysBase10C 645",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Coldest night of an average year −27.7 °C; longest dry spell about 14 days; no day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -27.7; longestDrySpellDays 14; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "January nights 1.0 °C and summer afternoons 0.2 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2, janLowDeltaC 1",
+    "via": "datasheet"
+   },
+   {
+    "field": "nearbyContrasts[0]",
+    "claim": "Baie-Saint-Paul: summer nights about 12 °C, 165 frost-free days, about 1,015 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "baie-saint-paul-qc: summer meanLowC 12.4; frostFreeDays 165; precipMm 1014.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "About 385 cm of snow a year, over 70 cm in each month from December to March",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Snowfall (cm) 79.6 74.3 79.2 38.5 5.4 0.0 0.0 0.0 0.0 4.4 31.5 72.4 385.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Most frequent wind is westerly except in May, June and July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Most Frequent Direction W W W W E E E W W W W W W",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 4 June, first frost 17 September, about 104 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Average Date of Last Spring Frost Jun 04",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 27 nights a year below −20 °C; record −35.5 °C on 22 January 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "< -20 °C 10.5 10.8 3.8 0.04 0.0 0.0 0.0 0.0 0.0 0.0 0.0 2.1 27.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke or haze on about 3.5 days a year at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Smoke or Haze 0.30 0.03 0.0 0.17 0.10 0.33 0.57 0.53 0.73 0.20 0.29 0.20 3.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snow depth of 244 cm on 11 March 1995; 25 cm or more of snow in a day about three times a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Extreme Snow Depth (cm) 133 190 244 135 14",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 28 fog days a year, with five in July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7052605&dispBack=0",
+    "quote": "Fog, Ice Fog, or Freezing Fog 0.80 0.97 1.4 2.9 2.7 3.7 5.0 2.8 2.3 2.7 1.8 1.4 28.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "213 mm at the airport on 14 and 15 December 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN07052605.csv",
+    "quote": "2010-12-14 PRCP 1020; 2010-12-15 PRCP 1110 (tenths of a millimetre)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The airport recorded about 79 mm on 8 and 9 August 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN07052605.csv",
+    "quote": "2007-08-08 PRCP 696; 2007-08-09 PRCP 98 (tenths of a millimetre)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "An older Gaspé station read −41.7 °C on 26 January 1897",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec",
+    "quote": "The coldest temperature ever recorded was −41.7 °C (−43.1 °F) on 26 January 1897.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flood at Rivière-au-Renard, 8–9 August 2007: two deaths and tens of millions of dollars in damage",
+    "verdict": "supported",
+    "sourceUrl": "https://cgs.ca/docs/geohazards/GeoHazards4/geohazard/alea/Lelievre.pdf",
+    "quote": "Deux personnes sont mortes et des dommages d'infrastructures de plusieurs dizaines de millions de dollars",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "32 social and affordable homes under construction from August 2024; pressing need",
+    "verdict": "supported",
+    "sourceUrl": "https://newswire.ca/fr/news-releases/une-premiere-pelletee-de-terre-pour-32-logements-sociaux-et-abordables-a-gaspe-834312103.html",
+    "quote": "la mise en chantier de 32 logements sociaux et abordables à Gaspé",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Part of the shore road was abandoned in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal/rapport-report",
+    "quote": "In 2011, a portion of the road had to be abandoned and relocated because a significant breach in the riprap had appeared",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 1,600 m of road and rock removed; 400 m of rock kept",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal/rapport-report",
+    "quote": "A total of 400 metres of riprap had to be kept in place.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Tip of the Penouille spit under water by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal",
+    "quote": "will be completely under water by 2050",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "139 of 187 Carricks passengers drowned in 1847",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal",
+    "quote": "One hundred and thirty-nine of the 187 Irish immigrant passengers fleeing famine and epidemics drowned.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Forillon cliffs up to 200 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal/rapport-report",
+    "quote": "coastal cliffs measuring up to 200 metres high",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Visitors advised to stay 500 m from Percé Rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perc%C3%A9,_Quebec",
+    "quote": "it is now not recommended for visitors to approach within 500 meters of it due to the risk of landslides",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2023 fires burned about 52,000 km² of Quebec",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "It saw the most area burned of any province with 5.2 million ha",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital is the main employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec",
+    "quote": "The regional hospital is the main employer in the city.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Passenger train ended because of unsafe track; partial return under study in March 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec",
+    "quote": "Montreal–Gaspé train was terminated due to unsafe trackage sometime in 2013",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Flights to Québec City and Montréal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michel-Pouliot_Gasp%C3%A9_Airport",
+    "quote": "PAL Airlines Îles-de-la-Madeleine , Montreal–Trudeau , [ 6 ] Québec City",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Wikipedia’s elevation is that of the airport station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec",
+    "quote": "\"Gaspé A\" . Canadian Climate Normals 1981–2010 . Environment Canada",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo[0]",
+    "claim": "Cap Gaspé lighthouse on a 95 m cliff, 4 km from L’Anse-aux-Amérindiens",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/culture/cap-gaspe",
+    "quote": "Located 4 kilometres from Anse-aux-Amérindiens, the Cape Gaspé lighthouse is accessible on foot or by bike.",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo[4]",
+    "claim": "51,700 pairs of gannets in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bonaventure_Island",
+    "quote": "one of the largest colonies of gannets in the world, with 51,700 pairs in 2011",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "225 families displaced and nearly 1,200 landowners affected",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/culture/contexte-creation-forillon",
+    "quote": "Some 225 families had to leave their properties and nearly 1,200 landowners lost their woodlots",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Joint committee of six under the 2024 agreement",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/info/accord-agreement",
+    "quote": "The Agreement provides for the creation of a shared governance committee with six members",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Wolfe’s troops burned the Forillon stations in 1758",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/culture/regime-english-anglais",
+    "quote": "troops led by General Wolfe destroyed the fishing stations on Forillon peninsula",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Fort Ramsay opened on 1 May 1942 at Sandy Beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Ramsay",
+    "quote": "the base was inaugurated by the RCN on May 1, 1942",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Janvrin in 1798 and William Hyman in 1845 at Grande-Grave",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/culture/grande-grave-morue-cod",
+    "quote": "In 1845, William Hyman, a Russian Jew, set up a new fishing company",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "A 1964 fire destroyed most of the Robin buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pasp%C3%A9biac",
+    "quote": "There was a disastrous fire in 1964 that destroyed most of the original Robin buildings on Paspébiac Beach.",
+    "via": "opened"
+   },
+   {
+    "field": "nearbyContrasts[2]",
+    "claim": "Mont Jacques-Cartier is 1,268 m, the highest of the Canadian Appalachians",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Jacques-Cartier",
+    "quote": "the highest mountain in the Canadian Appalachians",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "[\"cool-summer-maritime\", \"fjord-inlet\"]",
+    "now": "[\"fjord-inlet\"]",
+    "why": "“cool-summer-maritime” is for coasts with July afternoons of about 16–22 °C; Gaspé averages 23.6 °C and the text itself calls the climate continental. The bay is a deep embayment reaching about thirty kilometres inland."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"marine-layer\", \"sea-breeze\", \"continentality\"]",
+    "now": "[\"sea-breeze\", \"continentality\"]",
+    "why": "“marine-layer” is not shown by the evidence: the airport has about five fog days even in July, its foggiest month, and the text says fog is limited."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a shortage of housing",
+    "now": "a pressing need for affordable homes",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No local count of smoke days was found.",
+    "now": "The airport notes smoke or haze on about 3.5 days a year (1991–2020).",
+    "why": "The ECCC normals page does carry a smoke or haze count, so the absence claim was wrong."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Two people died when their house was carried away, and damage",
+    "now": "Two people died, and damage",
+    "why": "The deaths were confirmed by a repeat search; the detail about the house was not."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "an easy search for housing",
+    "now": "a wide choice of housing",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "incomes and prices are modest by big-city standards, but a 2024 federal housing release describes a major shortage even with about a hundred new homes a year.",
+    "now": "it sits mid-scale because no current rent or vacancy figure for the town was found, while a government release of August 2024 called the need for affordable homes in the area pressing.",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing. No source was found for the claim about prices."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "frost usually arrives by the middle of the month at the airport",
+    "now": "the first frost at the airport comes, on average, around 17 September",
+    "why": "The normals give an average first frost of 17 September, just after mid-month."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and homes to rent or buy are hard to find.",
+    "now": "and a government release of 2024 called the need for affordable homes pressing.",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[2]",
+    "was": "Finding a home is the first test for anyone moving here. A federal housing release in 2024 described a major shortage, driven by a strong local economy, even though about a hundred homes are built each year. A project of 32 social and affordable homes was under construction that year. Low ground by the shore or a small river deserves a careful look before buying.",
+    "now": "Housing is worth checking before anything else. When work began on 32 social and affordable homes in Gaspé in August 2024, the government release called the area’s need for affordable homes pressing. No current vacancy rate for the town was found, so ask locally before accepting a job. Low ground by the shore or a small river deserves a careful look before buying.",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "show that people were living there between 9,000 and 6,000 years ago",
+    "now": "suggest that people used the place between 9,000 and 6,000 years ago",
+    "why": "Parks Canada says the spearheads “are believed to date from this period”; it does not state settlement as proven."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and its leader, Donnacona, protested by signs from a boat. Cartier sailed for France with two of his sons, Domagaya and Taignoagny, and brought them back the next year.",
+    "now": "and its leader protested from a boat, by speech and signs. Many accounts identify him as Donnacona, chief of Stadacona, though the 16th-century report does not say so directly. Cartier sailed for France with two men of the party, Domagaya and Taignoagny, and brought them back the next year.",
+    "why": "The cited article says only some sources name Donnacona and call the two men his sons, and that the original report does not mention it directly."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "burned the fishing stations around the bay in 1758",
+    "now": "burned the fishing stations on the Forillon shore of the bay in 1758",
+    "why": "Parks Canada describes the burning from Penouille to L’Anse-aux-Amérindiens, on the Forillon side."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "was hauled from the wharf with the help of horses and a tractor",
+    "now": "was drawn from the wharf on rollers by a tractor, then raised with pulleys, cables and many horses",
+    "why": "The source has the tractor pulling the cross from the wharf and the horses helping to raise it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Elevation: this profile now uses 34 m, the figure Wikipedia publishes for the town. That number is the same as the airport’s, so treat it as approximate. The earlier 10 m had no source and would fit only ground near the shore, while the 63 m grid cell averages a square kilometre that probably takes in the slope behind; neither is a surveyed height for the town. ",
+    "now": "Elevation: 34 m is the only published figure found, but it is not a height for the town centre. Wikipedia takes its 34.1 m from the climate normals of Gaspé airport, about 6 km south of the town. The 63 m grid cell is the one that covers the town: it averages a square kilometre around the point. The town begins at the waterfront, so the cell probably takes in higher ground behind it. The older 10 m had no source and would suit only the lowest streets. 34 m is kept as a working figure between the two, not a surveyed height. ",
+    "why": "The writer said the figure “Wikipedia publishes for the town” matched the airport’s; the article’s footnote shows it is the airport’s own elevation, taken from the climate normals."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2007 flood, the housing shortage and the 4a zone",
+    "now": "The 2007 flood, the housing details and the 4a zone",
+    "why": "The “major shortage” and “a hundred homes a year” came from a search result that a repeat search did not show. The repeat search showed only a government release of 26 August 2024 on 32 homes, which calls the need for affordable homes pressing."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The city of Rimouski is about 350 km to the west,",
+    "now": "The city of Rimouski is about 300 km to the west in a straight line, or about 350 km by the published figure,",
+    "why": "The two sets of coordinates are 299.7 km apart; 350 km is the published figure, not the straight line."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4b",
+    "now": "4a",
+    "why": "Two published lists of zones in Quebec, Botanix and Passion Jardins, both place Gaspé in 4a; 4b was only an estimate from winter lows. The federal lookup page could not be opened."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4b",
+    "now": "4a",
+    "why": "Two published lists of zones in Quebec, Botanix and Passion Jardins, both place Gaspé in 4a; 4b was only an estimate from winter lows. The federal lookup page could not be opened."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 4b is an estimate, and one gardening source lists the town as 4a.",
+    "now": "Two published lists of Quebec hardiness zones put the town in zone 4a.",
+    "why": "Two published lists of zones in Quebec, Botanix and Passion Jardins, both place Gaspé in 4a; 4b was only an estimate from winter lows. The federal lookup page could not be opened."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 4b is an estimate from winter lows, and one gardening source gives 4a.",
+    "now": "The hardiness zone, 4a, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare.",
+    "why": "Two published lists of zones in Quebec, Botanix and Passion Jardins, both place Gaspé in 4a; 4b was only an estimate from winter lows. The federal lookup page could not be opened."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The large Quebec fires of June 2023 burned far to the west: Chibougamau, which was evacuated, is about 725 km away.",
+    "now": "Among the Quebec towns evacuated because of the fires of June 2023 was Chibougamau, about 725 km to the west.",
+    "why": "The cited page does not say that all the large fires of that month were far to the west; the sentence now claims only what it shows."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note / profile.deepSections[3]",
+    "claim": "About a hundred homes are built in Gaspé each year, yet there is a major shortage driven by a strong local economy",
+    "why": "Rested on one search result that could not be repeated, and is a housing fact people may act on."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Incomes and prices are modest by big-city standards",
+    "why": "No source for local prices was found."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The two victims died when their house was carried away",
+    "why": "A repeat search confirmed two deaths but not the circumstances."
+   }
+  ]
  }
 }

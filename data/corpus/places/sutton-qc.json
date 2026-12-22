@@ -11,22 +11,20 @@
   "lat": 45.1087,
   "lon": -72.6153,
   "elevationM": 210,
-  "reliefContext": "Village at the foot of the Sutton Mountains in Quebec's Appalachian uplands.",
-  "biome": "Northern hardwood and maple-beech forest",
+  "reliefContext": "Sutton village lies in the Sutton River valley at the foot of the Sutton Mountains, the Quebec end of Vermont’s Green Mountains. Round Top, the range’s highest point at an elevation of about 968 m, stands about 5 km east of the village and roughly 760 m above it. Mont Pinacle rises to the southwest, across the valley from Abercorn, and the Vermont border is about 10 km south.",
+  "biome": "Northern hardwood forest of maple, birch and beech, around valley hayfields, orchards and vineyards",
   "koppen": "Dfb",
   "archetypes": [
    "piedmont-transition",
-   "frost-hollow",
    "orchard-valley"
   ],
   "drivers": [
    "orographic-lift",
-   "cold-air-drainage",
-   "aspect-slope"
+   "cold-air-drainage"
   ],
-  "summaryShort": "An Eastern Townships hill-and-valley climate where maple slopes, ski snow, and orchard pockets sit within a few minutes of each other.",
-  "summaryImmersive": "Sutton lies at the foot of the Sutton Mountains in Quebec's Eastern Townships, a few kilometres from the Vermont border. The Appalachian hills make it wetter and snowier than Montreal: about 1280 mm of precipitation falls in a year, including about 250 cm of snow. Winter is cold, with afternoons near −2°C and nights near −12°C. Summer is warm and green, with afternoons near 25°C. On clear nights the valley floors cool quickly and catch frost, while the slopes above stay milder, and that is where the orchards, vineyards and maple woods are. The frost-free season is about 150 days. Winter cold is the main thing to weigh.",
-  "whyDistinct": "Modest Appalachian relief creates a dense pattern of frost pockets, snowier uplands, and protected agricultural slopes in a compact settlement landscape.",
+  "summaryShort": "A ski and maple town in a border valley where the Sutton Mountains draw about half as much snow again as Montréal gets, and spring frost lingers.",
+  "summaryImmersive": "In its snowiest winters, Sutton’s weather station has had more than 80 cm of snow on the ground. The town sits at the foot of the Sutton Mountains, where Vermont’s Green Mountains run into Quebec, and air pushed up those slopes drops rain and snow generously: about 1,278 mm of precipitation in an average year, and about 321 cm of snowfall at the station (1991–2020) against about 217 cm at Montréal’s airport. Winter afternoons average near −2 °C and nights near −12 °C. Summer is green rather than hot, with afternoons near 25 °C, and it is the wettest season. Frost lingers in the Sutton valley: half of all years still see it on or after 13 May at the station. The best-known orchards and vineyards lie west, around Frelighsburg and Dunham. The hard edges are long winters, power cuts after big storms, streams that rise fast, and a drinking-water supply tight enough that the town asked for a building freeze in 2022.",
+  "whyDistinct": "Round Top rises roughly 760 m above the village within about 5 km. Moist air forced over that wall cools and sheds snow and rain, the process that also buries Jay Peak, about 21 km south-southeast in the same range. The result is measurable: Sutton’s station averages about 1,340 mm of precipitation and 321 cm of snowfall a year, against about 1,041 mm and 217 cm at Montréal’s airport (all 1991–2020). The valley has a second signature. The station’s median frost-free period is 136 days, while at Frelighsburg’s station, about 14 km away at nearly the same elevation, it is 158, though from only 10 years of records. Part of that gap may reflect cold air draining off the mountains into the Sutton valley, but the cause is the editor’s inference, not a measurement.",
   "climate": {
    "tempHighC": [
     -6,
@@ -71,25 +69,25 @@
     80
    ],
    "snowCm": [
-    60,
-    50,
-    40,
-    12,
-    1,
+    63,
+    61.7,
+    57.5,
+    25.8,
+    2.3,
     0,
     0,
     0,
     0,
-    6,
-    28,
-    55
+    9.4,
+    33.6,
+    67.7
    ],
    "annualPrecipMm": 1090,
    "frostFreeDays": 140,
    "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Stony loam and glacial till on Appalachian slopes",
+   "texture": "Loamy and sandy loam glacial till from schist and sandstone on the hills (Blandford loam), with gravelly outwash in places",
    "drainage": "good",
    "phRange": [
     5.3,
@@ -99,58 +97,72 @@
     3,
     7
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "No survey of a Sutton lot was opened. A federal soil survey of the former Brome County, summarised by Wikipedia for neighbouring Lac-Brome, describes loamy and sandy loam till derived from schist and sandstone: Blandford loam on rolling or hilly ground, naturally under maple, birch and beech, and Knowlton gravelly sandy loam on outwash, generally well to excessively drained. The pH and organic-matter ranges are an editor’s estimate, so test any lot."
   },
   "growability": {
    "score": 60,
    "growsWell": [
-    "Apples",
-    "Cold-hardy grapes",
-    "Maple",
-    "Berries",
-    "Cool greens"
+    "Maple syrup from sugar maples",
+    "Apples, best known around Frelighsburg",
+    "Cold-hardy hybrid grapes such as Frontenac, Seyval blanc and Vidal, centred on Dunham",
+    "Hay, oats and potatoes",
+    "Cool-season greens"
    ],
    "tricky": [
-    "Tender stone fruit",
-    "Warm-season crops without protection"
-   ]
+    "Early-blooming fruit in low ground; even at Sutton’s station, above the river, the median last frost is 13 May",
+    "European wine grapes, which rarely survive Quebec winters unprotected",
+    "Melons, peppers and other long-season crops without a tunnel"
+   ],
+   "hardinessZone": "5a",
+   "orchard": "Frelighsburg, about 18 km west-southwest, lies in a valley of orchards at the foot of Mont Pinacle, and the piedmont around Dunham, about 15 km west, is considered the heartland of Quebec wine grapes. Growers there plant hybrids bred for hard winters and early ripening. Late frost is the recurring threat: in May 2023 a winemaker in Brome-Missisquoi was reported struggling to keep vines alive through a freeze.",
+   "homeGarden": "Plan for about 1,180 growing degree days (base 10 °C) and a frost-free season that depends on where you stand: about 150 days in the atlas grid, but a median of 136 at Sutton’s station, from 13 May to 30 September. Peas, greens, potatoes and hay suit it, and long-season vegetables need protection at both ends. Zone 5a is an estimate on the Canadian scale, because no published zone for Sutton was found, and the coldest night of an average year, about −29.7 °C, would fall in the colder 4b band of the USDA scale."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Rain is spread through the year, about 1,278 mm in all, and the longest dry spell of an average year lasts only about 13 days, which keeps these hardwood hills damp. Quebec as a whole still lost about 5.2 million hectares to fire in 2023, so a hot, dry spring deserves respect."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Torrential rain on the night of 14–15 July 1997 wrecked a bridge in neighbouring Abercorn and damaged almost all of its roads. In December 2023 the Missisquoi River flooded and closed Cushion and Burnett roads in Glen Sutton. The town’s planning by-law marks a flood zone along the Sutton River from Schweizer Road to the Abercorn boundary."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Dry spells are short, about 13 days at the longest in an average year, and July is the wettest month. Supply is the weak point rather than rain: in 2022 the town asked the regional county to freeze building in an area where new projects could worsen a drinking-water problem, and its own interim control by-law followed in 2023 and was amended in late 2025."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Sutton station averages about 5 days a year above 30 °C and none above 35 °C (1991–2020); its highest reading, 33.5 °C, came on 3 August 1988 and again on 8 July 2010."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The station averages about 16 nights a year below −20 °C (1991–2020) and has twice reached −36.5 °C, on 4 January 1981 and 7 February 1993. The coldest night of an average year is about −29.7 °C in the atlas grid; January nights in 1996–2025 ran about 0.6 °C warmer than in 1991–2020."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On the afternoon of 25 June 2023 wildfire smoke gave Montréal, about 86 km west-northwest, the worst air quality in the world, in a year when about 5.2 million hectares burned in Quebec. No smoke-day count for Sutton itself was found, so the level is an editor’s regional estimate."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The storm of 23 December 2022 cut power to 4,673 Hydro-Québec customers in Sutton. The station’s heaviest daily snowfall, 63.6 cm, came on 14 March 2017, and it averages about 8 days a year with freezing rain or drizzle."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Quebec’s quick-clay slides, such as Saint-Jean-Vianney in 1971, are tied to sea clays of the St. Lawrence, Ottawa and Saguenay valleys, while the hills around Sutton carry stony till derived from schist and sandstone. Washouts are the likelier problem: the July 1997 downpour cut away the road at a bridge in Abercorn."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the Appalachian hills at an elevation of about 210 m; there is no coastal exposure."
    }
   },
   "scores": {
@@ -163,108 +175,805 @@
   },
   "relocationFit": [
    "remote workers",
-   "maple-country smallholders"
+   "skiers and hikers",
+   "maple-country smallholders",
+   "people comfortable in French and English"
   ],
   "travelFit": [
-   "fall color",
-   "ski weekends",
-   "wine routes"
+   "glade skiing",
+   "fall colour",
+   "cycling",
+   "vineyard and orchard visits",
+   "autumn fairs"
   ],
-  "whoWouldLove": "People who want village-scale Quebec Appalachians with real snow and orchard-maple culture.",
-  "whoMightNot": "People seeking low-maintenance winter or hot summers.",
+  "whoWouldLove": "People who want ski hills, hiking trails and maple woods minutes from a working bilingual village, who enjoy a winter with snow on the ground for about four months, and who can work from home or accept a drive to Cowansville or Montréal.",
+  "whoMightNot": "Anyone who needs a hospital or a scheduled flight close by, a long frost-free season for tender crops, or a home without a backup plan for power cuts; and buyers who have not checked the water supply and flood zone of a lot.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 36,
-   "accessFriction": 56,
+   "costPressure": 60,
+   "accessFriction": 45,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Sutton",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Sutton, Quebec (2021 census figures, roads, languages)",
+     "url": "https://en.wikipedia.org/wiki/Sutton,_Quebec"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Town of Sutton — Water and sewer systems (building freeze request, interim control by-law; search result)",
+     "url": "https://sutton.ca/en/water-management/"
+    },
+    {
+     "label": "Doctr — Hôpital Brome-Missisquoi-Perkins, Cowansville (address; search result)",
+     "url": "https://www.doctr.ca/app/clinics/1236/hopital-brome-missisquoi-perkins"
+    },
+    {
+     "label": "Wikipedia — Roland-Désourdy Airport (no scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Roland-D%C3%A9sourdy_Airport"
     }
-   ]
-  }
+   ],
+   "note": "Sutton had 4,548 residents in 2021, up 13.4% in five years, and only 2,388 of its 3,767 dwellings were occupied by usual residents, which suggests strong second-home demand; the cost score is an editor’s estimate from that and the building limits tied to water. A hospital, Brome-Missisquoi-Perkins, is in Cowansville, about 14 km northwest. Bromont’s airport has no scheduled flights, so air travel means Montréal–Trudeau, about 97 km west-northwest. Routes 139 and 215 serve the town, and no ferry or seasonal road is involved."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "burlington-vt",
+    "label": "Burlington, VT",
+    "note": "About 85 km southwest on Lake Champlain, at an elevation of about 60 m. The atlas record gives it about 1,027 mm of precipitation against Sutton’s 1,278 mm, winter nights near −10 °C rather than −12 °C, and about 161 frost-free days against 150."
+   },
+   {
+    "label": "Montréal",
+    "note": "About 86 km west-northwest on the St. Lawrence lowland. Its airport averages about 217 cm of snowfall and 1,041 mm of precipitation a year, against 321 cm and 1,340 mm at Sutton’s station, and July afternoons about 1.4 °C warmer (all 1991–2020)."
+   },
+   {
+    "label": "Frelighsburg",
+    "note": "About 18 km west-southwest, on the far side of Mont Pinacle. Afternoons are almost the same as at Sutton’s station, but the median frost-free period is about 158 days against 136. The Frelighsburg figure rests on only 10 years of records, so treat the gap as a hint; that valley is the one known for orchards."
+   },
+   {
+    "label": "Round Top, Sutton Mountains",
+    "note": "About 5 km east and roughly 760 m higher, at an elevation of about 968 m. No weather station record for the summit was opened, so how much colder and snowier it is than the village is inferred from the height, not measured."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Sutton",
+    "role": "hub",
+    "population": "4,548 (2021)",
+    "note": "The village and the former township merged in 2002; Route 139 is the main street, and Maple Street leads up to the ski area."
+   },
+   {
+    "name": "Abercorn",
+    "role": "village",
+    "population": "341 (2021)",
+    "note": "Border village about 9 km south-southwest on the Sutton River, settled from 1792, once called Shepard’s Mills and part of Sutton until 1929."
+   },
+   {
+    "name": "Glen Sutton",
+    "role": "hamlet",
+    "note": "A hamlet of the town of Sutton in the Missisquoi River valley; flooding on that river closed roads here in December 2023."
+   },
+   {
+    "name": "Lac-Brome",
+    "role": "town",
+    "population": "5,923 (2021)",
+    "note": "About 14 km north-northeast, formed in 1971 from Knowlton, Foster and Brome Township; Brome Lake is the source of the Yamaska River."
+   },
+   {
+    "name": "Dunham",
+    "role": "town",
+    "population": "3,599 (2021)",
+    "note": "About 15 km west; its township, granted in 1796, was the earliest of the Eastern Townships, and it is now in the heartland of Quebec wine grapes."
+   },
+   {
+    "name": "Frelighsburg",
+    "role": "village",
+    "population": "1,123 (2021)",
+    "note": "About 18 km west-southwest in an orchard valley on the Pike River, less than 4 km from Vermont."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ski the trees at Mont Sutton",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Sixty trails on the northwest flank of Round Top, laid out from 1960 by Réal Boulanger in the mountain’s woods."
+   },
+   {
+    "label": "Hike to Round Top and Lac Spruce",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "The Parc d’environnement naturel de Sutton lists more than 48 km of trails, linked to the Sentiers de l’Estrie; Lac Spruce, at an elevation of 746 m, is the source of the Sutton River."
+   },
+   {
+    "label": "Walk Sutton’s main street",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Shops line Rue Principale, which is also Route 139."
+   },
+   {
+    "label": "Visit the vineyards around Dunham",
+    "kind": "food-drink",
+    "season": "late summer and autumn",
+    "note": "About 15 km west, on the piedmont considered the heartland of Quebec’s wine grapes; look for hybrids such as Seyval blanc and Frontenac."
+   },
+   {
+    "label": "See the Eccles Hill battle site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A National Historic Site near Frelighsburg, about 25 km west-southwest, where local volunteers and militia turned back a Fenian raid on 25 May 1870; a monument was raised in 1902."
+   },
+   {
+    "label": "Go to the Brome Fair",
+    "kind": "seasonal",
+    "season": "Labour Day weekend",
+    "note": "A livestock and farm fair in the village of Brome, about 11 km north-northeast, where it moved in 1890; it counted 36,400 visitors in 2023."
+   },
+   {
+    "label": "Mark Swiss National Day at the ski hill",
+    "kind": "culture",
+    "season": "late July",
+    "note": "Sutton’s Swiss community celebrates at Mont Sutton on the last Saturday in July."
+   }
+  ]
  },
  "experience": {
-  "feel": "Sutton feels like a maple-wood village at the foot of its own mountains. Just north of the Vermont border, the Sutton Mountains lift passing storms into about 1,280 mm of rain and snow a year, so winters are long and white, with January nights near −13°C and skiing on the slopes above town; summers are green and comfortable, with July afternoons near 26°C, and autumn sets the sugar-maple hillsides ablaze.",
+  "feel": "Snow defines the year here. January nights fall to about −14 °C, the station averages about 28 cm of snow on the ground through February (1991–2020), and the mountains rise just east of the village. Then comes a green, damp summer, with July afternoons near 26 °C and nights near 15 °C.",
   "seasons": {
-   "winter": "Snowy and steady, with afternoons near −2°C and nights near −12°C. About 165 cm falls from December to February in the village, and more in the glades on the mountain.",
-   "spring": "Sugaring season comes first, in March and early April, when nights freeze and days thaw. Afternoons average 11°C across the season, and the snow is gone by May.",
-   "summer": "Green and comfortable, about 25°C by day and 13°C at night. Thunderstorms are frequent, and the rivers are good for swimming.",
-   "autumn": "Sugar maples turn red and orange from late September. Afternoons average 14°C, apples and grapes come in around Dunham and Frelighsburg, and frost arrives early in the hollows."
+   "winter": "Afternoons near −2 °C and nights near −12 °C. About 192 cm of snow falls from December to February at the station (1991–2020), often in small amounts, with about 17 snowy days a month, and the ski trails run through the trees above the village.",
+   "spring": "Afternoons climb from about 3 °C in March to 19 °C in May. Freezing nights and thawing days start the maple sap; March still brings about 58 cm of snowfall and April about 26 cm, and the station’s median last frost is 13 May.",
+   "summer": "Afternoons near 25 °C and nights near 13 °C, with little lasting heat: about 5 days a year pass 30 °C. It is also the wettest season, about 374 mm, and thunderstorms come on about 20 days from June to August.",
+   "autumn": "September afternoons near 21 °C ease to about 6 °C in November. The median first frost at the station is 30 September, maples colour the slopes, and some of October’s 122 mm of precipitation can fall as snow; the station averages about 34 cm of snowfall in November."
   },
-  "travelerFit": "Visitors come for glade skiing at Mont Sutton, autumn color, cycling, and the Brome-Missisquoi wine route.",
-  "residentFit": "A bilingual village with many weekend residents from Montreal. It suits remote workers and anyone who wants ski hills and maple woods at the door.",
-  "texture": "Long, cold winters are the cost, and ice storms and summer thunderstorms cut power. Spring flooding affects the valley bottoms."
+  "travelerFit": "Come for tree skiing at Mont Sutton, hiking to Round Top, road and mountain biking, and the vineyards and orchards around Dunham and Frelighsburg. The Eastern Townships Autoroute links the area to Montréal, and Route 139 runs through the village.",
+  "residentFit": "It suits people who want mountains and a sociable small town, speak or are learning French, and accept trade-offs: a median age of 60.4, many part-time homes, a hospital in Cowansville rather than in town, and water limits on some new building.",
+  "texture": "The mountains that bring skiing also bring the work: about 81 days a year with snowfall at the station, roads to clear into April, power cuts and streams that can rise overnight. Judged by two weather stations, one with a short record, a Sutton gardener may have a shorter season than a neighbour in Frelighsburg."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Eastern Townships station context",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN07020840 (Brome, 9.1 km, 22 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — southern Quebec projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Sutton (7028292)",
+    "kind": "eccc",
+    "note": "Station at an elevation of 243.8 m, about 7 km southwest of the village point: snowfall about 320.9 cm and precipitation about 1,340 mm a year, extremes from 1978, frost dates.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7028292"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Frelighsburg (7022579)",
+    "kind": "eccc",
+    "note": "Station at an elevation of 224.3 m; median frost-free period 158 days, from 10 years of records between 1997 and 2017.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7022579"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Granby (7022800)",
+    "kind": "eccc",
+    "note": "Snowfall about 261.6 cm a year at an elevation of 175 m.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7022800"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Montréal–Trudeau (7025251)",
+    "kind": "eccc",
+    "note": "Snowfall about 216.6 cm and precipitation about 1,041 mm a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&climate_id=7025251&dispBack=0"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Vermont (EPA 430-F-16-047, August 2016)",
+    "kind": "epa",
+    "note": "Used for the neighbouring state; it does not cover Quebec.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
+   },
+   {
+    "label": "Wikipedia — Sutton, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sutton,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Mont Sutton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mont_Sutton"
+   },
+   {
+    "label": "Wikipedia — Sutton River (course, flood zone, July 1997 flood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sutton_River_(Missisquoi_River_tributary)"
+   },
+   {
+    "label": "Wikipedia — Missisquoi River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missisquoi_River"
+   },
+   {
+    "label": "Wikipedia — Green Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Green_Mountains"
+   },
+   {
+    "label": "Wikipedia — Jay Peak Resort (orographic snowfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jay_Peak_Resort"
+   },
+   {
+    "label": "Wikipedia — Abercorn, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Abercorn,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Lac-Brome, Quebec (soils, geology, archaeology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lac-Brome,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Brome, Quebec (Ndakina, Brome Fair)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brome,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Dunham, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dunham,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Frelighsburg, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frelighsburg,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Cowansville",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cowansville"
+   },
+   {
+    "label": "Wikipedia — Eastern Townships",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eastern_Townships"
+   },
+   {
+    "label": "Wikipedia — Abenaki",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Abenaki"
+   },
+   {
+    "label": "Wikipedia — Fenian raids",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fenian_raids"
+   },
+   {
+    "label": "Wikipedia — Battle of Eccles Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Eccles_Hill"
+   },
+   {
+    "label": "Wikipedia — Quebec wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quebec_wine"
+   },
+   {
+    "label": "Wikipedia — Maple syrup",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maple_syrup"
+   },
+   {
+    "label": "Wikipedia — Hardiness zone (Canadian and USDA scales)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hardiness_zone"
+   },
+   {
+    "label": "Wikipedia — January 1998 North American ice storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm"
+   },
+   {
+    "label": "Wikipedia — Hurricane Irene (effects in Quebec)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Irene"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Quick clay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quick_clay"
+   },
+   {
+    "label": "Wikipedia — Quebec Autoroute 10",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quebec_Autoroute_10"
+   },
+   {
+    "label": "Wikipedia — Roland-Désourdy Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roland-D%C3%A9sourdy_Airport"
+   },
+   {
+    "label": "Town of Sutton — Message from the Mayor, 27 December 2022 (search result)",
+    "kind": "other",
+    "url": "https://sutton.ca/en/message-from-the-mayor-december-27-2022/"
+   },
+   {
+    "label": "Town of Sutton — Flooding road closures, Tuesday 19 December (search result; year 2023 inferred from the weekday)",
+    "kind": "other",
+    "url": "https://sutton.ca/en/flooding-road-closures-information-on-tuesday-morning-december-19/"
+   },
+   {
+    "label": "Town of Sutton — Water and sewer systems (search result)",
+    "kind": "other",
+    "url": "https://sutton.ca/en/water-management/"
+   },
+   {
+    "label": "Town of Sutton — Public notice, By-law 322-1-2025 comes into force, December 2025 (search result)",
+    "kind": "other",
+    "url": "https://sutton.ca/staging/wp-content/uploads/2025/12/WEB-Entree-en-vigueur-322-1-2025-ANG.pdf"
+   },
+   {
+    "label": "Tourisme Brome-Missisquoi — Parc d’environnement naturel de Sutton (search result)",
+    "kind": "other",
+    "url": "https://tourismebrome-missisquoi.ca/en/attractions/p-e-n-s"
+   },
+   {
+    "label": "CBC — Unseasonably cold May has Quebec winemakers fighting frost with fire, 2023 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/montreal/quebec-winemakers-frost-grapes-fires-1.6847695"
+   },
+   {
+    "label": "Wikimedia Commons — File:View at Mont SUTTON.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_at_Mont_SUTTON.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — local topography creates strong site effects; use ECCC and Climate Atlas as regional scaffolding, then verify parcel exposure.",
+  "confidenceNotes": "Temperature, precipitation and season figures are Daymet 1 km grid means for 1996–2025, checked against the Brome station 9.1 km away and not corrected. Snowfall, frost dates, heat and cold day counts, thunderstorms and records are from ECCC’s Sutton station (1991–2020 normals; records from 1978), which sits about 7 km southwest of the village, near Abercorn. The two sources agree within about 5 % on precipitation. They differ on snow cover: the grid models about 163 days with snow on the ground, the station measured about 123 days with at least 1 cm, and the text uses the station. The cold-air reading rests on comparing two stations: Sutton’s, at about 244 m and so above the valley floor, with frost medians from 35 years between 1979 and 2020, and Frelighsburg’s, with only 10 years between 1997 and 2017. No slope-to-valley measurements were found. Zone 5a, soil pH, scores and risk levels are editorial estimates. Town notices on outages, flooding and water, the hospital address, the trail length and the 2023 vine frost rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer shoulder seasons; more freeze-thaw and heavier rain.",
-   "outlook2100": "Hardiness improves, but snow reliability and forest composition shift.",
+   "outlook2050": "No downscaled projection for Sutton is used here. For Vermont, just across the border, EPA reports warming of more than 1.1 °C in the last century, earlier springs, and more frequent heavy rain, and says warmer winters may bring more rain and less snow, a direct concern for a town that lives partly from skiing.",
+   "outlook2100": "EPA expects heavy downpours across the Northeast to keep increasing over the century, with flooding likely worse in winter and spring and drying of soils in summer and autumn. It also expects suitable habitat for sugar maple to shift north into Canada; what that means for woods already on the Quebec side is not stated.",
    "keyShifts": [
     {
-     "variable": "Freeze-thaw",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation from the heaviest Northeast storms has risen 70% since 1958 (EPA)."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Snowfall and length of snow cover",
+     "direction": "down",
+     "note": "EPA says warmer winters may bring more rain and less snow to neighbouring Vermont."
+    },
+    {
+     "variable": "January night temperatures",
+     "direction": "up",
+     "note": "January nights in 1996–2025 ran about 0.6 °C warmer than in 1991–2020 in the atlas grid."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation to dry soils even where yearly precipitation rises."
     }
    ],
-   "resilienceNote": "Topographic options help, but winter recreation and forest health are climate-exposed."
-  }
- },
- "history": {
-  "why": "Modest Appalachian relief at the Vermont border wrings extra snow on Mont Sutton while valley floors pond cold air on clear nights. South-facing benches carry apples, vines, and maple. The village is wetter and hillier than Montréal, less severe than the Laurentian north. Orographic lift, drainage, and aspect pack several microclimates into a few minutes’ drive. A ski hill and an orchard bench can be different climates at dawn. This is a piedmont town, not a generic Eastern Townships average, and frost hollows in the flats are why growers still map by elevation as carefully as by variety.",
-  "immersive": "Maple on the slope and a frost hollow in the flats can be the same dawn in Sutton, with Mont Sutton holding cloud while the village street is already in sun. Winter snow at the ski hill is a different climate than the orchard benches. Summer is humid and green, not hot in the Montréal-island sense. Autumn colour is a topographic event: elevation and hardwoods, not a marketing week. This is a bilingual hill town with Loyalist street memory and a ski economy, in Appalachians that still behave like mountains even when the map calls them modest.",
-  "feel": "Sutton feels like a mountain village of maple woods and covered bridges in Quebec's Eastern Townships. Its main street of old brick and clapboard houses, cafés and galleries sits at the foot of the Sutton Mountains, part of the Appalachians, a few kilometres from the Vermont border, among sugar shacks, vineyards and rolling farmland. The climate is snowy and four-seasoned: winters cold and white, perfect for skiing, summers warm and green, and autumns brilliant with maple colour.",
-  "seasons": {
-   "winter": "Cold, snowy and bright — afternoons a little below freezing, nights near −12°C, and plenty of snow, especially on Mont Sutton, where the ski area is known for its gladed runs through the forest. Cold air sinks into the valleys on clear nights, making the village colder than the slopes above. Cross-country skiers and snowshoers explore the trails.",
-   "spring": "Sugaring season, then mud — afternoons rising from about 3°C in March to 19°C by late May. In March and April, freezing nights and thawing days set the maple sap running, and the sugar shacks fill with families eating pancakes and maple taffy poured on snow. The snow melts slowly, the back roads turn to mud, and the forests leaf out in May.",
-   "summer": "Warm, green and leafy — afternoons near 25°C, nights around 13°C, and afternoon thunderstorms building over the hills. Hikers climb the Sutton Mountains, cyclists ride the quiet roads, and the vineyards and orchards in the valleys ripen.",
-   "autumn": "Brilliant and crisp — September afternoons near 21°C, and the maple forests on the hills turning red, orange and gold by early October, among the best displays in Quebec. Orchards fill with apple pickers, and the first snow arrives in November."
+   "resilienceNote": "Plentiful rain and cool summers are real assets. The exposed points are winter tourism, sugar maple, steep streams and power lines, and a drinking-water supply that was already limiting construction in 2022."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mont Sutton summit (≈5 km E, ≈750 m higher)",
-    "note": "At the top of the ski area, winters are much snowier and colder, and the snow lasts into April."
+    "id": "snow-at-the-foot-of-round-top",
+    "title": "Snow at the foot of Round Top",
+    "paragraphs": [
+     "The Sutton Mountains are the Quebec name for the northern end of the Green Mountains. When moist air meets the range it is forced upward, cools and condenses, the process called orographic lift. It is the explanation given for Jay Peak, about 21 km south-southeast in Vermont, where the ski resort claims about 9.1 m of snowfall a year. Sutton’s village is far lower and gets far less, but the same terrain works in its favour.",
+     "The station near Abercorn, at an elevation of about 244 m, averages about 321 cm of snowfall a year (1991–2020), with December the snowiest month at about 68 cm. Granby, lower and about 32 km north-northwest, averages about 262 cm, and Montréal’s airport about 217 cm. Most snow comes in modest doses: about 81 days a year bring some, but only about 8 bring 10 cm or more.",
+     "Large storms punctuate that rhythm. The station measured 63.6 cm on 14 March 2017 and 48.6 cm on 14 February 2007, and it recorded 59.2 cm on 22 October 2016, before winter had properly begun. Its deepest snow on the ground, 95 cm, was measured on 24 March 2001. At least 1 cm of snow covers the ground on about 123 days a year, close to four months."
+    ]
    },
    {
-    "label": "Montreal (≈100 km NW)",
-    "note": "On the St. Lawrence lowlands, Montreal's summers are a little warmer and its winters bring less snow."
+    "id": "frost-on-the-valley-floor",
+    "title": "Frost in the Sutton valley",
+    "paragraphs": [
+     "Sutton and Frelighsburg make a useful pair. Their weather stations stand about 14 km apart at nearly the same elevation, about 244 m and 224 m, and their July afternoons differ by only about 0.3 °C. Yet half of all years at Sutton have a frost-free period of 136 days or less, while at Frelighsburg the midpoint is 158 days. The median first autumn frost comes on 30 September at Sutton and on 15 October at Frelighsburg. The records are unequal, though: 35 years between 1979 and 2020 at Sutton, but only 10 between 1997 and 2017 at Frelighsburg.",
+     "One possible reason is the shape of the ground. On clear, still nights cold air drains downhill and settles in low places, and the Sutton River valley lies between Mont Pinacle and the main range. This is an inference from two stations, not a survey of slopes: the Sutton station stands above the river rather than beside it, and part of the gap may come from the different years. A gardener should still take it seriously: the station has recorded −2.5 °C as late as 3 June, in 1986.",
+     "The practical lesson is to judge a lot by its position. The atlas grid gives about 150 frost-free days for the village, a mean over 1 km that cannot show a hollow. A field beside the river may freeze when a slope a short way above does not, though how large that difference is here has not been measured."
+    ]
+   },
+   {
+    "id": "fast-water-and-dark-houses",
+    "title": "Fast water, power cuts and tight supply",
+    "paragraphs": [
+     "The Sutton River falls from Lac Spruce, at an elevation of 746 m, to about 128 m at its mouth near Richford, Vermont, in only about 24 km. A short, steep river answers heavy rain quickly. The night of 14–15 July 1997 damaged almost all of Abercorn’s roads. On 28 August 2011, as the remains of Hurricane Irene crossed Quebec, the station measured 109 mm in a day, its wettest on record.",
+     "Glen Sutton, another part of the town, lies on the larger Missisquoi River. In December 2023 the town reported Cushion and Burnett roads closed and under water, then open again within days as the river went down. Wind and heavy snow bring a different trouble. After the storm of 23 December 2022, 4,673 customers in Sutton had no power that evening; a few days later, the mayor reported, about 50 were still waiting.",
+     "Water can also run short in a wet place when mains supply lags behind building. In 2022 the town asked the regional county, the MRC Brome-Missisquoi, to freeze construction in an area where projects could aggravate its drinking-water problem, and in 2023 it passed its own interim control by-law, number 322, to protect the drinking-water supply in one sector. The town amended that by-law in late 2025, so the rules were still changing. The full text was not opened, and a buyer planning to build should ask the town what applies to the lot."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Sutton’s climate comes from standing at the foot of a wall. Round Top rises roughly 760 m above the village within about 5 km, and moist air pushed over the range leaves about 1,278 mm of precipitation in an average year, with about 321 cm of snowfall at the local station (1991–2020). The median frost-free period at Sutton’s station is about three weeks shorter than in Frelighsburg’s brief 10-year record, on the other side of Mont Pinacle, perhaps because cold air drains into the Sutton valley on still nights. That is why skiing and maple belong to Sutton, while orchards and vineyards cluster farther west.",
   "history": [
-   "In June 1866 about a thousand Irish-American veterans of the US Civil War, members of the Fenian Brotherhood, crossed the border from Vermont into Quebec at Pigeon Hill, some 25 km west of Sutton. They hoped to capture Canada and trade it back to Britain for Irish independence. They looted farms and taverns in the area for a few days, but when British troops and Canadian militia approached and the US government cut off their supplies, they retreated across the border. Four years later, in 1870, the Fenians tried again at Eccles Hill nearby and were driven back in a short battle. The raids helped persuade the British colonies to unite in Confederation in 1867.",
-   "The hills around Sutton were part of Ndakina, the homeland of the Western Abenaki, who hunted, fished and travelled through the valleys between Missisquoi Bay and the St. Lawrence. After the American Revolution, Loyalists and other settlers from New England moved north into the area, which became known as the Eastern Townships. They cleared the forests for farms, raised dairy cattle and built villages in a New England style, with white churches and covered bridges. Sutton was surveyed in 1792 and settled in the early 1800s.",
-   "For much of the twentieth century, the Sutton area was a quiet farming region, close to the border and to Vermont. In 1960 the Boulanger family opened the Mont Sutton ski area, which became known for its natural glade skiing through the trees, and the village became a destination for skiers, artists and city people seeking a country home. Today Sutton is a mostly French-speaking town with an English-speaking heritage, surrounded by forests, vineyards and orchards."
+   "Sutton lies within Ndakina, the ancestral territory of the W8banaki (Abenaki) Nation. Archaeologists have identified 18 pre-colonial sites in the Brome-Missisquoi area, with evidence going back about 5,000 years, concentrated along the Pike, Yamaska and Missisquoi rivers, where mobile groups hunted, fished and traded. War and English settlement in New England pushed many Abenaki into Quebec, where Odanak and Wôlinak, near the St. Lawrence, are their two communities today.",
+   "Settlers from New England arrived in the 1790s, some of them Loyalists and others simply looking for land. Thomas Spencer and Alexander Griggs settled near present-day Abercorn in 1792, and the first recorded Loyalists reached Sutton in 1799, among them Richard Shepherd of New Hampshire. A school opened in 1808 and a town hall was built in 1859. In 1871 the South Eastern Counties Junction Railway opened through Sutton and Abercorn, giving the valley a direct line to Montréal and the United States.",
+   "Farming carried the town until 1960, when the Boulanger family opened the Mont Sutton ski area and tourism began to take over. The town and the surrounding township merged in 2002. Once an English-speaking enclave, Sutton now counts about 69% French speakers and 24% English speakers by mother tongue, with a Swiss community as well. The 2021 census found 4,548 residents, 13.4% more than in 2016, and a median age of 60.4."
   ],
-  "deepTitle": "Fenians and maples",
+  "deepTitle": "Raids, ice and glades",
   "deep": [
-   "The Fenian Brotherhood, founded in the United States in 1858, aimed to free Ireland from British rule. After the Civil War, thousands of Irish-American veterans joined, and the organisation launched several raids into Canada between 1866 and 1871. Although they failed, the raids alarmed Canadians and helped build support for a united Canada able to defend itself.",
-   "The Eastern Townships, or Cantons-de-l'Est, were settled largely by English-speaking Loyalists and New Englanders, unlike the rest of Quebec, which was settled by the French under the seigneurial system. Over the twentieth century, French-speaking Quebecers moved into the area, and today it is mostly French-speaking, but the old English names, churches and cemeteries remain.",
-   "Maple syrup is a major product of the Sutton hills. Each spring, when warm days follow cold nights, sap flows in the maple trees, and producers collect it and boil it down in sugar shacks, or cabanes à sucre, where families gather for traditional meals of ham, eggs and pancakes covered in syrup. Quebec produces most of the world's maple syrup.",
-   "Mont Sutton's ski area pioneered glade skiing, in which skiers weave through the trees rather than on cleared runs, preserving the forest. Its trails wind through maple and birch forests, offering a quieter, more natural skiing experience than larger resorts."
+   "On 7 June 1866 Samuel Spear led at least 1,000 Fenians, Irish republicans who hoped to use Canada as leverage against Britain, over the border from Vermont. They occupied Pigeon Hill, Frelighsburg, Saint-Armand and Stanbridge, west of Sutton. Canadian forces marched to Pigeon Hill the next day, and the raiders there, short of arms and supplies, surrendered.",
+   "The Fenians came back on 25 May 1870. This time informants had given the plan away, and a home guard known as the Red Sashes was waiting with militia on Eccles Hill, near Frelighsburg. The raiders lost two dead and a cannon, and the defenders are recorded as having none. Their commander, John O’Neill, was arrested by a United States marshal for breaking the neutrality laws. A monument went up in 1902, and the site became a National Historic Site in 1923.",
+   "From 5 to 10 January 1998 freezing rain fell on southern Quebec for more than 80 hours in all. Granby, about 34 km north-northwest of Sutton, was one corner of the “dark triangle” that lost electricity for weeks, and the ice brought down millions of trees across the storm area. Maple syrup and orchard regions took heavy losses, a serious matter in a province that makes about 72% of the world’s maple syrup.",
+   "Réal Boulanger laid out Mont Sutton’s first trails in the woods in 1960, and his family ran the hill until March 2016, when a group of local investors bought it. That same year part of the resort’s land passed to the Nature Conservancy of Canada. The mountain now adds bike trails and other summer activities to its sixty ski trails, on the flank of the range’s highest peak."
   ]
  },
  "hero": {
   "file": "View at Mont SUTTON.jpg",
-  "alt": "Snow-covered Eastern Townships ridges from Mont Sutton in winter"
+  "alt": "View at the Mont Sutton ski area in winter, photographed on 14 February 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,278 mm a year; winter afternoons near −2 °C and nights near −12 °C; summer afternoons near 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1278.1; winter meanHighC -2, meanLowC -11.6; summer meanHighC 24.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 1,180 growing degree days, 150 frost-free days, coldest night about −29.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1184; frostFreeDays 150; coldestNightOfAnAverageYearC -29.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Station snowfall by month, 320.9 cm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7028292",
+    "quote": "Snowfall (cm)| 63.0| 61.7| 57.5| 25.8| 2.3| 0.0| 0.0| 0.0| 0.0| 9.4| 33.6| 67.7| 320.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Median frost-free period 136 days at Sutton’s station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7028292",
+    "quote": "Probability of frost-free period equal to or less than indicated period (Days)| 121| 126| 129| 136",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Median frost-free period 158 days at Frelighsburg, from 10 years of records",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7022579",
+    "quote": "Probability of frost-free period equal to or less than indicated period (Days)| 141| 146| 150| 158",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Montréal’s airport averages about 217 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&climate_id=7025251&dispBack=0",
+    "quote": "Snowfall (cm)| 52.0| 47.1| 37.1| 14.8| 0.0| 0.0| 0.0| 0.0| 0.0| 1.1| 16.3| 48.2| 216.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Granby averages about 262 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7022800",
+    "quote": "Snowfall (cm)| 58.5| 57.9| 47.9| 17.3| 0.8| 0.0| 0.0| 0.0| 0.0| 3.8| 21.7| 53.7| 261.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 16 nights a year below −20 °C at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7028292",
+    "quote": "< -20 °C| 7.4| 4.9| 1.4| 0.0| 0.0| 0.0| 0.0| 0.0| 0.0| 0.0| 0.04| 2.5| 16.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Greatest daily snowfall 63.6 cm on 14 March 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProx&txtRadius=50&optProxType=decimal&txtLatDecDeg=45.1087&txtLongDecDeg=-72.6153&dispBack=0&climate_id=7028292",
+    "quote": "Extreme Daily Snowfall (cm)| 22.1| 48.6| 63.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Round Top is the range’s highest point, over 968 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Sutton",
+    "quote": "Round Top has an altitude of over 968 meters",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Réal Boulanger laid out the first trails; the family ran the hill until March 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Sutton",
+    "quote": "It was Réal Boulanger who laid out the first trails in the mountain's woods.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "4,548 residents in 2,388 of 3,767 dwellings, up 13.4 %",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sutton,_Quebec",
+    "quote": "Sutton had a population of 4,548 living in 2,388 of its 3,767 total private dwellings, a change of 13.4%",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Swiss National Day at Mont Sutton on the last Saturday in July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sutton,_Quebec",
+    "quote": "Every year Swiss National Day is celebrated at Mont Sutton ski resort on the last Saturday in July.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "July 1997 rain damaged almost all of Abercorn’s roads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sutton_River_(Missisquoi_River_tributary)",
+    "quote": "During the night of July 14 to 15, 1997, torrential rains fell on the valley of the Sutton river.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Cushion and Burnett roads in Glen Sutton closed by flooding, December 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://sutton.ca/en/flooding-road-closures-information-on-tuesday-morning-december-19/",
+    "quote": "Burnett Road in Glen Sutton is closed and flooded.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "4,673 customers without power after the storm of 23 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://sutton.ca/en/message-from-the-mayor-december-27-2022/",
+    "quote": "created major power outages in almost all of our territory",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hôpital Brome-Missisquoi-Perkins is in Cowansville and has an emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://erstat.ca/hospitals/qc/hopital-brome-missisquoi-perkins",
+    "quote": "The Emergency Department operates 24/7",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "By-law 322 was amended by 322-1-2025, in force from December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://sutton.ca/staging/wp-content/uploads/2025/12/WEB-Entree-en-vigueur-322-1-2025-ANG.pdf",
+    "quote": "PUBLIC NOTICE BY-LAW NUMBER 322-1-2025 COMES INTO FORCE",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Bromont’s airport has no scheduled flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roland-D%C3%A9sourdy_Airport",
+    "quote": "The airport serves general aviation and has no scheduled flights.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Montréal had the world’s worst air quality on 25 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "On the afternoon of June 25, Montreal had the worst air quality in the world due to wildfire smoke",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Till derived from schist and sandstone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lac-Brome,_Quebec",
+    "quote": "recorded loamy and sandy loam tills, derived from schist and sandstone",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Spear’s Fenians occupied Pigeon Hill on 7 June 1866",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fenian_raids",
+    "quote": "on June 7, 1866 Spear and his 1,000 to 1,500 men marched into Canada",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The dark triangle: Saint-Hyacinthe, Granby, Saint-Jean",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm",
+    "quote": "the triangle formed by Saint-Hyacinthe, Granby and Saint-Jean-sur-Richelieu",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "The Brome Fair counted 36,400 visitors in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brome,_Quebec",
+    "quote": "The fair recorded 36,400 visitors in 2023",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Warmer winters may bring less snow to Vermont",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
+    "quote": "Warmer winters may bring more rain and less snow to Vermont.",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "and expects warmer winters to bring more rain and less snow, a direct concern",
+    "now": "and says warmer winters may bring more rain and less snow, a direct concern",
+    "why": "EPA’s text says warmer winters “may bring more rain and less snow”; “expects” overstated it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "EPA expects warmer winters to bring more rain and less snow to neighbouring Vermont.",
+    "now": "EPA says warmer winters may bring more rain and less snow to neighbouring Vermont.",
+    "why": "EPA’s text says warmer winters “may bring more rain and less snow”; “expects” overstated it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "That gap fits cold air draining off the mountains and settling along the Sutton River, though the cause is the editor’s inference, not a measurement.",
+    "now": "That gap may reflect cold air draining off the mountains into the Sutton valley, but the cause is the editor’s inference, not a measurement.",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The valley floor keeps frost late, and",
+    "now": "Frost lingers in the Sutton valley: half of all years still see it on or after 13 May at the station.",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "on the valley floor, where the median last frost at Sutton’s station is 13 May",
+    "now": "in low ground; even at Sutton’s station, above the river, the median last frost is 13 May",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "This is an inference from two stations, not a survey of slopes, and the records do not cover identical years.",
+    "now": "This is an inference from two stations, not a survey of slopes: the Sutton station stands above the river rather than beside it, and part of the gap may come from the different years.",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "history.why",
+    "was": "The valley below collects cold air on still nights, the probable reason its median frost-free period is about three weeks shorter than at Frelighsburg, on the other side of Mont Pinacle.",
+    "now": "The median frost-free period at Sutton’s station is about three weeks shorter than in Frelighsburg’s brief 10-year record, on the other side of Mont Pinacle, perhaps because cold air drains into the Sutton valley on still nights.",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "experience.texture",
+    "was": "On the valley floor a gardener may lose three weeks of season that a neighbour in Frelighsburg keeps.",
+    "now": "Judged by two weather stations, one with a short record, a Sutton gardener may have a shorter season than a neighbour in Frelighsburg.",
+    "why": "The station stands at about 244 m, above the river, so it does not itself sit on the valley floor; the text implied that it did."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "and an interim control by-law dates from 2023. Whether it still applies was not confirmed, so a buyer planning to build should ask the town first.",
+    "now": "and in 2023 it passed its own interim control by-law, number 322, to protect the drinking-water supply in one sector. The town amended that by-law in late 2025, so the rules were still changing. The full text was not opened, and a buyer planning to build should ask the town what applies to the lot.",
+    "why": "Town notices found by search show by-law 322-1-2025 came into force in December 2025, so the old wording was out of date."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and an interim control by-law followed in 2023",
+    "now": "and its own interim control by-law followed in 2023 and was amended in late 2025",
+    "why": "Same town notices: the by-law was amended in 2025."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "In December 2023 the town reported Cushion Road closed and under water, then reopened it with Burnett Road as the river went down.",
+    "now": "In December 2023 the town reported Cushion and Burnett roads closed and under water, then open again within days as the river went down.",
+    "why": "The town’s 19 December notice says both roads were closed and flooded."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "closed and flooded Cushion Road in Glen Sutton",
+    "now": "flooded and closed Cushion and Burnett roads in Glen Sutton",
+    "why": "The town’s 19 December notice says both roads were closed and flooded."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "Granby, about 32 km north-northwest",
+    "now": "Granby, about 34 km north-northwest",
+    "why": "32 km is the distance to Granby’s weather station; the town’s coordinates give 33.7 km."
+   },
+   {
+    "field": "profile.deepSections.1.title",
+    "was": "Frost on the valley floor",
+    "now": "Frost in the Sutton valley",
+    "why": "The station behind the figures stands above the valley floor."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"piedmont-transition\", \"frost-hollow\", \"orchard-valley\"]",
+    "now": "[\"piedmont-transition\", \"orchard-valley\"]",
+    "why": "“frost-hollow” is not shown: the Sutton station stands above the valley floor, and the comparison station has only 10 years of frost records. No valley-floor measurement was found."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"orographic-lift\", \"cold-air-drainage\", \"aspect-slope\"]",
+    "now": "[\"orographic-lift\", \"cold-air-drainage\"]",
+    "why": "Nothing in the sources or the text compares sunny and shaded slopes."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "it is 158. That gap may reflect",
+    "now": "it is 158, though from only 10 years of records. Part of that gap may reflect",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "but the median frost-free period is about 158 days against 136, which helps explain why orchards fill that valley.",
+    "now": "but the median frost-free period is about 158 days against 136. The Frelighsburg figure rests on only 10 years of records, so treat the gap as a hint; that valley is the one known for orchards.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Judged by the two weather stations, a Sutton gardener may lose three weeks of season that a neighbour in Frelighsburg keeps.",
+    "now": "Judged by two weather stations, one with a short record, a Sutton gardener may have a shorter season than a neighbour in Frelighsburg.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "profile.citations.2.note",
+    "was": "median frost-free period 158 days, from data since 1993.",
+    "now": "median frost-free period 158 days, from 10 years of records between 1997 and 2017.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "The median first autumn frost comes on 30 September at Sutton and on 15 October at Frelighsburg.",
+    "now": "The median first autumn frost comes on 30 September at Sutton and on 15 October at Frelighsburg. The records are unequal, though: 35 years between 1979 and 2020 at Sutton, but only 10 between 1997 and 2017 at Frelighsburg.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "The likely reason is the shape of the ground.",
+    "now": "One possible reason is the shape of the ground.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "and the two records do not cover identical years.",
+    "now": "and part of the gap may come from the different years.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "history.why",
+    "was": "is about three weeks shorter than at Frelighsburg, on the other side of Mont Pinacle, perhaps because",
+    "now": "is about three weeks shorter than in Frelighsburg’s brief 10-year record, on the other side of Mont Pinacle, perhaps because",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The frost-hollow reading rests on comparing two stations, the Sutton one at about 244 m and so above the valley floor, with frost data in only about three-quarters of the years at Sutton; no slope-to-valley measurements were found.",
+    "now": "The cold-air reading rests on comparing two stations: Sutton’s, at about 244 m and so above the valley floor, with frost medians from 35 years between 1979 and 2020, and Frelighsburg’s, with only 10 years between 1997 and 2017. No slope-to-valley measurements were found.",
+    "why": "ECCC’s metadata table: Sutton’s frost medians rest on 35 years between 1979 and 2020, Frelighsburg’s on only 10 years between 1997 and 2017."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 5a is an estimate, and the coldest night",
+    "now": "Zone 5a is an estimate on the Canadian scale, because no published zone for Sutton was found, and the coldest night",
+    "why": "The scale was not named. Two searches found no published zone for the town."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo.2.note",
+    "claim": "in a town known for its many resident artists",
+    "why": "No opened page or search result says this."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "and the town was posting outage updates again on 11–12 January 2024",
+    "why": "The year rested only on a search summary; the notice could not be opened to confirm it."
+   }
+  ]
  }
 }

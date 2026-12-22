@@ -11,23 +11,20 @@
   "lat": 47.4412,
   "lon": -70.5047,
   "elevationM": 15,
-  "reliefContext": "Town at the mouth of the Gouffre River where the Charlevoix hills drop to the St. Lawrence estuary.",
-  "biome": "Laurentian mixed forest and estuary meadow",
+  "reliefContext": "Baie-Saint-Paul stands at the mouth of the Rivière du Gouffre, in a wide, deep valley that opens onto the St. Lawrence estuary opposite L’Isle-aux-Coudres. Capes such as Cap aux Corbeaux frame the valley, the Laurentian plateau rises behind it, and the town lies inside the western rim of the Charlevoix impact structure.",
+  "biome": "Farmed valley floor and tidal flats below mixed maple, birch and fir forest, with boreal forest and mountain tundra on the high ground of the region",
   "koppen": "Dfb",
   "archetypes": [
-   "fjord-inlet",
-   "orchard-valley",
-   "cool-summer-maritime"
+   "cold-air-pool"
   ],
   "drivers": [
-   "marine-layer",
-   "orographic-lift",
-   "river-moderation",
-   "aspect-slope"
+   "cold-air-drainage",
+   "elevation-lapse-rate",
+   "continentality"
   ],
-  "summaryShort": "A cold-estuary art town where St. Lawrence air, river flats, and Charlevoix relief create one of Quebec's most legible microclimates.",
-  "summaryImmersive": "Baie-Saint-Paul sits where the Gouffre River meets the St. Lawrence estuary, with the Charlevoix hills rising directly behind the town. Cold estuary water keeps summer gentler than inland Quebec, with afternoons near 23°C and cool nights. Winter is long and snowy: afternoons average about −4°C, nights about −13°C, and around 280 cm of snow falls as storms are lifted into the Laurentians. Precipitation is spread through the year and totals about 1020 mm. The valley floor holds river meadows and a few orchards, the slopes are forested, and the town has drawn painters for more than a century. Winter cold and storms are the costs.",
-  "whyDistinct": "A cold estuary, short river valley, and steep Laurentian relief meet in one town-scale basin, creating a sheltered agricultural and arts pocket inside a harsher regional climate.",
+  "summaryShort": "An arts town of about 7,400 on a St. Lawrence tidal bay, in a crater-shaped landscape where the valley floor freezes harder than the shore and the river can flood.",
+  "summaryImmersive": "At low tide the Rivière du Gouffre runs out across flats nearly 2 km wide before it reaches the St. Lawrence. Behind the bay a wide farmed valley runs into the Laurentians, inside a crater left by a meteorite about 450 million years ago. Summers are mild: July afternoons average about 24 °C and nights about 14 °C on the climate grid. Winters are long. The town’s former weather station measured about 257 cm of snowfall a year and January nights near −18 °C, colder than a station on the shore 12 km away. Painters came for that winter landscape more than a century ago, and Cirque du Soleil was founded here in 1984. The hard edge is the river: on 1 May 2023 it rose fast, cut the town in two and forced more than 500 people from their homes.",
+  "whyDistinct": "Two weather stations of the same period show what the valley does. In the 1981–2010 normals, January nights averaged −17.9 °C at Baie-Saint-Paul and −14.7 °C at Petite-Rivière-Saint-François, about 12 km to the south-southwest on a narrow shore strip. In older frost records, half the frost-free seasons lasted no more than 131 days in the valley and 159 on the shore. Afternoons differed by only about 1 °C. That pattern, cold nights with ordinary days, is what cold air draining off high ground and settling on a valley floor would produce, though the cause is inferred from terrain and not measured. The hills add a second contrast: a station on the ridge above the shore still had 56 cm of snow at the end of April 2023, and rain and melt from the high ground behind the town run down to one river mouth.",
   "climate": {
    "tempHighC": [
     -7,
@@ -72,18 +69,18 @@
     85
    ],
    "snowCm": [
-    65,
-    55,
-    45,
-    15,
-    2,
+    60.7,
+    48.7,
+    40.7,
+    14.3,
+    0.1,
     0,
     0,
     0,
     0,
-    5,
-    30,
-    60
+    1.7,
+    26.2,
+    64.0
    ],
    "humidity": [
     76,
@@ -119,81 +116,92 @@
    "chillHours": 2600
   },
   "soil": {
-   "texture": "Alluvial loam on river flats with stony podzols upslope",
+   "texture": "River alluvium and sandy terraces on the valley floor, with thin, stony, acidic forest soils on the hills",
    "drainage": "moderate",
    "phRange": [
     5.4,
     6.7
    ],
-   "organicMatterPct": [
-    3,
-    7
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Quebec’s place-names commission, as cited by Wikipedia, describes sandbanks, fertile meadows and sandy terraces in the valley. No soil survey was opened for this profile: the texture on the hills, the drainage class and the pH range of 5.4–6.7 are editor’s estimates. Studies of the 1925 earthquake linked part of the damage in the area to deep, grainy soils, so ground conditions matter for buildings as well as gardens."
   },
   "growability": {
    "score": 62,
    "hardinessZone": "4b",
    "growsWell": [
-    "Hardy apples",
-    "Berries",
-    "Cool-season vegetables",
-    "Hay",
-    "Maple woodland crops"
+    "Hay and pasture on the valley meadows",
+    "Cereals",
+    "Peas, beans and other legumes",
+    "Potatoes, carrots, cabbage and other cool-season vegetables",
+    "Hardy apples and berries on slopes above the coldest ground"
    ],
    "tricky": [
-    "Tender fruit",
-    "Long-season warm crops"
+    "Peaches and other tender fruit, with winter nights below −20 °C on about 29 days a year at the former station",
+    "Melons, peppers and other long-season heat lovers without a tunnel or greenhouse",
+    "Early planting on the valley floor, where half of the last spring frosts came on or after 20 May (records of 1966–1997)"
    ],
-   "orchard": "Small orchard and cider potential is strongest on protected slopes and river benches.",
-   "homeGarden": "Use wind shelter, south exposure, and season extension; the estuary helps summer comfort more than winter hardiness."
+   "orchard": "No figures on commercial orchards here were found, so this is a reading of the frost record. Hardy apples are plausible on a slope with good air drainage; low ground by the river carries more frost risk, and the coldest reading at the former station was −36 °C, on 4 January 1981.",
+   "homeGarden": "Plan on about 131 frost-free days on the valley floor, from about 20 May to 27 September. Those are medians from 19 years of records between 1966 and 1997, so they are old. The shore station had about four weeks more. With roughly 800 to 930 growing degree days (base 10 °C), choose quick varieties and use a cold frame. Two published lists of Quebec hardiness zones put the town in zone 4b."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The forest behind the farmed valley burns: about 30% of Grands-Jardins National Park, whose centre is about 37 km to the northwest, was swept by fires in 1991 and again in 1999. Climate change is raising fire risk across Quebec. No recent wildfire inside the town was found."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 1 May 2023 the Rivière du Gouffre overflowed suddenly, broke a concrete wall behind rue Ménard and cut the town in two; news reports counted more than 500 people out of their homes, and two firefighters were swept away and died at Saint-Urbain, upstream. The hill station 20 km away logged 52.5 mm of precipitation that day, on top of old snow."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Rain is spread through the year: the climate grid gives at least 60 mm in every month, about 106 mm in July, and a longest dry spell of about 15 days in an average year."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The former town station averaged about 4 days a year above 30 °C (1981–2010), and its highest reading was 35.6 °C on 26 July 1963. The grid shows no day above 35 °C in an average year."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The former station fell below −20 °C on about 29 days a year (1981–2010) and reached −36.0 °C on 4 January 1981. On the grid, January nights in 1996–2025 were about 0.7 °C milder than in 1991–2020."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 25 June 2023 regional public health urged caution because Quebec’s many wildfires were affecting air quality; its notice of 6 June had said smoke was reaching part or all of the Capitale-Nationale region, which includes Charlevoix. That was a record fire season in Quebec. No count of smoke days for the town was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Heavy snow is the main storm hazard: the former station averaged about 257 cm a year and recorded 65.8 cm in one day on 4 February 1995. On 23 December 2022 the hill station to the south logged 55.1 mm of precipitation in a day."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The great earthquake of February 1663 set off a large slide at what is now Les Éboulements, about 15 km to the east-northeast. After the May 2023 floods Quebec’s public security ministry warned of landslides. No dated slide inside the town was found, so the level rests on the steep valley sides and the earthquake record."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town’s 2021 climate adaptation report counts shoreline erosion among its main climate hazards towards 2050. The low flats at the river mouth are exposed to tides and storm water; no dated record of coastal damage was found for this profile."
    }
   },
   "nearbyContrasts": [
    {
+    "label": "Petite-Rivière-Saint-François",
+    "note": "About 16 km south-southwest, squeezed between the river and the mountains. In the 1981–2010 normals its January nights were about 3 °C milder than Baie-Saint-Paul’s, while its snowfall was similar, about 268 cm a year."
+   },
+   {
     "label": "Quebec City",
-    "note": "More urban heat and less immediate estuary-valley shelter."
+    "note": "About 88 km southwest. Its airport is wetter, about 1,173 mm a year in the 1991–2020 normals, with July afternoons near 25 °C, so the estuary’s summer advantage at Baie-Saint-Paul is small. It has the scheduled airport and the big-city services."
    },
    {
     "label": "La Malbaie",
-    "note": "More open to St. Lawrence exposure and winter storm wind."
+    "note": "About 35 km northeast along the coast, at the mouth of the Malbaie River. It is a little larger, with 8,235 people in 2021, and grew as a summer resort, while Baie-Saint-Paul is better known for art."
    }
   ],
   "scores": {
@@ -207,133 +215,1003 @@
   "liveSignals": {
    "costPressure": 46,
    "accessFriction": 42,
-   "note": "Baie-Saint-Paul's arts-and-food tourism anchors a walkable estuary town, but Charlevoix slope hazards, Quebec City specialty backup, and estuary storm exposure are the lived-friction story.",
+   "note": "The town has its own hospital, in a new building since September 2018, with an emergency department. In June 2021 the health authority announced evening and night closures of that emergency service for the summer because nurses were short, and staff then rearranged shifts and holidays to keep it open, according to CBC; check current hours before relying on it. Quebec City is about 88 km southwest by straight line and its airport about 99 km; Route 138 is the main road and no ferry is needed. The cost figure is an editor’s estimate within Canada: a small tourist town where 3,427 of 3,782 private dwellings were occupied in the 2021 census; no price data were opened.",
    "sources": [
     {
-     "label": "Ville de Baie-Saint-Paul — municipal services",
-     "url": "https://www.ville.baie-saint-paul.qc.ca/"
+     "label": "CIUSSS de la Capitale-Nationale — start of the hospital move, September 2018 (search result)",
+     "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/sites/d8/files/docs/Actualit%C3%A9s/Communiqu%C3%A9s/com_demenagement_debut2.pdf"
     },
     {
-     "label": "Climate Atlas of Canada — Charlevoix projections",
-     "url": "https://climateatlas.ca/"
+     "label": "CIUSSS de la Capitale-Nationale — Charlevoix emergency departments, June 2021 (search result)",
+     "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/sites/d8/files/docs/Actualit%C3%A9s/Communiqu%C3%A9s/2021-06-29-COMMUNIQUE-urgences-Charlevoix.pdf"
     },
     {
-     "label": "ECCC Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "CBC — Baie-Saint-Paul hospital staff juggle shifts to keep the ER open, 2021 (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.6085070"
+    },
+    {
+     "label": "Wikipedia — Québec City Jean Lesage International Airport",
+     "url": "https://en.wikipedia.org/wiki/Qu%C3%A9bec_City_Jean_Lesage_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Baie-Saint-Paul (2021 census dwellings)",
+     "url": "https://en.wikipedia.org/wiki/Baie-Saint-Paul"
     }
    ]
   },
   "relocationFit": [
-   "artists",
-   "cold-coast small town seekers",
-   "orchard hobbyists"
+   "artists and craftspeople",
+   "French-speaking small-town life",
+   "snowy winters",
+   "hospital in town"
   ],
   "travelFit": [
-   "fall color",
-   "food tourism",
-   "St. Lawrence viewpoints"
+   "contemporary art and galleries",
+   "skiing above the St. Lawrence",
+   "mountain hikes with crater views",
+   "island cycling"
   ],
-  "whoWouldLove": "People who want Quebec culture, estuary light, snowy winters, and a real small-town arts scene.",
-  "whoMightNot": "Anyone expecting mild winters or hot-summer agriculture.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who live in French or want to, who like real winters, and who want an art museum, a hospital, a ski mountain and a tidal bay all within about 20 km of home.",
+  "whoMightNot": "Anyone who needs a long growing season, English-language daily life or a big city close by, and anyone set on a house by the Gouffre without checking what the river did in May 2023.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Baie-Saint-Paul",
+    "role": "hub",
+    "population": "7,371 (2021)",
+    "note": "Seat of the Charlevoix regional county municipality, with a hospital in town; 97.2% of residents had French as their mother tongue in 2021."
+   },
+   {
+    "name": "Saint-Urbain",
+    "role": "village",
+    "population": "1,320 (2021)",
+    "note": "About 12 km north, up the Gouffre valley where Route 381 meets Route 138; a fire in June 1952 destroyed more than two-thirds of the village."
+   },
+   {
+    "name": "Les Éboulements",
+    "role": "village",
+    "population": "1,465 (2021)",
+    "note": "About 15 km east-northeast on a plateau above the river, in the centre of the impact structure; its name is French for “the landslides”."
+   },
+   {
+    "name": "L’Isle-aux-Coudres",
+    "role": "village",
+    "population": "1,116 (2021)",
+    "note": "An island about 11 km long facing the bay, reached by a ferry from Saint-Joseph-de-la-Rive; Jacques Cartier named it for its hazel trees in 1535."
+   },
+   {
+    "name": "Petite-Rivière-Saint-François",
+    "role": "village",
+    "population": "953 (2021)",
+    "note": "A narrow shore village about 16 km south-southwest, described as the oldest settlement in Charlevoix, and home to the Le Massif ski area."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Musée d’art contemporain de Baie-Saint-Paul",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The contemporary art museum in town holds work by René Richard, who settled here, married in 1942 and later painted mostly the country around Baie-Saint-Paul."
+   },
+   {
+    "label": "Climb Mont du Lac des Cygnes",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "A trail of 8.6 km in Grands-Jardins National Park, about 26 km north-northwest, climbs 480 m to a summit at an elevation of 980 m with views over the crater and as far as the St. Lawrence."
+   },
+   {
+    "label": "Ski Le Massif de Charlevoix",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The slopes at Petite-Rivière-Saint-François, about 20 km south-southwest, drop 770 m towards the St. Lawrence, a vertical described as the highest in eastern Canada."
+   },
+   {
+    "label": "Cycle L’Isle-aux-Coudres",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Take the ferry from Saint-Joseph-de-la-Rive to an island popular with cyclists; a shipyard near the landing still houses craftspeople who use traditional methods."
+   },
+   {
+    "label": "Fish or walk the Rivière du Gouffre",
+    "kind": "water",
+    "season": "summer",
+    "note": "An Atlantic salmon and trout river. A non-profit association has managed the salmon fishery since 1979, and paths follow the banks; check conditions, because the river moved some of its banks in the 2023 flood."
+   },
+   {
+    "label": "Ride the Train de Charlevoix",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "A tourist train along the St. Lawrence between Quebec City and La Malbaie with a stop at Baie-Saint-Paul. It stopped in December 2024, and a tour operator then announced departures for summer 2025, so check whether it is running this year."
+   }
+  ]
  },
  "experience": {
-  "feel": "Baie-Saint-Paul feels like a cold-estuary art town where St. Lawrence air trims summer heat, Charlevoix hills rise behind, and river meadows, apple pockets, and a compact cultural scene create one of Quebec's most legible microclimates.",
+  "feel": "Mild summers and hard winters. July afternoons average about 24 °C, while January nights sat near −18 °C at the former valley station. About 1,015 mm of rain and melted snow falls in an average year, with no dry season.",
   "seasons": {
-   "winter": "Snowy and cold — afternoons near −4°C, nights near −13°C, estuary storms lifting into the Laurentians, and a real small-town arts scene that does not hibernate.",
-   "spring": "Late and luminous — maple sap running, the Gouffre River swelling, and afternoons climbing through the low teens as shoulder-season light returns.",
-   "summer": "Gentler than inland Quebec — highs near 24°C, estuary air trimming heat, long evenings on the river flats, and the food-tourism season in full swing.",
-   "autumn": "Brilliant and brief — hardwood color on the Charlevoix hills, apple harvest, fall-color tourism, and a crisp return to single-digit afternoons by November."
+   "winter": "Afternoons near −4 °C and nights near −13 °C on the climate grid, colder still on the valley floor. The former station recorded about 257 cm of snowfall a year, and snow lay at least 1 cm deep on about 141 days.",
+   "spring": "Slow and wet. Afternoons climb from about 1 °C in March to 16 °C or so in May, and half of the last frosts came on or after 20 May. Rain on hill snow makes this the season to watch the river, as in 2023.",
+   "summer": "Afternoons near 23 °C and nights near 12 °C, with regular rain, about 295 mm from June to August. Days above 30 °C were rare at the former station, about 4 a year. Evenings on the bay turn cool.",
+   "autumn": "September afternoons still reach about 19 °C, then fall to about 4 °C by November. The first frost usually reached the valley floor in late September, and October is among the wettest months, with about 103 mm."
   },
-  "travelerFit": "Visitors come for fall color, food tourism, St. Lawrence viewpoints, and a real Quebec arts town with estuary light.",
-  "residentFit": "It rewards artists, cold-coast small-town seekers, and orchard hobbyists who accept snowy winters and Quebec City as specialty-care backup.",
-  "texture": "A sheltered estuary arts pocket inside harsher regional climate — the main things to weigh are estuary storm exposure, Charlevoix slope hazards, and cold winters that estuary air does not erase."
+  "travelerFit": "It works as a base for the museum and galleries, for hiking in Grands-Jardins National Park, for the ferry to L’Isle-aux-Coudres and, in winter, for skiing at Le Massif. A car helps, since the tourist train is seasonal.",
+  "residentFit": "It suits people at ease in French who want a small service centre with its own hospital, winter on the doorstep and Quebec City within reach, and who will check flood maps before choosing a street.",
+  "texture": "The valley that made the town, with its flat fields and easy ground among steep hills, also gathers cold air at night and the whole river’s water in a flood. Higher ground near town probably avoids some of both, at the cost of more snow and steeper roads."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Charlevoix and Quebec station context",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Not corrected to a station; see the confidence notes.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Baie St Paul (climate ID 7040446)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Elevation 32 m; temperature from 1981–2004 observations, snowfall from 1981–2002; extremes from 1963.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=baie&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7040446&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada — Charlevoix regional projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Petite Riv St Francois (climate ID 7046004)",
+    "kind": "eccc",
+    "note": "Shore station at an elevation of 15 m.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=petite&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7046004&dispBack=0"
    },
    {
-    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Quebec Jean Lesage airport (climate ID 7016294)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=quebec&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7016294&dispBack=0"
+   },
+   {
+    "label": "ECCC — daily data, Charlevoix (MRC), April 2023",
+    "kind": "eccc",
+    "note": "Hill station at an elevation of 722 m, about 20 km south-southwest of the town.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2023&Month=4&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC"
+   },
+   {
+    "label": "ECCC — daily data, Charlevoix (MRC), May 2023",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2023&Month=5&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC"
+   },
+   {
+    "label": "ECCC — daily data, Charlevoix (MRC), December 2022",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2022&Month=12&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC"
+   },
+   {
+    "label": "Wikipedia — Baie-Saint-Paul",
     "kind": "other",
-    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+    "url": "https://en.wikipedia.org/wiki/Baie-Saint-Paul"
+   },
+   {
+    "label": "Wikipedia — Rivière du Gouffre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rivi%C3%A8re_du_Gouffre"
+   },
+   {
+    "label": "Wikipedia — Charlevoix",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlevoix"
+   },
+   {
+    "label": "Wikipedia — Charlevoix impact structure",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlevoix_impact_structure"
+   },
+   {
+    "label": "Wikipedia — Charlevoix seismic zone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlevoix_seismic_zone"
+   },
+   {
+    "label": "Wikipedia — 1663 Charlevoix earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1663_Charlevoix_earthquake"
+   },
+   {
+    "label": "Wikipedia — 1925 Charlevoix–Kamouraska earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1925_Charlevoix%E2%80%93Kamouraska_earthquake"
+   },
+   {
+    "label": "Wikipedia — Clarence Gagnon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clarence_Gagnon"
+   },
+   {
+    "label": "Wikipedia — René Richard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Richard"
+   },
+   {
+    "label": "Wikipedia — Cirque du Soleil",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cirque_du_Soleil"
+   },
+   {
+    "label": "Wikipedia — L’Isle-aux-Coudres",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/L%27Isle-aux-Coudres"
+   },
+   {
+    "label": "Wikipedia — Les Éboulements",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Les_%C3%89boulements"
+   },
+   {
+    "label": "Wikipedia — Saint-Urbain, Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint-Urbain,_Quebec"
+   },
+   {
+    "label": "Wikipedia — Petite-Rivière-Saint-François",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Petite-Rivi%C3%A8re-Saint-Fran%C3%A7ois"
+   },
+   {
+    "label": "Wikipedia — La Malbaie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Malbaie"
+   },
+   {
+    "label": "Wikipedia — Le Massif",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Le_Massif"
+   },
+   {
+    "label": "Wikipedia — Grands-Jardins National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grands-Jardins_National_Park"
+   },
+   {
+    "label": "Wikipedia — Mont du Lac des Cygnes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mont_du_Lac_des_Cygnes"
+   },
+   {
+    "label": "Wikipedia — Train de Charlevoix",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Train_de_Charlevoix"
+   },
+   {
+    "label": "Wikipedia — Charlevoix Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlevoix_Railway"
+   },
+   {
+    "label": "Wikipedia — Estuary of Saint Lawrence",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Estuary_of_Saint_Lawrence"
+   },
+   {
+    "label": "Wikipedia — Climate change in Quebec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Quebec"
+   },
+   {
+    "label": "Wikipedia — Quebec City",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quebec_City"
+   },
+   {
+    "label": "CBC — Flooding forces hundreds of evacuations as Quebec towns declare states of emergency, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6829099"
+   },
+   {
+    "label": "CBC — Part of this centuries-old Quebec farm has been swallowed by the river, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6834076"
+   },
+   {
+    "label": "CTV News — Quebec premier on the loss of two firefighters, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://montreal.ctvnews.ca/quebec-premier-says-loss-of-two-firefighters-most-difficult-part-of-spring-flooding-1.6381506"
+   },
+   {
+    "label": "CTV News — Quebec public safety warns of landslides after flooding, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://montreal.ctvnews.ca/quebec-public-safety-warns-of-landslides-after-flooding-1.6383966"
+   },
+   {
+    "label": "CTV News — Québec assists Baie-Saint-Paul with security wall upgrade (search result)",
+    "kind": "other",
+    "url": "https://montreal.ctvnews.ca/flooding-qu%C3%A9bec-assists-baie-saint-paul-with-security-wall-upgrade-1.6485761"
+   },
+   {
+    "label": "Le Soleil — La ville de Baie-Saint-Paul en état d’urgence, 1 May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2023/05/01/la-ville-de-baie-saint-paul-en-etat-durgence-WMHVBNAOAVBPPGAC72RVFMF3R4/"
+   },
+   {
+    "label": "Ville de Baie-Saint-Paul and ZIP Saguenay–Charlevoix — climate adaptation report, March 2021 (search result)",
+    "kind": "other",
+    "url": "https://baiesaintpaul.com/storage/app/media/services/environnement-et-developpement-durable/developpement-durable/rapport-pacc-bsp-zipsc-20210315-final.pdf"
+   },
+   {
+    "label": "CIUSSS de la Capitale-Nationale — wildfire smoke and air quality, 6 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/sites/d8/files/Actualit%C3%A9s/Actualite_Feux-Qualite-air-20230606.pdf"
+   },
+   {
+    "label": "CIUSSS de la Capitale-Nationale — wildfire smoke and air quality, 25 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/sites/d8/files/Actualit%C3%A9s/Actualite_feux-qualite-air-20230625.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo, view of the bay from the eastern lookout, 21 July 2014",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Baie_St-Paul_(Charlevoix-QC)-Vue_de_la_baie_%C3%A0_partir_du_belv%C3%A9daire_Est-2014-07-21.jpg"
+   },
+   {
+    "label": "Ville de Baie-Saint-Paul — public consultation report on the river and the 2023 flood (search result)",
+    "kind": "other",
+    "url": "https://baiesaintpaul.com/storage/app/media/ville/vie-democratique/consultations-publiques/consultations-terminees/paradigme-rapport-consultations-citoyennes-ville-baie-st-paul-47806-final.pdf"
+   },
+   {
+    "label": "Botanix — Plant hardiness zones in Quebec (Baie-Saint-Paul listed as 4b; search result)",
+    "kind": "other",
+    "url": "https://botanix.com/en/blogs/experts/plant-hardiness-zones-in-quebec"
+   },
+   {
+    "label": "Plantmaps — Quebec plant hardiness zones (Baie-Saint-Paul listed as 4b; search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/ca/f/hz/province/quebec/plant-hardiness-zones"
+   },
+   {
+    "label": "CNW — Mérite québécois de la sécurité civile 2024, Baie-Saint-Paul (search result)",
+    "kind": "other",
+    "url": "https://www.newswire.ca/fr/news-releases/merite-quebecois-de-la-securite-civile-2024-baie-saint-paul-recoit-les-honneurs-du-gouvernement-du-quebec-813893108.html"
    }
   ],
-  "confidenceNotes": "Station coverage is regional rather than perfectly town-specific; estuary and slope effects are interpreted from ECCC normals plus terrain and Climate Atlas context.",
+  "confidenceNotes": "Seasonal figures are Daymet 1 km grid means for 1996–2025, without a station correction. The town’s own station (32 m) closed in 2004, so its 1981–2010 normals rest on about 21 or 22 years of data and are not current; its frost dates rest on 19 years between 1966 and 1997. The two agree on precipitation (about 1,015 mm and 996 mm) and July afternoons but not on cold: the grid has January nights near −15 °C, 165 frost-free days, about 930 growing degree days and 163 days with snow cover, while the station had −17.9 °C, a median frost-free period of 131 days, about 800 degree days and 141 days. The grid cell lies at an elevation of 7 m by the shore and looks more like the Petite-Rivière-Saint-François station; warming since the station’s years may add to the gap. Cold-air pooling is the editor’s explanation, not a measurement. The hardiness zone, 4b, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare. No published town elevation was found; 15 m is approximate. Flood, hospital and smoke details, and the town’s climate report, rest on search results, not opened pages, and risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Longer growing season and heavier rain events; winter snow becomes more variable.",
-   "outlook2100": "Estuary and slope hazards become more important as freeze-thaw and intense precipitation increase.",
+   "outlook2050": "No downscaled projection for the town is used here. The town’s 2021 adaptation report ranks shoreline erosion first among its climate hazards towards 2050, followed by heavy rain with flooding. For Quebec as a whole, intense rain is projected to become more common and winters milder, with less snow and more rain.",
+   "outlook2100": "The published direction for Quebec is warmer winters, more intense rain and more flooding, with a longer growing season for some crops. How far each goes by 2100 in this valley was not found in the sources used, so no figure is given.",
    "keyShifts": [
     {
-     "variable": "Freeze-thaw",
-     "direction": "up"
+     "variable": "January night temperature",
+     "direction": "up",
+     "note": "About 0.7 °C milder in 1996–2025 than in 1991–2020 on the climate grid."
+    },
+    {
+     "variable": "Intense rain and flood risk",
+     "direction": "up",
+     "note": "Projected to increase across Quebec; the town ranks it among its main hazards."
+    },
+    {
+     "variable": "Snow share of winter precipitation",
+     "direction": "down",
+     "note": "Quebec winters are expected to bring less snow and more rain."
     },
     {
      "variable": "Growing season",
-     "direction": "up"
-    },
-    {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "direction": "up",
+     "note": "Longer in Quebec overall, though frost, dry spells and downpours can still damage crops."
     }
    ],
-   "resilienceNote": "Cool-water influence buffers heat, but slope and river-flood diligence matter."
+   "resilienceNote": "Heat is not the pressing problem here; water is. The river drains about 1,010 km² of hills into a town at its mouth. After the 2023 flood Quebec announced a study of how to strengthen the river wall, and in the editor’s reading the choice of site matters more than any average."
   },
   "deepSections": [
    {
-    "id": "baie-estuary-relief",
-    "title": "Estuary air against Charlevoix relief",
+    "id": "valley-floor-and-shore",
+    "title": "Cold valley floor, milder shore",
     "paragraphs": [
-     "The St. Lawrence estuary behaves like a cold-water climate boundary. On summer afternoons it mutes heat; in winter it feeds moisture and wind into storms approaching the Charlevoix hills.",
-     "Because the town sits at a river mouth, small shifts from flats to slopes change frost, fog, snow drifting, and garden performance."
+     "From 1963 to 2004 a weather station stood in the valley at an elevation of 32 m. Its 1981–2010 normals can be set against those of Petite-Rivière-Saint-François, on the shore about 12 km from it. January afternoons differ by about 1 °C, but January nights averaged −17.9 °C in the valley and −14.7 °C on the shore. In July the afternoons match almost exactly, at 23.8 °C and 23.7 °C.",
+     "The gap shows up in the garden. The valley’s median last spring frost fell on 20 May and its first autumn frost on 27 September; on the shore the dates were 3 May and 8 October. These rest on 19 years of records between 1966 and 1997 for the valley and 13 years between 1973 and 1996 for the shore. The likely reason is that cold, dense air slides off the hills on calm nights and settles on the valley floor, while the shore strip sits beside open water. That is an inference from terrain.",
+     "Summer relief from the estuary is easy to overstate. The climate grid gives July afternoons of 24.5 °C here, and the airport at Quebec City averages 25.0 °C (1991–2020). The clearer difference is water: the airport receives about 1,173 mm of precipitation a year, against about 1,015 mm on the grid at Baie-Saint-Paul."
     ]
    },
    {
-    "id": "baie-orchard-smallholding",
-    "title": "Small orchards in a cold-country pocket",
+    "id": "the-river-in-may-2023",
+    "title": "The river in May 2023",
     "paragraphs": [
-     "Baie-Saint-Paul is not Niagara or the Okanagan. Its growability comes from protected benches, hardy cultivars, and careful use of aspect rather than raw heat.",
-     "The exact site decides whether a garden here is merely cold or productive, and a sheltered south-facing bench does far better than an open flat beside the estuary."
+     "The Charlevoix hill station, 722 m up and about 20 km to the south-southwest, gives an idea of how the flood was loaded, although it stands on the ridge by Le Massif and may lie outside the river’s own basin. It measured 67.7 mm of precipitation on 24 April and still had 56 cm of snow on the ground on 30 April. That day brought 28.2 mm more, and 1 May brought 52.5 mm. In the town itself about 56 mm fell on the Monday, according to news reports.",
+     "The Rivière du Gouffre drains about 1,010 km², rises near 820 m and runs 76 km to the bay, so rain and melt from the hills arrive together at its mouth. On 1 May it overflowed abruptly. The concrete wall behind rue Ménard gave way, the Leclerc bridge closed and the town was cut in two. A local state of emergency was declared just after noon.",
+     "News reports at the time counted more than 500 people out of their homes, and a provincial award notice in 2024 put the number near 800. Two firefighters lost their lives upstream at Saint-Urbain. The local emergency was extended to 8 May, and Quebec later announced a study of how to strengthen the river wall. Anyone looking at property near the river should ask the town for the current flood maps and for the history of the lot."
     ]
    },
    {
-    "id": "baie-hazard-diligence",
-    "title": "Steep terrain and a river that floods",
+    "id": "crater-ground-that-shakes",
+    "title": "A crater, and ground that shakes",
     "paragraphs": [
-     "The same terrain brings hazards: river flooding, slope drainage, freeze-thaw on roads and storms off the estuary. The Rivière du Gouffre flooded part of the town in May 2023.",
-     "The best sites are not necessarily closest to the water. They are the ones with enough elevation, wind shelter, and soil depth to use the microclimate without inheriting the wettest hazard layer."
+     "About 450 million years ago a stony asteroid at least 2 km across struck here and left a structure estimated at 54 km in diameter. Mont des Éboulements, 770 m high, is read as the rebound at its centre, and part of the ring lies under the St. Lawrence. Inside it the land is smoother than the Laurentians around it, which is why most people in Charlevoix live there.",
+     "The area is also one of the most active earthquake zones in Canada, with more than 200 small shocks a year. Five damaging earthquakes are counted since 1663, among them two centred near Baie-Saint-Paul, in 1791 and 1870. The largest shocks are linked to old rift faults along the river, and the weakened crater rock seems to concentrate the small ones.",
+     "The magnitude 6.2 earthquake of 28 February 1925 damaged Baie-Saint-Paul, Saint-Urbain, Les Éboulements and La Malbaie, partly because many buildings stood on deep, grainy soil. For a buyer, an old house on loose valley ground deserves a structural inspection as well as a flood check; that advice is the editor’s."
     ]
    }
   ]
  },
  "history": {
-  "why": "Baie-Saint-Paul sits in the Charlevoix hills’ lee at the Gouffre’s mouth on a cold St. Lawrence estuary, where marine air trims summer heat and Laurentian lift wrings snow and rain. A meteorite structure some 54 km across, identified in 1965, shapes the basin’s relief. Aspect and river flats create orchard pockets inside a harsh regional winter. Québec City, upriver, is more urban and less hill-sheltered. This is a sheltered north-shore town, not a mild coast and not the capital’s climate.",
+  "why": "Baie-Saint-Paul sits where the Rivière du Gouffre meets the St. Lawrence estuary, on the floor of a wide valley inside an ancient impact crater. High ground surrounds it on the landward side. On calm nights cold air appears to drain onto the valley floor: January nights at the former town station averaged −17.9 °C, about 3 °C colder than on the shore at Petite-Rivière-Saint-François in the same period. The hills hold snow late into spring and send their rain and melt to a single river mouth. Summers are mild, with July afternoons near 24 °C, but only slightly cooler than at Quebec City. The result is a farmed, snowy valley with a short frost-free season and a real flood risk.",
   "seasons": {
-   "summer": "Warm, bright and fresh — afternoons near 23°C, nights around 12°C, and a cool breeze off the broad St. Lawrence estuary, which here is already salty and tidal. Fog sometimes drifts in from the river in the morning. The galleries and terraces fill with visitors, farms sell cheese, berries and cider, and whales feed in the estuary further downstream."
+   "summer": "July afternoons near 24 °C and nights near 14 °C on the climate grid, with about 106 mm of rain in the month. The bay is tidal and, near L’Isle-aux-Coudres, the water of the estuary is already brackish."
   },
   "history": [
-   "In 1984 a group of street performers from Baie-Saint-Paul — stilt walkers, jugglers and fire-breathers who called themselves Les Échassiers de Baie-Saint-Paul — took their show to Quebec City as part of celebrations for the 450th anniversary of Jacques Cartier's arrival. One of them, Gilles Ste-Croix, had earlier walked about 90 km on stilts from Baie-Saint-Paul to Quebec City to persuade the government to fund their project. With Guy Laliberté, a fire-eater and accordionist, they formed a new circus without animals, built around acrobats, music and theatre. They called it the Cirque du Soleil. It grew into one of the largest entertainment companies in the world, with shows in Las Vegas and on every continent, all born in a small town on the St. Lawrence.",
-   "The north shore of the St. Lawrence estuary, where the Gouffre River meets the great river, was a seasonal hunting and fishing ground for the Innu and other Indigenous peoples long before the French arrived. Samuel de Champlain named the bay in the early 1600s, and French farmers settled the valley in the late seventeenth century. Charlevoix's dramatic landscape of hills and valleys, sloping down to the river, gave it a reputation for beauty, and in the nineteenth and twentieth centuries painters such as Clarence Gagnon and A.Y. Jackson of the Group of Seven came to paint its farms, churches and snowy hills.",
-   "Baie-Saint-Paul became known as an artists' town, with more galleries per person than almost anywhere in Canada. In 1988 Charlevoix was designated a UNESCO biosphere reserve, recognising its unusual landscape, which is partly the result of a giant meteorite that struck the area about 450 million years ago, leaving a crater some 54 km wide. Today Baie-Saint-Paul is a town of about 7,000 people, a centre for art, local food and tourism, and the gateway to the whale-watching and resorts of the Charlevoix coast."
+   "Indigenous people used this shore before the French settled it. Passing the site of Petite-Rivière-Saint-François in June 1603, Samuel de Champlain wrote of meadows and a little river where they sometimes camped; the account does not name the nation. Jacques Cartier had already anchored at L’Isle-aux-Coudres in September 1535. Champlain named the river in 1608 for the whirlpool, or gouffre, below Cap aux Corbeaux, which frightened sailors.",
+   "By 1641 the name Baie Saint Paul was in use, and the first settlers arrived around 1650, which makes this one of the earlier colonised areas of New France. The Gouffre divided two seigneuries: Côte-de-Beaupré to the west, granted in 1636, and Rivière-du-Gouffre to the east, granted to Pierre Dupré in 1682. A parish was founded in 1681. Farming and the river shaped the valley, and the village became a separate municipality in the 1890s.",
+   "The railway from Quebec City was extended through Charlevoix between 1909 and 1919, which made the area easier for painters to reach. Clarence Gagnon had already settled in the area after returning from Europe in 1907; A.Y. Jackson, Edwin Holgate, Mabel May and others joined him on sketching trips between 1919 and 1924. The region was recognised as a UNESCO biosphere reserve in the late 1980s, and in 1996 the town, its parish and Rivière-du-Gouffre merged into today’s municipality.",
+   "In 1979 Guy Laliberté organised a summer fair here with Daniel Gauthier and Gilles Ste-Croix, and Ste-Croix walked about 90 km to Quebec City on stilts to win public money for it. Their troupe, Les Échassiers de Baie-Saint-Paul, led to the founding of Cirque du Soleil in the town on 16 June 1984. The town counted 7,371 people in 2021. In May 2023 a flood of the Gouffre forced more than 500 of them out of their homes."
   ],
-  "deepTitle": "Crater and circus",
+  "deepTitle": "Crater, quakes, circus",
   "deep": [
-   "The Charlevoix crater is one of the largest impact craters on earth. The meteorite, about 2 km across, struck with enormous force and created a ring-shaped depression, with a central peak at Mont des Éboulements. Baie-Saint-Paul lies within the crater, whose outline can still be traced in the shape of the hills and valleys around it.",
-   "The Charlevoix region is one of the most seismically active areas in eastern Canada. The ancient crater weakened the earth's crust, and earthquakes occur regularly. In 1663 a powerful earthquake, perhaps magnitude 7, shook the region, triggering landslides along the St. Lawrence; another in 1925 damaged buildings in Baie-Saint-Paul and Quebec City.",
-   "Clarence Gagnon, a Montreal painter, spent many years in Baie-Saint-Paul in the early twentieth century, painting the villages, farms and snowy hills in bright colours. His illustrations for the novel Maria Chapdelaine became famous. The Musée d'art contemporain de Baie-Saint-Paul and the many galleries in town continue the tradition.",
-   "The Cirque du Soleil's founders grew up in a Quebec culture of street performance and festivals, and their early shows toured Quebec villages before travelling across Canada and to Los Angeles in 1987, where they became a sensation. The company's headquarters is now in Montreal, but Baie-Saint-Paul remembers its role as the circus's birthplace."
+   "The crater was recognised in 1965, when many shatter cones, a mark left in rock by an impact shock, were found in the area. The original structure is estimated at 54 km across and about 450 million years old. Baie-Saint-Paul lies about 19 km southwest of its centre, inside the ring; Mont des Éboulements stands at the middle.",
+   "On 5 February 1663 an earthquake now estimated at magnitude 7.3 to 7.9 shook New France and set off landslides along the St. Lawrence. A witness wrote that near the bay called St. Paul a small hill beside the river sank and came up again as an islet. The slide area became known as Les Éboulements, “the landslides”, and a village still carries the name.",
+   "Gagnon showed his Quebec winter landscapes in a solo exhibition in Paris in 1913, and in 1933 he illustrated Louis Hémon’s novel Maria Chapdelaine. He encouraged René Richard, a Swiss-born artist and trapper he met in Paris, to devote himself to art. Richard came to Baie-Saint-Paul with him in 1938, stayed with the Cimon family, married Blanche Cimon in 1942 and died in the town in 1982.",
+   "Cirque du Soleil’s first official production toured Quebec in 1984, when the province was marking 450 years since Jacques Cartier’s arrival. Its show at the Los Angeles Arts Festival in 1987 made its name in the United States. The company is now based in Montreal. Daniel Gauthier, one of the founders, bought the Le Massif ski area in 2002, and a hotel planned as part of the ski area’s development opened in Baie-Saint-Paul in 2012 on the site of a burned farm."
   ]
  },
  "hero": {
   "file": "Baie St-Paul (Charlevoix-QC)-Vue de la baie à partir du belvédaire Est-2014-07-21.jpg",
-  "alt": "Charlevoix bay, tidal flats, and hills from the eastern lookout at Baie-Saint-Paul"
+  "alt": "View over the bay at Baie-Saint-Paul from the eastern lookout, photographed on 21 July 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons about 24 °C; about 1,015 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 24.5; annual precipMm 1014.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −4/−13 °C, summer 23/12 °C and 295 mm, October about 103 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -4.2, meanLowC -13.1; summer meanHighC 23.2, meanLowC 12.4, precipMm 294.8; October precipMm 103.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "At least 60 mm every month, 106 mm in July, longest dry spell about 15 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "February precipMm 61.7; July precipMm 106.3; longestDrySpellDays 14.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "January nights about 0.7 °C milder than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.1, janLowDeltaC 0.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid: 165 frost-free days, 934 growing degree days, 163 snowpack days, coldest night −27.9 °C, cell at 7 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 165; growingDegreeDaysBase10C 934; snowpackDays 163.4; coldestNightOfAnAverageYearC -27.9; gridCellM 7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −17.9 °C at the valley station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=baie&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7040446&dispBack=0",
+    "quote": "Daily Minimum (°C) -17.9 -15.7 -9.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −14.7 °C at the shore station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=petite&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7046004&dispBack=0",
+    "quote": "Daily Minimum (°C) -14.7 -13.0 -7.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall and an annual total of about 257 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=baie&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7040446&dispBack=0",
+    "quote": "Snowfall (cm) 60.7 48.7 40.7 14.3 0.1 0.0 0.0 0.0 0.0 1.7 26.2 64.0 256.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median frosts 20 May and 27 September; median frost-free period 131 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=baie&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7040446&dispBack=0",
+    "quote": "Probability of frost-free period equal to or less than indicated period (Days) 116 125 129 131",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 29 days a year below −20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=baie&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7040446&dispBack=0",
+    "quote": "< -20 °C 12.4 8.9 3.0 0.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Shore station snowfall about 268 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=petite&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7046004&dispBack=0",
+    "quote": "Snowfall (cm) 70.1 55.5 41.9 11.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Quebec City airport about 1,173 mm a year, July afternoons 25 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=quebec&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7016294&dispBack=0",
+    "quote": "Precipitation (mm) 86.7 65.7 77.7 94.4 91.8 114.7 118.7 108.7 111.3 115.8 90.9 96.2 1,172.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "67.7 mm on 24 April 2023; 28.2 mm and 56 cm of snow on 30 April",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2023&Month=4&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC",
+    "quote": "30 4.5 1.8 3.1 14.9 0.0 28.2 56",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "52.5 mm on 1 May 2023 at the hill station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2023&Month=5&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC",
+    "quote": "01 5.7 -0.8 2.4 15.6 0.0 52.5 49",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "55.1 mm on 23 December 2022 at the hill station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2022&Month=12&Day=1&hlyRange=1997-10-16%7C2026-12-21&dlyRange=1997-11-05%7C2026-12-21&Prov=QC",
+    "quote": "23 0.2 -11.5 -5.7 23.7 0.0 55.1 76",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "7,371 people in 2021; seat of the Charlevoix RCM",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baie-Saint-Paul",
+    "quote": "Baie-Saint-Paul is the seat of Charlevoix Regional County Municipality",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,427 of 3,782 dwellings occupied in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baie-Saint-Paul",
+    "quote": "living in 3,427 of its 3,782 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Settlers around 1650; seigneuries of 1636 and 1682",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baie-Saint-Paul",
+    "quote": "Around 1650, the first settlers arrived, making the area one of the first in New France to be colonized",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The river runs 76 km from about 820 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rivi%C3%A8re_du_Gouffre",
+    "quote": "for a total distance of 76.1 km",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Tidal flats nearly 2 km wide at low tide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rivi%C3%A8re_du_Gouffre",
+    "quote": "the strike is long 1.8 km (1.1 mi) to the southeast at low tide",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Champlain named the river in 1608 for a whirlpool",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rivi%C3%A8re_du_Gouffre",
+    "quote": "The river Gouffre was named by Samuel de Champlain in 1608",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "A non-profit association has managed the salmon fishery since 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rivi%C3%A8re_du_Gouffre",
+    "quote": "manages the salmon fishery. This non-profit organization was formed on March 20, 1979",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Structure 54 km across, about 450 million years old, asteroid at least 2 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix_impact_structure",
+    "quote": "estimated to have been 54 kilometres (34 mi) in diameter and the age of the impact is estimated to be 450 ± 20 million years",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Recognised in 1965 from shatter cones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix_impact_structure",
+    "quote": "first realized in 1965 after the discovery of many shatter cones in the area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "More than 200 small shocks a year; five damaging earthquakes since 1663",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix_seismic_zone",
+    "quote": "With over 200 small earthquakes occurring each year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Earthquakes centred near the town in 1791 and 1870",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix",
+    "quote": "on December 6, 1791, centred near Baie-Saint-Paul",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "5 February 1663, magnitude 7.3 to 7.9",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1663_Charlevoix_earthquake",
+    "quote": "was assessed to have a moment magnitude of between 7.3 and 7.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The 1663 earthquake set off a large slide at Les Éboulements",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Les_%C3%89boulements",
+    "quote": "triggered a large landslide down the slopes that characterize the hills of the area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1925 damage in the town partly tied to deep grainy soil",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1925_Charlevoix%E2%80%93Kamouraska_earthquake",
+    "quote": "to some extent by the deep grainy soil on which many of the destroyed buildings were built",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Painters joined Gagnon between 1919 and 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clarence_Gagnon",
+    "quote": "From 1919 to 1924, Gagnon took advantage of the newly accessible area",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Richard stayed with the Cimons and married Blanche Cimon in 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Richard",
+    "quote": "Richard fell in love with Blanche Cimon, the daughter of the family, and they married in 1942",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Cirque du Soleil founded in the town on 16 June 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+    "quote": "it was founded in Baie-Saint-Paul on 16 June 1984",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Ste-Croix walked about 90 km to Quebec City on stilts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+    "quote": "from Baie-Saint-Paul to Quebec City on stilts",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "June 1952 fire destroyed more than two-thirds of Saint-Urbain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint-Urbain,_Quebec",
+    "quote": "more than two-thirds of the village of Saint-Urbain",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Island about 11 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/L%27Isle-aux-Coudres",
+    "quote": "The island is about 11 kilometres (6.8 mi) long",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Champlain’s June 1603 account of meadows and a camping place",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Petite-Rivi%C3%A8re-Saint-Fran%C3%A7ois",
+    "quote": "some meadows and a little river where the Indians sometimes camp",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "La Malbaie had 8,235 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Malbaie",
+    "quote": "La Malbaie had a population of 8,235 living in 3,826 of its 4,563 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Le Massif drops 770 m, the highest in eastern Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Le_Massif",
+    "quote": "the highest in Eastern Canada and east of the Canadian Rockies",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 30% of the park burned in 1991 and again in 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grands-Jardins_National_Park",
+    "quote": "Approximately 30% of the park was ravaged by forest fires in 1991 and again in 1999",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Trail of 8.6 km climbing 480 m to 980 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_du_Lac_des_Cygnes",
+    "quote": "is 8.6 kilometres (5.3 mi) long and provides access to the summit",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "The train closed in December 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Train_de_Charlevoix",
+    "quote": "The service ceased operations in December 2024",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway extended 1909–1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix_Railway",
+    "quote": "was built between 1909 and 1919",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Less snow and more rain in Quebec winters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Quebec",
+    "quote": "expected to see warmer temperatures, less snow and more rain",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke reaching part or all of the Capitale-Nationale region, 6 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ciusss-capitalenationale.gouv.qc.ca/sites/d8/files/Actualit%C3%A9s/Actualite_Feux-Qualite-air-20230606.pdf",
+    "quote": "La fumée affecte la qualité de l'air d'une partie ou de l'ensemble de la région de la Capitale-Nationale",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The concrete wall behind rue Ménard broke in the May 2023 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://baiesaintpaul.com/storage/app/media/ville/vie-democratique/consultations-publiques/consultations-terminees/paradigme-rapport-consultations-citoyennes-ville-baie-st-paul-47806-final.pdf",
+    "quote": "Le mur de béton derrière la rue Ménard n’a pu contenir le niveau d’eau de la rivière avant de céder",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.homeGarden",
+    "was": "from about 20 May to 27 September in the 1981–2010 normals. The shore station had about four weeks more.",
+    "now": "from about 20 May to 27 September. Those are medians from 19 years of records between 1966 and 1997, so they are old. The shore station had about four weeks more.",
+    "why": "ECCC’s metadata table shows the frost probabilities rest on 19 years from 1966 to 1997, not on 1981–2010."
+   },
+   {
+    "field": "place.growability.tricky.2",
+    "was": "(1981–2010)",
+    "now": "(records of 1966–1997)",
+    "why": "Same metadata: the frost table covers 19 years from 1966 to 1997."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Half the frost-free seasons lasted no more than 131 days in the valley and 159 on the shore.",
+    "now": "In older frost records, half the frost-free seasons lasted no more than 131 days in the valley and 159 on the shore.",
+    "why": "Frost records are 1966–1997 (valley) and 1973–1996 (shore), so they are not of the same period."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "its median last spring frost came on 3 May rather than 20 May, and its snowfall was similar",
+    "now": "its snowfall was similar",
+    "why": "Frost medians come from different and older years than the normals named in the sentence."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "on the shore the dates were 3 May and 8 October.",
+    "now": "on the shore the dates were 3 May and 8 October. These rest on 19 years of records between 1966 and 1997 for the valley and 13 years between 1973 and 1996 for the shore.",
+    "why": "The base periods of the frost tables differ and were not stated."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so its 1981–2010 normals rest on about 21 or 22 years of data and are not current.",
+    "now": "so its 1981–2010 normals rest on about 21 or 22 years of data and are not current; its frost dates rest on 19 years between 1966 and 1997.",
+    "why": "Added the sample behind the frost dates."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "the ridge above the shore keeps deep snow into spring, and rain falling on it feeds the river below.",
+    "now": "a station on the ridge above the shore still had 56 cm of snow at the end of April 2023, and rain and melt from the high ground behind the town run down to one river mouth.",
+    "why": "The hill station stands above Petite-Rivière-Saint-François, about 20 km from the town; no source puts that ridge in the Gouffre basin."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "shows how the flood was loaded.",
+    "now": "gives an idea of how the flood was loaded, although it stands on the ridge by Le Massif and may lie outside the river’s own basin.",
+    "why": "The station’s place in the Gouffre basin is not established by any source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "broke through a concrete wall on rue Ménard and cut the town in two; more than 500 people had to leave their homes, and two firefighters died.",
+    "now": "broke a concrete wall behind rue Ménard and cut the town in two; news reports counted more than 500 people out of their homes, and two firefighters were swept away and died at Saint-Urbain, upstream.",
+    "why": "A municipal report places the wall behind rue Ménard; reports place the firefighters at Saint-Urbain; the evacuation count is a press figure."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "The concrete wall on rue Ménard gave way",
+    "now": "The concrete wall behind rue Ménard gave way",
+    "why": "The municipal consultation report says behind rue Ménard."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "and two firefighters lost their lives.",
+    "now": "and two firefighters lost their lives upstream at Saint-Urbain.",
+    "why": "Location added so the deaths are not read as in the town."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "The great earthquake of February 1663 set off a large slide at what is now Les Éboulements, about 15 km to the east-northeast. After the May 2023 floods Quebec’s public safety ministry warned of landslides, and the town’s 2021 climate report lists them among its main hazards. (trend: worsening)",
+    "now": "The great earthquake of February 1663 set off a large slide at what is now Les Éboulements, about 15 km to the east-northeast. After the May 2023 floods Quebec’s public security ministry warned of landslides. No dated slide inside the town was found, so the level rests on the steep valley sides and the earthquake record. (trend: mixed)",
+    "why": "A repeated search confirmed shoreline erosion and heavy rain with flooding in the 2021 report, but the listing of landslides could not be seen; nothing in the note supports a worsening trend."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "names shoreline erosion, heavy rain with flooding, and landslides as its main climate hazards towards 2050.",
+    "now": "ranks shoreline erosion first among its climate hazards towards 2050, followed by heavy rain with flooding.",
+    "why": "The third hazard could not be confirmed; the ranking of the first two was."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "On 25 June 2023 regional public health said wildfire smoke was affecting air quality across the whole Capitale-Nationale region, which includes Charlevoix. That summer’s fire season in Quebec had no precedent; no count of smoke days for the town was found.",
+    "now": "On 25 June 2023 regional public health urged caution because Quebec’s many wildfires were affecting air quality; its notice of 6 June had said smoke was reaching part or all of the Capitale-Nationale region, which includes Charlevoix. That was a record fire season in Quebec. No count of smoke days for the town was found.",
+    "why": "The “part or all of the region” wording belongs to the 6 June notice; the 25 June notice was a general call for caution."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The farmed valley floor is a poor carrier of fire, but the forest behind it burns: about 30% of Grands-Jardins National Park, about 37 km to the northwest, was swept by fires in 1991 and again in 1999. No recent wildfire inside the town was found.",
+    "now": "The forest behind the farmed valley burns: about 30% of Grands-Jardins National Park, whose centre is about 37 km to the northwest, was swept by fires in 1991 and again in 1999. Climate change is raising fire risk across Quebec. No recent wildfire inside the town was found.",
+    "why": "Unsourced remark on fuel dropped; the distance is to the park’s centre, since the same park’s Mont du Lac des Cygnes is 26 km away; the trend now has its reason."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "deep, loose, grainy soils",
+    "now": "deep, grainy soils",
+    "why": "The source says “deep grainy soil”, not loose."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "among them one near Baie-Saint-Paul in 1870.",
+    "now": "among them two centred near Baie-Saint-Paul, in 1791 and 1870.",
+    "why": "The Charlevoix article places both the 1791 and the 1870 earthquakes near Baie-Saint-Paul."
+   },
+   {
+    "field": "history.history.2",
+    "was": "joined him on sketching trips in the early 1920s.",
+    "now": "joined him on sketching trips between 1919 and 1924.",
+    "why": "The source gives 1919 to 1924."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The hospital, rebuilt and moved into a new building in September 2018, has an emergency department and operating rooms, but its emergency service was suspended on evenings and nights for a time in 2021. Quebec City, with the nearest major airport, is about 88 km southwest by straight line; Route 138 is the main road and no ferry is needed. The cost figure is an editor’s estimate within Canada: the town commissioned a housing-needs study in 2021, and 43 affordable homes were announced in 2024.",
+    "now": "The town has its own hospital, in a new building since September 2018, with an emergency department. In June 2021 the health authority announced evening and night closures of that emergency service for the summer because nurses were short, and staff then rearranged shifts and holidays to keep it open, according to CBC; check current hours before relying on it. Quebec City is about 88 km southwest by straight line and its airport about 99 km; Route 138 is the main road and no ferry is needed. The cost figure is an editor’s estimate within Canada: a small tourist town where 3,427 of 3,782 private dwellings were occupied in the 2021 census; no price data were opened.",
+    "why": "The 2021 closure was announced and then largely averted by a staff agreement, so “suspended for a time” misled; the airport is 98 km away, not 88; housing claims seen only in search results were replaced with the census dwelling count."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Flood, housing, hospital and smoke details rest on search results",
+    "now": "Flood, hospital and smoke details, and the town’s climate report, rest on search results",
+    "why": "Housing claims were removed; the report was also read only in search results."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "milder than Baie-Saint-Paul’s, its snowfall was similar",
+    "now": "milder than Baie-Saint-Paul’s, while its snowfall was similar",
+    "why": "Comma splice left by an earlier edit."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "and Quebec later helped the town upgrade its protective wall.",
+    "now": "and Quebec later announced a study of how to strengthen the river wall.",
+    "why": "The CTV report says a study of how to carry out the wall work was announced. It does not say the wall was funded, strengthened or finished."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "After the 2023 flood Quebec helped fund a stronger wall, and in",
+    "now": "After the 2023 flood Quebec announced a study of how to strengthen the river wall, and in",
+    "why": "The CTV report says a study of how to carry out the wall work was announced. It does not say the wall was funded, strengthened or finished."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "More than 500 people had to leave their homes, and two",
+    "now": "News reports at the time counted more than 500 people out of their homes, and a provincial award notice in 2024 put the number near 800. Two",
+    "why": "Two sources give different counts, so both are now named."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and the circus that became Cirque du Soleil began here in 1984.",
+    "now": "and Cirque du Soleil was founded here in 1984.",
+    "why": "The troupe that became the circus dates from 1979–80; 1984 is the founding of Cirque du Soleil itself."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "was": "It closed in December 2024 and reopened in 2025, so check",
+    "now": "It stopped in December 2024, and a tour operator then announced departures for summer 2025, so check",
+    "why": "The source reports the closure and announced departures from June 2025; it does not confirm that the train ran."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "its airport about 98 km",
+    "now": "its airport about 99 km",
+    "why": "The airport’s coordinates are 98.7 km away."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"cold-air-drainage\", \"elevation-lapse-rate\", \"orographic-lift\", \"continentality\"]",
+    "now": "[\"cold-air-drainage\", \"elevation-lapse-rate\", \"continentality\"]",
+    "why": "“orographic-lift” is not shown by the evidence: the town receives less precipitation (about 1,015 mm) than Quebec City’s airport (1,173 mm), and no source opened describes lift here."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 4b is an estimate.",
+    "now": "Two published lists of Quebec hardiness zones put the town in zone 4b.",
+    "why": "Botanix and Plantmaps lists both place Baie-Saint-Paul in zone 4b, so the zone no longer rests on an estimate. The federal lookup page could not be opened."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate: the grid’s coldest night of an average year (−27.9 °C) points to 5a, the station’s record to 4b or colder.",
+    "now": "The hardiness zone, 4b, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare.",
+    "why": "Botanix and Plantmaps lists both place Baie-Saint-Paul in zone 4b, so the zone no longer rests on an estimate. The federal lookup page could not be opened."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town commissioned a housing-needs study in 2021, and 43 affordable homes were announced in 2024",
+    "why": "Seen only in search results that were not repeated, and housing cost is something a reader would act on."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The hospital has operating rooms",
+    "why": "Not needed and not opened; the emergency department is what the access score rests on."
+   },
+   {
+    "field": "place.risks.landslide.note / profile.climateChange.outlook2050",
+    "claim": "The town’s 2021 climate report lists landslides among its main hazards",
+    "why": "Could not be confirmed: the available excerpt stops before the third hazard."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The farmed valley floor is a poor carrier of fire",
+    "why": "No source."
+   }
+  ]
  }
 }
