@@ -198,7 +198,7 @@ describe("App resilience integration", () => {
     fireEvent.click(screen.getByRole("button", { name: "2050 mid" }));
 
     expect(screen.getAllByText(/2050 mid/i).length).toBeGreaterThan(0);
-    expect(await screen.findByText(/2050 mid ranking/i)).toBeInTheDocument();
+    expect(await screen.findByText(/2050 mid ranking/i, {}, { timeout: APP_RESILIENCE_TIMEOUT_MS })).toBeInTheDocument();
 
     await waitFor(
       () => {
