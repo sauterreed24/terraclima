@@ -65,9 +65,9 @@ describe("SearchSuggestions", () => {
     fireEvent.click(screen.getByRole("button", { name: /^Average summer high under 79°F in “oregon” · \d+ places?$/ }));
     expect(mixed.onUseWish).toHaveBeenCalledWith(expect.objectContaining({ limits: { maxSummerHighC: 26 }, search: "oregon" }));
     cleanup();
-    show("cheap", 3);
-    expect(screen.getByRole("group")).toHaveTextContent("Housing pressure 35 or less");
-    expect(screen.queryByRole("button")).not.toBeInTheDocument();
+    const cheap = show("cheap", 3);
+    fireEvent.click(screen.getByRole("button", { name: /^Housing pressure 35 or less · \d+ places$/ }));
+    expect(cheap.onUseWish).toHaveBeenCalledWith(expect.objectContaining({ limits: { maxHousingPressure: 35 }, search: "" }));
   });
 
   it("leads \"like Asheville but drier\" to Asheville's climate twins", () => {
