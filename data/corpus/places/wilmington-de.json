@@ -70,9 +70,9 @@
    "frostFreeDays": 200,
    "hardinessZone": "7b",
    "snowCm": [
-    14,
-    10,
-    5,
+    15,
+    20,
+    8,
     0,
     0,
     0,
@@ -80,8 +80,8 @@
     0,
     0,
     0,
-    0,
-    2
+    1,
+    7
    ]
   },
   "soil": {
@@ -1060,9 +1060,9 @@
    },
    {
     "field": "place.climate.snowCm",
-    "was": "null",
-    "now": "[14, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 2]",
-    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00079605 (NCEI)."
+    "was": "no series",
+    "now": "[15, 20, 8, 0, 0, 0, 0, 0, 0, 0, 1, 7]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00013781 WILMINGTON NEW CASTLE CO AP, DE US (NCEI)."
    }
   ],
   "removed": [

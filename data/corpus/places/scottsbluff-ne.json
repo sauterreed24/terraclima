@@ -100,18 +100,18 @@
    "frostFreeDays": 155,
    "hardinessZone": "5a",
    "snowCm": [
-    12,
-    21,
-    16,
+    13,
+    19,
+    17,
+    13,
+    2,
+    0,
+    0,
+    0,
+    1,
     9,
-    3,
-    0,
-    0,
-    0,
-    0,
-    6,
-    12,
-    21
+    13,
+    20
    ]
   },
   "soil": {
@@ -1135,9 +1135,9 @@
    },
    {
     "field": "place.climate.snowCm",
-    "was": "null",
-    "now": "[12, 21, 16, 9, 3, 0, 0, 0, 0, 6, 12, 21]",
-    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00257667 (NCEI)."
+    "was": "no series",
+    "now": "[13, 19, 17, 13, 2, 0, 0, 0, 1, 9, 13, 20]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00024028 SCOTTSBLUFF HEILIG AP, NE US (NCEI)."
    }
   ],
   "removed": [

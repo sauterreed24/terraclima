@@ -73,8 +73,8 @@
    "hardinessZone": "8a",
    "snowCm": [
     12,
-    6,
-    4,
+    13,
+    5,
     0,
     0,
     0,
@@ -83,7 +83,7 @@
     0,
     0,
     0,
-    3
+    4
    ]
   },
   "soil": {
@@ -1089,9 +1089,9 @@
    },
    {
     "field": "place.climate.snowCm",
-    "was": "null",
-    "now": "[12, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0, 3]",
-    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00186350 (NCEI)."
+    "was": "no series",
+    "now": "[12, 13, 5, 0, 0, 0, 0, 0, 0, 0, 0, 4]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00013743 WASHINGTON REAGAN AP, VA US (NCEI)."
    }
   ],
   "removed": [
