@@ -67,18 +67,18 @@
     98
    ],
    "snowCm": [
-    92,
-    68,
-    56,
-    16,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
+    86,
+    77,
     50,
-    94
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25,
+    78
    ],
    "humidity": [
     74,
@@ -232,7 +232,7 @@
    {
     "placeId": "redfield-ny",
     "label": "Redfield, Tug Hill",
-    "note": "About 59 km north-northeast, on the Tug Hill cuesta, which rises from an elevation of about 110 m in the west to more than 610 m in the east; its snowiest parts average over 760 cm of snow a year, more than twice Syracuse’s normal. In one January 2016 northwest-flow event Redfield measured about 48 cm and the Syracuse airport about 40 cm."
+    "note": "About 64 km north-northeast, on the Tug Hill cuesta, which rises from an elevation of about 110 m in the west to more than 610 m in the east; its snowiest parts average over 760 cm of snow a year, more than twice Syracuse’s normal. In one January 2016 northwest-flow event Redfield measured about 48 cm and the Syracuse airport about 40 cm."
    },
    {
     "placeId": "ithaca-ny",
@@ -1327,6 +1327,18 @@
     "was": "In 2005 it filed a land rights action over about 10,000 km² of upstate New York; a federal court rejected it in 2010, citing disruption to other residents, and the Nation took its case to the Inter-American Commission on Human Rights, which in 2023 allowed two of its claims to go forward.",
     "now": "In 2005 it filed a land rights action over thousands of square kilometres of ancestral land centred on Syracuse; a federal court dismissed it in 2010, citing disruption to other residents, the appeals court agreed in 2012 and the Supreme Court declined the case in 2013. The Nation then petitioned the Inter-American Commission on Human Rights, which in May 2023 declared two of its claims admissible.",
     "why": "Wikipedia gives two different areas (about 7,800 and 10,000 km²); appeals history added; the IACHR finding is dated May 2023 by the Nation’s own report."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[92, 68, 56, 16, 0, 0, 0, 0, 0, 2, 50, 94]",
+    "now": "[86, 77, 50, 8, 0, 0, 0, 0, 0, 0, 25, 78]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00014771 (NCEI)."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "About 59 km north-northeast",
+    "now": "About 64 km north-northeast",
+    "why": "Measured to Redfield's new map point."
    }
   ],
   "removed": [

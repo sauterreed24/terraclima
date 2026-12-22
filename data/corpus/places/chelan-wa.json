@@ -75,7 +75,21 @@
    "gdd10": 1562,
    "hardinessZone": "7a",
    "diurnalSummerC": 16,
-   "diurnalWinterC": 6.9
+   "diurnalWinterC": 6.9,
+   "snowCm": [
+    20,
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    22
+   ]
   },
   "soil": {
    "texture": "Fine sandy loam formed in volcanic ash, pumice and loess over glacial till (Chelan series), with pumice-rich ash soils on the foothill slopes",
@@ -1199,6 +1213,12 @@
     "was": "Hot and very dry from June to September, with afternoons near 30 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
     "now": "Hot and very dry in high summer, with July and August afternoons near 31 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
     "why": "2026-12-08 third-pass re-check: in the record June and September afternoons average about 25–26 °C; July and August about 31 °C."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[20, 5, 2, 0, 0, 0, 0, 0, 0, 0, 4, 22]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00451350 (NCEI)."
    }
   ],
   "removed": [

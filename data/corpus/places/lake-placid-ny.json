@@ -74,7 +74,21 @@
    "gdd10": 924,
    "hardinessZone": "4a",
    "diurnalSummerC": 12.7,
-   "diurnalWinterC": 10.8
+   "diurnalWinterC": 10.8,
+   "snowCm": [
+    53,
+    53,
+    48,
+    20,
+    1,
+    0,
+    0,
+    0,
+    0,
+    7,
+    24,
+    58
+   ]
   },
   "soil": {
    "texture": "Mixed: sand on low sand plains and terraces (the Naumburg series has its type location in North Elba) and very deep loamy soil over dense sandy till on glaciated uplands (Becket series); which soil underlies a given lot was not confirmed",
@@ -1360,6 +1374,12 @@
     "was": "Lake Placid is cold because of where it sits. The village stands at an elevation of about 580 m inside the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. It also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the Lake Placid station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
     "now": "Lake Placid is cold because of where it sits. The village stands at an elevation of about 550 m inside the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. It also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the Lake Placid station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
     "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor. Village elevation 549 m (1,801 ft) per the Wikipedia infobox; the 580 m figure was the terrain-tile reading."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[53, 53, 48, 20, 1, 0, 0, 0, 0, 7, 24, 58]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00304555 (NCEI)."
    }
   ],
   "removed": [

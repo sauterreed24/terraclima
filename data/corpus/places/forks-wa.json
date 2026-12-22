@@ -97,7 +97,21 @@
    ],
    "annualPrecipMm": 3249,
    "frostFreeDays": 240,
-   "hardinessZone": "8b"
+   "hardinessZone": "8b",
+   "snowCm": [
+    8,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    5
+   ]
   },
   "soil": {
    "texture": "Silt loams and silty clay loams on coastal-plain and till-plain terraces",
@@ -1339,6 +1353,12 @@
     "was": "Forks sits on the 8b/9a line",
     "now": "colour around Forks matches 8b; station just inside 8b; ZIP lookup gives 9a",
     "why": "The state map’s colour at Forks matches the 8b legend, not a boundary; the 9a evidence is noted."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[8, 3, 1, 0, 0, 0, 0, 0, 0, 0, 2, 5]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00452914 (NCEI)."
    }
   ],
   "removed": [

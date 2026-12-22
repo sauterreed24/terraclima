@@ -73,7 +73,21 @@
    "gdd10": 901,
    "hardinessZone": "6a",
    "diurnalSummerC": 10.9,
-   "diurnalWinterC": 9.5
+   "diurnalWinterC": 9.5,
+   "snowCm": [
+    39,
+    35,
+    32,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    36
+   ]
   },
   "soil": {
    "texture": "Thin glacial till over bedrock, with gravels resting on marine clay in places on Moose Island; soil map units for the island itself not confirmed",
@@ -1274,6 +1288,12 @@
     "was": "Flood exposure here is mainly coastal (see coastal); EPA reports Northeast precipitation from extremely heavy storms has risen 70% since 1958.",
     "now": "Flood exposure here is mainly coastal (see coastal); EPA’s 2016 Maine fact sheet reported that precipitation from extremely heavy storms in the Northeast had risen 70% since 1958.",
     "why": "2026-12-07 third-pass re-check: the 70% figure is from EPA’s 2016 fact sheet, not a current report."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[39, 35, 32, 10, 0, 0, 0, 0, 0, 0, 4, 36]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00172426 (NCEI)."
    }
   ],
   "removed": [

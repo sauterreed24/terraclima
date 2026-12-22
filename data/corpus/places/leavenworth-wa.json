@@ -70,7 +70,21 @@
    ],
    "annualPrecipMm": 406,
    "frostFreeDays": 155,
-   "hardinessZone": "6b"
+   "hardinessZone": "6b",
+   "snowCm": [
+    56,
+    32,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    21,
+    82
+   ]
   },
   "soil": {
    "texture": "Alluvial sandy loam",
@@ -524,7 +538,7 @@
   "why": "Leavenworth occupies the sharpest climate step on the Highway 2 crossing of the Cascades. Stevens Pass, on the crest, has extremely heavy winter snowfall; here, a few dozen kilometres east, summers are hot and nearly rainless, and annual precipitation is about 650 mm. Wenatchee, at the valley mouth, gets about 40% of that. The Wenatchee River supplies the irrigation that the rain shadow withholds, which is why apples and pears are still grown down the valley. The Bavarian overlay dates only from the 1960s. The east-slope rain shadow is the older reason the place feels unlike western Washington.",
   "immersive": "Summer in Leavenworth can feel inland in a way the peaks deny: 31°C on Front Street in July, and the Wenatchee sliding through town. Winter returns the mountains to the story, with snow on the Bavarian fronts and half a million lights. Spring is orchard blossom in the irrigated valley. Autumn is larch gold on the high slopes and visitors for the festivals. About 650 mm of precipitation falls in a year, much of it as snow, little of it in July. Wildfire smoke is the late-summer asterisk. The climate is east-slope continental, not Bavarian.",
   "seasons": {
-   "winter": "Snowy and storybook: afternoons a few degrees above freezing, nights near −4°C, and about 229 cm of snowfall in an average year at the town station. The town strings up half a million Christmas lights, and Stevens Pass skiers pass through on US 2.",
+   "winter": "Snowy and storybook: afternoons a few degrees above freezing, nights near −4°C, and about 204 cm of snowfall a year at the town station (1991–2020 normal). The town strings up half a million Christmas lights, and Stevens Pass skiers pass through on US 2.",
    "spring": "Bright and quickly warming: afternoons rise from about 11°C in March to 21°C in May, with nights still near freezing early in the season and frosts frequent into the start of April. The orchards down the valley blossom, and the town holds its Maifest.",
    "summer": "Hot, dry and sunny: afternoons near 30°C, nights cooling to about 13°C, and only about 16 mm of rain in July and August together. The Wenatchee River draws rafters and kayakers, permit holders head for the Enchantments, and wildfire smoke has brought unhealthy air in recent Augusts.",
    "autumn": "Crisp and festive: September afternoons near 25°C cool to about 7°C by November, larches turn gold in the high country, and Oktoberfest fills the town. Rain and snow return in November, which brings about 105 mm of precipitation."
@@ -1051,11 +1065,11 @@
    },
    {
     "field": "profile.deepSections[0].paragraphs[0]",
-    "claim": "station snowfall about 229 cm a year; 234 cm in December 1996",
+    "claim": "station snowfall about 204 cm a year (1991–2020 normal)",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
-    "quote": "an annual mean snowfall of 90.1 inches or 2.29 metres and a maximum monthly total of 92.3 inches (2.34 m) recorded in December 1996",
-    "via": "page"
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00454572.csv",
+    "quote": "LEAVENWORTH 3 S, WA US monthly MLY-SNOW-NORMAL",
+    "via": "opened"
    },
    {
     "field": "profile.deepSections[0].paragraphs[1]",
@@ -1426,6 +1440,18 @@
     "was": "A basin of granite peaks and alpine lakes about 24 km southwest of town. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed.",
     "now": "A basin of granite peaks and alpine lakes about 17 km south-west of town in a straight line. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed.",
     "why": "2026-12-05 bearing check: Wikipedia coordinates for The Enchantments lie 17 km from Leavenworth at 220°."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[56, 32, 12, 0, 0, 0, 0, 0, 0, 1, 21, 82]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00454572 (NCEI)."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "about 229 cm of snowfall in an average year at the town station",
+    "now": "about 204 cm of snowfall a year at the town station (1991–2020 normal)",
+    "why": "The chart now shows the 1991–2020 normal; 229 cm is an older long-term mean."
    }
   ],
   "removed": [

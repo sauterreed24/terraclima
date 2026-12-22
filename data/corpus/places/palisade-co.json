@@ -74,7 +74,21 @@
    "gdd10": 2102,
    "hardinessZone": "7a",
    "diurnalSummerC": 17.2,
-   "diurnalWinterC": 11.9
+   "diurnalWinterC": 11.9,
+   "snowCm": [
+    10,
+    6,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    9
+   ]
   },
   "soil": {
    "texture": "Medium-textured to sandy alluvial soils in the orchard and vineyard district (the 1991 appellation rule names Genola, Hinman, Mayfield, Mesa, Ravola and Thoroughfare), with heavier Billings, Chipeta, Fruita and Mack soils farther west",
@@ -1369,6 +1383,12 @@
     "was": "Afternoons near 6 °C and nights near −6 °C, with snow on the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
     "now": "Winter is short and fairly dry: about 6 °C in the afternoon and −6 °C at night, and snow covers the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
     "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[10, 6, 3, 1, 0, 0, 0, 0, 0, 1, 2, 9]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00056266 (NCEI)."
    }
   ],
   "removed": [

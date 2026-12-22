@@ -75,7 +75,21 @@
    "gdd10": 874,
    "hardinessZone": "4b",
    "diurnalSummerC": 19.5,
-   "diurnalWinterC": 17.7
+   "diurnalWinterC": 17.7,
+   "snowCm": [
+    11,
+    10,
+    11,
+    9,
+    2,
+    0,
+    0,
+    0,
+    1,
+    6,
+    9,
+    12
+   ]
   },
   "soil": {
    "texture": "Deep alluvial soils of the valley floor; the Alamosa series formed in moderately fine-textured mixed alluvium, and the San Luis series, a sandy loam formed in alluvium from basalt, also lies on the valley’s floodplains",
@@ -1270,6 +1284,12 @@
     "was": "The tallest dunes in North America, up to 230 m tall, about 48 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
     "now": "The tallest dunes in North America, up to 230 m tall, about 60 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
     "why": "2026-12-05 third-pass re-check: NPS directions: 37 miles from Alamosa to the visitor center."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[18, 11, 11, 11, 2, 0, 0, 0, 0, 5, 8, 11]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00050128 (NCEI)."
    }
   ],
   "removed": []

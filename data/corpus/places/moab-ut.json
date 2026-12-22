@@ -72,7 +72,21 @@
    ],
    "annualPrecipMm": 252,
    "frostFreeDays": 190,
-   "hardinessZone": "7b"
+   "hardinessZone": "7b",
+   "snowCm": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    12
+   ]
   },
   "soil": {
    "texture": "Sandy and gravelly alluvium on the valley floor over sandstone; the NRCS Moab series is a loamy-skeletal, lime-rich soil with a gravelly fine sandy loam surface",
@@ -1377,6 +1391,12 @@
     "was": "Imperial figures (9.3 in, 9.13 in, 99.2 °F, 21.4 °F) beside metric",
     "now": "Metric only",
     "why": "House rule: source imperial figures are converted to metric everywhere, including citation notes."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 2, 12]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00425733 (NCEI)."
    }
   ],
   "removed": [

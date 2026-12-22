@@ -85,7 +85,21 @@
    ],
    "annualPrecipMm": 1200,
    "frostFreeDays": 190,
-   "hardinessZone": "7a"
+   "hardinessZone": "7a",
+   "snowCm": [
+    15,
+    21,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    13
+   ]
   },
   "soil": {
    "texture": "Sandy glacial outwash near shore",
@@ -1333,6 +1347,12 @@
     "was": "every hour through the boating season, briefly stopping Main Street, and Amtrak's",
     "now": "every daylight hour from May to October, and Amtrak's",
     "why": "Main Street stoppage not stated on the page."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[15, 21, 10, 2, 0, 0, 0, 0, 0, 0, 1, 13]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00063207 (NCEI)."
    }
   ],
   "removed": [

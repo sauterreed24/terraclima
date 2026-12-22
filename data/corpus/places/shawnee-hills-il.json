@@ -75,7 +75,21 @@
    "gdd10": 2354,
    "hardinessZone": "7a",
    "diurnalSummerC": 11.8,
-   "diurnalWinterC": 10.2
+   "diurnalWinterC": 10.2,
+   "snowCm": [
+    7,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ]
   },
   "soil": {
    "texture": "Silt loam formed in thin loess over sandstone, siltstone, shale or limestone (mainly the Alford, Hosmer, Wellston and Zanesville series)",
@@ -1276,6 +1290,12 @@
     "was": "Afternoons climb from about 14 °C in March to 25 °C in May and nights from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
     "now": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
     "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[7, 10, 2, 0, 0, 0, 0, 0, 0, 0, 0, 7]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00110187 (NCEI)."
    }
   ],
   "removed": [

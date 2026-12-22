@@ -74,7 +74,21 @@
    "gdd10": 1310,
    "hardinessZone": "4a",
    "diurnalSummerC": 16,
-   "diurnalWinterC": 11.7
+   "diurnalWinterC": 11.7,
+   "snowCm": [
+    11,
+    18,
+    10,
+    9,
+    1,
+    0,
+    0,
+    0,
+    0,
+    5,
+    8,
+    15
+   ]
   },
   "soil": {
    "texture": "Silt loam on the Little Missouri River’s fans and high terraces (Littlemo series), over clayey, bentonitic badlands bedrock on the slopes",
@@ -1144,6 +1158,12 @@
     "was": "the pH range of 7.4–9.0 is the span of those USDA reaction classes.",
     "now": "no measured pH range is published there, so the 7.4–9.0 range is an editor’s estimate spanning those USDA reaction classes.",
     "why": "House rule: a range not published as such must be labelled an editor’s estimate."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[11, 18, 10, 9, 1, 0, 0, 0, 0, 5, 8, 15]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00325813 (NCEI)."
    }
   ],
   "removed": [

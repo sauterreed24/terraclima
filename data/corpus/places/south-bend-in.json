@@ -73,7 +73,21 @@
    "gdd10": 1673,
    "hardinessZone": "6a",
    "diurnalSummerC": 11.6,
-   "diurnalWinterC": 8.2
+   "diurnalWinterC": 8.2,
+   "snowCm": [
+    55,
+    41,
+    17,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    35
+   ]
   },
   "soil": {
    "texture": "Mixed: loamy sand on sandy outwash (Tyner series) and loam on till (Riddles and Crosier series); which soil underlies a given lot was not confirmed",
@@ -1238,6 +1252,12 @@
     "was": "The St. Joseph River and downtown South Bend, Indiana, seen from above in September 2022",
     "now": "A view overlooking the St. Joseph River in downtown South Bend, Indiana, in September 2022",
     "why": "The file description says 'a view overlooking the St Joseph River in downtown South Bend'; 'seen from above' is not stated."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[55, 41, 17, 2, 0, 0, 0, 0, 0, 0, 13, 35]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00014848 (NCEI)."
    }
   ],
   "removed": [
