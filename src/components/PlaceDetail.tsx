@@ -894,6 +894,11 @@ function DetailBody({
         onBookmarkToggle={onBookmarkToggle ? () => onBookmarkToggle(place.id) : undefined}
       />
       <div className="min-w-0 space-y-10 tc-detail-prose">
+      {place.citations === undefined ? (
+        <p role="status" className="text-sm text-stone-readable">
+          Part of this profile could not be downloaded, including its main description and sources. Open it again with a connection to load the rest.
+        </p>
+      ) : null}
       <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} />
 
       {/* The overview's "Why it feels different" essay carries the mechanism in
@@ -1729,7 +1734,7 @@ function DetailBody({
           <ul className="space-y-1 text-sm">
             {place.citations === undefined ? (
               <li className="text-xs text-stone-readable">
-                The sources for this place could not be downloaded. They load the next time you open it with a connection.
+                The sources for this place could not be downloaded, along with some of the text above. They load the next time you open it with a connection.
               </li>
             ) : null}
             {(place.citations ?? []).map((c, i) => {

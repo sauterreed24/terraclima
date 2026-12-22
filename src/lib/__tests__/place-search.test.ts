@@ -7,6 +7,7 @@ import {
   distinctiveLimit,
   editDistance,
   parseSearchQuery,
+  searchNamesPlace,
   searchPlaces,
   searchTierOfRank,
   suggestPlaceSearches,
@@ -468,6 +469,15 @@ describe("words typed together also match as a phrase", () => {
   });
   it("knows Hilo is on the Big Island", () => {
     expect(top("big island")[0]).toBe("hilo-hi");
+  });
+});
+
+describe("searchNamesPlace", () => {
+  it("knows the usual other spellings of Saint, Mount and Fort", () => {
+    for (const [q, id] of [["saint george", "st-george-ut"], ["mt charleston", "mount-charleston-nv"], ["saint johns", "st-johns-nl"], ["ft davis", "fort-davis-tx"]] as const) {
+      expect(searchNamesPlace(q, PLACES_BY_ID[id]!), q).toBe(true);
+    }
+    expect(searchNamesPlace("mt", PLACES_BY_ID["mount-charleston-nv"]!)).toBe(false);
   });
 });
 

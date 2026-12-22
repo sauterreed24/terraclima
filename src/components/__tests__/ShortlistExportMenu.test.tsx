@@ -167,6 +167,13 @@ describe("ShortlistExportMenu", () => {
     expect(mimeType).toBe("application/json");
   });
 
+  it("lets a finger scroll the menu: touch starts an export on the tap, not on contact", () => {
+    render(<ShortlistExportMenu places={[PLACES[0]!]} />);
+    fireEvent.click(screen.getByRole("button", { name: "Export saved places" }));
+    fireEvent.pointerDown(screen.getByRole("menuitem", { name: /^JSON/i }), { button: 0, pointerType: "touch" });
+    expect(screen.getByRole("menu")).toBeInTheDocument();
+  });
+
   it("activates a focused export format with Enter", async () => {
     render(<ShortlistExportMenu places={[PLACES[0]!]} />);
     const trigger = screen.getByRole("button", { name: "Export saved places" });

@@ -16,20 +16,31 @@ function renderClimateTripsView(activeThemeId?: string) {
   const onOpenPlace = vi.fn();
   const onPickTripTheme = vi.fn();
   const onComparePlaces = vi.fn();
+  const onBestInMonth = vi.fn();
   const result = render(
     <UnitProvider>
       <ClimateTripsView
         onOpenPlace={onOpenPlace}
         onPickTripTheme={onPickTripTheme}
         onComparePlaces={onComparePlaces}
+        onBestInMonth={onBestInMonth}
         activeThemeId={activeThemeId}
       />
     </UnitProvider>,
   );
-  return { ...result, onOpenPlace, onPickTripTheme, onComparePlaces };
+  return { ...result, onOpenPlace, onPickTripTheme, onComparePlaces, onBestInMonth };
 }
 
 describe("ClimateTripsView", () => {
+  it("opens the month ranking inside the app, so Compare and the 2050 layer survive; a modified click keeps the link", () => {
+    const { onBestInMonth } = renderClimateTripsView();
+    fireEvent.change(screen.getByLabelText("When are you going?"), { target: { value: "1" } });
+    const link = screen.getByRole("link", { name: "All places, best in February" });
+    expect(link).toHaveAttribute("href", "?r=best-this-month&m=2");
+    expect(fireEvent.click(link)).toBe(false);
+    expect(onBestInMonth).toHaveBeenCalledExactlyOnceWith(1);
+  });
+
   it("gives the Trips hero direct shortcuts to styles, stops, and seasonal windows", () => {
     renderClimateTripsView();
 

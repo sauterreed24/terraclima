@@ -134,6 +134,7 @@ describe("playtest axe — serious/critical WCAG 2.1 A/AA", () => {
         <ClimateTripsView
           onOpenPlace={() => undefined}
           onPickTripTheme={() => undefined}
+          onBestInMonth={() => undefined}
           onComparePlaces={() => undefined}
         />
       </UnitProvider>,

@@ -244,7 +244,8 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
     }, 0);
   }, []);
   const onFormatPointerDown = useCallback((event: ReactPointerEvent<HTMLButtonElement>, format: ExportFormatId) => {
-    if (event.button !== 0) return;
+    // A finger may be starting to scroll the menu: touch and pen wait for the click.
+    if (event.button !== 0 || event.pointerType === "touch" || event.pointerType === "pen") return;
     event.preventDefault();
     event.stopPropagation();
     markPointerActivated(format);

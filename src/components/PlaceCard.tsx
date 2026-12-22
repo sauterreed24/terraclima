@@ -502,7 +502,7 @@ export const PlaceCard = memo(function PlaceCard({
                   if (value == null) return null;
                   const tone = value <= 35 ? "#3d8f55" : value <= 60 ? "#e89b20" : "#e05030";
                   return (
-                    <span key={axis.key} className="place-card__livability-component" title={`${axis.label}, 0–100, lower is easier: ${Math.round(value)}/100${place.liveSignals?.note ? ` · ${prose(place.liveSignals.note)}` : ""}`}>
+                    <span key={axis.key} className="place-card__livability-component" title={`${axis.label}, 0–100, lower is easier: ${Math.round(value)}/100`}>
                       <span className="place-card__livability-component__dot" style={{ background: tone }} aria-hidden />
                       {axis.label}
                       <span className="font-mono-num text-frost">{Math.round(value)}/100</span>

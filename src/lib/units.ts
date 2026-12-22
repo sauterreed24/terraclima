@@ -657,7 +657,9 @@ function convertPair(n1: string, n2: string, factor: number, wholeOnly = false):
   if (isRoundMetric(n1) && isRoundMetric(n2) && (wholeOnly || Math.min(v1, v2) >= 2) && roundTwoSignificant(v1) !== roundTwoSignificant(v2)) return [convertFigure(n1, factor, wholeOnly), convertFigure(n2, factor, wholeOnly)];
   // A tenth also when whole numbers would read "6–6 in".
   const digits = (!wholeOnly && Math.max(v1, v2) < 10) || Math.round(v1) === Math.round(v2) ? 1 : 0;
-  return [formatUSNumber(v1, digits), formatUSNumber(v2, digits)];
+  // "23 to 24 mm" would read "0.9 to 0.9 in": two different ends keep two decimals.
+  const places = n1 !== n2 && formatUSNumber(v1, digits) === formatUSNumber(v2, digits) ? 2 : digits;
+  return [formatUSNumber(v1, places), formatUSNumber(v2, places)];
 }
 
 /** Replace while keeping a sentence-initial capital ("Metres of snow" → "Feet of snow"). */

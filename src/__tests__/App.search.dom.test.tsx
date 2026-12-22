@@ -113,6 +113,17 @@ describe("Enter in the search box", () => {
   });
 });
 
+describe("a wish that matched no words", () => {
+  it("goes to the list once it is there, and keeps keyboard focus", async () => {
+    renderApp("/");
+    await typeSearch("4 seasons");
+    await waitFor(() => expect(document.getElementById("ranked-places-heading")).toBeNull(), { timeout: 5000 });
+    const group = await screen.findByRole("group", { name: "Search suggestions" }, { timeout: 5000 });
+    fireEvent.click(within(group).getByRole("button", { name: /places?$/ }));
+    await waitFor(() => expect(document.getElementById("ranked-places-heading")).toHaveFocus(), { timeout: 5000 });
+  });
+});
+
 describe("a search on a phone", () => {
   it("goes to the list from the Filters sheet too, not back to the Filters button", async () => {
     renderApp("/");

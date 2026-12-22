@@ -141,3 +141,6 @@ export function buildExplorerRecoveryActions({
   });
   return recoveryActions;
 }
+
+/** Shown with "no matches" while part of the searchable text is still missing (slow or failed download). */
+export const SEARCH_TEXT_MISSING = "Some place descriptions have not loaded yet, so this search may be missing places.";

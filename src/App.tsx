@@ -28,7 +28,7 @@ import {
 } from "./lib/lifestyle-bundles";
 import { explorerResultsPending } from "./lib/explorer-pending";
 import { buildCompareCandidates } from "./lib/compare-workbench";
-import { buildExplorerRecoveryActions, findBestSingleRemoval, type SingleRemoval } from "./lib/explorer-recovery";
+import { buildExplorerRecoveryActions, SEARCH_TEXT_MISSING, findBestSingleRemoval, type SingleRemoval } from "./lib/explorer-recovery";
 import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, hasNonSearchExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
 import { pickSurprisePlaceId } from "./lib/surprise-pick";
 import { LIVE_FIT_PRESET_BY_ID, nullableLiveFitLimits, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
@@ -989,10 +989,14 @@ export default function App() {
   // Until that text has arrived a search can rank the wrong place first, so
   // results count as pending (Enter waits). Capped: a stalled download must not block.
   const [searchTextSettled, setSearchTextSettled] = useState(false);
+  // False while some of that text is missing (a failed or slow download): "no matches" must say so.
+  const [searchTextComplete, setSearchTextComplete] = useState(false);
   const hasSearch = (deferredFilters.search ?? "").trim() !== "";
+  const searchTextMissing = hasSearch && searchTextSettled && !searchTextComplete;
   useEffect(() => {
     const fetchAll = () => void loadProfileFieldsFor(PLACES).then(complete => {
       searchTextCompleteRef.current = complete;
+      setSearchTextComplete(complete);
       setSearchEpoch(n => n + 1);
       setSearchTextSettled(true);
     });
@@ -1014,6 +1018,7 @@ export default function App() {
     void loadProfileFieldsFor(PLACES).then(complete => {
       if (!complete) return;
       searchTextCompleteRef.current = true;
+      setSearchTextComplete(true);
       setSearchEpoch(n => n + 1);
     });
   }, [hasSearch, searchTextSettled, deferredFilters.search]);
@@ -1787,10 +1792,16 @@ export default function App() {
   const liveSearchRef = useRef("");
   liveSearchRef.current = filters.search ?? "";
   const showRankedList = useCallback(() => {
+    let tries = 0;
     const show = () => {
       const heading = document.getElementById("ranked-places-heading");
-      heading?.focus({ preventScroll: true });
-      heading?.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+      // After a search with no results the list is not on the page until the new ranking lands.
+      if (!heading) {
+        if (tries++ < 40) window.setTimeout(show, 100);
+        return;
+      }
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
     };
     if (!explorerFilterSheetRef.current?.close(show)) requestAnimationFrame(() => requestAnimationFrame(show));
   }, []);
@@ -2019,6 +2030,16 @@ export default function App() {
     setViewFluid("explorer");
   }, [setViewFluid]);
   const onPickTripTheme = onPickCollection;
+  // "All places, best in March" from Trips: no trip, no filters; Compare, the 2050 layer and home stay.
+  const onBestInMonth = useCallback((month: number) => {
+    // The link leaves with the Trips page, so focus moves to the main area first.
+    document.getElementById("main-content")?.focus({ preventScroll: true });
+    setActiveCollection(null);
+    setFilters(createEmptyFilterState());
+    setRankingMonthChoice(month);
+    setRanking("best-this-month");
+    setViewFluid("explorer");
+  }, [setRanking, setViewFluid]);
 
   useEffect(() => {
     if (!activeScopeFocusPendingRef.current || view !== "explorer") return;
@@ -2099,6 +2120,7 @@ export default function App() {
                   bestRemoval={bestRemoval}
                   onRemoveOne={removeOneFilter}
                   showNoMatchRecovery={explorerDockLg}
+                  searchTextMissing={searchTextMissing}
                   searchSuggestions={explorerDockLg ? searchSuggestions : null}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
@@ -2185,6 +2207,7 @@ export default function App() {
                 {explorerDockLg ? null : searchSuggestions}
                 {!explorerDockLg && ranked.length === 0 ? (
                   <NoMatchRecovery
+          textMissing={searchTextMissing}
                     filters={filters}
                     onClearAll={clearAllFilters}
                     onClearSearch={clearSearch}
@@ -2336,7 +2359,7 @@ export default function App() {
                     {resultsPending ? <span className="tc-results-pending-inline"> · Updating…</span> : null}
                   </div>
                   <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
-                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ranked by ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}`}
+                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ranked by ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}${searchTextMissing ? ` ${SEARCH_TEXT_MISSING}` : ""}`}
                   </div>
                   {homeBasePlace ? (
                     <div className="text-xs text-stone flex items-center gap-1.5 min-w-0">
@@ -2405,6 +2428,7 @@ export default function App() {
                       bestRemoval={bestRemoval}
                       onRemoveOne={removeOneFilter}
                       searchTerm={(filters.search ?? "").trim()}
+                      textMissing={searchTextMissing}
                     />
                   </div>
                 ) : (
@@ -2475,6 +2499,7 @@ export default function App() {
                     <ClimateTripsView
                       onOpenPlace={onOpenPlaceFromTrips}
                       onPickTripTheme={onPickTripTheme}
+                      onBestInMonth={onBestInMonth}
                       onComparePlaces={comparePlaces}
                       onPreloadPlaceDetail={preloadPlaceDetail}
                       onPreloadCompare={preloadCompareView}
@@ -3213,6 +3238,7 @@ const HeroCard = memo(function HeroCard({
   bestRemoval,
   onRemoveOne,
   showNoMatchRecovery,
+  searchTextMissing,
   searchSuggestions,
   activeCollection,
   activeTripTheme,
@@ -3267,6 +3293,7 @@ const HeroCard = memo(function HeroCard({
   onRemoveOne: (remove: SingleRemoval["remove"]) => void;
   /** Wide screens show the no-match box here; phones put it under the search row. */
   showNoMatchRecovery: boolean;
+  searchTextMissing: boolean;
   searchSuggestions: ReactNode;
   activeCollection: string | null;
   activeTripTheme: ClimateTripTheme | null;
@@ -3655,6 +3682,7 @@ const HeroCard = memo(function HeroCard({
       {searchSuggestions}
       {count === 0 && showNoMatchRecovery ? (
         <NoMatchRecovery
+          textMissing={searchTextMissing}
           filters={filters}
           onClearAll={onClearAll}
           onClearSearch={onClearSearch}
@@ -3731,7 +3759,7 @@ const HeroCard = memo(function HeroCard({
  * What to undo when nothing matches. In the hero on wide screens; on phones it sits under the
  * search row, so the box being typed in keeps its place and the Filters button stays docked in it.
  */
-function NoMatchRecovery(props: Omit<Parameters<typeof buildExplorerRecoveryActions>[0], "searchTerm">) {
+function NoMatchRecovery({ textMissing, ...props }: Omit<Parameters<typeof buildExplorerRecoveryActions>[0], "searchTerm"> & { textMissing: boolean }) {
   const searchTerm = (props.filters.search ?? "").trim();
   return (
     <div className="tc-hero-empty-recovery" role="group" aria-label="No results: ways to get places back">
@@ -3739,6 +3767,7 @@ function NoMatchRecovery(props: Omit<Parameters<typeof buildExplorerRecoveryActi
       <div className="tc-hero-empty-recovery__copy">
         <strong>{searchTerm ? `No matches for "${searchTerm}"` : "No places match these filters"}</strong>
         <span>
+          {textMissing ? `${SEARCH_TEXT_MISSING} ` : ""}
           {searchTerm && !hasNonSearchExplorerFilters(props.filters)
             ? "Search looks for place names and words in the profiles. Try a town or state, or pick a must-have in Filters."
             : "Loosen one filter below to bring places back. The rest of your settings stay as they are."}

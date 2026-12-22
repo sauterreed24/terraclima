@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { Search } from "lucide-react";
 import { PLACE_COUNTS } from "../../data/places";
-import { buildExplorerRecoveryActions, type SingleRemoval } from "../../lib/explorer-recovery";
+import { buildExplorerRecoveryActions, SEARCH_TEXT_MISSING, type SingleRemoval } from "../../lib/explorer-recovery";
 import { hasNonSearchExplorerFilters, type FilterState } from "../../lib/scoring";
 
 export const EmptyResults = memo(function EmptyResults({
@@ -13,6 +13,7 @@ export const EmptyResults = memo(function EmptyResults({
   searchTerm,
   bestRemoval,
   onRemoveOne,
+  textMissing = false,
 }: {
   filters: FilterState;
   onClearAll: () => void;
@@ -22,6 +23,7 @@ export const EmptyResults = memo(function EmptyResults({
   searchTerm: string;
   bestRemoval: SingleRemoval | null;
   onRemoveOne: (remove: SingleRemoval["remove"]) => void;
+  textMissing?: boolean;
 }) {
   // Tailor the message to what is actually narrowing the set so the guidance
   // points at the right control instead of always blaming "filters".
@@ -57,7 +59,7 @@ export const EmptyResults = memo(function EmptyResults({
         <Search className="w-4 h-4 tc-icon-ochre" aria-hidden />
       </div>
       <h3 className="font-atlas text-lg text-ice mb-1">{heading}</h3>
-      <p className="text-sm text-frost mb-2 max-w-md mx-auto">{body}</p>
+      <p className="text-sm text-frost mb-2 max-w-md mx-auto">{textMissing ? `${SEARCH_TEXT_MISSING} ` : ""}{body}</p>
       <p className="text-xs text-stone mb-4 max-w-md mx-auto">
         The atlas has <span className="font-mono-num text-frost">{PLACE_COUNTS.total}</span> places{searchOnly ? "." : "; the current settings hide all of them."}
       </p>

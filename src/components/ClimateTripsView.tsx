@@ -13,6 +13,8 @@ import { SCORE_DEFINITIONS } from "../lib/livability-score";
 interface Props {
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
   onPickTripTheme: (id: string) => void;
+  /** The ranking of every place for a month (0 = January). */
+  onBestInMonth: (month: number) => void;
   onComparePlaces: (ids: string[], opts?: { trigger?: HTMLElement | null }) => void;
   onPreloadPlaceDetail?: () => void;
   onPreloadCompare?: () => void;
@@ -57,7 +59,7 @@ function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
   return "ember";
 }
 
-export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
+export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
   const prose = useProse();
   // Risk and soil notes travel with the profile files (usually cached by the idle warm-up). Draw at
   // once from first-load data (scores and order are the same either way) and add the notes as they
@@ -179,7 +181,15 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
               </select>
             </span>
           </label>
-          <a className="btn-ghost !text-xs" href={`?r=best-this-month&m=${month + 1}`}>
+          <a
+            className="btn-ghost !text-xs"
+            href={`?r=best-this-month&m=${month + 1}`}
+            onClick={e => {
+              if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+              e.preventDefault();
+              onBestInMonth(month);
+            }}
+          >
             <MapIcon className="w-3.5 h-3.5" aria-hidden />
             All places, best in {monthName}
           </a>

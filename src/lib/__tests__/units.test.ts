@@ -128,6 +128,10 @@ describe("localizeProse — temperatures", () => {
   it("converts a single absolute °C to °F", () => {
     expect(localizeProse("Highs reach 25°C in July.", "F", "metric")).toContain("77°F");
   });
+  it("never shows a range as the same number twice", () => {
+    expect(localizeProse("almost level at 23 to 24 mm in each", "F", "imperial")).toBe("almost level at 0.91 to 0.94 inches in each");
+  });
+
   it("preserves dash ranges", () => {
     // Use prose with no delta-trigger word ("of", "by", "above", "below"…)
     // before the range, so the converter treats both numbers as absolutes.

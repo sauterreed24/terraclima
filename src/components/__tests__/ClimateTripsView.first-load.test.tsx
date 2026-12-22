@@ -11,7 +11,7 @@ async function renderTrips() {
   const { UnitProvider } = await import("../../lib/units");
   render(
     <UnitProvider>
-      <ClimateTripsView onOpenPlace={() => {}} onPickTripTheme={() => {}} onComparePlaces={() => {}} />
+      <ClimateTripsView onOpenPlace={() => {}} onPickTripTheme={() => {}} onBestInMonth={() => {}} onComparePlaces={() => {}} />
     </UnitProvider>,
   );
   return [...document.querySelectorAll<HTMLElement>(".climate-trip-pick-card > p")];

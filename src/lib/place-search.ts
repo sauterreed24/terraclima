@@ -516,6 +516,12 @@ export function searchTierOfRank(rank: number): SearchTier {
  */
 export function searchNamesPlace(query: string, place: Place, only = false): boolean {
   const f = getPlaceSearchFields(place);
+  // "saint george" and "mt charleston" are St. George and Mount Charleston: use the name's own spelling.
+  query = query.replace(/\p{L}+/gu, word => {
+    const key = word.toLowerCase();
+    if (!Object.prototype.hasOwnProperty.call(WORD_VARIANTS, key) || f.name.includes(` ${key} `)) return word;
+    return WORD_VARIANTS[key]!.find(v => f.name.includes(` ${v} `)) ?? word;
+  });
   const kept = (text: string) => normalizeSearchText(text).trim().split(" ").filter(w => !STOPWORDS.has(w)).join(" ");
   const core = kept(f.nameCore);
   const region = `${normalizeSearchText(place.region)}${f.codes}`;
