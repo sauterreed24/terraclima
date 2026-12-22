@@ -65,6 +65,9 @@ export function gateFailures(entry: any): string[] {
   for (const key of ["history", "deep"] as const) {
     if ((h[key] ?? []).some((t: string) => t.trim().length <= 80)) f.push(`history.${key} has a paragraph of 80 characters or fewer`);
   }
+  // The overview shows these three to five paragraphs whole (place-overview tests).
+  (h.history ?? []).forEach((t: string, i: number) => { if (words(t) < 50) f.push(`history.history[${i}]: ${words(t)} words (want ≥ 50)`); });
+  atLeast("history.history words in all", (h.history ?? []).reduce((n: number, t: string) => n + words(t), 0), 200);
   const v = entry.verification;
   if (!v) f.push("verification block missing (independent check not recorded)");
   else {
