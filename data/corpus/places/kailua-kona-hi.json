@@ -159,7 +159,7 @@
    {
     "placeId": "hilo-hi",
     "label": "Hilo, HI",
-    "note": "About 95 km east, on the windward side where the trade winds strike the mountain flank: the atlas record gives Hilo about 3,375 mm of rain a year, more than five times the grid figure for Kailua-Kona."
+    "note": "About 95 km east, on the windward side where the trade winds strike the mountain flank: the atlas record gives Hilo about 3,512 mm of rain a year, nearly six times the grid figure for Kailua-Kona."
    },
    {
     "label": "Kona coffee belt (Hōlualoa and Route 180)",
@@ -1255,6 +1255,12 @@
     "was": "gives about 1.1 m of sea-level rise by 2100",
     "now": "gives seas about 1.1 m higher by 2100",
     "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "place.nearbyContrasts (hilo-hi)",
+    "was": "3,375 mm of rain a year, more than five times",
+    "now": "3,512 mm of rain a year, nearly six times",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

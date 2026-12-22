@@ -155,7 +155,7 @@
    {
     "placeId": "asheville-nc",
     "label": "Asheville, NC",
-    "note": "On the plateau behind the escarpment, at an elevation of about 650 m: the atlas record gives January nights near −4°C and about 180 frost-free days, against about 0°C and 244 days at Tryon."
+    "note": "On the plateau behind the escarpment, at an elevation of about 650 m: the atlas record gives January nights near −4°C and about 188 frost-free days, against about 0°C and 244 days at Tryon."
    },
    {
     "label": "Saluda, NC",
@@ -1190,6 +1190,12 @@
     "was": "392",
     "now": "324",
     "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor."
+   },
+   {
+    "field": "place.nearbyContrasts (asheville-nc)",
+    "was": "180 frost-free",
+    "now": "188 frost-free",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

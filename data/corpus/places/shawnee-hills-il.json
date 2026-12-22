@@ -179,12 +179,12 @@
    {
     "placeId": "paducah-ky",
     "label": "Paducah, KY",
-    "note": "About 83 km southeast on the Ohio River: the atlas record gives about 200 frost-free days and about 1,315 mm of rain, close to Makanda’s 199 days and 1,360 mm, but on low ground by the river rather than on ridges."
+    "note": "About 83 km southeast on the Ohio River: the atlas record gives about 214 frost-free days and about 1,400 mm of rain, a little more than Makanda’s 199 days and 1,360 mm, but on low ground by the river rather than on ridges."
    },
    {
     "placeId": "eminence-mo",
     "label": "Eminence, MO",
-    "note": "About 195 km west-southwest in the Missouri Ozarks, the geologically similar upland across the Mississippi floodplain: the atlas record gives about 185 frost-free days and 1,145 mm of rain, against 199 days and about 1,360 mm here."
+    "note": "About 195 km west-southwest in the Missouri Ozarks, the geologically similar upland across the Mississippi floodplain: the atlas record gives about 191 frost-free days and 1,212 mm of rain, against 199 days and about 1,360 mm here."
    }
   ],
   "scores": {
@@ -1296,6 +1296,18 @@
     "was": "null",
     "now": "[7, 10, 2, 0, 0, 0, 0, 0, 0, 0, 0, 7]",
     "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00110187 (NCEI)."
+   },
+   {
+    "field": "place.nearbyContrasts (paducah-ky)",
+    "was": "200 frost-free days and about 1,315 mm of rain, close to Makanda’s 199 days and 1,360 mm",
+    "now": "214 frost-free days and about 1,400 mm of rain, a little more than Makanda’s 199 days and 1,360 mm",
+    "why": "The neighbour's current climate record."
+   },
+   {
+    "field": "place.nearbyContrasts (eminence-mo)",
+    "was": "185 frost-free days and 1,145 mm",
+    "now": "191 frost-free days and 1,212 mm",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

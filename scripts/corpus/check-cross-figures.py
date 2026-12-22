@@ -45,7 +45,7 @@ def main(ids):
                 continue
             where = f"{pid} nearbyContrasts[{i}] ({c['placeId']})"
             for m in YEARLY.finditer(note):
-                if not near(value(m), [own["annualPrecipMm"], other["annualPrecipMm"], abs(own["annualPrecipMm"] - other["annualPrecipMm"])], .06, 10):
+                if not near(value(m), [own["annualPrecipMm"], other["annualPrecipMm"], abs(own["annualPrecipMm"] - other["annualPrecipMm"])], .03, 8):
                     bad.append((where, m.group(0), f"record {other['annualPrecipMm']:.0f} mm"))
             for m in FROST.finditer(note):
                 if not near(value(m), [own["frostFreeDays"], other["frostFreeDays"], abs(own["frostFreeDays"] - other["frostFreeDays"])], .05, 6):

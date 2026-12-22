@@ -156,7 +156,7 @@
    {
     "placeId": "savannah-ga",
     "label": "Savannah, Georgia (up the coast)",
-    "note": "About 157 km north-northeast on the Savannah River: its record gives January nights near 5 °C and about 300 frost-free days, against about 6 °C and 320 days at St. Marys, with July afternoons near 33 °C in both."
+    "note": "About 157 km north-northeast on the Savannah River: its record gives January nights near 5 °C and about 293 frost-free days, against about 6 °C and 320 days at St. Marys, with July afternoons near 33 °C in both."
    },
    {
     "label": "Cumberland Island’s ocean side",
@@ -1526,6 +1526,12 @@
     "was": "recorded about 1 m of surge during Irma",
     "now": "recorded a surge about 1 m high during Irma",
     "why": "Reworded so imperial display converts the figure (unit check)."
+   },
+   {
+    "field": "place.nearbyContrasts (savannah-ga)",
+    "was": "300 frost-free",
+    "now": "293 frost-free",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [
