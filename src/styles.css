@@ -6001,11 +6001,26 @@
     font-weight: 650;
     line-height: 1.16;
   }
-  .climate-trip-card__lead-cue small {
-    min-width: 0;
+  .climate-trip-card__month {
+    margin: 0 0 0.8rem;
     color: var(--color-frost);
     font-size: 0.76rem;
-    line-height: 1.25;
+    line-height: 1.4;
+  }
+  .climate-trip-card__month strong {
+    color: var(--color-ice);
+  }
+  .climate-trip-month {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.6rem;
+  }
+  .climate-trip-month .btn-ghost {
+    min-height: 2.75rem;
+  }
+  .climate-trip-month p {
+    flex: 1 1 18rem;
   }
   .climate-trip-season-button {
     min-height: 2.75rem;
@@ -11402,9 +11417,6 @@ html[data-theme="dark"] .climate-trip-card__lead-cue {
 }
 html[data-theme="dark"] .climate-trip-card__lead-cue strong {
   color: var(--color-ice);
-}
-html[data-theme="dark"] .climate-trip-card__lead-cue small {
-  color: var(--color-frost-strong);
 }
 html[data-theme="dark"] .compare-dialog__shortcut {
   background: rgb(18, 26, 44);

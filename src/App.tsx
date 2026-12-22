@@ -2929,7 +2929,6 @@ function ActiveTripRouteReceipt({
   if (!lead) return null;
   const compareIds = rows.slice(0, COMPARE_LIMIT).map(row => row.place.id);
   const canCompare = compareIds.length >= 2;
-  const windowRead = `${lead.profile.bestVisitWindow.label}: ${lead.profile.bestVisitWindow.range}`;
 
   return (
     <section
@@ -2947,7 +2946,6 @@ function ActiveTripRouteReceipt({
         <div className="fit-journey-receipt__chips" aria-label={`${theme.title} trip facts`}>
           <span>{lead.profile.scores.tourismAppeal}/100 tourism appeal</span>
           <span>{count} stop{count === 1 ? "" : "s"} in view</span>
-          <span>{windowRead}</span>
         </div>
         <p className="fit-journey-receipt__next">
           <span>When to go</span>{" "}
@@ -3206,6 +3204,7 @@ const HeroCard = memo(function HeroCard({
     }, 0);
     return () => window.clearTimeout(focusId);
   }, [shareFallbackUrl, shareStatus]);
+  const prose = useProse();
   const active = activeCollection ? CURATED_SET_BY_ID[activeCollection] ?? null : null;
   const compareHeroLabel = `Open Compare (${compareCount} ${compareCount === 1 ? "place" : "places"})`;
   const liveSignalCount = (filters.fitPresets?.size ?? 0) + [
@@ -3329,7 +3328,7 @@ const HeroCard = memo(function HeroCard({
           </h1>
           <p className="hero-lede text-sm text-frost mt-1 max-w-2xl leading-relaxed line-clamp-4 min-[1400px]:line-clamp-none">
             {active
-              ? active.description
+              ? prose(active.description)
               : comfortLensActive
                 ? MOST_COMFORTABLE_LENS_SUMMARY
                 : "Rain shadows, sky islands, fog belts, thermal belts and other places where terrain makes the climate differ from the region around it. Open a pin, try Surprise me, or start from Most unique."}

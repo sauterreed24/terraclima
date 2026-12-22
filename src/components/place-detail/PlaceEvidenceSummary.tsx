@@ -9,12 +9,24 @@ import {
 } from "../../lib/evidence-summary";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "../../data/generated/climate-v2";
 import { climateDataBasis } from "../../lib/climate-data-basis";
+import { CLIMATE_NORMALS_PERIOD } from "../../lib/atlas-metadata";
 import { researchReviewedOn } from "../../lib/profile-stats";
 import { loadResearchReceipts } from "../../data/generated/research";
 import { groupClaimsByScope, sourcesForClaim } from "../../lib/research/claim-scope";
 import { safeExternalHref } from "../../lib/safe-url";
 import { downloadBlobFile } from "../../lib/download-blob";
 import { fmtDelta, toFixedClean, useProse, useUnits } from "../../lib/units";
+
+/** One line a reader can paste into a report: what the figures are, where they come from, when they were read. */
+function citationText(place: Place, reviewedOn: string | null | undefined): string {
+  const url = `${window.location.origin}${window.location.pathname}?p=${encodeURIComponent(place.id)}`;
+  return [
+    `Terraclima, “${[place.name, place.region].filter(Boolean).join(", ")}”, climate averages ${CLIMATE_NORMALS_PERIOD}`,
+    `Daymet V4 R1 daily weather, 1 km grid, https://doi.org/10.3334/ORNLDAAC/2129 (${climateDataBasis(place).label})`,
+    ...(reviewedOn ? [`Reviewed ${reviewedOn}`] : []),
+    `${url}, accessed ${new Date().toISOString().slice(0, 10)}`,
+  ].join(". ") + ".";
+}
 
 /**
  * Compact “How to read this profile” disclosure for the dossier.
@@ -118,6 +130,10 @@ export function PlaceEvidenceSummary({
       </button>
 
       <p className="tc-evidence-summary__lede">{summary.howToRead}</p>
+      <button type="button" className="btn-ghost !text-xs mt-2 min-h-11" onClick={() => { void exportDossierData(); }}>
+        <Download className="w-3 h-3" aria-hidden />
+        Download this profile's data (JSON)
+      </button>
 
       {open ? (
         <div id={panelId} className="tc-evidence-summary__panel">
@@ -158,6 +174,11 @@ export function PlaceEvidenceSummary({
                 );
               })()}
             </div>
+          </div>
+
+          <div>
+            <div className="tc-evidence-summary__label">Cite these figures</div>
+            <p className="tc-evidence-summary__body select-all break-words">{citationText(place, reviewedOn)}</p>
           </div>
 
           <div className="tc-evidence-summary__classes" role="list" aria-label="Evidence classes in this profile">
@@ -291,13 +312,6 @@ export function PlaceEvidenceSummary({
             places as lived experience. Section-level citations support the profile; they do not
             claim every sentence is station-sourced.
           </p>
-
-          <div>
-            <button type="button" className="btn-ghost !text-xs" onClick={() => { void exportDossierData(); }}>
-              <Download className="w-3 h-3" aria-hidden />
-              Download this profile's data (JSON)
-            </button>
-          </div>
         </div>
       ) : null}
     </section>

@@ -176,11 +176,11 @@ const TRUE_COMPARATIVE_PAT = /\b(warmer|cooler|colder|hotter|milder|harsher)\b/;
  * above 45°C", "nights near −15°C and far colder", "near 30°C in town but much
  * cooler", "from about 13°C to below freezing".
  */
-const AFTER_CLAUSE_STOP_PAT = /\b(?:and|but|while|whereas|or|then|yet|though|until|before|after|dropping|falling|rising|climbing|dipping|give|gives|giving|to|in)\b/;
+const AFTER_CLAUSE_STOP_PAT = /\b(?:and|but|while|whereas|or|then|yet|though|until|before|after|dropping|falling|rising|climbing|dipping|give|gives|giving|to|in|with)\b|\((?=[^)]*(?:above|below))|\)(?!\s*(?:degrees\s+)?(?:warm|cool|cold|hott|mild|below|above|differ))/;
 /** Readings introduced by these words are absolute ("exceed 25°C above the caldera"). */
 const ABSOLUTE_LEAD_PAT = /\b(?:near|around|exceeds?|exceeding|reach(?:es|ed|ing)?|tops?|topping|hits?|hitting|past|at|hover\w*|into)\s*$/;
 /** Hedges that can sit between a delta cue and its number ("by roughly 10 °C"). */
-const APPROX_TAIL_PAT = /\s*(?:about|roughly|nearly|around|approximately|almost|some|over|more than|less than|as much as|at least|~|≈)\s*$/;
+const APPROX_TAIL_PAT = /\s*(?:only|just|about|roughly|nearly|around|approximately|almost|some|over|more than|less than|as much as|at least|~|≈)\s*$/;
 // Bare "of" is NOT a delta cue — "lows of −30°C" / "highs of 28°C" /
 // "afternoons of 25°C" are absolute readings. Compound delta forms that
 // happen to contain "of" ("swing of", "drop of", "range of", …) are
@@ -190,6 +190,15 @@ const APPROX_TAIL_PAT = /\s*(?:about|roughly|nearly|around|approximately|almost|
 // by 25°C warm-ups", "differs by 8°C", and similar. The one absolute
 // "by 27°C water" phrasing has been rewritten in the corpus.
 const DELTA_BEFORE_PAT = /\b(by(?: only)?|gains?|gained|buys?|swing(?:s|ing)?|plummet(?:s|ed|ing)?|contrasts? of|(?:temperatures?|highs|lows) (?:up|rising)|swings? (?:the mercury|temperatures?)|(?:often|can|may) warm|spik(?:e|es|ed|ing)(?:\s+temperatures?)?|swing of|range of|spread of|delta|differential|diurnal|amplitude|gradient|shift(?:ed|s)? (?:of|by)|lift(?:ed|s)? (?:of|by)|drop(?:ped|s)? (?:of|by)|rise(?:s)? (?:of|by)|fall(?:s)? (?:of|by)|jump(?:s|ed)? (?:of|by)|climb(?:s|ed)? (?:of|by)|plunge(?:s|d)? (?:of|by)|lift|strip(?:s|ped)?|boost(?:s|ed)? (?:by|of)|warm(?:s|ed|ing)? (?:by|up by)|cool(?:s|ed|ing)? (?:by|down by)|moderat\w+ (?:by)|up to|down to|averag(?:es|ing)? (?:\d+°?\s*[CF] )?(?:warmer|cooler|colder)|drop(?:s|ped)?|plunge(?:s|d)?|rise(?:s)?|jump(?:s|ed)?|climb(?:s|ed)?|add(?:s|ed)?|shav(?:e|es|ed|ing)|knock(?:s|ed)?|trim(?:s|med)?|spans?(?: only)?|spanning(?: only)?|warming|cooling|warm(?:s|ed)?|cool(?:s|ed)?|(?:a\s+)?further|another|rose|risen|(?:agree(?:s|d)?\s+)?(?:to\s+)?within|(?:^|[.;:]\s*)up|gaps?\s+(?:averag\w+|of|is|was)|(?:drop|lift|rais|push|knock|send|bump)\w*\s+(?:the\s+)?(?:temperatures?|mercury|readings?))\s*$/;
+
+/** "the day–night swing is only about 7 °C", "a difference of 3 °C", "a smaller gap (1.6 °C)". */
+const DIFFERENCE_NOUN_LEAD_PAT = /(?:\b(?:swing|difference|gap|spread|contrast)s?(?:(?: between [\w ]+?)?(?: (?:of|is|are|was|near|averag\w+|(?:can )?exceeds?|close to|as much as))+| \()|\branges? (?:is|exceeds?)|\bdiffer(?:s|ed)? by|\bper)\s*$/;
+/** "an 18 °C swing", "the 1.5 °C rise in the air", "5 °C of that gap", "2.6 °C warm on July afternoons". */
+const DIFFERENCE_NOUN_AFTER_PAT = /^\s*(?:of (?:that|the) |(?!and |with |to |in |as |or )[\w\u2013-]+ |that the standard )?(?:swing|gap|contrast|rise|spread|lapse)\b|^\s*(?:warm|cool (?:and|all)|more than the|of \w+ relief)\b/;
+/** The second half of a compared pair: "a swing of 18 °C, against 9 °C in winter", "37 °C apart, against 12 °C at Sitka". */
+const DIFFERENCE_PAIR_PAT = /(?:\b(?:swing|difference|gap|range of|spread|differ|warmed)s?\b[^\u00b0;:,]*\u00b0[CF]|\u00b0[CF] (?:apart|warmer))[^\u00b0;]{0,40}\b(?:and|(?:against|than)(?: the(?: grid)?)?)\s*\(?$/;
+/** "34 °C below the Huachuca Mountains" is where the reading was taken, not a difference. */
+const BELOW_LANDFORM_PAT = /^\s*(?:above|below) the (?:[A-Z][\w\u2019]+ )+(?:Mountains|Range|Hills)\b/;
 
 /** Characters that terminate a clause for the purposes of delta detection. */
 const CLAUSE_TERMINATORS = /[.;:,\u2014\u2013|\n]/;
@@ -223,8 +232,7 @@ function afterClauseWindow(text: string, idx: number, maxLen: number): string {
  */
 function isAbsoluteTemperatureCeilingContext(before: string): boolean {
   return (
-    /\b(highs?|lows?|temperatures?|temps?|days?|nights?|afternoons?|mornings?|readings?)\s+up\s+to\s*$/i.test(before) ||
-    /\b(highs?|lows?|temperatures?|temps?|days?|nights?|afternoons?|mornings?|readings?)\s+down\s+to\s*$/i.test(before)
+    /\b(highs?|lows?|temperatures?|temps?|days?|nights?|afternoons?|mornings?|readings?)(?:\s+(?:is|are|was|were))?\s+(?:up\s+to|down\s+to|of)\s*$/i.test(before)
   );
 }
 
@@ -260,9 +268,14 @@ function isDeltaContext(text: string, idx: number, len: number): boolean {
   const afterFull = afterClauseWindow(text, idx + len, 24);
   const stop = afterFull.match(AFTER_CLAUSE_STOP_PAT);
   const after = stop ? afterFull.slice(0, stop.index) : afterFull;
-  if (isAbsoluteTemperatureCeilingContext(before)) return false;
+  if (isAbsoluteTemperatureCeilingContext(lead)) return false;
   // A rate ("0.9 °C per century") is always a difference. (round 28)
-  if (/^\s*per (?:decade|century|year)\b/.test(afterFull)) return true;
+  if (/^\s*(?:(?:per|a) (?:decade|century|year)|for every)\b/.test(afterFull) && !/\b(?:above|below) $/.test(before)) return true;
+  const rest = text.substring(idx + len, idx + len + 60);
+  if (BELOW_LANDFORM_PAT.test(rest)) return false;
+  // These look back over a whole sentence, past the narrow windows above.
+  const sentence = stripApproxTail(text.substring(Math.max(0, idx - 170), idx).replace(/^.*[.;] /s, ""));
+  if (DIFFERENCE_NOUN_AFTER_PAT.test(rest) || DIFFERENCE_NOUN_LEAD_PAT.test(sentence) || DIFFERENCE_PAIR_PAT.test(sentence)) return true;
   if (DELTA_BEFORE_PAT.test(before) || DELTA_BEFORE_PAT.test(lead)) return true;
   // An absolute lead ("near", "at", "to" …) wins over a "diurnal swing" that
   // merely shares the clause: "diurnal swings (summer highs near 27–29°C)".
@@ -411,6 +424,13 @@ function formatLocalizedDecimal(valueF: number, explicitSign: boolean, digits = 
   return `${sign}${Math.abs(rounded)}`;
 }
 
+/** Both ends of a °C range. A small difference keeps a tenth when whole degrees would read "1–1°F". */
+function formatTempPair(c1: number, c2: number, delta: boolean, plus1: boolean, plus2: boolean): [string, string] {
+  const f = (c: number, digits: number, plus: boolean) => formatLocalizedDecimal(delta ? (c * 9) / 5 : cToF(c), delta && plus, digits);
+  const whole: [string, string] = [f(c1, 0, plus1), f(c2, 0, plus2)];
+  return delta && whole[0] === whole[1] ? [f(c1, 1, plus1), f(c2, 1, plus2)] : whole;
+}
+
 /**
  * Rewrite a prose string so every °C value becomes the user's preferred unit.
  * Handles:
@@ -443,7 +463,7 @@ export function localizeProse(text: string | null | undefined, unit: TempUnit, d
     // Lapse-rate shorthand is a temperature delta per vertical distance, not
     // an absolute reading. Convert common °C/km and °C per 1000 m forms to
     // the familiar °F per 1,000 ft expression.
-    const lapseRatePat = /(?:([-+\u2212]?\d+(?:\.\d+)?)\s*([\u2013\u2014-])\s*)?([-+\u2212]?\d+(?:\.\d+)?)\s*\u00b0\s*C\s*(?:\/\s*km|per\s+1,?000\s*m)\b/gi;
+    const lapseRatePat = /(?:([-+\u2212]?\d+(?:\.\d+)?)\s*([\u2013\u2014-])\s*)?([-+\u2212]?\d+(?:\.\d+)?)\s*\u00b0\s*C\s*(?:\/\s*km|per\s+(?:km|1,?000\s*m))\b/gi;
     text = text.replace(lapseRatePat, (_m, n1: string | undefined, dash: string | undefined, n2: string) => {
       const per1000Ft = (n: string) => formatLocalizedDecimal((parseSigned(n) * 9) / 5 / 3.28084, n.startsWith("+"));
       return `${n1 ? `${per1000Ft(n1)}${dash}` : ""}${per1000Ft(n2)}\u00b0F per 1,000 ft`;
@@ -460,26 +480,24 @@ export function localizeProse(text: string | null | undefined, unit: TempUnit, d
       const v2 = parseSigned(n2);
       const before = beforeClauseWindow(full, offset, 40);
       const delta = isDeltaContext(full, offset, match.length) || signedCelsiusLooksDelta(before, n1) || signedCelsiusLooksDelta(before, n2);
-      const f1 = delta ? (v1 * 9) / 5 : cToF(v1);
-      const f2 = delta ? (v2 * 9) / 5 : cToF(v2);
-      return `${formatLocalized(f1, delta && n1.startsWith("+"))}${dash}${formatLocalized(f2, delta && n2.startsWith("+"))}°F`;
+      const [f1, f2] = formatTempPair(v1, v2, delta, n1.startsWith("+"), n2.startsWith("+"));
+      return `${f1}${dash}${f2}°F`;
     });
 
-    // Pass 2: "N to M °C"
+    // Pass 2: "N to M °C", "N or M °C"
     // Pass 2a: "between N and M °C" names two readings; convert both.
     const betweenPat = /(\bbetween\s+(?:about\s+|roughly\s+|around\s+)?)([-+\u2212]?\d+(?:\.\d+)?)\s+and\s+([-+\u2212]?\d+(?:\.\d+)?)\s*°\s*C\b/gi;
     text = text.replace(betweenPat, (_m, lead: string, n1: string, n2: string) =>
       `${lead}${formatLocalized(cToF(parseSigned(n1)), false)} and ${formatLocalized(cToF(parseSigned(n2)), false)}°F`);
 
-    const toPat = /([-+\u2212]?\d+(?:\.\d+)?)\s+to\s+([-+\u2212]?\d+(?:\.\d+)?)\s*°\s*C\b/g;
-    text = text.replace(toPat, (match, n1: string, n2: string, offset: number, full: string) => {
+    const toPat = /([-+\u2212]?\d+(?:\.\d+)?)\s+(to|or)\s+([-+\u2212]?\d+(?:\.\d+)?)\s*°\s*C\b/g;
+    text = text.replace(toPat, (match, n1: string, sep: string, n2: string, offset: number, full: string) => {
       const v1 = parseSigned(n1);
       const v2 = parseSigned(n2);
       const before = beforeClauseWindow(full, offset, 40);
       const delta = isDeltaContext(full, offset, match.length) || signedCelsiusLooksDelta(before, n1) || signedCelsiusLooksDelta(before, n2);
-      const f1 = delta ? (v1 * 9) / 5 : cToF(v1);
-      const f2 = delta ? (v2 * 9) / 5 : cToF(v2);
-      return `${formatLocalized(f1, delta && n1.startsWith("+"))} to ${formatLocalized(f2, delta && n2.startsWith("+"))}°F`;
+      const [f1, f2] = formatTempPair(v1, v2, delta, n1.startsWith("+"), n2.startsWith("+"));
+      return `${f1} ${sep} ${f2}°F`;
     });
 
     // Pass 3: single values
@@ -588,7 +606,7 @@ function roundAreaForProse(v: number): number {
   if (v >= 10000) return Math.round(v / 1000) * 1000;
   if (v >= 1000) return Math.round(v / 100) * 100;
   if (v >= 100) return Math.round(v / 10) * 10;
-  return Math.round(v);
+  return v < 2 ? Math.round(v * 10) / 10 : Math.round(v);
 }
 
 /**
@@ -616,7 +634,8 @@ function convertFigure(n: string, factor: number, wholeOnly = false): string {
   // Below 2 the whole-number approximation is too coarse: "10 mm" read as
   // "0 in" and "less than 30 mm" as "less than 1 in" (1.2 in).
   if (isRoundMetric(n) && (wholeOnly || v >= 2)) return formatUSNumber(roundTwoSignificant(v));
-  return formatUSNumber(v, !wholeOnly && v < 10 ? 1 : 0);
+  // "at least 0.25 mm" is 0.01 in, not 0 in.
+  return formatUSNumber(v, wholeOnly || v >= 10 ? 0 : v < 0.05 ? 2 : 1);
 }
 
 /** Both ends of a range share one treatment: round only when both are round. */
@@ -624,8 +643,9 @@ function convertPair(n1: string, n2: string, factor: number, wholeOnly = false):
   const v1 = parseLooseNum(n1) * factor;
   const v2 = parseLooseNum(n2) * factor;
   // Both ends round, and neither small enough to keep a decimal (see convertFigure).
-  if (isRoundMetric(n1) && isRoundMetric(n2) && (wholeOnly || Math.min(v1, v2) >= 2)) return [convertFigure(n1, factor, wholeOnly), convertFigure(n2, factor, wholeOnly)];
-  const digits = !wholeOnly && Math.max(v1, v2) < 10 ? 1 : 0;
+  if (isRoundMetric(n1) && isRoundMetric(n2) && (wholeOnly || Math.min(v1, v2) >= 2) && roundTwoSignificant(v1) !== roundTwoSignificant(v2)) return [convertFigure(n1, factor, wholeOnly), convertFigure(n2, factor, wholeOnly)];
+  // A tenth also when whole numbers would read "6–6 in".
+  const digits = (!wholeOnly && Math.max(v1, v2) < 10) || Math.round(v1) === Math.round(v2) ? 1 : 0;
   return [formatUSNumber(v1, digits), formatUSNumber(v2, digits)];
 }
 
@@ -646,7 +666,14 @@ function roughHundredsOfMetresInFeet(quantity: string, modifier: string): string
   return `about a thousand${modifier} feet`;
 }
 
+/** "5–6", "5 to 6", "5 or 6": words keep their spaces, dashes do not. */
+const joinRange = (sep: string): string => (/^[a-z]/i.test(sep) ? ` ${sep.toLowerCase()} ` : sep);
+
 function localizeDistanceProse(text: string): string {
+  // Sea-level trends: "−0.14 ± 0.28 mm a year" needs thousandths of an inch.
+  text = text.replace(/([-\u2212]?\d+(?:\.\d+)?) ?\u00b1 ?(\d+(?:\.\d+)?) ?mm\b/g, (_m, n: string, err: string) =>
+    `${formatLocalizedDecimal(mmToIn(parseSigned(n)), false, 3)} \u00b1 ${formatLocalizedDecimal(mmToIn(parseSigned(err)), false, 3)} in`);
+
   // --- Hyphenated adjectival forms ---
   //
   // Prose uses a hyphen-bound spelled-out unit as a modifier: "980-meter-high
@@ -704,15 +731,15 @@ function localizeDistanceProse(text: string): string {
   // spelled-out quantities ("a thousand hectares", "a 1,300-hectare spit").
   text = swapKeepCase(text, 
     /\b(\d+(?:,\d{3})*(?:\.\d+)?)\s*-\s*hectares?\b/gi,
-    (_m, n: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105))}-acre`,
+    (_m, n: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105), 1)}-acre`,
   );
   text = swapKeepCase(text, 
     /\b(\d+(?:,\d{3})*(?:\.\d+)?)(\+?)\s*(?:hectares?|ha\b)/gi,
-    (_m, n: string, plus: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105))}${plus} acres`,
+    (_m, n: string, plus: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105), 1)}${plus} acres`,
   );
   text = swapKeepCase(text, 
     /\b(\d+(?:,\d{3})*(?:\.\d+)?)(\+?)\s*(?:square\s+kilomet(?:er|re)s?\b|sq\.?\s*km\b|km²|km2\b)/gi,
-    (_m, n: string, plus: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 0.386102))}${plus} square miles`,
+    (_m, n: string, plus: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 0.386102), 1)}${plus} square miles`,
   );
   text = swapKeepCase(text, /\b(thousands|hundreds|tens)(\s+of\s+thousands)?\s+of\s+hectares\b/gi, (_m, q: string, t?: string) => `${q}${t ?? ""} of acres`);
   text = swapKeepCase(text, /\b(thousands|hundreds)\s+of\s+square\s+kilomet(?:er|re)s\b/gi, (_m, q: string) => `${q} of square miles`);
@@ -726,7 +753,7 @@ function localizeDistanceProse(text: string): string {
   });
   text = swapKeepCase(text, 
     /\b(\d+(?:,\d{3})*)\s+hectares\b/gi,
-    (_m, n: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105))} acres`,
+    (_m, n: string) => `${formatUSNumber(roundAreaForProse(parseLooseNum(n) * 2.47105), 1)} acres`,
   );
 
   // Mass: tonnes → US tons, kilograms handled separately below.
@@ -849,19 +876,17 @@ function localizeDistanceProse(text: string): string {
   // Spelled-out ranges BEFORE singular spelled-out units so "3–6 meters"
   // becomes "10–20 feet" rather than orphaning the first endpoint.
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s+met(?:er|re)s?\b/gi,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s+met(?:er|re)s?\b/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 3.28084, true);
-      return `${a1}${joiner}${a2} feet`;
+      return `${a1}${joinRange(sep)}${a2} feet`;
     }
   );
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s+kilomet(?:er|re)s?\b/gi,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s+kilomet(?:er|re)s?\b/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 0.621371);
-      return `${a1}${joiner}${a2} miles`;
+      return `${a1}${joinRange(sep)}${a2} miles`;
     }
   );
 
@@ -887,11 +912,10 @@ function localizeDistanceProse(text: string): string {
 
   // km/h or kph → mph (do this FIRST so bare "km" doesn't eat the "km" of "km/h")
   text = text.replace(
-    /(\d+(?:[,.]\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:[,.]\d+)?)\s*(?:km\/h|kph|km\s*\/\s*h)\b/gi,
+    /(\d+(?:[,.]\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:[,.]\d+)?)\s*(?:km\/h|kph|km\s*\/\s*h)\b/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = /^(?:to|and)$/i.test(sep) ? ` ${sep.toLowerCase()} ` : sep;
       const mph = (n: string) => formatUSNumber(parseLooseNum(n) * 0.621371, parseLooseNum(n) < 10 ? 1 : 0);
-      return `${mph(n1)}${joiner}${mph(n2)} mph`;
+      return `${mph(n1)}${joinRange(sep)}${mph(n2)} mph`;
     },
   );
   text = text.replace(/(\d+(?:[,.]\d+)?)(\+?)\s*(?:km\/h|kph|km\s*\/\s*h)\b/gi, (_m, n: string, plus: string) => {
@@ -903,27 +927,24 @@ function localizeDistanceProse(text: string): string {
   // "20-40 cm", "1500 and 2500 m". Convert both endpoints before the
   // single-unit passes so the first number cannot be orphaned.
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*km\b(?!\/)/gi,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*km\b(?!\/)/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 0.621371);
-      return `${a1}${joiner}${a2} mi`;
+      return `${a1}${joinRange(sep)}${a2} mi`;
     }
   );
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*mm\b(?![a-zA-Z])/gi,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*mm\b(?![a-zA-Z])/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 1 / 25.4);
-      return `${a1}${joiner}${a2} in`;
+      return `${a1}${joinRange(sep)}${a2} in`;
     }
   );
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*cm\b(?![a-zA-Z])/gi,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*cm\b(?![a-zA-Z])/gi,
     (_m, n1: string, sep: string, n2: string) => {
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 1 / 2.54);
-      return `${a1}${joiner}${a2} in`;
+      return `${a1}${joinRange(sep)}${a2} in`;
     }
   );
 
@@ -952,7 +973,7 @@ function localizeDistanceProse(text: string): string {
   // and 2500 m"), etc. Run BEFORE the bare-m handler so we consume both
   // numbers as a range.
   text = text.replace(
-    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*m\b(?![/²³^])/g,
+    /(\d+(?:,\d{3})*(?:\.\d+)?)\s*([\u2013\u2014-]|to|and|or)\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*m\b(?![/²³^])/g,
     (match, n1: string, sep: string, n2: string, offset: number, full: string) => {
       const before = full.substring(Math.max(0, offset - 80), offset).toLowerCase();
       const after = full.substring(offset + match.length, offset + match.length + 64).toLowerCase();
@@ -961,9 +982,8 @@ function localizeDistanceProse(text: string): string {
         /\b(stratus|layer|peaks?|crest|ridge|summit|plateau|depth|rise|rising|drop|higher|lower|snow|snowfall|annually|elevation|altitude|band|belt|relief|dunes?|bluffs?|horizontal)\b/.test(after) ||
         /^\s*(?:above|a\.?s\.?l\.?|up|down|below|deep|high|tall|long|wide|thick)\b/.test(after);
       if (!elevationy) return match;
-      const joiner = sep === "to" || sep.toLowerCase() === "and" ? ` ${sep.toLowerCase()} ` : sep;
       const [a1, a2] = convertPair(n1, n2, 3.28084, true);
-      return `${a1}${joiner}${a2} ft`;
+      return `${a1}${joinRange(sep)}${a2} ft`;
     }
   );
 
@@ -1029,6 +1049,8 @@ function localizeDistanceProse(text: string): string {
 
   // "16 in in December" → "16 inches in December".
   text = text.replace(/(\d) in in\b/g, "$1 inches in");
+  // "1 inches" → "1 inch"; "0.5–1 inches" keeps its plural.
+  text = text.replace(/(?<![\d.,\u2013-])1 (inch|acre|mile|square mile)e?s\b/g, "1 $1");
 
   return text;
 }

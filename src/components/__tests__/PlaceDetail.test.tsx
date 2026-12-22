@@ -883,6 +883,8 @@ describe("PlaceDetail evidence hierarchy", () => {
     expect(evidence).toHaveTextContent(/How to read this profile/);
     expect(evidence).toHaveTextContent(/editorial/i);
 
+    // The chapter intro promises the data export, so it shows before the panel is opened.
+    expect(within(evidence).getByRole("button", { name: /Download this profile's data/ })).toBeInTheDocument();
     const toggle = screen.getByRole("button", { name: /How to read this profile/i });
     expect(toggle).toHaveAttribute("aria-expanded", "false");
     fireEvent.click(toggle);

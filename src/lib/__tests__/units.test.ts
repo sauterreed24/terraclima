@@ -504,3 +504,73 @@ describe("localizeProse: agreement, rises and rates are differences (round 28)",
     expect(localizeProse("afternoons rising from about 29°C in March", "F", "imperial")).toBe("afternoons rising from about 84°F in March");
   });
 });
+
+describe("localizeProse: swings, gaps and rates are differences; readings are not (round 31)", () => {
+  // Real sentences from the atlas, each once shown with the wrong kind of figure
+  // ("a day–night swing of only about 45°F", "June afternoons average about 61°F").
+  it.each([
+    ["the day–night swing is only about 4–6 °C.", "the day–night swing is only about 7–11°F."],
+    ["nights fall to about 14 °C, an 18 °C swing;", "nights fall to about 57°F, a 32°F swing;"],
+    ["summer day–night swing is only about 6 °C and it sees about three days a year above 35 °C", "summer day–night swing is only about 11°F and it sees about three days a year above 95°F"],
+    ["its difference between the warmest and coldest months is about 26°C against about 33°C at Tower", "its difference between the warmest and coldest months is about 47°F against about 59°F at Tower"],
+    ["a seasonal temperature range of about 26°C, against about 33°C at Tower", "a seasonal temperature range of about 47°F, against about 59°F at Tower"],
+    ["temperature differences of as much as about 14 °C outside the area", "temperature differences of as much as about 25°F outside the area"],
+    ["Afternoons near 17 °C and nights near 10 °C, a day–night swing of only about 7 °C, small for summer.", "Afternoons near 63°F and nights near 50°F, a day–night swing of only about 13°F, small for summer."],
+    ["afternoon and night differ by about 16 °C in summer and 19 °C in winter.", "afternoon and night differ by about 29°F in summer and 34°F in winter."],
+    ["the gap averages about 16 °C in summer and 19 °C in winter", "the gap averages about 29°F in summer and 34°F in winter"],
+    ["afternoons near 32 °C and a day–night swing near 18 °C in the dry air", "afternoons near 90°F and a day–night swing near 32°F in the dry air"],
+    ["the summer day–night swing is close to 18 °C, against about 9 °C in winter", "the summer day–night swing is close to 32°F, against about 16°F in winter"],
+    ["That difference of about 5 °C matches the park’s own", "That difference of about 9°F matches the park’s own"],
+    ["a usual difference of about 3–4 °C, with frost", "a usual difference of about 5–7°F, with frost"],
+    ["a difference of about 3–4 °C on an average night and as much as about 6 °C, with frost", "a difference of about 5–7°F on an average night and as much as about 11°F, with frost"],
+    ["The standard lapse rate of about 6.5 °C per km would explain only about 5 °C of that gap;", "The standard lapse rate of about 3.6°F per 1,000 ft would explain only about 9°F of that gap;"],
+    ["That gap of 7–8 °C is more than the roughly 5 °C that the standard lapse rate would give", "That gap of 13–14°F is more than the roughly 9°F that the standard lapse rate would give"],
+    ["in winter the swing is about 16 °C, from near 7 °C in the afternoon to near −9 °C before dawn", "in winter the swing is about 29°F, from near 45°F in the afternoon to near 16°F before dawn"],
+    ["the summer day-night swing averages about 17 °C.", "the summer day-night swing averages about 31°F."],
+    ["The 21 °C summer swing is in the record", "The 38°F summer swing is in the record"],
+    ["faster than the 1.5°C rise in the surrounding air", "faster than the 2.7°F rise in the surrounding air"],
+    ["coldest and warmest months average about 37 °C apart in the atlas record, against about 12 °C at Sitka.", "coldest and warmest months average about 67°F apart in the atlas record, against about 22°F at Sitka."],
+    ["Alaska warmed about 1.7 °C over the past 60 years and about 3.3 °C in winter", "Alaska warmed about 3°F over the past 60 years and about 6°F in winter"],
+    ["a cooling of 2–3 °C for every 300 m climbed", "a cooling of 4–5°F for every 980 ft climbed"],
+    ["the warmest month averages only about 6 °C more than the coldest", "the warmest month averages only about 11°F more than the coldest"],
+    ["the grid ran summer afternoons about 2 °C warm on this fog coast", "the grid ran summer afternoons about 4°F warm on this fog coast"],
+    ["summer air that cools by 12 or 13°C overnight", "summer air that cools by 22 or 23°F overnight"],
+  ])("difference: %s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+
+  it.each([
+    ["June afternoons average about 34°C below the Huachuca Mountains.", "June afternoons average about 93°F below the Huachuca Mountains."],
+    ["April afternoons average about 12 °C with nights just below freezing", "April afternoons average about 54°F with nights just below freezing"],
+    ["by October afternoons are down to about 10 °C and nights about −4 °C", "by October afternoons are down to about 50°F and nights about 25°F"],
+    ["afternoons are down to 24 to 25°C.", "afternoons are down to 75 to 77°F."],
+    ["a temperature of −43.9 °C with gusts above 160 km/h produced a wind chill of −77.8 °C, a record", "a temperature of −47°F with gusts above 99 mph produced a wind chill of −108°F, a record"],
+    ["The grid’s coldest night of an average year (about 10 °C) sits just above the USDA range", "The grid’s coldest night of an average year (about 50°F) sits just above the USDA range"],
+    ["its record low of −36.1 °C is milder than", "its record low of −33°F is milder than"],
+    ["The difference appears on the extreme nights: the station has seen −3°C in July and −33°C in January", "The difference appears on the extreme nights: the station has seen 27°F in July and −27°F in January"],
+    ["Summer afternoons near 30 °C cool to about 14 °C", "Summer afternoons near 86°F cool to about 57°F"],
+  ])("reading: %s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+
+  it.each([
+    ["the lowland highs run about 11°C above the Cloudcroft record", "the lowland highs run about 20°F above the Cloudcroft record"],
+    ["about 10 °F (10 °C) cooler at the top", "about 10 °F (18°F) cooler at the top"],
+  ])("still a difference: %s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+});
+
+describe("localizeProse: small figures keep enough digits (round 31)", () => {
+  it.each([
+    ["About 0.3–0.6 °C of warming", "About 0.5–1.1°F of warming"],
+    ["nearly flat since 1925 (−0.14 ± 0.28 mm a year)", "nearly flat since 1925 (−0.006 ± 0.011 in a year)"],
+    ["Rain tapers to about 25 millimetres in May", "Rain tapers to about 1 inch in May"],
+    ["with just 0.25 mm.", "with just 0.01 in."],
+    ["each bring about 140–150 mm of rain", "each bring about 5.5–5.9 in of rain"],
+    ["about 0.6 hectares", "about 1.5 acres"],
+    ["for 5 or 6 km downstream", "for 3.1 or 3.7 mi downstream"],
+  ])("%s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+});

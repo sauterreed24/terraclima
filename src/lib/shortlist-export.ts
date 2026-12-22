@@ -30,6 +30,7 @@ import { getAnnualPrecipMm, meanAnnualHumidityPct, meanAnnualSunshinePct, meanJa
 import { ATLAS_EDITORIAL_SNAPSHOT, CLIMATE_NORMALS_PERIOD } from "./atlas-metadata";
 import { PLACES } from "../data/places";
 import { assessLiveFit, rankLiveFit } from "./live-fit";
+import { climateDataBasis } from "./climate-data-basis";
 import { rankingOptionLabel } from "./ranking-options";
 import { rankPlaces, type RankingProfile } from "./scoring";
 import { COMPARE_LIMIT } from "./app-url";
@@ -184,6 +185,8 @@ const RANKING_COLUMNS: readonly ExportColumn[] = [
 
 const PERIOD_COLUMNS: readonly ExportColumn[] = [
   { csv: "climate_normals_period", json: "climateNormalsPeriod", about: "Years the climate averages cover.", value: () => CLIMATE_NORMALS_PERIOD },
+  { csv: "climate_basis", json: "climateBasis", about: "How the climate figures were checked: \"station-checked\" = corrected to a weather station beside the place; \"checked, with caveats\" = nearby stations differ for a known reason; \"grid estimate\" = no station near enough to check against.", value: p => climateDataBasis(p).label },
+  { csv: "climate_data_confidence", json: "climateDataConfidence", about: "Confidence in the climate figures: high, moderate or low.", value: p => p.climateDataConfidence ?? null },
 ];
 
 /**
@@ -486,7 +489,7 @@ export function exportShortlistAsMarkdown(
   } else {
     for (const row of rows) {
       const place = row.place;
-      const bestWindow = getBestMonths(place, "C").find(window => window.kind === "good");
+      const bestWindow = pickVisitWindow(getBestMonths(place, "F"));
       const location = [place.region, countryLabel(place.country)].filter(Boolean).join(", ");
       lines.push(`### ${row.rank}. ${place.name}`);
       lines.push("");
@@ -501,7 +504,7 @@ export function exportShortlistAsMarkdown(
       lines.push(`- Why visit: ${row.bestFor}`);
       lines.push(`- Check first: ${row.watch}`);
       lines.push(
-        `- Scores: live-here fit ${row.liveFitScore}/100; felt comfort ${row.comfortScore}/100; ` +
+        `- Scores: live-here fit ${row.liveFitScore}/100 (no must-haves applied); felt comfort ${row.comfortScore}/100; ` +
         `overall risk ${row.riskLoad}/100; growability ${row.growability}/100; cost and access ${row.livedEase}/100.`,
       );
       lines.push(`- Profile: ${ctx.appUrl}?p=${encodeURIComponent(place.id)}`);
