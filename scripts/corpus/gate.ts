@@ -56,6 +56,7 @@ export function gateFailures(entry: any): string[] {
   atLeast("citations with a specific page URL", cites.filter((c: any) => isSpecificUrl(c.url)).length, 6);
   atLeast("climateChange.keyShifts", (pr.climateChange?.keyShifts ?? []).length, 3);
   atLeast("confidenceNotes words", words(pr.confidenceNotes), 20);
+  if (!["low", "moderate", "high"].includes(p.confidence)) f.push(`confidence is "${p.confidence}" (want low, moderate or high)`);
   if (h.why !== undefined) atLeast("history.why words (the overview mechanism essay)", words(h.why), 70);
   atLeast("history paragraphs", (h.history ?? []).length, 3);
   atLeast("history deep paragraphs", (h.deep ?? []).length, 3);

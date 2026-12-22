@@ -70,11 +70,8 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
   });
 
   it("the registry puts back exactly what the full list has", () => {
-    // One stock source note is corrected on the way to the reader.
     PLACES.forEach((p, i) => {
-      const full = PLACES_FULL[i]!;
-      const shown = full;
-      expect(values(withProfileExtras(p)), p.id).toEqual(values(shown));
+      expect(values(withProfileExtras(p)), p.id).toEqual(values(PLACES_FULL[i]!));
     });
   });
 
