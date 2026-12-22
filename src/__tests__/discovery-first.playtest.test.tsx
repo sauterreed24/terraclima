@@ -60,7 +60,7 @@ describe("Discovery-first playtest", () => {
 
     expect(screen.getByRole("heading", { name: `${PLACES.length} places with unusual local climates` })).toBeInTheDocument();
     expect(document.querySelector(".tc-map-stage__caption strong")).toHaveTextContent("Most unique · top 5");
-    expect(screen.getByRole("button", { name: "Open a random place from the current list (R)" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "More actions" })).toBeInTheDocument();
     openHeroMoreMenu();
     expect(screen.getByRole("button", { name: "Show a summary of the top places, plus livability panels" })).toBeInTheDocument();
@@ -77,7 +77,7 @@ describe("Discovery-first playtest", () => {
     try {
       renderApp();
 
-      fireEvent.click(screen.getByRole("button", { name: "Open a random place from the current list (R)" }));
+      fireEvent.click(screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" }));
 
       await screen.findByRole("button", { name: "Close profile" }, { timeout: TIMEOUT });
       // Lazy PlaceDetail body: wait for mechanism heading before asserting guide.
@@ -102,7 +102,7 @@ describe("Discovery-first playtest", () => {
     try {
       renderApp();
 
-      fireEvent.click(screen.getByRole("button", { name: "Open a random place from the current list (R)" }));
+      fireEvent.click(screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" }));
       await screen.findByRole("button", { name: "Close profile" }, { timeout: TIMEOUT });
 
       await screen.findByRole("heading", { name: "What shapes the climate here" }, { timeout: TIMEOUT });

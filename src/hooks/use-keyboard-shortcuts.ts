@@ -10,6 +10,27 @@
 
 import { useEffect, useRef } from "react";
 
+const LETTER_KEYS_STORAGE_KEY = "terraclima:letter-keys";
+/** Holds the choice for this visit where the browser refuses storage. */
+let letterKeysThisVisit = true;
+
+/**
+ * Whether the single-key shortcuts (letters, / and ?) act. Readers who dictate
+ * or whose screen reader passes keys through can turn them off in the
+ * shortcuts list (WCAG 2.1.4). Escape and Ctrl/Cmd+K always work.
+ */
+export function letterKeysOn(): boolean {
+  try { return window.localStorage.getItem(LETTER_KEYS_STORAGE_KEY) !== "off" && letterKeysThisVisit; } catch { return letterKeysThisVisit; }
+}
+
+export function setLetterKeysOn(on: boolean): void {
+  letterKeysThisVisit = true;
+  try {
+    if (on) window.localStorage.removeItem(LETTER_KEYS_STORAGE_KEY);
+    else window.localStorage.setItem(LETTER_KEYS_STORAGE_KEY, "off");
+  } catch { letterKeysThisVisit = on; }
+}
+
 export type ShortcutView = "explorer" | "trips" | "collections" | "learn";
 
 export interface KeyboardShortcutDeps {
@@ -120,7 +141,7 @@ export function useKeyboardShortcuts(deps: KeyboardShortcutDeps): void {
       );
       // Cmd/Ctrl+K is a deliberately global shortcut — let it through even
       // when a text input has focus.
-      if (!isCmdK && inTextEntry) return;
+      if (!isCmdK && (inTextEntry || !letterKeysOn())) return;
 
       // Help and the bookmark toggle stay available even while a modal owns the
       // screen, but still avoid hijacking text entry.

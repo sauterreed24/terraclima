@@ -87,6 +87,23 @@ describe("detail scroll spy", () => {
     expect(scrollTo).toHaveBeenCalled();
   });
 
+  it("moves focus to the section heading or its summary only when asked", () => {
+    const root = document.createElement("div");
+    root.dataset.placeDetail = "true";
+    root.scrollTo = vi.fn() as unknown as typeof root.scrollTo;
+    root.innerHTML = `<section id="pd-risk"><h3>Climate risk</h3><a href="#x">Source</a></section>
+      <details id="pd-signature"><summary><h3>Climate basics</h3></summary></details>`;
+    document.body.append(root);
+
+    scrollDetailRootToSection("pd-risk");
+    expect(document.activeElement).toBe(document.body);
+    scrollDetailRootToSection("pd-risk", { focus: true });
+    expect(document.activeElement).toBe(root.querySelector("#pd-risk h3"));
+    scrollDetailRootToSection("pd-signature", { focus: true });
+    // jsdom does not treat a summary as focusable by default; browsers do.
+    expect(document.activeElement).toBe(root.querySelector("summary"));
+  });
+
   it("does not wrap a non-details section in an open details", () => {
     const section = document.createElement("section");
     section.id = "pd-risk";

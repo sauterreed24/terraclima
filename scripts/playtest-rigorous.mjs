@@ -203,7 +203,7 @@ async function main() {
   }, "back-to-close", async (page) => {
     await page.goto(`${BASE}/`, { waitUntil: "domcontentloaded", timeout: 30000 });
     await page.waitForSelector("h1", { timeout: 15000 });
-    const surprise = page.getByRole("button", { name: /Open a random place|Surprise/i }).first();
+    const surprise = page.getByRole("button", { name: /Surprise me/i }).first();
     if (!(await surprise.count())) {
       findings.push({ label: "back-to-close", kind: "no-surprise" });
       return;

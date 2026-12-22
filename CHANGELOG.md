@@ -42,6 +42,16 @@ All notable changes to Terraclima are tracked here.
 - **Spelling and languages:** “ashville” finds Asheville. French names of provinces, Mexique, Estados Unidos and Ciudad de México work, and a few common Spanish and French words (nieve, costa) offer the English one.
 - **On phones:** typing shrinks the intro and shows a button to the results. When nothing matches, the way out sits under the search box, clear of the Filters button. The menu lists your saved places.
 
+### Easier to read, and easier to use from the keyboard
+
+- **Bigger small text on phones:** labels on cards, profiles and Compare are now at least 12 px, where some were 9 or 10. Text drawn inside charts and the map keeps its size.
+- **Close and Save stay in reach:** the “On this page” bar in a profile now has both, wherever you are in it.
+- **Compare tells you what changed:** when a fifth place replaces the first, the Compare bar says so and offers Undo. Screen readers now hear every place added or removed.
+- **Surprise me opens at the top** of the place’s profile, with its name and picture, instead of partway down.
+- **Keyboard focus:** the focus outline is much stronger in both themes. “On this page” links move you into the section. Closing a profile, the shortcuts list or a Compare column puts you back where you were. The filter sheet and the Export menu no longer hide the item you are on.
+- **Turn off single-key shortcuts:** the shortcuts list (press ? or use the menu) has a switch. Esc and Ctrl/Cmd+K always work.
+- **Units and empty rows:** chapter titles in a profile now use the same units as the text, and the chill hours row appears only where there is a figure.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.

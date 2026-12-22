@@ -49,7 +49,7 @@ describe("ClimateTripsView", () => {
 
     expect(firstCard).not.toBeNull();
     const filterButton = within(firstCard as HTMLElement).getByRole("button", {
-      name: `Show only the stops of ${firstTheme.title} in the atlas`,
+      name: `Show on map: only the stops of ${firstTheme.title}`,
     });
     expect(filterButton).toHaveAttribute("title", filterButton.getAttribute("aria-label"));
     fireEvent.click(filterButton);

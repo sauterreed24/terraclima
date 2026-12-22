@@ -12,7 +12,7 @@ import { FootprintPanel } from "./components/FootprintPanel";
 import { useElementIsolation } from "./hooks/use-element-isolation";
 import { useFocusTrap } from "./hooks/use-focus-trap";
 import { CompareBar } from "./components/explorer/CompareBar";
-import { useKeyboardShortcuts } from "./hooks/use-keyboard-shortcuts";
+import { letterKeysOn, useKeyboardShortcuts } from "./hooks/use-keyboard-shortcuts";
 import { useMediaQuery } from "./hooks/use-media-query";
 import { PLACES, PLACES_BY_ID, PLACE_COUNTS, resolvePlaceId, warmPlaceSearchIndex } from "./data/places";
 import { COLLECTION_BY_ID } from "./data/collections";
@@ -144,6 +144,12 @@ const CURATED_SET_BY_ID = {
 function placeForId(id: string): Place | undefined {
   const canonical = resolvePlaceId(id);
   return canonical ? PLACES_BY_ID[canonical] : undefined;
+}
+
+/** The first usable button with this exact accessible name: finds a control again after it remounts. */
+function buttonLabelled(label: string | null): HTMLButtonElement | null {
+  if (!label) return null;
+  return [...document.querySelectorAll("button")].find(b => b.getAttribute("aria-label") === label && !b.disabled) ?? null;
 }
 
 function isPlace(p: Place | undefined): p is Place {
@@ -394,7 +400,6 @@ export default function App() {
     typeof window !== "undefined" && window.location.search.includes("saved=") ? window.location.search : "");
   const [recentIds, setRecentIds] = useState<readonly string[]>(() => loadRecentPlaces());
   const [animatePlaceDetailEntry, setAnimatePlaceDetailEntry] = useState(false);
-  const [placeEntryIntent, setPlaceEntryIntent] = useState<"surprise" | null>(null);
   // Theme preference (auto/light/dark). URL ?theme=... wins on first paint;
   // otherwise we read the last explicit choice from localStorage; otherwise
   // default to "auto" so the OS preference drives the resolved theme.
@@ -409,8 +414,10 @@ export default function App() {
   /** One-shot transient feedback for actions like pressing R on an empty pool or hitting the compare cap. */
   const [transientFeedback, setTransientFeedback] = useState<string | null>(null);
   const { shareStatus, shareFallbackUrl, copyCurrentView, resetShareStatus } = useShareStatus();
-  /** Latest place id to be auto-evicted from compare so the feedback can name it. */
-  const [evictedComparePlaceId, setEvictedComparePlaceId] = useState<string | null>(null);
+  /** What last changed in Compare: read out, and shown with Undo when a full set dropped a place. */
+  const [compareNote, setCompareNote] = useState<{ text: string; undo?: Set<string> } | null>(null);
+  const announcedCompareIdsRef = useRef(compareIds);
+  const undoingCompareRef = useRef(false);
   /** Hide the "?" first-run pulse once the user has seen / opened it. */
   const [shortcutsSeen, setShortcutsSeen] = useState<boolean>(() => {
     if (typeof window === "undefined") return true;
@@ -501,6 +508,9 @@ export default function App() {
   const footerRegionRef = useRef<HTMLDivElement>(null);
   /** Reference to the trigger that opened the place detail, so we can return focus on close. */
   const detailTriggerRef = useRef<HTMLElement | null>(null);
+  const detailTriggerLabelRef = useRef<string | null>(null);
+  const detailTriggerCardRef = useRef<string | undefined>(undefined);
+  const lastDetailIdRef = useRef<string | null>(null);
   /** Tracks whether a profile was actually open so first paint never steals focus. */
   const detailWasOpenRef = useRef(Boolean(initialAppState.placeId));
   const historyCloseFallbackRef = useRef<number | null>(null);
@@ -1238,10 +1248,7 @@ export default function App() {
       }
       ns.add(id);
       if (ns.size > COMPARE_LIMIT) {
-        const arr = [...ns];
-        const dropped = arr[0];
-        if (dropped) setEvictedComparePlaceId(dropped);
-        return new Set(arr.slice(arr.length - COMPARE_LIMIT));
+        return new Set([...ns].slice(-COMPARE_LIMIT));
       }
       return ns;
     });
@@ -1261,10 +1268,9 @@ export default function App() {
       ns.add(id);
       return ns;
     });
-    setEvictedComparePlaceId(replaceId);
   }, [toggleCompare]);
 
-  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null; entryIntent?: "surprise" | null }) => {
+  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null }) => {
     // An Enter still waiting for search text must not replace this choice later.
     pendingSearchSubmitRef.current = null;
     preloadPlaceDetail();
@@ -1282,19 +1288,16 @@ export default function App() {
       } else if (typeof document !== "undefined") {
         detailTriggerRef.current = (document.activeElement as HTMLElement | null) ?? null;
       }
+      detailTriggerLabelRef.current = detailTriggerRef.current?.getAttribute("aria-label") ?? null;
+      detailTriggerCardRef.current = detailTriggerRef.current?.dataset?.openPlace;
     }
     const canonical = resolvePlaceId(id);
     if (canonical) {
       setRecentIds(recordRecentPlace(canonical));
     }
-    setPlaceEntryIntent(opts?.entryIntent ?? null);
     setAnimatePlaceDetailEntry(true);
     // Prefer the canonical id so shared ?p= URLs never keep retired aliases.
     setSelectedId(canonical ?? id);
-  }, []);
-
-  const consumePlaceEntryIntent = useCallback(() => {
-    setPlaceEntryIntent(null);
   }, []);
 
   const focusMainContentNextFrame = useCallback(() => {
@@ -1486,27 +1489,51 @@ export default function App() {
     pendingHistoryCloseRef.current = null;
   }, []);
 
-  // Return focus after the detail panel closes. In-app opens go back to their
-  // launcher; shared profile links have no launcher, so land on main content.
+  // Return focus after the detail panel closes: to the launcher, or its
+  // remounted copy (a hop between profiles scrolls the list and unmounts the
+  // card that started it). Failing that (shared links have no launcher), to the
+  // closed place's own card, then to main content.
   useEffect(() => {
     if (selectedId !== null) {
       detailWasOpenRef.current = true;
+      lastDetailIdRef.current = selectedId;
       return;
     }
     if (!detailWasOpenRef.current) return;
     detailWasOpenRef.current = false;
     const trigger = detailTriggerRef.current;
-    const target =
-      trigger && trigger.isConnected && trigger !== document.body
-        ? trigger
-        : document.getElementById("main-content");
-    if (!target) return;
-    const restoreFocus = () => {
-      try { target.focus({ preventScroll: true }); } catch { /* noop */ }
+    const triggerLabel = detailTriggerLabelRef.current;
+    const triggerCard = detailTriggerCardRef.current;
+    detailTriggerRef.current = null;
+    detailTriggerLabelRef.current = null;
+    // By id, not by label: two places are called Durango.
+    const card = (id: string | null | undefined) =>
+      id ? document.querySelector<HTMLElement>(`[data-open-place="${id}"]`) : null;
+    const restoreFocus = (settled: boolean) => {
+      const active = document.activeElement;
+      if (active && active !== document.body) return;
+      const main = document.getElementById("main-content");
+      const targets = [
+        trigger?.isConnected && trigger !== document.body ? trigger : null,
+        triggerCard ? card(triggerCard) : buttonLabelled(triggerLabel),
+        ...(settled ? [card(lastDetailIdRef.current), main] : []),
+      ];
+      // The next one, if this one is hidden (a launcher in a closed panel).
+      for (const target of targets) {
+        if (!target) continue;
+        target.focus({ preventScroll: true });
+        if (document.activeElement !== target) continue;
+        if (target !== trigger && target !== main) target.scrollIntoView?.({ block: "nearest" });
+        return;
+      }
     };
-    restoreFocus();
-    const id = window.requestAnimationFrame(restoreFocus);
-    return () => window.cancelAnimationFrame(id);
+    restoreFocus(false);
+    const rafId = window.requestAnimationFrame(() => restoreFocus(false));
+    const timers = [120, 240].map(ms => window.setTimeout(() => restoreFocus(ms === 240), ms));
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      timers.forEach(window.clearTimeout);
+    };
   }, [selectedId]);
 
   // Auto-clear transient feedback after 4s (5s is too long, 3s too short for
@@ -1517,15 +1544,37 @@ export default function App() {
     return () => window.clearTimeout(t);
   }, [transientFeedback]);
 
-  // When the compare cap auto-evicts a place, surface a feedback strip naming it.
+  // Say what changed in Compare. Compare itself reads out its new count, so
+  // while it is open only a swap is worth a message.
   useEffect(() => {
-    if (!evictedComparePlaceId) return;
-    const place = PLACES_BY_ID[evictedComparePlaceId];
-    setTransientFeedback(
-      `Compare holds ${COMPARE_LIMIT} places, so ${place?.name ?? "the oldest"} was replaced with the new pick.`,
-    );
-    setEvictedComparePlaceId(null);
-  }, [evictedComparePlaceId]);
+    const prev = announcedCompareIdsRef.current;
+    announcedCompareIdsRef.current = compareIds;
+    const added = [...compareIds].filter(id => !prev.has(id));
+    const removed = [...prev].filter(id => !compareIds.has(id));
+    if (added.length + removed.length === 0) return;
+    const undoing = undoingCompareRef.current;
+    undoingCompareRef.current = false;
+    const name = (ids: string[]) => PLACES_BY_ID[ids[0]!]?.name ?? "That place";
+    const count = compareIds.size;
+    if (added.length === 1 && removed.length === 1 && count === COMPARE_LIMIT) {
+      setCompareNote(undoing
+        ? { text: `${name(added)} is back in Compare.` }
+        : { text: `Compare holds ${COMPARE_LIMIT} places, so ${name(removed)} was replaced with ${name(added)}.`, undo: prev });
+    } else if (compareOpen || added.length + removed.length > 1) {
+      setCompareNote(count === 0 ? { text: "Comparison cleared." } : null);
+    } else if (added.length) {
+      const hint = selectedId === null && letterKeysOn() ? " Press V to open it." : "";
+      setCompareNote({ text: `${name(added)} added to Compare, ${count} of ${COMPARE_LIMIT}.${hint}` });
+    } else {
+      setCompareNote({ text: `${name(removed)} removed from Compare, ${count} left.` });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only a change of the set is news
+  }, [compareIds]);
+  const undoCompareSwap = useCallback(() => {
+    if (!compareNote?.undo) return;
+    undoingCompareRef.current = true;
+    setCompareIds(compareNote.undo);
+  }, [compareNote]);
 
   const compareBarNames = useMemo(
     () => activeComparePlaces.map(place => place.name),
@@ -1533,11 +1582,11 @@ export default function App() {
   );
   const clearCompare = useCallback(() => {
     setCompareIds(prev => (prev.size === 0 ? prev : new Set()));
-    setTransientFeedback("Comparison cleared.");
     focusMainContentNextFrame();
   }, [focusMainContentNextFrame]);
 
   const openCompare = useCallback((opts?: { trigger?: HTMLElement | null }) => {
+    setCompareNote(null);
     preloadCompareView();
     if (opts?.trigger) {
       compareTriggerRef.current = opts.trigger;
@@ -1871,7 +1920,7 @@ export default function App() {
   const pickRandomPlace = useCallback((opts?: { trigger?: HTMLElement | null }): boolean => {
     const id = pickSurprisePlaceId(rankedRef.current, recentIds);
     if (!id) return false;
-    openPlace(id, { ...opts, entryIntent: "surprise" });
+    openPlace(id, opts);
     return true;
   }, [openPlace, recentIds]);
 
@@ -1904,10 +1953,7 @@ export default function App() {
       const label = shortcutsTriggerLabelRef.current;
       const target = trigger?.isConnected
         ? trigger
-        : label
-        ? [...document.querySelectorAll<HTMLButtonElement>("button")]
-          .find(button => button.getAttribute("aria-label") === label && !button.disabled)
-        : null;
+        : buttonLabelled(label);
       if (!target) return;
       try { target.focus({ preventScroll: true }); } catch { /* noop */ }
     };
@@ -1938,7 +1984,13 @@ export default function App() {
     selectedId,
     explorerDockLg,
     setView: setViewFluid,
-    setShowShortcuts,
+    // The ? key goes through the same open and close as the buttons, so focus
+    // returns to the control the reader was on.
+    setShowShortcuts: next => {
+      const open = typeof next === "function" ? next(showShortcuts) : next;
+      if (open) openShortcutsHelp();
+      else closeShortcutsHelp();
+    },
     setCompareOpen: setCompareOpenFromShortcut,
     closeDetail,
     focusSearchInput,
@@ -2001,7 +2053,7 @@ export default function App() {
         <a
           ref={skipLinkRef}
           href="#main-content"
-          className="skip-to-main focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgba(26,143,168,0.55)] focus-visible:ring-offset-2"
+          className="skip-to-main focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--tc-focus-ring)] focus-visible:ring-offset-2"
         >
           Skip to main content
         </a>
@@ -2091,7 +2143,7 @@ export default function App() {
                     ref={setQuickSearchRow}
                     htmlFor={QUICK_SEARCH_INPUT_ID}
                     data-quick-search
-                    className="panel-thin flex min-h-[46px] items-center gap-2.5 px-3 has-[input:focus]:ring-2 has-[input:focus]:ring-[rgba(94,196,220,0.35)]"
+                    className="panel-thin flex min-h-[46px] items-center gap-2.5 px-3 has-[input:focus]:ring-2 has-[input:focus]:ring-[var(--tc-focus-ring)]"
                   >
                     <Search className="h-4 w-4 shrink-0 text-stone" aria-hidden />
                     <input
@@ -2309,7 +2361,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={event => openShortcutsHelp(event.currentTarget)}
-                      className={`tc-header-help-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[rgba(26,143,168,0.55)] ${shortcutsSeen ? "" : "tc-shortcuts-pulse"}`}
+                      className={`tc-header-help-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--tc-focus-ring)] ${shortcutsSeen ? "" : "tc-shortcuts-pulse"}`}
                       aria-label="Show keyboard shortcuts"
                       title="Show keyboard shortcuts"
                     >
@@ -2513,6 +2565,9 @@ export default function App() {
         </main>
       </div>
 
+      {/* Outside the page shell, which is inert while a profile is open. */}
+      <div className="sr-only" aria-live="polite" aria-atomic="true" data-compare-status>{compareNote?.text}</div>
+
       <BackToTop hidden={Boolean(selectedPlace) || compareOpen || showShortcuts || filterSheetOpen || siteMenuOpen} />
 
       {compareBarNames.length > 0 && !selectedPlace && !compareOpen && !showShortcuts && !filterSheetOpen && !siteMenuOpen ? (
@@ -2522,6 +2577,8 @@ export default function App() {
           onOpen={openCompare}
           onPreload={preloadCompareView}
           onClear={clearCompare}
+          notice={compareNote?.undo ? compareNote.text : null}
+          onUndo={undoCompareSwap}
         />
       ) : null}
 
@@ -2552,8 +2609,6 @@ export default function App() {
               occluded={placeDetailOccluded}
               scenario={climateScenario}
               animateEntry={animatePlaceDetailEntry}
-              entryIntent={placeEntryIntent}
-              onEntryIntentConsumed={consumePlaceEntryIntent}
             />
           </Suspense>
         </LazyRouteErrorBoundary>
@@ -3283,7 +3338,7 @@ const HeroCard = memo(function HeroCard({
         : shareStatus === "failed"
           ? "Copy failed. Try again, or copy the link shown below"
           : "Copy a link to this view, with its filters and ranking";
-  const surpriseLabel = "Open a random place from the current list (R)";
+  const surpriseLabel = "Surprise me: open a random place from the current list (R)";
   const scoutBriefJumpLabel = "Jump to the top-picks summary";
   const findHomeBaseLabel = "Search for the atlas place closest to where you live, then set it as your home base";
   const scoutToolsLabel = scoutToolsOpen ? "Hide the top-picks summary and livability panels" : "Show a summary of the top places, plus livability panels";

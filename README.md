@@ -106,7 +106,7 @@ The hero **Livability blend** mixes felt thermal comfort, atmospheric ease (sky/
 
 ### Keyboard shortcuts (high level)
 
-`E` / `T` / `C` / `L` switch views · `/` or `Ctrl/⌘+K` search · `F` mobile filters · `R` surprise place · `B` save · `H` home base · `Esc` close / clear search · `?` help · map arrows / Home / End / `0` / `=` / `-` as above.
+`E` / `T` / `C` / `L` switch views · `/` or `Ctrl/⌘+K` search · `F` mobile filters · `R` surprise place · `B` save · `H` home base · `Esc` close / clear search · `?` help (its list also has a switch to turn the single-key shortcuts off) · map arrows / Home / End / `0` / `=` / `-` as above.
 
 ## Public release posture
 

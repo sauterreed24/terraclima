@@ -45,7 +45,7 @@ export const SEMANTIC_TOKENS_LIGHT: SemanticThemeTokens = {
   insetBorder: "rgba(200, 170, 140, 0.32)",
   accentSoft: "rgba(232, 248, 251, 0.52)",
   glassBg: "rgba(255, 253, 248, 0.88)",
-  focusRing: "rgba(26, 143, 168, 0.55)",
+  focusRing: "#0b5f73",
   motionDurationFast: "180ms",
   motionDurationBase: "280ms",
 };
@@ -68,7 +68,7 @@ export const SEMANTIC_TOKENS_DARK: SemanticThemeTokens = {
   insetBorder: "rgba(120, 138, 178, 0.28)",
   accentSoft: "rgba(28, 48, 58, 0.55)",
   glassBg: "rgba(28, 38, 60, 0.92)",
-  focusRing: "rgba(140, 200, 230, 0.55)",
+  focusRing: "#9fe0f5",
   motionDurationFast: "180ms",
   motionDurationBase: "280ms",
 };

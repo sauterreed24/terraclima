@@ -2,13 +2,13 @@
 import profileAuthored from "../../data/generated/corpus/profile-authored.json";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { PLACES_BY_ID } from "../../data/places";
+import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { UnitProvider } from "../../lib/units";
 import { PlaceDetail } from "../PlaceDetail";
 // Prime every site-history entry, as an opened profile has its file already.
 import "../../data/places.site-history";
 // Prime every country's profile fields, as an opened profile has its file already.
-import "../../data/places.full";
+import { PLACES_FULL } from "../../data/places.full";
 
 vi.mock("framer-motion", async () => {
   const React = await import("react");
@@ -59,6 +59,14 @@ afterEach(() => {
   vi.unstubAllGlobals();
   vi.useRealTimers();
 });
+
+function renderSequim() {
+  return render(
+    <UnitProvider>
+      <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={() => undefined} animateEntry={false} />
+    </UnitProvider>,
+  );
+}
 
 describe("PlaceDetail growability rationale", () => {
   it("names the loaded drawer as a climate profile for assistive technology", () => {
@@ -276,6 +284,120 @@ describe("PlaceDetail header accessibility", () => {
     const close = screen.getByRole("button", { name: "Close profile" });
     expect(document.activeElement).toBe(close);
     expect(close).toHaveAttribute("title", "Close profile");
+  });
+
+  it("leaves focus alone once the reader has moved on", () => {
+    vi.useFakeTimers();
+    renderSequim();
+    const close = screen.getByRole("button", { name: "Close profile" });
+    expect(close).toHaveFocus();
+    const next = screen.getByRole("link", { name: /Open Sequim in Google Maps/ });
+    fireEvent.keyDown(close, { key: "Tab" });
+    next.focus();
+    vi.advanceTimersByTime(800);
+    expect(next).toHaveFocus();
+  });
+
+  it("keeps the reader's place when the shortcuts list over the profile closes", () => {
+    vi.useFakeTimers();
+    const drawer = (occluded: boolean) => (
+      <UnitProvider>
+        <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={() => undefined} animateEntry={false} occluded={occluded} />
+      </UnitProvider>
+    );
+    const { rerender } = render(drawer(false));
+    const panel = document.querySelector<HTMLElement>("[data-place-detail]")!;
+    panel.scrollTop = 900;
+    rerender(drawer(true));
+    rerender(drawer(false));
+    const link = screen.getByRole("link", { name: /Open Sequim in Google Maps/ });
+    link.focus();
+    vi.advanceTimersByTime(800);
+    expect(panel.scrollTop).toBe(900);
+    expect(link).toHaveFocus();
+  });
+
+  it("starts normally when it first mounts under the shortcuts list", () => {
+    vi.useFakeTimers();
+    const drawer = (occluded: boolean) => (
+      <UnitProvider>
+        <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={() => undefined} animateEntry={false} occluded={occluded} />
+      </UnitProvider>
+    );
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    window.history.replaceState(null, "", "/?p=sequim-wa#pd-risk");
+    const { rerender } = render(drawer(true));
+    const scrollTo = vi.fn();
+    document.querySelector<HTMLElement>("[data-place-detail]")!.scrollTo = scrollTo as unknown as typeof Element.prototype.scrollTo;
+    rerender(drawer(false));
+    vi.advanceTimersByTime(800);
+    expect(scrollTo).toHaveBeenCalled();
+    expect(screen.getByRole("button", { name: "Close profile" })).toHaveFocus();
+    window.history.replaceState(null, "", "/");
+  });
+
+  it("starts the Overview link at the overview's opening, not at its first sub-heading", () => {
+    renderSequim();
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    fireEvent.click(document.querySelector<HTMLElement>('.tc-reading-nav-mobile a[href="#pd-overview"]')!);
+    expect(document.activeElement).toHaveAttribute("id", "pd-overview-title");
+  });
+
+  it("scrolls only the desktop list, so Close stays in view", () => {
+    renderSequim();
+    const nav = document.querySelector<HTMLElement>(".tc-reading-nav-desktop")!;
+    const scroller = nav.querySelector(".overflow-y-auto")!;
+    expect(nav).not.toHaveClass("overflow-y-auto");
+    expect(scroller).not.toContainElement(within(nav).getByRole("button", { name: "Close this profile" }));
+  });
+
+  it("moves focus into the section when an On this page or Fit link is used", () => {
+    renderSequim();
+    // Left in place: the nav scrolls its own strip on a timer after the click.
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    const nav = document.querySelector<HTMLElement>(".tc-reading-nav-mobile")!;
+    const link = [...nav.querySelectorAll("a")].at(-1)!;
+    fireEvent.click(link);
+    expect(document.querySelector(link.getAttribute("href")!)).toContainElement(document.activeElement as HTMLElement);
+    const fit = document.querySelector<HTMLAnchorElement>(".detail-drawer-header__actions a")!;
+    fireEvent.click(fit);
+    expect(document.querySelector(fit.getAttribute("href")!)).toContainElement(document.activeElement as HTMLElement);
+  });
+
+  it("keeps Close and Save in the bar that stays on screen", () => {
+    const onClose = vi.fn();
+    const onBookmarkToggle = vi.fn();
+    render(
+      <UnitProvider>
+        <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={onClose} onBookmarkToggle={onBookmarkToggle} animateEntry={false} />
+      </UnitProvider>,
+    );
+    const bar = within(document.querySelector<HTMLElement>(".tc-reading-nav-mobile")!);
+    fireEvent.click(bar.getByRole("button", { name: /^Save Sequim/ }));
+    expect(onBookmarkToggle).toHaveBeenCalledWith("sequim-wa");
+    fireEvent.click(bar.getByRole("button", { name: "Close this profile" }));
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it("shows chill hours only where a figure exists", () => {
+    const withHours = PLACES.find(p => p.climate.chillHours != null)!;
+    const without = PLACES.find(p => p.climate.chillHours == null)!;
+    for (const [place, shown] of [[withHours, true], [without, false]] as const) {
+      render(<UnitProvider><PlaceDetail place={place} onClose={() => undefined} animateEntry={false} /></UnitProvider>);
+      expect(/chill hours/i.test(document.body.textContent ?? "")).toBe(shown);
+      cleanup();
+    }
+  });
+
+  it("converts units in chapter titles and their jump links like the text below them", () => {
+    const metricTitle = /\d\s?(?:km|m|mm|cm)\b|°C/;
+    const place = PLACES_FULL.find(p => p.deepSections?.some(sec => metricTitle.test(sec.title)))!;
+    expect(place).toBeTruthy();
+    render(<UnitProvider><PlaceDetail place={place} onClose={() => undefined} animateEntry={false} /></UnitProvider>);
+    const texts = [...document.querySelectorAll("[data-deep-chapter-title], .detail-dossier-jump, .detail-dossier-chapter-toggle")]
+      .map(el => el.textContent ?? "");
+    expect(texts.length).toBeGreaterThan(3);
+    expect(texts.filter(text => metricTitle.test(text))).toEqual([]);
   });
 
   it("describes horizontally scrollable dossier navigation strips", () => {

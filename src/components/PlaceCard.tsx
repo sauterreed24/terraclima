@@ -233,6 +233,7 @@ export const PlaceCard = memo(function PlaceCard({
 
       <button
         type="button"
+        data-open-place={place.id}
         onClick={handleOpen}
         onPointerEnter={onPreloadPlaceDetail}
         onFocus={onPreloadPlaceDetail}

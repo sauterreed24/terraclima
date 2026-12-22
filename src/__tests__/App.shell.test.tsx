@@ -683,7 +683,7 @@ describe("App shell", () => {
     const quickPicks = screen.getByRole("group", { name: "Quick starts" });
     expect(quickPicks).toBeInTheDocument();
     expect(quickPicks).toHaveAccessibleDescription("Swipe or scroll sideways for more quick starts.");
-    const surpriseMe = screen.getByRole("button", { name: "Open a random place from the current list (R)" });
+    const surpriseMe = screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" });
     const mapFirst = screen.getByRole("button", { name: "Shrink the intro so the map sits higher" });
     expect(mapFirst).toHaveTextContent("Shrink intro");
     fireEvent.click(mapFirst);
@@ -701,7 +701,7 @@ describe("App shell", () => {
     const copyView = screen.getByRole("button", { name: "Copy a link to this view, with its filters and ranking" });
     expect(copyView.closest(".hero-action-stack")).not.toBeNull();
     expect(copyView).toHaveAttribute("title", "Copy a link to this view, with its filters and ranking");
-    expect(surpriseMe).toHaveAttribute("title", "Open a random place from the current list (R)");
+    expect(surpriseMe).toHaveAttribute("title", "Surprise me: open a random place from the current list (R)");
     expect(screen.queryByRole("button", { name: "Jump to the top-picks summary" })).not.toBeInTheDocument();
     expect(screen.queryByLabelText(/^Top places for /i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Livability · top ten/)).not.toBeInTheDocument();
@@ -1041,8 +1041,8 @@ describe("App shell", () => {
     try {
       renderApp();
 
-      const opener = screen.getByRole("button", { name: "Open a random place from the current list (R)" });
-      expect(opener).toHaveAttribute("title", "Open a random place from the current list (R)");
+      const opener = screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" });
+      expect(opener).toHaveAttribute("title", "Surprise me: open a random place from the current list (R)");
       fireEvent.click(opener);
 
       await screen.findByRole("button", { name: "Close profile" }, { timeout: APP_SHELL_TIMEOUT_MS });
