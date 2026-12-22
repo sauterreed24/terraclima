@@ -15,6 +15,7 @@ build/
 # Transpiled-JS artifacts shadowing TS sources (never commit)
 src/**/*.js
 scripts/**/*.js
+!scripts/corpus/*-workflow.js
 src/**/*.d.ts
 !src/vite-env.d.ts
 
