@@ -14,6 +14,7 @@ import { CSV_BOM } from "../shortlist-export";
 import { makeClimate, makePlace } from "./test-fixtures";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { CLIMATE_NORMALS_PERIOD } from "../atlas-metadata";
+import { climateDataBasis } from "../climate-data-basis";
 import { getBestMonths, pickVisitWindow } from "../best-months";
 import { getAnnualPrecipMm, meanAnnualHumidityPct, meanAnnualSunshinePct, meanJanLow, meanSummerHigh, summerDiurnalC } from "../climate-metrics";
 import { observedSunshinePct } from "../hero-glance";
@@ -163,6 +164,8 @@ describe("exportShortlistAsCSV", () => {
       expect(record.resilience_score_0_100).toBe(String(place.scores.resilience));
       expect(record.growability_score_0_100).toBe(String(place.scores.growability));
       expect(record.climate_normals_period).toBe(CLIMATE_NORMALS_PERIOD);
+      expect(record.climate_basis).toBe(climateDataBasis(place).label);
+      expect(record.climate_data_confidence).toBe(place.climateDataConfidence);
       // Station sunshine where the place has it (what the profile shows).
       expect(record.sunshine_pct).toBe(String(observedSunshinePct(place)));
       expect(record.sunshine_basis).toBe("editor");
@@ -505,6 +508,16 @@ describe("exportShortlistAsMarkdown", () => {
     expect(file.body).toContain("| Role | Place | Score | Fit | Risk | Visit | Check first |");
     expect(file.body).toContain("| Start here |");
     expect(file.body).toContain("Beta \"Ridge\"");
+  });
+
+  it("names the same visit window as the card and CSV, and says no must-haves were applied", () => {
+    for (const id of ["hanalei-hi", "cape-may-nj", "sequim-wa"]) {
+      const place = PLACES_BY_ID[id]!;
+      const window = pickVisitWindow(getBestMonths(place, "F"))!;
+      const { body } = exportShortlistAsMarkdown([place], { generatedAt: FIXED });
+      expect(body).toContain(`- Best visit window: ${window.label} (${window.range})`);
+      expect(body).toContain("/100 (no must-haves applied);");
+    }
   });
 
   it("keeps the plan useful when no places are pinned", () => {

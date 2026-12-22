@@ -485,7 +485,7 @@ export function buildCompareDecisionRead(
     : `${lowestRisk.place.name} has the lowest overall risk`;
   const caution = highestRisk.riskLoad - lowestRisk.riskLoad >= 14
     ? `${highestRisk.place.name} has the highest overall risk (${highestRisk.riskLoad}/100); read the risk notes before treating it as equal.`
-    : "Risk levels are close enough that seasonal comfort, access, and cost and access should break the tie.";
+    : "Risk levels are close enough that seasonal comfort, and cost and access, should break the tie.";
   const counterweightClause = counterweight
     ? ` ${counterweight.place.name} is the alternative if ${counterweight.preference}.`
     : "";
@@ -493,7 +493,7 @@ export function buildCompareDecisionRead(
   return {
     primary,
     counterweight,
-    summary: `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead} score); ${riskClause}, and ${landClause}.${counterweightClause}`,
+    summary: `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead}); ${riskClause}, and ${landClause}.${counterweightClause}`,
     caution,
     nextAction: counterweight
       ? `Open ${possessive(primary.place.name)} profile first; read ${counterweight.place.name} second if ${counterweight.preference}.`

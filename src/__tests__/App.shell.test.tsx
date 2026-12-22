@@ -370,6 +370,14 @@ describe("App shell", () => {
     });
   }, APP_SHELL_TIMEOUT_MS);
 
+  it("shows a pinned trip's intro in the same units as its Trips card", async () => {
+    window.history.replaceState(null, "", "/?col=rain-shadow-weekend");
+    render(<App />);
+    const intro = await screen.findByText(/lee side of the Olympics/);
+    expect(intro).toHaveTextContent(/about 5\.?\d* in at Bishop/);
+    expect(intro).not.toHaveTextContent(/\d mm\b/);
+  });
+
   it("moves focus to main content after clearing an active collection scope", async () => {
     window.history.replaceState(null, "", "/?col=rain-shadows");
 
@@ -558,6 +566,8 @@ describe("App shell", () => {
     expect(receipt).toHaveTextContent("tourism appeal");
     expect(receipt).toHaveTextContent("stops in view");
     expect(receipt).toHaveTextContent("When to go");
+    // One answer to "when": the trip's, not a second window from its top stop.
+    expect(receipt).not.toHaveTextContent(/Outdoor comfort:|travel window:/i);
     expect(screen.queryByLabelText(/Current top pick:/)).not.toBeInTheDocument();
     expect(within(receipt).getByRole("button", { name: /Open the top stop:/ })).toBeInTheDocument();
     // The story's second half loads with the top stop's profile file; two lines are held for it.

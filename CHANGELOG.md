@@ -14,6 +14,15 @@ All notable changes to Terraclima are tracked here.
 - **Smaller fixes:** place feel shows one score per page, growability cards name the hardiness zone and frost-free days, and dry Arctic places are no longer called “Very wet”.
 - **Visit plan and Compare:** the downloaded visit plan recommends the same visit months as the card (it used to give the gardening months), and Compare and the plan say when a place has no access data.
 
+### Units, exports, trips and the map
+
+- **Temperature differences read as differences:** about 40 sentences gave a swing, gap or rate as if it were a reading, or the other way round. Juneau’s day–night swing now reads about 13°F, not 45°F, and June afternoons below the Huachucas read about 93°F, not 61°F. Very small figures keep their decimals: sea-level trends, 0.01 in of rain, and warming of 0.5–1.1°F instead of “1–1°F”.
+- **Choose a month in Trips:** pick a month and each trip shows how many of its stops are pleasant then, with that month’s highs, lows and rain. Trips with the most pleasant stops come first. Each card now has one “When to go” answer. Two trips have clearer names: Rain-Shadow Towns and Sky Islands. Old links still work.
+- **Exports agree with the app:** the visit plan gives the same visit window as the card and the CSV, and says its fit score has no must-haves applied. CSV, JSON and GeoJSON now say how each place’s climate figures were checked and how sure we are of them.
+- **Evidence & Methods:** the data download shows without opening the panel, and there is a line you can copy to cite a place’s figures.
+- **The map goes back:** closing a place you opened from a card or search returns the map to where it was, unless you moved it.
+- The Compare summary no longer says “priority score score”, and a trip’s intro stays in inches when shown on the map.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.

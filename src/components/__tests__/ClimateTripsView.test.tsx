@@ -77,7 +77,7 @@ describe("ClimateTripsView", () => {
     expect(actionBlock?.compareDocumentPosition(description) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 
-  it("surfaces the lead stop and visit window before each long trip read", () => {
+  it("names the lead stop before each long trip read", () => {
     const firstTheme = CLIMATE_TRIP_THEMES[0];
     renderClimateTripsView();
     const firstCard = screen.getByRole("heading", { name: firstTheme.title }).closest(".climate-trip-card");
@@ -94,10 +94,43 @@ describe("ClimateTripsView", () => {
     const cue = within(firstCard as HTMLElement).getByLabelText(`Top stop for ${firstTheme.title}`);
     expect(cue).toHaveTextContent("Top stop");
     expect(cue).toHaveTextContent(lead!.place.name);
-    expect(cue).toHaveTextContent(`${lead!.profile.bestVisitWindow.label}: ${lead!.profile.bestVisitWindow.range}`);
+    // One when-to-go answer per card: the trip's own, not a second window from one stop.
+    expect(firstCard).not.toHaveTextContent(`${lead!.profile.bestVisitWindow.label}: ${lead!.profile.bestVisitWindow.range}`);
     expect(actionBlock).not.toBeNull();
     expect(cue.compareDocumentPosition(actionBlock as HTMLElement) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(cue.compareDocumentPosition(within(firstCard as HTMLElement).getByText(firstTheme.description)) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it("sorts trips by how many stops are pleasant in the chosen month", () => {
+    const { container } = renderClimateTripsView();
+    const select = screen.getByRole("combobox", { name: "When are you going?" });
+    expect(select).toHaveValue(String(new Date().getMonth()));
+    for (const [month, name] of [["1", "February"], ["7", "August"]] as const) {
+      fireEvent.change(select, { target: { value: month } });
+      const reads = Array.from(container.querySelectorAll(".climate-trip-card__month strong"), el => el.textContent!);
+      expect(reads).toHaveLength(CLIMATE_TRIP_THEMES.length);
+      const counts = reads.map(text => {
+        const m = text.match(new RegExp(`^Pleasant in ${name}: (\\d+) of \\d+ stops$`));
+        expect(m).not.toBeNull();
+        return Number(m![1]);
+      });
+      expect(counts).toEqual([...counts].sort((a, b) => b - a));
+      expect(counts[0]).toBeGreaterThan(0);
+      expect(screen.getByRole("link", { name: `All places, best in ${name}` })).toHaveAttribute("href", `?r=best-this-month&m=${Number(month) + 1}`);
+    }
+    // February: the desert and highland stops, with that month's figures.
+    fireEvent.change(select, { target: { value: "1" } });
+    expect(container.querySelector(".climate-trip-card__month li")).toHaveTextContent(/: \d+°F days, \d+°F nights, [\d.]+ in rain/);
+  });
+
+  it("shows the rain for every pleasant stop, since a wet month can still count", () => {
+    const { container } = renderClimateTripsView();
+    fireEvent.change(screen.getByRole("combobox", { name: "When are you going?" }), { target: { value: "5" } });
+    const card = Array.from(container.querySelectorAll(".climate-trip-card")).find(el => /Appalachian/.test(el.textContent!))!;
+    const { precipMm } = PLACES_BY_ID["highlands-nc"]!.climate;
+    expect(card).toHaveTextContent(new RegExp(`Highlands [^;]*\\(${(precipMm[5]! / 25.4).toFixed(1)} in rain\\)`));
+    expect(container).not.toHaveTextContent(/little rain/);
+    expect(container).toHaveTextContent(/A wet month can still count, so check the rain/);
   });
 
   it("names the active trip action as a clear action", () => {

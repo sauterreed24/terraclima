@@ -113,6 +113,13 @@ describe("compare finalist verdict", () => {
     expect(read?.tableRows[2].watch).toContain("Overall risk: 42/100");
   });
 
+  it("reads cleanly: no doubled 'score' and one 'and' list in the caution", () => {
+    const pair = ["death-valley-ca", "mount-washington-nh"].map(id => PLACES.find(p => p.id === id)!);
+    const read = buildCompareDecisionRead(buildCompareDecisionProfiles(pair))!;
+    expect(read.summary).toMatch(/\(\d+\/100 priority score\)/);
+    expect(JSON.stringify(read)).not.toMatch(/score score|access, and cost and access/);
+  });
+
   it("uses stable name/id tie-breakers for equal blended scores", () => {
     const beta = profile("Beta Place", { id: "b", liveFitScore: 80, livabilityScore: 80, feltComfort: 80, livedEase: 80, riskLoad: 20 });
     const alpha = profile("Alpha Place", { id: "a", liveFitScore: 80, livabilityScore: 80, feltComfort: 80, livedEase: 80, riskLoad: 20 });
