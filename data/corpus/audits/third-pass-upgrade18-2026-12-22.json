@@ -1,0 +1,2594 @@
+[
+ {
+  "place": "san-cristobal-mx",
+  "field": "history.deep[3]",
+  "claim": "On 12 October 1992 Maya protesters pulled down the Mazariegos statue; the uprising followed less than fifteen months later.",
+  "verdict": "correct",
+  "evidence": "The article says the statue was torn down by Mayan activists on October 12, 1992, on the 500th anniversary. From there to 1 January 1994 is about 14.7 months.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Mazariegos",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "risks.flood / risks.storm",
+  "claim": "Eta's rains in November 2020 made the Amarillo and Fogótico rivers damage many neighbourhoods, and more than 2,000 homes were destroyed in the Chiapas highlands.",
+  "verdict": "correct",
+  "evidence": "'In the Chiapas highlands, more than 2,000 homes were destroyed. In San Cristóbal de las Casas, many neighborhoods were damaged by the flooding Amarillo and Fogótico rivers.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Eta",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "place.whyDistinct",
+  "claim": "On 1,811 nights from 2005 to 2011 when both stations reported, La Cabaña froze on 27 and the city station on 13.",
+  "verdict": "correct",
+  "evidence": "Recomputed from both GHCN-Daily files: 1,811 shared nights, 27 at or below 0 °C at MXN00007087 and 13 at MXM00076845.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00007087.csv",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "risks.extremeCold / extremeHeat / storm",
+  "claim": "La Cabaña: −7.5 °C on 6 March 1991; 33.5 °C in July 2002 and December 2009; 105 mm on 4 October 2005; 525.8 mm in September 1998.",
+  "verdict": "correct",
+  "evidence": "All four values and dates appear in the SMN 1991–2020 file for station 7087.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07087.txt",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "history.history[1]",
+  "claim": "Las Casas took up his post in 1545, refused absolution to colonists who would not free slaves, and was driven out within about a year.",
+  "verdict": "correct",
+  "evidence": "He took possession in 1545, issued the pastoral letter on 20 March 1545, and 'After a year he had made himself so unpopular ... that he had to leave.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "place.deepSections[2]",
+  "claim": "The wetlands provide about 70% of the city's water; the human rights commission's 2022 recommendation faulted invasion, clearing and fill at La Kisst and María Eugenia.",
+  "verdict": "correct",
+  "evidence": "Search results only, pages not opened. They quote Mongabay for the 70%, and describe Recommendation 18/2022 as covering invasion, clearing and fill at the two sites. A federal protection decree of 8 January 2024 also appears in the results; the text does not mention it, but is not contradicted by it.",
+  "sourceUrl": "https://es.mongabay.com/2022/02/mexico-la-defensa-ciudadana-de-los-ultimos-humedales-de-san-cristobal-de-las-casas/",
+  "fix": ""
+ },
+ {
+  "place": "san-cristobal-mx",
+  "field": "place.deepSections[2]",
+  "claim": "At the Salsipuedes quarry civil groups were still demanding closure in 2010.",
+  "verdict": "framing",
+  "evidence": "The town's Wikipedia article, cited in the file, says 'Salsipuedes was closed in the 2000s'. The 2010 demand rests on a search result for a civil-group statement that I did not open. The text gives one side only and does not mention the conflict.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+  "fix": "Replace 'at one, Salsipuedes, near the old centre, civil groups were still demanding closure in 2010.' with 'one, Salsipuedes, lies near the old centre. Accounts of its closure differ: one says it shut in the 2000s, while civil groups were still demanding closure in 2010.'"
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "risks.landslide",
+  "claim": "In mid-September 2022 a hillside fell on homes in Los Pilares and killed three; the mayor warned that more than 100 homes stood in risk zones.",
+  "verdict": "correct",
+  "evidence": "Search results only: the slide was on 14 September 2022, with three dead, and the mayor is quoted on 110 homes at risk and residents refusing to leave.",
+  "sourceUrl": "https://www.unotv.com/estados/morelos/derrumbe-en-cuernavaca-deja-tres-muertos-finaliza-busqueda-de-atrapados/",
+  "fix": ""
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "risks.extremeHeat",
+  "claim": "In 2024 the station logged 53 days above 35 °C between March and June, 23 of them in May, reached 39.5 °C on 10 May, and had 20 nights above 20 °C.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 13 + 9 + 23 + 8 = 53 days, maximum 39.5 °C on 2024-05-10, and 20 nights with a low above 20 °C.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+  "fix": ""
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "place.deepSections[1] and risks.storm",
+  "claim": "The wettest day in recent decades was 121 mm on 16 October 2019; two days in 2013, 10 June and 19 October, also passed 100 mm.",
+  "verdict": "framing",
+  "evidence": "The dates and amounts are right, but the wording reads as a full list. The same file also has 108.5 mm on 2004-09-07, 100.1 mm on 2019-06-23 and 101.6 mm on 2021-08-31, so six days since 1991 reached 100 mm. The second-wettest day is left out.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+  "fix": "deepSections: replace 'Two days in 2013, 10 June and 19 October, also passed 100 mm.' with 'Five other days since 1991 also passed 100 mm: one in 2004, two in 2013, one in June 2019 and one in August 2021.' risks.storm: replace 'and it also passed 100 mm on 10 June and 19 October 2013.' with 'and five other days since 1991 have passed 100 mm, the latest on 31 August 2021.'"
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "history.deep[0]",
+  "claim": "Lowry arrived on 2 November 1936; the novel is set in November 1938, came out in 1947, was out of print when he died ten years later, and ranked eleventh in 1998.",
+  "verdict": "correct",
+  "evidence": "The Lowry article gives arrival in Cuernavaca on 2 November 1936. The novel's article gives the 1938 setting, 1947 publication, out of print by his death in 1957, and Modern Library number 11 in 1998.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Under_the_Volcano",
+  "fix": ""
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "place.deepSections[2]",
+  "claim": "The 19 September 2017 magnitude 7.1 earthquake killed four people in Cuernavaca and at least 74 in Morelos; the Palace of Cortés reopened only in 2023.",
+  "verdict": "correct",
+  "evidence": "The Cuernavaca article gives four killed and 180 homes damaged or destroyed. The earthquake article gives at least 74 dead in Morelos. The palace article gives reopening on March 30, 2023.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2017_Puebla_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "history.history[1]",
+  "claim": "José de la Borda probably bought land across from the monastery, and his son Manuel turned the grounds into a garden completed in 1783.",
+  "verdict": "correct",
+  "evidence": "'He probably purchased the land for the house, which is across the street from what was then a Franciscan monastery ... in 1763'; Manuel made the gardens, completed in 1783.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda",
+  "fix": ""
+ },
+ {
+  "place": "cuernavaca-mx",
+  "field": "thingsToDo / nearby distances",
+  "claim": "Xochicalco is about 14 km south-southwest, the Zempoala lakes about 18 km north-northwest, Popocatépetl about 65 km east, and the airport about 10 km south-southwest.",
+  "verdict": "correct",
+  "evidence": "Recomputed from published coordinates: 14.3 km at 207°, 17.7 km at 330°, about 65 km at roughly 80°, and 9.7 km at 197°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Xochicalco",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "risks.wildfire",
+  "claim": "A fire at Rancho El Mogor in late June 2024 burned about 800 ha, roughly 70% of it chaparral.",
+  "verdict": "correct",
+  "evidence": "Search result only: the Ensenada fire service's deputy operations director is quoted as saying 70% of the 800 ha was chaparral and 30% grassland. One report the next day said more than 800 ha.",
+  "sourceUrl": "https://www.elimparcial.com/tij/ensenada/2024/06/25/alrededor-de-800-hectareas-consumidas-en-el-paraje-rancho-el-mogor/",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "risks.flood",
+  "claim": "On 29 January 1980 Olivares Mexicanos measured 107 mm in a day and Agua Caliente 112 mm.",
+  "verdict": "correct",
+  "evidence": "The daily files give 107.0 mm and 112.0 mm on 1980-01-29, the highest daily totals in both records.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02036.txt",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "risks.storm",
+  "claim": "Tropical Storm Hilary brought 41 mm to Olivares Mexicanos on 20 August 2023, and the federal government declared an emergency in Ensenada and San Quintín.",
+  "verdict": "correct",
+  "evidence": "The station file has 41 mm on 2023-08-20. The article says that on August 28, 2023 the government declared a state of emergency for San Quintín and Ensenada, plus two municipalities in Baja California Sur.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "history.history[0]",
+  "claim": "Félix Caballero founded the mission in June 1834, the last of the Dominican missions; Jatñil, who had earlier supported the missions, led a rebellion in 1840 against forced conversions.",
+  "verdict": "correct",
+  "evidence": "The mission article gives June 1834 and 'the last of the Dominican missions to be founded'. The valley article says Jatñil 'had previously provided support to the missions' and rebelled in response to forced conversions.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_de_Nuestra_Se%C3%B1ora_de_Guadalupe_del_Norte",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "history.history[2]",
+  "claim": "In 1937, 2,920 ha beside the colony went to 58 farmers who formed El Porvenir; the late-1950s highway brought squatters who founded Francisco Zarco; by the early 1990s one wholly Russian family remained.",
+  "verdict": "correct",
+  "evidence": "All three points are stated in the article, including 'only one family of rusus puros, or pure Russians' by the early 1990s.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+  "fix": ""
+ },
+ {
+  "place": "valle-guadalupe-mx",
+  "field": "place.deepSections[2] / liveSignals.note",
+  "claim": "The 2010–2015 drought lowered wells by as much as 9 m and raised salinity until it could be tasted; land prices rose more than tenfold in about twenty years.",
+  "verdict": "correct",
+  "evidence": "The article gives levels lowered 'as much as nine meters', salinity that 'could be tasted in well water', and land rising from about US$7,000 to more than $100,000 per hectare over 20 years.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baja_California_wine_industry",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "risks.flood",
+  "claim": "On 3 August 2026 a cloudburst with hail made the Guani and the Libramiento stream overflow, bringing down riverside houses; the mayor said such rain had not been seen in more than 15 years.",
+  "verdict": "correct",
+  "evidence": "Search results only (Excélsior, N+, Uno TV): Monday 3 August, hail and wind, vehicles swept away, riverside houses collapsed, and the mayor's 'more than 15 years'.",
+  "sourceUrl": "https://www.excelsior.com.mx/nacional/tromba-historica-azota-patzcuaro-deja-casas-derrumbadas-autos-arrastrados-e-inundaciones",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "risks.extremeCold / extremeHeat / deepSections[1]",
+  "claim": "The town station's lowest reading was −6.7 °C on 21 January 1988, its highest 38.9 °C on 7 and 8 June 2005, and it logged 79 freezing nights in 2002.",
+  "verdict": "correct",
+  "evidence": "Recomputed from GHCN-Daily MXN00016087: the same values, dates and count.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016087.csv",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "place.deepSections[0]",
+  "claim": "The lake was at times joined to Cuitzeo and Zirahuén and drained to the Lerma; diversion took about 40 km² and 2.6 m over about 50 years; silt settles at about 1 cm a year.",
+  "verdict": "correct",
+  "evidence": "The article states the former open system draining into the Lerma River, siltation of 1 cm a year, and losses of 40 square kilometers and 2.6 meters, under a sentence on changes 'over the past 50 years'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "history.history[1]",
+  "claim": "Olid came in 1522 and Tangáxuan II submitted without a battle; Nuño de Guzmán had him tortured and executed in February 1530.",
+  "verdict": "correct",
+  "evidence": "The article says that in 1522 the Purépecha 'chose not to fight', and that he was tortured and executed, with death on February 14, 1530. The Pátzcuaro article says most residents then fled to the mountains.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tang%C3%A1xuan_II",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "history.deep[3]",
+  "claim": "A large forge was built at Santa Clara in 1540 because smelting needed three times as much charcoal as ore; a copper fair began in 1946; nearby mines ran out and smiths use recycled wire and cable.",
+  "verdict": "correct",
+  "evidence": "Every element is stated in the article: the 1540 forge, 'three times the charcoal as ore', the 1946 fair, mines tapped out in the mid 20th century, and recycled copper wire and cable.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Clara_del_Cobre",
+  "fix": ""
+ },
+ {
+  "place": "patzcuaro-mx",
+  "field": "history.deep[1] and [2]",
+  "claim": "Non-native fish were released into the lake between the 1930s and 1970s; one 2018 estimate put fewer than 100 achoques in the wild; Dominican sisters keep a colony with Chester Zoo and the state university.",
+  "verdict": "correct",
+  "evidence": "The article lists tilapia, carp, largemouth bass and grass carp released between the 1930s and 1970s, the 2018 National Geographic estimate, and the partnership with Chester Zoo and Michoacan University.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ambystoma_dumerilii",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "place.whyDistinct",
+  "claim": "On shared days between 1969 and 1976 the dam station's afternoons were about 2.3 °C cooler and its nights about 3.3 °C warmer than the town station's.",
+  "verdict": "correct",
+  "evidence": "Recomputed over 1,631 shared days from 1969-01-01 to 1976-06-30: −2.32 °C for highs and +3.32 °C for lows.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015130.csv",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "risks.extremeCold",
+  "claim": "The dam station's lowest quality-checked reading in 1969–2012 was 2 °C, on 6 December 1970.",
+  "verdict": "correct",
+  "evidence": "The file has 2.2 °C on 1970-12-06. A lower 1.1 °C on 2011-10-31 carries quality flag O, so 'quality-checked' is accurate.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015130.csv",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "history.history[2]",
+  "claim": "Moisés Solana was killed on a hill climb from Valle de Bravo on 27 July 1969 and the Avándaro circuit was suspended.",
+  "verdict": "correct",
+  "evidence": "Solana's article gives the Valle de Bravo–Bosencheve hillclimb on 27 July 1969. The festival article says the circuit was cancelled in 1969 as a result of his accident.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mois%C3%A9s_Solana",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "history.deep[2]",
+  "claim": "The Cutzamala System uses seven reservoirs and 21 km of tunnels; in January 2009 water was cut to 5.5 million people for three days.",
+  "verdict": "correct",
+  "evidence": "The article gives 7 reservoirs, a 127 km aqueduct with 21 km of tunnels, and the January 2009 cut to 5.5 million people for three days.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Water_management_in_Greater_Mexico_City",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "place.deepSections[1]",
+  "claim": "The dam station recorded 78 mm and 68 mm on 3 and 4 February 2010, more than three times the grid's December–April average; slides also hit Angangueo, about 50 km north-northwest.",
+  "verdict": "correct",
+  "evidence": "The file has 78.0 and 67.8 mm. The grid's December–April total is 42.7 mm, a ratio of 3.4. Angangueo computes to about 50 km at 342°, and its article records slides on 5 February 2010.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Angangueo",
+  "fix": ""
+ },
+ {
+  "place": "valle-de-bravo-mx",
+  "field": "risks.flood",
+  "claim": "An unauthorised private dam was blamed for a 3 September flood, year not confirmed, when water rose about 6 m near the El Molino river.",
+  "verdict": "unverifiable",
+  "evidence": "Search results (Milenio and Mexico News Daily) support the private dam without a permit, its bank failing, the El Molino river and the six metres. My search did not show the year or confirm the 3 September date, and the pages were not opened. A risk note needs a dated event, so the day should not be stated without its year.",
+  "sourceUrl": "https://www.milenio.com/estados/presas-privadas-convertido-dano-valle-bravo",
+  "fix": "Replace 'Mexico News Daily blamed an unauthorised one for a 3 September flood, year not confirmed here, when water rose about 6 m near the El Molino river and covered fields and properties.' with 'press reports, undated in the results seen, blamed the failure of an unauthorised one for a flood that rose about 6 m near the El Molino river and covered fields and properties.'"
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "risks.wildfire / risks.smoke",
+  "claim": "In June 2023 a forest fire burned about 700 ha, with 13 homes a total loss, 94 people evacuated and 23 schools suspending in-person classes.",
+  "verdict": "correct",
+  "evidence": "Search results only: N+, Telediario and others give all four figures. One headline says 17 homes were affected, which fits with 13 being a total loss.",
+  "sourceUrl": "https://www.nmas.com.mx/puebla/incendio-forestal-en-zacatlan-consume-700-hectareas/",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "place.deepSections[2]",
+  "claim": "On 22 August 2007 the station measured 123 mm and another 140 mm had fallen by the end of the month; five days in October 2025 brought 154 mm.",
+  "verdict": "correct",
+  "evidence": "Recomputed: 123 mm on 2007-08-22, then 140 mm over 23–31 August, and 154.0 mm over 7–11 October 2025.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "place.deepSections[1] / growability.homeGarden",
+  "claim": "The station fell to −7 °C on 3 March 2013, touched freezing on 28 April 2012, recorded frost in every year from 2007 to 2025, and in about half those years the last spring frost was in March or April.",
+  "verdict": "correct",
+  "evidence": "The daily file confirms both dates. Every year from 2007 to 2025 has at least one night at or below 0 °C, and the last spring frost falls in March or April in 9 of 19 years.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "history.history[1]",
+  "claim": "The inhabitants were moved to Tenamitec in 1522, San Pedro Atmatla in 1524 and the present site in 1562; the monastery dates from 1567 and apples from the early 17th century.",
+  "verdict": "correct",
+  "evidence": "The article states the three moves with those years, the monastery founded in 1567, and apple cultivation introduced in the early 17th century.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "history.deep[0] and [1]",
+  "claim": "Olvera's clock for Santiago Apóstol in Chignahuapan was installed in 1919 and still works; the firm took its name in 1921; the 1986 flower clock has two five-metre faces driven by one mechanism.",
+  "verdict": "correct",
+  "evidence": "All are stated in the article, which also gives both 1912 and 1918 for his early work, as the text notes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Relojes_Centenario",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "history.deep[3]",
+  "claim": "The Regional Museum keeps Carranza's autopsy report; he was killed on 21 May 1920 at Tlaxcalantongo in the Sierra Norte while making for Veracruz.",
+  "verdict": "correct",
+  "evidence": "The Zacatlán article lists the autopsy report in the museum. The Carranza article gives 21 May 1920 at Tlaxcalantongo, after setting out towards Veracruz.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venustiano_Carranza",
+  "fix": ""
+ },
+ {
+  "place": "zacatlan-de-las-manzanas-mx",
+  "field": "thingsToDo / history.deep[4]",
+  "claim": "The Piedras Encimadas valley is about 14 km north-northwest in a straight line, at about 2,400 m, with about 240 formations catalogued, on private land held by about thirty partners.",
+  "verdict": "correct",
+  "evidence": "Published coordinates give 13.6 km at 330°. The article confirms 2,400 m, about 240 catalogued and thirty partners. Its 'about thirty km' from the city fits the text's 'farther by road'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Piedras_Encimadas_Valley",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "history.deep[0]",
+  "claim": "The 1920 earthquake's likely epicentre lay about 24 km south-southwest of Coatepec; ten days of rain had loosened the slopes; a mudflow joined the Pescado River near Teocelo; slides killed at least 419; toll 648 to 4,000",
+  "verdict": "correct",
+  "evidence": "Opened article: '10 days of heavy precipitation destabilized slopes', 'After merging with the Pescado River near Teocelo', 'these landslides killed at least 419 people', 648-4,000 killed. Distance from 19.27 N 97.08 W to the place point computes to 23.8 km, bearing about 211 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "history.history[1]",
+  "claim": "Many buildings in Coatepec were damaged and the town was among those given the largest sums for rebuilding",
+  "verdict": "correct",
+  "evidence": "Opened article: of the eight affected towns, 'Xalapa, Coatepec, and Cosautlan receiving the largest amount'; Coatepec is also listed among towns with affected buildings.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "place.risks.flood.note / profile.deepSections[2]",
+  "claim": "Briones took 191.5 mm on 30 June 2024, its wettest day since 1984; June 2024 brought 635 mm, its wettest month; May 2024 brought 0.1 mm with six days at 35 °C or more, peaking at 37.2 °C on 9 May; Pacho Viejo took 182.8 mm on 30 June 2024",
+  "verdict": "correct",
+  "evidence": "Recomputed from the SMN daily files 30452 and 30238: top day 191.5 mm on 2024-06-30, top month 635.13 mm in 2024-06, May 2024 total 0.1 mm, six days at 35 °C or above, 37.2 °C on 2024-05-09, mean May 2024 high 32.9 °C; Pacho Viejo 182.8 mm on 2024-06-30.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "In August 2021, during Hurricane Grace, a landslide in neighbouring Xalapa killed six people in one home",
+  "verdict": "correct",
+  "evidence": "Opened article: 'Six of the deaths were from the same family in Xalapa when a landslide buried their home'; Veracruz landfall was on 21 August 2021.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Grace",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "history.deep[1] / place.thingsToDo[3]",
+  "claim": "María Enriqueta Camarillo was born in Coatepec on 19 January 1872, published her first poem under a man's name in 1894, returned to Mexico in 1948 and is buried in Coatepec; the museum is the house she was given on her return",
+  "verdict": "correct",
+  "evidence": "Opened article: born 19 January 1872 in Coatepec; 1894 poem under the pseudonym Ivan Moszkowski; 'permanently returned in 1948'; buried in the City Cemetery of Coatepec; the museum home 'was not where she was born; she received it as a gift when she returned'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Enriqueta_Camarillo",
+  "fix": ""
+ },
+ {
+  "place": "coatepec-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Xalapa's own airport has had no scheduled flights since 2017 and Veracruz airport is the nearest for commercial travel",
+  "verdict": "correct",
+  "evidence": "Opened article: Aeromar flew daily to Mexico City between 1998 and 2017; 'since 2017, its services have been limited to... general aviation'; the closest airport with commercial flights is Veracruz International.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Lencero_Airport",
+  "fix": ""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "history.deep[3]",
+  "claim": "In 1985 the Mocúzari dam overflowed and about 20,000 people were evacuated",
+  "verdict": "wrong",
+  "evidence": "The dam article says 1985, but the report it cites (Reuters in the New York Times, '20,000 Evacuated in Mexico') is dated 1 January 1985, so the overflow and evacuation came at the end of 1984. The newspaper page itself could not be opened. The Minas Nuevas daily file supports the earlier date: 91.5 mm on 11 December 1984 and 59 mm on 27 December 1984, with no other day above 5 mm until 12 January 1985.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Adolfo_Ruiz_Cortines_Dam",
+  "fix": "Replace \"In 1985 it overflowed and about 20,000 people were evacuated.\" with \"At the end of 1984 it overflowed, and a report dated 1 January 1985 said 20,000 people had been evacuated.\""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "place.risks.flood.note",
+  "claim": "Hurricane Norbert on 11 October 2008 sent water into almost every channel, flooded most of Álamos, destroyed 95 homes and killed five people there; Minas Nuevas measured 225.5 mm that day",
+  "verdict": "correct",
+  "evidence": "Opened article: 'flooding almost every channel in the city', 'A total of 95 homes were destroyed', five deaths in Álamos, two-year reconstruction plan announced 14 October. SMN daily file 26053 shows 225.5 mm on 2008-10-11.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Norbert_(2008)",
+  "fix": ""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "place.risks.storm.note / place.risks.drought.note",
+  "claim": "The four wettest days since 1991 at Minas Nuevas came with Ismael (208 mm), Isis (160 mm), Henriette (203 mm) and Norbert (225.5 mm); yearly totals for 2020 to 2024 were 229, 432, 332, 246 and 310 mm, then 639 mm in 2025",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 225.5 (2008-10-11), 208 (1995-09-14), 203 (2007-09-05), 160 (1998-09-02); annual totals 229.2, 432.0, 332.2, 245.5, 310.1 and 638.6 mm. Seven dates below 0 °C in 1996-2025 also confirmed.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt",
+  "fix": ""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "history.history[2]",
+  "claim": "Álamos became capital of the Estado de Occidente in 1828, two years before the state was divided; imperial forces won a battle there on 24 September 1865 and republicans later retook it",
+  "verdict": "correct",
+  "evidence": "Opened article: capital moved 'in 1828 to Álamos', Sonora and Sinaloa split in 1830. The French-intervention article gives the Battle of Álamos on 24 September 1865 and its later capture by the Republican Ángel Martínez.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Estado_de_Occidente",
+  "fix": ""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "history.history[3]",
+  "claim": "From the late 1940s Americans and Canadians restored houses; electricity ran only in the evenings in 1955 and became continuous in 1960; a 1980s study led to 185 listed structures; Pueblo Mágico in 2005",
+  "verdict": "correct",
+  "evidence": "Opened article: 'By 1955, the city had electricity running from dusk to about midnight and in 1960 electrical power began to run 24 hours a day'; 185 structures listed after a 1980s study; named Pueblo Mágico in 2005.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81lamos",
+  "fix": ""
+ },
+ {
+  "place": "alamos-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "Across Sonora the area burned rose from 7,761 ha in 2024 to 18,858 ha in 2025, according to El Imparcial",
+  "verdict": "correct",
+  "evidence": "Search snippet only: the search summary of El Imparcial coverage gives 18,858 ha in 2025 against 7,761 ha in 2024. The article was not opened.",
+  "sourceUrl": "https://www.elimparcial.com/son/ciudad-obregon/2026/05/04/en-sonora-bajan-los-incendios-forestales-pero-aumentan-los-danos-y-la-superficie-afectada-supera-miles-de-hectareas/",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "history.history[1]",
+  "claim": "The 1734 revolt was partly over a ban on having several wives; two priests were killed and Taraval escaped; in 1768 the Franciscans moved 746 Guaycura here and about 300 died of measles within a year; 82 remained by 1808; the mission closed in 1825",
+  "verdict": "correct",
+  "evidence": "Opened article: attempt to outlaw polygamy; Jesuits killed at two of four missions; Taraval escaped; 'moved 746 Guaycura'; 'Less than a year later, 300 of the Guaycura died in an epidemic of measles'; 'by 1808... declined to 82'; closed in 1825.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_Santa_Rosa_de_las_Palmas",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "history.history[2]",
+  "claim": "United States troops won the last clash of the war outside the town on 30 March 1848 and ate sugar cane from nearby fields afterwards; eight sugar mills by the end of the century; the spring dried up around 1950 with one mill left, which closed in 1965",
+  "verdict": "correct",
+  "evidence": "Opened articles: 'last clash of the Mexican-American War', 'hungry American troops fed on sugar cane and green corn in the fields near the town'; the town article gives eight mills, the spring dry in 1950, last mill closed in 1965 and the spring returning in 1981.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Skirmish_of_Todos_Santos",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "place.risks.flood.note / profile.deepSections[2]",
+  "claim": "The town station measured 205 mm on 1 September 2017, nearly all of that year's 214 mm; 38 mm in 2011 and 425 mm in 2015; 100 mm on 15 September 2014; 40 mm on 11 September 2025",
+  "verdict": "correct",
+  "evidence": "Recomputed from SMN daily file 3066: 205 mm on 2017-09-01, 2017 total 214.2 mm, 2011 total 38.0, 2015 total 424.8, 100 mm on 2014-09-15, 40 mm on 2025-09-11. Lidia made landfall in Baja California Sur on 1 September 2017.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03066.txt",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Fausto came ashore near Todos Santos on 13 September 1996; Odile cut power to 92% of the state's population and led to costly bridge repairs near Todos Santos",
+  "verdict": "correct",
+  "evidence": "Opened articles: Fausto 'made landfall near Todos Santos' on 13 September 1996; Odile 'cut electricity to 92% of the population of Baja California Sur'; 'Repairs to bridges near Todos Santos and Puerto Chale totaled Mex$500 million'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Odile",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "Hurricane Lorena in September 2025 caused four recorded landslides across neighbouring Los Cabos",
+  "verdict": "correct",
+  "evidence": "Opened article: 'Across Los Cabos, floodwaters submerged roadways with mud and debris. Four landslides and three fallen trees were documented.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lorena_(2025)",
+  "fix": ""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "history.deep[0]",
+  "claim": "The Hotel California opened under that name in 1950, later became the Todos Santos Hotel, and new owners bought it in 2001 and restored the old name",
+  "verdict": "unverifiable",
+  "evidence": "The 2017 lawsuit and 2018 settlement, with the United States trademark bid dropped, are confirmed on the opened town article. The opening date is not settled: one search returned sources giving 1947, 1948 and 1950. Nothing found confirmed the interim name or the 2001 purchase (search snippets only).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+  "fix": "Replace \"The Hotel California opened under that name in 1950, long before the Eagles’ song. It later became the Todos Santos Hotel, until new owners bought it in 2001 and brought the old name back. The band sued in 2017,\" with \"The Hotel California dates from about 1950 (sources give years from 1947 to 1950), long before the Eagles’ song. The band sued in 2017,\""
+ },
+ {
+  "place": "todos-santos-mx",
+  "field": "place.settlementsWithinZone[1].note",
+  "claim": "El Pescadero is about 11 km southeast in a straight line",
+  "verdict": "wrong",
+  "evidence": "From 23.4486 N 110.2233 W to the article's 23.3642 N 110.1683 W is 10.9 km at a bearing of about 149 degrees, which is south-southeast (the SSE sector starts at 146 degrees). The distance is right; the direction is one compass point off.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Pescadero,_Baja_California_Sur",
+  "fix": "Replace \"About 11 km southeast in a straight line\" with \"About 11 km south-southeast in a straight line\""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "history.history[0]",
+  "claim": "Between 1480 and 1510 the Purépecha state occupied parts of Colima and Jalisco for saltpetre; Sayula, Zapotlán, Colima, Autlán and Tapalpa resisted in the Saltpeter War; in 1523 Alonso de Ávalos Saavedra met the Atlacco; friars began evangelizing in 1531",
+  "verdict": "correct",
+  "evidence": "The Purépecha Empire article gives the same dates, motive and list of peoples. The Tapalpa article gives 1523, Ávalos Saavedra, the Atlacco and 1531.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pur%C3%A9pecha_Empire",
+  "fix": ""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "history.history[1] / place.thingsToDo[2]",
+  "claim": "A paper factory opened in 1840, was abandoned in 1923 and survives as ruins; INEGI says it was built by Englishmen and was the first of its kind in Latin America; INEGI ties the parish to 1683",
+  "verdict": "correct",
+  "evidence": "INEGI compendium: 'Fábrica de Papel.- Construcción realizada por ingleses en el siglo XIX, primera en su género en América' and 'Obispo de Guadalajara, en 1683'. The Tapalpa article gives the 1840 opening and the 1923 abandonment.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+  "fix": ""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "history.history[2]",
+  "claim": "On 22 February 2026 the army raided a gated development in the municipality and killed Nemesio Oseguera Cervantes; the cartel attacked Tapalpa and many other states in answer",
+  "verdict": "correct",
+  "evidence": "Opened article: operation on 22 February 2026, Tapalpa Country Club, 'an upscale gated residential development in the municipality of Tapalpa'. The Tapalpa article records retaliation in the town, other parts of Jalisco and 14 other states.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2026_Jalisco_operation",
+  "fix": ""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "place.risks.extremeCold.note / history.deep[3] / profile.deepSections[1]",
+  "claim": "−6 °C on 15 February 1998, −5 °C on 13 February 2021, 44 nights at or below 0 °C in 2010 with the last on 2 May and the next on 8 November, none in 1994 or 1995, about nine a year over 24 nearly complete years; wettest day 134 mm on 4 March 1968",
+  "verdict": "correct",
+  "evidence": "All recomputed from SMN daily file 14142: 44 nights in 2010 with those dates, zero in 1994 and 1995, mean 8.96 over 24 years with at least 345 days, 134.0 mm on 1968-03-04, and 30 of 31 May 1998 afternoons at 30 °C or more.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14142.txt",
+  "fix": ""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "place.risks.wildfire.note / place.risks.smoke.note",
+  "claim": "The late April 2023 fire shared with Atemajac de Brizuela moved about 260 people and killed a 22-year-old firefighter; an atmospheric alert was declared on 28 April 2023 and lifted after the fire was out",
+  "verdict": "correct",
+  "evidence": "Search snippets only (articles not opened): 260 people moved (Uno TV, Publimetro), a 22-year-old brigade member killed (El Financiero), sites in both municipalities, alert activated on 28 April at 19:00 and lifted once the fire was out (Telediario).",
+  "sourceUrl": "https://www.telediario.mx/comunidad/semadet-desactiva-alerta-atmosferica-tapalpa-jalisco",
+  "fix": ""
+ },
+ {
+  "place": "tapalpa-mx",
+  "field": "history.deep[1]",
+  "claim": "Rulfo was born in 1917 at Apulco, disputed with San Gabriel, and registered in Sayula; father killed 1923, mother died 1927, raised by his grandmother in Guadalajara; San Gabriel is about 22 km south and Sayula about 17 km east-southeast",
+  "verdict": "correct",
+  "evidence": "The opened article supports each biographical point. Distances from published coordinates: San Gabriel 21.9 km, due south; Sayula 17.2 km at a bearing of about 120 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Rulfo",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "history.history[0]",
+  "claim": "Aztec armies defeated the Tének around 1450 and took tribute but left substantial self-government; Nuño de Guzmán's forces seized the area around Xilitla and Jalpan in 1527",
+  "verdict": "correct",
+  "evidence": "Huastec people article: defeat around 1450 under Moctezuma I, tribute paid, 'retained substantial local self-government'. The profile's own quote from the Sierra Gorda article gives Guzmán and 1527; I did not separately reopen that passage.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Huastec_people",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "history.history[1]",
+  "claim": "Augustinians worked around Xilitla from 1537; the convent doubled as a fortress and was burned in 1569 and 1587; a seventeenth-century Dominican attempt failed; Franciscans linked with Serra succeeded in the mid-eighteenth century",
+  "verdict": "correct",
+  "evidence": "The opened Xilitla article supports every step, including the Chichimeca War, the Pame to the northwest, and 1553 for the start of construction. The 1557 date was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Xilitla",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "place.risks.storm.note / profile.deepSections[2]",
+  "claim": "About 420 mm on 23 September 1978, about 330 mm on 20 September 1993 as Gert came ashore near Tuxpan, and about 320 mm on 22 August 2007 as Dean landed near Tecolutla",
+  "verdict": "correct",
+  "evidence": "SMN daily file 24105: 420.0, 330.0 and 320.0 mm on those dates, the three wettest days on file. The Gert and Dean articles confirm landfall dates and places; Gert's 31.41 in at Aquismón is about 798 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24105.txt",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "place.risks.flood.note",
+  "claim": "The October 2025 flood is described from regional reports only, and the gauge record given beside it is the 1978 day",
+  "verdict": "framing",
+  "evidence": "Not false, but it omits the strongest local evidence. The town's own gauge read 317 mm on 8 October 2025, the fourth-wettest day on file, and 77.3 and 63.4 mm on the next two days.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24105.txt",
+  "fix": "Replace \"The town’s station has recorded about 420 mm in one day, on 23 September 1978.\" with \"The town’s station measured 317 mm on 8 October 2025; its record is about 420 mm in one day, on 23 September 1978.\""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "In October 2025 remains of Hurricane Priscilla and Tropical Storm Raymond met a tropical wave; about 2,200 houses damaged in 13 Huasteca municipalities, at least 13 highways obstructed and four towns cut off",
+  "verdict": "correct",
+  "evidence": "Opened article: the cause is listed as the remnants of Priscilla, Raymond and an Atlantic tropical wave; 13 municipalities, 2,200 houses, 'At least 13 highways suffered traffic obstruction from landslides, and four towns were isolated'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/October_2025_Mexico_floods_and_landslides",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "history.deep[1] / history.deep[0]",
+  "claim": "Gastélum, hired as a guide in Cuernavaca, oversaw construction in James's absence; José Aguilar made the wooden moulds; over 100 workers; the Staircase to Heaven climbs about 20 m; work stopped at James's death; a foundation set up in 2007 looks after the site; cost more than five million US dollars",
+  "verdict": "correct",
+  "evidence": "The opened Las Pozas article supports each point: guide hired in Cuernavaca, moulds from James's sketches, 'over 100 local workers', stairs connecting at 20 m, Fondo Xilitla created in summer 2007, cost over $5 million paid for by selling Surrealist art.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Las_Pozas",
+  "fix": ""
+ },
+ {
+  "place": "xilitla-mx",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "About 88% of the municipality is limestone, almost all Cretaceous; about a fifth is assigned to an underground-drainage unit in the Tamuín basin and the rest feeds the Axtla in the Moctezuma basin",
+  "verdict": "correct",
+  "evidence": "INEGI compendium: caliza 88.22%, Cretácico 98.52%, R. Moctezuma / R. Axtla 78.51%, Tamuín / Subterráneo 21.49%; Tancuilín listed among the perennial rivers.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24054.pdf",
+  "fix": ""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "place.risks.flood.note",
+  "claim": "Rain from Vicente and Willa flooded 27 neighbourhoods in October 2018, up to 1 m deep in Carlos Salazar, Jacarandas and Ventura Puente; the Río Grande overflowed and ground gave way under a freight train near Atapaneo",
+  "verdict": "correct",
+  "evidence": "The opened article supports all details: 27 neighbourhoods, depth up to 1 m, hundreds of homes inundated, Rio Grande overflow, freight derailment near Atapaneo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Vicente_(2018)",
+  "fix": ""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "history.history[2]",
+  "claim": "Morelos led the war of independence until he was captured and shot in December 1815",
+  "verdict": "wrong",
+  "evidence": "The opened article gives his defeat and capture at Temalaca in November 1815 (his command ends on 5 November 1815) and his execution on 22 December 1815. The sentence puts both in December.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos",
+  "fix": "Replace \"Morelos led the war of independence until he was captured and shot in December 1815.\" with \"Morelos led the war of independence until he was captured in November 1815; he was shot that December.\""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "place.risks.drought.note (repeated in profile.climateChange.keyShifts[2] and profile.deepSections[2])",
+  "claim": "In September 2021 OOAPAS said the three-year drought had cut the output of La Mintzita spring by about a third",
+  "verdict": "unverifiable",
+  "evidence": "A search summary of the Quadratín report of 2 September 2021 confirms the three-year drought and the worse water quality, concentrated at Cointzio in the dry season, but shows no figure for La Mintzita. The profile's own support is also only a search summary (production down from about 1,200 to 800). The article could not be opened.",
+  "sourceUrl": "https://quadratin.com.mx/?p=1455066",
+  "fix": "No replacement needed if the snippet is accepted: the profile already labels it a search result. Otherwise, in the drought note replace \"had hurt drinking-water quality and cut the output of La Mintzita spring by about a third\" with \"had hurt drinking-water quality\", and make the same cut in profile.climateChange.keyShifts[2].note and profile.deepSections[2].paragraphs[0]."
+ },
+ {
+  "place": "morelia-mx",
+  "field": "history.deep[0]",
+  "claim": "Part of the aqueduct collapsed in 1784; a document of 21 October 1785 sets out its reconstruction under Antonio de San Miguel; INEGI dates the work 1787 to 1789 with 253 arches; it supplied the city until about 1910",
+  "verdict": "correct",
+  "evidence": "The Morelia article gives the 1784 collapse and the 21 October 1785 document. INEGI: 'iniciada su construcción en 1787 y terminada en 1789, compuesto de 253 arcos y que abasteció a la ciudad aproximadamente hasta 1910'.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16053.pdf",
+  "fix": ""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "history.deep[4]",
+  "claim": "During the Spanish Civil War 456 children were sent to Morelia and most stayed on after the war",
+  "verdict": "correct",
+  "evidence": "The opened Michoacán article: '456 children from Spain arrived in Morelia as refugees. Most of them stayed even after the war concluded.' A search summary also reports 456 from other outlets.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Michoac%C3%A1n",
+  "fix": ""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "place.whyDistinct / profile.deepSections[0]",
+  "claim": "January nights average 3 °C at El Colegio, 6.3 °C at the observatory and 7.1 °C at Jesús del Monte, which is 300 m higher than El Colegio; all three stand within 8 km of the centre",
+  "verdict": "correct",
+  "evidence": "SMN 1991-2020 normals: 3.0, 6.3 and 7.1 °C at 1,880, 1,912.7 and 2,180 m. El Colegio and Jesús del Monte each compute to about 7.6 km from the place point. Yearly rain of 740, 826.7 and 1,040 mm also matches.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16055.txt",
+  "fix": ""
+ },
+ {
+  "place": "morelia-mx",
+  "field": "history.history[2]",
+  "claim": "Hidalgo's insurgent army took Valladolid peacefully on 17 October 1810 and he proclaimed the end of slavery there",
+  "verdict": "framing",
+  "evidence": "The Hidalgo article says his forces took the city 'with little opposition on 17 October 1810', then that he jailed Spaniards, replaced officials and looted the treasury. The end of slavery proclaimed there is in the Morelia article. 'Peacefully' is too kind.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
+  "fix": "Replace \"Hidalgo’s insurgent army took it peacefully on 17 October 1810, and he proclaimed the end of slavery there.\" with \"Hidalgo’s insurgent army took it with little opposition on 17 October 1810, and he proclaimed the end of slavery there.\""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "history.history[1]",
+  "claim": "Valenciana mine reached its highest output between 1768 and 1804; its owner became Count of Valenciana in 1780",
+  "verdict": "correct",
+  "evidence": "'the Valenciana mine reached its highest production levels from 1768 to 1804'; titles granted 20 March 1780.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Valenciana_Mine",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "history.deep[0]",
+  "claim": "Santa Paula cemetery opened 1861; first mummies found 1865, starting with the French doctor Remigio Leroy; practice ended 1958; 111 in the collection",
+  "verdict": "correct",
+  "evidence": "All five details appear in the opened article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mummies_of_Guanajuato",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "history.deep[1]",
+  "claim": "Festival first planned for Acapulco, moved here; first held 1972 with artists from fourteen countries",
+  "verdict": "correct",
+  "evidence": "'originally proposing it for Acapulco... for the first time in 1972 with performances by artists from fourteen countries'. The count includes Mexico.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Festival_Internacional_Cervantino",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "place.risks.flood.note",
+  "claim": "14 July 2025: La Olla and San Renovato dams overflowed, tunnels flooded and cars were carried away; observatory logged about 59 mm over 14 and 15 July",
+  "verdict": "correct",
+  "evidence": "Search snippet (Cultura Colectiva) gives the dams, tunnels and swept cars. The opened SMN daily file has 38.5 mm and 20.4 mm, 58.9 mm in all.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "place.risks.storm.note / drought.note / extremeHeat.note",
+  "claim": "118 mm on 6 Oct 1960; 112 mm on 4 Jul 2003; about 176 mm on 1–4 Feb 2010; 425, 496 and 507 mm in 2005, 2011 and 2023; 31 days above 35 °C in 2024; 40.3 °C on 16 May 2025",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 118.1, 111.8, 175.7, 424.8, 496.3 and 506.9 mm; 31 days strictly above 35 °C in 2024; maximum 40.3 °C on 2025-05-16.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "First road journey through the old channel in 1961; a much deeper tunnel took the river in the 1960s; Belaunzarán runs underground about 3 km",
+  "verdict": "correct",
+  "evidence": "'The first road journey was completed in 1961... A second tunnel was dug during the late 1960s, which diverted the river much deeper'; 'runs for three km underground'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+  "fix": ""
+ },
+ {
+  "place": "guanajuato-mx",
+  "field": "place.nearbyContrasts[1].note",
+  "claim": "Zacatecas is about 238 km north-northwest",
+  "verdict": "wrong",
+  "evidence": "Computed from both files' coordinates: 238.0 km at a bearing of 325°, which is northwest on the 16-point scale (NNW starts at 326.25°). It is a marginal case, but the Zacatecas file already gives the reverse as 'southeast'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_(city)",
+  "fix": "Replace 'About 238 km north-northwest, another silver city' with 'About 238 km northwest, another silver city'."
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "history.history[3]",
+  "claim": "Estimates of federal losses at the 1914 battle run from about 5,000 casualties to 7,000 dead",
+  "verdict": "wrong",
+  "evidence": "The cited battle article says 'an estimated 6,000–7,000 defenders were killed, many of the rest were wounded'. The cited state article gives 'the deaths of 7,000 soldiers and the wounding of 5,000'. So 5,000 is the wounded figure in one account, not a low estimate of losses.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+  "fix": "Replace 'estimates of federal losses run from about 5,000 casualties to 7,000 dead' with 'an estimated 6,000 to 7,000 of the defenders were killed'."
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "place.nearbyContrasts[3].note",
+  "claim": "Real de Catorce is 'higher still, at about 2,750 m'",
+  "verdict": "wrong",
+  "evidence": "The Real de Catorce file (elevationM 2699, from INEGI's census file) and the Saltillo file both say 2,699 m. This is the old value left behind. The distance, 201 km, is right.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip",
+  "fix": "Replace 'higher still, at about 2,750 m' with 'higher still, at about 2,700 m'."
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "history.why",
+  "claim": "In the hardest cold spells the hill (La Bufa) is colder than the lower ground towards Guadalupe",
+  "verdict": "framing",
+  "evidence": "True on 13 Dec 1997 (La Bufa −12.2 °C, Guadalupe −8 °C) and 17 Jan 2006 (−5.8, −2). Reversed on 14 Dec 1997 (−6.4, −9) and 9 Dec 2017 (−6.4, −9), two of the three coldest shared nights.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32031.txt",
+  "fix": "Replace 'but in the hardest cold spells the hill is the colder place' with 'though in some hard cold spells, as on 13 December 1997, the hill is the colder place'."
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "profile.deepSections[0].paragraphs[2]",
+  "claim": "'A big outbreak of northern air ignores all this.'",
+  "verdict": "framing",
+  "evidence": "Same overgeneralisation: on 9 Dec 2017 Guadalupe fell to −9 °C while La Bufa fell to −6.4 °C, so the usual pattern held.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32121.txt",
+  "fix": "Replace 'A big outbreak of northern air ignores all this.' with 'A big outbreak of northern air can overturn this.'"
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "On 1991–2020 winter nights when Guadalupe froze, La Bufa was milder about nine times in ten",
+  "verdict": "correct",
+  "evidence": "Recomputed for December to February: La Bufa milder on 110 of 122 nights (90%).",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32121.txt",
+  "fix": ""
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "17 August 2017: 78 mm at the city station, 36 mm on La Bufa, about 5 mm in Guadalupe",
+  "verdict": "correct",
+  "evidence": "The daily files read 78.0, 36.0 and 5.2 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32086.txt",
+  "fix": ""
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "history.deep[1]",
+  "claim": "Main façade finished 1745; Javier Marín altarpiece, 17 m high in gold leaf, completed 2010",
+  "verdict": "correct",
+  "evidence": "'the principal one was finished on April, 24 of 1745'; altarpiece by Javier Marín 'completed in 2010... 24-carat gold leaf. It is 17 meters high'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_Cathedral",
+  "fix": ""
+ },
+ {
+  "place": "zacatecas-mx",
+  "field": "history.deep[3]",
+  "claim": "La Quemada: AD 300–1200, about 56 km along Highway 54, rhyolite slabs, 4 m wall on the north, signs of burning",
+  "verdict": "correct",
+  "evidence": "Every detail is in the opened article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/La_Quemada",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "history.history[1]",
+  "claim": "71 families and 16 single men from Tlaxcala, July 1591, west side of an irrigation ditch; about 1,750 people in the 1670s; separate until 1834",
+  "verdict": "correct",
+  "evidence": "'In July 1591, 71 Tlaxcalan families and 16 bachelors arrived... western side'; population 1,750 by 1677; merged into Saltillo in 1834.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/San_Esteban_de_Nueva_Tlaxcala",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "history.deep[0]",
+  "claim": "San Patricios: about a third killed or wounded at La Angostura; 50 executed; led by John Riley from Clifden",
+  "verdict": "correct",
+  "evidence": "'killed or injured roughly one third of them'; '50 Saint Patrick's Battalion members were officially executed'; 'Clifden, Connemara... where leader John Riley was born'. The 1997 joint stamp was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Battalion",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Hurricane Alex in 2010 washed out the divided highway to Monterrey in several places",
+  "verdict": "correct",
+  "evidence": "'Multiple washouts caused the closure of the divided highway between Monterrey and Saltillo'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "Floodwater removed a section of Highway 40 to Monterrey in June 2024",
+  "verdict": "correct",
+  "evidence": "'Floodwaters washed out a segment of Fed. 40 between Monterrey and Saltillo' (Tropical Storm Alberto).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Airport about 15 km north-north-east handled 17,513 passengers in 2025",
+  "verdict": "correct",
+  "evidence": "'The airport handled 17,513 passengers in 2025'; computed 15.4 km at 27°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saltillo_Airport",
+  "fix": ""
+ },
+ {
+  "place": "saltillo-mx",
+  "field": "place.nearbyContrasts[3].note",
+  "claim": "Jamé at 2,759 m, 1991–2020: June afternoons near 25 °C, January nights near freezing, annual mean 13.1 °C",
+  "verdict": "correct",
+  "evidence": "SMN station 5176: altitude 2,759 m, June high 24.8 °C, January low 0.3 °C, annual mean 13.1 °C, 439.4 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05176.txt",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "history.history[1]",
+  "claim": "First train left Plum Coulee on 1 March 1922; by 1925 about 3,200 from Manitoba and 1,200 from Swift Current, on roughly 930 km²",
+  "verdict": "correct",
+  "evidence": "Date, both counts and '230,000 acres (930 km2) of land in the Bustillos Valley' are in the opened article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "history.deep[2]",
+  "claim": "10 January 1916, Santa Isabel: men aligned with Villa killed about 16 American employees on their way to reopen mines at Cusihuiriachi",
+  "verdict": "correct",
+  "evidence": "'Around 16 Americans killed'; the train was going 'from Chihuahua City, to Cusihuiriachi... to reopen properties belonging to the company'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Isabel_massacre",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "place.growability.homeGarden",
+  "claim": "Median last frost 22 April, first frost 20 October; May frost in 8 of 25 years, as late as the 18th; about 102 frost nights a year (1971–2000)",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 25 near-complete years, medians 04-22 and 10-20, 8 May frosts with the latest on 05-18, 101.96 nights a year.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08026.txt",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "place.risks.flood.note",
+  "claim": "A man was swept away and killed in the San Antonio arroyo on 19 July 2026; 153.8 mm fell on 26 August 1996",
+  "verdict": "correct",
+  "evidence": "Search snippets (N+, tiempo.com.mx) support the death and the rise within minutes; the year is inferred from the weekday, as the file says. The daily file has 153.8 mm on 1996-08-26.",
+  "sourceUrl": "https://www.nmas.com.mx/chihuahua/seguridad/accidentes/muere-hombre-tras-ser-arrastrado-por-la-corriente-de-un-arroyo-en-cuauhtemoc-chihuahua/",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "history.deep[3]",
+  "claim": "Chepe: opened 1961, 37 bridges, 86 tunnels, about 2,400 m near Divisadero, begun as a Kansas City–Pacific plan",
+  "verdict": "correct",
+  "evidence": "First service 22 November 1961; the bridge, tunnel and elevation figures match; built from about 1900 as the Kansas City, Mexico and Orient Railway.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ferrocarril_Chihuahua_al_Pac%C3%ADfico",
+  "fix": ""
+ },
+ {
+  "place": "cuauhtemoc-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Remains of 15 people found in clandestine graves on ranches in the municipality in December 2016",
+  "verdict": "correct",
+  "evidence": "'narcofosas... containing the remains of 15 people were discovered on ranches in December 2016'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "history.history[1]",
+  "claim": "Silver found 1772; town officially founded 1779; church built 1790–1817; about 15,000 people in the late 19th century",
+  "verdict": "correct",
+  "evidence": "All four statements are in the opened article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "history.history[3]",
+  "claim": "First Majestic acquired rights in 2009, most inside the protected area; federal courts suspended mining plans in September 2013",
+  "verdict": "correct",
+  "evidence": "Rights bought 13 November 2009, 80% within the protected zone; suspension granted by federal courts dated 12 September 2013. The 60,000 concert attendance was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "profile.deepSections[3].paragraphs[0]",
+  "claim": "The pilgrimage route was added to the World Heritage List on 12 July 2025",
+  "verdict": "correct",
+  "evidence": "Search snippets only: INAH's bulletin of Saturday 12 July 2025 and several newspapers agree.",
+  "sourceUrl": "https://www.inah.gob.mx/images/boletines/2025/334/Boletin%20334.pdf",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "place.risks.storm.note / extremeCold.note",
+  "claim": "San José de Coronados: 100 mm on 8 Sept 1999 and 5 Aug 2000; high of only 1 °C on 13 Dec 1997; about 11 km south",
+  "verdict": "correct",
+  "evidence": "The daily file has both 100.0 mm days and a maximum of 1.0 °C on 1997-12-13. The station coordinates are about 10.6 km south.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24165.txt",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "place.risks.drought.note",
+  "claim": "Normal del Desierto measured only 183 mm in 2020; San José de Coronados 221 mm in 2011",
+  "verdict": "correct",
+  "evidence": "Daily sums: 182.9 mm with 366 days reported, and 220.8 mm with 365 days.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24007.txt",
+  "fix": ""
+ },
+ {
+  "place": "real-catorce-mx",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "A cobbled road of about 27 km from Highway 62 near Cedral leads to a one-lane tunnel some 2.4 km long",
+  "verdict": "correct",
+  "evidence": "'a 17-mile (27 km) cobblestone road... then the 1.5-mile (2.4 km) long Ogarrio Tunnel which only accepts vehicles one way'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Hurricane Liza passed about 84 km east on 1 October 1976 and killed 412 people in the city",
+  "verdict": "correct",
+  "evidence": "'Early on October 1, Liza entered the Gulf of California exactly 52 mi (84 km) east of La Paz'; 412 deaths in the city.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "place.risks.coastal.note",
+  "claim": "Surge of 2.4 m during Liza; 1.5 m during Marty in 2003, when 35 yachts sank in various ports",
+  "verdict": "correct",
+  "evidence": "The Marty article: 'A 5-foot (1.5 m) storm surge flooded parts of La Paz, and sank 35 yachts moored in various ports'. The Liza article: 8 ft (2.4 m) surge reported in La Paz.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Marty_(2003)",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "459 mm in three days from 30 August to 1 September 2017, 261 mm on the last; 524 mm in 2023 and 17 mm in 2024",
+  "verdict": "correct",
+  "evidence": "The daily file has 120.0, 78.1 and 261.0 mm (459.1 mm in all); yearly sums are 523.8 and 17.2 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "profile.climateChange.keyShifts[1]",
+  "claim": "Days at 40 °C or more: 46 in 2023, 26 in 2024, 18 in 2025, 30 by mid-December 2026; about 19 a year in 1991–2020",
+  "verdict": "correct",
+  "evidence": "Recomputed: 46, 26, 18 and 30; average 18.8.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "history.deep[4]",
+  "claim": "1990s casino resort plan; Tim Means's coalition bought part of Isla Espíritu Santo from the ejido; marine national park in 2007",
+  "verdict": "correct",
+  "evidence": "The opened article gives the 1990s resort casino plan, Means's coalition buying part of the island from the ejido, and the 2007 park.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Isla_Esp%C3%ADritu_Santo",
+  "fix": ""
+ },
+ {
+  "place": "la-paz-mx",
+  "field": "history.history[2]",
+  "claim": "In November 1853 William Walker seized La Paz with 45 men and declared a republic",
+  "verdict": "correct",
+  "evidence": "He set out on 15 October 1853 'with forty-five men', captured La Paz, and the republic was declared on 3 November 1853.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/William_Walker_(filibuster)",
+  "fix": ""
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.nearbyContrasts[3].note",
+  "claim": "Bahías de Huatulco is about 79 km east on the same coast",
+  "verdict": "wrong",
+  "evidence": "79-80 km is the distance to the inland town of Santa María Huatulco (15.836, -96.322; the rounded point on the Wikipedia Huatulco page). The bay resort is centred on La Crucecita (INEGI 2020 census point 15.7648, -96.1351; Wikipedia 15°46'31\"N 96°8'33\"W), which is 100 km from the profile's point at bearing 96 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca",
+  "fix": "Replace 'About 79 km east on the same coast.' with 'About 100 km east on the same coast.'"
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.settlementsWithinZone[1].note",
+  "claim": "Santa María Colotepec is about 17 km east; population 22,562 in the municipality (2010)",
+  "verdict": "wrong",
+  "evidence": "17 km comes from Wikipedia coordinates rounded to the minute. INEGI's 2020 census file puts the town at 15.8978, -96.9386: 14.8 km, bearing 74 degrees (east-northeast). The same file gives 27,046 people in the municipality in 2020, so the 2010 figure is out of date.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip",
+  "fix": "Replace 'About 17 km east.' with 'About 15 km east-northeast.' Set population to '27,046 in the municipality (2020)' and cite the INEGI file."
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.whyDistinct",
+  "claim": "On the same 3,414 days in 1975-1988 La Ceiba and San Pedro Mixtepec had equal afternoons, but inland nights were about 4 °C cooler",
+  "verdict": "correct",
+  "evidence": "Recomputed from the SMN daily files: 3,414 days with all four readings, 1975-08-01 to 1988-02-18. Highs 32.28 and 32.34 °C; lows 20.52 and 16.61 °C.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20246.txt",
+  "fix": ""
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.risks.flood.note",
+  "claim": "La Ceiba logged about 239 mm on 27 August 1981; Cozoaltepec about 349 mm on 1 June 2017",
+  "verdict": "correct",
+  "evidence": "The daily files give 238.9 mm on 1981-08-27 and 349.2 mm on 2017-06-01, each the highest in its record. The yearly totals of 458 mm (1994) and 1,881 mm (2017) also match.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20326.txt",
+  "fix": ""
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "All nine deaths blamed on Agatha in Oaxaca in 2022 came from floods and mudslides in the Sierra Madre del Sur",
+  "verdict": "correct",
+  "evidence": "Wikipedia: '9 people were killed by the storm in Oaxaca... All of these fatalities were due to freshwater flooding in the Sierra Madre del Sur, with some people swept away by overflowing rivers or buried by mudslides.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Agatha",
+  "fix": ""
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "6 March 2026 fire at Punta Zicatela burned at least 60 cabins, restaurants and shops by most press counts; no injuries recorded",
+  "verdict": "correct",
+  "evidence": "Search results only, pages not opened. Grupo Animal and Excélsior give at least 60 or more than 60, and others about 70. State civil protection reported no injuries.",
+  "sourceUrl": "https://grupoanimal.mx/estados/incendio-punta-zicatela-oaxaca-gobierno-apoyo",
+  "fix": ""
+ },
+ {
+  "place": "puerto-escondido-mx",
+  "field": "history.history[3]",
+  "claim": "The state congress made it a city in 2009 without settling the boundary; about 400 people lived there in the 1970s; 29,903 in 2020",
+  "verdict": "correct",
+  "evidence": "Wikipedia: declared a city on 30 July 2009, 'the declaration did not resolve the boundary dispute'; 'in the 1970s only about 400 people lived in Puerto Escondido'. INEGI 2020 gives 29,903.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Isidore came ashore at Telchac Puerto, about 56 km northeast, on 22 September 2002, almost stalled, and destroyed nearly 36,500 houses in Yucatán",
+  "verdict": "correct",
+  "evidence": "Wikipedia confirms the landfall place and date, 'nearly stalled over Yucatán' and 'Nearly 36,500 houses were destroyed in Yucatán'. The distance is 54 km from the profile's point and about 56 km from the historic centre.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Isidore",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "44.2 °C on 17 May 2024 is the record, in a month with 27 days at 40 °C or more",
+  "verdict": "correct",
+  "evidence": "The SMN daily file for station 31044 shows 44.2 °C on 2024-05-17 and 27 days at 40 °C or more in May 2024. It also shows 40 such days in the whole of 2024.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/yuc/dia31044.txt",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "place.deepSections[2].paragraphs",
+  "claim": "About 533 mm fell from 30 May to 5 June 2020; September 2002 brought about 403 mm, the wettest September in 1981-2010; 153.6 mm logged on 30 May 2026",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 533.2 mm; 402.9 mm (next wettest September 337.3 mm, 1988); 153.6 mm on 2026-05-30, the highest May day in the file. 41.5 °C on 24 May 2026 also fits.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/yuc/dia31044.txt",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "history.history[1]",
+  "claim": "Canek was executed in the main square on 14 December 1761; by spring 1848 Maya forces held most of Yucatán except Mérida, Campeche and the southwest coast; an evacuation order was ready when the siege broke",
+  "verdict": "correct",
+  "evidence": "The Jacinto Canek and Caste War pages support each point, including the disputed account that fighters left to plant their crops.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "history.deep[2]",
+  "claim": "More than a thousand Koreans sailed from Incheon in April 1905, landed in Mexico in May and went on to Progreso",
+  "verdict": "correct",
+  "evidence": "Wikipedia: departed Chemulpo (Incheon) on 4 April 1905, reached Salina Cruz on 8 May 1905, then took trains to Progreso.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Koreans_in_Mexico",
+  "fix": ""
+ },
+ {
+  "place": "merida-mx",
+  "field": "place.risks.smoke.note",
+  "claim": "On 10 November 2026 smoke from the Yaxkukul rubbish dump covered parts of Mérida and civil protection advised staying indoors with windows closed",
+  "verdict": "correct",
+  "evidence": "Search result only, pages not opened: Diario de Yucatán's reports of 10 November 2026 on the dump fire, the smoke in Mérida and the advice to stay under a roof and close doors and windows.",
+  "sourceUrl": "https://www.yucatan.com.mx/merida/2026/11/10/humo-incendio-basurero-yaxkukul-merida-bruma-recomendaciones-proteccion-civil.html",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "place.risks.coastal.note",
+  "claim": "Janet pushed water about 490 m inland at Chetumal in 1955",
+  "verdict": "correct",
+  "evidence": "Wikipedia: storm surge pushed water 1,600 ft (about 490 m) inland at Chetumal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Janet",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Dean landed near Mahahual on 21 August 2007 with winds near 280 km/h and destroyed the Mennonite colony of Salamanca, about 8 km west",
+  "verdict": "correct",
+  "evidence": "The Hurricane Dean page gives 21 August near Majahual at 280 km/h. Mennonites in Mexico says Salamanca was 'completely destroyed'. INEGI coordinates put Salamanca 8.2 km away at bearing 266 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "history.history[1]",
+  "claim": "Average of about 75 people from 1544 to 1639; moved away in 1652 and returned only in 1727",
+  "verdict": "correct",
+  "evidence": "The Pachecos entrada page: 'From 1544 to 1639, Salamanca itself only ever averaged a total population of 75'. The Tipu rebellion page: relocated in mid-1652, not back at Lake Bacalar until early 1727.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tipu_rebellion",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "history.deep[1]",
+  "claim": "Dzibanché was the first Kaan capital, part of the dynasty moved to Calakmul in 636, and a causeway linked it with Ichkabal",
+  "verdict": "correct",
+  "evidence": "The Dzibanche page's lead says all this, though the same article also dates the move to about 580-590. The Ichkabal page confirms the causeway and 1995. Distances of 39 km and 29 km recompute.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dzibanche",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "place.deepSections[2].paragraphs[2]",
+  "claim": "Chantal dropped 509 mm at a station near Chetumal in August 2001, and INIA Caechet logged about 308 mm on the 21st",
+  "verdict": "correct",
+  "evidence": "Wikipedia gives 509 mm near Chetumal. The SMN 1991-2020 normals for station 23049 list an August daily record of 308.5 mm on 21/2001.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23049.txt",
+  "fix": ""
+ },
+ {
+  "place": "bacalar-mx",
+  "field": "place.deepSections[0].paragraphs[2]",
+  "claim": "Ecosur's second report card (2021-2025) rated water quality only 'regular', with a heavier organic load than the period before",
+  "verdict": "correct",
+  "evidence": "Search result only, page not opened: the report card presented on 11 December says the water keeps regular quality with more organic load than in the previous period.",
+  "sourceUrl": "https://ruptura360.mx/el-estado/calidad-del-agua-en-bacalar-ecosur/",
+  "fix": ""
+ },
+ {
+  "place": "tequila-mx",
+  "field": "place.settlementsWithinZone[2].note",
+  "claim": "El Arenal is about 30 km southeast",
+  "verdict": "wrong",
+  "evidence": "The distance uses Wikipedia coordinates (20°42'N 103°37'W) that are well off the town. INEGI's 2020 census file puts El Arenal (12,438 people) at 20.7761, -103.6939: 18.8 km at bearing 129 degrees.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+  "fix": "Replace 'About 30 km southeast, on the way to Guadalajara' with 'About 19 km southeast, on the way to Guadalajara'"
+ },
+ {
+  "place": "tequila-mx",
+  "field": "place.settlementsWithinZone[3].note; place.nearbyContrasts[1].note",
+  "claim": "Magdalena is about 13 km west-northwest",
+  "verdict": "wrong",
+  "evidence": "Computed from a Wikipedia coordinate rounded to the minute (20°55'N 103°57'W). INEGI gives 20.9064, -103.9761: 15.1 km at bearing 280 degrees (west). The SMN Magdalena station gives 15.4 km at 279 degrees. The 'some 200 m higher' part is right.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+  "fix": "In both notes replace 'About 13 km west-northwest and some 200 m higher' with 'About 15 km west and some 200 m higher'"
+ },
+ {
+  "place": "tequila-mx",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "The station averaged about 54 days above 35 °C in 1996-2023, about 78 in 2019-2023, with 89 in 2023; 13 and 23 June 2023 both reached 42 °C",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: means of 54.3 and 78.4; 89 days in 2023; June 2023 mean high 39.3 °C; 42 °C on both dates.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14187.txt",
+  "fix": ""
+ },
+ {
+  "place": "tequila-mx",
+  "field": "place.risks.storm.note",
+  "claim": "The station logged 116 mm on 23 October 2015, the day Patricia landed on Jalisco's coast, its largest daily total since 1961",
+  "verdict": "correct",
+  "evidence": "The daily file's maximum is 116.0 mm on 2015-10-23, ahead of 109 mm in 2003. Patricia made landfall near Cuixmala, Jalisco, late on 23 October 2015.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14187.txt",
+  "fix": ""
+ },
+ {
+  "place": "tequila-mx",
+  "field": "history.history[3]",
+  "claim": "City status in 1874, a year after townspeople and some 50 police fought off Manuel Lozada's forces",
+  "verdict": "correct",
+  "evidence": "Wikipedia: 1874 city status 'in recognition of an event in 1873, when Sixto Gorjón, about 50 police and citizens of Tequila fought off a group of bandits headed by Manuel Lozada'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tequila,_Jalisco",
+  "fix": ""
+ },
+ {
+  "place": "tequila-mx",
+  "field": "history.deep[2]",
+  "claim": "Breton recorded Los Guachimontones in the 1890s unpublished; mapped in 1974; Weigand dug from 1999 to 2011; peak of 3,700 to 9,200 people in 100 BCE-200 CE",
+  "verdict": "correct",
+  "evidence": "The Guachimontones page supports every element (population 3,690 to 9,225).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Guachimontones",
+  "fix": ""
+ },
+ {
+  "place": "tequila-mx",
+  "field": "place.deepSections[2].paragraphs[0]",
+  "claim": "The municipality's foreign tequila sales were about 572 million US dollars in 2024, most to the United States",
+  "verdict": "unverifiable",
+  "evidence": "One search returned no 2024 annual figure for the municipality, only a monthly Data México figure. The Wikipedia Tequila, Jalisco page has no such number.",
+  "sourceUrl": "https://www.economia.gob.mx/datamexico/es/profile/geo/tequila",
+  "fix": "Cite the exact page that gives the figure, or delete the sentence 'The government put the municipality’s foreign tequila sales at about 572 million US dollars in 2024, most of them to the United States.' and change the next sentence to 'That gives a small town steady work, and ties its fortunes to one drink.'"
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.settlementsWithinZone[2].note",
+  "claim": "Concepción de Buenos Aires is about 14 km west-southwest at about 2,100 m",
+  "verdict": "wrong",
+  "evidence": "INEGI's 2020 census file puts the town (5,113 people, 2,121 m) at 19.9786, -103.2572: 25.3 km at bearing 286 degrees, so west-northwest. Altitude and population are right; distance and direction are not.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+  "fix": "Replace 'About 14 km west-southwest at about 2,100 m' with 'About 25 km west-northwest at about 2,100 m'"
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.nearbyContrasts[2].note; history.why; history.contrasts[1].label; place.deepSections[0].paragraphs[1]",
+  "claim": "The Tamazula sugar-mill station stands at about 1,450 m, about 770 m lower than Mazamitla",
+  "verdict": "framing",
+  "evidence": "SMN's catalogue does say 1,450 m, but the station point (19.6875, -103.2578) is about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m. The catalogue altitude looks wrong, so the real drop is probably nearer 1,100 m. The profile already doubts the catalogue altitude of the Concepción station.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+  "fix": "nearbyContrasts: 'The sugar-mill station there is catalogued at 1,450 m, though INEGI puts the town at about 1,117 m; it is about 35 km southwest.' history.why: replace 'about 770 m lower' with 'well below it to the southwest'. contrasts label: 'Ingenio Tamazula (≈35 km SW, lower valley)'. deepSections: replace 'the Tamazula sugar-mill station, at only 1,450 m, records' with 'the Tamazula sugar-mill station, far lower down, records'."
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.risks.extremeCold.note",
+  "claim": "14 nights at or below 0 °C since 1964, the last in January 1983, with a low of −3 °C on 31 December 1975 and 1 January 1976",
+  "verdict": "correct",
+  "evidence": "The daily file has exactly 14 such dates, the last on 1983-01-23, and −3.0 °C on both dates named.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14099.txt",
+  "fix": ""
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.risks.storm.note",
+  "claim": "During Patricia on 23 October 2015 the station recorded 90 mm that day and 190 mm over three days",
+  "verdict": "correct",
+  "evidence": "The daily file gives 68, 90 and 32 mm on 22, 23 and 24 October 2015, which is 190 mm. The January 1992 total of 429 mm and 190 mm on 2-4 February 2010 also match.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14099.txt",
+  "fix": ""
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.deepSections[2].paragraphs[1]",
+  "claim": "Alcorn's pocket gopher is confined to the Sierra del Tigre, was described in 1957 from a 1950 specimen, was found plentiful in 2009 and is still listed as critically endangered",
+  "verdict": "correct",
+  "evidence": "Wikipedia supports the range, both dates, the 2009 finding in forest but not fields, and the IUCN Critically Endangered listing.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alcorn%27s_pocket_gopher",
+  "fix": ""
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "history.history[0]",
+  "claim": "Founding dated to 1165; Purépecha invasion in 1481 over the Sayula lagoon; ended with the Salitre War in 1510",
+  "verdict": "correct",
+  "evidence": "The Mazamitla page gives all three dates and causes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+  "fix": ""
+ },
+ {
+  "place": "mazamitla-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "A fire that began on 7 May 2026 at El Fresnal was put at about 33 ha in a preliminary count",
+  "verdict": "correct",
+  "evidence": "Search result only, page not opened: Publimetro, 12 May 2026, gives a 7 May start at the El Fresnal property and a preliminary 32.65 ha.",
+  "sourceUrl": "https://www.publimetro.com.mx/jalisco/2026/05/12/incendios-forestales-en-jalisco-mayo-suma-casi-siete-mil-300-ha-afectadas-al-ultimo-corte/",
+  "fix": ""
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "place.liveSignals.note; place.settlementsWithinZone[0].population",
+  "claim": "La Ventosa had 6,123 people (2020)",
+  "verdict": "wrong",
+  "evidence": "INEGI's 2020 census by locality lists La Ventosa, Juchitán de Zaragoza (16°33'10\"N 94°56'47\"W), with 5,508 people. The 6,123 figure is only in the Wikipedia infobox, and that article's own text says about 4,000.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip",
+  "fix": "liveSignals.note: 'A town of 5,508 people (2020) where highways 185 and 190 meet'. settlementsWithinZone[0].population: '5,508 (2020)'. Cite the INEGI locality file."
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "place.settlementsWithinZone[3].population; place.settlementsWithinZone[4].population",
+  "claim": "Unión Hidalgo 12,983 and Santo Domingo Ingenio 7,299 (municipalities, 2005)",
+  "verdict": "framing",
+  "evidence": "These are 2005 counts beside 2020 figures for the other towns. INEGI's 2020 municipal totals are 14,542 and 7,681. The distances (about 17 km southeast, 21 km east) recompute.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip",
+  "fix": "Unión Hidalgo: '14,542 (municipality, 2020)'. Santo Domingo Ingenio: '7,681 (municipality, 2020)'."
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "place.risks.flood.note",
+  "claim": "In June 2025 Erick's rain sent the Los Perros and Las Nutrias rivers into thousands of homes in Juchitán; Ixtepec logged 282 mm on 5 June 2008",
+  "verdict": "correct",
+  "evidence": "Wikipedia: 'The Las Nutrias and Los Perros Rivers overflowed, affecting thousands of houses in Juchitán'. The SMN normals for station 20039 list 282 mm on 05/2008 as the June daily record.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Erick",
+  "fix": ""
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "history.deep[0]",
+  "claim": "In February 1974 a ship recorded sustained winds of about 180 km/h with gusts near 217 km/h; swell noticed some 1,600 km away around the Galápagos",
+  "verdict": "correct",
+  "evidence": "The Tehuantepecer page gives 49.9 m/s sustained and 60.2 m/s gusts (180 and 217 km/h), a sandblasted ship, and swell 1,600 km away.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tehuantepecer",
+  "fix": ""
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "history.history[1]",
+  "claim": "Díaz opened the rebuilt railway on 23 January 1907 with Hawaiian sugar; freight fell by a third in 1914 and by 77% the next year",
+  "verdict": "correct",
+  "evidence": "The Interoceanic Corridor page gives the date, 11,500 tons of Hawaiian sugar, and 'the cargo of the Railway fell by a third, and in the following year by 77%'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Interoceanic_Corridor_of_the_Isthmus_of_Tehuantepec",
+  "fix": ""
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "history.deep[3]",
+  "claim": "The 28 December 2025 derailment killed 14 and injured 98; the investigation blamed excessive speed and federal auditors had criticised earlier repair work",
+  "verdict": "correct",
+  "evidence": "The derailment page supports the date, casualties, overspeed finding and the auditor's criticism. It adds that contractor Daniferrotools denies having worked on the accident site. The page gives no coordinates for the exact spot, so '14 km north-northwest' was not confirmed beyond Nizanda (about 12 km) and Chivela (about 17 km).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2025_Oaxaca_train_derailment",
+  "fix": ""
+ },
+ {
+  "place": "la-ventosa-mx",
+  "field": "history.deep[1]",
+  "claim": "Guiengola is about 43 km west-southwest; 2018-2023 lidar surveys found about 360 ha and more than 1,000 structures; the name means 'large stone'",
+  "verdict": "correct",
+  "evidence": "The Guiengola page supports the survey, size, structures and name. Distance recomputes to 43 km at bearing 242 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Guiengola",
+  "fix": ""
+ },
+ {
+  "place": "creel-mx",
+  "field": "history.history[1]",
+  "claim": "Founded 26 May 1907 as Estación Creel, named for Enrique Creel; planned for 25 Mexican and 75 Rarámuri families, with only about 30 Rarámuri families in the early years.",
+  "verdict": "correct",
+  "evidence": "Opened article gives 'Estación Creel' on May 26, 1907, 25 Mexican and 75 Rarámuri families planned, and 'in its early years had only about 30 Rarámuri families'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+  "fix": ""
+ },
+ {
+  "place": "creel-mx",
+  "field": "place.risks.flood.note",
+  "claim": "On 25 June 2025 floodwater in Creel swept vehicles away, per a state release; crews from civil protection and the Red Cross helped drivers. The operating station's wettest day was 78 mm on 27 November 2019, and August 2022 brought about 332 mm.",
+  "verdict": "correct",
+  "evidence": "Search snippet of the state release confirms the event, the swept vehicles and the help to drivers (document not opened). SMN daily file 8297, recomputed: maximum 78.0 mm on 2019-11-27; August 2022 total 331.6 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+  "fix": ""
+ },
+ {
+  "place": "creel-mx",
+  "field": "place.risks.drought.note",
+  "claim": "The town station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm.",
+  "verdict": "framing",
+  "evidence": "The two figures come from different gauges. The 2021 total (405.5 mm) is from station 8297. The 732.4 mm normal is from station 8038, now suspended. The text reads as one station against its own normal. The dry gap is right: no day of 1 mm or more from 15 February to 19 June 2021.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/chih/nor7100_08038.txt",
+  "fix": "Replace 'The town station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm, and no day reached 1 mm between 15 February and 19 June that year.' with 'The operating station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm at the older town station, and no day reached 1 mm between 15 February and 19 June that year.'"
+ },
+ {
+  "place": "creel-mx",
+  "field": "profile.deepSections[1] / growability.homeGarden",
+  "claim": "In complete years from 1971 to 1993 the old station froze on about 159 nights, with a median last frost about 24 May and first about 6 October; San Juanito froze on about 193 nights (1969–1986).",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily files. Station 8038: 16 complete years, mean 158.8 freezing nights, median last frost day 144.5 and first frost day 280 (6–7 October). Station 8126: 15 complete years, mean 192.7.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08038.txt",
+  "fix": ""
+ },
+ {
+  "place": "creel-mx",
+  "field": "history.deep[2]",
+  "claim": "A company led by Alexander Shepherd bought the Batopilas mines in 1879; he moved there in 1880 and died there in 1902; a 1940 flood wrecked his hydroelectric plant and the town had no electricity until 1989.",
+  "verdict": "correct",
+  "evidence": "The Batopilas article gives the 1879 sale, the 1880 move, the bridges, aqueducts and hydroelectric plant, its destruction 'in 1940 during a massive flood', and no electricity until 1989. The Shepherd article gives his death at Batopilas on 12 September 1902.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Batopilas,_Chihuahua",
+  "fix": ""
+ },
+ {
+  "place": "creel-mx",
+  "field": "place.liveSignals.note",
+  "claim": "The airport opened on 31 January 2024 and handled only 2,128 passengers in 2025; Cuauhtémoc is about 105 km northeast and Chihuahua about 182 km.",
+  "verdict": "correct",
+  "evidence": "The article says it was inaugurated on January 31, 2024 and handled 2,128 passengers in 2025. Great-circle distances recomputed: 105 km at bearing 46° and 181 km.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Creel_Regional_Airport",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "On 28 December 2013, days after small earthquakes, a 300 m stretch of the toll road collapsed at km 93; it reopened on 16 December 2014.",
+  "verdict": "correct",
+  "evidence": "The article gives small earthquakes on December 19, the collapse at km 93 on December 28 with no one hurt, and reopening on December 16, 2014.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_1D",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "place.risks.flood.note",
+  "claim": "63 mm fell at the dam station on 2 December 2026; an emergency declaration was approved on 30 November on the forecast; 46 homes near the Ensenada stream bed were evacuated as a precaution; the station's record day is 85 mm on 19 January 1926.",
+  "verdict": "correct",
+  "evidence": "SMN daily file 2072: 63.2 mm on 2026-12-02 and a maximum of 85.0 mm on 1926-01-19. Search results (CNN en Español via KEYT; Uno TV) confirm the 46 preventive evacuations and the 30 November declaration; those pages were not opened.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "place.summaryImmersive",
+  "claim": "In February 2026 a business leader said more than 100 neighbourhoods had gone days without it, and that December homes near the Ensenada stream bed were evacuated as a precaution when heavy rain arrived.",
+  "verdict": "framing",
+  "evidence": "The sentence can be read as a February speaker reporting evacuations that happened the following December. They are two separate events: the water cuts in February 2026, and evacuations at the start of December 2026 (search result).",
+  "sourceUrl": "https://keyt.com/latino/cnn-spanish/2026/12/02/lluvias-en-tijuana-y-otras-ciudades-de-baja-california-provocan-inundaciones-hay-cientos-de-evacuados",
+  "fix": "Replace 'had gone days without it, and that December homes near the Ensenada stream bed were evacuated as a precaution when heavy rain arrived.' with 'had gone days without it. In early December 2026, when heavy rain arrived, homes near the Ensenada stream bed were evacuated as a precaution.'"
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "place.whyDistinct",
+  "claim": "At the dam about 55% of days reaching 35 °C in 1996–2025 fell in September–November, against about 17% in June–August.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 66 days at 35 °C or more, 54.5% in September–November and 16.7% in June–August.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Hilary left 60.5 mm at the dam on 21 August 2023, and the federal government declared an emergency in Ensenada and San Quintín a week later.",
+  "verdict": "correct",
+  "evidence": "The daily file has 60.5 mm on 2023-08-21. The article gives a state of emergency on August 28, 2023 for San Quintín and Ensenada.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "history.deep[1]",
+  "claim": "The hotel opened on 31 October 1930 with Xavier Cugat's band and Jack Dempsey; the government closed and partly demolished it in 1964, and it reopened as a cultural centre in 1978.",
+  "verdict": "correct",
+  "evidence": "The article gives October 31, 1930, the Cugat band, Dempsey's de facto management, closure and partial demolition in 1964, and reopening in 1978 as a social, civic and cultural centre.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hotel_Riviera_del_Pac%C3%ADfico",
+  "fix": ""
+ },
+ {
+  "place": "ensenada-mx",
+  "field": "history.deep[0]",
+  "claim": "Hussong ended up minding the town's bar when its owner went to look for a wife who had fled him, and neither returned; in 1892 he took over a former stagecoach stop across the street.",
+  "verdict": "correct",
+  "evidence": "The article says Meiggs went in search of his wife and asked John to mind the bar, and that neither ever returned. It adds that John remodelled the stage coach stop across the street and obtained a licence in 1892.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hussong%27s",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "During Grace in August 2021 a slide killed six members of one family; on 5 September 2024 a slide in 9 de Abril killed a couple and their baby, and residents blamed a leaking water main.",
+  "verdict": "correct",
+  "evidence": "The Hurricane Grace article gives six deaths from one Xalapa family in a landslide. Search results (N+, Culturacolectiva, El Imparcial) confirm the neighbourhood, the night of 5 September 2024 and the leak allegation. Early reports differed on the toll (three against seven); the couple and baby is the count most outlets gave.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Grace",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "profile.deepSections[1] / place.risks.flood.note",
+  "claim": "The CFE gauge recorded 0.1 mm in May 2024, reached 37.9 °C on the 8th, and took 600 mm in June, its wettest month since 2005, with 166.5 mm on the 30th.",
+  "verdict": "correct",
+  "evidence": "Recomputed from daily file 30135: May 0.1 mm; 37.9 °C on 2024-05-08; June 600.4 mm, the highest month in the file; 166.5 mm on 2024-06-30, the highest day.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30135.txt",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "history.deep[0]",
+  "claim": "The night of 3 January 1920, magnitude 6.3–6.4; the Dos Corazones church partly collapsed, injuring several; nine streets were damaged; the toll runs from 648 to 4,000; the epicentre lay about 34 km south-southwest.",
+  "verdict": "correct",
+  "evidence": "The article confirms 22:25 local time on 3 January, the magnitude range, the church, the nine streets and the toll range. The epicentre at 19.27, −97.08 is 34.0 km from the city-centre coordinates used on Wikipedia.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "history.history[1]",
+  "claim": "The first trade fair was in 1720; the church was rebuilt in baroque style in 1772; Charles IV granted the title of villa on 18 December 1791; Humboldt visited on 10 February 1804.",
+  "verdict": "correct",
+  "evidence": "The Xalapa Cathedral article says it was built in 1641 and in 1772 reconstructed in the baroque style. The Xalapa and Veracruz articles give the other three dates.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa_Cathedral",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "place.reliefContext / nearbyContrasts[1]",
+  "claim": "Cofre de Perote stands about 24 km west-southwest, and Perote is about 33 km west.",
+  "verdict": "correct",
+  "evidence": "From the city-centre coordinates (19.540, −96.9275) the distances are 23.9 km and 33.0 km. From the atlas point (−96.9103) they are 25.8 km and 34.8 km. The figures are consistent with a city-centre origin, so no change is needed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cofre_de_Perote",
+  "fix": ""
+ },
+ {
+  "place": "xalapa-mx",
+  "field": "profile.climateChange.keyShifts[1].note",
+  "claim": "Two nearby gauges had their wettest day and month on record in June 2024.",
+  "verdict": "correct",
+  "evidence": "Briones (30452): 191.5 mm on 2024-06-30 and 635 mm in June 2024, both file maxima. CFE (30135): 166.5 mm and 600.4 mm, both file maxima.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "place.risks.coastal.note",
+  "claim": "The town is roughly 640 km from the nearest beach.",
+  "verdict": "wrong",
+  "evidence": "The figure copies an unsupported line in the Wikipedia article ('400 mi from the nearest beach'). Great-circle distances from 20.9144, −100.7436 are about 342–358 km to the Gulf shore between Tampico and Tuxpan, and about 365 km to the Pacific at Lázaro Cárdenas. Every other distance in the profile is a straight line.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+  "fix": "Replace 'A plateau town at about 1,910 m, roughly 640 km from the nearest beach; there is no coastal exposure of any kind.' with 'A plateau town at about 1,910 m, roughly 340 km in a straight line from the Gulf coast, the nearest shore; there is no coastal exposure of any kind.'"
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "The town station averages about 7 days a year at 35 °C or more, logged 36 in 2024, as many as in 2011, and reached 39 °C on 25 and 26 May 2024.",
+  "verdict": "correct",
+  "evidence": "Recomputed from daily file 11093: 36 days in both 2011 and 2024; 39.0 °C on 25 and 26 May 2024; the 1991–2020 years average about 7.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "A news report counted more than 850 fires during 2026, the worst around the ecological preservation zone and Los Picachos; a July 2026 state tally listed only four forest fires.",
+  "verdict": "correct",
+  "evidence": "Search results only: the Ground News item gives more than 850 fires and both locations; Telediario gives 4 forest fires for the municipality. Neither page was opened.",
+  "sourceUrl": "https://ground.news/article/san-miguel-de-allende-combat-more-than-850-fires-during-2026",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "history.deep[4]",
+  "claim": "In August 1950 Dickinson and several other foreign teachers were deported, officially over work visas, and the owner of the closed school was said to have bribed officials; he ran the art programme until 1983 and died in 1998.",
+  "verdict": "correct",
+  "evidence": "The article gives deportation on 12 August 1950, the work-visa reason, the alleged Campanella bribe, retirement in 1983 and death on October 27, 1998.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Stirling_Dickinson",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "history.history[0] / deepSections[2]",
+  "claim": "The Guamares attacked in 1551; Bernardo Cossin and Fernando de Tapia refounded the town in 1555 a short way east, beside two springs said to have supplied it until the 1970s.",
+  "verdict": "correct",
+  "evidence": "The article gives the 1551 Guamare attack, the 1555 refounding by Cossin and Tapia, a site 'a mile east of the old one' with two springs, and their use for all the town's water until the 1970s.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "profile.deepSections[0]",
+  "claim": "1999 brought about 319 mm and 2004 about 1,059 mm; 117 mm fell on 4 August 2023 in town and 109 mm at La Begoña, about 11 km southwest, on 4 June 2026, each the station's largest daily amount.",
+  "verdict": "correct",
+  "evidence": "Recomputed: 318.9 mm, 1,059.0 mm, 117.3 mm and 109.0 mm, the last two being the maxima of files 11093 and 11033. La Begoña is about 11 km away on the header coordinates.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11033.txt",
+  "fix": ""
+ },
+ {
+  "place": "san-miguel-de-allende-mx",
+  "field": "place.risks.extremeCold.trend",
+  "claim": "The trend for extreme cold is 'improving'.",
+  "verdict": "framing",
+  "evidence": "Nothing in the note supports it, and the town station's freezing nights show no decline. In complete years: 4, 1, 2, 0 in 1992–1995; 10, 6, 14, 8, 16 in 2014–2018; 1 in 2019 and 7 in 2020. The only support in the profile is grid January nights about 0.2 °C warmer.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+  "fix": "Set place.risks.extremeCold.trend to 'stable'."
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "place.risks.flood.note / deepSections[2]",
+  "claim": "61 mm fell on 27 September 2012 and 120 mm the next day; about 245 mm fell from 29 June to 6 July 2010 around Hurricane Alex, more than an average year's total.",
+  "verdict": "correct",
+  "evidence": "Daily file 5055: 61.0 mm and 120.0 mm; 244.6 mm over 29 June–6 July 2010, against a 226 mm normal. The article gives Alex's landfall as June 30, 2010.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05055.txt",
+  "fix": ""
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "place.risks.extremeHeat.note / extremeCold.note",
+  "claim": "47 °C on 1 June 2013, a 48 °C record from the 1980s, 194 days at 35 °C or more in 2011; −10 °C on 17 December 2003 and −8 °C on 26 January 2026.",
+  "verdict": "correct",
+  "evidence": "All five confirmed in the daily file. The 48.0 °C readings are from May 1987 and April 1988.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05055.txt",
+  "fix": ""
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "history.history[1]",
+  "claim": "Carranza was born on 29 December 1859, the eleventh of fifteen children, was municipal president in 1887 and again 1894–1898, and was killed at Tlaxcalantongo, Puebla, on 21 May 1920.",
+  "verdict": "correct",
+  "evidence": "The article gives 'the 11th of 15 children', municipal president in 1887, a second term 1894–1898, and the birth and death dates and place.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venustiano_Carranza",
+  "fix": ""
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "history.deep[1]",
+  "claim": "Rain dissolves gypsum in the mountains and carries it to the basin; moisture helps keep the sand from blowing away; White Sands became a sister park in 2006.",
+  "verdict": "correct",
+  "evidence": "The NPS page says they became sister parks in 2006, that rain dissolves the gypsum and carries it down, that selenite is left behind, and that water helps keep the gypsum sand from blowing away.",
+  "sourceUrl": "https://www.nps.gov/whsa/learn/nature/cuatrocienegas.htm",
+  "fix": ""
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "history.deep[0]",
+  "claim": "The box turtle lives within an area of less than 800 km², some cross open country in the rainy season, and a female usually lays only two or three eggs at a time.",
+  "verdict": "correct",
+  "evidence": "The article gives 'less than 800 km²' with several distinct pockets, rainy-season travel through the desert, and clutches typically of 2 to 3 eggs.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coahuilan_box_turtle",
+  "fix": ""
+ },
+ {
+  "place": "cuatrocienegas-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Monclova is about 64 km east and its airport handled only 19 passengers in 2019; Torreón's airport is about 207 km southwest with 842,608 passengers in 2025.",
+  "verdict": "correct",
+  "evidence": "The articles give 19 passengers in 2019 and 842,608 in 2025. Distances recomputed: about 65 km east to Monclova and 206.8 km at bearing 221° to Torreón's airport.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Monclova_International_Airport",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "place.risks.extremeCold.note / deepSections[2]",
+  "claim": "−10 °C, −12 °C and −11 °C on 4, 5 and 6 February 2011, the harshest run in a daily file that goes back to 1957.",
+  "verdict": "correct",
+  "evidence": "The daily file has exactly those lows, and −12.0 °C is its absolute minimum. The next lowest cold spell is −10.8 °C in January 1962.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "place.whyDistinct / deepSections[0]",
+  "claim": "Parras averages 323.5 mm against 185.5 mm at Las Nieves, about 36 km north-north-east, with June afternoons about 2.5 °C cooler; El Sol, about 49 km west-north-west, averages 172.4 mm.",
+  "verdict": "correct",
+  "evidence": "SMN 1991–2020 normals: 323.5, 185.5 and 172.4 mm; June highs 32.7 °C against 35.2 °C. Distances recomputed: 36.1 km at 27° and 48.8 km at 294°.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05018.txt",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "history.history[0]",
+  "claim": "Parras was governed by Indigenous authorities alongside a Spanish minority, and only Tlaxcaltecs could vote and stand for its highest offices.",
+  "verdict": "correct",
+  "evidence": "The article says Santa María de las Parras was from its foundation governed by indigenous authorities alongside a minority of Spanish settlers, and that only Tlaxcaltecs could vote and stand for rector and deputy.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tlaxcaltec",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "history.history[2]",
+  "claim": "Juárez was pursued as far as Parras in a bullet-riddled carriage in 1864; an imperial column restored the prefect in February 1866 and was routed at Santa Isabel; the Republicans entered Parras in June.",
+  "verdict": "correct",
+  "evidence": "The article supports each step: the pursuit after the fall of Monterrey, the prefect Campos reinstalled on 20 February, the rout at Santa Isabel, and entry in June 1866 on the French withdrawal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "history.deep[1] and history.deep[2]",
+  "claim": "By 1901 Madero believed his brother Raúl, who died aged four, was speaking to him; his father hired Thomas Edison to bring electricity to the family hacienda and Parras.",
+  "verdict": "correct",
+  "evidence": "The article gives the 1901 belief about Raúl, 'who had died at age 4', and says the father hired Thomas Edison to electrify his hacienda and the neighboring town of Parras.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "place.risks.drought.note / extremeHeat.note",
+  "claim": "109 mm in 2011 and 147 mm in 2022; days above 35 °C were 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025; the record is 44 °C on 1 July 1992.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 109.0 mm and 146.8 mm; counts strictly above 35 °C of 45, 42, 30 and 4; maximum 44.0 °C on 1992-07-01.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+  "fix": ""
+ },
+ {
+  "place": "parras-de-la-fuente-mx",
+  "field": "place.risks.extremeHeat.trend",
+  "claim": "The trend for extreme heat is 'worsening'.",
+  "verdict": "framing",
+  "evidence": "It contradicts two other fields. profile.climateChange.keyShifts[1] ('Days above 35 °C') is 'mixed', and outlook2050 says the local grid shows no clear summer warming between its two reference periods. Station counts swing without a clear direction: 51 in 1992, 48 in 1995, 2 in 2014, 0 in the incomplete 2021, 45 in 2022, 4 in 2025.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+  "fix": "Set place.risks.extremeHeat.trend to 'mixed'."
+ },
+ {
+  "place": "toluca-mx",
+  "field": "history.deep[1]",
+  "claim": "Cosmovitral: Flores and sixty artisans worked 1978-1980 on 71 panels with about half a million glass pieces; the market moved out in 1975; the late-afternoon equinox sun aligns with the Sun Man",
+  "verdict": "correct",
+  "evidence": "Page: closed as a market in 1975; 'Flores and sixty artisans worked for three years, from 1978 to 1980. The window-mural consists of 71 modules... about 500,000 glass pieces'; 'Each year on the spring equinox, the sun aligns with the Hombre Sol... late afternoon'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cosmovitral",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "profile.deepSections[0].paragraphs[2]",
+  "claim": "Railway from Zinacantepec through Toluca reached Observatorio on 2 February 2026; the upper Lerma aqueduct was begun in 1940",
+  "verdict": "correct",
+  "evidence": "El Insurgente: 'On 2 February 2026, the third section from Santa Fe to Observatorio was inaugurated, completing the line.' Lerma page: 'In 1940, the construction of an aqueduct called \"Alto Lerma\" was begun to divert water to Mexico City.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Insurgente",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "history.history[0]",
+  "claim": "Axayácatl took the valley in the 1470s, was wounded in the leg by a slingshot, stripped Calixtlahuaca of power, made Tollocan the provincial capital, and lost to the Purépecha on the valley's western edge in 1476 or 1477",
+  "verdict": "correct",
+  "evidence": "The Toluca, Calixtlahuaca and Toluca Valley pages each support a part: capital placed in Tollocan with tribute in costumes, cloth and maize; leg wound 'causing a lifetime injury'; 'In 1476 or 1477, the Aztecs confronted the Purépecha armies on the western edge of the Toluca Valley but were decisively defeated'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "place.risks.extremeHeat.note / extremeCold.note / storm.note",
+  "claim": "Observatory extremes: 37.4 °C on 30 April 2003; −10.6 °C on 12 January 1997; wettest day 79.4 mm on 2 September 2018; rain on about 24 days in July",
+  "verdict": "correct",
+  "evidence": "SMN 1991-2020 normal for station 15126 lists exactly these values (July 24.2 rain days).",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15126.txt",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "history.deep[3]",
+  "claim": "A 2014 study supported a central Mexican origin for late blight, later genome studies point to the Andes, and Niederhauser found the second mating type in this valley in the 1950s",
+  "verdict": "correct",
+  "evidence": "Page: A2 'Discovered by John Niederhauser in the 1950s, in the Toluca Valley... while working for the Rockefeller Foundation's Mexican Agriculture Program'; 2014 study found support for Mexico; 2016 whole-genome work implied an Andean origin.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Phytophthora_infestans",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "place.risks.flood.note",
+  "claim": "San Mateo Atenco, about 13 km east, called in the army's disaster plan after heavy rain on 2 June 2025",
+  "verdict": "correct",
+  "evidence": "Search result only (page not opened): 'A raíz de las fuertes lluvias del pasado 2 de junio, el municipio de San Mateo Atenco activó el Plan DN-III-E.' Great-circle distance from approximate coordinates about 12.9 km, just south of east.",
+  "sourceUrl": "https://www.posta.com.mx/edomex/lluvias-en-edomex-este-municipio-declara-el-plan-dn-iii-e-por-las-inundaciones/vl2047944",
+  "fix": ""
+ },
+ {
+  "place": "toluca-mx",
+  "field": "history.history[1]",
+  "claim": "The lands around Toluca entered the grant made to Hernán Cortés, and Sandoval took the valley in 1521",
+  "verdict": "unverifiable",
+  "evidence": "The Toluca Valley page confirms Sandoval's conquest with Otomí allies but gives no year in the passage read, and says Cortés' cousin Juan Altamirano was given dominion of the valley. My search of the Toluca and Toluca Valley pages did not find the Cortés grant. It may be supported on another page.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "history.deep[1]",
+  "claim": "The Cerro de la Silla cable car opened and closed on 2 June 1961 after an accident that killed five, including designer Jesús Fernández; natural monument in 1991; northern peak highest at 1,820 m",
+  "verdict": "correct",
+  "evidence": "Page: 'The day of its inauguration on June 2, 1961, was also the day of its closure, as an accident killed five people, including the engineer Jesús Fernández, its designer. Only the upper station remains.' 'Pico Norte... is the highest at 1,820 m'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_de_la_Silla",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "The observatory recorded about 1,515 mm in 2010, about 514 mm of it from 30 June to 2 July; La Boca fell from about 2,084 mm to 638 mm in 2011; La Huastequita had about 224 mm in 2011, almost half on 30 June",
+  "verdict": "correct",
+  "evidence": "Recomputed from SMN daily files: 1514.7 mm in 2010; 95.8+332.1+86.3 = 514.2 mm; La Boca 2084.1 and 637.7 mm; La Huastequita 224.0 mm with 110.0 mm on 30 June.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19052.txt",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "place.risks.flood.note",
+  "claim": "Gilbert in September 1988 sent the Santa Catarina River over its banks and killed more than 100 people; Alberto killed five in the metropolitan area in June 2024",
+  "verdict": "correct",
+  "evidence": "Monterrey page: 'the previously dry Santa Catarina River overflowed, causing over 100 deaths'. Alberto page: 'Five deaths occurred in Nuevo León... in the Monterrey metropolitan area'. The Gilbert page is less certain (more than 60 dead, 150 more feared), but the wording is sourced.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "5,000 families were ordered out of the city's high-lying districts before Alex arrived in 2010",
+  "verdict": "correct",
+  "evidence": "Page, in the preparations section: 'In Monterrey, mandatory evacuations alongside the Santa Catarina River were ordered, as well as the evacuation of 5,000 families in the highlands of the city.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "history.history[1]",
+  "claim": "Montemayor brought about forty people from Saltillo and founded Monterrey on 20 September 1596; battle of 21-24 September 1846 ended in an armistice",
+  "verdict": "correct",
+  "evidence": "'Montemayor brought forty people with him from Saltillo to populate Monterrey'; founding date matches; battle page gives September 21-24, 1846, a two-month armistice and an orderly Mexican evacuation.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Montemayor",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "A March 2021 fire in the Sierra de Santiago burned more than 8,500 ha over 16 days, according to La Jornada",
+  "verdict": "correct",
+  "evidence": "Search result only: La Jornada, 8 April 2021, reports a fire that began on 16 March, lasted 16 days and affected more than 8,500 ha.",
+  "sourceUrl": "https://www.jornada.com.mx/2021/04/08/estados/025n3est",
+  "fix": ""
+ },
+ {
+  "place": "monterrey-mx",
+  "field": "profile.climateChange.keyShifts[3].note",
+  "claim": "Alberto lifted the Cerro Prieto reservoir from about 5% to about 58% within days in June 2024",
+  "verdict": "correct",
+  "evidence": "Page: Cerro Prieto 'rose from roughly 5%... By June 25, Conagua reported... Cerro Prieto about 58%'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "place.risks.extremeCold.note; place.growability.homeGarden",
+  "claim": "The city station's lowest readings of 1991-2020 were 0 °C, on 3 February 2011 and 15 January 2013",
+  "verdict": "wrong",
+  "evidence": "The SMN daily file for station 26139 shows 0.0 °C on three dates in 1991-2020: 3 February 2011, 4 February 2011 and 15 January 2013. The list of dates is incomplete. The homeGarden wording ('in February 2011 and January 2013') is fine as it stands.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26139.txt",
+  "fix": "In place.risks.extremeCold.note replace 'The city station’s lowest readings of 1991–2020 were 0 °C, on 3 February 2011 and 15 January 2013.' with 'The city station’s lowest reading of 1991–2020 was 0 °C, on 3 and 4 February 2011 and again on 15 January 2013.'"
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "On 23 August 1992, as Lester approached, the station measured 142 mm; flooding west of the city destroyed whole communities; wettest day 152.6 mm on 11 November 1994",
+  "verdict": "correct",
+  "evidence": "Daily file: 142.0 mm on 1992-08-23 and 152.6 mm on 1994-11-11. Lester page: 'extensive flood damage to the west of Hermosillo, destroying some entire communities and flooding a large highway'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lester_(1992)",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "history.history[1]",
+  "claim": "Raousset-Boulbon took the town in 1852 with a force from San Francisco, withdrew towards Guaymas, returned in 1854, was beaten there and shot on 13 August",
+  "verdict": "correct",
+  "evidence": "Page supports the sailing from San Francisco, the 1852 capture, the retreat to Guaymas, defeat on 13 July 1854 and execution by firing squad on 13 August 1854. The month and the 'few days' were not separately confirmed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gaston_de_Raousset-Boulbon",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "history.history[3]",
+  "claim": "49 children died in the ABC day-care fire of 5 June 2009; child-care law changed as a result, and 5 June is a day of national mourning",
+  "verdict": "correct",
+  "evidence": "Fire page confirms the date and 49 deaths. Search results (not opened) say the 'Ley 5 de Junio' followed in October 2011 and that 5 June is marked as national mourning with flags at half-mast.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2009_Hermosillo_daycare_center_fire",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "history.deep[3]",
+  "claim": "The August 2014 Buenavista spill reached the Bacanuchi and Sonora rivers, closed 88 schools for a time and turned the water orange",
+  "verdict": "correct",
+  "evidence": "Page: 'wastewater spilled into the Bacanuchi and Sonora rivers... The event prompted 88 schools to close temporarily... residents had noticed the river water turned orange'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Buenavista_mine",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "history.deep[2]",
+  "claim": "Bacanora was illegal to distil until 1992 and has had a designation of origin since 2000, covering Ures and San Miguel de Horcasitas among others",
+  "verdict": "correct",
+  "evidence": "Page: 'The distillation of Bacanora was illegal until 1992... Since 2000 Bacanora has been a denominación de origen'; both municipalities are in the list.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bacanora",
+  "fix": ""
+ },
+ {
+  "place": "hermosillo-mx",
+  "field": "place.nearbyContrasts[1].note",
+  "claim": "Ures, about 67 km northeast, fell to −8 °C on 15 January 2013 when the city station read 0 °C",
+  "verdict": "correct",
+  "evidence": "Daily files: Ures (26121) −8.0 °C and Hermosillo II (26139) 0.0 °C on 2013-01-15. Computed distance 67.7 km from approximate coordinates, bearing northeast.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26121.txt",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Kenna crossed the coast near San Blas, about 100 km north, on 25 October 2002; waves of about 3 m, water up to 100 m inland, three hotels badly damaged, 150 shops destroyed, gusts of about 80 km/h",
+  "verdict": "correct",
+  "evidence": "Every damage figure matches the page. San Blas is about 99 km north by computed great-circle distance. The page itself gives 100 mi (160 km) southeast of the landfall point, which does not fit a landfall at San Blas; the file's 'near San Blas' wording holds.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Kenna",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "El Cuale logged 28 days with at least 150 mm, La Desembocada five; wettest 251 mm on 10 July 2012; 54 days of 100 mm or more in 1991-2020",
+  "verdict": "correct",
+  "evidence": "Recount from the SMN daily files gives 28, 5, 251.0 mm on 2012-07-10, and 54.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14339.txt",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "On 31 August 1971 Lily flooded downtown up to 2.4 m deep, and the river-island families were moved to Palo Seco",
+  "verdict": "correct",
+  "evidence": "Lily page: landfall on 31 August, 'depths of up to 8 feet (2.4 m)'. Puerto Vallarta page: residents were moved to Palo Seco and the island became 'restaurants, shops and a cultural center'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lily_(1971)",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "history.deep[2]",
+  "claim": "The church crown was restored in 1981, broken by the 1995 earthquake, replaced by a fibreglass stand-in, then by Carlos Terrés's version in 2009",
+  "verdict": "correct",
+  "evidence": "Page: 'eroded because of weather and was restored in 1981... in 1995 it was damaged by a strong earthquake and replaced with a temporary fibre glass structure. In 2009, Carlos Terres, a Jaliscan artist, sculptured and rebuilt a replacement'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Guadalupe_(Puerto_Vallarta)",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "Lidia came ashore near Las Peñitas on 10 October 2023 at about 220 km/h; nearly 960 trees fell, two people were seriously injured and the airport closed",
+  "verdict": "correct",
+  "evidence": "The page matches on all points and calls it the third-strongest landfalling Pacific hurricane on record at the time.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lidia_(2023)",
+  "fix": ""
+ },
+ {
+  "place": "puerto-vallarta-mx",
+  "field": "place.risks.smoke.note",
+  "claim": "The May 2026 El Gavilán dump fire led the state to declare an air emergency and schools to suspend classes",
+  "verdict": "correct",
+  "evidence": "Search results only: fire of 28 May 2026, state emergency activated. The suspension covered morning-shift classes in the affected neighbourhoods rather than the whole city; the file's 'schools to suspend classes' does not claim otherwise.",
+  "sourceUrl": "https://www.sdpnoticias.com/estados/jalisco/suspenden-clases-en-puerto-vallarta-por-emergencia-atmosferica-tras-incendio-en-el-gavilan/",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "Three major hurricanes struck Mazatlán (1943, 1957, Olivia); Olivia hit on the night of 24 October 1975 at about 185 km/h, 50,000 were moved, about 7,000 homes were lost in the city and 14 villages, and 20 of 30 deaths were on three shrimp boats",
+  "verdict": "correct",
+  "evidence": "The page supports every figure. Landfall was about 05:00 UTC on 25 October, which is the night of the 24th local time.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Olivia_(1975)",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "history.deep[1]",
+  "claim": "Ángela Peralta landed on 22 August 1883, her carriage was pulled to the Hotel Iturbide, she died on 30 August aged 38 after a deathbed marriage, and most of her company of about 80 died too",
+  "verdict": "correct",
+  "evidence": "The page gives the arrival on 22 August, the death on 30 August 1883 aged 38, the deathbed marriage to Julián Montiel y Duarte, and 'she and 76 of the troupe's 80 members died'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81ngela_Peralta",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "history.deep[0]",
+  "claim": "Bonfires on Crestón hill from 1828; an oil lamp made in Paris with mirrors and a Fresnel lens in 1879; revolving lamp in 1905; Lerma Garay disputes the 'highest natural lighthouse' claim",
+  "verdict": "correct",
+  "evidence": "Crestón Island page: 'Since 1828... bonfires' and an oil lamp made in France. Mazatlán page: Paris, oil lamp with mirrors and Fresnel lens, mistaken for a star. The Faro Mazatlán page has the dispute; it calls the 1879 lamp a gas lamp, but two pages say oil.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Crest%C3%B3n_Island",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "history.deep[3]",
+  "claim": "Simonett traces early bands to musicians who left military and municipal bands for mountain villages; Banda El Recodo was founded in 1938",
+  "verdict": "correct",
+  "evidence": "Mazatlán page: Simonett 'explains that the first Sinaloense bands were formed by people who deserted the military and municipal bands, and went to live in mountain villages'. The Banda el Recodo page gives 1938. The cited Banda music page has neither fact; the Mazatlán page, already cited, carries the Simonett point.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "As Nora broke up, the city's station measured about 184 mm on 30 August 2021 and 81 mm on the 31st",
+  "verdict": "correct",
+  "evidence": "NCEI daily file MXM00076458: 183.9 mm and 81.3 mm, with no quality flags.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "place.risks.smoke.note",
+  "claim": "A dump fire that began on 29 June 2026 spread smoke over much of the city; civil protection advised masks and shut windows",
+  "verdict": "correct",
+  "evidence": "Search results only: Luz Noticias dates the fire to the afternoon of 29 June and reports the advice on masks, closed doors and windows, and limiting time outdoors.",
+  "sourceUrl": "https://www.luznoticias.mx/2026-07-01/sinaloa/ante-el-humo-que-cubre-mazatlan-pc-emite-recomendaciones-para-evitar-afectaciones-a-la-salud/295242",
+  "fix": ""
+ },
+ {
+  "place": "mazatlan-mx",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "The station averages about 827 mm in its 14 fullest years between 2006 and 2020, from about 560 mm in 2018 to about 1,236 mm in 2015",
+  "verdict": "correct",
+  "evidence": "Recomputed from the NCEI file for years with at least 340 unflagged days: 14 years, mean 827.2 mm, low 560 mm in 2018, high 1,236 mm in 2015.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "profile.deepSections[0].paragraphs[0]",
+  "claim": "The station logged about 254, 145 and 179 mm on 30 September to 2 October 1995; water up to 1.8 m deep; the governor closed offices, businesses and schools",
+  "verdict": "correct",
+  "evidence": "SMN daily file: 254.3, 145.0 and 179.0 mm. Opal page: 'flood waters reached a depth of 6 ft (1.8 m). Governor Jorge Salomon ordered the closure of all government offices, businesses, and schools'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Opal",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "Roxanne reached the Gulf on 12 October 1995, more than 20,000 sought refuge, the Carmen road was destroyed, 676 mm fell near Champotón, and September-October totalled about 1,145 mm at the station",
+  "verdict": "correct",
+  "evidence": "The Roxanne page supports each storm fact. The daily file sums to 1,145.3 mm for September and October 1995.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Roxanne",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "history.history[1]",
+  "claim": "In February 1663 Myngs landed about 1,000 men, beat a militia of about 150 and took 14 vessels; de Graaf took the town on 6 July 1685 and stayed two months; the wall was begun the next year and finished in 1704",
+  "verdict": "correct",
+  "evidence": "Sack page: 'landed approximately 1,000 men... on 8 February 1663', 150-strong militia, 14 ships captured. De Graaf page: 'attacked on 6 July 1685... After two months'. City page: 'started in 1686 and completed in 1704'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sack_of_Campeche_(1663)",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "history.deep[2]",
+  "claim": "In 1842 Santa Anna's troops took Champotón, failed in several attempts on Campeche and moved toward Mérida; by spring 1848 walled Campeche was one of the few places the Maya forces did not hold",
+  "verdict": "correct",
+  "evidence": "Republic of Yucatán page: 'The Mexican army took the city of Champoton, and after several failed attempts to take Campeche decided to go on to the capital, Mérida.' Caste War page: most of Yucatán taken by spring 1848 'except the walled cities of Campeche and Mérida and the southwest coast'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Yucat%C3%A1n",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "history.deep[0]",
+  "claim": "In March 1517 Maya priests in white tunics had reeds lit and signalled the crew to leave before they burned out; more than 50 men later died at Champotón",
+  "verdict": "correct",
+  "evidence": "The page describes the solid well, the white-tunicked priests and the burning dry reeds, a crew 'reduced by more than fifty men', and the name 'La Costa de Mala Pelea' kept on maps for many years.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Hern%C3%A1ndez_de_C%C3%B3rdoba_(Yucat%C3%A1n_conquistador)",
+  "fix": ""
+ },
+ {
+  "place": "campeche-mx",
+  "field": "place.risks.extremeHeat.note; profile.deepSections[1].paragraphs[2]",
+  "claim": "The station reached 43 °C on 17 May 2024, given as the recent peak beside the 39 hot days of 2023",
+  "verdict": "framing",
+  "evidence": "The SMN daily file does show 43.0 °C on 17 May 2024, but it shows a higher 43.4 °C on 16 June 2023, and 43.0 °C also in 2011, 2013 and 2015. The date is true but is not the recent high the sentence implies. The other figures hold: 39 days in 2023, no more than 19 in any year before 2013, and 45 °C on 1 May 1964.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+  "fix": "In place.risks.extremeHeat.note replace 'It reached 43 °C on 17 May 2024, and has a record of 45 °C from 1 May 1964.' with 'It reached 43.4 °C on 16 June 2023, and has a record of 45 °C from 1 May 1964.' In profile.deepSections[1].paragraphs[2] replace 'It reached 43 °C on 17 May 2024.' with 'It reached 43.4 °C on 16 June 2023 and 43 °C on 17 May 2024.'"
+ },
+ {
+  "place": "palenque-mx",
+  "field": "history.deep.3",
+  "claim": "Waldeck lived among the ruins from May 1832 to July 1833, and the Temple of the Count is named after him.",
+  "verdict": "correct",
+  "evidence": "Waldeck article: 'living in the ruined Palenque between May 1832 and July 1833'. Palenque article: the Temple of the Count got its name because Waldeck lived there and claimed to be a count.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Fr%C3%A9d%C3%A9ric_Waldeck",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "place.risks.landslide.note / place.risks.storm.note",
+  "claim": "16 landslides were reported across Campeche, Chiapas and Yucatán during Cristobal in June 2020, and a falling tree killed one person in Chiapas.",
+  "verdict": "correct",
+  "evidence": "'16 individual landslides were reported across Campeche, Chiapas, and Yucatán'; 'Another person died in Chiapas when a tree fell on him.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Cristobal_(2020)",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "place.risks.storm.note",
+  "claim": "Chacamax measured 340 mm on 4 October 2003, the day before Larry made landfall in Tabasco.",
+  "verdict": "correct",
+  "evidence": "SMN normals for station 7028: October daily maximum 340.2 mm, dated 04/2003. Wikipedia: Larry made landfall at Paraíso, Tabasco, on October 5.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07028.txt",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "place.risks.flood.note",
+  "claim": "240 mm on 2 January 2008, 230 mm on both 20 October and 20 December 2013; Eta and a cold front affected more than 80,000 people across Chiapas and Tabasco.",
+  "verdict": "correct",
+  "evidence": "The daily file for station 7085 has 240.0, 230.0 and 230.0 mm on those dates. Eta article: 'Over 80,000 people were affected in the Mexican states of Chiapas and Tabasco'.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "place.thingsToDo.3.note",
+  "claim": "Agua Azul is on the Xanil River in Tumbalá, about 69 km from Palenque and near Highway 199.",
+  "verdict": "correct",
+  "evidence": "Article: 'located in the Municipality of Tumbalá, 69 km from Palenque, near Mexican Federal Highway 199', on the Xanil River.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Agua_Azul",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "place.liveSignals.note",
+  "claim": "The airport is about 4.5 km from the centre and handled 16,909 passengers in 2025.",
+  "verdict": "correct",
+  "evidence": "The article gives 16,909 for 2025. Its coordinates (17.535, -92.015) are about 4.5 km from the town station point.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Palenque_International_Airport",
+  "fix": ""
+ },
+ {
+  "place": "palenque-mx",
+  "field": "history.history.1",
+  "claim": "Founded by Friar Pedro Lorenzo in 1567 to gather Ch'ol families; three bells came in 1573 and one survives in the main church.",
+  "verdict": "correct",
+  "evidence": "The town article states each point.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "place.risks.storm.note",
+  "claim": "The town station measured about 124 mm on 25 and 26 September 2024; an older station logged 120 mm on 4 June 1989, its wettest day in 1961–1990.",
+  "verdict": "correct",
+  "evidence": "dia12169: 45.2 + 79.2 = 124.4 mm, September total 419.7 mm. Station 12122 normals: June daily maximum 120 mm, dated 04/1989, the highest of any month.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/gro/nor6190_12122.txt",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "place.risks.extremeHeat.note / extremeCold.note",
+  "claim": "Ten days above 35 °C in 2024 with a high of 39 °C; lowest reading 7 °C on 6 February 1992 and on 22 and 23 November 2002.",
+  "verdict": "correct",
+  "evidence": "Recounted from the daily file for station 12169: ten 2024 days above 35 °C, maximum 39.0 °C, and the three lowest readings of 7.0 °C on exactly those dates.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12169.txt",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "history.history.2",
+  "claim": "Borda arrived in 1716 aged about 17; by 1760 his mines had run out, and he mortgaged the church to pay for a Zacatecas expedition.",
+  "verdict": "correct",
+  "evidence": "'José arrived to Mexico in 1716, when he was only 17'; 'By 1760, Borda's mines had run out'; he mortgaged Santa Prisca 'in order to finance an expedition to Zacatecas'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "history.history.3",
+  "claim": "Spratling lectured in Mexico City in the summers of 1926 to 1928, opened a workshop in 1931, came to employ more than 500, and died in a car crash outside the town in 1967.",
+  "verdict": "correct",
+  "evidence": "The article gives summers 1926–1928 at the National University, 1931, 'over 500 artisans', and an automobile accident outside Taxco on 7 August 1967.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/William_Spratling",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "place.thingsToDo.4.note / profile.deepSections.2",
+  "claim": "Cacahuamilpa is about 16 km northeast, with a level 2 km passage, chambers 20 to 81 m high, and underground rivers of about 8 and 12 km.",
+  "verdict": "correct",
+  "evidence": "The article gives the same passage, chamber and river figures. Great-circle distance computes to 16.2 km at bearing 38°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Grutas_de_Cacahuamilpa_National_Park",
+  "fix": ""
+ },
+ {
+  "place": "taxco-mx",
+  "field": "history.deep.2",
+  "claim": "Processions since at least 1622; ten major ones, most about 2.5 km long; three brotherhoods in black robes and hoods.",
+  "verdict": "correct",
+  "evidence": "The article states ten major processions about two and a half kilometres long, dating to at least 1622, and names Animas, Encruzados and Flagelantes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Week_in_Taxco",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "history.history.3",
+  "claim": "Aquiles Serdán died with his brother Máximo in the gunfight on 18 November 1910.",
+  "verdict": "wrong",
+  "evidence": "Search-snippet evidence from Spanish-language sources: Máximo fell on the 18th, while Aquiles hid in the house for about fourteen hours and was shot around 2 a.m. on 19 November as he tried to leave. The opened English Wikipedia pages compress this to 18 November, so sources differ on the date, but he should not be said to have died alongside his brother in the fight.",
+  "sourceUrl": "https://www.mexicodesconocido.com.mx/aquiles-serdan.html",
+  "fix": "Replace 'Aquiles Serdán, a shoemaker, died with his brother Máximo in the gunfight, and their house is now the Museum of the Revolution.' with 'Máximo Serdán was killed in the gunfight; his brother Aquiles, a shoemaker, hid in the house and was shot when he came out, and their home is now the Museum of the Revolution.'"
+ },
+ {
+  "place": "puebla-mx",
+  "field": "profile.deepSections.1",
+  "claim": "Popocatépetl ash travelled about 25 km in December 1994 and drifted over Puebla on 8 May 2013; schools closed in eleven towns in May 2023; thirteen eruptions in 24 hours in late February 2024.",
+  "verdict": "correct",
+  "evidence": "The article lists each event, including Puebla's airport closure on 21 May 2023 and flight cancellations on 27–28 February 2024.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "profile.deepSections.1",
+  "claim": "The June 1999 magnitude 7.0 shock near Tehuacán killed fourteen and brought down parts of Puebla's city hall.",
+  "verdict": "correct",
+  "evidence": "The article gives 15 June 1999, magnitude 7.0, 14 people reported dead, and collapses 'including parts of the Puebla City Hall'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1999_Tehuac%C3%A1n_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "place.risks.storm.note",
+  "claim": "The observatory's wettest logged day was 110 mm on 12 May 2021, while the other city station had 47.5 mm.",
+  "verdict": "correct",
+  "evidence": "Recomputed from both daily files: 110.0 mm is the highest in dia21065 (next is 85.5), and dia21035 has 47.5 mm that day.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "place.risks.extremeHeat.note / drought.note / extremeCold.note",
+  "claim": "35.6 °C on 10 May 2024 and 77 days at 30 °C or more that year; 465 mm in 2005; −3 °C and −6 °C on 12 December 1984.",
+  "verdict": "correct",
+  "evidence": "All reproduced from the daily files for stations 21065 and 21035.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "place.thingsToDo.7.note",
+  "claim": "Africam Safari opened in 1972, about 14 km south-southeast of the centre.",
+  "verdict": "correct",
+  "evidence": "The article gives 1972 and coordinates 18.9371, -98.1367, which compute to 13.7 km south-southeast. Its '17 km' from the city is not stated as a straight line.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Africam_Safari",
+  "fix": ""
+ },
+ {
+  "place": "puebla-mx",
+  "field": "history.deep.3",
+  "claim": "Tunnels thought to run for more than 10 km, high enough for a rider, held toys, marbles, guns and bullets, mostly from around 1862.",
+  "verdict": "correct",
+  "evidence": "The article states each point, with most items from the mid-19th century, about the time of the Battle of Puebla.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_tunnels",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "place.whyDistinct / profile.deepSections.0",
+  "claim": "January runs 12.0 to 22.9 °C at Chapala and 5.4 to 26.5 °C at Atequiza, about 13 km inland; Atequiza has recorded −6.5 °C in December while Chapala's lowest December reading is 2 °C.",
+  "verdict": "correct",
+  "evidence": "The normals match. The extremes file gives Chapala's December minimum as 2 °C over 1934–2026. Station separation computes to 13.0 km north-northeast.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14016.txt",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "place.risks.flood.note / drought.note / extremeHeat.note",
+  "claim": "30.3 and 15.4 mm for 4 and 5 October 2021; 481 mm in 2023; 16 days at 35 °C or more in June 2023, with 37 °C on the 13th.",
+  "verdict": "correct",
+  "evidence": "All reproduced from the daily file for station 14040.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14040.txt",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "profile.deepSections.2",
+  "claim": "The lake stood at 81.68% of capacity in 2018 and 63.63% in July 2022; it was Threatened Lake of the Year in 2004; no water has flowed out for more than 30 years.",
+  "verdict": "correct",
+  "evidence": "The article states all of these.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chapala",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "history.deep.4",
+  "claim": "In 1915 Norwegian speculators sold shares in a resort plan with a railway, hotel, two motor vessels, casino and 8 km dam; shareholders received only photographs, according to a 1932 book.",
+  "verdict": "correct",
+  "evidence": "The Chapala article gives all of these details and cites Brøgger's 'Gullfeber', Oslo 1932. Its culture section is tagged unreferenced, so the source is weak.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chapala,_Jalisco",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "history.deep.1",
+  "claim": "Thousands of American white pelicans gather at Petatán from November to March, called borregones and fed by filleting scraps in the afternoons; 173 bird species recorded by January 2011.",
+  "verdict": "correct",
+  "evidence": "The Cojumatlán de Régules article supports the pelican details, and the Lake Chapala article gives 173 species by January 2011.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cojumatl%C3%A1n_de_R%C3%A9gules",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "history.history.0 / history.history.1",
+  "claim": "Coca tradition of 1310 and the goddess Michi Cihualli; founding dated to 1531 by Andrés Carlos and a friar named Martín; no more than 2,000 people by 1833.",
+  "verdict": "correct",
+  "evidence": "The Coca people article has the 1310 migration and Michi Cihualli. The Ajijic article has the 1531 founding and the 1833 population.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ajijic",
+  "fix": ""
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "place.risks.drought.note",
+  "claim": "Every year has a dry spell of about 109 days.",
+  "verdict": "framing",
+  "evidence": "109 days is a multi-year mean. The same file says 'a dry spell of about 109 days in an average year' in history.why.",
+  "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+  "fix": "Replace 'Every year has a dry spell of about 109 days.' with 'The longest dry spell of an average year lasts about 109 days.'"
+ },
+ {
+  "place": "ajijic-lake-chapala-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Guadalajara, 55 km north, has the region's big-city services.",
+  "verdict": "framing",
+  "evidence": "Wikipedia does give 55 km north, but nearbyContrasts.0 says about 43 km north-northwest in a straight line, which recomputes to 43.0 km. A reader sees two unexplained distances for the same city.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ajijic",
+  "fix": "Replace 'Guadalajara, 55 km north, has the region’s big-city services' with 'Guadalajara, about 43 km north-northwest in a straight line, has the region’s big-city services'"
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "history.deep.0",
+  "claim": "The French army had left Mexico when Maximilian joined his last main force at Querétaro in February 1867.",
+  "verdict": "wrong",
+  "evidence": "Maximilian reached Querétaro on 19 February 1867. Bazaine left Mexico City on 5 February, but he 'and the last French troops embarked for Toulon on 12 March', after the siege began on 6 March.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+  "fix": "Replace 'The French army had left Mexico when Maximilian of Habsburg joined his last main force at Querétaro in February 1867.' with 'The French army was already withdrawing from Mexico when Maximilian of Habsburg joined his last main force at Querétaro in February 1867.'"
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "history.deep.1",
+  "claim": "Franz Joseph paid for the chapel, dedicated on 10 April 1901; the altar cross comes from the frigate Novara; a Juárez statue was unveiled on 15 May 1967.",
+  "verdict": "framing",
+  "evidence": "The dates, the Novara cross and the statue are supported. The source says the chapel was 'commissioned by' Franz Joseph, not that he paid for it.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Emperor_Maximilian_Memorial_Chapel",
+  "fix": "Replace 'Austria’s Franz Joseph paid for a small chapel on the execution site' with 'Austria’s Franz Joseph commissioned a small chapel on the execution site'"
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "history.deep.2",
+  "claim": "Water reached the city on 22 October 1735, the work was finished in 1738, it has 74 arches, and residents shared the rest of the cost.",
+  "verdict": "correct",
+  "evidence": "The aqueduct article gives 22 October 1735, 1738, 74 arches over 1,280 m, the Marquis's majority donation, and the remainder divided among residents.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Quer%C3%A9taro",
+  "fix": ""
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "history.deep.4",
+  "claim": "UNAM geologists dated the Peña de Bernal to about 8.7 million years, far younger than the Jurassic age once given; it is about 433 m tall.",
+  "verdict": "correct",
+  "evidence": "The article states the 433 m height, the former Jurassic dating and the 8.7 million year result.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pe%C3%B1a_de_Bernal",
+  "fix": ""
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "place.risks.flood.note / storm.note / extremeCold.note",
+  "claim": "99.7 mm on 26 September 2017; 86.7 mm on 21 December 1996; a 7 °C high and −1.5 °C low on 13 December 1997; ten days of 35 °C or more in 2009.",
+  "verdict": "correct",
+  "evidence": "All reproduced from the daily file for station 22013.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/qro/dia22013.txt",
+  "fix": ""
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "profile.deepSections.2",
+  "claim": "Acueducto II opened in 2011 and carries water about 122 km from El Infiernillo because local sources no longer meet the city's needs.",
+  "verdict": "correct",
+  "evidence": "The state article gives the 2011 inauguration, 122 km and El Infiernillo springs, and says local sources are 'no longer able to meet the city's needs'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Quer%C3%A9taro",
+  "fix": ""
+ },
+ {
+  "place": "queretaro-mx",
+  "field": "history.history.0",
+  "claim": "El Cerrito was a regional religious centre from about 400 to 1500 and was still venerated in 1632.",
+  "verdict": "correct",
+  "evidence": "The article gives regional importance 'from 400 to 1500 CE' and offerings recorded as late as 1632.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Cerrito_(archaeological_site)",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "history.history.2",
+  "claim": "The Tepehuanes rose on 16 November 1616; more than 200 Spaniards and perhaps 4,000 Tepehuanes died; epidemics may have cut the population by more than 80%; the capital's role returned in 1738.",
+  "verdict": "correct",
+  "evidence": "The Tepehuán Revolt article supports the revolt figures and the governor's 'destroyed' statement. The city article gives the move to Parral, regrowth from 1680 and 10 October 1738.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tepehu%C3%A1n_Revolt",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "profile.deepSections.2",
+  "claim": "75 mm at El Pueblito and 50 mm at Peña del Águila on 29 September 2016, after 58 mm at Peña three days earlier.",
+  "verdict": "correct",
+  "evidence": "Daily files: 75.2 mm and 50.2 mm on the 29th, and 58.1 mm at Peña on the 26th.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10054.txt",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "place.risks.extremeCold.note / storm.note / drought.note",
+  "claim": "−17, −12 and −11 °C at three stations on 13 December 1997; 108.5 mm on 15 September 1994 as the old station's largest daily total; 253 mm and 212 mm in 2023.",
+  "verdict": "correct",
+  "evidence": "All reproduced from the daily files for stations 10023, 10054, 10076 and 10092.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10092.txt",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "history.deep.3",
+  "claim": "Baluarte Bridge is about 126 km west-southwest, 403 m above the riverbed with a 520 m span, inaugurated January 2012 and opened late 2013; the road has 68 tunnels and 115 bridges.",
+  "verdict": "correct",
+  "evidence": "The bridge article gives these figures and the cut from 6 to 2.5 hours. The 40D article gives 68 tunnels and 115 bridges. Distance computes to about 125–126 km at bearing 244°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baluarte_Bridge",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "history.deep.0",
+  "claim": "White Feather, shot in 1954, was the first Hollywood feature made in the state; John Wayne made seven films there and bought the La Joya ranch.",
+  "verdict": "correct",
+  "evidence": "'Filming began in July 1954 in Durango... It was the first Hollywood movie shot in Durango.' The city article says Wayne shot seven films and bought La Joya.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/White_Feather_(film)",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "place.thingsToDo.5.note",
+  "claim": "The Teatro Victoria opened in 1800 as a miner's private theatre and was a cinema from 1926 to 1978.",
+  "verdict": "correct",
+  "evidence": "The city article says it was built as part of the Zambrano residence (Zambrano was a captain and miner), inaugurated in 1800, and used as a cinema from 1926 to 1978.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Durango_(city)",
+  "fix": ""
+ },
+ {
+  "place": "durango-mx",
+  "field": "history.deep.4",
+  "claim": "Villa was born Doroteo Arango on 5 June 1878, said he became an outlaw at 16 or 17 after shooting a hacienda owner in the foot, and was assassinated in Parral on 20 July 1923.",
+  "verdict": "correct",
+  "evidence": "The article states each point, attributing the outlaw story to Villa's dictated memoirs.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pancho_Villa",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "The 26 October 2024 slide buried six vehicles (Capufe) and the road 'was still shut on 29 October' (elsewhere in the file: closed 'for days').",
+  "verdict": "wrong",
+  "evidence": "Search-snippet only; pages not opened. The date, the place (Cumbres de Maltrata) and Capufe's count of 6 vehicles are confirmed. The duration is badly understated. In November 2024 industry and the diocese were still urging Capufe to speed up. The transport ministry promised two provisional lanes only for the end of January 2025, and a Capufe post of 1 February 2025 reported circulation towards Acatzingo restored on a provisional road at km 231. The disruption lasted about three months, not days, which matters to anyone weighing access. No source found gives the date of full repair.",
+  "sourceUrl": "https://www.elciudadano.com/?p=1087117",
+  "fix": "Replace 'the highway operator, Capufe, counted six vehicles buried, and the road was still shut on 29 October.' with 'the highway operator, Capufe, counted six vehicles buried, and traffic toward Puebla was restored only around 1 February 2025, on a provisional road.' Add the El Ciudadano page as a citation, labelled (search result)."
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.liveSignals.note",
+  "claim": "A landslide in late October 2024 closed the toll highway to Puebla for days.",
+  "verdict": "wrong",
+  "evidence": "Same evidence as the landslide note (search-snippet): provisional lanes were announced for the end of January 2025, and Capufe reported circulation towards Acatzingo restored on a provisional road on 1 February 2025.",
+  "sourceUrl": "https://www.elciudadano.com/?p=1087117",
+  "fix": "Replace 'where a landslide in late October 2024 closed it for days.' with 'where a landslide in late October 2024 disrupted it for about three months.'"
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "In late October 2024 a slope failed on the Cumbres de Maltrata, burying vehicles and closing the toll highway for days.",
+  "verdict": "wrong",
+  "evidence": "Same evidence as the landslide note (search-snippet): normal passage had not returned by December 2024, and a provisional road towards Acatzingo opened around 1 February 2025.",
+  "sourceUrl": "https://www.elciudadano.com/?p=1087117",
+  "fix": "Replace 'burying vehicles and closing the toll highway for days.' with 'burying vehicles and disrupting the toll highway for about three months.'"
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.whyDistinct",
+  "claim": "The observatory averaged about 2,090 mm a year in 20 complete years from 1951 to 1972; Maltrata, about 19 km farther west and nearly 500 m higher, had a 1961–1990 normal of only 751 mm.",
+  "verdict": "framing",
+  "evidence": "Opened the SMN daily and monthly files. 20 years have 12 months of data (1958 and 1966 have 11). Maltrata is confirmed: 1,720 m, 751 mm, 19 km WSW. However, some of the 'complete' years hold whole rainy-season months recorded as exactly 0 mm: September 1969, and September and October 1972 (also May 1967). These look like missing data entered as zero, so 2,090 mm is probably a low estimate. The profile's caveats on this file do not mention it.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/ver/mes30120.txt",
+  "fix": "No change to whyDistinct. In profile.confidenceNotes, after 'The observatory’s daily file has gaps and no 1991–2020 normal is published for it.' add: 'Three rainy-season months in those 20 years (September 1969, September and October 1972) are entered as exactly 0 mm, probably missing data, so the 2,090 mm average may be low.'"
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "history.history[2]",
+  "claim": "Cocolapan textile factory founded by Lucas Alamán in 1836; railway opened 1 January 1873; Río Blanco mill inaugurated 1892; 18 killed on 7 January 1907, troops arrived on the 8th, six leaders executed the next morning, 50 to 70 dead.",
+  "verdict": "correct",
+  "evidence": "Opened. Río Blanco strike article: soldiers 'had killed 18' by the end of 7 January; federal troops arrived on the 8th; six strike leaders were executed the next morning; conservative figures are 50 to 70 dead. Mexican Railway article: line dedicated 1 January 1873. Orizaba article: Cocolapan, 1836. Río Blanco article: mill inaugurated 9 October 1892.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/R%C3%ADo_Blanco_strike",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "history.history[1]",
+  "claim": "Morelos took Orizaba in October 1812 with 10,000 men against 600 defenders; Maximilian met his ministers there in November 1866 and narrowly decided not to abdicate; state capital 1874 to 1878.",
+  "verdict": "correct",
+  "evidence": "Opened. Morelos article: arrived 28 October 1812 with 10,000 soldiers, city defended by 600. Maximilian article: council on 25 November, 'narrowly voted against abdication'. Orizaba article: capital from 8 May 1874, moved to Xalapa in 1878.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "On 28 August 1973 at 3:50 in the morning, in the rainy season, a magnitude 7.1 shock hit Orizaba and a twelve-storey apartment building collapsed.",
+  "verdict": "correct",
+  "evidence": "Opened. The article gives 3:50 a.m. local time on 28 August 1973, Mw 7.1, during the rainy season, and 'In Orizaba, a twelve-story apartment building collapsed.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1973_Veracruz_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "A 2022 fire covered about 65 ha in La Perla and Mariano Escobedo; in early 2023 about 250 ha burned on the mountain.",
+  "verdict": "correct",
+  "evidence": "Search-snippet only. The Por Esto report of 1 April 2022 names both municipalities and 65 ha. Mongabay reports about 250 ha in February 2023, and also supports the smoke note (16 fires, 515 ha in 2022, per the park director).",
+  "sourceUrl": "https://www.poresto.com/mexico/2022/4/1/se-registra-incendio-en-las-faldas-del-pico-de-orizaba-afecta-65-hectareas.html",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.risks.flood.note",
+  "claim": "In June 2003 the swollen Río Chiquito broke fuel pipelines at Balastrera, Nogales, and the explosion killed at least five people.",
+  "verdict": "correct",
+  "evidence": "Search-snippet only. A 6 June 2003 report gives at least five dead, 80 burned and 28 missing in Nogales, and a later chronology of Pemex accidents repeats five dead and 80 injured. My search did not show the river's role; that rests on the file's own citation. No final death toll was found, so 'at least five' is suitably cautious.",
+  "sourceUrl": "https://www.larepublica.co/globoeconomia/cronologia-de-accidentes-de-pemex-2030725",
+  "fix": ""
+ },
+ {
+  "place": "orizaba-mx",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "The observatory averaged about five days a year above 35 °C in six complete years between 2019 and 2025 and reached 38.8 °C on 8 May 2024.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the opened SMN daily file: 6, 2, 2, 1, 11 and 9 days in 2019, 2020, 2021, 2023, 2024 and 2025, mean 5.2. The 38.8 °C reading fits its neighbours (34.7 °C the day before, 37 °C the day after). The higher 39.7 °C of 12 June 2024 is disclosed as excluded in confidenceNotes.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30120.txt",
+  "fix": ""
+ }
+]

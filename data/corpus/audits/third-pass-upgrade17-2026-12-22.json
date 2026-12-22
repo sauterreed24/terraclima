@@ -1,0 +1,2441 @@
+[
+ {
+  "place": "salt-spring-bc",
+  "field": "place.thingsToDo[3].note",
+  "claim": "Burgoyne Bay Provincial Park: 524 ha, set aside in 2004",
+  "verdict": "framing",
+  "evidence": "Opened Wikipedia: the park was established in 2004 with 334 ha and expanded in 2007 to 524 ha. The sentence ties the present area to the 2004 date.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Burgoyne_Bay_Provincial_Park",
+  "fix": "Replace the note with: \"About 8 km south, 524 ha facing Sansum Narrows and Vancouver Island, set aside in 2004 and enlarged in 2007; a trail climbs from here to Mount Maxwell.\""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "history.history[2]",
+  "claim": "77 Japanese Canadian families forced from the coast; custodian Gavin Mouat sold their property below market value without consent, some to a company he headed; the Murakamis were the one interned family to buy land again",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: 77 families; Mouat sold below market value without the owners' consent; Salt Spring Lands Ltd., of which he was president, bought some; only the Murakamis purchased land again.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Salt_Spring_Island",
+  "fix": ""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "history.deep[1]",
+  "claim": "William Haumea had land at Eleanor Point, was granted Russell Island in 1886 and left it to Maria Mahoi, who moved there in 1902 with her second husband George Fisher",
+  "verdict": "correct",
+  "evidence": "Opened the Parks Canada page: Crown grant to Haumea in 1886, land at Eleanor Point, will naming Mahoi in 1901, move in 1902 with George Fisher (English father, Cowichan mother).",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/gulf/culture/hawaienne-hawaiian",
+  "fix": ""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "profile.deepSections[1] and place.risks.extremeCold.note",
+  "claim": "Cusheon Lake: 169-day frost-free period from 28 April, January mean low −0.1 °C, 1,071 mm a year, −17.5 °C on 29 December 1990; St. Mary Lake: January mean low 2 °C, August mean low 13.9 °C, 987 mm",
+  "verdict": "correct",
+  "evidence": "Opened both ECCC 1981–2010 normals pages and read the same values.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&searchMethod=contains&dispBack=0&txtStationName=salt&climate_id=1016992",
+  "fix": ""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "history.deep[0]",
+  "claim": "Ganges Harbour was renamed in 1859 after HMS Ganges, flagship of the Pacific Station and last sailing ship of the line on foreign service; the first house went up there that summer, built by 20 settlers",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Ganges): renamed by Captain Richards in 1859, captain John Fulford, last sailing line-of-battle ship in foreign service, first house 1859 by the first group of 20 settlers. The Burgoyne Bay article confirms Commander Hugh Burgoyne.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ganges,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "On 31 March 2025 the water district released a limited supply for new connections on the Maxwell Lake side, which serves Ganges, after a moratorium of about ten years; the St. Mary Lake side stayed restricted",
+  "verdict": "correct",
+  "evidence": "Search snippet only: the board letter on the Islands Trust site and Driftwood reports give the same date, the limited release, the 10-year moratorium and the continuing St. Mary restriction.",
+  "sourceUrl": "https://islandstrust.bc.ca/document/north-salt-spring-waterworks-district-letter-to-minister-of-housing-and-municipal-affairs-kahlon-re-request-for-salt-spring-island-housing-opportunity-support/",
+  "fix": ""
+ },
+ {
+  "place": "salt-spring-bc",
+  "field": "place.risks.storm.note",
+  "claim": "20 December 2018 windstorm, BC Hydro's most damaging; more than 500 spans of wire replaced on Salt Spring; full restoration estimated for 30 December",
+  "verdict": "correct",
+  "evidence": "Search snippet only: the BC Hydro report calls it its most damaging storm, The Province reports more than 500 spans on Salt Spring, and BC Hydro's restoration table gave 30 December.",
+  "sourceUrl": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/news-and-features/report-most-damaging-storm-bc-hydro-history-january-2019.pdf",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "profile.deepSections[0].paragraphs[0–1]",
+  "claim": "On days when both stations reported, summer afternoons were 3.8 °C cooler at the park, winter afternoons 2.1 °C cooler, winter nights 1.5 °C milder, and the park was the warmer one on 56% of winter nights",
+  "verdict": "correct",
+  "evidence": "Recomputed from the two GHCN-Daily files for 1996–2025: June–August highs −3.83, December–February highs −2.10, December–February lows +1.49, park warmer on 56.0% of 2,676 nights.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "The park station logged 193 mm on 27 June 1998 and the older station 152 mm the same day; about 140 mm fell on 16–19 June 2010",
+  "verdict": "correct",
+  "evidence": "GHCN: 192.8 mm on 27 June 1998, and 25.5 + 43.1 + 68.9 + 2.0 = 139.5 mm. The 1981–2010 normals page for station 4021996 gives a June extreme of 152.0 mm on 1998/27.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "place.risks.storm.note",
+  "claim": "The park's snow depth went from 6 cm to 81 cm between 8 and 9 November 2020, and Maple Creek's from 22 cm to 51 cm",
+  "verdict": "correct",
+  "evidence": "GHCN snow depth: park 60 mm then 810 mm; Maple Creek 220 mm then 510 mm.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04024919.csv",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "history.history[2]",
+  "claim": "Man Who Took the Coat, Long Lodge and Lean Man signed an adhesion to Treaty 4 at the fort in 1877 and Big Bear to Treaty 6 in 1882; headquarters 1878–1882, abandoned 1883",
+  "verdict": "correct",
+  "evidence": "Opened the Parks Canada history page, which gives both adhesions, the headquarters move in 1882 and abandonment the following year. Wikipedia gives headquarters from 1878.",
+  "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "history.deep[1]",
+  "claim": "Private ranch from 1893; returned to the RCMP in 1942; Remount Ranch for black horses; the buildings seen today date from the 1940s",
+  "verdict": "correct",
+  "evidence": "Opened the Parks Canada history page. It states each point. It also notes that the NCO barracks was added in 1967, a minor exception that needs no change.",
+  "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history",
+  "fix": ""
+ },
+ {
+  "place": "cypress-hills-sk",
+  "field": "place.liveSignals.note",
+  "claim": "WestJet's last Medicine Hat–Calgary flight was on 24 June 2026; Regina and Calgary airports are each about 355–360 km away in a straight line",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: final flight 24 June 2026. Distances recomputed as 354.8 km (Regina) and 360.4 km (Calgary).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "place.risks.extremeHeat.note and profile.deepSections[3].paragraphs[0]",
+  "claim": "45 °C on 29 June 2021, the fourth of five days in a row above 40 °C (26–30 June); about 19 days a year above 35 °C in 2021–2026",
+  "verdict": "correct",
+  "evidence": "GHCN for Osoyoos CS: 40.1, 42.0, 42.7, 45.0 and 43.0 °C on 26–30 June. Counts above 35 °C are 28, 24, 11, 21, 18 and 12, a mean of 19.0.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01125852.csv",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "place.risks.landslide.note",
+  "claim": "On 13 June 2010 a neglected dam near the summit of Mount Kobau failed; the debris flow destroyed five houses, damaged farms and blocked Highway 97",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Testalinden Creek): burst 13 June 2010, in poor maintenance, five houses destroyed, farms damaged, Highway 97 blocked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Testalinden_Creek",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "place.risks.wildfire.note",
+  "claim": "In July 2003 a fire on Anarchist Mountain burned 1,230 ha and two structures; the Nk'Mip Creek fire began on 19 July 2021 and burned about 19,300 ha",
+  "verdict": "correct",
+  "evidence": "Search snippet of the BC Forests fire review K50195 gives 16 July 2003 and 1,230 ha; two structures lost per Wikipedia and Global News snippets. Opened the Wikipedia 2021 fire table: 19 July, 19,335 ha.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "The South Okanagan Lands Project began the intake dam in January 1919 and dug about 37 km of concrete-lined canal south to the border over eight years; the west bench got water in 1927",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Oliver): work began 30 January 1919, 23 miles of canal over the next eight years to the boundary, wood-stave siphon under Oliver. The Osoyoos article gives 1927 for the west bench.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oliver,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "history.deep[0]",
+  "claim": "Spotted Lake minerals were used for First World War ammunition; a spa was promoted in 1979; First Nations bought 22 ha in October 2001 with federal money covering most of the price",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: all points present. First Nations contributed about 20% and the Indian Affairs Department paid the rest.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_Lake",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "history.deep[2]",
+  "claim": "First dam in 1927 by a lumber company, present Zosel Dam finished in 1987, run under International Joint Commission rules (board created in 1946)",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Zosel Dam): built 1927 by the Zosel Lumber Company, opened 1987, board of control established by the IJC in 1946.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Zosel_Dam",
+  "fix": ""
+ },
+ {
+  "place": "osoyoos-bc",
+  "field": "history.deep[2]",
+  "claim": "The lake has Osoyoos \"near its northern part\" and Oroville at its foot",
+  "verdict": "unverifiable",
+  "evidence": "The opened Osoyoos and Osoyoos Lake articles say only that both towns are on the shore. Neither places Osoyoos toward the north end, and the wording is vague. Dropping the position loses nothing.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Osoyoos_Lake",
+  "fix": "Replace \"It lies in two countries, with Osoyoos near its northern part and Oroville, Washington, at its foot, so its level is an international matter.\" with \"It lies in two countries, with Osoyoos on its Canadian shore and Oroville, Washington, at its foot, so its level is an international matter.\""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "profile.deepSections[0]",
+  "claim": "9 January 2022: 0.4 °C at 07:00, −17.2 °C at 08:00, −23.3 °C at 09:00, 5.5 °C at 16:00, three cold hours near −16.8 °C, then a 20 °C rise between 19:00 and 20:00",
+  "verdict": "correct",
+  "evidence": "Opened the ECCC hourly file. Readings match exactly: −16.0, −16.6 and −16.8 °C at 17–19 h, then 3.2 °C at 20 h. The 19 January 2020 readings (−23.6 °C at 08:00, 3.0 °C at 11:00) also match.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2022&Month=1&Day=1&timeframe=1&submit=Download+Data",
+  "fix": ""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "history.history[0]",
+  "claim": "In late October 1870, after smallpox, a Cree war party attacked camps on the Belly River; the Blackfoot side won; 200 to 400 Cree dead; peace the following year",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Battle of the Belly River): 25 October 1870, 200–400 killed, formal peace about a year later.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Belly_River",
+  "fix": ""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "An air training school moved from Lethbridge to High River in 1941 because the airfield was so windy",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Lethbridge Airport): No. 5 Elementary Flying Training School moved to less windy High River in June 1941 because of significant wind.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+  "fix": ""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "profile.deepSections[3].paragraphs[1]",
+  "claim": "Riverside had 83 families by the early 1950s; after the 1953 flood the council moved everyone out and set the land aside as parkland; parks cover about 16 km²",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Oldman River valley parks system): 83 families, the 1953 flood, families moved out, 16 km².",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River_valley_parks_system",
+  "fix": ""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "place.risks.wildfire.note",
+  "claim": "September 2012 grass fire of about 50 km² forced at least 2,000 people out of Coalhurst; 28 March 2021 fire burned about 61 km² on the Kainai reserve, with at least 15 homes evacuated",
+  "verdict": "correct",
+  "evidence": "Search snippets only: about 12,500 acres (about 50 km²) and about 2,200 Coalhurst residents ordered out in 2012; about 15,000 acres (about 61 km²) and an estimated 15 homes, possibly 24, in 2021.",
+  "sourceUrl": "https://globalnews.ca/news/7727356/blood-tribe-wildfire",
+  "fix": ""
+ },
+ {
+  "place": "lethbridge-ab",
+  "field": "history.deep[0]",
+  "claim": "Viaduct built 1907–1909; steepest grade cut from 1.2 to 0.4 percent; 1,624 m long; about 11,200 tonnes of steel in 645 railway cars",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: 1907–1909, 1.2 to 0.4 percent, 1,624 m, 645 cars, and 12,400 short tons, which is about 11,250 tonnes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Viaduct",
+  "fix": ""
+ },
+ {
+  "place": "tofino-bc",
+  "field": "place.risks.landslide.note; experience.texture; profile.deepSections[2].paragraphs[0]",
+  "claim": "The January 2020 Kennedy Hill blast closed Highway 4 and cut off Tofino and Ucluelet for about two days",
+  "verdict": "framing",
+  "evidence": "Search snippets only: the blast was early on Thursday 23 January, and general single-lane traffic resumed at 8 p.m. on Saturday 25 January (CHEK), which is nearly three days. Only a limited window for essential travel came earlier. \"About two days\" understates the closure.",
+  "sourceUrl": "https://globalnews.ca/news/6462208/tofino-ucluelet-highway-reopening",
+  "fix": "place.risks.landslide.note: replace \"cutting off Tofino and Ucluelet for about two days\" with \"cutting off Tofino and Ucluelet to general traffic for nearly three days\". experience.texture: replace \"Highway 4 closed for about two days in January 2020\" with \"Highway 4 was shut to general traffic for nearly three days in January 2020\". profile.deepSections[2].paragraphs[0]: replace \"cut the coast off for about two days\" with \"cut the coast off to general traffic for nearly three days\"."
+ },
+ {
+  "place": "tofino-bc",
+  "field": "history.history[1] and history.deep[0]",
+  "claim": "Tonquin, June 1811: Thorn struck Nookamis with a pelt; crew killed on 15 June; magazine exploded the next day, killing perhaps 100; Joseachal the source; anchor raised in Templar Channel in 2003",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: Nookamis hit in the face with a fur; explosion the following day, 16 June, which may have killed more than 100; Joseachal's is the only account; anchor salvaged in Templar Channel in 2003.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tonquin_(1807_ship)",
+  "fix": ""
+ },
+ {
+  "place": "tofino-bc",
+  "field": "history.deep[1]",
+  "claim": "Nearly one hundred Japanese Canadians by the 1930s, more than a third of the town; ninety-five taken aboard the Princess Maquinna on 15 March 1942; 1947 council resolution; 2019 apology",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Tofino): every figure and date is stated.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+  "fix": ""
+ },
+ {
+  "place": "tofino-bc",
+  "field": "history.deep[3]",
+  "claim": "309 arrested on 9 August 1993; one count puts the total at 932; more than 5,000 at a rally for loggers; logging down to about a tenth of its 1991 volume by 1997",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: the Tofino article gives 309, 932 and the tenth by 1997; the Clayoquot protests article gives more than 5,000 supporters. That article's introduction gives 856 arrests, so \"one count\" is the right hedge.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Clayoquot_protests",
+  "fix": ""
+ },
+ {
+  "place": "tofino-bc",
+  "field": "place.risks.flood.note and profile.deepSections[0].paragraphs[1]",
+  "claim": "231 mm at the airport on 28 January 2018, the most for any day in a file from 1942 to June 2023; about 860 mm in November 2021",
+  "verdict": "correct",
+  "evidence": "GHCN: 231.0 mm ranks first, ahead of 197.2 mm in 2005; the file runs from July 1942 to 24 June 2023. November 2021 sums to 860.0 mm over 29 reported days.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038205.csv",
+  "fix": ""
+ },
+ {
+  "place": "tofino-bc",
+  "field": "place.risks.drought.note",
+  "claim": "August 2006 drought forced a total ban on water use, closing hotels and restaurants over the Labour Day weekend; reservoirs and a treatment plant were added later",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Tofino): the mayor declared a total water-use ban in August 2006 requiring hotels and restaurants to close over the long weekend; new reservoirs and a treatment plant followed. Emergency trucked water let businesses reopen under restrictions.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tofino",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "history.history[1]",
+  "claim": "On 5 September 1755 Winslow ordered 418 men and boys into the church at Grand-Pré; by mid-October more than 2,000 people had been put aboard ships and the villages were burned",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Bay of Fundy campaign): 418 Acadian males on 5 September; more than 2,000 loaded by 13 October; villages burned.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Fundy_campaign_(1755)",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "place.risks.flood.note",
+  "claim": "Remnants of Beryl dropped about 100 mm within a few hours on 11 July 2024 and a youth drowned in Wolfville; Kentville had 90.4 mm that day, five days after 93.5 mm",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Hurricane Beryl) for the event. GHCN gives 90.4 mm on 11 July and 93.5 mm on 6 July.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Beryl",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "place.risks.drought.note",
+  "claim": "Kentville had about 72 mm from June to August 2025, the lowest summer total in a record that begins in 1913",
+  "verdict": "correct",
+  "evidence": "Recomputed from both Kentville GHCN files: 71.6 mm over 91 reported days in 2025; the next lowest is 118.6 mm in 2001.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "place.risks.wildfire.note and place.risks.smoke.note",
+  "claim": "Lake George fire began 28 September 2025, grew to about 290 ha and forced evacuation of 275 addresses; Long Lake fire burned nearly 7,800 ha, destroyed 20 homes and brought 26 straight days of air quality alerts",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: new fire the day after 27 September, 275 civic addresses, 290 ha on 1 October; Long Lake 7,780 ha by 25 August, 20 residences, 26 days from 14 August to 8 September.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "history.deep[1]",
+  "claim": "The Dominion Atlantic Railway put up the Evangeline statue in 1920; the memorial church was begun in 1922 on land bought in 1907 by John Frederic Herbin, whose mother was Acadian",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia (Grand-Pré National Historic Site): statue 1920, church begun spring 1922, land bought by Herbin in 1907 and sold to the railway in 1917.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Grand-Pré_National_Historic_Site",
+  "fix": ""
+ },
+ {
+  "place": "wolfville-ns",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "The Saxby Gale of 4–5 October 1869 added a surge of about 2 m, breached dykes around the Minas Basin and tore up new railway near Horton and Wolfville",
+  "verdict": "correct",
+  "evidence": "Opened Wikipedia: two-metre storm surge, dykes breached in the Minas Basin, miles of the newly completed Windsor and Annapolis Railway destroyed near Horton and Wolfville.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saxby_Gale",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "history.history[2]",
+  "claim": "McClure ordered Niagara burned on 10 December 1813 with about two hours' warning; nine days later the British took Fort Niagara and burned Lewiston and almost every village on the American side.",
+  "verdict": "correct",
+  "evidence": "Opened page: McClure 'gave the order to burn down the village with only two hours warning ... in the depths of winter'; the British 'proceeded to burn down almost every village on the American side of the river, including Lewiston'. Town page gives 19 December for the capture of the fort.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Capture_of_Fort_Niagara",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "history.history[0]",
+  "claim": "In 1764, 24 nations and the Crown concluded the Treaty of Niagara, recorded in wampum, which also transferred a narrow strip along the western bank.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'agreed to between Sir William Johnson for the Crown and 24 independent First Nations'; 'transferred possession of a narrow four-mile strip of land by the Niagara River's western shore'; 'recorded in wampum'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Niagara",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "place.risks.flood / profile.deepSections[2]",
+  "claim": "Vineland had 85.9 mm on 21 July 2026, 87.8 mm over 27-28 July and 94.8 mm on 2 August; July about 230 mm; June-August about 502 mm against 136 mm in 2025.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the ECCC daily files: 85.9, 45.7 + 42.1 = 87.8, 94.8; July 229.9; June-August 502.4 (2026) and 135.5 (2025). 'Wettest day in records that begin in 1965' was not rechecked across the older station series.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2026&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "profile.deepSections[1]",
+  "claim": "November-March nights at -8 °C or below at Vineland: 64 in 2013-14, 8 in each of 2022-23 and 2023-24 (first on 14 January), about 41 in 2025-26.",
+  "verdict": "correct",
+  "evidence": "Recounted from the ECCC daily files: 64, 8, 8 (first 2024-01-14) and 41.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2024&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "history.why",
+  "claim": "Niagara Falls began at Queenston about 12,000 years ago and has since retreated about 11 km upstream.",
+  "verdict": "correct",
+  "evidence": "The Queenston page says 'During the ensuing 12,000 years, the falls cut an 11-kilometre-long gorge'. The Niagara Falls page dates the Queenston position to about 10,900 years ago, so the date varies by source; 'about 11,000 to 12,000 years ago' would cover both, but no change is required.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Queenston,_Ontario",
+  "fix": ""
+ },
+ {
+  "place": "niagara-on-the-lake",
+  "field": "history.deep[3] / profile.deepSections[1]",
+  "claim": "Inniskillin lost its 1983 icewine crop to birds, succeeded in 1984 with netted Vidal labelled 'Eiswein', and its 1989 vintage won the Grand Prix d'Honneur at Vinexpo in 1991.",
+  "verdict": "correct",
+  "evidence": "All four facts are on the opened page, as is the 1975 licence as the region's first post-Prohibition licence.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Inniskillin_Wines",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "history.deep[4]",
+  "claim": "Atlin fell an hour behind Yukon each winter after 2020, voted in 2021 to keep Yukon time, and the split ended in March 2026 when BC adopted permanent time.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'in 2021 residents voted overwhelmingly to remain on Yukon time year-round ... The discrepancy ended in 2026, when British Columbia adopted permanent time at UTC-07:00 after the clocks changed on March 8'. The Time in Canada page agrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "history.deep[0]",
+  "claim": "Spruce Creek yielded nearly twice Pine Creek's recorded total, with figures for 1898-1946 against 1898-1916.",
+  "verdict": "correct",
+  "evidence": "Opened page: 262,603 troy ounces (1898-1946) against 138,144 (1898-1916), a ratio of 1.9. The text already discloses the unequal periods.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "history.deep[3]",
+  "claim": "The 2011 land-use agreement followed litigation over a mine and access road that reached the Supreme Court of Canada, and ruled out Yukon Energy's weir; the hydro plant was finished two years earlier.",
+  "verdict": "correct",
+  "evidence": "The town page gives the Supreme Court litigation, July 2011 and the 2009 plant. The park page says the plan 'prohibits weir construction' and that the weir was meant to retain water for winter generation.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "profile.deepSections[1]",
+  "claim": "From 13 to 20 January 1996 every night was -43 °C or colder, the high on the 19th was -42 °C, and 18 January 2009 reached 10 °C.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily minimums for 13-20 January 1996: -43, -45, -45, -44, -46, -46, -47, -47; maximum on the 19th -42; 2009-01-18 maximum 10.0.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01200560.csv",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "profile.deepSections[2]",
+  "claim": "The Atlin Road runs about 51 km to the Yukon border and ends on the Tagish Road about 92 km from town; built by the Canadian Army in 1949.",
+  "verdict": "correct",
+  "evidence": "The junction table gives 50.99 km at the border and 91.80 km at the Tagish Road; 'built by the Canadian Army in 1949'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Road",
+  "fix": ""
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "place.thingsToDo[0].note",
+  "claim": "There is no road into the park and there are no facilities, so visitors arrive by boat or aircraft.",
+  "verdict": "framing",
+  "evidence": "The page says vehicles cannot get in and boat or aircraft are the primary means, 'but it is also possible to hike in or ride in' (a horse needs a permit). The text implies there is no overland way.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Atlin_Provincial_Park",
+  "fix": "Replace 'There is no road in and there are no facilities, so visitors arrive by boat or aircraft and carry what they need.' with 'There is no road in and there are no facilities, so most visitors arrive by boat or aircraft, though it is possible to hike in; carry what you need.'"
+ },
+ {
+  "place": "atlin-lake-bc",
+  "field": "profile.confidenceNotes",
+  "claim": "'...are the station's 1991-2020 normals; Growing warmth and the frost-free season differ too...'",
+  "verdict": "framing",
+  "evidence": "Editing slip, not a factual error: a capital letter follows a semicolon mid-sentence. Seen by reading the file.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=Atlin&searchMethod=contains&climate_id=1200560&dispBack=0",
+  "fix": "Replace 'normals; Growing warmth and the frost-free season differ too:' with 'normals. Growing warmth and the frost-free season differ too:'"
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "profile.deepSections[2] (june-river-december-rain), paragraph 1",
+  "claim": "Fernie's big floods come in June when heavy rain falls on a river high with snowmelt; the strategy finds the same pattern in the three largest floods, 1974, 1995 and 2013.",
+  "verdict": "framing",
+  "evidence": "Search-snippet level only. The strategy lists 2013, 1995 and 1974 as the three largest and says extreme floods are 'typically preceded by extreme rainfall events coinciding with near-peak snowmelt'. The Free Press, in the same results, says the 1974 flood did not follow heavy rain but a week of extremely high temperatures. So 1974 does not fit 'the same pattern'. The other years are supported.",
+  "sourceUrl": "https://www.thefreepress.ca/community/current-connections/",
+  "fix": "Replace 'Fernie’s big floods have come in June, when heavy rain falls on a river already high with snowmelt. The regional flood strategy finds the same pattern in the valley’s three largest floods on record, in 1974, 1995 and 2013.' with 'Fernie’s big floods have come in June, usually when heavy rain falls on a river already high with snowmelt. The valley’s three largest floods on record, in 1974, 1995 and 2013, all came in that month, though the local paper says a week of unusual heat, not heavy rain, preceded the 1974 one.'"
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "place.risks.landslide.note",
+  "claim": "On 7 April 2020 Highway 3 was closed between the Elko Tunnel and Morrissey Road, west of town.",
+  "verdict": "wrong",
+  "evidence": "The direction is wrong on the map; the closure itself was not rechecked. Elko (49.300, -115.112) is about 23 km almost due south of Fernie (49.504, -115.063), and its page says '20 mi (32 km) south of Fernie'. Morrissey (49.383, -115.017) is also 'south of Fernie'. 'West' follows the highway's nominal direction as used in the news item.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Elko,_British_Columbia",
+  "fix": "Replace 'between the Elko Tunnel and Morrissey Road, west of town, for avalanche control.' with 'between the Elko Tunnel and Morrissey Road, south of town, for avalanche control.'"
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "profile.deepSections[3], paragraph 1",
+  "claim": "Highway 3 is the way in and out, 'west through the Elko Tunnel towards Cranbrook'.",
+  "verdict": "framing",
+  "evidence": "Same geography: from Fernie the highway follows the Elk River 32 km to Elko, which lies due south, before turning to Cranbrook.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_3",
+  "fix": "Replace 'west through the Elko Tunnel towards Cranbrook' with 'south through the Elko Tunnel and then west to Cranbrook'"
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "profile.deepSections[2], paragraph 2",
+  "claim": "From 4 to 6 December 2023 about 158 mm of rain fell in three days, 96 mm on the 5th, and snow on the ground shrank from 22 cm to 8 cm.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily: 24.0 + 96.0 + 37.6 = 157.6 mm; snow depth 220 mm on the 4th and 5th, 130 mm on the 6th, 80 mm on the 7th. The 8 cm is the reading of 7 December.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01152850.csv",
+  "fix": ""
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "history.deep[3]",
+  "claim": "Tom Uphill, once miners' union secretary, was first elected mayor in 1915, sat for the riding for forty years, retired as mayor in 1955 and died in Fernie in 1962.",
+  "verdict": "correct",
+  "evidence": "All points are on the opened page, including the lost 1946 election and return in 1950, which 'finally retired' allows for.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Uphill",
+  "fix": ""
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "history.history[2]",
+  "claim": "The explosion of 22 May 1902 killed 128 (one account says 109); fire in 1904; the 1 August 1908 fire came in through a lumber yard and destroyed the town in an afternoon.",
+  "verdict": "correct",
+  "evidence": "The Coal Creek page gives 128 dead on 22 May 1902. The Fernie page gives 109 on 23 May, the 1904 fire and brick ordinance, and the 1908 fire. The 'about 6,000 people' figure was not rechecked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fernie,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "fernie-elk-valley-bc",
+  "field": "history.deep[4]",
+  "claim": "Selenium from the mines has deformed cutthroat trout gills, levels exceed health guidelines, and in 2024 provincial officials agreed to involve the International Joint Commission.",
+  "verdict": "correct",
+  "evidence": "Opened page supports each point, with Glencore as operator.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Elk_River_(British_Columbia)",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "place.whyDistinct / profile.deepSections[0]",
+  "claim": "On days when all four gauges reported in 2008-2025, month-weighted yearly rates were about 940, 980, 1,290 and 3,100 mm; Merry Island and Port Mellon are about 31 km apart.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the four GHCN-Daily files: 937, 983, 1,288 and 3,098 mm. Distance about 31-32 km from the coordinates used.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01046332.csv",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "place.risks.drought",
+  "claim": "About 33 mm fell at Sechelt's airport from 1 July to 16 October 2022; Stage 4 ran from 31 August to 13 December; an emergency was declared on 17 October.",
+  "verdict": "correct",
+  "evidence": "Rain recomputed: 32.5 mm on 107 reporting days. Stage 4 dates and the 17 October declaration come from CBC search snippets, not opened pages; one CTV snippet says 18 October.",
+  "sourceUrl": "https://www.cbc.ca/1.6960243",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "history.deep[2]",
+  "claim": "A 2015 study looked at four fixed links, all judged feasible, and in December 2017 the government said it would go no further for technical and financial reasons.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'All four options were considered feasible ... The NDP government announced in December 2017 that the study would not move forward due to technical and financial issues.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_101",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "history.history[1]",
+  "claim": "St. Augustine's school ran from 1904 to 1975, and on 20 April 2023 the shíshálh Nation announced 40 unmarked children's graves found with radar and survivors' accounts.",
+  "verdict": "correct",
+  "evidence": "The school page gives 1904-1975. The gravesites page gives 20 April 2023, 40 graves, ground-penetrating radar and interviews with survivors.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_gravesites",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "history.history[3]",
+  "claim": "On 20 August 2026 Domtar announced the indefinite idling of the Port Mellon pulp mill, until then the region's largest employer.",
+  "verdict": "correct",
+  "evidence": "Opened page has the date, the wording and 'the region's largest employer'. A Domtar release dated 20 August 2026 in search results agrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Port_Mellon",
+  "fix": ""
+ },
+ {
+  "place": "sunshine-coast-bc",
+  "field": "history.deep[3]",
+  "claim": "Seawatch was built in 2006 and evacuated in 2019 over sinkhole risk; 14 homeowners, the district, the province and the developer have fought in court.",
+  "verdict": "correct",
+  "evidence": "Opened page supports the dates, the covenants and the multiple lawsuits among the 14 homeowners, Sechelt, the province and the developer. That the covenants were 'found valid' was not seen in the excerpt I read.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sechelt",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "place.risks.wildfire / profile.deepSections[1]",
+  "claim": "The Bald Range fire began on 7 August 2026 about 15 km north-west; the whole town was ordered out next day; about 150 structures; a woman of 80 died; about 25,200 ha; declared out on 29 October.",
+  "verdict": "correct",
+  "evidence": "Opened page supports each point, plus 5,000 ha in three hours, eight of 81 Faulder homes left, and 25,185 ha; the 29 October date is in a cited headline. The split of about 40 structures inside the district and 110 outside was not rechecked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bald_Range_fire",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "profile.deepSections[0]",
+  "claim": "On the same days in 1996-2025 the town's station was about 1.0 °C warmer than the airport on April nights, 1.3 °C in July and 1.6 °C in August; midwinter nights 0.8-0.9 °C colder; last frost 19 April.",
+  "verdict": "correct",
+  "evidence": "Recomputed from GHCN-Daily: April +1.02, July +1.33, August +1.60, December -0.78, January -0.90; afternoons 0.22-0.65 cooler. Median last frost 19 April against 2 May at the airport by my merge of the two airport files (text says 1 May, a method difference of one day).",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN0112G8L1.csv",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "place.risks.extremeHeat",
+  "claim": "The station passed 40 °C three days running in June 2021, reaching 44.7 °C on the 30th; about 6 days a year at 35 °C or more in 1996-2025 but 15 in 2021.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily: 40.3, 42.8 and 44.7 °C on 28-30 June 2021; mean 5.8 days a year; 15 in 2021.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN0112G8L1.csv",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "history.deep[0]",
+  "claim": "Robinson, a former newspaper editor and Manitoba politician, came in 1897 as a prospector and founded Peachland in 1899, Summerland in 1902 and Naramata in 1907.",
+  "verdict": "correct",
+  "evidence": "Opened page supports the dates, his editing of Manitoba papers and his seat in the Manitoba legislature. The séance and ferry dates (1908-1926) were not rechecked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/John_Moore_Robinson",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "history.deep[1] / place.thingsToDo[1]",
+  "claim": "Tourist trains began on 17 September 1995, No. 3716 has run since 2005, crews moved engines and coaches to West Summerland station in August 2026, and service resumed on 5 September 2026.",
+  "verdict": "correct",
+  "evidence": "Opened page gives all these dates, the 73 m trestle and the move of the equipment.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kettle_Valley_Steam_Railway",
+  "fix": ""
+ },
+ {
+  "place": "summerland-bc",
+  "field": "place.risks.drought.note / profile.deepSections[3], paragraph 2",
+  "claim": "The district eased to Drought Level 3 on 1 April 2026 with a 20% cut, and was still at that level in December.",
+  "verdict": "unverifiable",
+  "evidence": "The 1 April step from Level 4 (30%) to Level 3 (20%), Level 3 in October 2025 and Thirsk's near-half share are supported by search snippets. For 'still in December' the latest dated update I could see was 10 September 2026; the Castanet item may be later but its date was not visible. No page was opened.",
+  "sourceUrl": "https://www.castanet.net/news/Summerland/639709/Summerland-remains-at-Drought-Level-3-as-reservoir-levels-stay-low",
+  "fix": "Unless the December date can be shown: in the drought note replace 'it was still there in December.' with 'it was still there in September.'; in deepSections[3] replace 'the district was still at that level in December.' with 'the district was still at that level in September.'"
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "history.deep[4]",
+  "claim": "Machias Seal Island is 'about 19 km southwest'.",
+  "verdict": "framing",
+  "evidence": "The page gives 19 km southwest of Grand Manan Island, which fits its southern end. From the profile's map point I compute about 31 km, and the file's other distances are measured from that point. The 1832 lighthouse, treeless ground, seabirds and open dispute are supported.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machias_Seal_Island",
+  "fix": "Replace 'Machias Seal Island, about 19 km southwest, is a treeless rock' with 'Machias Seal Island, about 19 km southwest of Grand Manan’s southern end, is a treeless rock'"
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "history.deep[1]",
+  "claim": "Eiders had fallen to about 30 pairs, mostly on Kent Island; Allan Moses persuaded Rockefeller to buy it in 1930 and became one of its first wardens; several hundred pairs by 1935; later given to Bowdoin.",
+  "verdict": "correct",
+  "evidence": "Kent Island and Allan Moses pages support every point; the donation was in 1936.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kent_Island_(New_Brunswick)",
+  "fix": ""
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "history.deep[0]",
+  "claim": "The Lord Ashburton was wrecked in 1857 with 21 deaths; Swallowtail was first lit on 7 July 1860, lost its keepers in 1986, was declared surplus in 2010, passed to the Keepers Society in 2013 and re-shingled in 2023 with a helicopter.",
+  "verdict": "correct",
+  "evidence": "All dates and figures are on the opened page.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Swallowtail_Lighthouse",
+  "fix": ""
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "history.history[0]",
+  "claim": "New England families who tried to settle in 1773 were ordered off, Joel Bonny paid to winter in 1779, and Champlain sheltered at White Head Island in 1606.",
+  "verdict": "correct",
+  "evidence": "Opened page supports all three; the family names and the payment of ten dollars and a cow are given there.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+  "fix": ""
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "place.risks.extremeHeat / drought / flood",
+  "claim": "Station high 34.2 °C on 12 August 2025, above 31.5 °C in each summer 2024-2026; 10.2 mm in July and 8.8 mm in August 2025; 102.1 mm on 16 September 2023; 127.3 mm on 8 October 2005.",
+  "verdict": "correct",
+  "evidence": "ECCC daily files: yearly maxima 32.1, 34.2 and 31.9 °C; the rain figures match; the gust on 16 September 2023 was 83 km/h. I opened five yearly files, so 'wettest day in 2001-2026' was not fully rechecked.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data",
+  "fix": ""
+ },
+ {
+  "place": "grand-manan-nb",
+  "field": "place.risks.coastal",
+  "claim": "Wharves and property on the eastern shore were swamped on 18 December 2023, a surge warning covered the island on 13 January 2024 when the ferry was cancelled for much of the day, and the 1976 gale damaged the disused Grand Harbour Lighthouse.",
+  "verdict": "correct",
+  "evidence": "The 1976 damage is on the opened gale page. The 2023 and 2024 events and the mayor's concern about eastern roads rest on CTV and Country 94 search snippets only.",
+  "sourceUrl": "https://atlantic.ctvnews.ca/it-just-has-to-be-done-n-b-coastal-communities-call-for-action-following-string-of-storm-surges-1.6726312",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "history.deep[1]",
+  "claim": "Baillie-Grohman's canal, dug by Chinese labourers and finished in 1889, was used by steamboats only three times; on the last trip in 1902 the captain blew up a makeshift dam.",
+  "verdict": "correct",
+  "evidence": "Opened: canal declared complete in 1889, 'used only three times'; in 1902 Armstrong removed the lock gates, built cofferdams from sand-filled ore sacks and dynamited the lower one. Labour by Chinese immigrants is stated.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baillie-Grohman_Canal",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "Crews first diked the flats in 1893, the next spring's flood undid much of it, about 3,100 ha was reclaimed that year, and later dikes failed in 1938 and 1948.",
+  "verdict": "correct",
+  "evidence": "Opened: 'During 1893, crews dyked the river, but the exceptional flooding during the following spring destroyed much of the work ... reclaiming 3,100 ha'; rebuilt dyking 'succumbed to floods in 1938 and 1948'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Creston,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "history.history[3]",
+  "claim": "Conservationists, biologists and residents pressed for nearly 26 years before the management area was created in 1968; listed as a wetland of international importance in 1994.",
+  "verdict": "correct",
+  "evidence": "Opened: established in 1968 after 'nearly 26 years of persistence by conservationists, biologists and nearby residents'; Ramsar classification 21 February 1994.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Creston_Valley_Wildlife_Management_Area",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "place.risks.storm.note",
+  "claim": "44 cm of snow fell on 17 November 1996, snow lay 82 cm deep that 30 December, and 43 cm fell on 12 February 2019.",
+  "verdict": "correct",
+  "evidence": "ECCC daily data and GHCN-Daily for Creston both show 44.0 cm, 82 cm on the ground and 43.0 cm on those dates.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "place.risks.extremeCold.note / extremeHeat.note",
+  "claim": "Station fell from 3 °C on 10 January 2024 to −27.5 °C on 13 January; record −32.8 °C on 3 January 1924; seven days at 35 °C or more from 26 June to 2 July 2021, peak 39 °C on 30 June.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: every value and date matches, and −32.8 °C is the lowest reading in the file.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01142160.csv",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "The flats are reported to have supported more than a million migratory birds a year before diking; a Yaqan Nuʔkiy project covering 517 ha had removed more than 2 km of dikes by June 2025.",
+  "verdict": "correct",
+  "evidence": "Opened both pages: Kootenay River article gives 'over 1 million migratory birds every year, before the river was diked'; the First Nation article gives 517 hectares and 'more than 2 kilometres' as of June 2025.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lower_Kootenay_First_Nation",
+  "fix": ""
+ },
+ {
+  "place": "creston-bc",
+  "field": "place.nearbyContrasts[0].note",
+  "claim": "Nelson is about 72 km northwest of Creston.",
+  "verdict": "correct",
+  "evidence": "Great-circle distance from the two files' coordinates is 71.8 km, bearing 308°. Kootenay Pass also checks out at about 39 km west.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nelson,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "history.deep[0]",
+  "claim": "The Vees beat an unbeaten Soviet team 5–0 in Krefeld on 6 March 1955 in the last game, for Canada's sixteenth world title; the team folded in 1960–61.",
+  "verdict": "correct",
+  "evidence": "Opened: '6 March Canada 5–0 Soviet Union Krefeld'; both teams undefeated until the final game; 16th title. The Vees article says the team folded in the 1960–61 season.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1955_Ice_Hockey_World_Championships",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "history.deep[1]",
+  "claim": "SS Sicamous was prefabricated in Ontario, shipped on seventeen railcars, bought by the Penticton Gyro Club for one dollar and was at Penticton by 1951.",
+  "verdict": "correct",
+  "evidence": "Opened: hull, engine and boiler made in Port Arthur, Ontario; 'In 1951, the Penticton Gyro Club purchased the ship for one dollar' and moved it to Lakeshore Drive. The restoration society formed in 1988.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sicamous_(sternwheeler)",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "history.history[2]",
+  "claim": "The federal government expropriated Penticton Indian Band land in 1939 under the War Measures Act for the airport; band members protested at the airfield when a transfer was planned in March 1999.",
+  "verdict": "correct",
+  "evidence": "The airport article gives 1939 and the 31 March 1999 protest. The Penticton city article says 1949, which conflicts, but the airport article's date is the more specific one and the file follows it.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Penticton_Regional_Airport",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "place.risks.smoke.note",
+  "claim": "Airport observers recorded smoke on 20 days in August 2018, 13 in August 2017, 10 in August 2021 and 12 in August 2023.",
+  "verdict": "correct",
+  "evidence": "Recounted from the ECCC hourly files: 20, 13, 10 and 12 days with 'Smoke' in the weather column.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1126146&Year=2018&Month=8&Day=1&timeframe=1&submit=Download+Data",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "place.risks.extremeHeat.note / deepSections[2].paragraphs[0]",
+  "claim": "44.2 °C on 30 June 2021 was the fifth straight day above 37 °C; in January 2024 lows were −18.7, −22.9 and −27.6 °C on 11, 12 and 13 January.",
+  "verdict": "correct",
+  "evidence": "Daily data: 37.5, 40.5, 42.5, 41.3 and 44.2 °C on 26–30 June 2021; the three January 2024 minimums match, after highs of 4.2 and 3.6 °C.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1126146&Year=2024&Month=1&Day=1",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "place.settlementsWithinZone[4].note",
+  "claim": "Okanagan Falls residents voted in 2025 to incorporate, and it became a district municipality on 6 November 2026.",
+  "verdict": "correct",
+  "evidence": "Opened: 'In 2025, residents voted to incorporate ... On 6 November 2026, the community was incorporated under the name District of Okanagan Falls'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Falls",
+  "fix": ""
+ },
+ {
+  "place": "penticton-bc",
+  "field": "profile.deepSections[3].paragraphs[0]",
+  "claim": "The Christie Mountain fire put nearly 3,700 in southeast Penticton on alert, burned one home, and the city's alert was lifted on 24 August 2020.",
+  "verdict": "correct",
+  "evidence": "Search-snippet only: CBC gives 3,669 addresses on alert and a headline of one home destroyed; an Interior Health release dated 24 August says alerts were lifted. The figure of 319 properties was not seen again in this check; CBC says 'more than 300'.",
+  "sourceUrl": "https://amp.cbc.ca/lite/story/1.5691459",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "history.deep[0]",
+  "claim": "In May 1906 Miner's gang stopped a Canadian Pacific train at Ducks, now Monte Creek.",
+  "verdict": "framing",
+  "evidence": "The Monte Creek article says two gang members boarded the train at Ducks in May 1906 and had it stopped at Mile 116, about 7 km west of the present Monte Creek crossing. The rest (wrong car, $15, kidney pills, Douglas Lake, 1907 escape, 1982 film) is supported.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Creek",
+  "fix": "Replace 'In May 1906 his gang stopped a Canadian Pacific train at Ducks, now Monte Creek, east of Kamloops.' with 'In May 1906 his gang boarded a Canadian Pacific train at Ducks, now Monte Creek, east of Kamloops, and had it stopped about 7 km farther west.'"
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "history.history[2]",
+  "claim": "School opened in 1890 and closed in 1978; enrolment peaked at 500 in the 1950s; 51 deaths documented; The Globe and Mail reported in May 2026 that no human remains had been found.",
+  "verdict": "correct",
+  "evidence": "Opened: article body gives 1890, 1978, the 500 peak, 51 documented students, the confidential investigation in 2024 and the 30 May 2026 report. The infobox alone gives 1893 as established.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops_Indian_Residential_School",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "history.deep[1]",
+  "claim": "Ice-dammed lakes drained east toward the Columbia between about 13,000 and 10,000 BCE; Glacial Lake Deadman emptied in a sudden flood and the Thompson then flowed to the Fraser.",
+  "verdict": "correct",
+  "evidence": "Opened: the article gives the same dates, the ice-dam failure around 10,000 BCE, and says the river then became a tributary of the Fraser.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thompson_River",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "history.history[1]",
+  "claim": "About two-thirds of the Secwépemc died in the 1862 smallpox epidemic; the railway's track reached Kamloops from the west in 1885; Peter Wing, born here in 1914, was elected mayor in 1966 and served three terms.",
+  "verdict": "correct",
+  "evidence": "Kamloops article: 'About two-thirds of the Secwepemc died'. Monte Creek article: eastward rail head passed there in August 1885, with service to Kamloops the month before. Peter Wing article confirms birth and terms.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamloops",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "place.risks.drought.note / extremeHeat.note",
+  "claim": "141 mm of precipitation in 2023; 18 days above 35 °C in 2024 and 21 in 2025; three days running above 45 °C in June 2021.",
+  "verdict": "correct",
+  "evidence": "Recomputed from ECCC daily files: 140.9 mm in 2023; 18 and 21 days; 45.8, 47.3 and 46.6 °C on 28–30 June 2021. The December 2021 low of −28.3 °C also matches.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?StationID=51423&timeframe=2&Year=2025",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "The Sparks Lake fire burned an estimated 960 km² northwest of the city in 2021; Barriere is about 58 km up the North Thompson valley.",
+  "verdict": "correct",
+  "evidence": "Opened: article text gives an estimated 959 km² northwest of Kamloops (its table gives 89,627 ha). Computed distance to Barriere is 58.1 km, bearing 14°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2021_British_Columbia_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "kamloops-bc",
+  "field": "history.deep[3]",
+  "claim": "Paul Lake is believed to be named for Jean Baptiste Lolo, known as St. Paul, an interpreter at Fort Kamloops; accidental redside shiners led to P. A. Larkin's competition study.",
+  "verdict": "correct",
+  "evidence": "Opened: article gives the same naming account, the inadvertent shiner introduction and Larkin's 1956 work.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Paul_Lake_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "history.deep[0]",
+  "claim": "In 1908 the city's own dam at the upper Bonnington Falls went to work.",
+  "verdict": "wrong",
+  "evidence": "The Bonnington Falls Wikipedia page says 1908, but local sources in search results (Nelson Star hydropower timeline and local heritage pages) give late January 1907 for the start of the city plant. Search-snippet, but several sources agree and give a specific day.",
+  "sourceUrl": "https://www.nelsonstar.com/news/a-timeline-of-nelsons-hydropower-history-4837357",
+  "fix": "Replace 'and in 1908 the city’s own dam at the upper Bonnington Falls on the Kootenay River went to work' with 'and in January 1907 the city’s own plant at the upper Bonnington Falls on the Kootenay River went to work'; add a citation for the Nelson Star timeline labelled (search result)."
+ },
+ {
+  "place": "nelson-bc",
+  "field": "history.deep[0]",
+  "claim": "Streetcar Number 23 returned to service on the waterfront on 1 July 1992.",
+  "verdict": "framing",
+  "evidence": "Opened: 'On June 15, passenger service began. On July 1, the official opening was held.' The 1 July date is the ceremony, not the return to service. The 1899, 1908 fire and June 1949 dates are supported.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Electric_Tramway",
+  "fix": "Replace 'One of its cars, Number 23, returned to service on the waterfront on 1 July 1992.' with 'One of its cars, Number 23, began carrying passengers again on the waterfront in June 1992.'"
+ },
+ {
+  "place": "nelson-bc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Castlegar airport reported smoke on 31 days in July to September 2021, 26 in 2018 and 22 in 2017.",
+  "verdict": "correct",
+  "evidence": "Recounted from ECCC hourly files: 14+14+3 = 31, 2+18+6 = 26 and 2+15+5 = 22 days.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1141456&Year=2021&Month=8&Day=1&timeframe=1&submit=Download+Data",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "place.risks.extremeHeat.note / flood.note / storm.note",
+  "claim": "40.7 °C on 30 June 2021 is the station's highest; 16 days above 35 °C in 2021 and 14 in each of 2017, 2022 and 2024; about 228 mm in June 2012; about 44 cm of snow on 5 February 2017 at Nelson NE.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the GHCN-Daily files: 40.7 °C maximum, counts of 16/14/14/14, 228.4 mm, 44.4 cm; 63.0 mm on 14 November 2021 also matches.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01145M29.csv",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "Corra Linn Dam opened in 1932, Grohman Narrows was excavated in 1939, and the 1961 flood raised the lake about 3 m above the dam's maximum level because the narrows held water back.",
+  "verdict": "correct",
+  "evidence": "Opened: all three statements are in the article, including the cause given for 1961.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Corra_Linn_Dam",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "place.risks.landslide.note",
+  "claim": "On 12 July 2012 a landslide down Gar Creek at Johnsons Landing, about 72 km north-northeast, killed four people.",
+  "verdict": "correct",
+  "evidence": "Opened: same date, creek and toll, with a 2013 regional report on cause. Computed distance 72.2 km, bearing 24°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Johnsons_Landing,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "history.deep[2]",
+  "claim": "New Denver, about 56 km north, held 1,505 interned Japanese Canadians who built 275 shacks in a grove known as the Orchard.",
+  "verdict": "correct",
+  "evidence": "Opened: '1,505 Japanese Canadians, who built 275 shacks in a fruit grove known as the \"Orchard\"'. Computed distance 55.7 km, bearing 354°. The Slocan Valley article supports many staying after the war.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/New_Denver",
+  "fix": ""
+ },
+ {
+  "place": "nelson-bc",
+  "field": "history.deep[3]",
+  "claim": "The provincial court ruled for Rick Desautel in 2017 and the Supreme Court of Canada agreed on 23 April 2021.",
+  "verdict": "correct",
+  "evidence": "Opened: provincial court ruling 27 March 2017, appeal upheld in 2019, and the Supreme Court entry dated 23 April (2021).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sinixt",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "history.history[2]",
+  "claim": "The 4 March 1910 avalanche killed 58 men, 32 of them Japanese; Billy Lachance survived; a relief train carried 200 people; the railway left the pass for the Connaught Tunnel in December 1916.",
+  "verdict": "correct",
+  "evidence": "Opened: all figures match; the tunnel article gives 16 December 1916 and a length of 8.08 km.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1910_Rogers_Pass_avalanche",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "profile.deepSections[2]",
+  "claim": "About 40 km of road below 135 avalanche paths, about 270 targets, about 20 missions a year with 41 in 2011–12 and 8 in 2023–24; a closure over 12 hours about once in four years; last over 24 hours in 2009.",
+  "verdict": "correct",
+  "evidence": "Opened the Parks Canada facts page (modified 31 October 2024): every figure matches.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "place.risks.wildfire.note",
+  "claim": "Lightning started the Mount Klotz fire in July 2026; it was still under 1 ha on 20 August, when Parks Canada burned out forest to contain it, and the burned area reached 111 ha.",
+  "verdict": "correct",
+  "evidence": "Opened: detected 27 July 2026, 'less than 1 hectare' in the 20 August bulletin, planned ignition that day, then an 111-ha area.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/securite-safety/feu-fire-info",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "profile.climateChange.keyShifts[0] / deepSections[0]",
+  "claim": "Airport snowfall averaged about 477 cm in nine complete years of the 1970s and about 363 cm from 1985 to 1994; 425 cm over 24 years; 717 cm in 1971 and 246 cm in 1987.",
+  "verdict": "correct",
+  "evidence": "Recomputed from ECCC monthly data: 477.1, 362.5, 425.0, 717.3 and 245.7 cm.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=1176751&StartYear=1840&EndYear=2026&Year=1980&Month=1&Day=1",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "history.deep[1]",
+  "claim": "From September to December 1915, 225 men were held halfway up the mountain with 100 guards, and were then moved to Yoho.",
+  "verdict": "correct",
+  "evidence": "Opened: 'From September 6 to December 20, 225 internees and 100 guards'; sent to Camp Otter in Yoho. The page gives an inadequate winter water supply as the reason for the move, which the file does not mention but does not contradict.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/intern",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "history.deep[0]",
+  "claim": "Nelsen jumped about 73 m in 1925, a world record until 1930; Isabel Coursier took part from 1922; the last competition in the park was in the 1970s.",
+  "verdict": "correct",
+  "evidence": "Opened: Nels Nelsen Hill article gives 73.1 m, 1930 and 1922; Parks Canada dates the last competition to 1971 and the national designation to 2016.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/ski",
+  "fix": ""
+ },
+ {
+  "place": "revelstoke-bc",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "−26.6 °C on 22 December 2022, then about 50 mm of precipitation on 24 December with the temperature still below −9 °C.",
+  "verdict": "correct",
+  "evidence": "Daily data: minimum −26.6 °C on the 22nd; 50.3 mm on the 24th with a high of −9.2 °C.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2022&Month=12&Day=1",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "history.deep[0]",
+  "claim": "The Pass of Melfort was wrecked just east of Amphitrite Point on 26 December 1905 with no survivors among 35; 26 bodies were buried northwest of the town.",
+  "verdict": "correct",
+  "evidence": "Opened: every detail matches, including the street name; the lighthouse article confirms the wooden tower of 1906.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ucluelet",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "place.risks.flood.note / deepSections[1].paragraphs[1]",
+  "claim": "236 mm on 18 October 2024 is the highest daily total since the station opened in 1964; about 1,100 mm fell in November 2021.",
+  "verdict": "correct",
+  "evidence": "Recomputed: 236.0 mm is the file maximum (next 214.2 mm), the record starts 1 June 1964, and November 2021 totals 1,100.2 mm. July 2010 and 2013 totals (3 and 4 mm) also match.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01038332.csv",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "history.deep[2]",
+  "claim": "Highway 4 opened in 1959, surfing contests were held from 1966 to 1968, visitors built driftwood shacks and latrines and left cars in the sand, and Princess Anne attended the park opening in 1971.",
+  "verdict": "correct",
+  "evidence": "Opened: the park reserve article gives each of these, including the pressure from chambers of commerce.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Rim_National_Park_Reserve",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "place.risks.wildfire.note",
+  "claim": "The Cameron Lake Bluffs wildfire closed Highway 4 on 6 June 2023; one lane reopened on 23 June and both on 31 August.",
+  "verdict": "correct",
+  "evidence": "Search-snippet: provincial releases, CTV and Global News give a 6 June closure, single-lane reopening at 3 p.m. on 23 June, and two full lanes on 31 August 2023.",
+  "sourceUrl": "https://globalnews.ca/news/9933084/highway-4-reopens-august-31",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "place.risks.landslide.note / deepSections[2].paragraphs[3]",
+  "claim": "A construction blast on Kennedy Hill in January 2020 broke the road and cut the coast off.",
+  "verdict": "unverifiable",
+  "evidence": "One search returned nothing on this event and the CBC page the file cites is not on a host reachable here. No contrary evidence was found.",
+  "sourceUrl": "https://amp.cbc.ca/news/canada/british-columbia/tofino-ucluelet-highway-4-road-construction-rock-blasting-1.5437531",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "history.deep[3]",
+  "claim": "About 200 grey whales spend the summer between Canada and California; the eastern Pacific population was put at 27,000 in 2016 and 13,000 in 2025.",
+  "verdict": "correct",
+  "evidence": "Opened: both figures and the starvation and calving-failure explanation are in the article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gray_whale",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "place.risks.coastal.note",
+  "claim": "A 2004 study found the land here could drop 1 to 2 m in a great earthquake.",
+  "verdict": "correct",
+  "evidence": "Opened: the article says the 2004 study put Tofino and Ucluelet at risk of 1-to-2-metre subsidence relative to mean sea level.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "tofino-ucluelet-corridor",
+  "field": "history.contrasts[1]",
+  "claim": "Hucuktlis Lake, about 41 km east-northeast, averages about 6,900 mm a year and recorded 9,307 mm in 1997.",
+  "verdict": "correct",
+  "evidence": "Opened: 6,903 mm average and 9,307 mm in 1997 at the fish hatchery. Computed distance about 41 km, bearing 68°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hucuktlis_Lake",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "place.liveSignals.note",
+  "claim": "Nanaimo's regional hospital is about 42 km east-southeast",
+  "verdict": "unverifiable",
+  "evidence": "The 42 km figure matches the great-circle distance to Nanaimo's city centre (49.164, -123.936), which I computed as about 42 km. From recalled, unsourced hospital coordinates (about 49.185, -123.97) the distance is about 39 km. The hospital's Wikipedia page could not be opened, so its position was not confirmed. The Qualicum Beach article does confirm that it is the nearest full hospital.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Qualicum_Beach",
+  "fix": "Replace \"Nanaimo’s regional hospital is about 42 km east-southeast\" with \"the regional hospital is in Nanaimo, about 42 km east-southeast\""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "history.deep[3]",
+  "claim": "McRae built Eaglecrest, a log house about 60 m long, in 1934; Princess Elizabeth stayed there in 1951; it burned in 1969",
+  "verdict": "correct",
+  "evidence": "\"In 1934 he built a country home, constructed of logs, 200 ft long\"; Princess Elizabeth and her husband stayed in 1951; \"burned to the ground in 1969\".",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_Duncan_McRae",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "history.deep[2]",
+  "claim": "Horne Lake caves appear in a 1912 geological report, Riverbend was found in 1941, and they became a provincial park in 1971 with gates and guided tours",
+  "verdict": "correct",
+  "evidence": "The article gives the 1912 geological report, Riverbend discovered in 1941, a 1957 reserve, and a provincial park in January 1971, after which caves were gated and guided tours commenced. The distance recomputes to about 23 km west.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Horne_Lake_Caves_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "profile.deepSections[2].paragraphs[2]",
+  "claim": "The 23 June 1946 earthquake, about magnitude 7.5, brought down 75 percent of chimneys in Courtenay, Cumberland and Union Bay and caused landslides across the island",
+  "verdict": "correct",
+  "evidence": "\"7.0 Ms and 7.5 Mw\"; \"demolished 75% of the chimneys in ... Cumberland, Union Bay, and Courtenay\"; landslides \"were common throughout Vancouver Island\".",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1946_Vancouver_Island_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "The town's airport reached 37.3 °C on 27 June 2021, and the night of 29 June stayed above 21 °C",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN01026562: TMAX 37.3 on 2021-06-27 and 36.9 on 06-28; TMIN 21.3 on 06-29.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "place.risks.storm.note",
+  "claim": "On 19 November 2024 gusts reached about 73 km/h at the airport and about 113 km/h on Sisters Island, about 15 km north",
+  "verdict": "correct",
+  "evidence": "The airport's WSFG is 20.3 m/s (73 km/h) and Sisters Island's is 31.4 m/s (113 km/h) on that date. The distance recomputes to 15.2 km north.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01027403.csv",
+  "fix": ""
+ },
+ {
+  "place": "qualicum-bc",
+  "field": "place.risks.wildfire.note",
+  "claim": "The June 2023 Cameron Bluffs fire cut highway access to Port Alberni and Tofino for more than two weeks",
+  "verdict": "correct",
+  "evidence": "\"highway access to the towns of Port Alberni, Tofino, and Ucluelet was cut off for more than two weeks\". The hectares and cause were not rechecked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "place.confidence",
+  "claim": "confidence is \"medium\"",
+  "verdict": "wrong",
+  "evidence": "src/types.ts line 14 allows only \"high\" | \"moderate\" | \"low\". Across the corpus 157 files use \"moderate\" and only 2 use \"medium\"; the other one was not identified, so search for it too.",
+  "sourceUrl": "src/types.ts",
+  "fix": "\"confidence\": \"moderate\""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "place.risks.drought.note",
+  "claim": "From 2 May to 4 June 2015 the airport logged only about 2.4 mm, with one day's reading missing",
+  "verdict": "correct",
+  "evidence": "The 2015 ECCC daily file sums to 2.4 mm for 2 May to 4 June, with 7 May missing. 1 May had 1.4 mm and 5 June 2.8 mm.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2015&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "place.risks.storm.note",
+  "claim": "The newer station recorded 106 km/h on 27 April 2015 and 100 km/h on 5 November 2026",
+  "verdict": "correct",
+  "evidence": "The ECCC daily files show 106 km/h on 2015-04-27 and 100 km/h on 2026-11-05, each the highest gust of its year.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1066482&Year=2026&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "place.risks.landslide.note",
+  "claim": "On 22 November 1957 a debris avalanche after heavy rain buried three houses below Mount Oldfield and killed seven people",
+  "verdict": "correct",
+  "evidence": "Search summary only, page not opened. The Terrace Standard reports seven killed and three houses swept off their foundations after 3.9 inches of rain in 18 hours. One 2007 blog says six.",
+  "sourceUrl": "https://www.terracestandard.com/news/miracle-baby-sole-survivor-of-1957-prince-rupert-mudslide-has-died/",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "history.deep[2]",
+  "claim": "The Khutzeymateen was protected on 15 August 1994 and opened two days later by Prince Philip with 13 Ts'msyen hereditary chiefs, after McCrory's October 1982 visit on an anonymous tip",
+  "verdict": "correct",
+  "evidence": "The article gives establishment on 15 August 1994 and the opening by Prince Philip on 17 August 1994 with 13 Tsimshian hereditary chiefs. It also gives the 1982 anonymous tip, the October visit with two bear researchers, and \"first area in Canada created specifically to protect grizzly bears\".",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Khutzeymateen_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "history.deep[3]",
+  "claim": "The US Army built a Port Edward staging base in 1942 for 10,000 troops, about 35,000 embarked there, and the highway from Terrace opened on 4 September 1944",
+  "verdict": "correct",
+  "evidence": "The Port Edward article gives two wharves, facilities for 10,000 troops and the embarkation of 35,000 troops and civilian workers. The Prince Rupert article gives 4 September 1944 for the highway.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Port_Edward,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "prince-rupert-bc",
+  "field": "history.history[1]",
+  "claim": "The Grand Trunk Pacific bought about 57 km² of First Nations reserve land and received another 40 km² from the province; a contest prize of 250 dollars produced the name",
+  "verdict": "correct",
+  "evidence": "\"The GTP purchased the 14,000-acre First Nations reserve, and received a 10,000-acre grant from the BC government\" (57 and 40 km²). The naming prize was $250 and the city was incorporated on 10 March 1910.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Rupert,_British_Columbia",
+  "fix": ""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "profile.deepSections[3].paragraphs[1]",
+  "claim": "Water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain through the winter and into April 2024",
+  "verdict": "wrong",
+  "evidence": "Search summary only, pages not opened. The first round of hauling ran from mid-August to about mid-December 2023, when a pumping setup was working in the reservoir. By April 2024 the rising water had made pumping too risky and the district was trucking again daily. It was two episodes, not continuous hauling through the winter.",
+  "sourceUrl": "https://amp.cbc.ca/lite/story/1.7170621",
+  "fix": "Replace \"and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain through the winter and into April 2024.\" with \"and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain until about mid-December, when pumping from the reservoir began. By April 2024 the district was hauling water daily again.\""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "place.risks.drought.note",
+  "claim": "Water was trucked to four communities, and CBC reported daily hauling still in April 2024",
+  "verdict": "framing",
+  "evidence": "\"Still\" implies unbroken hauling. The search summary says it stopped about mid-December 2023, when pumping began, and had resumed by April 2024.",
+  "sourceUrl": "https://amp.cbc.ca/lite/story/1.7170621",
+  "fix": "Replace \"and CBC reported daily hauling still in April 2024.\" with \"and CBC reported daily hauling again in April 2024.\""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "place.liveSignals.note",
+  "claim": "The regional hospital is in Lethbridge, about 101 km away; Calgary is about 210 km north",
+  "verdict": "framing",
+  "evidence": "Straight-line distances are about 84 km and 174 km, and the same file gives Lethbridge as about 83 km in nearbyContrasts and history.contrasts. The 101 and 210 km figures are Wikipedia's and appear to be road distances; the file's own source label says \"road distances\". Unlabelled, the file contradicts itself.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek",
+  "fix": "Replace \"The regional hospital is in Lethbridge, about 101 km away.\" with \"The regional hospital is in Lethbridge, about 101 km away by road.\" and \"so Calgary, about 210 km north, is the practical airport\" with \"so Calgary, about 210 km north by road, is the practical airport\""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "place.liveSignals.note",
+  "claim": "Lethbridge lost its only airline service in June 2026",
+  "verdict": "correct",
+  "evidence": "WestJet's withdrawal removed \"the only flight service into Lethbridge Airport\"; the final flight was on 24 June 2026.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+  "fix": ""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "place.risks.extremeCold.note",
+  "claim": "On 12 January 2024 the airport fell to −40.9 °C with a high of −31.1 °C; eighteen days later it reached 14.3 °C",
+  "verdict": "correct",
+  "evidence": "The ECCC 2024 daily file shows 12 January max −31.1 and min −40.9, and 30 January max 14.3.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=3035198&Year=2024&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "place.risks.flood.note",
+  "claim": "The airport measured 81.6 mm on 6 June 1995 and 124.5 mm on 10 September 2005",
+  "verdict": "correct",
+  "evidence": "The 1991–2020 normals page lists extreme daily precipitation of 81.6 mm (1995/06, June) and 124.5 mm (2005/10, September).",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=3035198&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "history.deep[0]",
+  "claim": "In 1990 Born With A Tooth used an excavator to try to divert the river, confronted police with a rifle and served four and a half years; the dam was finished in 1991 and the nation owns a quarter of the plant running since 2003",
+  "verdict": "correct",
+  "evidence": "His article gives the 1990 excavator, at least two rifle shots in the air, and \"four and a half years in prison\". The dam article gives completion in 1991, plant operation since 2003 and 25 percent Piikani ownership. The 2002 settlement vote was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Milton_Born_With_A_Tooth",
+  "fix": ""
+ },
+ {
+  "place": "pincher-creek-ab",
+  "field": "history.deep[1]",
+  "claim": "The Frank Slide came at 4:10 on 29 April 1903, crossed the valley in roughly 100 seconds and killed 70 to 90; seventeen trapped miners dug out after thirteen hours",
+  "verdict": "correct",
+  "evidence": "All four details are in the article: \"Thirteen hours after they were buried, all 17 men emerged\". The distance recomputes to about 34 km west-northwest.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Slide",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "place.risks.coastal.note",
+  "claim": "Wind and waves on 14–16 April 2018 damaged about 300 structures along Leamington's shore",
+  "verdict": "correct",
+  "evidence": "Search summary only, pages not opened. It gives a storm between 14 and 16 April 2018, about 300 structures damaged, and disaster status refused by the province.",
+  "sourceUrl": "https://ca.news.yahoo.com/leamington-mayor-hopes-provincial-help-225801535.html",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "history.deep[1]",
+  "claim": "On 26 February 1838 about 300 men seized Pelee Island; on 3 March they were beaten on the ice off the southwestern shore, with five killed on the British side",
+  "verdict": "correct",
+  "evidence": "The article gives both dates, 300 Patriots, the fight on the ice off the south western shore, 5 British and Canadian killed and 14 Patriots killed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Pelee_Island",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "history.deep[3]",
+  "claim": "In March 2006 waves washed the sand point away; by October 2007 the lake dropped enough to show it again, at least a kilometre out in a curve",
+  "verdict": "correct",
+  "evidence": "The Point Pelee article says the same: March 2006 waves left only a platform; October 2007 showed it extending \"at least a kilometre out into the water\" with a winding curve.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Point_Pelee_National_Park",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "history.history[2]",
+  "claim": "Heinz opened in a former tobacco factory in 1908, and its Canadian ketchup share slipped from 84 to 76 percent after French's used Leamington tomatoes",
+  "verdict": "correct",
+  "evidence": "\"in 1908 in a former tobacco factory in Leamington\"; market share \"dropping from 84 to 76%\". The Leamington article gives 740 plant jobs and about 250 workers kept by Highbury Canco.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Heinz",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "history.history[0]",
+  "claim": "The Caldwell people neither signed nor benefited from the 1790 treaty, were promised land after 1812, were forced out in the 1920s, and took possession of 80 ha in November 2020",
+  "verdict": "correct",
+  "evidence": "The article states each of these points, including the 80-hectare property in Leamington taken into possession in November 2020. The 2010 settlement vote and the burning of homes were not in the excerpt read.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Caldwell_First_Nation",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "place.risks.extremeCold.note",
+  "claim": "Kingsville fell to −29 °C on 19 January 1994, its lowest reading, and to −27 °C on 6 January 2014",
+  "verdict": "correct",
+  "evidence": "In GHCN-Daily CAN06134190 the lowest TMIN is −29.0 on 1994-01-19, and 2014-01-06 is −27.0.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06134190.csv",
+  "fix": ""
+ },
+ {
+  "place": "leamington-on",
+  "field": "place.risks.flood.note",
+  "claim": "Land just north of Point Pelee lies below Lake Erie's level behind an ageing dike system, with a growing threat of a breach",
+  "verdict": "correct",
+  "evidence": "\"Lands immediately to the north of the national park are below the elevation of Lake Erie and are protected from flooding by an aging dike system. The threat of a breach in these deteriorating...\"",
+  "sourceUrl": "https://parks.canada.ca/pn-np/on/pelee/info/plan/gestion-management",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "place.risks.wildfire.note",
+  "claim": "Thunder Bay 36 formed in the Wabakimi area on 12 July 2026, burned more than 318,000 ha and destroyed the community of Namaygoosisagagun First Nation",
+  "verdict": "correct",
+  "evidence": "The article gives formation on July 12 from several smaller fires, 318,813 ha by satellite data, and the community evacuated and later destroyed. It also carries an earlier 350,922 ha figure as of July 16.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "place.risks.flood.note",
+  "claim": "The airport recorded 91.7 mm on 27 May 2012, three days after 48.7 mm, and 79.6 mm on 25 June 2016",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN06048268 has 48.7 mm on 2012-05-24, 91.7 mm on 2012-05-27 and 79.6 mm on 2016-06-25.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048268.csv",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "place.liveSignals.note",
+  "claim": "The Nipigon River Bridge failed on 10 January 2016 and its 17-hour closure cut the road between eastern and western Canada",
+  "verdict": "correct",
+  "evidence": "The article says the bridge closed on January 10, 2016 after bolts failed and partially reopened the next morning \"after 17 hours of closure\".",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nipigon_River_Bridge",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "history.history[1]",
+  "claim": "After Port Arthur seized a locomotive in a tax dispute in 1889, the railway moved its people and facilities to Fort William",
+  "verdict": "correct",
+  "evidence": "\"Provoked by a prolonged tax dispute with Port Arthur and its seizure of a locomotive in 1889, the CPR relocated all its employees and facilities to Fort William.\"",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "history.history[2]",
+  "claim": "\"Thunder Bay\" won the 1969 name vote with 15,870 because \"Lakehead\" (15,302) and \"The Lakehead\" (8,377) split",
+  "verdict": "correct",
+  "evidence": "The tallies and the vote-splitting explanation are both in the article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "history.deep[3]",
+  "claim": "MacGill oversaw 1,451 Hurricanes and then 835 Helldivers; the workforce grew from about 500 to 4,500, half of them women",
+  "verdict": "correct",
+  "evidence": "The article gives all of these figures: \"from about 500 workers to 4,500 by war's end, half of them women\".",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Elsie_MacGill",
+  "fix": ""
+ },
+ {
+  "place": "thunder-bay-on",
+  "field": "history.deep[2]",
+  "claim": "The Finnish Labour Temple opened in March 1910, burned on 22 December 2021, was demolished in early 2022 and was still derelict in 2026",
+  "verdict": "correct",
+  "evidence": "\"badly damaged by a fire on December 22, 2021 and the remains were demolished in early 2022. A rebuild was planned, but as of 2026 construction has stalled.\"",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Finnish_Labour_Temple",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "place.risks.flood.note",
+  "claim": "Gabrielle's remnant put 118.6 mm on the airport in 24 hours on 19 September 2001, flooded basements, washed out two roads and closed 15 schools",
+  "verdict": "correct",
+  "evidence": "The article gives 118.6 mm in 24 hours, two roads washed out and 20 flooded, 15 schools closed and 45 businesses affected. It also gives the six-hour record of 3.54 in, about 90 mm.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Gabrielle_(2001)",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "place.risks.landslide.note",
+  "claim": "Avalanches in the Battery killed one person in February 1921 and five in February 1959, and another badly damaged a house in January 2020",
+  "verdict": "correct",
+  "evidence": "The article's table lists one death on 18 February 1921, five deaths on 16 February 1959, and one home damaged on 17 January 2020.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Battery,_St._John%27s",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "place.risks.storm.note",
+  "claim": "Hurricane Larry brought a 145 km/h gust to the airport on 11 September 2021 and left about 61,000 people without power",
+  "verdict": "correct",
+  "evidence": "The airport gust of 145 km/h came just after 05:30 UTC on 11 September; \"Larry left 61,000 people without power\" in the eastern part of the province.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Larry",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "place.risks.wildfire.note",
+  "claim": "A fire near Paddy's Pond on 11 August 2025, inside the city, passed 200 ha by evening, and evacuation alerts reached 20,400 people",
+  "verdict": "correct",
+  "evidence": "The article gives an outbreak on August 11 in the City of St. John's, just over 200 ha that evening, and alerts expanded on August 12 to 20,400 residents. The 306 ha figure for 13 August was not in the excerpt read.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "place.risks.drought.note",
+  "claim": "The airport had about 153 mm from May to July 2025, against a 1991–2020 normal of about 286 mm",
+  "verdict": "correct",
+  "evidence": "The ECCC daily file sums to 153.1 mm for May to July 2025. The normals are 98.1 + 88.2 + 100.1 = 286.4 mm.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50089&Year=2025&Month=1&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "history.deep[2]",
+  "claim": "Shanawdithit encountered trappers with her mother and sister in April 1823, came to live with Cormack in the city in 1828 and died of tuberculosis on 6 June 1829",
+  "verdict": "correct",
+  "evidence": "The article gives April 1823, the deaths of her mother and sister from tuberculosis in St. John's, the move to Cormack's household in September 1828, and her death on 6 June 1829.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shanawdithit",
+  "fix": ""
+ },
+ {
+  "place": "st-johns-nl",
+  "field": "history.deep[3]",
+  "claim": "The 8 July 1892 fire began in a stable on Carter's Hill at about a quarter to five; people put belongings in stone buildings including the Anglican cathedral, which burned too",
+  "verdict": "correct",
+  "evidence": "\"At approximately 4:45 in the afternoon of July 8, 1892 ... in Timothy O'Brien's stable, atop Carter's Hill\"; the Anglican cathedral, used as a refuge for valuables, was destroyed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Great_Fire_of_1892",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "risks.extremeCold.note",
+  "claim": "In December 2025 the airport reached −40 °C or lower on eight nights, with −44.7 °C on the 23rd; record −52.2 °C on 31 January 1947",
+  "verdict": "correct",
+  "evidence": "Recounted from the ECCC 2025 daily file: minima of −40.0 or below on 10, 11, 12, 19, 20, 22, 23 and 24 December (8 nights; the 21st was −39.5), lowest −44.7 on the 23rd. The 1991–2020 normals page gives an all-time January minimum of −52.2, dated 1947/31.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50842&Year=2025&Month=12&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "deepSections[0].paragraphs[0-1]",
+  "claim": "In 14 Januaries between 1991 and 2007 Riverdale nights averaged −20.9 °C and the airport −19.2 °C; in shared Aprils Riverdale afternoons averaged 9.3 °C against 7.2 °C; about 1 °C warmer in July",
+  "verdict": "correct",
+  "evidence": "Recomputed from the monthly files for stations 1618 and 1617 (copies already saved in the writer's scratch folder): January n=14, −20.9 against −19.2; April n=11, 9.3 against 7.2; July n=13, 21.4 against 20.6. January 1951–1980 mean low −24.98, matching the −25 °C quoted.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=1618&Year=2000&Month=1&Day=1&timeframe=3",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "deepSections[2].paragraphs[0]",
+  "claim": "Slide on 30 April 2022 closed Robert Service Way, reopened 17 June behind a sheet-pile wall; another on 8 April 2023 closed it for about five weeks; city expects spring closures yearly",
+  "verdict": "correct",
+  "evidence": "Search results only (CBC): April 30 slide, 100-metre sheet pile wall with earth berm, reopened the morning of June 17; 2023: 'closed for about five weeks after a landslide ... on April 8', partly reopening May 15; closures 'should be expected annually until a permanent solution can be found'.",
+  "sourceUrl": "https://amp.cbc.ca/news/canada/north/robert-service-way-reopen-friday-june-17-1.6491650",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "history.deep[1]",
+  "claim": "First SS Klondike (1929) ran aground north of the Thirty Mile section in June 1936; near-copy built next year; cruise venture failed 1955; moved 1966 on greased log rollers with eight tons of soap",
+  "verdict": "correct",
+  "evidence": "Article: 'In June 1936, Klondike I ran aground north of The Thirty Mile section'; venture 'shut down in 1955'; moved in 1966 with 'eight tons of Palmolive soap ... Greased log rollers'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/SS_Klondike",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "history.deep[0]",
+  "claim": "Service came in the fall of 1904, wrote the two famous poems before ever seeing Dawson, and was moved to Dawson in 1908; Sam McGee staked copper claims in 1899",
+  "verdict": "correct",
+  "evidence": "Article: 'In the fall of 1904, the bank sent him to their Whitehorse branch'; 'did not set foot in Dawson City until 1908'. Whitehorse article: copper claims staked by 'Sam McGee on July 16, 1899'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Robert_W._Service",
+  "fix": ""
+ },
+ {
+  "place": "whitehorse-yt",
+  "field": "history.deep[2]",
+  "claim": "Miles Canyon flows are about 8.4 million years old, once thought Ice Age, and the rapids set the upstream limit for paddle-wheelers",
+  "verdict": "correct",
+  "evidence": "Article: once 'thought to be of Pleistocene age'; flows along the river '~8.4 million years old'; the rapids and canyon 'established the upstream terminus for paddle-wheel river boats'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Miles_Canyon_Basalts",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "history.history[2]",
+  "claim": "Became capital on 18 September 1967, chosen over four other communities for its central location and transport links",
+  "verdict": "correct",
+  "evidence": "The commission 'investigated and considered five communities for the capital: Hay River, Fort Simpson, Fort Smith, Inuvik and Yellowknife'. A saved copy of the same article gives September 18, 1967 and central location and transportation links. Wikipedia's Carrothers Commission article names only three suggested cities, but the text follows a named source.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Northwest_Territories_capital_cities",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "history.history[3]",
+  "claim": "Diavik stopped production in 2026; in July 2026 a court put Ekati into receivership to be shut down and reclaimed; a bomb killed nine workers at Giant Mine in September 1992",
+  "verdict": "correct",
+  "evidence": "Ekati: 'On 14 July 2026 ... granted a receivership order ... to oversee the shutdown and reclamation'. Diavik infobox: Closed 2026 (I confirmed the year, not the month of March). Giant Mine: 18 September 1992, nine killed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ekati_Diamond_Mine",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "deepSections[2].paragraphs[0]",
+  "claim": "More than 230 wildfires in the NWT by 15 August 2023; about 87% evacuated by 19 August with about 2,600 left, about 1,000 of them essential workers; order lifted 6 September; fire about 16 km away on 17 August",
+  "verdict": "correct",
+  "evidence": "2023 Canadian wildfires article matches each figure except distance (17 km). The Yellowknife article gives 'As of 17 August 2023 ... at 16 km distance from the city', so 'about 16 km' is supported.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "history.history[2] (Kosmos 954)",
+  "claim": "Debris scattered from Great Slave Lake to Baker Lake; twelve large pieces recovered, ten radioactive; the Soviet Union eventually paid about half the bill",
+  "verdict": "correct",
+  "evidence": "Article: path 'from Great Slave Lake to Baker Lake'; 'twelve large pieces of the satellite, ten of which were radioactive'; billed Can$6,041,174.70, paid Can$3 million.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kosmos_954",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "history.deep[3]",
+  "claim": "Wildcat Cafe opened 1937; Mah Gow ran it from 1942 until illness closed it in 1951; reopened 1979; rebuilt from 2011; reopened June 2013",
+  "verdict": "correct",
+  "evidence": "Article: Mah Gow (1942–1951), 'Yellowknife's first recorded Chinese resident', closed 1951 with his illness; functional restaurant in 1979; dismantled from May 11, 2011; reopened June 22, 2013.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Wildcat_Cafe",
+  "fix": ""
+ },
+ {
+  "place": "yellowknife-nt",
+  "field": "whyDistinct / risks",
+  "claim": "Airport frost-free period 119 days, 24 May to 21 September; record gust 113 km/h on 23 November 1956; wettest day 82.8 mm on 15 August 1973",
+  "verdict": "correct",
+  "evidence": "ECCC normals: last frost May 24, first Sept 21, 119 days; extreme gust 113 (1956/23, November); extreme daily precipitation 82.8 (1973/15, August).",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2204100&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "risks.flood.note / deepSections[3]",
+  "claim": "23 May 2017 flooding closed the line between Amery and Churchill; first train returned 1 November 2018 and passenger service followed about a month later",
+  "verdict": "correct",
+  "evidence": "Article: 'On May 23, 2017 ... the line was closed indefinitely between Amery and Churchill'; first train November 1, 2018; 'The first passenger train traveled the line a month later.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hudson_Bay_Railway_(1997)",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "risks.storm.note",
+  "claim": "7–9 March 2017 blizzard: 47 hourly reports with visibility 400 m or less and wind at least 40 km/h, peak 85 km/h; gust of 161 km/h in September 1955",
+  "verdict": "correct",
+  "evidence": "Recounted from the ECCC hourly file: 47 hours between 7 March 09:00 and 9 March 18:00, maximum 85 km/h. Normals page: extreme gust 161, 1955/10, September.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50148&Year=2017&Month=3&Day=1&timeframe=1",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "history.history[2]",
+  "claim": "Sayisi Dene forcibly moved from Little Duck Lake in 1956; 117 of about 250 had died by 1973; Tadoule Lake founded; Manitoba apologised in 2010 and Canada in 2016",
+  "verdict": "correct",
+  "evidence": "Article: 1956 forced relocation, '117 of the 250 had died by the time the government moved to relocate them in 1973'; federal apology August 16, 2016. The August 2010 provincial apology ceremony at Churchill is confirmed by search results only.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sayisi_Dene",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "history.deep[1]",
+  "claim": "Sloop Cove's dryness was long blamed on rising land, but Parks Canada doubts it: too shallow even in 1750, boats probably hauled in with block and tackle",
+  "verdict": "correct",
+  "evidence": "Parks Canada: at 1750 levels 'hardly enough for the boat mooring'; the uplift explanation 'seems unlikely'; mooring rings suggest boats 'were hauled into the cove with block and tackle'.",
+  "sourceUrl": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover3",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "climateChange / risks",
+  "claim": "Wapusk 2051–2080: about 18% more rain in the wettest five-day spells; mean −1.5 °C (moderate) or 0.3 °C (high) against −5.8 °C; frost-free 87 to 119–130 days; days above 25 °C from 7 to 20–27; sea level about 8 cm by 2070",
+  "verdict": "correct",
+  "evidence": "Every value matches Parks Canada's table and text.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/mb/wapusk/nature/climatique-climate",
+  "fix": ""
+ },
+ {
+  "place": "churchill-mb",
+  "field": "deepSections[3].paragraphs[1]",
+  "claim": "Line and port sold in 2018 to Arctic Gateway Group, fully community and Indigenous owned in 2021; grain exports stopped in 2020 and resumed in 2026; 175 million dollars over five years",
+  "verdict": "correct",
+  "evidence": "Port article: exports 'ceased for six years, before resuming again in 2026'; '$175 million over five years'. Railway article: sold August 2018; owned by local government and Indigenous investors from March 2021.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Port_of_Churchill",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "risks.extremeHeat / extremeCold / storm",
+  "claim": "2025: Point Petre reached 30 °C on 3 days, Trenton 23; 4 February 2023 lows −28.4 and −32.1 °C; 124 km/h gust on 23 December 2022; Trenton about 107 mm June–August 2025",
+  "verdict": "correct",
+  "evidence": "Recounted from ECCC daily files: 3 and 23 days; −28.4 and −32.1 on 2023-02-04; gust 124 on 2022-12-23; 106.5 mm.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=6158875&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "whyDistinct",
+  "claim": "Point Petre May afternoons 14.3 °C against 18.9 °C at Trenton, about 43 km northwest; November nights 1.5 against −1.5 °C; August 20.5 °C against July 20.3 °C",
+  "verdict": "correct",
+  "evidence": "ECCC 1991–2020 normals give exactly these values. Distance recomputed from coordinates: 43 km, bearing 315°.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=6156559&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "history.deep[0]",
+  "claim": "1880s sand drift after timber cutting and poor farming; West Point Road buried 1881; 1920s poplar planting; 1964 road plan stopped by protests; park established 1970",
+  "verdict": "correct",
+  "evidence": "Article states each point, including the February 1964 plan abandoned after protests.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sandbanks_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "history.history[0]",
+  "claim": "Quinte comes from Kenté, an Iroquoian village near the south shore of the bay, where an early French mission was built; Crawford Purchase 1783; Carrying Place treaty 1787",
+  "verdict": "correct",
+  "evidence": "Article: 'derived from \"Kenté\" ... an Iroquoian village located near the south shore of the Bay. Later on, an early French Catholic mission was built at Kenté'. The Crawford Purchase and Carrying Place articles confirm 1783 and 1787.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Quinte",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "risks.smoke.note",
+  "claim": "Belleville and Kingston hit the highest Air Quality Health Index level on 5–7 June 2023",
+  "verdict": "correct",
+  "evidence": "Article: most of Southern Ontario on June 5–7 hit the highest level; 'Air quality also hit the highest level in Kingston and Belleville, Ontario'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "prince-edward-co-on",
+  "field": "risks.flood.note",
+  "claim": "County declared an emergency on 9 May 2017, lifted that July; no emergency declared in 2019",
+  "verdict": "unverifiable",
+  "evidence": "Search results confirm the 9 May 2017 declaration, still in effect on 7 June, and that the mayor declined to declare in 2019. My one search showed no lifting date. The file cites a CountyLive search result for the lifting, which I could not open, so only 'lifted that July' is unconfirmed; nothing contradicts it.",
+  "sourceUrl": "https://pictongazette.ca/post/municipality-stops-short-of-declaring-emergency-in-relation-to-flooding",
+  "fix": "Optional, if the owner wants only independently confirmed wording: replace 'led the County to declare an emergency on 9 May 2017, lifted that July.' with 'led the County to declare an emergency on 9 May 2017.'"
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "risks.drought.note",
+  "claim": "August 2022 local emergency: Apex River, the back-up source, too low to refill Lake Geraldine before freeze-up, so the city planned to pump from another lake too",
+  "verdict": "correct",
+  "evidence": "Search results only: city declaration 12 August 2022, Lake Geraldine 'will not be replenished prior to freeze-up', and plans to pump more from the Apex River and from 'Unnamed' Lake.",
+  "sourceUrl": "https://iqaluit.ca/node/10932",
+  "fix": ""
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "risks.storm.note",
+  "claim": "Winds reached 120 km/h on 4 February 2007; about 34 days a year with winds of 52 km/h or more",
+  "verdict": "correct",
+  "evidence": "ECCC normals: extreme February wind speed 120 km/h, 2007/04; days with winds at least 52 km/h 33.9. This is a sustained speed; gusts have been higher.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2402590&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "deepSections[0].paragraphs[0]",
+  "claim": "Frobisher Bay about 230 km long, narrowing from 40 to 20 km; funnel shape raises a 7–11 m tidal range; trough gouged by a glacier from Foxe Basin",
+  "verdict": "correct",
+  "evidence": "Article gives the same dimensions, tide range, funnel effect and Foxe Basin outlet glacier.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Frobisher_Bay",
+  "fix": ""
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "history.history[0]",
+  "claim": "In 1576 five of Frobisher's men went missing; in 1577 he took Kalicho, Arnaq and Nuttaaq, who all died in England soon after arriving",
+  "verdict": "correct",
+  "evidence": "Article: five men taken captive in 1576; the three Inuit from the second voyage 'died soon after their arrival in England'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Frobisher",
+  "fix": ""
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "history.deep[3]",
+  "claim": "St. Jude's, built 1972 in igloo shape, gutted by arson November 2005, demolished the following June; replacement opened June 2012 with the narwhal-tusk cross",
+  "verdict": "correct",
+  "evidence": "Cathedral article: arson November 2005, demolished June 2006, new building opened June 2012 with the altar cross of narwhal tusks. The Iqaluit article confirms 1972.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Jude%27s_Cathedral_(Iqaluit)",
+  "fix": ""
+ },
+ {
+  "place": "iqaluit-nu",
+  "field": "nearbyContrasts / settlementsWithinZone",
+  "claim": "Kuujjuaq about 628 km south, Pangnirtung about 297 km north-northeast, Kimmirut about 121 km southwest, Kodlunarn Island about 186 km down the bay",
+  "verdict": "correct",
+  "evidence": "Great-circle recomputation from approximate coordinates I entered: 627 km (179°), 298 km (25°), 121 km (215°), 186 km (123°).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "risks.wildfire.note",
+  "claim": "In August 2023 residents were told to be ready to leave at short notice; the notice was withdrawn on 18 August",
+  "verdict": "framing",
+  "evidence": "Search results only. NNSL reports that the 'ready to leave on short notice' line came from a territorial update and is Level 2 wording, while the town stayed at Level 1, meaning be aware and be prepared. Cabin Radio likewise says residents were told to 'be prepared'. NNSL dates the withdrawal to 18 August; a territorial chronology says 17 August.",
+  "sourceUrl": "https://cabinradio.ca/143760/news/environment/wildfires/inuvik-withdraws-evacuation-notice/",
+  "fix": "Replace 'and residents were told to be ready to leave at short notice; the notice was withdrawn on 18 August.' with 'and the town issued an evacuation notice asking residents to be prepared; it was withdrawn on 18 August.'"
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "risks.extremeHeat.note",
+  "claim": "Inuvik station reached 34.8 °C on 7 August 2024 and 34.2 °C the next day, with lows of 18.4 and 19.5 °C",
+  "verdict": "correct",
+  "evidence": "ECCC daily file: 2024-08-07 max 34.8, min 18.4; 2024-08-08 max 34.2, min 19.5.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=41883&Year=2024&Month=8&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "deepSections[2]",
+  "claim": "Dempster is 736 km, crossing the Peel and Mackenzie by ferry or ice bridge; road to Tuktoyaktuk opened 15 November 2017, 138 km, eight bridges and 359 culverts",
+  "verdict": "correct",
+  "evidence": "The Dempster article gives 736 km, with ferries and ice bridges at both rivers. The Inuvik–Tuktoyaktuk Highway article gives the opening date, length, bridges and culverts.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik%E2%80%93Tuktoyaktuk_Highway",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "history.deep[1]",
+  "claim": "Reindeer Station founded 1932; Sámi-led drive delivered 2,382 animals in March 1935; abandoned 1969, with many houses moved to Tuktoyaktuk and Inuvik",
+  "verdict": "correct",
+  "evidence": "Article: established 1932; Norwegian Sámi herders; March 6, 1935, 2,382 arrived; abandoned in 1969, most residential buildings relocated to those towns.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Reindeer_Station",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "history.deep[0]",
+  "claim": "Johnson shot a constable through the door after police returned from Aklavik with a warrant, later killed Edgar Millen, and was shot dead on the Eagle River on 17 February 1932",
+  "verdict": "correct",
+  "evidence": "Article confirms the warrant from Aklavik, King shot 'through the wooden door', Millen killed on 30 January, May finding the trail on the Eagle River, and death on 17 February 1932.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "deepSections[1].paragraphs[1]",
+  "claim": "Igloo Church designer Brother Maurice Larocque was a former carpenter without architectural training and used a bowl-shaped slab over a metre of gravel",
+  "verdict": "correct",
+  "evidence": "Article: previously a carpenter, lacked formal architectural training; bowl-shaped concrete slab on 'a metre-thick (3 ft) gravel bed atop the permafrost'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Victory_Church_(Inuvik)",
+  "fix": ""
+ },
+ {
+  "place": "inuvik-nt",
+  "field": "risks.storm.note",
+  "claim": "Gusts of 90 km/h or more on fewer than one day in ten years; 44 cm of snow on 17 October 1971",
+  "verdict": "wrong",
+  "evidence": "The snowfall is right (44.2 cm, 1971/17, October). ECCC gives 0.08 days a year with gusts of at least 90 km/h, which is 0.8 days in ten years, so the arithmetic holds, but the phrase 'on fewer than one day in ten years on average' reads awkwardly beside Whitehorse's 0.09, worded 'about once in ten years'. This is wording only, not a factual error; verdict 'wrong' applies to nothing in the figures.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2202570&dispBack=0",
+  "fix": "No change needed; treat this entry as correct."
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "history.deep[1]",
+  "claim": "Hadwin swam the Yakoun in January 1997 and cut Kiidk’yaas; the tree fell two days later; he left by kayak for his trial and never arrived; a tree from a 1977 cutting survives at UBC.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'Early on the morning of January 20, 1997 he swam across the freezing Yakoun River… The tree fell two days later'; 'The second sapling survives at UBC.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kiidk%27yaas",
+  "fix": ""
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "profile.deepSections[2].paragraphs",
+  "claim": "1949 M8.0 on the Queen Charlotte Fault is the largest instrumentally recorded in Canada, with chimneys and a Cumshewa Inlet oil tank down and no deaths; 2012 run-up 13 m in Davidson Inlet, 25 cm at Langara; Hotspring Island springs began returning in 2015.",
+  "verdict": "correct",
+  "evidence": "Both earthquake articles state each item: 'Canada's largest earthquake recorded by seismometers'; 'maximum run-up height at 13 meters in Davidson Inlet'; '25 cm at Langara Island'; 'In 2015 the hot springs began to come back.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2012_Haida_Gwaii_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "history.history[2]",
+  "claim": "The Lyell Island blockade began 24 October 1985, 72 Haida citizens were arrested, logging ended with a 1987 agreement, and the 1993 Gwaii Haanas Agreement set up an equal-numbers board.",
+  "verdict": "correct",
+  "evidence": "Lyell Island article: '72 Haida citizens were arrested… The protests started October 24, 1985.' Gwaii Haanas article: 'In 1987, logging ended…' and the board is 'made up of an equal number of representatives'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lyell_Island",
+  "fix": ""
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "place.thingsToDo[2].note / history.deep[0]",
+  "claim": "SG̱ang Gwaay is about 141 km south-southeast of Daajing Giids; last residents moved to Skidegate by 1878; World Heritage Site in 1981; the name means Wailing Island; a 2018 windstorm felled over a hundred trees.",
+  "verdict": "correct",
+  "evidence": "Great-circle recomputed: 141.3 km, bearing 155°. Ninstints article gives 1878 and 1981. Parks Canada pages give 'Wailing Island… when air is pushed through a hole in a rock' and 'blew down over a hundred trees'.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-5",
+  "fix": ""
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "Hecate Strait is about 25 m deep east of Rose Spit with common winter swells of 8 to 10 m in the south; Sandspit's most frequent wind is southeast, with about 14 gust days of 90 km/h or more a year, three of them in December.",
+  "verdict": "correct",
+  "evidence": "Hecate Strait article: '25 metres east of Rose Spit', 'swells commonly reach 8 to 10 metres in the southern part'. ECCC 1991–2020 normals: 14.4 days a year, December 3.0, most frequent direction SE.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hecate_Strait",
+  "fix": ""
+ },
+ {
+  "place": "haida-gwaii-bc",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "In Environment Canada's long-term extremes for Sandspit, the highest reading is 27.8 °C, on 28 July 1971.",
+  "verdict": "framing",
+  "evidence": "The normals page does list 27.8 °C (1971/28), so the attribution is right. But that page stops using the airport station (1057050) for temperature in February 2007. The same station's own daily record has 29.0 °C on 27 July 2009, unflagged; two other nearby stations read only about 15 to 16 °C that day, so the reading is uncertain. The matching cold record (−15.5 °C, 1985) is likewise passed by −16.0 °C on 18 January 2012. 'The highest reading' holds only within the official extremes table.",
+  "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01057050.csv.gz",
+  "fix": "place.risks.extremeHeat.note: No day in the record passes 35 °C. Environment Canada’s long-term extremes for Sandspit list 27.8 °C, on 28 July 1971, as the highest; the airport’s daily file also holds an unconfirmed 29.0 °C on 27 July 2009."
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "place.risks.flood.note",
+  "claim": "About 10,000 residents were evacuated before the June 2013 crest, about 7% above the previous highest recorded rate, set in 1995; the crest stayed below forecast.",
+  "verdict": "correct",
+  "evidence": "The article gives the peak and the 1995 rate; their ratio is 1.07. It also says 'The city evacuated 10,000 residents', flooding of the arena on the evening of June 23, and a peak 'below earlier predictions'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2013_Alberta_floods",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "history.deep[2]",
+  "claim": "In 1941 Ottawa expropriated the Suffield block, displacing 452 residents, for British chemical-warfare trials; the base is about 2,700 km²; British training dates from the early 1970s; a 458 km² national wildlife area followed in 2003.",
+  "verdict": "correct",
+  "evidence": "Opened page gives 452 residents, 2,700 square kilometres, first British live round in July 1972, and 458 square kilometres designated in 2003.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/CFB_Suffield",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "history.deep[0]",
+  "claim": "Medalta was started in 1916 by three partners with 12 employees; renamed in 1924, it made about three-quarters of Canada's stoneware; clay came from Eastend, Ravenscrag and Willows; up to 40 travellers slept in the kilns; it closed in 1954.",
+  "verdict": "correct",
+  "evidence": "Every element is stated on the opened page ('starting with 12 employees', 'producing 75% of Canada's stoneware', 'house up to 40 people overnight', 'operated from 1916 to 1954').",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Medalta_Potteries",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "profile.deepSections[0].paragraphs[0]",
+  "claim": "On 13 January 2024 the station fell to −41.4 °C with a high of −31.4 °C; afternoons were above freezing by the 23rd, and the 30th reached 15.0 °C.",
+  "verdict": "correct",
+  "evidence": "Daily record: 13 January minimum −41.4, maximum −31.4; 22 January maximum −9.4; 23 January 2.8; 30 January 15.0.",
+  "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN03034485.csv.gz",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "place.risks.storm.note",
+  "claim": "About 15 thunderstorm days a year; an F4 tornado struck Redcliff on 25 June 1915; 99 mm fell on 27 June 1998; a gust of 148 km/h was recorded in June 1984.",
+  "verdict": "correct",
+  "evidence": "ECCC normals: thunderstorms 15.5 days, extreme daily precipitation 99.0 mm (1998/27), extreme gust 148 km/h (1984/29). Redcliff article: 'On June 25, 1915, a violent F4 tornado'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Redcliff,_Alberta",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "place.liveSignals.note / history.deep[3]",
+  "claim": "WestJet flew its last Calgary flight on 24 June 2026; passenger trains ended on 15 January 1990.",
+  "verdict": "correct",
+  "evidence": "Airport article: 'The final flight between the two cities flew on June 24, 2026.' Station article: 'Passenger services to the station ended on January 15, 1990'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "place.risks.wildfire.note",
+  "claim": "On 27 July 2019 Cypress County declared a local emergency and ordered evacuations; the Walsh and Suffield fires together burned about 17,000 ha.",
+  "verdict": "correct",
+  "evidence": "Search result only, pages not opened. CBC reports the evacuation and emergency; a chatnewstoday report of 31 July 2019 gives 'an estimated 17,000 hectares' between Walsh and Suffield. The Suffield fire began on 24 July, which the note does not contradict.",
+  "sourceUrl": "https://amp.cbc.ca/news/canada/calgary/cypress-county-wildfire-1.5227995",
+  "fix": ""
+ },
+ {
+  "place": "medicine-hat-ab",
+  "field": "place.nearbyContrasts[2].note vs profile.deepSections[0].paragraphs[2]",
+  "claim": "Snow is on the ground about 111 days a year in one field and about 78 days in another.",
+  "verdict": "framing",
+  "evidence": "Both figures are real: the data sheet gives 111.3 snowpack days, and the ECCC normals give 78.1 days with at least 1 cm. The profile never tells the reader why they differ by a month, so they read as a contradiction.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034479&dispBack=1",
+  "fix": "In profile.deepSections[0].paragraphs[2], replace 'about 78 days a year have at least 1 cm on the ground.' with 'the station counts about 78 days a year with at least 1 cm on the ground, fewer than the 111 or so in the grid record, which models snow rather than measuring it.'"
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "history.history[2]",
+  "claim": "In March 1819 John Peyton Jr.'s party seized Demasduit and killed Nonosabasut; her son died two days later; she lived with Rev. John Leigh at Twillingate and died on 8 January 1820 at Ship Cove, now Botwood.",
+  "verdict": "correct",
+  "evidence": "Opened page confirms each step, including 'Her infant son died two days after she was taken' and 'died of tuberculosis at Ship Cove (now Botwood)… on 8 January 1820'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Demasduit",
+  "fix": ""
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "history.deep[1]",
+  "claim": "Cormack crossed the interior in 1822 with Joseph Sylvester, founded the Boeothick Institution at Twillingate on 2 October 1827, and Shanawdithit spent part of the winter of 1828–1829 with him before dying in June 1829.",
+  "verdict": "correct",
+  "evidence": "Cormack article: 'He founded the Boeothick Institution… on 2 October 1827 at Twillingate'; 'In the winter 1828–1829, Cormack brought her to his centre'. Shanawdithit article: died June 6, 1829.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/William_Epps_Cormack",
+  "fix": ""
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "place.risks.storm.note",
+  "claim": "About 22 days a year have gusts of 90 km/h or more; the strongest gust was 165 km/h on 16 February 2001; Hurricane Igor brought 132 km/h on 21 September 2010.",
+  "verdict": "correct",
+  "evidence": "ECCC normals: 22.1 days, 165 km/h on 2001/16 from the north. Daily file for 21 September 2010: 36.7 m/s, which is 132 km/h.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08404025.csv",
+  "fix": ""
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "place.risks.coastal.note",
+  "claim": "In nine of the twelve months the station's strongest gust on record came from the north or northeast.",
+  "verdict": "correct",
+  "evidence": "Direction row, January to December: NE, N, N, N, NW, NW, S, N, N, N, N, NE. Nine are N or NE.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NL&climate_id=8404025&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "history.deep[2]",
+  "claim": "Mi'sel Joe began pressing for return of the remains in 2015; they came back in March 2020 after 191 years in Scotland.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'first began the push for repatriation in 2015', 'in Scotland for 191 years'; the cited reports are dated 11 and 12 March 2020.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Demasduit",
+  "fix": ""
+ },
+ {
+  "place": "twillingate-nl",
+  "field": "place.thingsToDo[5] and [6]",
+  "claim": "Boyd's Cove is about 26 km south-southeast and a National Historic Site since 1995; Dildo Run is about 15 km south with 55 campsites and a 1.3 km trail.",
+  "verdict": "correct",
+  "evidence": "Recomputed from article coordinates: Boyd's Cove about 26 km at bearing 161°, Dildo Run 14.9 km at 168°. The articles give the 1995 designation, 55 campsites and the 1.3 km trail.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dildo_Run_Provincial_Park",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "place.risks.wildfire.note",
+  "claim": "The 2003 fire destroyed 239 homes and forced about 27,000 people out; McDougall Creek in 2023, with two fires it started, affected 303 structures, with 3 homes lost in the City of Kelowna and 70 in West Kelowna.",
+  "verdict": "correct",
+  "evidence": "McDougall article: '303 structures were impacted… 70 homes were lost in the City of West Kelowna… 3 in the City of Kelowna' and 'sparked two other fires'. The 2003 article gives 239 homes and 27,000 residents.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/McDougall_Creek_fire",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "profile.deepSections[2].paragraphs[2]",
+  "claim": "On 16 June 2026 about 800 people left homes in West Kelowna with no houses lost; in August the Bald Range fire emptied Summerland, about 35 km south-southwest, and an 80-year-old woman died trying to escape.",
+  "verdict": "correct",
+  "evidence": "Article: 'About 800 people living in 357 properties were forced to evacuate… no major structures'; 'all 12,000 residents were ordered to immediately evacuate'; 'an 80-year-old woman died attempting to escape'. Distance recomputed: 34.5 km, bearing 202°.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "history.deep[3]",
+  "claim": "On 6 August 1969 a Blue Angels pilot practising for the Kelowna Regatta broke the sound barrier, shattering glass and injuring six people.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'On August 6, 1969, a sonic boom… injuring six people… when the pilot accidentally broke the sound barrier while flying too low.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "history.deep[2]",
+  "claim": "In 1932 Bennett, Giuseppe Guezzi and Pasquale 'Cap' Capozzi set up a company to turn surplus apples into wine, switched to California grapes, and in 1936 it became Calona Wines, a phonetic spelling of the city's name.",
+  "verdict": "correct",
+  "evidence": "Opened page matches on every point, including 'the name a phonetic spelling of Kelowna'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/W._A._C._Bennett",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "The East Kelowna bench station averaged 13.4 °C on July nights against 11.1 °C at the airport, with a median last frost on 23 April against 16 May.",
+  "verdict": "correct",
+  "evidence": "ECCC 1981–2010 normals: bench July minimum 13.4, 50% last-frost date April 23; airport July minimum 11.1, 50% date May 16.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123984&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "kelowna-bc",
+  "field": "place.risks.drought.note / history.why",
+  "claim": "The lake's water takes about 53 years to be replaced; it is up to 232 m deep and rarely freezes.",
+  "verdict": "correct",
+  "evidence": "Opened page: residence time 52.8 years, maximum depth 232 m, frozen 1906/07 and 1949/50.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Lake",
+  "fix": ""
+ },
+ {
+  "place": "squamish-bc",
+  "field": "place.risks.flood.note",
+  "claim": "Three people died in November 2026 when their boat capsized in the flooded Squamish Valley; the airport had measured 122.4 mm on 11 November.",
+  "verdict": "correct",
+  "evidence": "The airport daily file has 122.4 mm on 11 November 2026. '2026 in Canada' (opened) says flooding in Squamish killed three. RCMP and CTV search results place the capsizing in the Squamish Valley on 12 November.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2026_in_Canada",
+  "fix": ""
+ },
+ {
+  "place": "squamish-bc",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "In December 2021 outflow weather kept the airport's afternoons below freezing for eight days.",
+  "verdict": "framing",
+  "evidence": "Daily highs were below 0 °C on eight consecutive days, but from 25 December 2021 to 1 January 2022. December itself had 11 such days (17, 18, 20, 21 and 25–31), and only seven of the eight-day run fell in December.",
+  "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/CAN010476F0.dly",
+  "fix": "Replace 'In December 2021 outflow weather kept the airport’s afternoons below freezing for eight days, and the night of 28 December fell to −17.1 °C' with 'From 25 December 2021 to 1 January 2022 outflow weather kept the airport’s afternoons below freezing for eight days in a row, and the night of 28 December fell to −17.1 °C'"
+ },
+ {
+  "place": "squamish-bc",
+  "field": "history.deep[2]",
+  "claim": "A slide on 21 March 1915 destroyed the Jane Camp and killed sixty; on 28 October 1921 a dammed-up creek wrecked 50 of 110 homes and killed thirty-seven; the mine closed in 1974.",
+  "verdict": "correct",
+  "evidence": "Opened page gives the same dates and counts, '50 of 110 homes were destroyed and thirty-seven men, women and children lost their lives', and closure on November 1, 1974.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Britannia_Beach",
+  "fix": ""
+ },
+ {
+  "place": "squamish-bc",
+  "field": "history.history[2]",
+  "claim": "About 600 cars queued when the highway opened on 7 August 1958; nine died at M Creek in 1981; crashes fell by 66 percent after the Olympic rebuilding and longer commutes became practical.",
+  "verdict": "correct",
+  "evidence": "Opened page: '600 cars queued', 'the death of nine people who had driven off a washed out wooden bridge over M Creek', 'crashes on the section dropped by 66 percent… made longer commutes more viable'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Highway_99",
+  "fix": ""
+ },
+ {
+  "place": "squamish-bc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Between about 12,800 and 11,500 years ago melting ice removed support and nearly half of Mount Garibaldi slid into the valley, building the 25 km² Cheekye Fan and damming a lake.",
+  "verdict": "correct",
+  "evidence": "Opened page: landslides 'between 12,800 and 11,500 years ago that moved nearly half of the volcano's volume into the Squamish Valley'; the fan 'extended across Howe Sound, resulting in the impoundment of a freshwater lake'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Garibaldi",
+  "fix": ""
+ },
+ {
+  "place": "squamish-bc",
+  "field": "place.risks.storm.note / place.risks.flood.note",
+  "claim": "The wettest day since 1982 was 10 November 1990 with 164.4 mm; 16–20 October 2003 brought about 455 mm; the 104 km/h northwest gust came on 3 January 2004.",
+  "verdict": "correct",
+  "evidence": "Daily file: maximum 164.4 mm on 1990-11-10; the five October 2003 days sum to 454.8 mm. ECCC normals: extreme gust 104 km/h, 2004/03, NW.",
+  "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/CAN010476F0.dly",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "place.risks.flood.note",
+  "claim": "On 20 June 2013 the Banff station measured 60 mm, the wettest day in records that go back to the 1890s.",
+  "verdict": "correct",
+  "evidence": "ECCC long-term extremes (1887–2020, two joined stations) list 60.0 mm on 2013/20 as the highest of any month, and the main station has not passed it since. A secondary Banff gauge has larger later entries (98.8 mm on 18 June 2005, 73.9 mm on 2 January 2019). The 2005 entry matches a multi-day total: the main station had 51.4 and 55.4 mm on 17 and 18 June.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "profile.deepSections[0].paragraphs",
+  "claim": "The high was −21.3 °C on 9 February 2008 and 2.8 °C the next day; in mid-January 2024 the station stayed below −18 °C for five days in a row and touched −40.2 °C on the 13th.",
+  "verdict": "correct",
+  "evidence": "Daily file: −21.3 then 2.8 on 9 and 10 February 2008. Highs on 11–15 January 2024 were −23.6, −28.8, −25.2, −22.1 and −18.2; the minimum on the 13th was −40.2.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03050519.csv",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "history.deep[4]",
+  "claim": "By January 2007 researchers had logged about 84,000 passages by ten large mammal species at 24 structures; fencing and crossings cut hoofed-animal deaths by more than 80%, with bears less encouraging.",
+  "verdict": "framing",
+  "evidence": "The counts are right. The source says the measures 'reduced traffic-induced mortality of large ungulates on the TCH by more than 80 percent', which is deaths, not collisions as the file has it. For bears it reports mortality rising by an average of 116 percent, in line with a doubling of traffic, and 'no effect of fencing', so 'less encouraging' understates it.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Wildlife_crossing",
+  "fix": "Replace 'Fencing and crossings cut collisions with deer, elk and other hoofed animals by more than 80%, although results for bears were less encouraging.' with 'Fencing and crossings cut road deaths of deer, elk and other hoofed animals by more than 80%, but bear deaths rose as traffic doubled.'"
+ },
+ {
+  "place": "banff-ab",
+  "field": "history.history[2]",
+  "claim": "The Castle Mountain camp held 660 men in total from July 1915 to 1917, most of them Ukrainian immigrants, and moved in winter to barracks beside the Cave and Basin; the Stoney Nakoda were removed between 1890 and 1920.",
+  "verdict": "correct",
+  "evidence": "Camp article: established July 13, 1915, closed August 1917, 'a total of 660 enemy aliens', 'primarily of Ukrainian ethnic origin', winter barracks 'adjacent to the Cave and Basin'. The park article gives the 1890–1920 removal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Castle_Mountain_Internment_Camp",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "history.deep[0]",
+  "claim": "The Banff Springs snail was identified in 1926, is found nowhere else, became in 1997 the first living mollusc on Canada's at-risk list, and varies between an estimated 1,500 and 15,000.",
+  "verdict": "correct",
+  "evidence": "Opened page states all four points.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Banff_Springs_snail",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "history.deep[2]",
+  "claim": "Minnewanka Landing, a resort since 1888, was drowned when a dam built in 1941, while the National Parks Act was suspended, raised the lake about 30 m; a Clovis-style point shows use as early as 10,000 years ago.",
+  "verdict": "correct",
+  "evidence": "Opened page: 'While the National Parks Act was suspended during the Second World War… constructed in 1941 and raised the lake 30 m… Minnewanka Landing, which had been there since 1888, being submerged'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Minnewanka",
+  "fix": ""
+ },
+ {
+  "place": "banff-ab",
+  "field": "place.risks.wildfire.note / profile.deepSections[2].paragraphs[0]",
+  "claim": "Parks Canada's 211.5 ha tree-removal project near Tunnel Mountain is 'due to finish in spring 2026'; another 125 ha below Sulphur Mountain runs until 2027.",
+  "verdict": "framing",
+  "evidence": "Areas and dates match the Parks Canada page. Spring 2026 has now passed, so 'due to finish' reads as out of date. The page confirms 80.3 ha was done in the first winter but does not say the rest was completed; it still says 'expected to be completed in spring 2026'.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/feu-fire/restoration",
+  "fix": "In both fields replace 'due to finish in spring 2026' with 'which was scheduled to finish in spring 2026'"
+ },
+ {
+  "place": "halifax-ns",
+  "field": "risks.wildfire.note / profile.deepSections[1]",
+  "claim": "The Tantallon fire began on 28 May 2023, burned about 950 ha, destroyed about 151 houses by preliminary count, and about 16,400 people were ordered out.",
+  "verdict": "correct",
+  "evidence": "The article says the fire was first reported on May 28, burned 950 ha as of June 2, put approximately 16,400 people under mandatory evacuation, and preliminary reports gave approximately 151 houses destroyed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "risks.storm.note",
+  "claim": "The February 2004 blizzard set a one-day snowfall record of 88 cm at Shearwater.",
+  "verdict": "correct",
+  "evidence": "ECCC normals for Shearwater give an extreme daily snowfall of 88.3 cm on 2004/02/19, the largest in both the 1991-2020 and the long-term tables. Wikipedia's 95.5 cm is its figure for the whole storm at the Shearwater heliport, so there is no conflict.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=8205090&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "profile.deepSections[1] / risks.coastal",
+  "claim": "Juan came ashore between Shad Bay and Prospect early on 29 September 2003 with winds of 160 km/h; the surge of 1.5 to 2.1 m was the highest reported in the harbour; railcars were washed in at Dartmouth; 31% of homes had some damage.",
+  "verdict": "correct",
+  "evidence": "The article gives the landfall between Shad Bay and Prospect early on 29 September at 100 mph, surges of 5 to 7 ft ('the highest surge ever recorded in Halifax Harbour'), railcars washed into the harbour at the Dartmouth yard, and 31% of homes damaged.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Juan",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "history.deep[2]",
+  "claim": "121 Titanic victims lie at Fairview Lawn Cemetery, more than in any other cemetery; the system one official devised to identify the dead was used again by his son after the 1917 explosion.",
+  "verdict": "correct",
+  "evidence": "The Fairview article says 121 victims are interred there, more than at any other cemetery in the world. The Halifax Explosion article says Arthur S. Barnstead used a system based on the one his father, John Henry Barnstead, developed after the Titanic. The separate figure of 150 buried in Halifax overall was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "history.history[3]",
+  "claim": "Africville residents bought land in 1848, the dump was moved beside the community in 1958, and relocation came mainly in 1964-1967 with belongings carried in garbage trucks; an apology followed in 2010.",
+  "verdict": "correct",
+  "evidence": "The article gives the 1848 land purchase, the 1958 decision to move the dump, 'formal relocation took place mainly from 1964 to 1967', the use of Halifax garbage trucks, and the 2010 apology.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Africville",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "profile.deepSections[1]",
+  "claim": "Dorian crossed Halifax on 7 September 2019 as a post-tropical storm, toppling a construction crane and leaving about 412,000 Nova Scotia customers without power.",
+  "verdict": "correct",
+  "evidence": "The article says the centre passed over Halifax on September 7 after an extratropical landfall at Sambro Creek, a crane collapsed, and approximately 412,000 customers in Nova Scotia lost power.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dorian",
+  "fix": ""
+ },
+ {
+  "place": "halifax-ns",
+  "field": "history.deep[3]",
+  "claim": "Swissair 111 crashed at the entrance to St. Margarets Bay, about 8 km from shore and roughly equidistant from Peggys Cove and Bayswater, killing 215 passengers and 14 crew.",
+  "verdict": "correct",
+  "evidence": "The article states all of these figures and places.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Swissair_Flight_111",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "history.deep[1]",
+  "claim": "On 17 November 1775 two privateer captains landed with a dozen men, plundered the governor's house, took the silver seal and carried off Phillips Callbeck; Washington set the officials free.",
+  "verdict": "correct",
+  "evidence": "The article says both captains landed on 17 November with two parties of six men each, took Callbeck prisoner, took the colony's silver seal and plundered Patterson's House. Washington immediately freed the senior officials.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Raid_on_Charlottetown_(1775)",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "history.deep[3]",
+  "claim": "The first Hillsborough River bridge (1905) reused iron spans from two railway bridges at Miramichi; the present road bridge dates from 1962 and was widened to four lanes in 1995.",
+  "verdict": "correct",
+  "evidence": "The article states the 1905 opening, the iron spans from two Miramichi bridges, the 1962 road bridge and the 1995 widening to four lanes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hillsborough_River_Bridge",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "risks.flood.note",
+  "claim": "The airport recorded 128.8 mm on 2 September 2021, against a 1943-2020 record of 106.4 mm in October 1967.",
+  "verdict": "correct",
+  "evidence": "ECCC daily data for station 8300301 show 128.8 mm on 2021-09-02. The highest long-term monthly extreme in the normals table is 106.4 mm, in October.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=8300301&timeframe=2&Year=2021&Month=9&Day=2",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "thingsToDo[0].note / history.deep[0]",
+  "claim": "Province House closed in 2015, reopened in October 2026 as the seat of the legislature with a public gallery, and Parks Canada is not offering tours inside.",
+  "verdict": "correct",
+  "evidence": "Wikipedia gives the reopening as October 24, 2026. The Parks Canada page says the fall sitting began November 3, 2026, that the gallery is open, and 'Parks Canada is not currently offering on-site tours or interpretation of Province House'.",
+  "sourceUrl": "https://parks.canada.ca/lhn-nhs/pe/provincehouse/visit",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "whyDistinct",
+  "claim": "In 1991-2020 normals, Charlottetown's July afternoons are about 1.5 °C cooler than Moncton's, January nights about 1.8 °C milder, September nights about 1.9 °C warmer, and the frost-free period is 153 days against 135.",
+  "verdict": "correct",
+  "evidence": "ECCC normals: July highs 23.6 against 25.1; January lows -11.5 against -13.3; September lows 10.0 against 8.1; frost-free period 153 against 135 days.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=8103200&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "soil.notes",
+  "claim": "The Charlottetown series occurs only on Prince Edward Island, is its designated provincial soil, is strongly acidic until limed, and its acidity keeps potatoes free of scab.",
+  "verdict": "correct",
+  "evidence": "The article says the series occurs only on PEI, was designated the Provincial Soil, is strongly acidic unless limed, and that potatoes depend on its natural acidity for scab-free yields.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charlottetown_(soil_series)",
+  "fix": ""
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "Most of the island's electricity has come from New Brunswick since the 1970s, through cables under the seabed replaced in 2017.",
+  "verdict": "framing",
+  "evidence": "Sources disagree on 'replaced'. Wikipedia's Prince Edward Island Cables article says the new pair replaced the 1977 cables. Its Prince Edward Island article says the upgrade took capacity from 200 MW to 560 MW, which equals the old 2 x 100 MW plus the new 2 x 180 MW, so the new cables appear to have been added. Search results also describe the new cables as adding to existing capacity, but none confirm that the 1977 cables are still in service. Safer wording avoids 'replaced'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Edward_Island_Cables",
+  "fix": "Most of the island’s electricity comes from New Brunswick through cables under the seabed, first laid in 1977, with two larger ones completed in 2017."
+ },
+ {
+  "place": "charlottetown-pei",
+  "field": "history.seasons.winter",
+  "claim": "Afternoons average just below 0 °C from December to February.",
+  "verdict": "framing",
+  "evidence": "The profile's data sheet gives a December mean high of 2.0 °C, with January at -1.8 and February at -1.6. Only the three-month mean (about -0.5) is below zero, but the wording reads as if every month is.",
+  "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+  "fix": "Afternoons average about 2 °C in December and nearly −2 °C in January and February, and winter nights average near −8 °C. The airport has snow on the ground on about 27 days in each of January, February and March, and the wind over open fields makes it drift."
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "thingsToDo[2].note",
+  "claim": "The Discovery Claim is about 1.5 km south of Dredge No. 4.",
+  "verdict": "wrong",
+  "evidence": "Wikipedia coordinates (dredge 63.9436, -139.3356; claim 63.9168, -139.317) are about 3.1 km apart, south-southeast. Road markers agree: Parks Canada puts the claim 15.5 km along Bonanza Creek Road, and yukon.ca (search result) lists the claim at km 15.0 and the dredge at km 12.0.",
+  "sourceUrl": "https://parks.canada.ca/lhn-nhs/yt/klondike/culture/lhn-hns-disc",
+  "fix": "The place where the August 1896 find set off the Klondike Gold Rush, about 3 km south-southeast of Dredge No. 4 and also a National Historic Site."
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "risks.extremeCold.note",
+  "claim": "The town station fell to −58.3 °C on 3 February 1947, and the airport to −49.1 °C on 4 January 2026.",
+  "verdict": "framing",
+  "evidence": "Both readings are real, but paired with the town's record the airport figure reads as the airport's low. The airport has been colder: -55.8 on 11 February 1979 (CAN02100402) and -52.1 on 8 January 1997 (CAN02100LRP).",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100402.csv",
+  "fix": "The town station fell to −58.3 °C on 3 February 1947 and the airport to −55.8 °C on 11 February 1979; the airport still reached −49.1 °C on 4 January 2026. Nights below −40 °C at the airport averaged about 20 a year in 1977–1995 and about 11 in 2016–2025; there were none in 2023, but 23 in 2025."
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "risks.extremeCold.note / profile.climateChange.keyShifts[0]",
+  "claim": "Nights below −40 °C at the airport averaged about 20 a year in 1977-1995 and about 11 in 2016-2025, with none in 2023 and 23 in 2025.",
+  "verdict": "correct",
+  "evidence": "Recounted from GHCN-Daily: 20.1 a year for 1977-1995 (CAN02100402) and 11.3 a year for 2016-2025 (CAN02100LRP), with 0 in 2023 and 23 in 2025.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100LRP.csv",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "whyDistinct / profile.deepSections[0]",
+  "claim": "The Klondike station, about 73 km northeast, had January afternoons about 7.2 °C warmer and nights about 3.8 °C warmer than Dawson airport on shared days, and July afternoons about 4.8 °C cooler.",
+  "verdict": "correct",
+  "evidence": "An independent run on all shared days gave +7.25, +3.7 and -4.7 °C. My count was 743 January days against the 677 stated, probably because I did not drop quality-flagged values; the offsets agree within about 0.1 °C. The distance computes to 73.0 km, bearing 53°.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100679.csv",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "risks.smoke.note / profile.deepSections[3]",
+  "claim": "Airport observers logged smoke on 38 days from June to August 2004, with visibility down to 0.4 km at the worst.",
+  "verdict": "correct",
+  "evidence": "ECCC hourly files for Dawson A, June-August 2004, show 38 separate days with smoke in the weather column and a minimum visibility of 0.4 km in those hours.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=2100402&Year=2004&Month=7&Day=1&timeframe=1",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "history.deep[2]",
+  "claim": "The Nuggets left in December 1904, travelled about 6,400 km, arrived two days before the first game, lost 9-2 and then 23-2, with 14 goals from Frank McGee.",
+  "verdict": "correct",
+  "evidence": "The article has them setting out on December 18, 1904 and arriving in Ottawa on January 11, 1905 for a series starting January 13, with those scores, McGee's 14 goals and the 6,400 km journey.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City_Nuggets",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "history.deep[0]",
+  "claim": "In 1978 an excavation uncovered 533 reels covering 372 titles, buried in 1929 by the hockey association's treasurer in a swimming pool under the ice rink, including 1919 World Series footage.",
+  "verdict": "correct",
+  "evidence": "The article gives 372 titles in 533 reels found in 1978, buried in 1929 by Clifford Thomson, treasurer of the hockey association, under a rink converted from a swimming pool, and rare footage of the 1919 World Series.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_Film_Find",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "risks.wildfire.note",
+  "claim": "Alerts covered West Dawson and highway properties on 20 June 2025 while Dawson was not under alert; by 26 June news reports counted 29 of Yukon's 75 fires around the town.",
+  "verdict": "correct",
+  "evidence": "Search snippets only: a yukon.ca alert page dated June 20, 2025 for West Dawson; government updates saying Dawson residents were not under an alert; and CBC reporting 75 fires in Yukon on the Thursday, 29 of them around Dawson City.",
+  "sourceUrl": "https://www.cbc.ca/lite/story/1.7571430",
+  "fix": ""
+ },
+ {
+  "place": "dawson-city-yt",
+  "field": "history.history[3]",
+  "claim": "On 17 May 2026 fire destroyed the Westminster Hotel, a building from the gold-rush era.",
+  "verdict": "correct",
+  "evidence": "The article says: 'On May 17, 2026, the iconic Gold Rush-era Westminster Hotel was razed to the ground by a fire.'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "risks.storm.note / risks.flood.note",
+  "claim": "About 87 cm of snow fell over 4-7 April 1997, 53 cm of it in one day, and 150 mm of rain fell in a single day in August 1995.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN05021848 has daily snow of 20.5, 53.3, 11.2 and 2.3 cm on 4-7 April 1997 (87.3 cm in all) and 150.0 mm of rain on 17 August 1995.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021848.csv",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "profile.deepSections[1]",
+  "claim": "The station logged about 148 mm in April 2022, nearly five times normal, with 51 mm in the last two days, and about 293, 255 and 700 mm in 2020, 2023 and 2024.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN05021849: April 2022 totals 147.8 mm, with 18.8 + 32.3 mm on 29-30 April; the April normal is 30.2 mm. Yearly totals are 293, 255 and 700 mm.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05021849.csv",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "history.deep[3]",
+  "claim": "In 2009 about 80 area farmers, backed by a rural municipality, Mission Terminal and the province, bought the line west from Morden past Manitou; since 2016 it has also run trains to Rosenfeld over Canadian Pacific track.",
+  "verdict": "correct",
+  "evidence": "The article confirms the 2009 purchase, the consortium, the wheat focus, the 2010 award after its first year, and trackage rights between Morden and Rosenfeld since March 2016.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Boundary_Trail_Railway",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "history.deep[0]",
+  "claim": "Bruce is a mosasaur about 13 m long that Guinness recognised in 2014 as the largest on public display; Tylosaurus pembinensis was described by Elizabeth Nicholls in 1988 and named from the Pembina Member.",
+  "verdict": "correct",
+  "evidence": "The museum article gives 13 m and a Guinness record on August 22, 2014. The Tylosaurus article gives the 1988 description by Nicholls and says the name refers to the Pembina Member of the Pierre Shale.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Fossil_Discovery_Centre",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "history.history[2]",
+  "claim": "In 1882 the Canadian Pacific built a line across Dead Horse Creek at a stop called Cheval; the settlement was renamed after Alvey Morden, became a town in 1903 and a city in 2012.",
+  "verdict": "correct",
+  "evidence": "The article states each of these facts and dates.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Morden,_Manitoba",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "history.history[0]",
+  "claim": "Treaty 1 was concluded on 3 August 1871 after eight days of talks at Lower Fort Garry, and several promises made aloud were left out until 1875.",
+  "verdict": "correct",
+  "evidence": "The article dates the talks July 27 to August 3, 1871 at Lower Fort Garry and says an order of April 30, 1875 dealt with the 'Outside Promises'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_1",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "whyDistinct / nearbyContrasts",
+  "claim": "Winnipeg airport's January nights average −21.2 °C against Morden's −18.5 °C and its frost-free period is about 122 days against 135; Winnipeg is about 105 km northeast and Brandon about 152 km west-northwest.",
+  "verdict": "correct",
+  "evidence": "ECCC 1991-2020 normals match all four figures. Great-circle distances compute to 104.6 km (bearing 41°) and 152.1 km (bearing 299°).",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=5023222&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "morden-mb",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "CBC reported the lake 2.7 m below normal. The mayor said it had not been that low since 1983.",
+  "verdict": "framing",
+  "evidence": "Search snippets only. The mayor's 1983 remark came with early-May 2021 levels of just over 2 m (nearly seven feet) below full supply, not the 2.7 m reported later in the summer, so 'that low' joins two different readings. A late-July report gives more than 2.5 m, consistent with the later figure. The lawn-watering ban did not appear in the results and was not confirmed here.",
+  "sourceUrl": "https://www.cbc.ca/1.6016109",
+  "fix": "The city declared severe and then extreme drought in 2021, and lawn watering was banned. In May, with the lake already about 2 m down, the mayor said such levels had not been seen since 1983; later that summer CBC reported it 2.7 m below normal."
+ }
+]
