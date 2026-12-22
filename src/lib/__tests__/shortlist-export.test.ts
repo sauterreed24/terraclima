@@ -486,7 +486,7 @@ describe("exportShortlistAsMarkdown", () => {
     expect(file.body).toContain("## How well sourced");
     expect(file.body).toContain("Least well-sourced places first.");
     expect(file.body).toContain("### Alpha Valley - Thinly sourced");
-    expect(file.body).toContain("- Sources: high confidence; 0 web sources; 1 researched chapter; no cost or access data; humidity figures; no sunshine figure.");
+    expect(file.body).toContain("- Sources: high confidence in the written sources; 0 web sources; 1 researched chapter; no cost or access data; humidity figures; no sunshine figure.");
     expect(file.body).toContain("- Gaps: finding a second web source; the thin in-depth text; missing cost and access data; missing sunshine figure.");
     expect(file.body).toContain("- Next step: Start with finding a second web source. Check it before planning a trip or a move.");
     expect(file.body).toContain("## Compare next");

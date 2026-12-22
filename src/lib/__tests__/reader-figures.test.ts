@@ -17,6 +17,11 @@ import { scorePlaceFeel } from "../place-feel";
 import { synthesizePlaceSignals } from "../place-signals";
 import { effectiveAccessRemoteness, housingPressurePercentile } from "../research/lived-indicators";
 import { rankPlaces } from "../scoring";
+import { buildCompareDecisionProfiles, buildCompareDecisionRead } from "../compare-finalist-verdict";
+import { buildCompareCoachRecommendations } from "../compare-workbench-coach";
+import { buildExplorerScoutBrief } from "../explorer-scout-brief";
+import { livedFiguresFact, missingLivedFigures } from "../research/lived-indicators";
+import { exportShortlistAsMarkdown } from "../shortlist-export";
 
 const PROFILE_AUTHORED = profileAuthoredJson as unknown as Record<string, { confidenceNotes?: string }>;
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -232,5 +237,47 @@ describe("confidence and source wording", () => {
       if (place.climateDataConfidence === "low") expect(profile.confidence, place.id).not.toBe("high");
     }
     expect(tile(at("sequim-wa"), "Growing season (est.)")?.hint).toMatch(/daily/i);
+  });
+});
+
+describe("a dropped figure is named as missing everywhere", () => {
+  const visitPlan = (...ids: string[]) => exportShortlistAsMarkdown(ids.map(at)).body;
+
+  it("does not claim access data for a place with only a housing figure", () => {
+    expect(missingLivedFigures(at("toluca-mx").liveSignals)).toBe("access");
+    expect(missingLivedFigures(at("tofino-bc").liveSignals)).toBeNull();
+    expect(missingLivedFigures(undefined)).toBe("cost or access");
+    expect(livedFiguresFact(at("tofino-bc").liveSignals)).toBe("cost and access data");
+
+    const plan = visitPlan("toluca-mx");
+    expect(plan).toMatch(/- Sources: .*housing figure, no access data/);
+    expect(plan).toMatch(/- Gaps: .*missing access data/);
+
+    const profiles = buildCompareDecisionProfiles([at("toluca-mx"), at("monterrey-mx")]);
+    const sources = buildCompareDecisionRead(profiles)!.verificationChecklist.find(i => i.id === "source-gap")!;
+    expect(sources.proof).toContain("access data");
+    // A foil that takes the other coach rows, so Toluca is the evidence row.
+    const cold = buildCompareDecisionProfiles([at("iqaluit-nu")])[0]!;
+    const foil = { ...cold, place: { ...cold.place, confidence: "low" as const, citations: [], deepSections: [] }, liveFitScore: 100, livabilityScore: 100, feltComfort: 100, livedEase: 100, riskLoad: 0 };
+    const evidence = buildCompareCoachRecommendations({ activePlaces: [at("sequim-wa")], candidateProfiles: [foil, profiles[0]!], lens: "balanced" }).find(r => r.lane === "evidence")!;
+    expect(evidence.detail).toContain("housing figure, no access data");
+  });
+
+  it("says in the visit plan that the confidence is in the written sources", () => {
+    const plan = visitPlan("tucson-az");
+    expect(plan).toMatch(/confidence in the written sources/);
+    expect(plan).not.toMatch(/-confidence entry|Sources: \w+ confidence;/);
+  });
+});
+
+describe("the visit window outside the profile", () => {
+  it("is the same in the visit plan as in the other exports", () => {
+    const plan = exportShortlistAsMarkdown([at("key-west-fl")]).body;
+    expect(plan).toContain(`- Best visit window: Outdoor comfort (${windowOf(at("key-west-fl"), "outdoor")!.range})`);
+  });
+
+  it("reads as a sentence where no month is mild", () => {
+    const brief = buildExplorerScoutBrief([{ place: at("iqaluit-nu"), score: 50 }], "Test")!;
+    expect(brief.nextStep.action).toMatch(/in its mildest months: /);
   });
 });

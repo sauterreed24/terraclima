@@ -94,6 +94,21 @@ export function effectiveAccessRemoteness(ls: LivedSignals | undefined): number 
   return ls.accessFriction;
 }
 
+/** Which of the two cost-and-access figures a place lacks; null when it has both. */
+export function missingLivedFigures(ls: LivedSignals | undefined): "cost or access" | "cost" | "access" | null {
+  const cost = effectiveHousingPressure(ls) == null;
+  const access = effectiveAccessRemoteness(ls) == null;
+  return cost && access ? "cost or access" : cost ? "cost" : access ? "access" : null;
+}
+
+/** "cost and access data", or what is missing, for the lists of how well a place is sourced. */
+export function livedFiguresFact(ls: LivedSignals | undefined): string {
+  const missing = missingLivedFigures(ls);
+  if (!missing) return "cost and access data";
+  if (missing === "cost or access") return "no cost or access data";
+  return missing === "access" ? "housing figure, no access data" : "access figure, no cost data";
+}
+
 /**
  * Outside the US, a remoteness figure with no editor's note is a default for
  * the kind of place, not an estimate of this one (17 Mexican places from

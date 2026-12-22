@@ -2,7 +2,7 @@ import { memo, useMemo } from "react";
 import { Layers } from "lucide-react";
 import type { Place } from "../../types";
 import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimIndex, type BioclimResult } from "../../lib/bioclim";
-import { getPlaceBioclimRanks, type PlaceBioclimRanks } from "../../lib/atlas-corpus-stats";
+import { getPlaceBioclimRanks, isColdAndDry, moistureLabel, type PlaceBioclimRanks } from "../../lib/atlas-corpus-stats";
 import { classifyDossierSection } from "../../lib/evidence-summary";
 import { EvidenceClassLabel } from "./PlaceEvidenceSummary";
 import { useProse } from "../../lib/units";
@@ -38,6 +38,7 @@ interface CardConfig {
 }
 
 function deMartonneRead(b: BioclimResult): string {
+  if (isColdAndDry(b)) return "Little rain or snow falls. The index divides it by the yearly mean temperature, so in a climate this cold it reads high without the place being wet.";
   if (b.deMartonne.value === null) return "Mean annual temperature is at or below −10 °C, so the De Martonne ratio is not defined.";
   const value = b.deMartonne.value;
   const cls = b.deMartonne.class;
@@ -99,7 +100,7 @@ function buildCards(bio: BioclimResult, ranks: PlaceBioclimRanks): CardConfig[] 
       full: `De Martonne aridity index. ${DE_MARTONNE_GLOSS}`,
       citation: "De Martonne 1926",
       format: v => v.toFixed(1),
-      read: () => ({ idx: bio.deMartonne, share: ranks.deMartonneAboveShare }),
+      read: () => ({ idx: bio.deMartonne.value === null ? bio.deMartonne : { ...bio.deMartonne, classLabel: moistureLabel(bio) }, share: ranks.deMartonneAboveShare }),
       description: () => deMartonneRead(bio),
     },
     {

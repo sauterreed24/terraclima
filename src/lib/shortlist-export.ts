@@ -40,6 +40,7 @@ import { hasSourcedSkySeries, observedSunshinePct } from "./hero-glance";
 import { chapterCountLabel, hasThinChapterDepth, researchedChapterCount } from "./research-chapters";
 import { cToF, cmToIn, mToFt, mmToIn } from "./units";
 import { httpsCitationCount } from "./profile-stats";
+import { livedFiguresFact, missingLivedFigures } from "./research/lived-indicators";
 
 export interface ShortlistExportFile {
   body: string;
@@ -486,7 +487,7 @@ export function exportShortlistAsMarkdown(
   } else {
     for (const row of rows) {
       const place = row.place;
-      const bestWindow = getBestMonths(place, "C").find(window => window.kind === "good");
+      const bestWindow = pickVisitWindow(getBestMonths(place, "C"));
       const location = [place.region, countryLabel(place.country)].filter(Boolean).join(", ");
       lines.push(`### ${row.rank}. ${place.name}`);
       lines.push("");
@@ -676,6 +677,7 @@ function buildExportEvidenceReadiness(places: readonly Place[]): ExportEvidenceR
     const httpsCitations = httpsCitationCount(place);
     const chapters = researchedChapterCount(place);
     const hasLiveSignals = Boolean(place.liveSignals && Object.values(place.liveSignals).some(value => typeof value === "number"));
+    const missingLived = missingLivedFigures(place.liveSignals);
     const hasHumidity = Boolean(place.climate.humidity?.length);
     const hasSunshine = hasSourcedSkySeries(place);
     const confidenceScore = place.confidence === "high" ? 34 : place.confidence === "moderate" ? 22 : 10;
@@ -688,10 +690,10 @@ function buildExportEvidenceReadiness(places: readonly Place[]): ExportEvidenceR
       (hasSunshine ? 5 : 0),
     ));
     const gaps = [
-      ...(place.confidence === "low" ? ["the low-confidence entry"] : place.confidence === "moderate" ? ["the moderate-confidence entry"] : []),
+      ...(place.confidence === "low" ? ["the low-rated written sources"] : place.confidence === "moderate" ? ["the moderately rated written sources"] : []),
       ...(httpsCitations < 2 ? ["finding a second web source"] : []),
       ...(hasThinChapterDepth(place) ? ["the thin in-depth text"] : []),
-      ...(!hasLiveSignals ? ["missing cost and access data"] : []),
+      ...(missingLived ? [`missing ${missingLived.replace(" or ", " and ")} data`] : []),
       ...(!hasHumidity ? ["missing humidity figures"] : []),
       ...(!hasSunshine ? ["missing sunshine figure"] : []),
     ].slice(0, 5);
@@ -709,10 +711,10 @@ function buildExportEvidenceReadiness(places: readonly Place[]): ExportEvidenceR
       label,
       score,
       facts: [
-        `${place.confidence} confidence`,
+        `${place.confidence} confidence in the written sources`,
         `${httpsCitations} web source${httpsCitations === 1 ? "" : "s"}`,
         chapterCountLabel(chapters),
-        hasLiveSignals ? "cost and access data" : "no cost or access data",
+        livedFiguresFact(place.liveSignals),
         hasHumidity ? "humidity figures" : "no humidity figures",
         hasSunshine ? "a sunshine figure" : "no sunshine figure",
       ],

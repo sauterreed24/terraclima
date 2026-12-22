@@ -41,7 +41,7 @@ import type { ShareStatus } from "../lib/app-constants";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { useElementIsolation } from "../hooks/use-element-isolation";
 import { ChevronRight, Clock3, Home, Link2, Plus, RefreshCcw, X } from "lucide-react";
-import { effectiveAccessRemoteness, effectiveHousingPressure } from "../lib/research/lived-indicators";
+import { effectiveAccessRemoteness, effectiveHousingPressure, livedFiguresFact, missingLivedFigures } from "../lib/research/lived-indicators";
 import { chapterCountLabel, hasThinChapterDepth, researchedChapterCount } from "../lib/research-chapters";
 import { httpsCitationCount } from "../lib/profile-stats";
 
@@ -1196,6 +1196,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
     const httpsCitations = httpsCitationCount(place);
     const chapters = researchedChapterCount(place);
     const hasLiveSignals = Boolean(place.liveSignals && Object.values(place.liveSignals).some(value => typeof value === "number"));
+    const missingLived = missingLivedFigures(place.liveSignals);
     const hasHumidity = Boolean(place.climate.humidity?.length);
     const hasSunshine = hasSourcedSkySeries(place);
     const confidenceScore = place.confidence === "high" ? 34 : place.confidence === "moderate" ? 22 : 10;
@@ -1211,7 +1212,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       ...(place.confidence === "low" ? ["Low confidence in the written sources"] : place.confidence === "moderate" ? ["Moderate confidence in the written sources"] : []),
       ...(httpsCitations < 2 ? ["Fewer than two web sources"] : []),
       ...(hasThinChapterDepth(place) ? ["Little in-depth text"] : []),
-      ...(!hasLiveSignals ? ["No cost or access data"] : []),
+      ...(missingLived ? [`No ${missingLived} data`] : []),
       ...(!hasHumidity ? ["No humidity figures"] : []),
       ...(!hasSunshine ? ["No sunshine figure"] : []),
     ].slice(0, 4);
@@ -1233,7 +1234,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
         `written sources: ${place.confidence}`,
         `${httpsCitations} web source${httpsCitations === 1 ? "" : "s"}`,
         chapterCountLabel(chapters),
-        hasLiveSignals ? "cost and access data" : "no cost or access data",
+        livedFiguresFact(place.liveSignals),
       ],
       gaps: gaps.length ? gaps : ["Nothing important is missing"],
       action,

@@ -12,6 +12,7 @@ All notable changes to Terraclima are tracked here.
 - **Honest confidence:** “Data confidence” is now the lower of the sources and climate ratings, so a place with no station check no longer reads “High”. Humidity is described as estimated, which it is everywhere.
 - **2050 frost-free days** now lengthen at every place that still has frost, and no longer jump by four months at Juneau.
 - **Smaller fixes:** place feel shows one score per page, growability cards name the hardiness zone and frost-free days, and dry Arctic places are no longer called “Very wet”.
+- **Visit plan and Compare:** the downloaded visit plan recommends the same visit months as the card (it used to give the gardening months), and Compare and the plan say when a place has no access data.
 
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 

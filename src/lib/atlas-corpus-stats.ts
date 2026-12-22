@@ -414,14 +414,19 @@ function bioclimTone(cls: string | null, conrad: number): BioclimCardSignal["ton
   return "glacier";
 }
 
+/** Under 500 mm a year at a mean below 2°C: too cold for De Martonne's wet bands to mean wet. */
+export function isColdAndDry({ deMartonne, breakdown }: BioclimResult): boolean {
+  return deMartonne.value !== null && breakdown.matC < 2 && breakdown.mapMm < 500;
+}
+
 /**
  * Moisture wording for the card chip and Compare. De Martonne divides rain by
  * mean temperature + 10°C, so near −10°C the index soars and a polar desert
  * reads "very wet". There the plain fact is used instead.
  */
-export function moistureLabel({ deMartonne, breakdown }: BioclimResult): string {
-  if (deMartonne.value === null) return "Frozen year";
-  return breakdown.matC < 2 && breakdown.mapMm < 500 ? "Cold, little rain or snow" : deMartonne.classLabel;
+export function moistureLabel(b: BioclimResult): string {
+  if (b.deMartonne.value === null) return "Frozen year";
+  return isColdAndDry(b) ? "Cold, little rain or snow" : b.deMartonne.classLabel;
 }
 
 /** Short bioclimatic signature for dense card surfaces. */

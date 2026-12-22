@@ -534,6 +534,14 @@ describe("CompareView", () => {
     expect(onOpenPlace).toHaveBeenCalledWith("thin-evidence-test", { trigger: evidenceButton });
   });
 
+  it("says when a place has a housing figure but no access figure", () => {
+    renderCompare({ places: [PLACES.find(p => p.id === "toluca-mx")!, PLACES[0]!], onOpenPlace: vi.fn() });
+
+    const readiness = screen.getByLabelText("How well sourced");
+    expect(readiness).toHaveTextContent("housing figure, no access data");
+    expect(readiness).toHaveTextContent("No access data");
+  });
+
   it("renders one finalist decision table row per compared place", () => {
     renderCompare({ onOpenPlace: vi.fn() });
 
