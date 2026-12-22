@@ -248,7 +248,7 @@
    {
     "placeId": "galena-il",
     "label": "Galena, IL (about 132 km south-southeast)",
-    "note": "At the Driftless Area’s southern end, in the Galena River valley at an elevation of 193 m; the atlas record gives about 176 frost-free days and snow on the ground on about 92 days, against Viroqua’s 162 and 118."
+    "note": "At the Driftless Area’s southern end, in the Galena River valley at an elevation of 216 m; the atlas record gives about 176 frost-free days and snow on the ground on about 92 days, against Viroqua’s 162 and 118."
    }
   ],
   "settlementsWithinZone": [
@@ -1152,7 +1152,7 @@
    },
    {
     "field": "place.nearbyContrasts[2]",
-    "claim": "Galena atlas record: 176 frost-free days, snow on the ground about 92 days, 193 m",
+    "claim": "Galena atlas record: 176 frost-free days, snow on the ground about 92 days, 216 m",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "galena-il frostFreeDays 176, snowpackDays 92.2, authoredM 193",
@@ -1273,6 +1273,12 @@
     "was": "The land the Corps of Engineers bought for the abandoned La Farge dam, about 3,470 ha, stayed federal until 1996, when it was divided between the State of Wisconsin and the Ho-Chunk Nation, about 490 ha of tribally significant land being held in trust for the Ho-Chunk. Under a 1997 agreement the Kickapoo Reserve Management Board runs the reserve on behalf of both governments for low-impact tourism and education, with two board members recommended by the Ho-Chunk Nation.",
     "now": "The land the Corps of Engineers bought for the abandoned La Farge dam, about 3,470 ha, stayed with the Corps until 1996, when it was split between the State of Wisconsin and the Ho-Chunk Nation, with up to about 490 ha held in trust for the Ho-Chunk. In October 1997 the state and the Ho-Chunk agreed to co-manage the reserve under a plan that favours protecting its natural and cultural resources and allows limited recreation, and the Kickapoo Reserve Management Board, created in 1994, gained two members recommended by the Ho-Chunk Nation.",
     "why": "Federal law in 1996 set up to 1,200 acres (about 490 ha) for the Ho-Chunk trust; the 1997 agreement (October) favours resource protection with limited recreation; ‘low-impact tourism and education’ was not found in any source."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "in the Galena River valley at an elevation of 193 m",
+    "now": "in the Galena River valley at an elevation of 216 m",
+    "why": "Galena's published elevation, as in its own profile."
    }
   ],
   "removed": [

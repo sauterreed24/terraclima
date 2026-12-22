@@ -11,22 +11,21 @@
   "lat": 39.4115,
   "lon": -79.4048,
   "elevationM": 750,
-  "reliefContext": "Highest elevation county in Maryland; plateau terrain with lake-effect spillover and Appalachian cold pools.",
-  "biome": "Northern hardwoods and hay meadows",
+  "reliefContext": "Oakland sits at an elevation of about 747 m in a small valley on Maryland’s Allegheny highland, in the drainage of the Youghiogheny River, which runs north toward Pittsburgh. Backbone Mountain, whose Maryland high point Hoye-Crest stands at an elevation of about 1,024 m, rises to the south and east, with the Eastern Continental Divide along part of its crest.",
+  "biome": "Mixed Appalachian hardwoods with old hemlock stands and peat bogs in the cold hollows, around hay meadows and small farms",
   "koppen": "Dfb",
   "archetypes": [
-   "cold-air-pool",
-   "lake-effect-snowbelt",
-   "mild-winter-foothills"
+   "cold-air-pool"
   ],
   "drivers": [
+   "orographic-lift",
    "lake-effect",
    "elevation-lapse-rate",
    "cold-air-drainage"
   ],
-  "summaryShort": "Maryland’s winter — snowier and colder than Baltimore imagines — with ridge-valley frost contrasts that rival West Virginia.",
-  "summaryImmersive": "Oakland sits at about 750 m on the Allegheny Plateau in Garrett County, the highest and coldest part of Maryland. Northwest winds that have crossed the Great Lakes are forced up the plateau and drop their snow here, about 230 cm in an average winter. Winter afternoons average about 3°C and nights about −7°C. Summer is mild, with afternoons near 25°C and nights near 14°C, and Deep Creek Lake nearby draws visitors from Washington and Baltimore. About 1410 mm of precipitation falls in a year. Spring comes late, and frost can catch gardens in May. Winter driving and heating costs are the things to weigh.",
-  "whyDistinct": "High elevation + Great Lakes moisture channel + enclosed valleys = disproportionate snow and cold for the Mid-Atlantic seaboard.",
+  "summaryShort": "Maryland’s high, snowy corner: a small railroad town in an Allegheny valley where about 266 cm of snow falls in an average winter and July nights cool to 15 °C.",
+  "summaryImmersive": "Oakland keeps a winter that most of Maryland never sees. The town sits in a small valley at an elevation of about 747 m in Garrett County, and when cold northwest winds carry Great Lakes moisture up onto the Allegheny highland, they drop it here as snow: about 266 cm a year at the town’s weather station (1991–2020), though recent winters have brought less. Winter afternoons average near 3 °C and nights near −6.5 °C, and still, clear nights can go far lower; the state’s record low, −40 °C, was read here on 13 January 1912. The same height gives soft summers, with afternoons near 25 °C and nights near 14 °C, which filled railroad hotels in the 1870s and now fill lake houses around Deep Creek. The price is a short growing season, with freezes into May and back by early October, and storms that can shut the roads and cut the power.",
+  "whyDistinct": "Two things stack up here: height and exposure. Air crossing the Great Lakes on northwest winds picks up moisture, then has to climb the Allegheny highland, and it cools and snows as it rises. That gives Oakland about 266 cm of snow a year, against about 73 cm at Cumberland, some 61 km to the east-northeast and more than 500 m lower, and about 49 cm at Baltimore’s airport (all 1991–2020 normals). The valley adds a second effect. On calm nights cold air settles in low ground, which fits a record low of −40 °C in town and the northern bog plants of the Cranesville “frost pocket” about 15 km away. How much colder one hollow is than the next slope has not been measured here.",
   "climate": {
    "tempHighC": [
     1,
@@ -71,81 +70,98 @@
     100
    ],
    "snowCm": [
-    55,
-    45,
-    35,
-    12,
+    76.7,
+    55.9,
+    49.8,
+    9.4,
     0,
     0,
     0,
     0,
     0,
-    5,
-    25,
-    50
+    4.1,
+    16.3,
+    54.4
    ],
    "annualPrecipMm": 1185,
    "frostFreeDays": 145,
-   "hardinessZone": "5b"
+   "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Loam on glacial till and sandstone residuum",
+   "texture": "Stony loams weathered from acid sandstone and shale on the ridges (Dekalb and Cookport series), with silty, slowly draining colluvium on lower ground (Brinkerton series)",
    "drainage": "moderate",
    "phRange": [
-    5,
-    6.5
+    4.5,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Drainage changes quickly with the slope. The Dekalb series, from acid sandstone, is moderately deep and excessively drained; the Cookport series is moderately well drained above a dense fragipan; the Brinkerton series, in material washed down from acid gray shale and siltstone, is very deep and poorly drained. All three are mapped in Maryland, but no soil map of the town itself was opened. The pH range is an editor’s estimate from those acid parent rocks, so test before planting or liming."
   },
   "growability": {
    "score": 60,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Hay",
-    "Cool-season vegetables",
-    "Apples",
-    "Maple"
+    "Hay and pasture grasses",
+    "Potatoes",
+    "Buckwheat",
+    "Cabbage, kale and other cool-season vegetables",
+    "Peas and lettuce into early summer",
+    "Snap beans and summer squash planted after the May frosts",
+    "Sugar maple"
    ],
    "tricky": [
-    "Warm-season corn without GDD"
-   ]
+    "Tomatoes, peppers and melons, which get only about 1,310 growing degree days (base 10 °C)",
+    "Early-blooming peaches, apricots and cherries, with a median last freeze on 6 May",
+    "Anything planted in a low hollow, where late frost lingers"
+   ],
+   "orchard": "Late frost is the limit. The station’s median last spring freeze falls on 6 May and one year in ten it comes on or after 23 May (1991–2020), so choose late-blooming apples, plant them on a slope with somewhere for cold air to drain, and expect to lose some crops. The 2023 USDA map shades the town zone 6a.",
+   "homeGarden": "Plan on about five months between freezes: the station’s median season runs from 6 May to 9 October, about 156 days (1991–2020), and the grid gives 161. Summers are mild and moist, with about 391 mm of rain from June to August, so cabbages, potatoes, peas and greens do well. Start tomatoes indoors and choose early kinds."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Rain is spread through the year and the longest dry spell of an average year is about 12 days, but autumn drought can open a window: Garrett County banned outdoor burning on 24 October 2024 with the whole county in extreme drought. EPA expects drier summer and autumn soils in Maryland."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Youghiogheny at Oakland peaked in November 1985 just below its 1941 record, and Maryland declared a state of emergency for Garrett and Allegany counties after the floods of 13 May 2025, which hit the Georges Creek towns to the east hardest. EPA expects heavier downpours and more winter and spring flooding."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "A wet place that still runs short: the state put Garrett County under a drought watch on 23 July 2024, Oakland had restricted some uses by November 2024 after its reservoir fell critically low, and USDA named the county a primary disaster area for severe drought in April 2026. EPA expects more summer and autumn drought."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No days above 35 °C in an average year of the grid record, and the station’s 1991–2020 normals give about 1.2 days a year at 32.2 °C or more. The hot summer of 2024 had 11 such days, and the record is 38.3 °C, on 7 August 1918. EPA expects temperatures to keep rising in Maryland."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −20.8 °C, and about six mornings a year fall to −17.8 °C or below (1991–2020). The station read −30.6 °C on 31 January 2026; its record, −40 °C on 13 January 1912, is also Maryland’s."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke arrives mainly from distant fires. In June 2023 smoke from Canada fouled Maryland’s air, worst on 6–8 and 28–30 June. No long count of smoke days for Oakland was found, so the trend is uncertain."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Heavy, wet snow is the main threat. Sandy left about 61 cm on the ground at the station by 31 October 2012 and cut power to about 80% of the county; January 2016 brought about 93 cm in two days. An F3 tornado killed one person in Loch Lynn Heights on 19 May 1967, and hail about 5 cm across fell between McHenry and Bittinger on 7 August 2023."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town lies on gentle valley ground. The risk is on the steep sides of the county’s narrow river valleys, which can drop as much as 550 m below the ridges; no recorded slide in Oakland was found for this profile."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland at an elevation of about 747 m, on water that drains to the Mississippi rather than Chesapeake Bay; no coastal exposure."
    }
   },
   "scores": {
@@ -157,105 +173,1095 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "lake-house buyers",
+   "snow-loving households",
+   "small county seat with a hospital",
+   "cool summers",
    "remote workers"
   ],
   "travelFit": [
-   "Wisp Resort",
-   "Autumn Glory"
+   "downhill skiing at Wisp",
+   "Deep Creek Lake",
+   "waterfalls and old hemlocks",
+   "expert whitewater",
+   "autumn color"
   ],
-  "whoWouldLove": "Mid-Atlantic residents who want real ski-adjacent winters.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "People who want a real winter and a cool summer without leaving Maryland, who ski, paddle, fish or hunt, and who are happy with a town of fewer than 2,000 people where the hospital and the courthouse are close by.",
+  "whoMightNot": "Anyone who dislikes shoveling from November to April, long mountain drives or power cuts, cooks wanting ripe melons and peaches from the garden, and buyers on local wages facing a housing market shaped by the lake.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 36,
-   "accessFriction": 56,
+   "costPressure": 52,
+   "accessFriction": 48,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Oakland",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Garrett County, Maryland (housing units, vacancy, roads, airport)",
+     "url": "https://en.wikipedia.org/wiki/Garrett_County,_Maryland"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Garrett County Commissioners — affordable housing initiatives, March 2023 (search result)",
+     "url": "https://www.garrettcountymd.gov/commissioners/communications/news/2023-03/county-commissioners-explore-affordable-housing"
+    },
+    {
+     "label": "Wikipedia — Morgantown Municipal Airport",
+     "url": "https://en.wikipedia.org/wiki/Morgantown_Municipal_Airport"
     }
-   ]
-  }
+   ],
+   "note": "Garrett Regional Medical Center, a full member of the WVU Health System, is in town. The county’s own airport handles general aviation; the nearest scheduled service found is at Morgantown, about 51 km west-northwest in a straight line, where one subsidized airline flies. Snow and mountain roads slow every trip. County figures put the average home price in 2022 at more than nine times median household income, probably pulled up by lake property, and 35% of the county’s housing units were vacant at the 2020 census. The access and cost scores are editorial estimates from these facts."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "canaan-valley-wv",
+    "label": "Canaan Valley, WV",
+    "note": "To the south, across the West Virginia line, at an elevation of about 980 m: a little colder and wetter, with about 146 frost-free days against 161 and about 1,529 mm of precipitation a year against 1,412 mm."
+   },
+   {
+    "placeId": "morgantown-wv",
+    "label": "Morgantown, WV",
+    "note": "About 53 km west-northwest and more than 450 m lower: summer afternoons near 28 °C rather than 25 °C, and about 185 frost-free days rather than 161."
+   },
+   {
+    "label": "Cumberland, MD",
+    "note": "About 61 km east-northeast in the Potomac valley. Its station, at an elevation of about 222 m, averages 30.6 °C on July afternoons against 27.2 °C at Oakland’s, and about 73 cm of snow a year against 266 cm (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Oakland",
+    "role": "hub",
+    "population": "1,851 (2020)",
+    "note": "County seat of Garrett County, incorporated in 1862, with the courthouse, the hospital and a restored 1884 railroad station."
+   },
+   {
+    "name": "Mountain Lake Park",
+    "role": "town",
+    "population": "2,147 (2020)",
+    "note": "About 3 km east-southeast; the county’s largest town, founded in 1881 as a Chautauqua resort, with more than 60 original buildings still standing."
+   },
+   {
+    "name": "Loch Lynn Heights",
+    "role": "town",
+    "population": "493 (2020)",
+    "note": "About 3 km southeast, next to Mountain Lake Park; struck by a deadly F3 tornado on 19 May 1967."
+   },
+   {
+    "name": "Deer Park",
+    "role": "village",
+    "population": "303 (2020)",
+    "note": "About 7 km east-northeast; the B&O’s resort hotel opened here on 4 July 1873, and a few of its cottages remain."
+   },
+   {
+    "name": "McHenry",
+    "role": "resort",
+    "note": "About 17 km north-northeast at the northern end of Deep Creek Lake, with the Wisp ski area, Garrett College and the county airport nearby."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Muddy Creek Falls at Swallow Falls State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 10 km north, on the Youghiogheny. A short trail passes the 16 m falls, Maryland’s highest free-falling waterfall, and a stand of hemlocks, some more than 300 years old."
+   },
+   {
+    "label": "Ski or snowboard at Wisp Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "On Marsh Mountain near McHenry, about 17 km north-northeast. It opened in the winter of 1955–56 and is Maryland’s downhill ski resort; check the resort’s own snow report before driving."
+   },
+   {
+    "label": "Get out on Deep Creek Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "A reservoir about 19 km long with 111 km of shoreline, finished in 1925. Deep Creek Lake State Park, on the northeast side, has the public access for swimming, boating and fishing."
+   },
+   {
+    "label": "Look for northern bog plants at Cranesville Swamp",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A Nature Conservancy preserve about 15 km north-northwest on the West Virginia line, where a natural frost pocket shelters sundew, sphagnum and American larch."
+   },
+   {
+    "label": "Visit the Oakland B&O Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The 1884 Queen Anne station with its domed round tower, run by the Garrett County Historical Society; a 1920 steam locomotive stands outside and trains still pass behind."
+   },
+   {
+    "label": "Hike to Hoye-Crest, Maryland’s high point",
+    "kind": "vista",
+    "season": "summer to autumn",
+    "note": "The trail starts from U.S. Route 219 in West Virginia and climbs about 1.6 km each way to an elevation of about 1,024 m on Backbone Mountain, about 21 km south-southwest of town. The summit is on private land, so keep to the path."
+   },
+   {
+    "label": "Come for the Autumn Glory Festival",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "Oakland’s October festival grew from turkey dinners put on by local growers, and it hosts state banjo, fiddle and mandolin championships."
+   }
+  ]
  },
  "experience": {
-  "feel": "Oakland feels like the high, cold corner of Maryland: at about 750 m on the Allegheny Plateau, it collects more snow than anywhere else in the state as air rises over the mountains, keeps cool summer nights around Deep Creek Lake, and has winters that look more like New England's than Baltimore's.",
+  "feel": "Cool, damp and high. The station records 2.5 cm or more of snow on the ground on about 42 days a year (2008–2025), July afternoons average only 26 °C with nights near 15 °C, and about 1,412 mm of rain and melted snow is spread through every month, with May the wettest.",
   "seasons": {
-   "winter": "Proper winter, unusual for Maryland: afternoons near 3°C, nights near −7°C, and frequent snow as northwest winds carry Great Lakes moisture up the plateau.",
-   "spring": "Cool and slow, with afternoons averaging 15°C and frost possible through May in the valley bottoms.",
-   "summer": "Afternoons hold near 25°C and nights drop to about 14°C, which is why families from Baltimore and Washington have long spent summers on this plateau.",
-   "autumn": "Color peaks around the second week of October, when the town holds its Autumn Glory festival. Afternoons average 16°C."
+   "winter": "Afternoons average near 3 °C and nights near −6.5 °C. The station averages about 77 cm of snow in January alone and about 266 cm for the year (1991–2020), some of it in short, heavy bursts behind cold fronts, and about 35 days a year stay at or below freezing all day.",
+   "spring": "Slow and wet. Afternoons climb from about 9 °C in March to 20 °C in May, about 50 cm of snow still falls in an average March, and the station’s median last freeze waits until 6 May. May is the wettest month, with about 154 mm.",
+   "summer": "Afternoons hold near 25 °C and nights fall to about 14 °C, with only about one day a year at 32.2 °C or more (1991–2020). Humidity stays near 79%, and thunderstorms can bring down trees and power lines, as on 7 August 2023 around McHenry and Accident.",
+   "autumn": "September afternoons near 22 °C ease to about 10 °C in November. The median first freeze comes on 9 October, the month of the Autumn Glory festival, and snow usually begins in November, though Sandy buried the town in the last days of October 2012."
   },
-  "travelerFit": "People come for Deep Creek Lake in summer, the Wisp ski area in winter, Swallow Falls State Park, and autumn color.",
-  "residentFit": "A small county seat with a lake economy next door. It suits remote workers and retirees who want four seasons, the snowy one included.",
-  "texture": "Snow and cold are the main costs, and the storms can be heavy: Sandy in 2012 fell here as deep, wet snow that cut power for days."
+  "travelerFit": "Skiers head for Wisp and summer visitors for Deep Creek Lake, both north of town. Oakland itself offers a railroad museum and a historic district, with waterfalls, old hemlocks, bogs and hard whitewater on the Youghiogheny close by.",
+  "residentFit": "It suits people who like a small county seat with a hospital, cool summers and long snowy winters, and who keep a well-equipped car and a backup source of heat. Jobs lean on tourism, logging and farming, and prices around the lake probably weigh on housing.",
+  "texture": "The cold that keeps summer pleasant also shortens the garden season and lengthens the drive. Winters vary a great deal: the station’s daily record adds up to about 523 cm of snow in 1995–96 and about 93 cm in 2019–20. All twelve winters from 2014–15 to 2025–26 add up to less than the 266 cm average, though some days are missing, so expect less than the average suggests and plan for the odd big year."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Oakland 2 SE",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily USC00186620 (Oakland 1 SE, 0.4 km, 30 overlapping years); no correction needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Oakland 1 SE (USC00186620)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00186620.csv",
+    "note": "Snowfall about 266 cm a year, 77 cm in January; precipitation about 1,290 mm; July high 27.2 °C."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Oakland 1 SE",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00186620.csv",
+    "note": "Median last spring freeze 6 May, first autumn freeze 9 October, median season 156 days; 1.2 days at 32.2 °C or more."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Oakland 1 SE (daily observations since 1893)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "note": "Record low −40 °C on 13 January 1912; Sandy, January 2016 and 2026 readings; season snow totals."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Sines Deep Creek (USC00188315)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00188315.csv",
+    "note": "Elevation about 622 m; July low 13.4 °C."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Cumberland 2 (USC00182282)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00182282.csv",
+    "note": "July high 30.6 °C; snowfall about 73 cm a year."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Baltimore–Washington airport (USW00093721)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093721.csv",
+    "note": "Snowfall about 49 cm a year."
+   },
+   {
+    "label": "National Weather Service — Storm Data, January 2021 (Great Lakes moisture and upslope snow in Garrett County)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/lwx/stormdata/2021/January2021.pdf"
+   },
+   {
+    "label": "National Weather Service — Storm Data, December 2022 (ice storm in the Allegheny highlands)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/lwx/stormdata/2022/Dec%202022.pdf"
+   },
+   {
+    "label": "National Weather Service — Storm Data, August 2023 (wind and hail in Garrett County)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/lwx/stormdata/2023/Aug%202023.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maryland and D.C.",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png",
+    "note": "Oakland area shaded 6a, with a small patch of 5b in the county’s far south."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Maryland (EPA 430-F-16-022, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf"
+   },
+   {
+    "label": "Wikipedia — Oakland, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oakland,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Garrett County, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garrett_County,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow (Lake Erie remnants reaching Garrett County)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Sandy in Maryland and Washington, D.C.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Sandy_in_Maryland_and_Washington,_D.C."
+   },
+   {
+    "label": "Wikipedia — 1985 Election Day floods (Youghiogheny peak at Oakland)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1985_Election_Day_floods"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (Maryland smoke days)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Cranesville Swamp Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cranesville_Swamp_Preserve"
+   },
+   {
+    "label": "Wikipedia — Backbone Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Backbone_Mountain"
+   },
+   {
+    "label": "Wikipedia — Hoye-Crest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoye-Crest"
+   },
+   {
+    "label": "Wikipedia — Youghiogheny River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Youghiogheny_River"
+   },
+   {
+    "label": "Wikipedia — Deep Creek Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deep_Creek_Lake"
+   },
+   {
+    "label": "Wikipedia — Deep Creek Lake State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deep_Creek_Lake_State_Park"
+   },
+   {
+    "label": "Wikipedia — Swallow Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swallow_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Savage River State Forest (logging, 1906 gift)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Savage_River_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Wisp Ski Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wisp_Ski_Resort"
+   },
+   {
+    "label": "Wikipedia — Oakland station (Maryland)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oakland_station_(Maryland)"
+   },
+   {
+    "label": "Wikipedia — Baltimore and Ohio Railroad (opening dates west of Cumberland)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baltimore_and_Ohio_Railroad"
+   },
+   {
+    "label": "Wikipedia — Hoye Site (Sang Run)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoye_Site"
+   },
+   {
+    "label": "Wikipedia — Deer Park Hotel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deer_Park_Hotel"
+   },
+   {
+    "label": "Wikipedia — Frances Cleveland (honeymoon at Deer Park)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frances_Cleveland"
+   },
+   {
+    "label": "Wikipedia — Mountain Lake Park, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Lake_Park,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Loch Lynn Heights, Maryland (1967 tornado)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Loch_Lynn_Heights,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Deer Park, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deer_Park,_Maryland"
+   },
+   {
+    "label": "Wikipedia — McHenry, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McHenry,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Garrett College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garrett_College"
+   },
+   {
+    "label": "Wikipedia — WVU Medicine (Garrett Regional Medical Center)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/WVU_Medicine"
+   },
+   {
+    "label": "USDA NRCS — Dekalb official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEKALB.html"
+   },
+   {
+    "label": "USDA NRCS — Cookport official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/COOKPORT.html"
+   },
+   {
+    "label": "USDA NRCS — Brinkerton official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BRINKERTON.html"
+   },
+   {
+    "label": "Garrett County — Burn ban instituted, October 2024 (search result)",
+    "kind": "other",
+    "url": "https://garrettcountymd.gov/emergency-management/news/2024-10/burn-ban-instituted"
+   },
+   {
+    "label": "Garrett County — USDA designates county primary natural disaster area, April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.garrettcountymd.gov/news/2026-04/usda-designates-garrett-county-primary-natural-disaster-area-following-severe-drought"
+   },
+   {
+    "label": "Maryland Department of the Environment — drought watch for western Maryland, 23 July 2024 (search result)",
+    "kind": "other",
+    "url": "https://news.maryland.gov/mde/?p=4153"
+   },
+   {
+    "label": "Maryland Department of the Environment — drought watches and warnings, 18 November 2024, with Oakland’s water restrictions (search result)",
+    "kind": "other",
+    "url": "https://news.maryland.gov/mde/2024/11/18/maryland-department-of-environment-expands-drought-watches-and-warnings-across-the-state"
+   },
+   {
+    "label": "Maryland Department of Emergency Management — state of emergency after western Maryland flooding, 16 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://news.maryland.gov/mdem/2025/05/16/governor-moore-declares-state-of-emergency-in-response-to-historic-flooding-in-western-maryland/"
+   },
+   {
+    "label": "Maryland Association of Counties — origins of the Autumn Glory festival (search result)",
+    "kind": "other",
+    "url": "https://conduitstreet.mdcounties.org/2024/09/26/fun-fact-which-countys-fall-festival-started-out-57-years-ago-with-a-turkey-dinner/"
+   },
+   {
+    "label": "Town of Oakland — events (Autumn Glory and state music championships) (search result)",
+    "kind": "other",
+    "url": "https://www.oaklandmd.gov/events"
+   },
+   {
+    "label": "Wikimedia Commons — File:Deep Creek Lake State Park in Maryland.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Deep_Creek_Lake_State_Park_in_Maryland.jpg"
+   },
+   {
+    "label": "WVU Medicine — Garrett Regional Medical Center officially joins WVU Medicine (search result)",
+    "kind": "other",
+    "url": "https://wvumedicine.org/news/article/garrett-regional-medical-center-officially-joins-wvu-medicine"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Oakland 1 SE station 0.4 km away (30 overlapping years) with no correction needed. The grid is about 9% wetter than the station’s 1991–2020 normal (1,412 mm against about 1,290 mm a year); the periods and methods differ. Snowfall, freeze dates and cold-morning counts come from the station’s 1991–2020 normals, and single events from its daily record. Upslope snow with Great Lakes moisture is documented by the Weather Service; that cold air pools in particular hollows is supported by the Cranesville frost pocket and a two-station comparison, not by a dedicated survey. The Köppen class Dfb follows from a January mean of about −3.2 °C on the grid, close to the −3 °C boundary some authors use; the station’s normal is about −2.5 °C. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night (−20.8 °C), which is near the warm edge of 6a. The soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, the 2024 and 2026 drought actions, the May 2025 flood emergency, housing figures and festival details rest on search results rather than opened pages. Snow totals for single winters are sums of the daily record; 2023–24 and 2024–25 have the most missing days, so their true totals are higher.",
   "climateChange": {
-   "outlook2050": "Wetter springs; shorter snow season.",
-   "outlook2100": "Hardiness zone migration upward.",
+   "outlook2050": "EPA expects Maryland’s annual precipitation and heavy downpours to keep rising through this century, with the increase mostly in winter and spring, and snow melting earlier. For Oakland that points to wetter winters and springs, though no downscaled projection for the town is used here. EPA also notes that western Maryland is the exception to a state that has warmed more than most of the nation over the past century.",
+   "outlook2100": "Over the longer run EPA expects warmer temperatures to dry the soil in summer and autumn, so that flooding intensifies in winter and spring and drought in summer and autumn. A town that already saw its reservoir run low in the dry autumn of 2024 has reason to plan for both. How much snow the plateau will lose is not projected here.",
    "keyShifts": [
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the eastern United States is up more than 25% since 1958 (EPA)."
+    },
+    {
+     "variable": "Winter and spring precipitation",
+     "direction": "up",
+     "note": "EPA expects increases in winter and spring and little significant change in summer and autumn."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "Earlier snowmelt and more evaporation are expected to dry soils and intensify drought (EPA)."
+    },
+    {
+     "variable": "Summer afternoons and January nights",
+     "direction": "mixed",
+     "note": "No measurable change between the 1991–2020 and 1996–2025 averages in the grid record; the two periods overlap heavily."
     }
    ],
-   "resilienceNote": "Lake tourism economy sensitive to winter reliability."
-  }
- },
- "history": {
-  "why": "Garrett County is Maryland’s roof. Oakland sits at 750 m on a plateau that catches Great Lakes moisture on northwest flow and pools cold in glade valleys. Baltimore’s winter is a rumor here. Deep Creek Lake adds local humidity and a breeze, not a true marine climate. Summer is the Mid-Atlantic escape hatch: mild enough to sell lake houses. Spring is late for growers. Snow and frost, not humidity, are the identity that the rest of the state underestimates.",
-  "immersive": "Oakland smells like wet hay and coal-train iron on a still evening. In January the plateau can look Adirondack: hemlock, barn roofs, and a sky that means business. Deep Creek’s water stays open later than the fields, throwing a little steam toward Wisp’s slopes. Summer nights drop enough that blankets make sense after a day that never quite reached the 30s. Fog fills the Youghiogheny glades at dawn, then burns to a hard highland light. The county seat is small, brick, and windy at the corners, with a railroad station that still seems to be waiting for the B&O hotel crowd.",
-  "feel": "Oakland feels like a mountain refuge on the roof of Maryland. The little county seat, with its Queen Anne-style railway station and Victorian houses, sits at about 750 m on a high plateau of the Allegheny Mountains, among hay meadows, Amish farms and forests near the shores of Deep Creek Lake. It is far colder and snowier than the rest of Maryland: winters are long and white, summers cool and green, with refreshing nights that once drew wealthy families escaping the heat of Washington and Baltimore.",
-  "seasons": {
-   "winter": "Cold, snowy and properly mountainous — afternoons near 3°C, nights near −7°C, and enough snow for a ski resort, with lake-effect bands from Lake Erie occasionally reaching this far and upslope storms piling more on the plateau. Cold air pools in the valleys on calm nights, and the county regularly records Maryland's lowest temperatures. Deep Creek Lake freezes hard enough for ice fishing.",
-   "spring": "Late and muddy — afternoons warming from about 8°C in March to 21°C by late May, with snow possible into April and frost into May. The hay meadows green up slowly, wildflowers bloom in the forests, and the waterfalls at Swallow Falls are at their fullest.",
-   "summer": "Cool for Maryland — afternoons near 25°C, nights around 14°C, and refreshing evenings that have drawn visitors from the hot cities since the 1800s. Thunderstorms build over the mountains in the afternoons, and Deep Creek Lake fills with boaters and swimmers.",
-   "autumn": "Early and brilliant — September afternoons near 22°C cooling to about 10°C by November, frost arriving by early October, and the forests and meadows turning red and gold weeks before the lowlands. Showers come often, and the first snow can fall in late October."
+   "resilienceNote": "Height keeps heat rare: even in 2024, a hot summer here, the station had 11 days at 32.2 °C or more. The weak points are power and roads in wet snow or ice, a small town reservoir in drought, and a winter economy that depends on cold enough weather at one ski hill."
   },
-  "residentFit": "It suits families, skiers and lake-house owners who want real snowy winters and cool summers in the mountains, and who can manage long, icy drives, a small-town economy and the occasional heavy storm.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Cumberland (≈60 km NE, ≈550 m lower)",
-    "note": "Down in the Potomac valley, summer afternoons run about 5°C hotter, and the town gets a fraction of Oakland's snow."
+    "id": "where-the-snow-comes-from",
+    "title": "Where the snow comes from",
+    "paragraphs": [
+     "Oakland’s snow is made by wind direction and slope. The Weather Service’s account of 20 January 2021 shows the pattern: a strong cold front passed, cold air and moisture from the Great Lakes made the atmosphere unstable, and flow up the mountains wrung out a burst of heavy snow, about 10 to 20 cm in Garrett County, much of it in a short time. Four days earlier a similar front had left about 8 to 13 cm along and west of the Allegheny Front.",
+     "Lake Erie lies too far away for steady lake-effect bands, but remnants of them have been seen as far south as Garrett County. Coastal storms add the biggest single falls. The station measured about 93 cm over 23–24 January 2016, and depth on the ground reached about 104 cm, equal to its peak in January 1996.",
+     "The average hides a wide range. The 1991–2020 normal is about 266 cm a year, with about 39 days of measurable snowfall. The station’s daily record adds up to about 523 cm in 1995–96, and about 93 cm in 2019–20. The twelve winters from 2014–15 to 2025–26 each add up to between about 81 and 246 cm, all below the normal, although a few have gaps. Ice is part of winter too: on 14–15 December 2022 the Allegheny and Potomac highlands took about 6 to 19 mm of it, with trees and power lines down."
+    ]
    },
    {
-    "label": "Deep Creek Lake & Wisp (≈15 km N, ≈150 m higher)",
-    "note": "Around the lake and the ski resort, winters are snowier still, and the lake moderates temperatures slightly."
+    "id": "cold-hollows",
+    "title": "Cold hollows and northern bogs",
+    "paragraphs": [
+     "On still, clear nights, cold air drains downhill and gathers in low ground, and Oakland lies in a small valley. On 13 January 1912 the station read −40 °C, which is still Maryland’s record low. It is not only an old story: the thermometer fell to −30.6 °C on 31 January 2026.",
+     "Two weather stations hint at how much the ground matters. Sines Deep Creek, about 12 km north, sits more than 100 m lower than Oakland’s station, yet its July nights average 13.4 °C against 15.8 °C, and its January nights −8.6 °C against −7.6 °C (1991–2020 normals). Lower ground would normally be warmer. Pooled cold air is a likely reason, but July afternoons there run about 1 °C cooler too, so differences in site and observing time probably play a part.",
+     "Plants record the same thing. Cranesville Swamp, about 15 km north-northwest on the West Virginia line, lies in a natural bowl described as a frost pocket, and it holds sphagnum, round-leaved sundew and the southernmost natural stand of American larch. The preserve was among the first National Natural Landmarks, designated in October 1964."
+    ]
+   },
+   {
+    "id": "water-on-the-western-side",
+    "title": "Water on the far side of the divide",
+    "paragraphs": [
+     "Rain that falls on Oakland does not go to Chesapeake Bay. The Eastern Continental Divide runs along parts of Backbone Mountain, and the country west of it drains by the Youghiogheny, north past Oakland into Pennsylvania and on to the Monongahela and the Mississippi system. It is the only part of Maryland that does. In 1976 the state gave about 34 km of the river special protection as a scenic and wild river.",
+     "About 1,412 mm of precipitation in an average year sounds like security, and no month averages less than 90 mm. Even so, the state declared a drought watch for Garrett, Allegany and Washington counties on 23 July 2024 and asked people to save water, and by late October the whole county was in extreme drought. By November, a state release says, Oakland had restricted some water uses because the reservoir it relies on was critically low. August to October 2025 was drier still, with about 132 mm at the station, the least for those months in any year with near-complete records since 1991.",
+     "Too much water is the more familiar trouble. In the floods of November 1985 the Youghiogheny at Oakland crested just below the record set in 1941. In May 2025 the state declared an emergency for Garrett and Allegany counties; the worst damage was along Georges Creek to the east, while Oakland’s station logged about 47 mm over the mornings of 14 and 15 May."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Oakland is where Maryland reaches up into the Appalachian winter. The town sits at an elevation of about 747 m, high enough that summer afternoons average near 25 °C and winter nights near −6.5 °C. Northwest winds bring moisture from the Great Lakes, and the climb onto the Allegheny highland turns it into snow, about 266 cm in an average year at the station. On calm nights the valley floor collects cold air, so frost lingers into May and returns by early October. The same coolness drew the railroad’s summer guests in the 1870s and draws lake visitors today, while snow, ice and distance remain the cost of living here all year.",
   "history": [
-   "On 2 June 1886, President Grover Cleveland married 21-year-old Frances Folsom in the Blue Room of the White House — the only president ever to marry in the executive mansion. The newlyweds slipped away for their honeymoon to Deer Park, a resort in the cool mountains of western Maryland, just outside Oakland, where the Baltimore and Ohio Railroad had built a grand hotel to lure wealthy city dwellers into the hills. Reporters followed them, hiding in the bushes and watching the cottage through binoculars, much to the president's irritation. Cleveland was neither the first nor the last president to vacation in the area: Grant, Benjamin Harrison and McKinley also came to escape the summer heat.",
-   "The high valley where Oakland stands was known as the Glades, a land of meadows and forests used for hunting by Native peoples and later settled by farmers in the early 1800s. In 1849 the land was laid out for a town in anticipation of the Baltimore and Ohio Railroad, which reached it in 1851 after a difficult climb over the Allegheny Front. The town was named Oakland for its oak trees. When Maryland created Garrett County in 1872, it was named after the railroad's president, John W. Garrett, and Oakland became its seat.",
-   "The railroad turned Oakland into a summer resort, and grand hotels sprang up near the station. The resort era faded in the early twentieth century, and the big hotels were torn down. In 1925 a power company dammed Deep Creek, creating Deep Creek Lake, now the largest lake in Maryland and the centre of a resort area of vacation homes, boating and skiing. Oakland itself remains a small county seat with a restored 1884 railroad station, a reminder of the days when presidents came to the mountains for their health."
+   "People lived along the Youghiogheny long before there was a town. The Hoye Site at Sang Run, on the east bank of the river, was occupied from the Archaic period onward and held a Monongahela village between about 1000 and 1500 AD, the southernmost late prehistoric village known in the river’s drainage. The river’s name is a Lenape word meaning a stream that flows in a contrary direction.",
+   "Oakland was founded in 1851, as the Baltimore and Ohio Railroad pushed west over the mountains; the line opened to Piedmont in July 1851 and to Fairmont in June 1852. The town was incorporated in 1862. In 1872 Garrett County was carved out of Allegany County, the last county formed in Maryland, and named for the railroad’s president, John Work Garrett, with Oakland as its seat. An Amish community in the area dates back to 1850.",
+   "The railroad then sold the mountain air. It opened a resort hotel at Deer Park in 1873 and a large one in Oakland later that decade, then put up the present station in 1884 to support the district as a resort. The trade faded after 1900, and Oakland’s hotel was torn down in the early twentieth century. Passenger trains returned briefly with Amtrak’s Shenandoah between 1976 and 1981; the town bought the station in 1998 and it is now a museum.",
+   "Timber and coal paid the other bills. By the early 1900s narrow-gauge railroads had helped strip nearly all of the county’s forest within about twenty years, and fires followed in the slash. In 1906 John and Robert Garrett gave the state about 776 ha of land, the start of Maryland’s state forests. Today tourism, logging and farming carry much of the economy, and the county’s population slipped from 30,097 in 2010 to 28,806 in 2020."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Presidents and a dam",
   "deep": [
-   "The Oakland station, built by the B&O in 1884 in the Queen Anne style, with its curved bell-shaped tower, is one of the oldest surviving railroad stations in the country. It served passengers until the 1970s and is now a museum. The trains still rumble past on the tracks behind it.",
-   "In 1918 and again in 1921, three of the most famous men in America — Henry Ford, Thomas Edison and Harvey Firestone — camped at Swallow Falls, near Oakland, on one of their annual road trips, which they called the Vagabonds' tours. They slept in tents and posed for photographers around the campfire. Swallow Falls State Park, with its waterfalls and old-growth hemlocks, is now one of the most popular parks in Maryland.",
-   "Deep Creek Lake was created by the Youghiogheny Hydro-Electric Company to generate electricity. The lake, about 20 km long, drowned farms and valleys, and the shoreline was gradually developed with vacation homes. Wisp, a ski resort on the lake's edge, opened in 1955 and is the only ski area in Maryland.",
-   "Garrett County is the snowiest county in Maryland, with some areas averaging well over 2 m of snow a year. The cold has made it a destination for winter sports, and for summer visitors escaping the heat of Baltimore and Washington, who have been coming to these mountains for more than 150 years."
+   "President Grover Cleveland married Frances Folsom in the White House on 2 June 1886, and the couple then left for Deer Park, about 7 km from Oakland. Reporters followed them and intruded on the honeymoon. Presidents Ulysses S. Grant and Benjamin Harrison also stayed at the Deer Park Hotel, and four presidents, Garfield among them, attended St. Matthew’s Episcopal Church in Oakland, now known as the Church of Presidents. The hotel closed after the Depression began and was razed in 1944.",
+   "In the summers of 1918 and 1921 Henry Ford, Thomas Edison and Harvey Firestone were among the visitors to the woods north of town, camping at Muddy Creek Falls. The naturalist John Burroughs, who died in March 1921, is also named among the campers. The land was already public, part of the Garrett brothers’ gift of 1906. The Civilian Conservation Corps developed it in the 1930s into what became Swallow Falls and Herrington Manor state parks.",
+   "Mountain Lake Park, next door to Oakland, began in 1881 as a summer community modeled on Chautauqua, New York, with religious restrictions written into its deeds. For about three decades it drew crowds and speakers such as William Howard Taft and William Jennings Bryan. Its 5,000-seat amphitheater was pulled down in the 1940s and the lumber went into houses, but more than 60 of the original buildings remain.",
+   "Deep Creek Lake is not a natural lake. The Youghiogheny Hydroelectric Company began damming Deep Creek in 1923, and the power plant started up on 26 May 1925. The state bought the lake from the Pennsylvania Electric Company in 2000. Wisp opened on the slopes above it in the winter of 1955–56, giving the county a cold-season trade to match its summer one."
   ]
  },
  "hero": {
   "file": "Deep Creek Lake State Park in Maryland.jpg",
-  "alt": "Autumn forest and rocky shore at Deep Creek Lake near Oakland, Maryland"
+  "alt": "Cloudy autumn day at Deep Creek Lake State Park, north of Oakland, Maryland, in October 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter near 3 and −6.5 °C; summer near 25 and 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3.2, meanLowC -6.5; summer meanHighC 25.1, meanLowC 13.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July 26 and 15 °C, 1,412 mm a year, May wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 26, lowC 14.6; annual precipMm 1411.6; May 154.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "161 frost-free days, 1,310 growing degree days, 391 mm June to August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 161; growingDegreeDaysBase10C 1310; summer precipMm 390.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: cold January, warmest month below 22 °C, rain all year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 1.4, lowC -7.8; July highC 26, lowC 14.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year −20.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -20.8; daysAbove35C 0; longestDrySpellDays 12.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "About 266 cm of snow a year, 77 cm in January, 50 cm in March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00186620.csv",
+    "quote": "MLY-SNOW-NORMAL converted: 76.7, 55.9, 49.8, 9.4, 0 … 4.1, 16.3, 54.4 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median freezes 6 May and 9 October, one in ten 23 May, season 156 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00186620.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/06; FP10 05/23; PRBFST FP50 10/09; PRBGSL FP50 156.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "39 snowfall days; 1.2 days at 32.2 °C; 5.6 mornings at −17.8 °C; 35 days at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00186620.csv",
+    "quote": "GE001TI 39.1; TMAX GRTH090 1.2; TMIN LSTH000 5.6; TMAX LSTH032 35.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cumberland snowfall about 73 cm and July high 30.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00182282.csv",
+    "quote": "CUMBERLAND 2, elevation 222.5; snow normals sum 73.0 cm; July high 30.6 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Baltimore airport snowfall about 49 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093721.csv",
+    "quote": "BALTIMORE WASH INTL AP snow normals sum 49.1 cm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Sines Deep Creek nights 13.4 °C in July and −8.6 °C in January, at 622 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00188315.csv",
+    "quote": "SINES DEEP CREEK, elevation 621.8; July TMIN 13.4 °C, January −8.6 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Sandy depth 61 cm on 31 October 2012; about 93 cm on 23–24 January 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "quote": "2012-10-31 SNWD 610; 2016-01-23 SNOW 419; 2016-01-24 SNOW 508, SNWD 1041",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−40 °C on 13 January 1912 and −30.6 °C on 31 January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "quote": "1912-01-13 TMIN -400; 2026-01-31 TMIN -306 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "523 cm in 1995–96, 93 cm in 2019–20, every winter 2014–15 to 2025–26 below 266 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "quote": "July–June SNOW sums: 523.2; 92.7; 2014–15 on: 171, 211, 201, 236, 144, 93, 81, 147, 102, 181, 221, 246 cm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 132 mm in August–October 2025; 47 mm over 14 and 15 May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "quote": "2025 PRCP August 52, September 41, October 39 mm; 2025-05-14 366, 2025-05-15 104",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Great Lakes moisture and upslope flow bring heavy snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/lwx/stormdata/2021/January2021.pdf",
+    "quote": "Strong cold advection and moisture from the Great Lakes led to an unstable atmosphere",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Ice storm of 14–15 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/lwx/stormdata/2022/Dec%202022.pdf",
+    "quote": "Ice accumulations totaled one quarter to three quarters of an inch",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hail about 5 cm across on 7 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/lwx/stormdata/2023/Aug%202023.pdf",
+    "quote": "Two-inch diameter hail was reported between McHenry and Bittinger",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Wetter winters and springs, drier soils in summer and autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "intensify flooding during winter and spring, and drought during summer and fall",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Oakland area zone 6a, small 5b patch in the far south",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png",
+    "quote": "(map image) Garrett County shaded 6a around Oakland, a small 5b patch at the southern tip",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Oakland population 1,851; founded 1851, incorporated 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oakland,_Maryland",
+    "quote": "Oakland was founded in 1851 and was incorporated in 1862",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Buckwheat is a traditional local crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oakland,_Maryland",
+    "quote": "Garrett County's strong tradition of growing buckwheat",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The county’s west is Maryland’s only land draining to the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garrett_County,_Maryland",
+    "quote": "is the only part of Maryland within the Mississippi River drainage basin",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "35% of county housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garrett_County,_Maryland",
+    "quote": "18,407 housing units, of which 35.1% were vacant",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Morgantown has one subsidized airline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morgantown_Municipal_Airport",
+    "quote": "sees one passenger airline, United Express operated by SkyWest Airlines",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake Erie snow remnants reach Garrett County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "have been observed to reach as far south as Garrett County, Maryland",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Sandy cut power to about 80% of the county",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Sandy_in_Maryland_and_Washington,_D.C.",
+    "quote": "resulting in eighty percent of the county losing power",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "F3 tornado killed one person on 19 May 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loch_Lynn_Heights,_Maryland",
+    "quote": "On May 19, 1967, a tornado struck Loch Lynn Heights, causing one fatality",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Youghiogheny peak in November 1985 just below the 1941 record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1985_Election_Day_floods",
+    "quote": "at Oakland, just below the record set in 1941",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Worst Maryland smoke 6–8 and 28–30 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "the days with the worst air pollution (June 6–8 and 28–30)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Cranesville is a frost pocket with American larch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cranesville_Swamp_Preserve",
+    "quote": "home to the southernmost natural community of American larches",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Muddy Creek Falls 16 m, hemlocks over 300 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swallow_Falls_State_Park",
+    "quote": "stand of old hemlock trees, some more than 300 years old",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Hoye-Crest trail about 1.6 km each way, private summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoye-Crest",
+    "quote": "The distance is about one mile each way",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Station built 1884, bought by the town in 1998, now a museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oakland_station_(Maryland)",
+    "quote": "The city of Oakland bought the station in 1998",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Monongahela village about 1000 to 1500 AD",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoye_Site",
+    "quote": "southernmost late prehistoric village known in the Youghiogheny drainage area",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Forest cut within about 20 years, 1906 gift",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savage_River_State_Forest",
+    "quote": "essentially clear cut, within a 20-year period",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Line opened to Piedmont July 1851 and Fairmont June 1852",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baltimore_and_Ohio_Railroad",
+    "quote": "opened to Piedmont on July 21, 1851, and Fairmont on June 22, 1852",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Deer Park Hotel opened 4 July 1873, razed 1944",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deer_Park_Hotel",
+    "quote": "which opened for the first time on July 4, 1873",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Reporters intruded on the Clevelands’ honeymoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frances_Cleveland",
+    "quote": "closely followed by reporters who intruded on their privacy",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Mountain Lake Park modeled on Chautauqua, with deed restrictions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Lake_Park,_Maryland",
+    "quote": "after the New York model with Christian restrictions attached to each deed",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Deep Creek power plant started 26 May 1925",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Creek_Lake",
+    "quote": "became operational at 4 p.m. on May 26, 1925",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Wisp opened in winter 1955–56",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wisp_Ski_Resort",
+    "quote": "first opened up in the winter of 1955-1956",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Burn ban of 24 October 2024 in extreme drought",
+    "verdict": "supported",
+    "sourceUrl": "https://garrettcountymd.gov/emergency-management/news/2024-10/burn-ban-instituted",
+    "quote": "The entire county was in extreme drought conditions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Oakland restricted some water uses by November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://news.maryland.gov/mde/2024/11/18/maryland-department-of-environment-expands-drought-watches-and-warnings-across-the-state",
+    "quote": "restrictions on certain water uses after the reservoir it relies on reached critically low levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "County named a primary disaster area for drought, April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.garrettcountymd.gov/news/2026-04/usda-designates-garrett-county-primary-natural-disaster-area-following-severe-drought",
+    "quote": "USDA Designates Garrett County as Primary Natural Disaster Area Following Severe Drought",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "State of emergency for Allegany and Garrett after 13 May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://news.maryland.gov/mdem/2025/05/16/governor-moore-declares-state-of-emergency-in-response-to-historic-flooding-in-western-maryland/",
+    "quote": "impacts of severe weather in Allegany and Garrett Counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2022 average home price more than nine times median income",
+    "verdict": "supported",
+    "sourceUrl": "https://www.garrettcountymd.gov/commissioners/communications/news/2023-03/county-commissioners-explore-affordable-housing",
+    "quote": "the average home price in the Garrett County market was over $550,000 (median household income of $58,011 in the state counties’ association reprint)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Snow depth 2.5 cm or more on about 42 days a year, 2008–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+    "quote": "SNWD of 25 mm or more: 749 days in 18 calendar years, January–April and November–December",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "John Burroughs died in March 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Burroughs",
+    "quote": "Burroughs died on March 29, 1921, on a train near Kingsville, Ohio",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "lies to the south, with",
+    "now": "rises to the south and east, with",
+    "why": "The ridge runs southwest to northeast from Tucker County, WV to the Savage River Reservoir, so it lies east of Oakland as well as south."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 266 cm a year at the town’s weather station (1991–2020).",
+    "now": "about 266 cm a year at the town’s weather station (1991–2020), though recent winters have brought less.",
+    "why": "The normal alone overstates recent snow: the station’s daily totals for each winter from 2014–15 to 2025–26 are below it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "the state asked Garrett County to cut water use from 23 July 2024, Oakland has restricted some uses when its reservoir fell critically low, and",
+    "now": "the state put Garrett County under a drought watch on 23 July 2024, Oakland had restricted some uses by November 2024 after its reservoir fell critically low, and",
+    "why": "The July 2024 action was a watch asking for voluntary saving; the Oakland restrictions are dated by a state release of 18 November 2024."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The hot summer of 2024 had 11 such days, and the record is 38.3 °C, on 7 August 1918.",
+    "now": "The hot summer of 2024 had 11 such days, and the record is 38.3 °C, on 7 August 1918. EPA expects temperatures to keep rising in Maryland.",
+    "why": "The note gave no reason for the worsening trend."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "on 31 January and 1 February 2026",
+    "now": "on 31 January 2026",
+    "why": "The station entered identical highs and lows on both days, so this is better treated as one event."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "fell near McHenry on",
+    "now": "fell between McHenry and Bittinger on",
+    "why": "Storm Data places the 5 cm hail between McHenry and Bittinger."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "shaped by lakefront second homes",
+    "now": "shaped by the lake",
+    "why": "No source found gives a share of second homes; only the vacancy rate and average price are sourced."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a figure pulled up by the lake, and",
+    "now": "probably pulled up by lake property, and",
+    "why": "The cause is an inference, not a statement in the county notice."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "and lakefront demand weighs on housing",
+    "now": "and prices around the lake probably weigh on housing",
+    "why": "Inference now marked as one."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Winters vary a great deal: the station’s daily record adds up to about 523 cm of snow in 1995–96 and about 93 cm in 2019–20, so neither a ski season nor an easy winter can be counted on.",
+    "now": "Winters vary a great deal: the station’s daily record adds up to about 523 cm of snow in 1995–96 and about 93 cm in 2019–20. All twelve winters from 2014–15 to 2025–26 add up to less than the 266 cm average, though some days are missing, so expect less than the average suggests and plan for the odd big year.",
+    "why": "Added the recent run of below-normal winters, computed from the station’s daily file; it matters to anyone moving for snow."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "and about 93 cm in 2019–20.",
+    "now": "and about 93 cm in 2019–20. The twelve winters from 2014–15 to 2025–26 each add up to between about 84 and 246 cm, all below the normal, although a few have gaps.",
+    "why": "Same: recent station totals added."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "on 31 January and 1 February 2026",
+    "now": "on 31 January 2026",
+    "why": "Identical entries on both days; treated as one event."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Pooled cold air is a likely reason, though differences in site and observing time may also play a part.",
+    "now": "Pooled cold air is a likely reason, but July afternoons there run about 1 °C cooler too, so differences in site and observing time probably play a part.",
+    "why": "The Sines station is also cooler by day (26.1 °C against 27.2 °C in July), which weakens a pure cold-pool reading."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "Oakland has also had to restrict some water uses when the reservoir it relies on fell critically low.",
+    "now": "By November, a state release says, Oakland had restricted some water uses because the reservoir it relies on was critically low. August to October 2025 was drier still, with about 132 mm at the station, the least for those months since at least 1991.",
+    "why": "Dated the restriction (state release, 18 November 2024) and added the station’s own dry-season total."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "the state asked residents of Garrett, Allegany and Washington counties to cut back from 23 July 2024",
+    "now": "the state declared a drought watch for Garrett, Allegany and Washington counties on 23 July 2024 and asked people to save water",
+    "why": "The measure was a voluntary watch."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "points to more rain-on-snow and wetter springs",
+    "now": "points to wetter winters and springs",
+    "why": "EPA’s sheet says nothing about rain-on-snow."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA’s map also shows western Maryland warming less over the past century than the rest of the state.",
+    "now": "EPA also notes that western Maryland is the exception to a state that has warmed more than most of the nation over the past century.",
+    "why": "Restated to match the wording of EPA’s map caption."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "saw its reservoir run low in a dry spell",
+    "now": "saw its reservoir run low in the dry autumn of 2024",
+    "why": "Dated."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "; the notice about Oakland’s reservoir carried no date there",
+    "now": ". Snow totals for single winters are sums of the daily record; 2023–24 and 2024–25 have the most missing days, so their true totals are higher",
+    "why": "The reservoir notice is now dated; the limits of the daily snow sums are stated."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "(no buckwheat)",
+    "now": "Buckwheat",
+    "why": "Added a locally documented crop: the county has a strong tradition of growing it."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "In the summers of 1918 and 1921 Henry Ford, Thomas Edison, Harvey Firestone and the naturalist John Burroughs were among the visitors to the woods north of town, camping at Muddy Creek Falls.",
+    "now": "In the summers of 1918 and 1921 Henry Ford, Thomas Edison and Harvey Firestone were among the visitors to the woods north of town, camping at Muddy Creek Falls. The naturalist John Burroughs, who died in March 1921, is also named among the campers.",
+    "why": "Burroughs died on 29 March 1921, so he cannot have been at the 1921 camp."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Snow lies on the ground on about 119 days a year,",
+    "now": "The station records 2.5 cm or more of snow on the ground on about 42 days a year (2008–2025),",
+    "why": "The grid’s snow-cover count is far above the station’s own snow-depth record; the station figure was recomputed from the daily file."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "with about 146 frost-free days against 161, about 1,529 mm of precipitation a year against 1,412 mm, and snow on the ground on about 140 days against 119.",
+    "now": "with about 146 frost-free days against 161 and about 1,529 mm of precipitation a year against 1,412 mm.",
+    "why": "Grid snow-cover counts dropped; the Oakland station does not support them."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "about 185 frost-free days rather than 161, and snow on the ground on about half as many days.",
+    "now": "and about 185 frost-free days rather than 161.",
+    "why": "The ratio rested on the same grid snow-cover counts."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "about 18 km long",
+    "now": "about 19 km long",
+    "why": "The source gives 18.7 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Garrett Regional Medical Center, affiliated with WVU Medicine, is in town.",
+    "now": "Garrett Regional Medical Center, a full member of the WVU Health System, is in town.",
+    "why": "The hospital has moved from affiliation to full membership (WVU Medicine and county notices, search result)."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "smoke from Canada gave Maryland its worst particle pollution of the season on 6–8 and 28–30 June",
+    "now": "smoke from Canada fouled Maryland’s air, worst on 6–8 and 28–30 June",
+    "why": "The source speaks of the worst air pollution on those days, not of particle pollution for a season."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "much of it in short, windy bursts behind cold fronts,",
+    "now": "some of it in short, heavy bursts behind cold fronts,",
+    "why": "Storm Data documents such bursts; no source says they bring most of the snow."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "between about 84 and 246 cm",
+    "now": "between about 81 and 246 cm",
+    "why": "Recomputed: the 84 cm total for 2020–21 included a value the archive flags as failing quality control."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "the least for those months since at least 1991.",
+    "now": "the least for those months in any year with near-complete records since 1991.",
+    "why": "2005 has only 60 of the 92 daily readings, so the unqualified statement could not be shown."
+   },
+   {
+    "field": "history.history.2",
+    "was": "It built a large hotel in Oakland in the 1870s, opened another at Deer Park in 1873, and put up the present station in 1884 to support the district as a resort. The trade faded after 1900 as cars spread, and",
+    "now": "It opened a resort hotel at Deer Park in 1873 and a large one in Oakland later that decade, then put up the present station in 1884 to support the district as a resort. The trade faded after 1900, and",
+    "why": "Order corrected: Deer Park opened in 1873, the Oakland hotel in 1876 or 1878. The spread of cars as the cause had no source."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "cold-air-pool, lake-effect-snowbelt",
+    "now": "cold-air-pool",
+    "why": "The text says Lake Erie is too far for steady lake-effect bands; the snow is upslope snow using lake moisture, which the drivers still show."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "About 40 km south at an elevation",
+    "now": "To the south, across the West Virginia line, at an elevation",
+    "why": "The valley is about 21 km long, so its distance runs from about 32 to 40 km depending on the point used."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "Leadership Garrett County housing strategy, June 2024",
+    "why": "Did not come up in a repeated search, and nothing in the text rests on it."
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "Housing market shaped by second homes",
+    "why": "No source found for a second-home share."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More rain-on-snow expected",
+    "why": "Not in the EPA source."
+   }
+  ]
  }
 }

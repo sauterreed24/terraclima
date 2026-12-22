@@ -11,22 +11,21 @@
   "lat": 34.8781,
   "lon": -83.404,
   "elevationM": 590,
-  "reliefContext": "Northeast Georgia mountains at the Blue Ridge escarpment; sharp relief toward the Piedmont.",
-  "biome": "Cove hardwood and mesic forest",
-  "koppen": "Cfb",
+  "reliefContext": "Clayton lies at the southern base of Black Rock Mountain, which rises to 1,110 m about 4 km north-northwest, with Screamer Mountain immediately to the east. The Eastern Continental Divide crosses the Blue Ridge front just north of town in the gap at Mountain City. Stekoa Creek runs through Clayton to the Chattooga River, and to the south the Tallulah River has cut a gorge about 300 m deep.",
+  "biome": "Southern Appalachian hardwood forest, with rhododendron in moist north-facing coves and mountain laurel along the Chattooga",
+  "koppen": "Cfa",
   "archetypes": [
    "mild-winter-foothills",
-   "thermal-belt",
-   "cloud-forest"
+   "piedmont-transition"
   ],
   "drivers": [
    "orographic-lift",
    "elevation-lapse-rate",
-   "aspect-slope"
+   "hurricane-track"
   ],
-  "summaryShort": "A Georgia mountain town where July afternoons stay closer to the upper 20s than the low 30s — rare in the Deep South.",
-  "summaryImmersive": "Clayton lies at about 590 m in the northeast corner of Georgia, at the foot of the Blue Ridge. Moist air from the Gulf is forced up the mountain front, and about 1810 mm of rain falls in a year, which makes this one of the wettest parts of Georgia. Elevation and cloud keep summer afternoons near 29°C, a few degrees below Atlanta, and nights cool to about 17°C. Winter is mild, with afternoons near 11°C, nights around freezing and a little snow. Waterfalls and shaded north-facing coves stay cool all summer. Heavy rain is the main risk, bringing floods and landslides on steep ground.",
-  "whyDistinct": "Orographic enhancement + escarpment elevation produces a montane island climate inside the humid subtropical belt — one of the strongest latitude–elevation decouplings in the Southeast.",
+  "summaryShort": "A small county seat on Georgia’s Blue Ridge front, where about 1,810 mm of rain a year feeds waterfalls, reservoirs and the wild Chattooga River.",
+  "summaryImmersive": "Rain made this landscape. About 1,810 mm of it falls on Clayton in an average year, close to 1.4 times Atlanta’s total, because moist air climbing the Blue Ridge front cools and drops its water here. The town sits at an elevation of about 590 m under Black Rock Mountain, and in no month does the average fall below about 125 mm. Height also trims the summer: July afternoons average near 30 °C and nights near 18 °C, so it is warm and humid but seldom fierce. Winter afternoons reach about 11 °C, nights dip just below freezing, and snow is a brief event. The same wet, steep ground is the main hazard. In September 2004 two tropical systems nine days apart brought more than 500 mm on two gauge readings, and Helene flooded roads and cut power across the county in 2024.",
+  "whyDistinct": "At Clayton the land steps up from the Piedmont to the Blue Ridge, and moist southerly air has to climb it. Rising air cools and sheds rain, so the town’s station averages about 1,822 mm a year (1991–2020 normals) against about 1,281 mm at Atlanta’s airport and only about 1,170 mm in the 1996–2025 grid record at Asheville, which stands at a similar height deeper in the mountains. Elevation takes about 2.6 °C off July afternoons compared with Atlanta, and a station near the top of Black Rock Mountain, about 3 km away, is another 4.7 °C or so cooler. That mountain station, by a normal estimated from only a few years, is no wetter than the town, which suggests that the lift works on the whole front and not on one peak.",
   "climate": {
    "tempHighC": [
     11,
@@ -71,9 +70,9 @@
     135
    ],
    "snowCm": [
-    18,
-    14,
-    8,
+    2.3,
+    1.5,
+    0.3,
     0,
     0,
     0,
@@ -81,71 +80,86 @@
     0,
     0,
     0,
-    2,
-    10
+    0,
+    2.0
    ],
    "annualPrecipMm": 1520,
    "frostFreeDays": 180,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Acidic loam in coves; thin on ridges",
+   "texture": "Deep upland soils with a clay-enriched subsoil (Rabun series)",
    "drainage": "good",
    "phRange": [
     4.8,
     6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Rabun series is described by the federal soil survey as deep, well drained and permeable, with a clay-enriched layer below the surface. The 4.8–6.0 pH range is an editor’s estimate, and a soil test should settle any plot."
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
+    "Wine grapes",
+    "Blueberries on acid soil",
     "Apples",
-    "Brassicas",
-    "Blueberries",
-    "Trout-lily natives"
+    "Cabbage, kale and other brassicas in spring and autumn",
+    "Tomatoes, beans and squash"
    ],
    "tricky": [
-    "Heat-loving peppers without greenhouse"
-   ]
+    "Fruit that blooms before the median last freeze on 10 April",
+    "Crops that suffer leaf disease where rain falls on about 130 days a year",
+    "Bare or tilled ground on slopes, which heavy rain can strip"
+   ],
+   "orchard": "Wine grapes are the best-documented perennial crop here: Tiger Mountain Vineyards and Stonewall Creek Vineyards are both at Tiger, about 5 km southwest. Winters near zone 7b suit apples and blueberries, but the median last freeze at the Clayton station falls on 10 April, so early blossom is exposed.",
+   "homeGarden": "The station’s median freeze-free season runs about 203 days, from 10 April to 29 October, and the grid record gives about 2,200 growing degree days (base 10 °C). That is ample for tomatoes, beans and squash. Rain seldom fails for long, so drainage, mulch and leaf disease usually matter more than irrigation."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Rock Mountain Fire, reported as human-caused, began on 9 November 2016 near Tallulah River Road and grew to about 10,000 ha across the Georgia–North Carolina line, by the final federal fire map; residents of two dozen roads in and near Rabun County were given pre-evacuation notices. It took a rare autumn drought; EPA expects droughts to become more severe."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Clayton gauge read 324 mm on 17 September 2004 as Ivan’s remnants passed, nine days after 203 mm from Frances. During Helene in September 2024 it took about 299 mm in two days, and officials evacuated people below the Lake Rabun dam after a third floodgate was opened."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Long dry spells are unusual, about 18 days in an average year, but they happen: between 9 October and 28 November 2016 the Clayton gauge caught only about 3 mm, and the Rock Mountain Fire spread in that gap. The 1991–2020 rainfall normal is still about 1,822 mm."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Afternoons above 35 °C are rare, about 0.2 days a year in the grid record; the station averages about 12 days a year at 32.2 °C or more (1991–2020). Its highest reading is 38.9 °C, on 12 July 1930. Humidity is the more common burden."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −12.7 °C. The station’s record low is −23.9 °C, on 21 January 1985, and it fell to −17.2 °C on 24 December 2022, enough to threaten exposed pipes."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke comes with occasional dry autumns, not every summer. In November 2016 the Rock Mountain Fire burned about 16 km from Clayton while many other fires burned in western North Carolina. No local count of smoke days was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Opal’s winds on 5 October 1995 felled numerous trees in Rabun County and left some people without power for at least a week. On 27 April 2011 an EF3 tornado destroyed large homes on Lake Burton and damaged roofs in Mountain City."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Clayton Tribune reported a mudslide on Warwoman Road at Black Diamond Road after the rains of Hurricane Delta in October 2020, and another stretch of the road washed away. AccessWDUN reported a closure of Wildcat Road, in the national forest, for landslide repairs in June 2017. Steep cut slopes and creek crossings deserve checking."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the mountains at an elevation of about 590 m; no exposure to surge or sea-level rise, though tropical storms still bring rain and wind."
    }
   },
   "scores": {
@@ -158,104 +172,933 @@
   },
   "relocationFit": [
    "remote workers",
-   "hikers"
+   "hikers and paddlers",
+   "retirees who drive",
+   "gardeners who prefer rain to irrigation"
   ],
   "travelFit": [
    "Bartram Trail",
-   "waterfalls"
+   "waterfalls",
+   "Chattooga River whitewater",
+   "Foxfire Museum",
+   "Tallulah Gorge"
   ],
-  "whoWouldLove": "Southerners who want mountain climate without West Coast prices.",
-  "whoMightNot": "Those who need reliable hot summers for crops.",
+  "whoWouldLove": "People who want forest, waterfalls and whitewater close to a small working county seat, who like a garden watered by the sky, and who find a July afternoon near 30 °C a fair improvement on Atlanta.",
+  "whoMightNot": "Anyone who wants a dry climate, truly cool summers or a large hospital nearby, and anyone unwilling to think about steep driveways, falling trees, power cuts and creeks that rise fast.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 48,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Clayton",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Clayton, Georgia (roads, water supply, population)",
+     "url": "https://en.wikipedia.org/wiki/Clayton,_Georgia"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Becker’s Hospital Review — Wellstar closes deal for 12th hospital, August 2026 (search result)",
+     "url": "https://beckershospitalreview.com/hospital-transactions-and-valuation/wellstar-closes-deal-for-12th-hospital"
+    },
+    {
+     "label": "Urban Land Institute — Rabun County housing needs for workforce and businesses, 2023 (search result)",
+     "url": "https://knowledge.uli.org/en/reports/tap/2023/rabun-county-georgia-housing-needs-for-rabun-county-workforce-and-businesses"
     }
-   ]
-  }
+   ],
+   "note": "Clayton had 2,003 people in 2020 and stands where U.S. 23/441 meets U.S. 76. Mountain Lakes Medical Center, a 25-bed critical access hospital in town, joined the Wellstar system in August 2026; more specialised care means leaving the county. The town’s water comes from Lake Rabun. The nearest airports with scheduled flights found are near Asheville and at Greenville–Spartanburg, the latter about 108 km east in a straight line. Vacation and second homes line the area’s lakes, and in 2023 an Urban Land Institute panel on workforce housing advised the county to work towards a housing coordinator."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "highlands-nc",
+    "label": "Highlands, NC",
+    "note": "About 27 km northeast on the plateau at an elevation of about 1,175 m: summer afternoons average near 25 °C against Clayton’s 29 °C, rain rises to about 2,300 mm a year, and the station there has about seven days a year with 2.5 cm or more of snow on the ground, against about one at Clayton’s (1991–2020 normals)."
+   },
+   {
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "About 111 km northeast at an elevation of about 650 m: summer afternoons are within about 1 °C of Clayton’s, but Asheville gets about 1,170 mm of rain a year, roughly two-thirds as much."
+   },
+   {
+    "label": "Black Rock Mountain",
+    "note": "About 3 km north-northwest, a station at an elevation of about 1,056 m averages about 24.9 °C on July afternoons (1991–2020), against 29.7 °C at the Clayton station; its annual rain, about 1,791 mm, is almost the same."
+   },
+   {
+    "label": "Atlanta, GA",
+    "note": "About 155 km southwest on the Piedmont: the airport’s July afternoons average about 32.3 °C and its rain about 1,281 mm a year. Snowfall is nearly equal, about 6 cm a year at both stations (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Clayton",
+    "role": "hub",
+    "population": "2,003 (2020)",
+    "note": "County seat of Rabun County, incorporated in 1823, where U.S. 23/441 and U.S. 76 follow the lines of two old Cherokee trails."
+   },
+   {
+    "name": "Mountain City",
+    "role": "town",
+    "population": "904 (2020)",
+    "note": "About 5 km north-northeast in a deep gap on the Eastern Continental Divide at an elevation of 661 m; home of the Foxfire Museum and a square-dance playhouse."
+   },
+   {
+    "name": "Tiger",
+    "role": "town",
+    "population": "422 (2020)",
+    "note": "About 5 km southwest at the foot of Tiger Mountain, at an elevation of 598 m."
+   },
+   {
+    "name": "Dillard",
+    "role": "town",
+    "population": "337 (2020)",
+    "note": "About 11 km north in the valley of the Little Tennessee River, just south of the North Carolina line."
+   },
+   {
+    "name": "Tallulah Falls",
+    "role": "village",
+    "population": "199 (2020)",
+    "note": "About 17 km south, on the rim of Tallulah Gorge and the line between Rabun and Habersham counties."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See four states from Black Rock Mountain State Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The park, named for cliffs of dark gneiss, stands at an elevation of 1,110 m about 4 km north-northwest of town. The Tennessee Rock Trail, about 3.5 km long, follows part of the Eastern Continental Divide."
+   },
+   {
+    "label": "Look into Tallulah Gorge",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "About 17 km south, a gorge about 300 m deep where six waterfalls drop the Tallulah River about 150 m. The dam upstream normally keeps the flow low; larger releases are scheduled in spring and autumn."
+   },
+   {
+    "label": "Walk the Bartram Trail through Warwoman Dell",
+    "kind": "trail",
+    "season": "spring",
+    "note": "The Georgia section covers about 61 km from the North Carolina line to the Chattooga, passing Becky Branch and Martin Creek falls near the dell, about 5 km east of Clayton."
+   },
+   {
+    "label": "Climb Rabun Bald",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "Georgia’s second-highest summit, at an elevation of 1,431 m about 14 km northeast of town, has an observation platform on the stone base of an old fire tower; the round trip by the Rabun Bald Trail is about 9.3 km."
+   },
+   {
+    "label": "Raft or paddle the Chattooga River",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "A free-flowing Wild and Scenic River on the South Carolina line. Section III has class II–IV rapids and Section IV reaches class V; with no dam upstream the level follows the rain."
+   },
+   {
+    "label": "Visit the Foxfire Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "In Mountain City, about 5 km north-northeast, a collection of some 30 log structures, among them cabins, a grist mill and a smokehouse, bought and moved with help from the students who wrote the Foxfire books."
+   },
+   {
+    "label": "Taste Rabun County wine",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Tiger Mountain Vineyards and Stonewall Creek Vineyards are at Tiger, about 5 km southwest of Clayton; check with each winery about visits before you go."
+   }
+  ]
  },
  "experience": {
-  "feel": "Clayton feels like Georgia's mountain refuge. Here the Blue Ridge escarpment rises abruptly from the Piedmont, wringing about 1,800 mm a year from moist Gulf air forced up its slopes, and at about 590 m July afternoons stay near 30°C, a few degrees cooler than the lowlands, under frequent afternoon thunderstorms; winter brings the occasional snow that closes the steep roads.",
+  "feel": "Green, wet and steep. July afternoons reach about 30 °C, nights cool to about 18 °C, and measurable rain falls on about 130 days a year, so running creeks are part of the ordinary scenery and a long dry spell is unusual.",
   "seasons": {
-   "winter": "Wet more than cold: about 500 mm of rain falls from December to February. Afternoons average 11°C, nights slip just under freezing, and a few snowfalls whiten the ridges each year.",
-   "spring": "Waterfalls run full, and the coves fill with wildflowers under still-bare hardwoods. Afternoons average about 21°C, with cool nights near 8°C.",
-   "summer": "Around 29°C in the afternoon and 17°C at night, with a thunderstorm building on many days. It is green, humid and noticeably easier than Atlanta.",
-   "autumn": "The driest months, though still not dry. Color peaks from late October into early November, with afternoons near 21°C and crisp mornings."
+   "winter": "Afternoons near 11 °C and nights just below freezing, with about 498 mm of rain from December to February, the wettest season. Snowfall averages only about 6 cm a year at the station (1991–2020), but one storm can bring more: 23 cm fell on 17 January 2022.",
+   "spring": "Afternoons climb from about 17 °C in March to 25 °C in May. The last freeze usually comes around 10 April. Early spring brings higher water on the Chattooga, and mountain laurel blooms along it later in the season.",
+   "summer": "Afternoons near 29 °C, nights near 17 °C and air that holds its moisture; June to August brings about 444 mm of rain. The high ground is the escape, with July afternoons near 25 °C on Black Rock Mountain.",
+   "autumn": "September afternoons still reach about 26 °C, easing to 16 °C in November. October is the driest month of the year, though it still averages about 125 mm, and tropical systems can arrive in September and October. The first freeze usually comes near the end of October."
   },
-  "travelerFit": "Visitors come for waterfalls, the Bartram Trail, Black Rock Mountain and the Chattooga River, usually as a weekend out of Atlanta.",
-  "residentFit": "It suits hikers, retirees and remote workers who want a small mountain town within about two hours of Atlanta, and who do not mind rain on a large share of days.",
-  "texture": "Rabun County is the wettest part of Georgia, and on steep slopes that means flash floods and washed-out roads, while thunderstorms bring down trees and power. Summers are milder than the lowlands, not cool."
+  "travelerFit": "Visitors come for Tallulah Gorge, the Bartram Trail, the overlooks on Black Rock Mountain and rafting on the Chattooga, with Clayton’s main street as a base; pack for rain in any month and check river levels after storms.",
+  "residentFit": "It suits people who want a small county seat with a local hospital and forest on every side, who can work remotely or in the visitor trade, and who will choose a house by its slope, drainage and road as carefully as by its view.",
+  "texture": "The rain that keeps the county green also strains it. Stekoa Creek, which runs through Clayton, has been named as the greatest threat to the Chattooga’s water quality, largely because of leaking sewers and storm runoff, and tropical storms can leave roads blocked and houses without power."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Clayton 1 WSW",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00091982 (Clayton 1 SSW, 1.3 km, 34 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Clayton 1 SSW (USC00091982)",
+    "kind": "noaa",
+    "note": "July normal high about 29.7 °C; monthly snowfall normals (about 6 cm a year).",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00091982.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Clayton 1 SSW (USC00091982)",
+    "kind": "noaa",
+    "note": "About 1,822 mm of precipitation and 130 days with measurable rain a year; median last freeze 10 April, first 29 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00091982.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Clayton 1 SSW (USC00091982)",
+    "kind": "noaa",
+    "note": "Daily rain on 8 and 17 September 2004 and 26–27 September 2024; autumn 2016 dry spell; temperature records.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Mountain City 2 SW (USC00096093), on Black Rock Mountain",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00096093.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Atlanta Hartsfield (USW00013874)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013874.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Highlands (USC00314055)",
+    "kind": "noaa",
+    "note": "Snow 2.5 cm or deeper on the ground on about seven days a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00314055.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Georgia",
+    "kind": "usda",
+    "note": "Rabun County is shaded in several zones, colder on the high ground and warmer in the southeast.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/GA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Georgia (EPA 430-F-16-012, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ga.pdf"
+   },
+   {
+    "label": "Wikipedia — Clayton, Georgia (history, geography, water supply)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clayton,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Rabun County, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rabun_County,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Black Rock Mountain State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Rock_Mountain_State_Park"
+   },
+   {
+    "label": "Wikipedia — Tallulah Gorge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallulah_Gorge"
+   },
+   {
+    "label": "Wikipedia — Tallulah Gorge State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallulah_Gorge_State_Park"
+   },
+   {
+    "label": "Wikipedia — Tallulah Falls, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallulah_Falls,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Tallulah Falls Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tallulah_Falls_Railway"
+   },
+   {
+    "label": "Wikipedia — Chattooga River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattooga_River"
+   },
+   {
+    "label": "Wikipedia — Bartram Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bartram_Trail"
+   },
+   {
+    "label": "Wikipedia — Warwoman Dell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Warwoman_Dell"
+   },
+   {
+    "label": "Wikipedia — Rabun Bald",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rabun_Bald"
+   },
+   {
+    "label": "Wikipedia — Lake Burton (Georgia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Burton_(Georgia)"
+   },
+   {
+    "label": "Wikipedia — Mountain City, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_City,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Tiger, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tiger,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Dillard, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dillard,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Foxfire (magazine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Foxfire_(magazine)"
+   },
+   {
+    "label": "Wikipedia — Eliot Wigginton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eliot_Wigginton"
+   },
+   {
+    "label": "Wikipedia — Deliverance",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deliverance"
+   },
+   {
+    "label": "Wikipedia — Karl Wallenda",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Karl_Wallenda"
+   },
+   {
+    "label": "Wikipedia — Helen Dortch Longstreet",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Helen_Dortch_Longstreet"
+   },
+   {
+    "label": "Wikipedia — Chattahoochee–Oconee National Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattahoochee%E2%80%93Oconee_National_Forest"
+   },
+   {
+    "label": "Wikipedia — Hurricane Opal (Rabun County damage)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Opal"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ivan (Georgia rainfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ivan"
+   },
+   {
+    "label": "Wikipedia — Hurricane Helene (Rabun County)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Helene"
+   },
+   {
+    "label": "Wikipedia — List of tornadoes in the 2011 Super Outbreak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_tornadoes_in_the_2011_Super_Outbreak"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "Wikipedia — Highlands, North Carolina (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Highlands,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Asheville Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Asheville_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Greenville–Spartanburg International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greenville%E2%80%93Spartanburg_International_Airport"
+   },
+   {
+    "label": "Becker’s Hospital Review — Wellstar closes deal for 12th hospital, August 2026 (search result)",
+    "kind": "other",
+    "url": "https://beckershospitalreview.com/hospital-transactions-and-valuation/wellstar-closes-deal-for-12th-hospital"
+   },
+   {
+    "label": "Chief Healthcare Executive — Wellstar acquires 12th hospital, 11 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.chiefhealthcareexecutive.com/view/wellstar-health-system-acquires-12th-hospital-prepares-to-open-another"
+   },
+   {
+    "label": "Urban Land Institute — Housing needs for Rabun County, 2023 (search result)",
+    "kind": "other",
+    "url": "https://knowledge.uli.org/en/reports/tap/2023/rabun-county-georgia-housing-needs-for-rabun-county-workforce-and-businesses"
+   },
+   {
+    "label": "The Clayton Tribune — Hurricane Delta rain and road damage in Rabun County (search result)",
+    "kind": "other",
+    "url": "https://www.theclaytontribune.com/local-news/hurricane-delta-dumps-8-inches-rain-rabun-county"
+   },
+   {
+    "label": "AccessWDUN — Wildcat Road closed for landslide repairs, June 2017 (search result)",
+    "kind": "other",
+    "url": "https://accesswdun.com/article/2017/6/551364/chattahoochee-national-forest-wildcat-road-campground-closed-for-construction"
+   },
+   {
+    "label": "Atlanta Journal-Constitution — Rain slows wildfires in the north Georgia mountains, 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.ajc.com/news/local/rain-slows-wildfires-the-north-georgia-mountains/VPyPMjN3odGCu3HGrOGSXM"
+   },
+   {
+    "label": "AccessWDUN — Pre-evacuation notices in Rabun County, November 2016 (search result)",
+    "kind": "other",
+    "url": "https://accesswdun.com/print/2016/11/471638/expected-weekend-winds-prompt-more-pre-evacuation-notices-in-rabun-county"
+   },
+   {
+    "label": "USDA NRCS — Rabun official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RABUN.html"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo of Clayton, 7 June 2024",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Clayton,_Georgia,_is_a_city_in_Rabun_County_in_the_Blue_Ridge_Mountains_01.jpg"
+   },
+   {
+    "label": "Wikipedia — Screamer Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Screamer_Mountain"
+   },
+   {
+    "label": "NWS Atlanta — Remnants of Hurricane Delta, October 2020",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ffc/DeltaRemnants"
+   },
+   {
+    "label": "NOAA NCEI — station list entry, Germany Valley (USC00093675)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00093675.csv"
+   },
+   {
+    "label": "U.S. wildfire agencies — Rock Mountain Fire final progression map, December 2016 (search result)",
+    "kind": "other",
+    "note": "Final perimeter equal to about 10,000 ha.",
+    "url": "https://ftp.wildfire.gov/public/incident_specific_data/southern/Georgia/2016RockMountain/GIS/PRODUCTS/20161205/progression_FINAL_archE_port_RockMtn_GACHF160079.pdf"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Clayton 1 SSW station (1.3 km away) within 0.3 °C on average and 2% for rain. Snowfall, freeze dates, rain days and hot-day counts are the station’s 1991–2020 normals. One measure differs: the station averages about 88 nights a year at or below freezing against about 71 in the grid. A 1 km mean can miss local cold spots, but the cause was not established. The warmest month averages about 23.9 °C, so the Köppen code is Cfa; nearby high ground may be Cfb. The hardiness zone 7b follows from the coldest night of an average year (−12.7 °C), close to the 8a boundary at −12.2 °C. The hospital, fire size, landslide, housing-panel and soil details rest on search results and not on opened pages. The soil pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Heavier extreme rain on slopes.",
-   "outlook2100": "Species migration upslope.",
+   "outlook2050": "EPA reports that rain falling in heavy storms has increased by 27% in the Southeast since 1958 and expects that trend to continue, with both floods and droughts becoming more severe in Georgia. For Clayton, already wet and steep, the first concern is water moving fast across slopes and roads. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA’s 2016 outlook gives most of Georgia 45 to 75 days a year above 35 °C about seventy years on, against about 15 to 30 then. Clayton starts from almost none, so its height should keep it cooler than the lowlands, but by how much is not projected here. The mix of trees in Georgia’s forests may also change.",
    "keyShifts": [
     {
-     "variable": "Flash flood risk",
-     "direction": "up"
+     "variable": "Rain in heavy storms",
+     "direction": "up",
+     "note": "Up 27% across the Southeast since 1958 (EPA)."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects more severe droughts and drier soils in most of the state; autumn 2016 showed what that means for fire here."
+    },
+    {
+     "variable": "Tropical storm wind and rain",
+     "direction": "up",
+     "note": "EPA says hurricane wind speeds and rainfall rates are likely to increase; Ivan and Helene both reached Clayton as heavy rain."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "A small change so far: June–August afternoons in 1996–2025 ran about 0.1 °C warmer than in 1991–2020 in the grid record."
     }
    ],
-   "resilienceNote": "Forested slopes buffer erosion if kept intact."
-  }
- },
- "history": {
-  "why": "Clayton sits on the Blue Ridge escarpment, so moist southern flow has to rise, cool, and often rain before it ever reaches Atlanta’s heat island. Elevation near 590 m knocks July peaks out of the Deep South’s low-30s habit. North coves stay shockingly cool; south ridges take sun enough for experimental vines. It is still humid. It is not Atlanta. That latitude–elevation decoupling is the whole local climate, audible in waterfall gorges and visible in the cloud cap on Rabun Bald.",
-  "immersive": "Summer afternoons in Clayton often look like a storm is being assembled on purpose. Cloud builds on the escarpment, the air smells of wet rock and cove hardwood, and a shower can drop the temperature while the Piedmont stays white-hot an hour south. Mornings in north-facing hollows carry a chill that feels misplaced until the elevation is noticed. Winters are brief but real, with icing on 441 grades. The town is a crossroads: log trucks, leaf-season traffic, and a courthouse square that still behaves like a county seat rather than a theme village.",
-  "feel": "Clayton feels like the Deep South's mountain hideaway. High on the Blue Ridge in the northeast corner of Georgia, it gets cooler summers than the rest of the state, frequent rain from storms forced up the mountains, and the occasional real snow. Forests of oak, hickory and rhododendron cover the steep slopes, wild rivers rush through the gorges, and the old-time mountain culture of the Appalachians runs deep.",
-  "seasons": {
-   "winter": "Cool, wet and sometimes snowy — afternoons near 11°C, nights just below freezing, and frequent rain from storms pushing up the mountains, with a few snowfalls a year that can close the steep roads. On clear days the views from the ridges stretch for many kilometres through the bare trees.",
-   "spring": "Lush and rainy — afternoons warming from about 16°C in March to 25°C by late May, with dogwoods, rhododendrons and flame azaleas blooming in waves up the mountainsides. Rivers run high and the waterfalls are at their best.",
-   "summer": "Warm but tempered — afternoons near 29°C, nights around 17°C, and almost daily afternoon thunderstorms. The mountains offer relief from the heat of Atlanta, and rafters and kayakers head for the Chattooga River.",
-   "autumn": "Glorious — September afternoons near 26°C easing to about 16°C by November, crisp nights, and a riot of red, orange and gold leaves on the mountains by late October. Apples and pumpkins fill the roadside stands."
+   "resilienceNote": "Height and reliable rain are real advantages in a warming Southeast. The weak points are physical: steep roads, creek crossings, trees over power lines and a small hospital. In the editor’s reading, drainage and a second way out matter more to a household here than summer cooling."
   },
-  "travelerFit": "Visitors come for the waterfalls and trails of the Blue Ridge, the Chattooga River, where Deliverance was filmed, Tallulah Gorge, apple orchards and the cooler mountain summers of Rabun County.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Highlands, NC (≈20 km NE, ≈650 m higher)",
-    "note": "Up on the plateau, summer afternoons run about 4°C cooler, and the rainfall is among the highest in the eastern United States."
+    "id": "rain-on-the-blue-ridge-front",
+    "title": "Rain on the Blue Ridge front",
+    "paragraphs": [
+     "Clayton’s rain is spread through the year instead of arriving in one season. December is the wettest month in the grid record, at about 178 mm, and October the driest, at about 125 mm. The station counts about 130 days a year with measurable rain, and on about 23 of them it collects 25 mm or more (1991–2020 normals). That adds up to more than half a metre beyond Atlanta’s airport total.",
+     "The cause is lift. Air moving north from the lowlands meets the Blue Ridge front, rises, cools and lets go of its water. Rabun County is known as Georgia’s rainiest county, and its Germany Valley station, about 6 km northwest of Clayton, measured about 2,960 mm in 2018, the wettest year in the county’s records.",
+     "The pattern does not simply follow height. The station on Black Rock Mountain stands more than 450 m above the town’s, yet its 1991–2020 normal, about 1,791 mm and estimated from a short record, is slightly lower. Beyond the front the effect fades: Asheville, about 111 km northeast at a similar elevation to Clayton, gets about two-thirds as much rain."
+    ]
    },
    {
-    "label": "Atlanta (≈150 km SW, ≈300 m lower)",
-    "note": "Down on the Piedmont, summer afternoons run several degrees hotter and muggier, and snow is rare."
+    "id": "tropical-storms-in-the-mountains",
+    "title": "When tropical storms reach the mountains",
+    "paragraphs": [
+     "Clayton is far inland, yet some of its largest daily rainfalls came from tropical storms. On 8 September 2004 the gauge read 203 mm as the remains of Frances passed, and on 17 September, with Ivan, it read 324 mm, the highest daily total in a record that begins in 1893. The month came to about 660 mm, more than a third of a normal year. The Chattooga ran at its highest recorded flow and moved large boulders.",
+     "Helene brought about 299 mm over 26 and 27 September 2024. A third floodgate was opened at Lake Rabun, people below the dam were told to leave, and several roads went under water. The county called many roads impassable, and most residents had no power into 27 September. In October 2020 the rain from Delta had already set off a mudslide on Warwoman Road, east of town.",
+     "Wind is the other half of the story. Opal, on 5 October 1995, blew down numerous trees in the county and did damage described as worse than that of the March 1993 superstorm. On 27 April 2011 a tornado crossed Lake Burton at EF3 strength before lifting near Mountain City, the county’s first recorded tornado of that strength."
+    ]
+   },
+   {
+    "id": "cooler-by-degrees",
+    "title": "How much cooler is it, really?",
+    "paragraphs": [
+     "Is Clayton an escape from the Georgia heat? The numbers support a modest version of that. The station’s July afternoons average 29.7 °C against 32.3 °C at Atlanta’s airport (1991–2020). Readings of 32.2 °C or more come on about 12 days a year, and 35 °C is rare. July nights average about 18 °C, and only about five nights a year stay above 20 °C.",
+     "For real coolness you have to climb. The station near the top of Black Rock Mountain averages 24.9 °C on July afternoons, and Highlands, on its plateau about 27 km northeast, about 25.2 °C. A house on a ridge and a house in town can therefore have different summers, and different winters as well: the Clayton station has about one day a year with 2.5 cm or more of snow on the ground, and the Highlands station about seven (1991–2020 normals).",
+     "Winter is mild by mountain standards. January afternoons average about 10 °C and nights about −2 °C. Snowfall at the station averages about 6 cm a year (1991–2020), almost the same as at Atlanta’s airport, although single storms can far exceed that. The coldest night of an average year is about −12.7 °C, which places the town near the warm edge of hardiness zone 7b."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Clayton stands where the Blue Ridge rises from the Piedmont, at an elevation of about 590 m under Black Rock Mountain. Moist southerly air has to climb this front, and as it rises it cools and drops its water, so the town averages about 1,810 mm of rain a year, with no truly dry month. Height keeps July afternoons near 30 °C, a few degrees below Atlanta’s, and holds winter nights close to freezing. All that water, falling on steep ground, shaped the rest: the Chattooga’s rapids, the falls in Tallulah Gorge, the chain of power reservoirs, and the floods and slides that follow tropical storms.",
+  "immersive": "The town is a crossroads at the bottom of a bowl of forested peaks, with highways where Cherokee trails once met and a creek bound for the Chattooga. Up on Black Rock Mountain the afternoon is several degrees cooler; down the road the Tallulah River has cut a gorge about 300 m deep. In winter the leaves come off, the ridges show their shape, and most of what falls is rain.",
+  "feel": "A small county seat in wet green mountains: highways meeting below Black Rock Mountain, creeks running through or past town to a wild river, and a local culture that high-school students wrote down in the Foxfire books. National forest covers more than half of Rabun County, so the woods are never far from the main street.",
+  "seasons": {
+   "winter": "Cool and wet, with afternoons near 11 °C, nights around freezing and about 178 mm of rain in December alone. Snow is occasional; the ridges above town are colder than its streets.",
+   "spring": "Afternoons warm from about 17 °C in March to 25 °C in May. Mayapple, trillium and ferns fill a south-facing cove on Black Rock Mountain, and the water releases in Tallulah Gorge draw paddlers in April.",
+   "summer": "Warm and humid, with afternoons near 29 °C and nights near 17 °C. Rafting on the Chattooga and the lakes along the Tallulah River offer ways to cool off.",
+   "autumn": "Afternoons fall from about 26 °C in September to 16 °C in November. October is the driest month; in a rare drought year such as 2016 the leaf litter can carry fire."
+  },
+  "travelerFit": "Visitors come for the Chattooga River, where parts of Deliverance were filmed, for Tallulah Gorge and the Bartram Trail, for the log buildings of the Foxfire Museum, and for local wine.",
+  "contrasts": [
+   {
+    "label": "Highlands, NC (≈27 km NE, ≈585 m higher)",
+    "note": "Up on the plateau, summer afternoons run about 4 °C cooler and annual rain reaches about 2,300 mm, roughly a quarter more than in Clayton."
+   },
+   {
+    "label": "Atlanta (≈155 km SW, on the Piedmont)",
+    "note": "July afternoons at the airport average about 2.6 °C warmer than at the Clayton station, with about 1,281 mm of rain a year instead of about 1,822 mm (1991–2020 normals)."
    }
   ],
   "history": [
-   "On 18 July 1970, the high-wire artist Karl Wallenda, sixty-five years old, stepped onto a cable some 300 m long stretched across Tallulah Gorge, just south of Clayton. About 210 m below him, the river roared over the rocks. Some thirty thousand people watched as he walked across, stopping twice in the middle to stand on his head. It took him about twenty minutes. Wallenda had been performing such stunts for decades, and the gorge was one of his most famous. Eight years later, at seventy-three, he fell to his death from a wire in Puerto Rico. Tallulah Gorge, once called the Niagara of the South for its waterfalls, is now a state park.",
-   "Five Cherokee trails met at the place where Clayton now stands, a crossroads in the mountains surrounded by Cherokee towns along the creeks. The naturalist William Bartram walked through in 1775, describing the plants and the people. Georgia took the land in an 1819 treaty with the Cherokee, created Rabun County, and gave the land away by lottery to settlers, who farmed the narrow valleys and raised cattle and hogs. In 1882 a railroad reached Tallulah Falls, and trainloads of tourists from Atlanta came to see the gorge. In 1913 the Georgia Railway and Power Company built a dam at the top of the falls, despite a long campaign to save them led by Helen Dortch Longstreet, the widow of the Confederate general James Longstreet.",
-   "In 1966 a young English teacher named Eliot Wigginton at the Rabun Gap–Nacoochee School, near Clayton, had his students interview elderly mountain people about their crafts, skills and stories, and publish their findings in a magazine they called Foxfire. The project became a series of bestselling books that preserved the knowledge of Appalachian life, from making soap to building log cabins. A few years later, the film Deliverance was shot on the Chattooga River and in Tallulah Gorge, bringing fame — and some unwanted stereotypes — to Rabun County."
+   "This was Cherokee country. A town called Stikayi, also written Sticoa or Stekoa, stood on Stekoa Creek, probably southeast of present-day Clayton, and Chicherohe, on Warwoman Creek, was destroyed during the American Revolutionary War. Three trails met at a place called the Dividings, and the naturalist William Bartram passed through it in May 1775. After the Cherokee were made to cede the land, Georgia created Rabun County on 21 December 1819. The county seat, Claytonsville, was founded in 1821 and incorporated as Clayton in 1823.",
+   "Railway and electricity changed the valley to the south first. Trains reached Tallulah Falls in 1882, and at one time seventeen hotels and boarding houses served visitors to the gorge. The Tallulah Falls Railway was extended to Clayton in 1904 and to Franklin, North Carolina, in 1907. Meanwhile the Georgia Railway and Power Company dammed the river above the falls in 1913 to run Atlanta’s streetcars, then drowned the town of Burton under a reservoir completed in 1919. The last train ran on 25 March 1961.",
+   "In 1966 an English teacher at Rabun Gap-Nacoochee School, Eliot Wigginton, and his students began interviewing older neighbours about how they lived, and published the results in a magazine they named Foxfire. A few years later, from May to August 1971, Deliverance was filmed largely in Rabun County. The film brought tens of thousands of visitors and a portrayal of mountain people that historians and some county residents have criticised as a stereotype. By 2012 tourism was the county’s largest source of revenue; the county had 16,883 people in 2020."
   ],
-  "deepTitle": "Foxfire country",
+  "deepTitle": "Foxfire, falling water",
   "deep": [
-   "The Foxfire books, beginning with The Foxfire Book in 1972, sold millions of copies and inspired a national movement of students recording local history. The Foxfire Museum and Heritage Center near Clayton preserves log cabins, tools and crafts collected by the students. The project's founder later left after a scandal, but the books remain a treasured record of Appalachian folk life.",
-   "Deliverance, released in 1972, starred Burt Reynolds and Jon Voight as city men whose canoe trip down a wild river turns deadly. The film made the Chattooga famous, and thousands of rafters and canoeists flocked to the river, some unprepared for its rapids; several drowned in the following years. Today the Chattooga is protected as a National Wild and Scenic River, and commercial rafting trips run its rapids every summer.",
-   "Helen Dortch Longstreet, who married the elderly General Longstreet in 1897, was a pioneering conservationist. She fought for years in the courts and the legislature to stop the Tallulah Falls dam and preserve the falls, which she considered one of the natural wonders of the South. She lost, but her campaign is remembered as one of the first major conservation battles in Georgia.",
-   "Black Rock Mountain State Park, just north of Clayton, is the highest state park in Georgia, with its summit at about 1,100 m. Its overlooks have views of four states on clear days. The Appalachian Trail passes through Rabun County, and the Bartram Trail follows the route of the eighteenth-century naturalist through the forests."
+   "The Foxfire Book of 1972 gathered the students’ articles on Appalachian life and crafts, and by February 1973 it had sold nearly 300,000 copies; eleven numbered sequels followed. With the income the students bought land on Black Rock Mountain and moved some 30 log structures there. In 1992 Wigginton pleaded guilty to child molestation, after more than twenty former students had come forward, and the Foxfire Fund cut all ties with him. The magazine continues, made by local high-school students.",
+   "Before the dam, Tallulah Falls could be heard far from the gorge. Around 1911 Helen Dortch Longstreet, widow of the Confederate general James Longstreet, led a campaign to have the state protect it. She lost, and once the dam was finished in 1913 the river went quiet and the tourist trade faded. Her fight is counted among Georgia’s first conservation movements. When a state park was finally created at the gorge in 1993 it honoured her, and its trails have carried her name since 1999.",
+   "On 18 July 1970 Karl Wallenda, then 65, walked a high wire across Tallulah Gorge in front of an estimated 30,000 people, crossing a gap of about 400 m and stopping for two headstands. He was the second man to do it: a tightrope walker billed as Professor Bachman had crossed in 1883 to publicise a local hotel. The iron towers that held Wallenda’s cable remain at the rim, one of them laid on its side for safety.",
+   "The Chattooga, on the South Carolina line, was the model for the river in James Dickey’s novel Deliverance. Since 10 May 1974 about 92 km of it has been protected as a national Wild and Scenic River, with a roadless corridor of national forest along the rafted sections. Its main water problem starts closer to town: Stekoa Creek carries sewage leaks, sediment and storm runoff through Clayton to the river."
   ]
  },
  "hero": {
   "file": "Clayton, Georgia, is a city in Rabun County in the Blue Ridge Mountains 01.jpg",
-  "alt": "Main street storefronts in Clayton, Georgia, with Blue Ridge mountains behind"
+  "alt": "Clayton, Georgia, in the Blue Ridge Mountains, photographed on 7 June 2024"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 1,810 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual: precipMm 1810; October precipMm 125.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons about 30 °C, nights about 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC 29.7 and lowC 18.1 (July)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −12.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual: coldestNightOfAnAverageYearC -12.7; January lowC -1.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Highlands: about 2,300 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highlands-nc annual \"precipMm\": 2295.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "324 mm at Clayton on 17 September 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+    "quote": "2004-09-17 PRCP 3239 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 299 mm over 26–27 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+    "quote": "2024-09-26 PRCP 1100; 2024-09-27 PRCP 1887",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 3 mm between 9 October and 28 November 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+    "quote": "2016-10-16 PRCP 15; 2016-11-24 PRCP 15",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 38.9 °C on 12 July 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+    "quote": "DATE 1930-07-12, TMAX 389 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −23.9 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+    "quote": "DATE 1985-01-21, TMIN -239 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median freeze-free season about 203 days, 10 April to 29 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00091982.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/10; ANN-TMIN-PRBFST-T32FP50 10/29; ANN-TMIN-PRBGSL-T32FP50 203.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Atlanta airport July afternoons average about 32.3 °C, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013874.csv",
+    "quote": "ATLANTA HARTSFIELD INTL AP, GA US; July MLY-TMAX-NORMAL 90.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "claim": "Black Rock Mountain station about 1,056 m, July highs about 24.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00096093.csv",
+    "quote": "MTN CITY 2 SW, GA US; ELEVATION 1055.8; July MLY-TMAX-NORMAL 76.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Town water comes from Lake Rabun",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clayton,_Georgia",
+    "quote": "it utilizes Lake Rabun as its water supply",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Claytonsville founded 1821, incorporated as Clayton 1823",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clayton,_Georgia",
+    "quote": "In 1823, the town was incorporated and renamed Clayton",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Stikayi stood on Stekoa Creek, probably southeast of Clayton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rabun_County,_Georgia",
+    "quote": "was located on Stekoa Creek , probably southeast of the present-day Clayton",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "claim": "Rabun is Georgia’s rainiest county",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rabun_County,_Georgia",
+    "quote": "has the title of the rainiest county in Georgia",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Stekoa Creek is the greatest threat to Chattooga water quality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattooga_River",
+    "quote": "identified as the single greatest threat to the Chattooga's water quality",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Protected as Wild and Scenic since 10 May 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattooga_River",
+    "quote": "Since May 10, 1974, the Chattooga River has been protected",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Opal felled numerous trees in Rabun County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Opal",
+    "quote": "The damage was worst in Rabun County where numerous trees were blown down",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "EF3 tornado on Lake Burton, 27 April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tornadoes_in_the_2011_Super_Outbreak",
+    "quote": "as it crossed Lake Burton , strengthening to EF3 intensity",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Evacuation below the Lake Rabun dam during Helene",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Helene",
+    "quote": "ordered the evacuation of people living below a dam at Lake Rabun",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Last train on 25 March 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tallulah_Falls_Railway",
+    "quote": "conducted its final run on March 25, 1961",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Wallenda crossed Tallulah Gorge before an estimated 30,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Wallenda",
+    "quote": "An estimated 30,000 people watched Wallenda perform two headstands",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Wigginton pleaded guilty in 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eliot_Wigginton",
+    "quote": "Wigginton pleaded guilty to one count of non-aggravated child molestation",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Tourism was the county’s largest revenue source by 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rabun_County,_Georgia",
+    "quote": "tourism was the largest source of revenue in the county",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "claim": "Rabun Bald is Georgia’s second-highest summit, 1,431 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rabun_Bald",
+    "quote": "is the second-highest peak in the U.S. state of Georgia",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heavy-storm rain up 27% in the Southeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ga.pdf",
+    "quote": "increased by 27 percent in the Southeast",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Tiger Mountain and Stonewall Creek vineyards at Tiger",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tiger,_Georgia",
+    "quote": "Tiger Mountain Vineyards and Stonewall Creek Vineyards",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Clayton’s 25-bed critical access hospital joined Wellstar in August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://beckershospitalreview.com/hospital-transactions-and-valuation/wellstar-closes-deal-for-12th-hospital",
+    "quote": "a 25-bed critical access hospital in Clayton, Ga.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Mudslide on Warwoman Road at Black Diamond Road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.theclaytontribune.com/local-news/hurricane-delta-dumps-8-inches-rain-rabun-county",
+    "quote": "mudslide on Warwoman Road at Black Diamond Road",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "About seven days a year with 2.5 cm or more of snow on the ground at Highlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00314055.csv",
+    "quote": "HIGHLANDS, NC US; ANN-SNWD-AVGNDS-GE001WI 7.4",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Foxfire and falling water",
+    "now": "Foxfire, falling water",
+    "why": "Label exceeded the 22-character tab limit."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.population",
+    "was": "574 (2020)",
+    "now": "422 (2020)",
+    "why": "The article prose says 574, but its infobox and census table both give 422 for 2020, and 422 matches the stated density."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The human-caused Rock Mountain Fire began on 9 November 2016 near Tallulah River Road and grew to about 10,000 ha across the Georgia–North Carolina line, about 4,500 ha of it in Rabun County, with pre-evacuation notices on two dozen roads.",
+    "now": "The Rock Mountain Fire, reported as human-caused, began on 9 November 2016 near Tallulah River Road and grew to about 10,000 ha across the Georgia–North Carolina line, by local news reports; residents of two dozen roads in and near Rabun County were given pre-evacuation notices.",
+    "why": "The Rabun County share (4,500 ha) could not be found again; the remaining figures were repeated in search results and are now attributed."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "A mudslide hit Warwoman Road at Black Diamond Road after the rains of Hurricane Delta in October 2020, and another stretch of the road washed out. A landslide on Wildcat Road in the national forest led to repair closures in 2017.",
+    "now": "The Clayton Tribune reported a mudslide on Warwoman Road at Black Diamond Road after the rains of Hurricane Delta in October 2020, and another stretch of the road washed away. AccessWDUN reported a closure of Wildcat Road, in the national forest, for landslide repairs in June 2017.",
+    "why": "Search-snippet events are now attributed to the papers that reported them."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "only about 1,170 mm at Asheville, which",
+    "now": "only about 1,170 mm in the 1996–2025 grid record at Asheville, which",
+    "why": "The Asheville figure is a grid mean, not a 1991–2020 station normal as the sentence implied."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Deep, clayey upland soils (Rabun series) on mountain slopes, with other soils such as the Dillard series in the valleys",
+    "now": "Deep upland soils with a clay-enriched subsoil (Rabun series)",
+    "why": "The search result supports a clay-enriched subsoil, not clay throughout; landscape positions were not confirmed."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "as deep, well drained, permeable and clayey, with a medium-acid typical profile; despite",
+    "now": "as deep, well drained and permeable, with a clay-enriched layer below the surface; despite",
+    "why": "\"Clayey\" and \"medium-acid\" did not appear in the repeated search result."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Tiger Mountain Vineyards grows both red and white varieties and Persimmon Creek Vineyards also makes wine in the county.",
+    "now": "Tiger Mountain Vineyards and Stonewall Creek Vineyards are both at Tiger, about 5 km southwest.",
+    "why": "Replaced an unrepeatable search result with the two vineyards named on the opened Tiger page."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "Tiger Mountain Vineyards and Persimmon Creek Vineyards both offer tastings; check with each winery before you go.",
+    "now": "Tiger Mountain Vineyards and Stonewall Creek Vineyards are at Tiger, about 5 km southwest of Clayton; check with each winery about visits before you go.",
+    "why": "Same vineyard correction; tastings were not confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "joined Wellstar in 2026;",
+    "now": "joined the Wellstar system in August 2026;",
+    "why": "Month confirmed by several repeated search results (completed 10 August 2026)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A 2023 Urban Land Institute panel called the county a booming second-home community where workforce housing is hard to provide.",
+    "now": "Vacation and second homes line the area’s lakes, and in 2023 an Urban Land Institute panel on workforce housing advised the county to work towards a housing coordinator.",
+    "why": "The quoted characterisation could not be found again; replaced with the opened county page and the panel recommendation that was."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "fill the coves on Black Rock Mountain",
+    "now": "fill a south-facing cove on Black Rock Mountain",
+    "why": "The source describes one named cove."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "are the main ways to cool off",
+    "now": "offer ways to cool off",
+    "why": "No source ranks them."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Clayton is often described as an escape from the Georgia heat, and the numbers support a modest version of that.",
+    "now": "Is Clayton an escape from the Georgia heat? The numbers support a modest version of that.",
+    "why": "\"Often described\" had no source."
+   },
+   {
+    "field": "history.history.0",
+    "was": "a place the newcomers called the Dividings",
+    "now": "a place called the Dividings",
+    "why": "The source does not say who used the name."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "on subjects from blacksmithing to log cabins",
+    "now": "on Appalachian life and crafts",
+    "why": "The source lists those subjects for the magazine and series as a whole, not this volume."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hospital, fire size, landslide, housing, vineyard and soil details rest on search results",
+    "now": "The hospital, fire size, landslide, housing-panel and soil details rest on search results",
+    "why": "Vineyards now come from an opened page."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "and snow lies on the ground on about 37 days against 11.",
+    "now": "and the station there has about seven days a year with 2.5 cm or more of snow on the ground, against about one at Clayton’s (1991–2020 normals).",
+    "why": "The grid value for days with snow on the ground contradicts the station normals (days a year with 2.5 cm or more: 1.2 at Clayton, 7.4 at Highlands)."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "snow lies on the ground on about 11 days a year in Clayton and about 37 in Highlands.",
+    "now": "the Clayton station has about one day a year with 2.5 cm or more of snow on the ground, and the Highlands station about seven (1991–2020 normals).",
+    "why": "The grid value for days with snow on the ground contradicts the station normals (days a year with 2.5 cm or more: 1.2 at Clayton, 7.4 at Highlands)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "That mountain station is no wetter than the town, which suggests",
+    "now": "That mountain station, by a normal estimated from only a few years, is no wetter than the town, which suggests",
+    "why": "The mountain station’s rain normal is flagged as estimated from about seven years, which the text did not say."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "its 1991–2020 normal, about 1,791 mm, is slightly lower.",
+    "now": "its 1991–2020 normal, about 1,791 mm and estimated from a short record, is slightly lower.",
+    "why": "The mountain station’s rain normal is flagged as estimated from about seven years, which the text did not say."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "burned about 16 km north of Clayton",
+    "now": "burned about 16 km from Clayton",
+    "why": "The fire is placed near Tate City, northwest of town, by one source and north of town by another, so the direction is dropped."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "by local news reports; residents",
+    "now": "by the final federal fire map; residents",
+    "why": "A federal progression map gives the final size; it is stronger than the news reports."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "with a clay-enriched layer below the surface; despite the name, its type location is in neighbouring Towns County.",
+    "now": "with a clay-enriched layer below the surface.",
+    "why": "Known only from a search result and of no use to a reader."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "The Dillard series has its type location near Rabun Gap in this county.",
+    "why": "Type location could not be confirmed on an opened page or repeated search."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "including red varieties",
+    "why": "Rested on a search result that was not repeated."
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons reach about 30 °C under building cloud, nights",
+    "why": "No source for daily cloud build-up."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "A summer day in Clayton can begin clear and end under cloud built over the mountains. The town",
+    "why": "No source for the daily cloud pattern."
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "other soils such as the Dillard series in the valleys",
+    "why": "Presence near Clayton could not be confirmed."
+   }
+  ]
  }
 }

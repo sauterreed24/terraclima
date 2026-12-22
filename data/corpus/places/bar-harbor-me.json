@@ -11,11 +11,10 @@
   "lat": 44.3876,
   "lon": -68.2039,
   "elevationM": 20,
-  "reliefContext": "East-facing fjord-like coastline near Acadia National Park; cold Labrador Current influence.",
-  "biome": "Spruce–fir coastal forest",
+  "reliefContext": "Bar Harbor lies on the northeast shore of Mount Desert Island, facing Frenchman Bay and its small islands. Granite mountains shaped by glaciers rise directly behind the town: Cadillac Mountain, about 4 km south-southwest, reaches 466 m. Farther west, Somes Sound, an inlet about 8 km long, nearly cuts the island in two.",
+  "biome": "Transition between northern conifer forest (red spruce and fir) and temperate deciduous forest, with birch and aspen on land burned in 1947",
   "koppen": "Dfb",
   "archetypes": [
-   "fjord-inlet",
    "cool-summer-maritime",
    "fog-belt-coast"
   ],
@@ -24,9 +23,9 @@
    "polar-jet-exposure",
    "orographic-lift"
   ],
-  "summaryShort": "Cool, foggy summers and stormy shoulder seasons on Mount Desert Island — classic Downeast maritime under Labrador Current air.",
-  "summaryImmersive": "Bar Harbor sits on Mount Desert Island on the Maine coast, beside Acadia National Park. The Gulf of Maine is cold all year, so summer afternoons reach only about 24°C and sea fog often moves in when warm air crosses the water. Winter is cold, with afternoons near 1°C and nights near −8°C, though milder than inland Maine, and nor'easters bring heavy snow, rain or a mix of both. About 1370 mm of precipitation falls in a year, with the most from October to December. Early autumn is the clearest season, when the hardwoods turn colour against dark granite. Coastal storms are the main hazard.",
-  "whyDistinct": "Complex island-interior circulation + Acadia orography creates micro-varies within a few kilometers of coastline.",
+  "summaryShort": "An island town under granite mountains on the cold Gulf of Maine, with mild summer afternoons, wet stormy autumns, long winters and one national park at its edge.",
+  "summaryImmersive": "On a warm day in Bar Harbor the sea beside the town is still cold: the Park Service gives a summer ocean temperature of 10 to 16 °C, and air that blows across it arrives cooled and sometimes as fog. Summer afternoons average about 24 °C and nights about 13 °C. Behind the streets the granite of Cadillac Mountain climbs to 466 m within a few kilometres. Winter afternoons sit near 1 °C and nights near −8 °C, and storms can bring snow, ice or rain. About 1,367 mm of precipitation falls in a year, and autumn is the wettest season. Acadia National Park, which recorded about 4.08 million visits in 2025, fills the town from May to October. The rest of the year belongs to about 5,000 residents, two research laboratories and a small college, and to the storms that tore up the shoreline in January 2024.",
+  "whyDistinct": "Two things sit unusually close together here: a cold sea and real mountains. The Gulf of Maine is shielded from the Gulf Stream by Georges Bank and fed by the Labrador Current, so it cools the shore in summer, while in winter it takes the edge off inland cold. At the park station west of town the average January night is about −9.4 °C, against −12.8 °C at Bangor airport (both 1991–2020). The same station receives about a third more precipitation than Bangor. Onshore storms rising over the island’s granite ridges are a likely part of the reason, but that share has not been measured here. Conditions on the summits can be very different from those in town, as the Park Service warns.",
   "climate": {
    "tempHighC": [
     0,
@@ -86,7 +85,7 @@
    ],
    "annualPrecipMm": 1330,
    "frostFreeDays": 150,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "sunshinePct": [
     45,
     50,
@@ -103,61 +102,77 @@
    ]
   },
   "soil": {
-   "texture": "Thin stony podzol on granite",
+   "texture": "Stony, sandy to loamy glacial till over granite, very thin on ridges, with pockets of marine clay in low ground",
    "drainage": "good",
    "phRange": [
     4.8,
-    6
+    6.0
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Glaciers left unsorted till, and the sea that followed left marine clay in low places. On ridges the Schoodic soil series is typical of the region: very shallow, acid and excessively drained over bedrock. Local histories credit Bar Harbor with the best farm soil on the island, once used mainly for dairying. The pH range is an editor’s estimate, so test each garden."
   },
   "growability": {
    "score": 50,
+   "hardinessZone": "6a",
    "growsWell": [
-    "Blueberries",
-    "Cool greens",
-    "Hardy apples"
+    "Lowbush (wild) blueberries on acid, well-drained ground",
+    "Apples",
+    "Potatoes",
+    "Lettuce, kale, peas and other cool-season greens"
    ],
    "tricky": [
-    "Long-season tomatoes"
-   ]
+    "Melons, peppers and other crops that need long heat, with only about 1,101 growing degree days (base 10 °C)",
+    "Deep-rooted trees on thin till over granite",
+    "Anything planted out before May, since the last freeze still comes after 8 May in one year in ten at the park station"
+   ],
+   "orchard": "College of the Atlantic keeps orchards at its Peggy Rockefeller Farms in Bar Harbor. Hardy apples suit the winters, whose coldest night averages about −22 °C, but thin soil over granite limits rooting, so choose the deepest ground on a lot.",
+   "homeGarden": "The record gives about 182 frost-free days, and at the park station the median last spring freeze falls on 27 April and the first autumn freeze on 22 October (1991–2020). Heat is the limit more than frost: use raised beds, compost and lime where a test calls for it, and choose early tomatoes. Keep water in reserve, because August is the driest month."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Cool, damp summers keep the usual risk low, but it is not nil: the fire that began on 17 October 1947, after months with half the normal rain, burned about 70 km² of the island, 170 permanent homes and 67 summer estates."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In June 2021 more than 125 mm of rain fell in under three hours and damaged carriage roads, trails and paved roads in Acadia. Short, steep streams off the granite mountains rise quickly, so culverts and low crossings are the weak points."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain comes in every month and the longest dry spell of an average year lasts only about 19 days, but thin soils and granite store little water. On 17 September 2026 the Weather Service put coastal Hancock County from Mount Desert Island to Castine in extreme drought because groundwater was so low."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Days above 35 °C are very rare, about one day every ten years in the climate record. The park station’s highest reading from 1982 to 2014 was 35.6 °C, reached again in July 2011, and it averages about three days a year at 32.2 °C or more (1991–2020)."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −22 °C. The park station fell to −29.4 °C on 20 January 1994, and an earlier Bar Harbor station recorded −31.7 °C on 7 January 1916."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No count of smoke days for the town was found, so this level is an editor’s judgement from a damp climate. Smoke is possible: haze and the smell of burning wood hung over many Maine communities during the fires of October 1947."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The storms of 10 and 13 January 2024 flooded coastal roads and damaged piers and shore paths across Mount Desert Island. The Park Service says bigger storms with more rain are eroding summits, trails and carriage roads, and ice storms are common in winter and early spring."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The hard granite is mostly stable, but the Park Service reports rockfalls along the Park Loop Road every spring and slumping of coastal bluffs and marine clay. Earthquakes centred nearby have also triggered slides and damaged roads and trails near the park."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 10 January 2024 the sea put water and debris on Route 3 northwest of town and closed a lane at the Trenton crossing. The Shore Path lost long stretches of seawall that week. Sea level here has risen about 20 cm since 1950, according to the Park Service."
    }
   },
   "scores": {
@@ -169,125 +184,1008 @@
    "tradeoff": 44
   },
   "liveSignals": {
-   "costPressure": 62,
-   "accessFriction": 44,
-   "note": "Acadia-season housing spikes in summer; year-round services cluster in Bar Harbor with limited winter flights via Bangor.",
+   "costPressure": 72,
+   "accessFriction": 48,
+   "note": "Bar Harbor is a town of 5,089 people with its own small hospital, which stopped delivering babies on 1 July 2025; the nearest maternity unit is in Ellsworth, about 24 km northwest in a straight line. The county airport at Trenton, about 14 km west-northwest, has year-round flights to Boston, and Bangor, with a larger airport, is about 80 km from the park by road. The road to the mainland is Route 3 over the Trenton Bridge. Housing is tight: a town study revised in December 2024 put the need at 616 more year-round homes by 2033, and voters capped vacation rentals in 2021. The cost score is an editor’s estimate based on that shortage.",
    "sources": [
     {
-     "label": "NOAA — Hancock County climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Bar Harbor, Maine (transport, vacation-rental and cruise votes)",
+     "url": "https://en.wikipedia.org/wiki/Bar_Harbor,_Maine"
     },
     {
-     "label": "NPS — Acadia visitation context",
-     "url": "https://www.nps.gov/acad/"
+     "label": "Wikipedia — Hancock County–Bar Harbor Airport",
+     "url": "https://en.wikipedia.org/wiki/Hancock_County%E2%80%93Bar_Harbor_Airport"
+    },
+    {
+     "label": "Town of Bar Harbor — Housing analysis, December 2024 draft (search result)",
+     "url": "https://www.barharbormaine.gov/DocumentCenter/View/7907/Updated_Bar-Harbor-Housing-Analysis-FINAL-DRAFT-12224-1"
+    },
+    {
+     "label": "Maine Public — MDI Hospital will close labor and delivery unit, 27 March 2025 (search result)",
+     "url": "https://www.mainepublic.org/health/2025-03-27/mdi-hospital-will-close-labor-and-delivery-unit"
     }
    ]
   },
   "relocationFit": [
-   "hospitality workers",
+   "laboratory and college staff",
+   "remote workers who like quiet winters",
+   "hospitality workers with housing arranged",
    "retirees"
   ],
   "travelFit": [
-   "Acadia",
-   "whale watching"
+   "Acadia National Park",
+   "carriage-road cycling",
+   "whale-watching boats",
+   "autumn colour",
+   "sunrise on Cadillac Mountain"
   ],
-  "whoWouldLove": "Granite-coast hikers and blueberry fans.",
-  "whoMightNot": "Budget travelers in peak July.",
-  "confidence": "high"
+  "whoWouldLove": "People who want mountains and the sea within a walk or a short ride, summer nights that cool off, and a small town with laboratories and a college that keep some life in it all winter.",
+  "whoMightNot": "Anyone who needs an affordable year-round rental quickly, a large hospital close by or steady summer heat, and anyone who would find a four-million-visit park next door tiring in summer or an emptied town lonely in February.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Bangor, ME",
+    "note": "Bangor’s airport is about 67 km northwest, inland on the Penobscot. Its January nights average −12.8 °C against −9.4 °C at the park station near Bar Harbor, it is dry by comparison at about 1,059 mm of precipitation a year against 1,411 mm, and the median season between freezes is 152 days rather than 177 (all 1991–2020)."
+   },
+   {
+    "placeId": "eastport-me",
+    "label": "Eastport, ME",
+    "note": "About 111 km east-northeast along the same coast. Summer afternoons there average about 22.7 °C rather than 24 °C, and it has 164 frost-free days against Bar Harbor’s 182."
+   },
+   {
+    "label": "Cadillac Mountain summit",
+    "note": "About 4 km south-southwest of Bar Harbor and 466 m high. The Park Service warns that weather there can be drastically different from weather in town; from 7 October to 6 March it is the first place in the contiguous United States to see the sunrise."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Bar Harbor",
+    "role": "hub",
+    "population": "5,089 (2020)",
+    "note": "The island’s largest town, incorporated as Eden in 1796 and renamed in 1918; it includes the villages of Hulls Cove, Salsbury Cove and Town Hill."
+   },
+   {
+    "name": "Mount Desert",
+    "role": "town",
+    "population": "2,146 (2020)",
+    "note": "Covers the middle of the island, with the villages of Northeast Harbor, Seal Harbor, Somesville and Otter Creek."
+   },
+   {
+    "name": "Southwest Harbor",
+    "role": "town",
+    "population": "1,756 (2020)",
+    "note": "On the island’s western side near the mouth of Somes Sound; low roads at Manset and Seawall flooded in January 2024."
+   },
+   {
+    "name": "Tremont",
+    "role": "town",
+    "population": "1,544 (2020)",
+    "note": "On the southwestern shore that residents call the quiet side, with the ferry terminal at Bass Harbor for Swan’s Island and Frenchboro."
+   },
+   {
+    "name": "Trenton",
+    "role": "town",
+    "population": "1,584 (2020)",
+    "note": "The mainland town at the island crossing, home to the county airport."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or cycle Acadia’s carriage roads",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "About 72 km of broken-stone roads closed to motor vehicles, built from 1913 to 1940 for John D. Rockefeller Jr., with stone-faced bridges; they are used for cross-country skiing when there is snow, and close during the spring thaw."
+   },
+   {
+    "label": "Watch sunrise from Cadillac Mountain",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "The 466 m summit has a paved road, which needs a vehicle reservation in the busy season, and several hiking trails. Expect wind and temperatures unlike those in town."
+   },
+   {
+    "label": "Walk the bar to Bar Island",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The sand bar that gave the town its name is uncovered around low tide twice a day. Check the tide table first, because the way back goes under water."
+   },
+   {
+    "label": "Follow the Park Loop Road and Ocean Path",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "The 43 km road passes Sand Beach, Thunder Hole, Otter Cliff and Jordan Pond. Most of it closes to cars in winter, though a short stretch by the ocean stays open."
+   },
+   {
+    "label": "Visit the Abbe Museum",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "A museum of Wabanaki history and living culture with a Wabanaki-majority board, in the town centre. It holds a leading collection of Wabanaki basketry. Its original building at Sieur de Monts Spring is closed for restoration and is expected back in 2028."
+   },
+   {
+    "label": "Take a boat onto Frenchman Bay",
+    "kind": "water",
+    "season": "summer",
+    "note": "Boats leave the harbour to look for whales, seals, puffins and lighthouses, and a summer ferry crosses the bay to Winter Harbor. The sea stays cold, so bring warm layers."
+   },
+   {
+    "label": "See the Shore Path",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A path in front of the old waterfront estates. Storms in January 2024 broke parts of its seawall and closed it; the Bar Harbor Story reported it open again in April 2025 after repairs."
+   }
+  ]
  },
  "experience": {
-  "feel": "Bar Harbor feels like the North Atlantic running into a mountain range. Acadia's granite domes rise straight out of the cold Gulf of Maine, so July afternoons settle around 25°C and fog can swallow the harbour while Cadillac's summit sits in sun; winters are long and raw, with nor'easters hurling snow, sleet and rain off the sea.",
+  "feel": "Cool, salt-aired summers and long, changeable winters. July afternoons average about 25 °C and nights about 15 °C, beside a sea the Park Service puts at 10 to 16 °C in summer. A walk up from the harbour can lead from fog into sun or the other way round.",
   "seasons": {
-   "winter": "Quiet and raw. Afternoons hover near 1°C, nights near −8°C, and nor'easters bring snow that often turns to sleet or rain as ocean air wraps in. Much of the town closes until spring.",
-   "spring": "Late and damp, held back by a Gulf of Maine that is still near its coldest. Afternoons reach about 11°C, and fog forms whenever mild air crosses the water.",
-   "summer": "Afternoons average 24°C and nights 13°C, with fog banks drifting in and out of Frenchman Bay. Inland Maine can be far hotter on the same day.",
-   "autumn": "The clearest air of the year arrives in September and October. Hardwoods color against the spruce, afternoons run near 15°C, and by November the coastal storms are back."
+   "winter": "Afternoons average about 1 °C and nights about −8 °C, so snow, ice and rain often take turns. At the park station snow lay at least 2.5 cm deep on about 85 days in an average winter (1983–2009). Much of the visitor trade shuts, and the carriage roads fill with skiers when the snow is good.",
+   "spring": "Slow and often foggy. Afternoons climb from about 5 °C in March to 17 °C in May, while April alone brings about 129 mm of rain and snow. The carriage roads close for a time while the ground thaws.",
+   "summer": "Afternoons near 24 °C, nights near 13 °C and hardly a day above 35 °C. It is also the driest season, with about 82 mm in August. These are the busiest months in town, and the Park Service says fog is common from June to August.",
+   "autumn": "September afternoons still average about 21 °C, and leaf colour generally peaks in mid-October. October is then the wettest month, about 144 mm, and by November afternoons are near 8 °C and the season of coastal storms has begun."
   },
-  "travelerFit": "Acadia National Park is the reason to come: the carriage roads, Cadillac Mountain and whale-watching boats out of the harbor. The season runs from late May to mid-October.",
-  "residentFit": "It suits people who can make a living from a five-month visitor season or who bring their income with them, and who like a small island town that goes very quiet in winter.",
-  "texture": "Coastal storms are the main hazard, with surge and wave damage along the shore roads and wharves. Seasonal closures and a housing market shaped by summer rentals are the everyday costs."
+  "travelerFit": "Come for Acadia National Park, where hiking trails, carriage roads and a coastal loop road all start close to town. Summer and early autumn bring the most services and the most people; a fare-free seasonal bus lets visitors leave the car parked.",
+  "residentFit": "It suits people with secure housing and work that lasts the year, at the laboratories, the college, the hospital or online, who enjoy a small island town and are comfortable driving to Ellsworth or Bangor for what it lacks.",
+  "texture": "The park that makes the town desirable also strains it. Visitors compete with workers for rooms, the main road to the mainland, Route 3, was partly under water in the January 2024 storm, and winter trims both crowds and choices. In November 2022 voters chose to limit cruise passengers coming ashore to 1,000 a day; in May 2026, the Bangor Daily News reported, a federal judge left it enforceable only in July and August."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Hancock County stations",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only, not corrected to a station; compared in the text with the Acadia NP station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Town of Bar Harbor — municipal context",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Acadia NP (USC00170100)",
+    "kind": "noaa",
+    "note": "Station 4.7 km west-southwest at 143 m: January low −9.4 °C, July high 26.3 °C, about 1,411 mm of precipitation a year. No snowfall normal is published.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00170100.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Acadia NP (USC00170100)",
+    "kind": "noaa",
+    "note": "Median last freeze 27 April, first freeze 22 October, 177 days between; about 3 days a year at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00170100.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Acadia National Park (USC00170100), 1982–2014",
+    "kind": "noaa",
+    "note": "Extremes and daily snow records; averages use only winters with nearly complete records.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170100.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Bar Harbor 3 NW (USC00170371), 1893–1982",
+    "kind": "noaa",
+    "note": "Lowest reading −31.7 °C on 7 January 1916.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170371.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bangor Intl AP (USW00014606)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014606.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bangor Intl AP (USW00014606)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014606.csv"
+   },
+   {
+    "label": "National Weather Service Caribou — January 10 and 13, 2024 coastal flood reports",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/car/CoastalFloodingSummary"
+   },
+   {
+    "label": "National Weather Service Caribou — Drought information statement, 17 September 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/car/DGT/DGT_CAR_09172026.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maine",
+    "kind": "usda",
+    "note": "Shore of Mount Desert Island at Bar Harbor shaded 6a, with 5b on higher ground.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ME300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Maine (EPA 430-F-16-021, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf"
+   },
+   {
+    "label": "National Park Service — Acadia, Climate Change",
     "kind": "other",
-    "url": "https://www.barharbormaine.gov/"
+    "url": "https://www.nps.gov/acad/learn/nature/climate-change.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Fire of 1947",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/learn/historyculture/fireof1947.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Current conditions (winter storms of January 2024)",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/planyourvisit/conditions.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Frequently asked questions (distances, roads)",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/faqs.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Historic carriage roads",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/learn/historyculture/historiccarriageroads.htm"
+   },
+   {
+    "label": "National Park Service — Acadia, Natural features and ecosystems",
+    "kind": "other",
+    "url": "https://www.nps.gov/acad/learn/nature/naturalfeaturesandecosystems.htm"
+   },
+   {
+    "label": "National Park Service — Geodiversity Atlas, Acadia National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-acadia-national-park-maine.htm"
+   },
+   {
+    "label": "Wikipedia — Bar Harbor, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bar_Harbor,_Maine"
+   },
+   {
+    "label": "Wikipedia — Acadia National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Acadia_National_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Desert Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Desert_Island"
+   },
+   {
+    "label": "Wikipedia — Cadillac Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cadillac_Mountain"
+   },
+   {
+    "label": "Wikipedia — Gulf of Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_of_Maine"
+   },
+   {
+    "label": "Wikipedia — Great Fires of 1947",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Fires_of_1947"
+   },
+   {
+    "label": "Wikipedia — Jackson Laboratory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Laboratory"
+   },
+   {
+    "label": "Wikipedia — MDI Biological Laboratory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/MDI_Biological_Laboratory"
+   },
+   {
+    "label": "Wikipedia — College of the Atlantic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/College_of_the_Atlantic"
+   },
+   {
+    "label": "Wikipedia — Abbe Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Abbe_Museum"
+   },
+   {
+    "label": "Wikipedia — George Dorr",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_Dorr"
+   },
+   {
+    "label": "Wikipedia — Park Loop Road",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Park_Loop_Road"
+   },
+   {
+    "label": "Wikipedia — Island Explorer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Island_Explorer"
+   },
+   {
+    "label": "Wikipedia — Hancock County–Bar Harbor Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hancock_County%E2%80%93Bar_Harbor_Airport"
+   },
+   {
+    "label": "Wikipedia — Vaccinium angustifolium (lowbush blueberry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vaccinium_angustifolium"
+   },
+   {
+    "label": "Wikipedia — Mount Desert, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Desert,_Maine"
+   },
+   {
+    "label": "Wikipedia — Southwest Harbor, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southwest_Harbor,_Maine"
+   },
+   {
+    "label": "Wikipedia — Tremont, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tremont,_Maine"
+   },
+   {
+    "label": "Wikipedia — Trenton, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Trenton,_Maine"
+   },
+   {
+    "label": "USDA NRCS — Schoodic official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SCHOODIC.html"
+   },
+   {
+    "label": "Friends of Acadia — 2024 storm update (search result)",
+    "kind": "other",
+    "url": "https://friendsofacadia.org/?p=26690"
+   },
+   {
+    "label": "Bar Harbor Story — Second storm batters MDI, 14 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://barharborstory.com/2024/01/14/second-storm-batters-mdi/"
+   },
+   {
+    "label": "Town of Bar Harbor — Housing analysis, December 2024 draft (search result)",
+    "kind": "other",
+    "url": "https://www.barharbormaine.gov/DocumentCenter/View/7907/Updated_Bar-Harbor-Housing-Analysis-FINAL-DRAFT-12224-1"
+   },
+   {
+    "label": "Bangor Daily News — Employee housing problem at Acadia National Park, 6 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.bangordailynews.com/2025/06/06/hancock/employee-housing-problem-acadia-national-park-joam40zk0w/"
+   },
+   {
+    "label": "Maine Public — MDI Hospital will close labor and delivery unit, 27 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.mainepublic.org/health/2025-03-27/mdi-hospital-will-close-labor-and-delivery-unit"
+   },
+   {
+    "label": "Bangor Daily News — Hospital in Ellsworth braces for more births, 2 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.bangordailynews.com/2025/04/02/hancock/hancock-health/northern-light-maine-coast-hospital-ellsworth-braces-for-more-births-joam40zk0w/"
+   },
+   {
+    "label": "Bangor Daily News — Federal judge overturns part of Bar Harbor’s cruise ship ban, 15 May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.bangordailynews.com/2026/05/15/hancock/hancock-police-courts/federal-judge-overturns-part-of-bar-harbors-cruise-ship-ban/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cadillac Mountain August 2016.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cadillac_Mountain_August_2016.jpg"
+   },
+   {
+    "label": "Wikipedia — Shore Path (January 2024 damage and closure)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shore_Path"
+   },
+   {
+    "label": "Bar Harbor Story — Shore Path quietly reopens, 16 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://barharborstory.com/2025/04/16/bar-harbors-beloved-shore-path-quietly-reopens/"
+   },
+   {
+    "label": "Bangor Daily News — Bar Harbor cruise ship limits enforcement ruling, 21 May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.bangordailynews.com/2026/05/21/hancock/hancock-police-courts/bar-harbor-maine-cruise-ship-limits-enforcement-ruling/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station. The Acadia National Park station, 4.7 km west-southwest and higher at 143 m, gives 1991–2020 normals within about 1.5 °C each month and about 1,411 mm of precipitation a year against the grid’s 1,367 mm, so the two agree well. NOAA publishes no snowfall normal for that station; the snow averages come from its daily records for well-observed winters between 1983 and 2009. No measured count of foggy days is used here, and the effect of the ridges on rainfall is inferred from terrain. The soil pH range, risk levels and scores are editorial. Hospital, housing, soil series, Shore Path and cruise-court details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer Gulf of Maine waters; shifting lobster and fish regimes.",
-   "outlook2100": "Fog frequency uncertain.",
+   "outlook2050": "EPA expects more winter and spring precipitation in Maine and more heavy downpours, with drier soils in summer and autumn as heat increases evaporation. The Park Service projects average summer and winter temperatures in Maine more than 2.8 °C above pre-industrial levels within 50 to 60 years. No downscaled projection for Bar Harbor is used here.",
+   "outlook2100": "The Park Service gives a wide range for Acadia by the end of the century, roughly 2.8 to 7.2 °C warmer. It expects red spruce to lose suitable habitat, marshes to be at risk and, if sea-level rise is not slowed, Thunder Hole very likely to be covered by the sea.",
    "keyShifts": [
     {
-     "variable": "Ocean temperature",
-     "direction": "up"
+     "variable": "Air temperature",
+     "direction": "up",
+     "note": "Acadia’s yearly average has risen about 1.9 °C over the last century (Park Service)."
+    },
+    {
+     "variable": "Gulf of Maine water temperature",
+     "direction": "up",
+     "note": "Up about 1.7 °C over the last century, among the fastest-warming parts of the ocean (Park Service)."
+    },
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "About 20 cm higher than in 1950, which lifts every storm tide (Park Service)."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "The park now receives about 150 mm more a year on average, with bigger storms and less snow (Park Service)."
     }
    ],
-   "resilienceNote": "Tourism economy tied to park and marine conditions."
+   "resilienceNote": "In the editor’s reading the town’s weak points are its edges: a storm-worn waterfront, a low road crossing to the mainland and groundwater that has run very low in recent dry years. The cold gulf still limits summer heat, but that protection weakens as the water warms."
   },
   "deepSections": [
    {
     "id": "bar-harbor-downeast-fog-and-island-buffer",
-    "title": "Cold water, fog and the island's cool summer",
+    "title": "A cold sea against granite mountains",
     "paragraphs": [
-     "Bar Harbor is on Mount Desert Island, in the cold water of the Gulf of Maine. When warm, humid summer air moves over that water it cools to its dew point and fog forms, often thick enough to hide the harbour. Summer afternoons average about 24°C, and a sea breeze keeps the shore cooler than the mainland a short drive inland.",
-     "Conditions change with height and with distance from the open sea. Cadillac Mountain, 466 m, can stand in sunshine above a fog bank, or in cloud while the village is clear. The town faces Frenchman Bay on the island's sheltered side, so it is less foggy than the outer shore near Otter Cliffs. Winter is cold, with snow, rain and nor'easters."
+     "The Gulf of Maine is a partly enclosed sea. Georges Bank shelters it from the Gulf Stream, and the Labrador Current has the stronger influence, so its water stays much colder than the ocean to the south. The Park Service puts summer sea temperatures around Acadia at 10 to 16 °C. When mild, humid air crosses water that cold, it can cool to the point of fog.",
+     "The effect shows in the comparison with Bangor, about 67 km northwest. In the 1991–2020 normals an average January night is about 3.4 °C warmer at the park station than at Bangor airport, and it sees about 9 nights a year at −17.8 °C or below, against 20. In July the gap closes: Bangor’s afternoons average 26.9 °C and the park station’s 26.3 °C. In the grid the town, lower and closer to the water, averages about 25 °C.",
+     "Height adds a second layer of difference. More than twenty named mountains rise in the park, and the highest, Cadillac, stands 466 m above the sea about 4 km from town. The Park Service warns that conditions on the peaks can be drastically different from those in Bar Harbor. No station figures for the summit are used here, so how much colder or windier it is remains unquantified."
+    ]
+   },
+   {
+    "id": "bar-harbor-storms-and-shore",
+    "title": "Rain, snow and the January 2024 storms",
+    "paragraphs": [
+     "This is a wet place without a real dry season. The climate record gives about 1,367 mm a year, from about 82 mm in August to 144 mm in October, and the wettest five days of an average year bring about 117 mm. The park station’s daily record includes 142 mm on 2 November 1988 and 137 mm on 9 October 2005.",
+     "Winter precipitation comes as snow, ice or rain. In 22 well-recorded winters between 1983 and 2009 the park station averaged about 180 cm of snowfall, but the spread was enormous: about 307 cm in 1995–96 and about 90 cm the very next winter. The Park Service notes that frequent thaws prevent large, lasting snow accumulations and that ice storms are common.",
+     "On 10 January 2024 a storm surge arrived with high tide. Weather Service reports describe water and debris on Route 3 northwest of Bar Harbor, a lane closed at the Trenton crossing, and deep water over Seawall Road. A second storm on 13 January flooded shore roads at Southwest Harbor. The two broke up parts of the Shore Path in town and damaged Ocean Path, the Sand Beach stairs and the Otter Cove causeway in the park."
     ]
    },
    {
     "id": "bar-harbor-tourism-and-winter-isolation",
-    "title": "A summer town in winter",
+    "title": "Four million visits, five thousand residents",
     "paragraphs": [
-     "Acadia National Park and cruise ships bring several million visitors a year, nearly all between May and October. Seasonal rentals and second homes take up much of the housing, and year-round rents are high compared with local wages. Mount Desert Island Hospital handles everyday care. Bangor, about an hour and a quarter away, has the specialists and the nearest sizeable airport.",
-     "From November to April many restaurants and shops close and the town is quiet. Nor'easters can cut power for a day or more. Winter storms in January 2024 damaged the Shore Path and waterfront buildings. Year-round work is limited outside health care, the research laboratories and the college. Anyone planning to stay through winter should plan for that season as well as the summer."
+     "Acadia recorded 4,079,318 visits in 2025, its highest total, beside a town that counted 5,089 residents in 2020. The population swells from May to October, and cruise ships add day visitors, most of them in September and October: more than 222,000 passengers in 2018. Voters limited disembarkations to 1,000 people a day in 2022, and the rule has been in the federal courts since; a May 2026 ruling left it in force for July and August only.",
+     "The pressure lands on housing. Residents voted in 2021 to cap vacation rentals, and a town study first dated December 2022 and revised in December 2024 put the need at 616 more year-round homes by 2033. Anyone moving for work should settle a lease before accepting a job, because employers, the park included, struggle to house their own staff.",
+     "Bar Harbor is not only a resort, which helps it through the winter. The Jackson Laboratory, a genetics institute founded here in 1929, the MDI Biological Laboratory and College of the Atlantic, with a few hundred students, work year-round. The hospital remains but no longer has a maternity unit, and larger shops and services mean a drive to Ellsworth or Bangor."
+    ]
+   },
+   {
+    "id": "bar-harbor-fire-and-forest",
+    "title": "The fire that recoloured the forest",
+    "paragraphs": [
+     "The bright autumn slopes around Bar Harbor are partly a scar. In October 1947, after a wet spring and then months with about half the usual rain, a fire smouldered for days in a cranberry bog northwest of town. On 23 October a dry cold front brought gale-force winds that turned it toward Bar Harbor, and it travelled nearly 10 km in less than three hours.",
+     "About 70 km² of the island burned, more than 40 km² of it in the park. Spruce and fir had covered much of that ground; birch and aspen, which need sun, took their place and now supply the yellow and red of October. They are short-lived, and the shade they cast is a nursery for young spruce and fir, which may slowly return, although warming makes the red spruce’s future less certain."
     ]
    }
   ]
  },
  "history": {
-  "why": "Bar Harbor’s climate is cold-current marine air meeting island mountains. The Labrador Current keeps summers cool and fog-prone; Acadia’s ridges wring extra rain and create pockets of different wind and cloud a few kilometres apart. Winters are milder than interior Maine because of the water, then violent when nor’easters arrive. About 1,370 mm of precipitation and a spruce-fir forest mark a Downeast regime, not a Cape Cod one. Nearby Ellsworth, inland, is warmer in summer and colder in winter. The fjord-like coast and Pemetic’s orography are why the village does not feel like a generic Dfb mill town.",
-  "immersive": "A July afternoon in Bar Harbor can arrive as a wall of fog, the spruce going gray, foghorns on the water, Cadillac erased as if the island had been unplugged. An hour later granite steams in hard sun and the harbor smells of bait and balsam. Winter is nor’easters, mixed snow and rain, streets of granite dust and slush, then a clarity that makes the barren summits look close enough to touch. Summer highs near 25°C, winter nights near −10°C, about 1,370 mm of precipitation in a year. The Labrador Current is in every breath. Interior Maine, an hour away, is a different season on the same day.",
-  "feel": "Bar Harbor feels like the meeting of the North Atlantic and the mountains. Granite peaks rise straight out of the sea on Mount Desert Island, spruce forests run down to the rocky shore, and fog drifts in and out of the harbour on cool summer days. The cold Labrador Current keeps summers mild and refreshing, but winters are long and stormy, and the town, packed with visitors in summer, shrinks to a quiet fishing village when the snow comes.",
+  "why": "Bar Harbor’s climate comes from cold water meeting granite mountains. The Gulf of Maine, chilled by the Labrador Current and sheltered from the Gulf Stream by Georges Bank, holds summer afternoons near 24 °C and can send fog ashore when mild air passes over it. In winter the same water softens the cold, so January nights at the park station are about 3.4 °C warmer than at Bangor airport. About 1,367 mm of precipitation falls in a year, spread through every month and heaviest in October. The mountains behind the town probably draw extra rain from onshore storms and certainly make for weather that differs between shore and summit. That is why a short walk uphill here can feel like a change of day.",
+  "immersive": "Fog can hide the Porcupine Islands, which stand just off the harbour, while the upper slopes behind town are clear. A July afternoon averages about 25 °C, but the water at the town pier is far colder than the air. By October the birches and aspens that followed the great fire turn yellow against dark spruce, and the rain grows heavier. Winter nights average about −8 °C, and a storm may begin as snow and finish as rain. When the tide drops, a sand bar comes out of the bay and leads on foot to Bar Island, as it has for as long as the town has had its name. Then the water returns and the way is closed.",
+  "feel": "A working town in resort clothing, set between a tidal bay and bare granite summits. In summer the streets are crowded and the evenings are cool enough for a sweater; in winter the laboratories and the college keep going while much of the waterfront goes quiet.",
   "seasons": {
-   "winter": "Cold, stormy and quiet — afternoons near 1°C, nights near −8°C, and nor'easters that bring snow, sleet and wind-driven rain off the ocean. The Park Loop Road closes to cars, the shops shut for the season, and cross-country skiers glide along the snow-covered carriage roads. On clear mornings, sea smoke rises from the cold water of Frenchman Bay.",
-   "spring": "Late, foggy and slow — afternoons warming from about 4°C in March to 16°C by late May, with fog and drizzle common and snow possible into April. The ocean stays cold, keeping the shore chilly, but by late May the forests are green and the first lupines bloom.",
-   "summer": "Cool, bright and foggy by turns — afternoons near 24°C, nights around 13°C, and fog that rolls in off the cold sea and can blanket the harbour while the mountaintops sit in sunshine. Lobster boats work the bay, cruise ships anchor offshore, and Acadia's trails and carriage roads fill with hikers and cyclists.",
-   "autumn": "Crisp and colourful — September afternoons near 20°C, nights cooling fast, and a blaze of red maples and golden birches against the dark spruce by mid-October. Storms grow stronger as the season goes on, and the crowds thin after the leaves fall."
+   "winter": "Cold but rarely locked in one mood: afternoons near 1 °C, nights near −8 °C, and frequent thaws between snowfalls. Most of the Park Loop Road closes to cars, and skiers use the carriage roads when the cover allows.",
+   "spring": "Afternoons rise from about 5 °C in March to about 11 °C in April and 17 °C in May. The Park Service sums the season up as foggy, the gravel roads are soft from the thaw, and the median last freeze at the park station comes on 27 April.",
+   "summer": "Afternoons near 24 °C and nights near 13 °C, cool by the standards of the eastern United States. About 286 mm falls across the three months, less than in any other season, and the harbour, trails and roads are at their fullest.",
+   "autumn": "September averages about 21 °C in the afternoon and October about 15 °C, with colour in the woods usually at its best in mid-October. About 387 mm falls from September to November, making this the wettest season of the year."
   },
-  "travelerFit": "Visitors come for Acadia National Park — sunrise on Cadillac Mountain, the carriage roads, the Park Loop Road and Thunder Hole — along with whale watching, lobster on the pier and the granite-and-spruce coast of Mount Desert Island.",
-  "residentFit": "It suits hikers, hospitality workers and retirees who love the rugged coast and cool summers, and who can handle the long, quiet winter after the visitors leave and the scramble for housing in summer.",
+  "travelerFit": "Visitors come for Acadia: sunrise from Cadillac Mountain, the carriage roads, Thunder Hole and Jordan Pond, and for boat trips on Frenchman Bay. Arrive with lodging booked and a plan that does not depend on finding a parking space.",
+  "residentFit": "It fits people drawn to mountains, sea and a small, educated year-round community, who can manage costly housing, summer crowds and a long quiet season, and who plan medical care and shopping around Ellsworth and Bangor.",
   "contrasts": [
    {
-    "label": "Bangor (≈60 km NW, inland)",
-    "note": "Away from the cold ocean, summer afternoons in Bangor run a few degrees warmer and winter nights colder."
+    "label": "Bangor (about 65 km northwest, inland)",
+    "note": "January nights at Bangor airport average −12.8 °C, about 3.4 °C colder than at the park station near Bar Harbor, and about a quarter less precipitation falls there (1991–2020)."
    },
    {
-    "label": "Cadillac Mountain summit (≈5 km SW, ≈460 m higher)",
-    "note": "The highest point on the US Atlantic coast is windier and cooler than town, and from October to March it often catches the first sunrise in the United States."
+    "label": "Cadillac Mountain summit (about 4 km south-southwest)",
+    "note": "At 466 m it is the highest ground within 40 km of the coast of the eastern United States, and from early October to early March it receives the first sunrise in the contiguous United States."
    }
   ],
   "history": [
-   "In October 1947, after the driest summer and autumn anyone in Maine could remember, a fire started in a dump a few kilometres from Bar Harbor. On 23 October, a howling northwest wind drove it across the island toward the town. The flames swept through the forests and the summer estates of some of America's richest families, burning dozens of grand summer cottages along the shore. Residents fled to the town pier, where fishing boats evacuated hundreds by sea, and a convoy of cars escaped through the burning forest after bulldozers cleared a path. The fire burned some 70 square kilometres of the island and ended the golden age of Bar Harbor's millionaires; the forests that grew back are full of birch and aspen, which give Acadia its brilliant autumn colours today.",
-   "The Wabanaki — Penobscot, Passamaquoddy and other peoples — had come to Mount Desert Island for thousands of years to fish, hunt seals and gather clams, calling it Pemetic. In 1604 the French explorer Samuel de Champlain sailed past and named it the island of the barren mountains, for its bald granite summits. French Jesuits founded a mission on the island in 1613, which an English raiding party from Virginia promptly destroyed. For two centuries the island was a frontier between English and French claims, and fishermen and shipbuilders settled its harbours.",
-   "In the mid-1800s painters of the Hudson River School, including Thomas Cole and Frederic Church, painted the island's dramatic coast, and their pictures drew tourists, called rusticators, who boarded with local families. By the 1880s the town, then called Eden, had become one of the most fashionable summer resorts in America, where Rockefellers, Vanderbilts and Astors built enormous summer homes they modestly called cottages. Some of those wealthy families helped protect the island's mountains as a national monument in 1916; it became a national park in 1919, the first east of the Mississippi, and was renamed Acadia in 1929. In 1918 the town took the name of Bar Harbor, after the gravel bar that appears at low tide."
+   "On 17 October 1947 a resident near Hulls Cove reported smoke from a cranberry bog. Maine had had about half its normal rain since midsummer. For four days the fire crept; then strong winds took hold of it, and on 23 October a cold front drove it straight at Bar Harbor. With the roads cut, people gathered on the town pier, and at least 400 left in boats sent by fishermen from Winter Harbor, Gouldsboro and Lamoine. That night bulldozers cleared Route 3 and about 2,000 people drove out in 700 cars, sparks striking the roofs. The fire destroyed 67 summer estates, 170 permanent homes and five large hotels but spared the business district. Many of the summer families never came back.",
+   "The Wabanaki have lived on and around this island for thousands of years and call it Pemetic, often translated as range of mountains; the Passamaquoddy name Pesamkuk is also used. They came to Bar Harbor’s shore to gather clams, and left deep heaps of shells. In September 1604 Samuel de Champlain struck a ledge off the island while exploring the coast and named it for its bare summits, l’Isle des Monts Déserts. French Jesuits founded a mission near Somes Sound in 1613, and Samuel Argall, sailing from Virginia, destroyed it soon after. Wabanaki people still live on the island, sell and exhibit their work here and help govern the Abbe Museum.",
+   "The town was incorporated as Eden in 1796 and lived by fishing, lumber, shipbuilding and dairy farming. In the 1840s painters including Thomas Cole and Frederic Edwin Church showed the island to city audiences, and the visitors who followed, known as rusticators, lodged with local families. A first hotel opened in 1855, and by 1880 there were 30. Families such as the Vanderbilts and Astors then kept large summer houses they called cottages. The income tax, the Depression and war were already wearing that world down when the 1947 fire arrived. Eden had become Bar Harbor in 1918, after the sand bar that leads to Bar Island at low tide."
   ],
-  "deepTitle": "Cottages and fire",
+  "deepTitle": "Gifts, roads and mice",
   "deep": [
-   "George Dorr, a wealthy Bostonian, spent most of his fortune and his life buying land on Mount Desert Island and lobbying Washington to protect it. With the Harvard president Charles Eliot and others, he donated the land for Sieur de Monts National Monument in 1916, which became Lafayette National Park in 1919 and Acadia National Park in 1929. Dorr became its first superintendent and died nearly penniless in 1944.",
-   "John D. Rockefeller Jr., who summered on the island, built some 72 km of carriage roads through the park between 1913 and 1940, with granite bridges and stone guardrails nicknamed Rockefeller's teeth. He wanted a way for people to travel by horse and carriage without cars. The roads are now used by walkers, cyclists and cross-country skiers, and they are considered among the finest broken-stone roads in America.",
-   "The Wabanaki never stopped coming to Bar Harbor. In the late nineteenth century, families camped on the shore each summer and sold baskets woven from sweetgrass and brown ash to tourists. The Abbe Museum, founded in 1928, tells the story of the Wabanaki peoples, and the annual Native American Festival continues the tradition of basket markets.",
-   "The Jackson Laboratory, founded in Bar Harbor in 1929 by the geneticist Clarence Cook Little with support from summer residents, became one of the world's leading centres of mouse genetics. The 1947 fire destroyed the lab and most of its mice, and scientists around the world sent back mice that had been bred from Jackson's strains to help it rebuild. Today the lab breeds millions of research mice a year and is the largest employer on the island."
+   "George B. Dorr first saw the island on a family holiday at fifteen and spent most of his adult life and his inheritance protecting it. With Charles W. Eliot, then president of Harvard, he helped a local land trust gather property from 1901 on and offered it to the nation. It became Sieur de Monts National Monument in 1916, Lafayette National Park in 1919 and Acadia in 1929, a park built from private gifts. Dorr was its first superintendent until he died in 1944, blind and poor, in a cottage on what had been his family’s estate.",
+   "John D. Rockefeller Jr. wanted to cross the island by horse without meeting a car. Between 1913 and 1940 he paid for and closely supervised a network of broken-stone roads that follow the shape of the hills, drained by ditches and culverts against Maine’s wet weather and edged with rough granite blocks nicknamed Rockefeller’s teeth. About 72 km of them lie inside the park. The drainage is still tested: the cloudburst of June 2021 damaged the roads and led to costly repairs.",
+   "In the nineteenth century Wabanaki families sold ash and birch-bark baskets to summer visitors and guided canoe trips around Frenchman Bay. Robert Abbe, a New York physician who summered here, founded a museum for the area’s Native artefacts, and it opened at Sieur de Monts Spring in 1928. A larger building in the town centre followed in 2001. The museum now has a Wabanaki-majority board and puts living artists alongside its basket collection, with a summer festival that began in 2024.",
+   "Clarence Cook Little, a former president of the University of Michigan, founded the Jackson Laboratory in 1929 on land given by Dorr, to look for the causes of cancer and other diseases through research on mammals. The 1947 fire destroyed most of its buildings and animals; gifts of money and of mice from around the world let it start again in 1948. It now supplies thousands of mouse strains to researchers in many countries, and its scientist George Snell received a Nobel Prize in 1980 for work on the immune system."
   ]
  },
  "hero": {
   "file": "Cadillac Mountain August 2016.jpg",
-  "alt": "Cadillac Mountain granite and Atlantic light above Bar Harbor"
+  "alt": "Cadillac Mountain in Acadia National Park, Maine, photographed on 16 August 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer about 24/13 °C, winter about 1/−8 °C, about 1,367 mm a year, wettest in autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24, meanLowC 13.4; winter meanHighC 1.4, meanLowC -8.2; autumn precipMm 387.3; annual precipMm 1367",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons about 25 °C, nights about 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 25.2, lowC 14.7; January highC -0.1, lowC -9.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "August about 82 mm, October about 144 mm, wettest five days about 117 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August precipMm 81.6; October precipMm 144.4; wettest5DayMm 116.6; longestDrySpellDays 18.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 182 frost-free days, 1,101 growing degree days, coldest night about −22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 182; growingDegreeDaysBase10C 1101; coldestNightOfAnAverageYearC -22.2; daysAbove35C 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Eastport summer afternoons about 22.7 °C and 164 frost-free days; 111 km east-northeast by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "eastport-me: summer meanHighC 22.7; frostFreeDays 164; point 44.9033, -67.0033",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Park station January low −9.4 °C, July high 26.3 °C, about 1,411 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00170100.csv",
+    "quote": "January MLY-TMIN-NORMAL 15.1; July MLY-TMAX-NORMAL 79.3; twelve MLY-PRCP-NORMAL values total 55.54",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 27 April, first freeze 22 October, 177 days; 10 % chance after 8 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00170100.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/27; ANN-TMIN-PRBFST-T32FP50 10/22; ANN-TMIN-PRBGSL-T32FP50 177.0; ANN-TMIN-PRBLST-T32FP10 05/08",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Bangor January nights average −12.8 °C and about 1,059 mm falls a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014606.csv",
+    "quote": "January MLY-TMIN-NORMAL 9.0; twelve MLY-PRCP-NORMAL values total 41.71",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "About 9 nights a year at −17.8 °C or below at the park station, against 20 at Bangor",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014606.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH000 20.0 at Bangor; 9.3 at Acadia NP",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Park station low −29.4 °C on 20 January 1994; high 35.6 °C, again in July 2011; 142 mm on 2 November 1988; 137 mm on 9 October 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170100.csv",
+    "quote": "1994-01-20 TMIN -294; 2011-07-22 TMAX 356; 1988-11-02 PRCP 1420; 2005-10-09 PRCP 1372",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Well-recorded winters 1983–2009 averaged about 180 cm of snowfall; 307 cm in 1995–96, 90 cm in 1996–97",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170100.csv",
+    "quote": "November to April SNOW totals, 22 winters: mean 178.5 cm; October to May 1995-96 307 cm; 1996-97 90 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Earlier Bar Harbor station fell to −31.7 °C on 7 January 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170371.csv",
+    "quote": "BAR HARBOR 3 NW, ME US 1916-01-07 TMIN -317",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Coastal Hancock County in extreme drought on 17 September 2026 because of groundwater",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/car/DGT/DGT_CAR_09172026.pdf",
+    "quote": "Groundwater continues to worsen introducing Extreme Drought for Hancock County",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Water and debris on Route 3 northwest of town on 10 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/car/CoastalFloodingSummary",
+    "quote": "Route 3 has water and debris on the road.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Manset shore road flooded on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/car/CoastalFloodingSummary",
+    "quote": "Shore Rd Manset area of Southwest Harbor",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "June 2021 cloudburst and damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/nature/climate-change.htm",
+    "quote": "A June 2021 storm dropped a record-breaking 5+ inches of rain in less than 3 hours",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Sea level, air and water warming, precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/nature/climate-change.htm",
+    "quote": "Sea levels have risen by eight inches since 1950",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Air about 1.9 °C warmer over a century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/nature/climate-change.htm",
+    "quote": "The annual average temperature at Acadia has risen 3.4°F over the last century.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "170 permanent homes and 67 estates burned in 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/historyculture/fireof1947.htm",
+    "quote": "razed 170 permanent homes and five large historic hotels",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "At least 400 people left by sea; 700 cars carried 2,000 people out",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/historyculture/fireof1947.htm",
+    "quote": "a caravan of 700 cars carrying 2,000 people began the slow trip to safety in Ellsworth",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Birch and aspen replaced spruce and fir",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/historyculture/fireof1947.htm",
+    "quote": "Spruce and fir that reigned before the fire have given way to sun-loving trees, such as birch and aspen.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Summer ocean temperature 10 to 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/planyourvisit/weather.htm",
+    "quote": "Ocean temperature: 50-60 F (10-16 C)",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Colour peaks in mid-October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/planyourvisit/weather.htm",
+    "quote": "The peak generally comes in mid-October.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Fog is common from June to August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/faqs.htm",
+    "quote": "Fog is common during June, July, and August.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Bangor about 80 km by road from the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/faqs.htm",
+    "quote": "The park is 264 miles from Boston and 50 miles from Bangor, Maine.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Carriage roads built 1913–1940",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/acad/learn/historyculture/historiccarriageroads.htm",
+    "quote": "His construction efforts from 1913 to 1940 resulted in roads with sweeping vistas",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Rockfalls every spring on the Park Loop Road; earthquake-triggered slides",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-acadia-national-park-maine.htm",
+    "quote": "Earthquakes with epicenters close to the park have triggered landslides and damaged roads and trails.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "4,079,318 visits in 2025, a record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Acadia_National_Park",
+    "quote": "Park visitation reached an all-time high of 4,079,318 recreation visits in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Population 5,089 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bar_Harbor,_Maine",
+    "quote": "As of the 2020 census, its population is 5,089.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Vacation rentals capped in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bar_Harbor,_Maine",
+    "quote": "citizens voted in 2021 to cap the number of vacation rentals in Bar Harbor.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gulf sheltered from the Gulf Stream and fed by the Labrador Current",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_of_Maine",
+    "quote": "Gulf of Maine waters are more strongly influenced by the Labrador Current",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "First sunrise from 7 October to 6 March",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Mountain",
+    "quote": "Cadillac only experiences the first sunrise from October 7 through March 6.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Somes Sound about 8 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Acadia_National_Park",
+    "quote": "Somes Sound is a five-mile (8 km) long fjard formed during a glacial period that nearly divides the island in half.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Abbe Museum’s Sieur de Monts building closed until about 2028",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Abbe_Museum",
+    "quote": "The Sieur de Monts location is currently closed for restoration",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Wabanaki sold baskets and led canoe trips in the nineteenth century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Acadia_National_Park",
+    "quote": "In the nineteenth century, Wabanakis sold handmade ash and birch bark baskets to travelers.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Jackson Laboratory restarted in 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Laboratory",
+    "quote": "Worldwide donations of funds and mice allowed the lab to resume operations in 1948.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Dorr first visited at fifteen",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/George_Dorr",
+    "quote": "Dorr first visited Mount Desert Island as a fifteen-year-old in 1868",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoky haze over Maine communities in October 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Fires_of_1947",
+    "quote": "many communities in Maine breathed air filled with a smoky haze and the smell of burning wood",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital births ended 1 July 2025; nearest maternity unit in Ellsworth",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mainepublic.org/health/2025-03-27/mdi-hospital-will-close-labor-and-delivery-unit",
+    "quote": "The nearest hospital with labor and delivery is Northern Light Maine Coast Hospital in Ellsworth",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "616 more year-round homes needed by 2033",
+    "verdict": "supported",
+    "sourceUrl": "https://www.barharbormaine.gov/DocumentCenter/View/7907/Updated_Bar-Harbor-Housing-Analysis-FINAL-DRAFT-12224-1",
+    "quote": "projects a need for 616 new year-round dwelling units by 2033",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "May 2026 ruling leaves the cruise cap enforceable in July and August only",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bangordailynews.com/2026/05/21/hancock/hancock-police-courts/bar-harbor-maine-cruise-ship-limits-enforcement-ruling/",
+    "quote": "can only enforce limits on cruise ship passengers during the months of July and August",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Schoodic soils very shallow and excessively drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SCHOODIC.html",
+    "quote": "very shallow, excessively drained soils formed in a thin mantle of glacial till on ridges and mountains",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "fjord-inlet, cool-summer-maritime, fog-belt-coast",
+    "now": "cool-summer-maritime, fog-belt-coast",
+    "why": "The town is on open Frenchman Bay, not on Somes Sound, which officials now call a fjard rather than a fjord; no text gives an inlet effect on the climate."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The data sheet is grid-only with low climate confidence, so “high” is not allowed."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "The park, the roads and the laboratory",
+    "now": "Gifts, roads and mice",
+    "why": "The title was longer than the 22-character limit."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "The gravel bar",
+    "now": "The sand bar",
+    "why": "The town history and geography passages call it a sand bar."
+   },
+   {
+    "field": "history.immersive",
+    "was": "a gravel bar comes",
+    "now": "a sand bar comes",
+    "why": "The town history and geography passages call it a sand bar."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "after the gravel bar",
+    "now": "after the sand bar",
+    "why": "The town history and geography passages call it a sand bar."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "A museum of Wabanaki history and living culture with a Wabanaki-majority board, in the town centre and at Sieur de Monts Spring. It holds a leading collection of Wabanaki basketry; check opening times before you go.",
+    "now": "A museum of Wabanaki history and living culture with a Wabanaki-majority board, in the town centre. It holds a leading collection of Wabanaki basketry. Its original building at Sieur de Monts Spring is closed for restoration and is expected back in 2028.",
+    "why": "The Sieur de Monts building is closed for restoration until about 2028, so it could not be recommended as open."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "Storms in January 2024 broke parts of its seawall, so check which sections are open.",
+    "now": "Storms in January 2024 broke parts of its seawall and closed it; the Bar Harbor Story reported it open again in April 2025 after repairs.",
+    "why": "The path has reopened, so the old warning was out of date."
+   },
+   {
+    "field": "experience.texture",
+    "was": "one road crossing carries nearly all traffic to the mainland",
+    "now": "the main road to the mainland, Route 3, was partly under water in the January 2024 storm",
+    "why": "No source gives the share of traffic; the flooding is in the Weather Service reports."
+   },
+   {
+    "field": "experience.texture",
+    "was": ", and the courts were still weighing that limit in 2026.",
+    "now": "; in May 2026, the Bangor Daily News reported, a federal judge left it enforceable only in July and August.",
+    "why": "The ruling of 15 May 2026 is more specific than “still weighing”."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "and the rule has been in the federal courts since.",
+    "now": "and the rule has been in the federal courts since; a May 2026 ruling left it in force for July and August only.",
+    "why": "Adds the outcome of the May 2026 ruling."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Everything by land crosses the bridge and causeway at Trenton.",
+    "now": "The road to the mainland is Route 3 over the Trenton Bridge.",
+    "why": "Reworded to what the town article states."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a town study put the need at",
+    "now": "a town study revised in December 2024 put the need at",
+    "why": "Gives the date of the figure."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "a town study published in draft in December 2024",
+    "now": "a town study first dated December 2022 and revised in December 2024",
+    "why": "The analysis is dated December 2022; December 2024 is its revision."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The island had had about half its normal rain since midsummer.",
+    "now": "Maine had had about half its normal rain since midsummer.",
+    "why": "The Park Service gives the half-normal figure for the state, not the island."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Rockefellers, Vanderbilts and Astors then built estates they called cottages.",
+    "now": "Families such as the Vanderbilts and Astors then kept large summer houses they called cottages.",
+    "why": "The town article says Vanderbilt built and the Astors owned cottages here; Rockefeller’s building is not placed in the town."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "to study cancer through the genetics of mice",
+    "now": "to look for the causes of cancer and other diseases through research on mammals",
+    "why": "Matches the founding purpose in the source."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Small earthquakes have also",
+    "now": "Earthquakes centred nearby have also",
+    "why": "The source does not call the triggering earthquakes small."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and fog off the cold gulf can change a day’s plans.",
+    "now": "and the Park Service says fog is common from June to August.",
+    "why": "Replaced a vague line with the Park Service statement."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fog frequency has not been measured here",
+    "now": "No measured count of foggy days is used here",
+    "why": "Clearer, and does not claim that nobody has measured it."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "falls in a year, most of it in autumn.",
+    "now": "falls in a year, and autumn is the wettest season.",
+    "why": "Autumn brings about 387 of 1,367 mm, the largest share but well under half."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "it is the first place in the United States to see the sunrise",
+    "now": "it is the first place in the contiguous United States to see the sunrise",
+    "why": "The source limits the claim to the continental United States, not the whole country."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "it receives the country’s first sunrise",
+    "now": "it receives the first sunrise in the contiguous United States",
+    "why": "The source limits the claim to the continental United States."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.archetypes",
+    "claim": "fjord-inlet",
+    "why": "Nothing in the profile or its sources ties the town’s climate to a fjord."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "one road crossing carries nearly all traffic to the mainland",
+    "why": "No source gives the share of traffic."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Everything by land crosses the bridge and causeway",
+    "why": "Not stated in a source; replaced with the Route 3 and Trenton Bridge statement."
+   }
+  ]
  }
 }

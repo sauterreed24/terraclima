@@ -11,22 +11,19 @@
   "lat": 35.0456,
   "lon": -85.3097,
   "elevationM": 210,
-  "reliefContext": "Tennessee River gorge through Cumberland Plateau; valley wind channeling and urban heat island.",
-  "biome": "Oak–hickory forest and riparian corridor",
+  "reliefContext": "Downtown Chattanooga stands at an elevation of about 206 m on a bend of the Tennessee River, where the Ridge-and-Valley Appalachians meet the Cumberland Plateau. Walden Ridge, which carries the town of Signal Mountain at about 519 m, rises to the northwest; Lookout Mountain, with a weather station at 643 m, rises to the southwest; and Missionary Ridge runs through the eastern side of the city. West of the city the river cuts through the plateau in the Tennessee River Gorge, about 42 km long.",
+  "biome": "Oak and hickory forest on the ridges and gorge walls, with flowering dogwood beneath it, around a city and river corridor on the valley floor",
   "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "gap-wind-corridor",
-   "urban-heat-contrast"
+   "river-valley-moderation"
   ],
   "drivers": [
-   "river-moderation",
-   "gap-winds",
-   "aspect-slope"
+   "elevation-lapse-rate",
+   "cold-air-drainage"
   ],
-  "summaryShort": "River-gorge city where summer humidity is serious but gorge winds and elevation dips add local variety.",
-  "summaryImmersive": "Chattanooga lies where the Tennessee River cuts through the Cumberland Plateau, with Lookout Mountain and Signal Mountain standing above the city. Summer is hot and humid, with afternoons near 31°C and nights near 19°C, and the valley holds heat and haze on still days. Winter is short and mild, with afternoons near 12°C and nights just above freezing, and snow is light and mostly on the ridges. About 1450 mm of rain falls in a year, with the most from December to March. Spring and late autumn bring severe thunderstorms and the occasional tornado. The plateau tops, 300 m or more above the river, are noticeably cooler.",
-  "whyDistinct": "Gorge topography + long north-south valley alignment organizes diurnal breezes and storm tracks differently than flat Gulf South.",
+  "summaryShort": "Humid river city below the Cumberland Plateau, where a mountaintop within sight of downtown runs about 4 °C cooler on summer afternoons.",
+  "summaryImmersive": "Stand downtown and you can see cooler air: the point of Lookout Mountain is about 5 km away and about 440 m up. In the 1991–2020 normals the airport on the valley floor reaches 32.2 °C or more on about 58 days a year; the station on the mountain does so on about 7. Down by the Tennessee River, summer afternoons average near 31 °C and nights near 19 °C, thick with humidity. Winter is short and wet, with afternoons near 12 °C and nights just above freezing, and snow amounts to about 9 cm a year at the airport. About 1,450 mm of rain falls in a year, and it can fall fast: on 12 August 2025 the airport measured 163 mm in a day, and flash floods stranded cars on Interstate 24; four people died that evening. Steep slopes, creeks and spring tornadoes are the price of the scenery.",
+  "whyDistinct": "Chattanooga sits on the seam between two kinds of country. To the west the Tennessee River leaves its broad valley through a gorge cut into the Cumberland Plateau; to the east lie the long folds of the Ridge and Valley. That puts a mountaintop weather station and an airport one, about 13 km and 440 m of height apart, in the same metropolitan area. The mountain’s July afternoons average 28.8 °C against 32.5 °C at the airport, and it gets slightly more rain. Nights differ less, and in October and November the two stations’ average lows are within about 0.5 °C, a sign that the valley floor cools as much as the summit on many autumn nights. The heights also shut the basin in: they once trapped the city’s industrial smoke.",
   "climate": {
    "tempHighC": [
     10,
@@ -100,64 +97,94 @@
    ],
    "annualPrecipMm": 1320,
    "frostFreeDays": 210,
-   "hardinessZone": "7b"
+   "hardinessZone": "8a",
+   "snowCm": [
+    2,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
   },
   "soil": {
-   "texture": "Residuum and alluvium on shale/sandstone",
+   "texture": "Clayey residuum from cherty limestone on the ridges (Fullerton series), with silt loam over clay on stream terraces and flats (Capshaw series)",
    "drainage": "moderate",
    "phRange": [
     5.8,
-    7
+    7.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soils change with every ridge. USDA series descriptions put Fullerton soils, with chert fragments and a clayey subsoil weathered from cherty limestone, on ridge tops and slopes, and the moderately well drained Capshaw series on stream terraces, depressions and flats. The Apison series was established in Hamilton County in 1938. The pH range here is an editor’s estimate, not a survey value, so test any lot before liming or planting."
   },
   "growability": {
    "score": 72,
    "growsWell": [
-    "Dogwood",
-    "Azaleas",
-    "Warm-season vegetables"
+    "Tomatoes, peppers, beans and squash",
+    "Okra and sweet potatoes in the long hot season",
+    "Muscadine grapes",
+    "Flowering dogwood in part shade"
    ],
    "tricky": [
-    "Dry-loving Mediterranean herbs"
-   ]
+    "Dry-loving Mediterranean herbs in humid air and clay",
+    "Early-blooming fruit, when one spring in ten still freezes after 8 April at the airport",
+    "Plants that need steady moisture in a rainless autumn like 2016"
+   ],
+   "hardinessZone": "8a",
+   "orchard": "Muscadine is the natural fruit to start with: this grape is native to the Southeast, thrives in summer heat and needs fewer chilling hours than better-known grapes. For early-blooming tree fruit the risk is a late frost, with the median last freeze at the airport on 24 March (1991–2020) but one year in ten seeing it after 8 April; the station on Lookout Mountain runs about a week later.",
+   "homeGarden": "About 225 frost-free days and roughly 2,700 growing degree days (base 10 °C) leave room for spring greens, a full summer of tomatoes, peppers, okra and squash, and an autumn crop. The 2023 USDA map shades the valley floor zone 8a and the higher ridges around it 7b. Expect humidity, clay, and cloudbursts that can wash a sloping bed."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In November 2016, during a spell in which the airport measured less than 4 mm of rain from 1 October to 27 November, three fires set north and west of the city burned more than 200 hectares, and a man was arrested for them. On 7 December 2024 a rockslide on Lookout Mountain started a fire that closed the Incline Railway until July 2025. Homes on wooded slopes carry most of the exposure."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 1867 flood crested at about 18 m and covered the city; TVA dams have since kept the river to about 11 m, reached in 1973. Creeks and streets are today’s danger. On 12 August 2025 the airport measured 163 mm of rain, cars floated on Interstate 24, and four people died: a driver swept away on East Brainerd Road and three people in a car crushed by a tree that fell from waterlogged ground."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain is plentiful in most years, but 2016 brought only about 904 mm at the airport, with less than 4 mm between 1 October and 27 November. In the 2007 drought TVA’s hydroelectric plants produced 30 percent less than normal. EPA expects more severe droughts in Tennessee."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about 58 days a year at 32.2 °C or more (1991–2020), and it reached 41.7 °C on 30 June and 1 July 2012. The grid record gives about 8 days a year above 35 °C and about 50 nights that stay above 20 °C; the airport’s own daily file gives about 12 days and 68 nights for 1991–2020, so heat lasts after dark."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −11.7 °C in the grid record, and the airport sees about 56 nights a year at or below freezing. Hard cold does come: the airport fell to −23.3 °C on 21 January 1985."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke is most likely in a dry autumn, when woods near the city can burn as they did in November 2016. The setting matters: the mountains trap pollutants over the city, which federal officials called the dirtiest in the nation in 1969. EPA expects warming to make ozone harder to control."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On the night of 12 April 2020 an EF3 tornado crossed from Fort Oglethorpe through East Brainerd toward Ooltewah, killing two people directly and injuring 18. On 27 April 2011 an EF4 tornado killed eight at Apison, one of more than ten tornadoes surveyed in Hamilton County that day."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Slides follow long wet spells on the mountain slopes. On 6 February 2020 a rain-induced landslide damaged or destroyed five homes near Sunset Drive at Signal Mountain, and on 23 February 2019 a slide wrecked a restaurant at the foot of the mountain. Check slope history before buying on a hillside."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland city far from the sea, at an elevation of about 206 m; there is no surge or coastal erosion exposure."
    }
   },
   "scores": {
@@ -169,104 +196,994 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "outdoor families",
-   "logistics workers"
+   "outdoor households",
+   "mid-sized city with a major hospital",
+   "remote workers wanting fast fibre",
+   "manufacturing and logistics workers"
   ],
   "travelFit": [
    "Lookout Mountain",
-   "riverfront"
+   "Tennessee Aquarium and riverfront",
+   "Civil War battlefields",
+   "rock climbing",
+   "Tennessee River Gorge"
   ],
-  "whoWouldLove": "Southeastern urban life with real topography.",
-  "whoMightNot": "Dry-climate devotees.",
+  "whoWouldLove": "People who want a real city with a Level I trauma centre, an airport and city-owned fibre internet, with sandstone climbing, river paths and a mountaintop that runs about 4 °C cooler on summer afternoons all close to downtown.",
+  "whoMightNot": "Anyone who struggles with humid heat that lasts through the night, anyone uneasy about night-time tornado warnings, anyone who needs a passenger train, and buyers who want a creekside or steep hillside lot without checking its flood and slide history.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 15,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Chattanooga",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Chattanooga, Tennessee (economy, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Chattanooga Metropolitan Airport (airlines, terminal)",
+     "url": "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"
+    },
+    {
+     "label": "Wikipedia — Erlanger Health System (Level I trauma centre)",
+     "url": "https://en.wikipedia.org/wiki/Erlanger_Health_System"
     }
-   ]
-  }
+   ],
+   "note": "A city of 181,099 people (2020) with Erlanger Baroness Hospital, a Level I trauma centre, downtown, and a commercial airport about 10 km east with several airlines. Interstates 24 and 75 meet here, and Atlanta is about 190 km away. Chattanooga had no passenger rail when its Wikipedia article was read in December 2026; Amtrak lists it on a proposed Atlanta–Nashville route. Cost pressure is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Lookout Mountain (Point Park)",
+    "note": "About 5 km southwest and about 440 m higher. The 1991–2020 normals give July afternoons of 28.8 °C against 32.5 °C at the airport, about 7 days a year at 32.2 °C or more against about 58, and about 69 nights at or below freezing against about 56."
+   },
+   {
+    "label": "Signal Mountain, TN",
+    "note": "About 10 km north-northwest, on the south end of Walden Ridge at an elevation of about 519 m, some 300 m above the river. Families moved up here to escape epidemics in the city in 1873 and 1878; its slopes have slid in wet winters."
+   },
+   {
+    "placeId": "mentone-al",
+    "label": "Mentone, AL",
+    "note": "About 58 km south-southwest, on the same Lookout Mountain ridge in Alabama. The grid record gives summer afternoons near 29 °C against 31 °C in Chattanooga, about 1 day a year above 35 °C against 8, and more rain, about 1,636 mm a year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Chattanooga",
+    "role": "hub",
+    "population": "181,099 (2020)",
+    "note": "Seat of Hamilton County, incorporated in 1839 from Ross’s Landing; the hospital, university, airport and employment centre of a region reaching into Georgia and Alabama."
+   },
+   {
+    "name": "East Ridge",
+    "role": "town",
+    "population": "22,167 (2020)",
+    "note": "Between Missionary Ridge and the Georgia line at an elevation of about 237 m; the Bachman Tubes under the ridge link it to downtown, and it flooded on 12 August 2025."
+   },
+   {
+    "name": "Red Bank",
+    "role": "town",
+    "population": "11,899 (2020)",
+    "note": "A separate city about 7 km north, entirely surrounded by Chattanooga and named for a red clay ridge seen from the first postmaster’s house."
+   },
+   {
+    "name": "Signal Mountain",
+    "role": "town",
+    "population": "8,852 (2020)",
+    "note": "Plateau-top suburb on Walden Ridge at an elevation of about 519 m, reached by U.S. Route 127."
+   },
+   {
+    "name": "Collegedale",
+    "role": "town",
+    "population": "11,109 (2020)",
+    "note": "East of the city and founded around a college in 1916, now Southern Adventist University; McKee Foods, the snack-cake maker, is based here."
+   },
+   {
+    "name": "Lookout Mountain",
+    "role": "village",
+    "population": "2,058 (2020)",
+    "note": "Small town on the ridge about 7 km southwest at an elevation of about 560 m, next to its namesake in Georgia."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Stand on Point Park, Lookout Mountain",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The Park Service overlook above the battlefield of 24 November 1863, part of Chickamauga and Chattanooga National Military Park. It is a cooler stop on a hot afternoon, about 440 m above the valley floor."
+   },
+   {
+    "label": "Ride the Lookout Mountain Incline Railway",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A cable railway opened on 16 November 1895, about 1.6 km long with a maximum grade of 72.7%. Fire damage closed it from December 2024 to July 2025, so check that it is running."
+   },
+   {
+    "label": "Visit the Tennessee Aquarium",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Opened on the riverfront in 1992, with an ocean building added in 2005. The original building follows a raindrop from the Appalachians to the Gulf of Mexico."
+   },
+   {
+    "label": "Walk or cycle the Tennessee Riverwalk",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "About 21 km of path, boardwalk and bridge along the river between Chickamauga Dam and downtown, passing Ross’s Landing and Coolidge Park."
+   },
+   {
+    "label": "Climb at Sunset Rock",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "A sandstone cliff of about 30 m on the northwest side of Lookout Mountain with routes dating from 1960, busiest in the cooler weather of autumn, and a wide view over the river."
+   },
+   {
+    "label": "See Ruby Falls",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A waterfall of about 26 m inside Lookout Mountain, about 4 km southwest of downtown, found in 1928 and seen on guided tours. Pumps keep it flowing in dry seasons."
+   },
+   {
+    "label": "Walk Moccasin Bend",
+    "kind": "historic",
+    "season": "spring and autumn",
+    "note": "A river peninsula across from Lookout Mountain with traces of about 12,000 years of habitation, a National Park Service archaeological district since 2003, with two trails and few visitor services."
+   }
+  ]
  },
  "experience": {
-  "feel": "Chattanooga feels like a river city cut into the mountains: the Tennessee River loops through a gorge in the Cumberland Plateau, and the ridges that wall it in — Lookout, Signal, Missionary — hold summer humidity on the valley floor while their crests run a few degrees cooler. Summers are long and steamy; winters are short and mostly mild.",
+  "feel": "Warm, damp and green for much of the year. On the valley floor July afternoons reach about 32 °C with humidity near 70 percent and nights stay near 20 °C, while the wooded mountains in view from downtown run about 4 °C cooler. Rain falls in every month, about 1,450 mm a year in all.",
   "seasons": {
-   "winter": "Short, wet and mild. Afternoons average 12°C and nights hover just above freezing, with about 410 mm of rain over three months and snow only now and then, more often on the ridge tops.",
-   "spring": "Warm by April, with afternoons near 23°C and dogwoods out along the ridges. It is also the main season for severe thunderstorms and tornado watches.",
-   "summer": "Steamy in the valley: about 31°C by day, nights near 19°C, and haze held in by the ridges. The tops of Lookout and Signal mountains catch more breeze.",
-   "autumn": "The driest, clearest stretch. October afternoons run near 23°C, and color comes down the walls of the Tennessee River Gorge into early November."
+   "winter": "Afternoons near 12 °C and nights just above freezing, with about 414 mm of rain from December to February. The airport averages about 9 cm of snow a year, but the March 1993 storm left 47 cm on a single day.",
+   "spring": "Afternoons climb from 18 °C in March to about 27 °C in May, with flowering dogwood native to the woods. The median last freeze at the airport is 24 March. It is also tornado season: the outbreaks of 2011 and 2020 both struck in April.",
+   "summer": "Afternoons near 31 °C and nights near 19 °C, with about 50 nights a year that stay above 20 °C. Thunderstorms give July a second rain peak, about 115 mm, and a stalled storm can flood low roads within an hour or two.",
+   "autumn": "The driest season on average. Afternoons ease from about 29 °C in September to 23 °C in October, the driest month at about 87 mm, and cooler rock brings climbers to Lookout Mountain. In 2016 the airport saw almost no rain from October until late November, and the ridges burned."
   },
-  "travelerFit": "Visitors come for Lookout Mountain, the riverfront and the aquarium, and for rock climbing and trails that start minutes from downtown.",
-  "residentFit": "It suits families and outdoor people who want a mid-sized city with climbing, paddling and trails close by, and who accept humid summers.",
-  "texture": "River and creek flooding is the main hazard, managed but not removed by the TVA dams upstream. Summer heat and humidity sit in the valley, and spring storms can be violent."
+  "travelerFit": "Visitors can pair the riverfront, aquarium and Riverwalk with Lookout Mountain, its Incline Railway, caves and battlefield overlooks, all within a few kilometres. Spring and autumn suit walking and climbing; in July, plan the mountain for the afternoon.",
+  "residentFit": "It suits people who want a mid-sized city with a major hospital, factory, insurance and logistics jobs, fast city-owned internet and trails close by, and who will check a home’s creek, slope and storm shelter before its view.",
+  "texture": "The mountains give the city its views and its cooler escapes, and they also shed the water, trap polluted air and occasionally slide. Upstream dams tamed the river but not the creeks: the drowned roads and stranded cars of August 2025 came from a few hours of rain on city streets."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Chattanooga AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against the airport’s daily record over 35 years: temperatures within about 0.7 °C and rain within 4 percent, so no correction was needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the winter-and-spring precipitation maximum in the Tennessee Valley."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Chattanooga Lovell Field (USW00013882)",
+    "kind": "noaa",
+    "note": "July normal high 32.5 °C; about 1,397 mm of rain and 9 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013882.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Chattanooga Lovell Field (USW00013882)",
+    "kind": "noaa",
+    "note": "About 58 days a year at 32.2 °C or more, 56 nights at or below freezing; median last freeze 24 March, first freeze 9 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013882.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lookout Mountain Point Park (USC00405431)",
+    "kind": "noaa",
+    "note": "Station at 643 m: July normal high 28.8 °C; about 1,488 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00405431.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Lookout Mountain Point Park (USC00405431)",
+    "kind": "noaa",
+    "note": "About 7 days a year at 32.2 °C or more, 69 nights at or below freezing; median last freeze 31 March.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00405431.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Chattanooga Lovell Field (USW00013882)",
+    "kind": "noaa",
+    "note": "Daily extremes, the 2016 dry spell, and rainfall of 241 mm on 5 September 2011 and 163 mm on 12 August 2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013882.csv"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2025 details (Hamilton County, 12 August 2025)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2020 details (tornado of 12 April, debris flow of 6 February)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2011 details (tornadoes of 27 April)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2019 details (flooding of 23 February)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Tennessee",
+    "kind": "usda",
+    "note": "Valley floor at Chattanooga shaded 8a, higher ridges 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Tennessee (EPA 430-F-16-044, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf"
+   },
+   {
+    "label": "Wikipedia — Chattanooga, Tennessee (history, geography, floods, air pollution, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Tennessee River Gorge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tennessee_River_Gorge"
+   },
+   {
+    "label": "Wikipedia — Walden Ridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Walden_Ridge"
+   },
+   {
+    "label": "Wikipedia — Lookout Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lookout_Mountain"
+   },
+   {
+    "label": "Wikipedia — Chickamauga Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chickamauga_Dam"
+   },
+   {
+    "label": "Wikipedia — Lookout Mountain Incline Railway (2024 rockslide and fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lookout_Mountain_Incline_Railway"
+   },
+   {
+    "label": "Wikipedia — Ross’s Landing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ross%27s_Landing"
+   },
+   {
+    "label": "Wikipedia — Dragging Canoe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dragging_Canoe"
+   },
+   {
+    "label": "Wikipedia — Moccasin Bend",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moccasin_Bend"
+   },
+   {
+    "label": "Wikipedia — Chickamauga and Chattanooga National Military Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chickamauga_and_Chattanooga_National_Military_Park"
+   },
+   {
+    "label": "Wikipedia — Battle of Lookout Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lookout_Mountain"
+   },
+   {
+    "label": "Wikipedia — Siege of Chattanooga",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Chattanooga"
+   },
+   {
+    "label": "Wikipedia — Battle of Chickamauga",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Chickamauga"
+   },
+   {
+    "label": "Wikipedia — United States v. Shipp",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/United_States_v._Shipp"
+   },
+   {
+    "label": "Wikipedia — Walnut Street Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Walnut_Street_Bridge_(Chattanooga)"
+   },
+   {
+    "label": "Wikipedia — Coca-Cola (first bottling contract)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coca-Cola"
+   },
+   {
+    "label": "Wikipedia — Chattanooga Choo Choo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattanooga_Choo_Choo"
+   },
+   {
+    "label": "Wikipedia — Bessie Smith",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bessie_Smith"
+   },
+   {
+    "label": "Wikipedia — Ruby Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruby_Falls"
+   },
+   {
+    "label": "Wikipedia — Rock City",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rock_City_(attraction)"
+   },
+   {
+    "label": "Wikipedia — EPB",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/EPB"
+   },
+   {
+    "label": "Wikipedia — Tennessee Aquarium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tennessee_Aquarium"
+   },
+   {
+    "label": "Wikipedia — Tennessee Riverwalk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tennessee_Riverwalk"
+   },
+   {
+    "label": "Wikipedia — Chattanooga Metropolitan Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"
+   },
+   {
+    "label": "Wikipedia — Erlanger Health System",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erlanger_Health_System"
+   },
+   {
+    "label": "Wikipedia — Signal Mountain, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Signal_Mountain,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Red Bank, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Bank,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — East Ridge, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Ridge,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Collegedale, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Collegedale,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Lookout Mountain, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lookout_Mountain,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Monteagle, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monteagle,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Vitis rotundifolia (muscadine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vitis_rotundifolia"
+   },
+   {
+    "label": "Wikipedia — Cornus florida (flowering dogwood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cornus_florida"
+   },
+   {
+    "label": "USDA NRCS — Fullerton official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/Fullerton.html"
+   },
+   {
+    "label": "USDA NRCS — Capshaw official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CAPSHAW.html"
+   },
+   {
+    "label": "USDA NRCS — Apison official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/APISON.html"
+   },
+   {
+    "label": "Wikipedia — 2016 Southeastern United States wildfires (Chattanooga fires, November 2016)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+   },
+   {
+    "label": "The Chattanoogan — Mudslide at the foot of Signal Mountain, 23 February 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.chattanoogan.com/2019/2/23/385318/Mudslide-"
+   },
+   {
+    "label": "Tennessee Emergency Management Agency — Flash report 1, flooding, 13 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.tn.gov/tema/news/2025/8/13/flash-report--1---flooding.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Chattanooga, Tennessee (2023).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Chattanooga,_Tennessee_(2023).jpg"
+   },
+   {
+    "label": "Chattanooga Times Free Press — Walnut Street Bridge reopens, 3 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.timesfreepress.com/news/2026/oct/03/chattanoogas-walnut-street-bridge-reopens-after/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures without a named station are Daymet 1 km grid means for 1996–2025 at the city point; the grid was checked against 35 years of the airport’s daily record and needed no correction, so its confidence is high. Against the airport’s 1991–2020 NOAA normals, rain is within about 4 percent, July highs are about 0.6 °C lower and July nights about 1.4 °C lower, which is why the grid counts fewer warm nights than the airport does. Snowfall, freeze dates, heat-day counts and the valley–mountain comparison are station normals from the airport and from Point Park on Lookout Mountain. Daily extremes come from the airport’s GHCN-Daily file, which begins in 1938. The hardiness zone is read from the 2023 USDA map; the city lies near the 8a–7b boundary. No source opened here measures wind through the river gap, or any warming or cooling by the river or the city, so none is claimed; the river-valley tag rests on the valley floor’s milder winters beside the mountain station. The soil pH range, risk levels, cost pressure and scores are editorial, and the soil series, the February 2019 slide and the bridge’s October 2026 reopening rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "More intense summer rainfall; longer pollen season.",
-   "outlook2100": "Humid heat stress rises.",
+   "outlook2050": "EPA reports that Tennessee warmed little over the 20th century but has warmed in the past 20 years, and that annual rain has risen about 5 percent since the first half of that century. It expects wetter springs in the coming decades, yet 2.5 to 5 percent less water reaching rivers and groundwater, because more will evaporate. No downscaled projection for Chattanooga is used here.",
+   "outlook2100": "EPA expects heavy rainstorms to keep intensifying across the Southeast, droughts to grow more severe and very hot days to become more frequent. For Chattanooga that means more strain on creeks and slopes that already fail in heavy rain; how much more is not projected here.",
    "keyShifts": [
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Rain falling in the heaviest storms",
+     "direction": "up",
+     "note": "Up 27 percent in the Southeast since 1958 (EPA); 12 August 2025 brought 163 mm to the airport in a day."
+    },
+    {
+     "variable": "Very hot days and warm nights",
+     "direction": "up",
+     "note": "EPA expects more very hot days; the grid already counts about 50 nights a year above 20 °C."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer rainless periods in Tennessee, as in the autumn of 2016."
+    },
+    {
+     "variable": "Water reaching rivers and groundwater",
+     "direction": "down",
+     "note": "Likely to decline 2.5 to 5 percent as evaporation offsets greater rainfall (EPA)."
     }
    ],
-   "resilienceNote": "River flooding is the acute hazard."
-  }
+   "resilienceNote": "The river is managed and the creeks are not. TVA lowers its reservoirs before the winter flood season, yet EPA notes that heavy rain in May 2003 exceeded the dams’ capacity and flooded low parts of Chattanooga. The practical defence is choosing a site away from creek bottoms and unstable slopes."
+  },
+  "deepSections": [
+   {
+    "id": "valley-floor-and-mountaintop",
+    "title": "Two stations, one city",
+    "paragraphs": [
+     "Few comparisons are as direct as this one. The airport station stands at 205 m on the valley floor and the Point Park station at 643 m on Lookout Mountain, about 13 km to the west-southwest. In the 1991–2020 normals July afternoons average 32.5 °C at the airport and 28.8 °C on the mountain, and the airport reaches 32.2 °C or more on about 58 days a year against about 7.",
+     "The nights tell a different story. July lows differ by only about 2 °C, and in October and November the two stations’ average lows are within about 0.5 °C of each other despite 440 m of height. The usual explanation is that on calm, clear autumn nights cool air settles in the valley and leaves the summit in milder air. That is an inference from the averages, not a study of this valley.",
+     "Winter favours the valley. The mountain has about 69 nights a year at or below freezing against 56 at the airport, and its median last freeze falls on 31 March, a week after the airport’s. The mountain is also a little wetter, with about 1,488 mm of rain a year against 1,397 mm. A home on the ridge trades summer relief for more frost."
+    ]
+   },
+   {
+    "id": "river-creeks-and-cloudbursts",
+    "title": "The managed river and the wild creeks",
+    "paragraphs": [
+     "In 1867 the Tennessee River crested at about 18 m and inundated the city. Floods in 1875, 1886 and 1917 did serious damage too, and protecting Chattanooga became a priority when the Tennessee Valley Authority was created in 1933. Chickamauga Dam, just upstream, closed its gates on 15 January 1940. The highest stage since the reservoirs were completed was about 11 m in 1973; without them it would have been about 16 m.",
+     "What the dams cannot hold is rain that falls on the city itself. The airport measured 241 mm on 5 September 2011, its wettest day in a daily file that begins in 1938, and 163 mm on 12 August 2025. In the 2025 storm drivers abandoned cars on Interstate 24 as the water rose, and four people were killed: one driver who went around police barricades on East Brainerd Road, and a family of three whose car was crushed by an oak that fell from the soaked ground.",
+     "The same rain loosens the slopes. After a wet start to 2020 a landslide on 6 February damaged or destroyed five homes at Signal Mountain, and flooding along Hunter Road near Ooltewah in February 2019 was part of a county-wide bill of about three million dollars. A prospective buyer should ask about creeks and slopes as well as the river."
+    ]
+   },
+   {
+    "id": "april-storms",
+    "title": "April nights and tornadoes",
+    "paragraphs": [
+     "Mountains do not protect Chattanooga from tornadoes. On 27 April 2011, during a regional outbreak, the Weather Service surveyed more than ten tornadoes in Hamilton County from early morning to evening. The worst, rated EF4, came out of north Georgia through Apison on the county’s eastern side, levelled houses, killed eight people and injured about 100.",
+     "On 12 April 2020, Easter night, an EF3 tornado touched down at Fort Oglethorpe, Georgia, shortly after 11 p.m. local time and crossed East Ridge and East Brainerd toward Ooltewah. NOAA’s record counts two direct deaths and 18 injuries in Hamilton County. Damage was put at about 225 million dollars. Both events argue for a shelter plan and an alert loud enough to wake you."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Chattanooga is a humid subtropical river city threaded through a plateau gap, not a generic Gulf South grid. The Tennessee’s gorge channels diurnal breezes and storm tracks, while Lookout and Signal mountains add aspect contrasts the valley floor then wraps in urban heat. Summers are as sticky as Birmingham’s; the difference is topography that creates overlooks, gap winds, and cooler ridge nights a short drive from the basin. About 1,450 mm of rain and a flood history come with the same river that supplies the scenery. Nearby plateau towns are cooler and foggier; nearby flatlands lack the notch. The gap is the climate mechanism and the historical one.",
-  "immersive": "Summer in Chattanooga is a wet weight. The Tennessee slides through downtown under a haze that the plateau walls seem to hold in place, afternoons near 32°C, nights that do not truly cool in the basin. Drive up Lookout and the air thins a little; the river becomes a silver bend at Moccasin. Spring and fall are the living seasons, thunderstorms marching the fronts, dogwoods and then color on the ridges. Winter is short, with a dusting on the high rims more often than in the streets. About 1,450 mm of rain falls in a year. Humidity is the climate. The gorge is what makes that humidity feel like a room with a view.",
+  "why": "Chattanooga exists because of a gap. Here the Tennessee River leaves the Ridge and Valley country and cuts west through the Cumberland Plateau, between Walden Ridge and the heights of Lookout and Raccoon mountains, and river traffic, railways and highways followed it. The same relief shapes the weather. Warm, moist Gulf air brings about 1,450 mm of rain a year and humid summers with afternoons near 31 °C on the valley floor, while the summit of Lookout Mountain, about 440 m higher, runs about 4 °C cooler by day in summer. The slopes send heavy rain into short creeks, and the mountains that frame the city also trap polluted air over it, as they once held its factory smoke.",
+  "immersive": "A July evening by the river is slow to cool: the day reached about 32 °C, and the night will settle near 20 °C with the air still damp. Above the bend, the dark edge of Lookout Mountain is already milder. Seasons turn on rain more than on snow. The wettest stretch runs from December to March, with dogwoods in the woods soon after and thunderstorms through spring. October is the driest month and the climbers’ favourite. Snow is a brief event, about 9 cm a year at the airport, though the storm of March 1993 left 47 cm in a day. On most autumn mornings the valley and the mountaintop start almost equally cool; by afternoon they are different climates again.",
   "seasons": {
-   "winter": "Mild, damp and changeable — afternoons near 12°C, nights just above freezing, and long stretches of grey rain broken by bright, crisp days. A light snow or ice storm comes once or twice in most winters and briefly paralyses the city. The ridges around town show their rock outcrops through the bare trees, and fog often fills the river gorge on cold mornings.",
-   "spring": "Lush and stormy — afternoons warming from about 17°C in March to 28°C by late May, dogwoods and redbuds blooming on the ridges, and strong thunderstorms that can bring hail and the risk of tornadoes. Rain is frequent, and the river runs high. By May, the climbers and paddlers are out in force.",
-   "summer": "Hot and steamy — afternoons near 32°C, nights around 20°C, humidity that hangs in the river valley, and afternoon thunderstorms that rumble over the ridges. The river, the climbing crags and the cool caves of Lookout Mountain are the escapes, and summer evenings come alive with fireflies.",
-   "autumn": "Warm then glorious — September afternoons near 29°C give way to cooler, drier days by October, with afternoons around 23°C and leaves turning red and gold on the ridges by late in the month. It's the best season for hiking and for views from the mountaintops."
+   "winter": "Mild, wet and changeable, with afternoons near 12 °C, nights just above freezing and about 141 mm of rain in December alone. Snow comes in small doses, and when cold air holds, sleet and freezing rain can follow: on 10 January 2025 snowfall of 8 to 10 cm was common across the county before the change to ice.",
+   "spring": "Afternoons warm from about 18 °C in March to 27 °C in May, and March is the wettest month at about 145 mm. The last freeze usually comes in late March on the valley floor and about a week later on Lookout Mountain. Severe storms and tornadoes are most to be feared in April.",
+   "summer": "Hot and humid, with July afternoons near 32 °C and nights near 20 °C. Thunderstorms break the heat and sometimes flood streets. The mountain offers relief: its station averages about 7 days a year at 32.2 °C or more, against about 58 at the airport.",
+   "autumn": "September still feels like summer, near 29 °C in the afternoon. October eases to about 23 °C and brings the least rain of the year, about 87 mm. The first freeze at the airport typically comes about 9 November; in dry years the leaf litter on the ridges can burn."
   },
   "contrasts": [
    {
-    "label": "Lookout Mountain summit (≈10 km SW, ≈450 m higher)",
-    "note": "Up on the mountain above the city, afternoons run a few degrees cooler, and the occasional winter snow that misses downtown sticks around."
+    "label": "Lookout Mountain, Point Park (≈5 km SW, ≈440 m higher)",
+    "note": "July afternoons average 28.8 °C against 32.5 °C at the airport, and frost lingers about a week later in spring (1991–2020 normals)."
    },
    {
-    "label": "Monteagle, Cumberland Plateau (≈70 km NW, ≈380 m higher)",
-    "note": "Up on the plateau, summers are noticeably cooler and fog and ice are more common than in the river valley."
+    "label": "Monteagle, Cumberland Plateau (≈52 km WNW, ≈380 m higher)",
+    "note": "A plateau town at an elevation of about 587 m where Interstate 24 climbs over the mountain toward Nashville; the highway regularly closes there in bad weather."
    }
   ],
   "history": [
-   "On 24 November 1863, Union troops climbed the steep, wooded slopes of Lookout Mountain above Chattanooga to attack the Confederate soldiers dug in near the top. A thick fog clung to the mountain that day, and the soldiers fighting in the mist could barely see each other; from the valley below, the battle could only be heard, not seen. When the fog lifted the next morning, Union soldiers raised a giant American flag on the summit. Newspapers called it the Battle Above the Clouds. Later that day Union troops stormed Missionary Ridge and broke the Confederate siege of Chattanooga, opening the way for General Sherman's march into Georgia.",
-   "Chattanooga stands where the Tennessee River cuts through the mountains, a natural gateway that made it valuable to every power that came. The land south of the river belonged to the Cherokee, and in 1816 John Ross, who would become the Cherokee Nation's principal chief, opened a trading post and ferry here called Ross's Landing. In 1838 Ross's Landing became one of the main departure points for the forced removal of the Cherokee to Oklahoma, the Trail of Tears. A city grew on the site, and the railroads that converged here made it a prize in the Civil War.",
-   "After the war Chattanooga became an industrial city of iron foundries and mills. In 1899 two local lawyers bought the right to bottle Coca-Cola for almost nothing from the company's owner, who did not believe bottling had a future; their bottling business made them, and Coca-Cola, rich. By the 1960s the city's factories had made its air so polluted that a federal report named it among the dirtiest in America. Chattanooga cleaned up, rebuilt its riverfront around an aquarium and a pedestrian bridge, and reinvented itself as an outdoor-sports city and, as one of the first American cities to offer gigabit internet to every home, as Gig City."
+   "People have lived around this river bend for some 12,000 years, and Moccasin Bend, across from Lookout Mountain, preserves traces of that long habitation. In 1777 Dragging Canoe and Cherokee who refused to make peace with the colonists settled along the river near South Chickamauga Creek and fought on for more than a decade. In 1816 John Ross, later Principal Chief of the Cherokee Nation, set up a trading post and ferry that became Ross’s Landing. The U.S. Army made it one of three large internment camps for the forced removal of 1838, and on 6 June that year more than 1,500 Cherokee were sent west from here by boat on the Trail of Tears.",
+   "Ross’s Landing was incorporated as Chattanooga in 1839, and the railway arrived in 1850. Its rail lines made it a prize in the Civil War. After the Union defeat at Chickamauga in September 1863 the Union army was besieged here on short rations until a supply route, the Cracker Line, was opened in late October. On 24 November Joseph Hooker’s troops fought through fog to take Lookout Mountain, the “Battle Above the Clouds”; the next day Ulysses S. Grant’s army broke the Confederate line on Missionary Ridge and opened the way to Atlanta.",
+   "Railways and heavy industry made Chattanooga the “Dynamo of Dixie”, and the mountains kept the smoke in: in 1969 the federal government named its air the dirtiest in the nation. Factory closures and lost jobs followed. A civic plan in the 1980s turned the city back to its river, with the Tennessee Aquarium opening in 1992 and the old Walnut Street Bridge reopening to walkers in 1993. In September 2010 the city-owned utility EPB began offering gigabit internet, which gave the city the nickname “Gig City”."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Bottles and blues",
   "deep": [
-   "The fighting around Chattanooga in the autumn of 1863 began with a Confederate victory at Chickamauga in September, the bloodiest battle of the war in the West, after which the defeated Union army retreated into Chattanooga and was besieged. General Grant arrived in October, opened a supply route called the Cracker Line, and in late November launched the attacks that broke the siege. In 1890 Congress made the battlefields the first national military park in the United States.",
-   "The Coca-Cola bottlers, Benjamin Thomas and Joseph Whitehead, signed their contract with Asa Candler, the owner of Coca-Cola, in 1899. Candler reportedly charged them a single dollar for the rights, believing the future of the drink lay in soda fountains. The two men set up a system of franchised bottlers across the country, and by the time the company realised its mistake, the bottling system had made Coca-Cola available everywhere.",
-   "Chattanooga's famous song, the Chattanooga Choo Choo, was recorded by Glenn Miller's orchestra in 1941 and became the first record ever awarded a gold disc for selling more than a million copies. The blues singer Bessie Smith, the Empress of the Blues, was born in Chattanooga in 1894 and sang on its street corners as a child. A museum and cultural centre in the city honour her.",
-   "Lookout Mountain has drawn tourists since the nineteenth century. The Incline Railway, opened in 1895, is one of the steepest passenger railways in the world, and in 1928 a cave explorer named Leo Lambert found an underground waterfall deep inside the mountain and named it Ruby Falls, after his wife. Rock City, a garden of giant boulders on the mountaintop, was advertised on the roofs of hundreds of barns across the South with the words See Rock City, one of the most famous roadside campaigns in America."
+   "In 1899 two Chattanooga men, Benjamin Thomas and Joseph Whitehead, persuaded Asa Candler to sell them the right to bottle Coca-Cola for one dollar, which he never collected. Candler was content to go on selling syrup. The first Coca-Cola bottling company opened in Chattanooga that year. The contract had no end date and fixed the price of a bottle at five cents, and it troubled the company for decades.",
+   "The Walnut Street Bridge, built in 1890 and turned into a footbridge a century later, also carries the city’s hardest memory. Alfred Blount was lynched there in 1893. On 19 March 1906 a mob took Ed Johnson from the county jail and hanged him from the bridge on the day the U.S. Supreme Court had agreed to hear his appeal. The court tried Sheriff Joseph Shipp and others for contempt, the only criminal trial in its history. The bridge closed for renovation in March 2025 and reopened on 3 October 2026.",
+   "Bessie Smith, the “Empress of the Blues”, was born in Chattanooga; she kept 15 April 1894 as her birthday, though the 1900 census suggests 1892. Orphaned young, she sang on street corners for pennies while her brother Andrew played guitar, often outside the White Elephant Saloon at Thirteenth and Elm. In 1912 she joined a travelling troupe that included Ma Rainey, and in 1923 she began recording for Columbia. A cultural centre in the city bears her name.",
+   "Glenn Miller’s “Chattanooga Choo Choo”, recorded in May 1941, reached number one that December and in February 1942 earned the first gold record, for 1.2 million sales. Lookout Mountain was selling itself by then too. Leo Lambert broke into a hidden cave in 1928 and named its waterfall Ruby Falls for his wife. Garnet and Frieda Carter opened Rock City in 1932, and from 1935 Clark Byers painted “See Rock City” on more than 900 barns in 19 states."
   ]
  },
  "hero": {
   "file": "Chattanooga, Tennessee (2023).jpg",
-  "alt": "Downtown Chattanooga and the Tennessee River valley seen from a mountainside above the city"
+  "alt": "Downtown Chattanooga seen from the side of a mountain, photographed on 18 February 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive / experience.seasons",
+    "claim": "Summer afternoons near 31 °C, nights near 19 °C; winter afternoons near 12 °C; about 1,450 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 31.4, meanLowC 19.4; winter meanHighC 11.8; annual precipMm 1454.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden / place.risks",
+    "claim": "225 frost-free days, about 2,700 growing degree days, coldest night −11.7 °C, 8 days above 35 °C, 50 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 225; growingDegreeDaysBase10C 2727; coldestNightOfAnAverageYearC -11.7; daysAbove35C 7.9; nightsAbove20C 50.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons / history.seasons",
+    "claim": "March wettest at about 145 mm, October driest at about 87 mm, July about 115 mm, December about 141 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm March 145.2; July 114.8; October 87.3; December 140.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: mild winter, hot summer, rain in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 10.3, lowC -0.7; July highC 31.9, lowC 20.3; driest month precipMm 87.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Mentone: summer afternoons near 29 °C, about 1 day above 35 °C, about 1,636 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mentone-al: summer meanHighC 29.2; daysAbove35C 1; annual precipMm 1636.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport July high 32.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013882.csv",
+    "quote": "July MLY-TMAX-NORMAL 90.5 °F; ELEVATION 204.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Point Park July high 28.8 °C, station at 643 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00405431.csv",
+    "quote": "LOOKOUT MTN-POINT PARK, TN US; ELEVATION 643.1; July MLY-TMAX-NORMAL 83.8 °F",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / place.risks.extremeCold",
+    "claim": "Airport: about 58 days at 32.2 °C or more, about 56 nights at or below freezing, 9 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013882.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 57.8; ANN-TMIN-AVGNDS-LSTH032 56.2; ANN-SNOW-NORMAL 3.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median last freeze 24 March, one year in ten after 8 April; first freeze 9 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013882.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 03/24; ANN-TMIN-PRBLST-T32FP10 04/08; ANN-TMIN-PRBFST-T32FP50 11/09",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Point Park: about 7 days at 32.2 °C or more, 69 freezing nights, last freeze 31 March, about 1,488 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00405431.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 7.3; ANN-TMIN-AVGNDS-LSTH032 68.5; ANN-TMIN-PRBLST-T32FP50 03/31; ANN-PRCP-NORMAL 58.60",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks / profile.deepSections[1]",
+    "claim": "Airport extremes: 241 mm on 5 September 2011, 163 mm on 12 August 2025, 41.7 °C in 2012, −23.3 °C on 21 January 1985, 47 cm of snow on 13 March 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013882.csv",
+    "quote": "PRCP 2011-09-05 2410, 2025-08-12 1631; TMAX 2012-06-30 417, 2012-07-01 417; TMIN 1985-01-21 -233; SNOW 1993-03-13 470",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought / wildfire",
+    "claim": "Less than 4 mm from 1 October to 27 November 2016; about 904 mm in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013882.csv",
+    "quote": "2016-10-20 PRCP 20, 2016-11-19 PRCP 3, 2016-11-23 PRCP 13 (tenths of mm); 2016 sum 904.2 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Three people killed by a falling tree on 12 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+    "quote": "Waterlogged soils caused a large oak tree to fall and crush a car, killing the family of 3 within the vehicle.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Driver swept away on East Brainerd Road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+    "quote": "someone drove around police barricades and into flood waters on nearby East Brainard Road before being swept away",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "Snow then sleet and freezing rain, 10 January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+    "quote": "Event snowfall reports of 3-4 inches were common across the county",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Five homes hit near Sunset Drive, 6 February 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+    "quote": "Rain-induced landslide damaged or destroyed five homes near Sunset Drive and Haven Oaks Trail.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF3 tornado of 12 April 2020: two deaths, 18 injuries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2020_Easter_tornado_outbreak",
+    "quote": "killed two people and injured 18 others in the eastern suburbs and neighborhoods of Chattanooga",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF4 tornado of 27 April 2011 killed eight",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz",
+    "quote": "Eight fatalities were attributed directly to the tornado along with 100 injuries.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Hunter Road flooding, about three million dollars county-wide, February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+    "quote": "Emergency Management estimated there was three million dollars in flood damages in Hamilton County for the overall event",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Arrest over three fires in November 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+    "quote": "a Chattanooga man was arrested for setting three separate fires north and west of the city",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Rockslide fire of 7 December 2024; railway reopened July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lookout_Mountain_Incline_Railway",
+    "quote": "The railway reopened on July 14, 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heavy-storm rain up 27 percent; runoff down 2.5 to 5 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf",
+    "quote": "the amount of precipitation falling during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "May 2003 flooding despite the dams",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf",
+    "quote": "heavy rains exceeded TVA’s dam capacity, flooding low-lying areas in Chattanooga",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2007: hydroelectric output 30 percent below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf",
+    "quote": "TVA’s hydroelectric plants produced 30 percent less than normal",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1867 flood of about 18 m covered the city; 11 m in 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+    "quote": "The flood crested at 58 feet (18 m) and completely inundated the city.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Serious floods in 1867, 1875, 1886 and 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chickamauga_Dam",
+    "quote": "which had suffered serious flood damage in 1867, 1875, 1886, and 1917",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Mountains trap pollutants; dirtiest air in 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+    "quote": "In 1969, the federal government declared that Chattanooga had the dirtiest air in the nation.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Downtown at about 206 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+    "quote": "The downtown area sits at an elevation of approximately 676 feet (206 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 8a on the valley floor",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TN300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Tennessee; legend 8a, 10 to 15 °F",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Level I trauma centre downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erlanger_Health_System",
+    "quote": "Erlanger Baroness Hospital in downtown Chattanooga, is a tertiary referral hospital and Level I Trauma Center",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Sunset Rock: 30 m sandstone cliff, busiest in autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lookout_Mountain",
+    "quote": "Climbing here is especially popular in the autumn months due to cooler weather.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "More than 1,500 Cherokee sent west on 6 June 1838",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ross%27s_Landing",
+    "quote": "On June 6, 1838, over 1500 Cherokee departed from Ross's Landing in steamboats and barges.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Only criminal trial of the Supreme Court",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/United_States_v._Shipp",
+    "quote": "It remains the only criminal trial in the history of the Supreme Court.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bridge closed March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+    "quote": "On March 17, 2025, the bridge closed for an 18 month renovation projected to be completed in September 2026.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Bottling contract for one dollar, never collected",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "quote": "Candler never collected his dollar, but in 1899, Chattanooga became the site of the first Coca-Cola bottling company.",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Capshaw series: moderately well drained, on stream terraces and flats",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CAPSHAW.html",
+    "quote": "moderately well drained soils on stream terraces, in depressions and on upland flats",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Restaurant wrecked by a slide on 23 February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.timesfreepress.com/news/2019/feb/23/signal-mountain-subway-restaurant-destroyed-mudsli/",
+    "quote": "Signal Mountain Road Subway restaurant destroyed by mudslide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Walnut Street Bridge reopened on 3 October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.timesfreepress.com/news/2026/oct/03/chattanoogas-walnut-street-bridge-reopens-after/",
+    "quote": "chattanoogas walnut street bridge reopens after",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.flood.note",
+    "was": "the airport measured 163 mm of rain, one person was swept away on East Brainerd Road, and cars floated on Interstate 24.",
+    "now": "the airport measured 163 mm of rain, cars floated on Interstate 24, and four people died: a driver swept away on East Brainerd Road and three people in a car crushed by a tree that fell from waterlogged ground.",
+    "why": "NOAA Storm Events lists four direct deaths in Hamilton County that evening: a driver who passed police barricades, and three people in a car crushed when a tree fell from waterlogged soil. The text gave a single person \"swept away\" and did not say anyone died."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and flash floods stranded cars on Interstate 24.",
+    "now": "and flash floods stranded cars on Interstate 24; four people died that evening.",
+    "why": "NOAA Storm Events lists four direct deaths in Hamilton County that evening: a driver who passed police barricades, and three people in a car crushed when a tree fell from waterlogged soil. The text gave a single person \"swept away\" and did not say anyone died."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and one person was swept away after going around police barricades on East Brainerd Road.",
+    "now": "and four people were killed: one driver who went around police barricades on East Brainerd Road, and a family of three whose car was crushed by an oak that fell from the soaked ground.",
+    "why": "NOAA Storm Events lists four direct deaths in Hamilton County that evening: a driver who passed police barricades, and three people in a car crushed when a tree fell from waterlogged soil. The text gave a single person \"swept away\" and did not say anyone died."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In November 2016, after the airport had measured less than 4 mm of rain from 1 October to 27 November, fires on Mowbray and Signal mountains burned several hundred hectares each and forced evacuations.",
+    "now": "In November 2016, during a spell in which the airport measured less than 4 mm of rain from 1 October to 27 November, three fires set north and west of the city burned more than 200 hectares, and a man was arrested for them.",
+    "why": "The Mowbray and Signal Mountain sizes and evacuations rested on search snippets that disagree with each other and could not be opened. Replaced with the arson fires described on an opened Wikipedia page."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke is occasional and comes in dry autumns, as when fires burned on Signal and Mowbray mountains in November 2016.",
+    "now": "Smoke is most likely in a dry autumn, when woods near the city can burn as they did in November 2016.",
+    "why": "The Mowbray and Signal Mountain sizes and evacuations rested on search snippets that disagree with each other and could not be opened. Replaced with the arson fires described on an opened Wikipedia page."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 50 nights that stay above 20 °C, so heat lasts after dark.",
+    "now": "about 50 nights that stay above 20 °C; the airport’s own daily file gives about 12 days and 68 nights for 1991–2020, so heat lasts after dark.",
+    "why": "Counting the airport’s GHCN-Daily file for 1991–2020 gives about 68 nights a year above 20 °C and about 12 days above 35 °C. The grid alone understates nights at the airport by more than 15 percent, so both are now stated."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "the county can get a few centimetres with sleet and freezing rain behind it, as on 10 January 2025.",
+    "now": "sleet and freezing rain can follow: on 10 January 2025 snowfall of 8 to 10 cm was common across the county before the change to ice.",
+    "why": "Storm Events reports 3 to 4 inches as common across the county, with 4.7 inches in East Brainerd: more than \"a few centimetres\"."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "≈53 km",
+    "now": "≈52 km",
+    "why": "Great-circle distance from the city point to Monteagle’s published coordinates is 52.4 km."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "built in 1890 and now a favourite walk,",
+    "now": "built in 1890 and turned into a footbridge a century later,",
+    "why": "The bridge closed in March 2025, so \"now a favourite walk\" contradicted the end of the same paragraph."
+   },
+   {
+    "field": "history.why",
+    "was": "and on still days the mountains hold haze over the city, as they once held its factory smoke.",
+    "now": "and the mountains that frame the city also trap polluted air over it, as they once held its factory smoke.",
+    "why": "The source says the mountains trap pollutants; it does not mention haze on still days."
+   },
+   {
+    "field": "experience.texture",
+    "was": "trap the haze",
+    "now": "trap polluted air",
+    "why": "Same: the source speaks of trapped pollutants, not haze."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not corrected to a station; agrees with the airport’s annual rain within about 4 percent.",
+    "now": "Checked against the airport’s daily record over 35 years: temperatures within about 0.7 °C and rain within 4 percent, so no correction was needed.",
+    "why": "The data sheet lists the record as validated with high confidence."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "that grid has not been corrected to a station, so its validation is rated low. It agrees well with the airport’s 1991–2020 NOAA normals: rain within about 4 percent, July highs about 0.6 °C lower and July nights about 1.4 °C lower.",
+    "now": "the grid was checked against 35 years of the airport’s daily record and needed no correction, so its confidence is high. Against the airport’s 1991–2020 NOAA normals, rain is within about 4 percent, July highs are about 0.6 °C lower and July nights about 1.4 °C lower, which is why the grid counts fewer warm nights than the airport does.",
+    "why": "The profile said validation was low; the data sheet says status validated, confidence high."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the soil series, the November 2016 fires and the February 2019 slide rest on search results rather than opened pages.",
+    "now": "and the soil series and the February 2019 slide rest on search results rather than opened pages.",
+    "why": "The 2016 fires now rest on an opened page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": " Wind channelling through the river gap has not been measured here.",
+    "now": " No source opened here measures wind through the river gap, or any warming or cooling by the river or the city, so none is claimed.",
+    "why": "Matches the tag change."
+   },
+   {
+    "field": "place.drivers",
+    "was": "river-moderation; gap-winds; aspect-slope",
+    "now": "elevation-lapse-rate; inversion; cold-air-drainage",
+    "why": "The measured contrast is height: July afternoons 3.7 °C cooler at Point Park, and nearly equal autumn lows. Nothing in the profile shows river moderation, gap winds or slope aspect."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Bottles, bridges, blues",
+    "now": "Bottles and blues",
+    "why": "The gate limits this title to 22 characters."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "basin-inversion, cold-air-pool",
+    "now": "river-valley-moderation",
+    "why": "The station normals show the valley floor milder than the ridge in winter (56 freezing nights against 69, last freeze a week earlier) and never colder on average, so “basin inversion” and “cold-air pool” did not fit."
+   },
+   {
+    "field": "place.drivers",
+    "was": "elevation-lapse-rate, inversion, cold-air-drainage",
+    "now": "elevation-lapse-rate, cold-air-drainage",
+    "why": "Persistent inversions are not documented in the text or its sources; the height contrast is measured and cool-air drainage is the stated explanation for the autumn nights."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The record shows no change in January lows between 1991–2020 and 1996–2025."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "The bridge closed in March 2025 for an 18-month renovation, so check whether it has reopened.",
+    "now": "The bridge closed for renovation in March 2025 and reopened on 3 October 2026.",
+    "why": "Local news and city pages found by search report the reopening."
+   },
+   {
+    "field": "history.history.2",
+    "was": "In 2010 the city-owned utility EPB offered gigabit internet across its service area, which gave the city",
+    "now": "In September 2010 the city-owned utility EPB began offering gigabit internet, which gave the city",
+    "why": "The network was still being extended across the service area until March 2011."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "or any warming or cooling by the river or the city, so none is claimed.",
+    "now": "or any warming or cooling by the river or the city, so none is claimed; the river-valley tag rests on the valley floor’s milder winters beside the mountain station.",
+    "why": "Explains the corrected tag."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the soil series and the February 2019 slide rest",
+    "now": "the soil series, the February 2019 slide and the bridge’s October 2026 reopening rest",
+    "why": "The new statement rests on a search result."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[2, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00013882 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Cold-hardy palms in sheltered valley gardens",
+    "why": "No source; the airport’s record low is −25.0 °C."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fires on Mowbray and Signal mountains burned several hundred hectares each and forced evacuations",
+    "why": "Snippet only, with conflicting sizes; a safety fact."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "WDEF page on the Mowbray and Signal Mountain fires",
+    "why": "No longer supports any sentence."
+   }
+  ]
  }
 }

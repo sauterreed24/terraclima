@@ -11,22 +11,22 @@
   "lat": 19.7241,
   "lon": -155.0869,
   "elevationM": 18,
-  "reliefContext": "Northeast trade-windward coast of Hawaiʻi Island; Mauna Kea and Mauna Loa rise >4,200 m within 60 km, organizing orographic rainfall and inversion layers.",
-  "biome": "Tropical moist forest and agricultural belt",
+  "reliefContext": "Hilo faces its funnel-shaped bay on the windward, northeast-facing side of Hawaiʻi Island. Mauna Kea, 4,205 m high, rises about 41 km to the west-northwest and Mauna Loa, 4,169 m high, about 60 km to the west-southwest. The Wailuku River, which reaches the sea at Hilo, runs mostly along the line where the lava flows of the two volcanoes meet.",
+  "biome": "Wet lowland tropics, with ʻōhiʻa and planted or introduced trees near town and native rainforest in the reserves uphill",
   "koppen": "Af",
   "archetypes": [
    "tropical-isothermal",
-   "cloud-forest",
    "hyper-maritime"
   ],
   "drivers": [
    "trade-wind",
    "orographic-lift",
+   "inversion",
    "tropical-convection"
   ],
-  "summaryShort": "One of the wettest city climates in the United States — trades hit the windward flank and unload warm rain year-round.",
-  "summaryImmersive": "Hilo is where the northeast trades meet big tropical topography. Moist easterly flow is lifted on the windward slopes of Mauna Kea and Mauna Loa, producing a remarkably steady rainfall regime: many months exceed 250 mm, and annual totals often sit near 3,200 mm. Diurnal range is modest — warm afternoons, mild nights — but humidity is persistent. Rain comes as stratiform drizzle, warm convective cells, and occasional Kona-flow reversals when southerlies wrap moisture back around the island chain. Above the trade inversion, summit observatories on Mauna Kea sit in polar cold; below, Hilo grows orchids, taro, and tropical fruit in red lateritic soils. Hurricanes are rare but not impossible; tsunami and flash flooding from steep watersheds are the acute hazards.",
-  "whyDistinct": "Trade-wind orographic rainfall on high volcanic islands produces extreme windward/leeward asymmetry: Hilo’s annual total can exceed leeward Kona by an order of magnitude within tens of kilometres, all while sharing the same latitude and maritime air mass.",
+  "summaryShort": "A working county seat on a tsunami-scarred bay, where trade winds climbing Mauna Kea and Mauna Loa bring measurable rain on about 273 days a year.",
+  "summaryImmersive": "In Hilo an umbrella is no season’s accessory. The trade winds come in off the Pacific, meet two volcanoes more than 4,100 m high, and rise; about 3,512 mm of rain falls in a year in the station-corrected record. Afternoons stay between about 26 °C and 29 °C in every month, and nights between about 18 °C and 21 °C. The months differ more in how the rain arrives than in heat: August brings light showers on most days, while winter mixes dry spells with storms that can drop a month’s rain in a day. Even here rain can fail: 2025 brought the airport about half its normal total. The wide bay in front of town has a darker side. Tsunamis killed 96 people here in 1946 and 61 in 1960, and parks now stand where bayfront streets did.",
+  "whyDistinct": "Kailua-Kona, about 95 km west on the same island, gets about 601 mm of rain a year; Hilo gets nearly six times as much. The trade winds carry moist air against the windward slopes, where it rises, cools and rains, and the leeward coast is left dry. Above the town a temperature inversion, usually between about 1,500 m and 2,100 m, puts a lid on the clouds most days, so rain is heaviest on the lower and middle slopes and the summit of Mauna Kea gets only about 188 mm a year. Rain rises quickly behind the town too: some gauges in upper Hilo record more than 5,100 mm a year.",
   "climate": {
    "tempHighC": [
     26.5,
@@ -85,216 +85,1313 @@
     83
    ],
    "sunshinePct": [
-    42,
+    47,
+    47,
+    41,
+    36,
+    38,
     44,
-    46,
-    48,
-    50,
-    52,
-    54,
-    52,
-    50,
-    48,
+    41,
     44,
-    42
+    44,
+    38,
+    34,
+    38
    ],
    "annualPrecipMm": 3375,
    "frostFreeDays": 365,
    "gdd10": 8500,
-   "hardinessZone": "12a",
+   "hardinessZone": "12b",
    "diurnalSummerC": 8,
    "diurnalWinterC": 8
   },
   "soil": {
-   "texture": "Andisols and humic nitisols on basalt; high organic matter in older alluvium",
-   "drainage": "moderate",
+   "texture": "Silty clay loam over deep volcanic ash on the Mauna Kea side (Hilo series); young, stony lava with little soil on many Mauna Loa flows",
+   "drainage": "good",
    "phRange": [
     5,
-    7.2
+    6
    ],
    "waterHolding": "high",
-   "notes": "Rapid weathering of basalt produces mineral-rich but phosphorus-limiting soils in places."
+   "notes": "The Hilo series, Hawaii’s state soil, formed in many layers of volcanic ash on the low windward slopes of Mauna Kea along the Hāmākua coast, at elevations of 15 m to 335 m. The federal soil description calls it deep and well drained. Parts of the town stand on nineteenth-century lava from Mauna Loa instead, so two lots a short drive apart can be very different to dig. The pH range is an editor’s estimate around a reported value of 5.5; test before liming."
   },
   "growability": {
    "score": 88,
-   "hardinessZone": "12a",
+   "hardinessZone": "12b",
    "growsWell": [
+    "Macadamia nuts",
+    "Papaya, mostly on the lava lands of Puna to the south",
+    "Orchids and anthuriums",
     "Taro",
-    "Tropical fruit",
-    "Orchids",
-    "Coffee (mild elevations inland)",
-    "Ginger",
-    "Banana"
+    "Ginger and heliconias",
+    "Breadfruit"
    ],
    "tricky": [
-    "Temperate bulbs",
-    "Dry-farmed Mediterranean crops"
-   ]
+    "Fruit trees and bulbs that need winter chill, with no month averaging below about 18 °C at night",
+    "Crops that need a dry ripening season, with about 273 days of measurable rain a year",
+    "Potted plants and seedlings on rainwater tanks in a dry year such as 2025"
+   ],
+   "orchard": "Macadamia is the established tree crop: the Mauna Loa company planted its first orchard on the island in 1946 and processes nuts just south of Hilo in Puna. Puna also grows most of Hawaii’s papayas. Apples, cherries and other trees that need winter chill have none here; the lowest reading at the airport since 1949 is 11.7 °C.",
+   "homeGarden": "There is no frost and no closed season: about 4,988 growing degree days (base 10 °C) build up in a year. The 2023 USDA map puts coastal Hilo in zone 12b and the slopes just inland in 12a. Drainage, fungus and leached soil are the likely battles, so raised beds make sense to an editor’s eye. Taro and gingers are at home in the wet."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls on about 273 days a year at the airport (1991–2020 normals), and the longest dry spell of an average year lasts about 12 days. Drought years narrow the margin: 2025 brought about half the normal rain, and the Weather Service warned in May 2026 that growth after a wet spring becomes fuel once it dries."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "During Hurricane Lane the airport measured 809 mm in three days, 22–24 August 2018; rivers flooded homes and 100 people had to be rescued in the Reeds Island subdivision. On 1–2 November 2000 it recorded about 744 mm in two days. The normals give about nine days a year with 51 mm or more."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In 2025 the airport’s daily file adds up to about 1,493 mm, about 49% of normal and the lowest calendar-year total since the record began in October 1949; seven days are missing from it. Severe drought covered the Hilo district that October. Homes that rely on rainwater tanks feel dry spells early."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day in the station-corrected record passes 35 °C, and the airport’s highest reading since 1949 is 34.4 °C. It averages fewer than two days a year at 32.2 °C or more (1991–2020). Humid, mild nights are the discomfort: about 149 a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Frost does not occur at sea level here. The lowest temperature in the airport’s record, 11.7 °C, dates from 21 February 1962, and the coldest night of an average year is about 14.7 °C."
    },
    "smoke": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "The haze to know is vog, volcanic fog from Kīlauea, which has been erupting in episodes since December 2024. Trade winds mostly carry it away toward the Kona coast. When Mauna Loa erupted in November 2022, the Weather Service issued an ashfall advisory, warning that up to about 6 mm of ash could settle in parts of the island."
    },
    "storm": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "mixed",
-    "note": "Hurricane landfalls infrequent but tropical storms matter."
+    "note": "Hurricane Lala’s eyewall passed near South Point on 15 August 2026, the first direct hurricane impact on the island since 1871. The Hilo airport had 173 mm of rain that day, a record for the date. Iselle’s winds unroofed homes near Hilo in 2014, and Lane flooded the town in 2018 while its centre stayed west of the island."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The town spreads over fairly even lava and ash slopes, but the Hāmākua coast road north of it crosses deep stream gulches. Rain from Hurricane Lane in August 2018 set off landslides that destroyed two homes on the island, and a slide near Pāpaʻikou, about 8 km north, was later held back with a built wall."
    },
    "coastal": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Hilo Bay’s shape steers tsunamis toward the town: the 1946 waves killed 96 people here and those of 23 May 1960 killed 61. After the Chile earthquake of 27 February 2010 sirens sounded across the state, and the waves recorded at Hilo were under 1 m high. Sea level along Hawaii’s shores has risen by about 5–20 cm since 1960, according to EPA."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 40,
-    "precipDeltaPct": -85,
-    "note": "vs Kona leeward — dramatically drier in rain shadow."
+    "radiusKm": 95,
+    "precipDeltaPct": -83,
+    "note": "Kailua-Kona, about 95 km west on the leeward coast: about 601 mm of rain a year against about 3,512 mm in Hilo."
    }
   ],
   "scores": {
    "hiddenGem": 72,
    "microclimateUniqueness": 94,
    "comfort": 58,
-   "resilience": 62,
+   "resilience": 50,
    "growability": 88,
    "tradeoff": 44
   },
   "liveSignals": {
    "costPressure": 52,
-   "accessFriction": 48,
-   "note": "Hilo Medical Center and University of Hawaiʻi at Hilo anchor services, but persistent humidity, mold pressure, flash-flood risk, and Honolulu specialty backup are the live-here filter behind the trade-wind rainfall.",
+   "accessFriction": 40,
+   "note": "Hilo is the county seat, with 44,186 people in 2020, the Hilo Benioff Medical Center (276 beds and a Level III trauma centre), a University of Hawaiʻi campus and one of the island’s main ports. The airport is in town, with most flights going to Honolulu or Maui. The state’s Level I trauma centre is in Honolulu, about 338 km west-northwest across the sea, and storms can cut the link: the harbour suspended work for Hurricane Lane in 2018, and airlines cancelled their Hilo flights for Lala in 2026.",
    "sources": [
     {
-     "label": "Hilo Medical Center — regional hospital",
-     "url": "https://www.hilomedicalcenter.org/"
+     "label": "Wikipedia — Hilo, Hawaii (population, services, transport)",
+     "url": "https://en.wikipedia.org/wiki/Hilo,_Hawaii"
     },
     {
-     "label": "NWS Honolulu — Hawaiʻi Island flood and climate",
-     "url": "https://www.weather.gov/hfo/"
+     "label": "Wikipedia — List of hospitals in Hawaii",
+     "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Hawaii"
     },
     {
-     "label": "County of Hawaiʻi — emergency management",
-     "url": "https://www.hawaiicounty.gov/departments/civil-defense"
+     "label": "National Park Service — Hawaiʻi Volcanoes directions (Hilo airport and Highway 11)",
+     "url": "https://www.nps.gov/havo/planyourvisit/directions.htm"
+    },
+    {
+     "label": "National Weather Service Honolulu — wet season summary, 28 May 2026",
+     "url": "https://www.weather.gov/media/hfo/MediaAdvisory-2025-26HawaiiWetSeasonSummary-DrySeasonOutlook.pdf"
     }
    ]
   },
   "relocationFit": [
-   "remote workers",
-   "tropical-ag researchers"
+   "people at ease with rain",
+   "astronomy, university and health workers",
+   "tropical growers and gardeners"
   ],
   "travelFit": [
-   "volcanoes",
-   "Mauna Kea stargazing",
-   "waterfalls"
+   "Hawaiʻi Volcanoes National Park base",
+   "waterfalls and tropical gardens",
+   "hula and Hawaiian culture",
+   "Mauna Kea stargazing"
   ],
-  "whoWouldLove": "Rainforest people who enjoy steady warmth and don't mind humidity.",
-  "whoMightNot": "Sun-chasers seeking dry summers; mold-sensitive residents.",
-  "confidence": "high"
+  "whoWouldLove": "People who like green, wet, warm country and want a real town with a hospital, a university and an airport rather than a resort, with an active volcano about 45 minutes away by car.",
+  "whoMightNot": "Anyone who needs regular sun, dislikes mould and damp, wants long sandy beaches at the door, or would lose sleep over living below tsunami sirens, flood-prone streams and an active volcano.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "kailua-kona-hi",
+    "label": "Kailua-Kona, HI",
+    "note": "About 95 km west, on the leeward side of the same volcanoes: about 601 mm of rain a year against Hilo’s 3,512 mm, dry spells of about 45 days rather than 12, and summer nights near 24 °C rather than 21 °C."
+   },
+   {
+    "placeId": "honolulu-hi",
+    "label": "Honolulu, HI",
+    "note": "About 338 km west-northwest on the leeward side of Oʻahu: about 508 mm of rain a year, summer afternoons near 30 °C and about 263 nights a year above 20 °C, against 149 in Hilo."
+   },
+   {
+    "label": "Volcano Village, HI",
+    "note": "About 34 km south-southwest up Highway 11, near the northeast rim of Kīlauea’s summit caldera: the Park Service says the summit area, at an elevation of about 1,200 m, can be about 7–8 °C cooler than sea level, and rainy and chilly at any time of year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Hilo",
+    "role": "hub",
+    "population": "44,186 (2020)",
+    "note": "Seat of Hawaiʻi County and the largest settlement in the state outside Oʻahu; it runs from the bay up to Waiākea-Uka on the slopes. It is not an incorporated city: the county governs the whole island."
+   },
+   {
+    "name": "Keaʻau",
+    "role": "town",
+    "population": "1,195 (2020)",
+    "note": "About 12 km south-southeast, where Highway 11 meets the road to lower Puna; formerly ʻŌlaʻa, a sugar plantation settlement from 1899."
+   },
+   {
+    "name": "Mountain View",
+    "role": "town",
+    "population": "4,215 (2020)",
+    "note": "About 21 km south-southwest on Highway 11, on the climb from Hilo to Volcano and the national park."
+   },
+   {
+    "name": "Pāpaʻikou",
+    "role": "village",
+    "population": "1,166 (2020)",
+    "note": "About 8 km north on Highway 19; once the home of the Onomea Sugar Company."
+   },
+   {
+    "name": "Honomū",
+    "role": "village",
+    "population": "452 (2020)",
+    "note": "About 17 km north on the Hāmākua coast, at the turn for ʻAkaka Falls."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Rainbow Falls (Waiānuenue) and the Boiling Pots",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The Wailuku River drops about 24 m over a lava cave about 2.4 km west of downtown; rainbows show in the mist on sunny mornings at around 10 am. Stay out of the water: the river is unguarded, can behave unpredictably and is among the deadliest bodies of water in the state."
+   },
+   {
+    "label": "Walk Liliʻuokalani Gardens and Banyan Drive",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Edo-style Japanese gardens built in 1917–1919 on land given by Queen Liliʻuokalani, banyans planted by visiting celebrities from 1933, and a view of Moku Ola, an islet that once held a temple of healing. Its footbridge collapsed in November 2025, and local news still reported the islet cut off in October 2026."
+   },
+   {
+    "label": "Visit the Pacific Tsunami Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Survivors’ stories of 1946 and 1960 in a 1930 bank building downtown. The museum laid off its staff in November 2024 and was kept going partly by volunteers; the local paper reported it back full time in November 2026."
+   },
+   {
+    "label": "Attend the Merrie Monarch Festival",
+    "kind": "culture",
+    "season": "spring",
+    "note": "A week of hula and Hawaiian culture beginning on Easter Sunday, with three nights of competition at the Edith Kanakaʻole stadium; it honours King David Kalākaua."
+   },
+   {
+    "label": "Walk the loop at ʻAkaka Falls State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A rainforest path about 16 km north-northwest of Hilo with views of a waterfall 135 m high; native gobies climb the wet rock to spawn above it."
+   },
+   {
+    "label": "Drive to Hawaiʻi Volcanoes National Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The park is about 48 km southwest on Highway 11, about 45 minutes by car. It takes in the summits of Kīlauea and Mauna Loa; check the Park Service site for eruption and closure notices."
+   },
+   {
+    "label": "Go up Saddle Road to the Mauna Kea visitor station",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "The station stands at an elevation of about 2,800 m, usually above the cloud. Bring winter clothes and stop there at least 30 minutes to adjust before going higher; the mountain is sacred to many Native Hawaiians."
+   },
+   {
+    "label": "Explore ʻImiloa Astronomy Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Exhibits in Hawaiian and English set Polynesian voyaging beside the work of the Mauna Kea telescopes, with a 120-seat planetarium; useful on a day of steady rain."
+   }
+  ]
  },
  "experience": {
-  "feel": "Hilo feels like living inside a warm green cloud. The northeast trades ride up Mauna Kea and Mauna Loa and unload almost daily, so the town is lush, mild, and among the wettest in the United States — orchids and waterfalls everywhere, the summit snows hidden far above the inversion.",
+  "feel": "Warm, wet and green, with the air rarely dry. Afternoons run from about 26 °C to 29 °C all year, nights settle near 18 °C in winter and 21 °C in summer, and humidity averages about 77%. Showers pass, stop and come back, often several times a day.",
   "seasons": {
-   "winter": "Barely cooler than summer — afternoons near 27°C, mild nights near 18°C, and the wettest stretch of a very wet year as winter fronts add to the trades.",
-   "spring": "Warm and green with frequent showers — afternoons near 27°C, the rain easing only slightly between bursts, and the windward slopes perpetually misted.",
-   "summer": "Warm, humid, and a touch drier than winter — afternoons near 28°C, balmy nights, and trade-shower rhythm broken by the occasional Kona reversal. Hurricanes are rare but watched.",
-   "autumn": "Warm and wet again as the rainfall peaks — afternoons near 27°C, heavy showers off the trades, and steep watersheds primed for flash flooding."
+   "winter": "Afternoons near 27 °C and nights near 18 °C, the coolest of the year. Rain comes in bursts: January has measurable rain on about 16 days at the airport, fewer than any other month, yet storms can bring floods, and snow may whiten the top of Mauna Kea.",
+   "spring": "March is one of the two wettest months, with about 382 mm, and rain falls on most days in April. By May the total eases to about 224 mm, afternoons reach about 28 °C, and dancers gather for the Merrie Monarch Festival in Easter week.",
+   "summer": "Afternoons near 29 °C and nights near 21 °C, with the trades blowing most days. This is the season of small, frequent showers: June is the least rainy month at about 201 mm, but August has rain on about 27 days. Hurricane season runs from June through November.",
+   "autumn": "September and October stay near 29 °C in the afternoon, the warmest stretch of the year. The trades grow less steady and the storms larger, and November brings the most rain, about 391 mm. On 1–2 November 2000 about 744 mm fell at the airport in two days."
   },
-  "travelerFit": "Visitors come for Hawaiʻi Volcanoes National Park, Mauna Kea's summit observatories, waterfalls, and the lush windward coast.",
-  "residentFit": "It rewards rain-loving, garden-minded people who want a genuinely tropical, unhurried life away from resort Hawaiʻi.",
-  "texture": "A warm, gentle climate with real hazards: the main things to weigh are relentless rain and gray skies, flash flooding from steep watersheds, and tsunami and volcanic exposure."
+  "travelerFit": "Hilo suits visitors who come for Hawaiʻi Volcanoes National Park, waterfalls, gardens and hula rather than beach days. Plan around showers instead of waiting them out, and keep a clear early morning for the views of Mauna Kea.",
+  "residentFit": "It fits people who want an ordinary working town with a hospital, a university and an airport, who garden, and who will keep a house dry and ventilated. Census estimates for 2020–2024 show about 54% of renters spending 30% or more of their income on rent.",
+  "texture": "The rain that feeds the gardens also feeds mould, rust and flash floods, and grey days are common: the airport saw about 41% of possible sunshine in 1961–1990. Behind the easy temperatures lie larger hazards, from tsunamis in the bay to lava from Mauna Loa, that shape where people build."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Hilo International",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Hilo airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USW00021504 (Hilo Intl AP, 4 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NWS Honolulu — Hawaiʻi climate summaries",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Hilo Intl AP (USW00021504)",
     "kind": "noaa",
-    "url": "https://www.weather.gov/hfo/"
+    "note": "Rain about 3,058 mm a year; measurable rain on about 16 days in January and 27 in August.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00021504.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Hilo Intl AP (USW00021504)",
+    "kind": "noaa",
+    "note": "Measurable rain on 273 days a year; 32.2 °C or more on 1.6 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00021504.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily station file, Hilo Intl AP (USW00021504), October 1949 to December 2026",
+    "kind": "noaa",
+    "note": "Daily rain and temperature records, storm totals and decade means.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00021504.dly"
+   },
+   {
+    "label": "National Weather Service Honolulu — Post Tropical Cyclone Report, Hurricane Lala (updated 10 September 2026)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_Summary.pdf"
+   },
+   {
+    "label": "National Weather Service Honolulu — August 2026 monthly rainfall summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/august2026monthlysummary"
+   },
+   {
+    "label": "National Weather Service Honolulu — 2025–2026 wet season summary and dry season outlook, 28 May 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/hfo/MediaAdvisory-2025-26HawaiiWetSeasonSummary-DrySeasonOutlook.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+    "kind": "usda",
+    "note": "Coastal Hilo shaded 12b, slopes just inland 12a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Hawaii (EPA 430-F-16-013, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+   },
+   {
+    "label": "National Park Service — Hawaiʻi Volcanoes weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/havo/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Hawaiʻi Volcanoes directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/havo/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Mauna Loa (1935 and 1984 eruptions and Hilo)",
+    "kind": "other",
+    "url": "https://www.nps.gov/havo/learn/nature/mauna-loa.htm"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Hakalau Forest National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/hakalau-forest"
+   },
+   {
+    "label": "Wikipedia — Hilo, Hawaii (history, climate, economy, population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hilo,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hilo Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hilo_Bay"
+   },
+   {
+    "label": "Wikipedia — Climate of Hawaii (trade winds, inversion, rainfall range)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Wailuku River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wailuku_River"
+   },
+   {
+    "label": "Wikipedia — Rainbow Falls (Hawaii)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rainbow_Falls_(Hawaii)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lane (2018)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lane_(2018)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lala"
+   },
+   {
+    "label": "Wikipedia — Hurricane Iselle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Iselle"
+   },
+   {
+    "label": "Wikipedia — 1946 Aleutian Islands earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1946_Aleutian_Islands_earthquake"
+   },
+   {
+    "label": "Wikipedia — 1960 Valdivia earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake"
+   },
+   {
+    "label": "Wikipedia — Pacific Tsunami Warning Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pacific_Tsunami_Warning_Center"
+   },
+   {
+    "label": "Wikipedia — Pacific Tsunami Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pacific_Tsunami_Museum"
+   },
+   {
+    "label": "Wikipedia — Waiākea, Hawaii (tsunami clock)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waiākea,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Wailoa River State Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wailoa_River_State_Recreation_Area"
+   },
+   {
+    "label": "Wikipedia — Laupāhoehoe, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laupāhoehoe,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Mauna Loa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mauna_Loa"
+   },
+   {
+    "label": "Wikipedia — Mauna Kea",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mauna_Kea"
+   },
+   {
+    "label": "Wikipedia — Maunakea Observatories",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mauna_Kea_Observatories"
+   },
+   {
+    "label": "Wikipedia — Thirty Meter Telescope protests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope_protests"
+   },
+   {
+    "label": "Wikipedia — 2022 eruption of Mauna Loa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2022_eruption_of_Mauna_Loa"
+   },
+   {
+    "label": "Wikipedia — Kīlauea",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kīlauea"
+   },
+   {
+    "label": "Wikipedia — Hawaiʻi (island) (vog, agriculture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawaii_(island)"
+   },
+   {
+    "label": "Wikipedia — Kaumana Cave",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaumana_Cave"
+   },
+   {
+    "label": "Wikipedia — Keʻelikōlani",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruth_Keʻelikōlani"
+   },
+   {
+    "label": "Wikipedia — Titus Coan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Titus_Coan"
+   },
+   {
+    "label": "Wikipedia — Kamehameha I",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kamehameha_I"
+   },
+   {
+    "label": "Wikipedia — Naha Stone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naha_Stone"
+   },
+   {
+    "label": "Wikipedia — Hawaii Consolidated Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawaii_Consolidated_Railway"
+   },
+   {
+    "label": "Wikipedia — Hilo massacre (1938)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hilo_massacre"
+   },
+   {
+    "label": "Wikipedia — Merrie Monarch Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Merrie_Monarch_Festival"
+   },
+   {
+    "label": "Wikipedia — Banyan Drive",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banyan_Drive"
+   },
+   {
+    "label": "Wikipedia — Amelia Earhart",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+   },
+   {
+    "label": "Wikipedia — Liliʻuokalani Park and Gardens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Liliuokalani_Park_and_Gardens"
+   },
+   {
+    "label": "Wikipedia — ʻAkaka Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Akaka_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — ʻImiloa Astronomy Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/ʻImiloa_Astronomy_Center"
+   },
+   {
+    "label": "Wikipedia — Hawaii Route 200 (Saddle Road)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawaii_Route_200"
+   },
+   {
+    "label": "Wikipedia — Hawaiʻi Belt Road",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawaii_Route_19"
+   },
+   {
+    "label": "Wikipedia — Mauna Loa Macadamia Nut Corporation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mauna_Loa_Macadamia_Nut_Corporation"
+   },
+   {
+    "label": "Wikipedia — Puna, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puna,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hilo (soil)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hilo_(soil)"
+   },
+   {
+    "label": "Wikipedia — Metrosideros polymorpha (rapid ʻōhiʻa death)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metrosideros_polymorpha"
+   },
+   {
+    "label": "Wikipedia — Keaʻau, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Keaau,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Mountain View, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_View,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Pāpaʻikou, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Papaikou,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Honomū, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Honomu,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Volcano, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Volcano,_Hawaii"
+   },
+   {
+    "label": "USDA NRCS — Hilo official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HILO.html"
+   },
+   {
+    "label": "USGS — Volcano Watch: maps identify lava inundation zones for Mauna Loa",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/news/volcano-watch-usgs-maps-identify-lava-inundation-zones-mauna-loa"
+   },
+   {
+    "label": "Wikimedia Commons — File:Rainbow Falls, Hilo (504333) (23502996901).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Rainbow_Falls,_Hilo_(504333)_(23502996901).jpg"
+   },
+   {
+    "label": "U.S. Census Bureau — American Community Survey 2020–2024, Hilo CDP, gross rent as a share of income (figure taken from the project’s housing dataset; page not opened)",
+    "kind": "other",
+    "url": "https://data.census.gov/table/ACSDT5Y2024.B25070?g=160XX00US1514650"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Hawaii"
+   },
+   {
+    "label": "Wikipedia — List of trauma centers in the United States (Hawaii)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_trauma_centers_in_the_United_States"
+   },
+   {
+    "label": "Wikipedia — Coconut Island (Hawaiʻi County), footbridge collapse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coconut_Island_(Hawaii_Island)"
+   },
+   {
+    "label": "Wikipedia — 2010 Chile earthquake (sirens and recorded wave heights)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2010_Chile_earthquake"
+   },
+   {
+    "label": "Wikipedia — Vog",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vog"
+   },
+   {
+    "label": "Wikipedia — Hilo International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hilo_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Hawaii Tropical Botanical Garden (anthuriums, gingers, heliconias, orchids)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawaii_Tropical_Botanical_Garden"
+   },
+   {
+    "label": "Wikipedia — Waiākea Mission Station-Hilo Station (1824 church)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haili_Church"
+   },
+   {
+    "label": "Wikipedia — Lyman House Memorial Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lyman_House_Memorial_Museum"
+   },
+   {
+    "label": "Wikipedia — Onizuka Center for International Astronomy (visitor station, acclimatisation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onizuka_Center_for_International_Astronomy"
+   },
+   {
+    "label": "Hawaii News Now — mayor offers timeline for Mokuola bridge rebuild, 6 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.hawaiinewsnow.com/2026/10/06/hawaii-mayor-offers-timeline-cost-estimates-mokuola-bridge-rebuild/"
+   },
+   {
+    "label": "Hawaii Tribune-Herald — Iconic Hilo museum is back full time, 1 November 2026 (search result)",
+    "kind": "other",
+    "url": "https://hawaiitribune-herald.com/2026/11/01/hawaii-news/iconic-hilo-museum-is-back-full-time/"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to Hilo airport (GHCN-Daily USW00021504, 4 km away, 35 overlapping years); the validation is rated high. The grid gives about 3,512 mm of rain a year and the airport’s 1991–2020 normals about 3,058 mm: the periods differ, and the airport lies on the coast while rain rises quickly inland. Rain-day counts, records and storm totals are the airport’s own. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (14.7 °C). Sunshine is an airport average for 1961–1990. The soil pH range is an editor’s estimate; risk levels and scores are editorial. The 2025 rainfall total was added up from the airport’s daily file, which lacks seven days of that year. The soil series description, the state of the Moku Ola footbridge in October 2026 and the tsunami museum’s return to full-time opening rest on search results rather than opened pages. The 2020–2024 rent figure comes from the project’s census dataset.",
   "climateChange": {
-   "outlook2050": "Warmer nights; possible shift in trade-wind frequency; heavier extreme rain events.",
-   "outlook2100": "Coastal groundwater and reef stress; uncertain trade regime.",
+   "outlook2050": "EPA reports that air temperatures in Hawaii rose by about 0.3–0.6 °C over the last century and that average rainfall fell, though it says scientists do not know whether the drying will continue. More evaporation is expected to make El Niño-related rain more variable. For Hilo, that points to a less dependable supply rather than a dry climate. No downscaled projection for Hilo is used here.",
+   "outlook2100": "EPA expects rising seas to worsen flooding from waves, storms, tsunamis and extreme tides, and says up to 40 percent of coral reef fish could lose their habitat by 2100. How the trade winds and their inversion will change is not projected here, and it matters more to Hilo’s rain than any other single factor in the editor’s reading.",
    "keyShifts": [
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Sea level along Hawaii’s shores",
+     "direction": "up",
+     "note": "Up by about 5–20 cm since 1960 (EPA)."
     },
     {
-     "variable": "Coral bleaching stress",
-     "direction": "up"
+     "variable": "Night temperatures at Hilo airport",
+     "direction": "up",
+     "note": "Average lows were about 19.4 °C in the 1990s and about 19.8 °C in the 2010s in the airport’s daily record."
+    },
+    {
+     "variable": "Average rainfall and streamflow in Hawaii",
+     "direction": "down",
+     "note": "Both fell over the last century (EPA); future rainfall is uncertain."
+    },
+    {
+     "variable": "Coral bleaching",
+     "direction": "up",
+     "note": "EPA reports that mass bleaching is becoming more common as the water warms."
     }
    ],
-   "resilienceNote": "Elevation diversity on-island provides migration space for ecosystems."
+   "resilienceNote": "Hilo’s main adaptation so far was made after 1960, when low bayfront blocks became parkland. Its water problem is variability: the airport had about half its normal rain in 2025 and about 3,986 mm in 2026 by 11 December. Rainwater tanks, streamside homes and coastal roads each feel one side of that swing."
   },
   "deepSections": [
    {
     "id": "hilo-trades",
-    "title": "Trade-wind regime and the trade-wind inversion",
+    "title": "Two ways to rain",
     "paragraphs": [
-     "The subtropical high over the central Pacific feeds persistent northeasterly trades. A climatological inversion a few thousand feet above the sea surface caps convection over the ocean but breaks on windward slopes, allowing deep clouds to form. That is why rainfall concentrates on the northeast coast while leeward areas sit in subsidence.",
-     "When the inversion weakens — during some El Niño winters or Kona lows — moisture penetrates higher and rainfall patterns flip temporarily, producing multi-day warm rains that stress flood control."
+     "Trade winds blow over Hawaii 80 to 95 percent of the time from May through September. Air that has crossed the open Pacific is pushed up the windward slopes, cools and drops its water as showers. The result at Hilo airport is rain that seldom stays away for long: in the 1991–2020 normals August has measurable rain on about 27 days but totals about 287 mm, and many of its showers are light.",
+     "From October through April the heart of the trades moves south, and winter runs on different weather. Cold fronts and Kona lows, storms that reverse the usual wind, can bring days of heavy rain, with quiet, dry gaps between them. January averages about 16 days of rain, the fewest of any month. The airport’s four wettest single days all fell in this half of the year, among them 411 mm on 2 November 2000, yet it measured only 3 mm in the whole of January 1998.",
+     "The amount also changes street by street as the land rises. The station-corrected grid gives about 3,512 mm a year near downtown, the airport by the shore about 3,058 mm (1991–2020), and some gauges in upper Hilo more than 5,100 mm. Someone comparing houses should ask about the rain at that elevation, since the airport figure is a low one for the town."
     ]
    },
    {
     "id": "hilo-island-mountain",
-    "title": "From sea level to Mauna Kea in one afternoon",
+    "title": "Up through the lid of cloud",
     "paragraphs": [
-     "A road from Hilo to the Mauna Kea visitor station climbs through cloud forest, subalpine shrubland, and alpine desert in under two hours of driving — one of the planet’s steepest climate gradients. Summit mean temperatures are below freezing in winter; Hilo remains in tropical air.",
-     "This vertical stacking makes Hawaiʻi Island a natural laboratory for lapse-rate studies, inversion height, and astronomical seeing — the reason major observatories sit above the cloud deck."
+     "Saddle Road leaves downtown Hilo and climbs through the rainforest of the Hilo and Upper Waiākea forest reserves. The trees thin with height, and near the crest, at an elevation of about 2,021 m, the road crosses high lava desert between Mauna Kea and Mauna Loa. A side road continues to the Mauna Kea visitor station at about 2,800 m and on to the summit at 4,205 m.",
+     "The change comes from an inversion in the trade-wind air. It is present 50 to 70 percent of the time, usually between about 1,500 m and 2,100 m: moist air lies below it, dry air above, and most cloud tops stop there. The summit of Mauna Kea therefore gets about 188 mm of precipitation a year. Frost can come in any month up there, although no month averages below freezing, and winter storms leave snow.",
+     "The wet slopes below the lid hold some of the finest native rainforest left in Hawaii, much of it ʻōhiʻa, the tree that also colonises new lava. A fungal disease, rapid ʻōhiʻa death, is killing it on this island, and Hakalau Forest refuge on Mauna Kea has closed to self-guided visits because of it. Guided tours are still allowed there."
+    ]
+   },
+   {
+    "id": "hilo-floods-and-dry-years",
+    "title": "Too much water, then too little",
+    "paragraphs": [
+     "Hilo’s largest storm totals come when the slopes wring rain from a passing cyclone or front. Hurricane Lane stayed west of the island in August 2018, yet the airport took 809 mm in three days, its wettest three-day spell on record, and the Waiākea experiment station 1,223 mm over the whole storm. Streams rose into neighbourhoods, water stood about 1.5 m deep along Kaiulani Street, and sewage pumps overflowed into the bay.",
+     "In August 2026 Hurricane Lala passed closer. The Weather Service reported 380 to 760 mm across the Hāmākua, Hilo, Puna and Kaʻū districts in nearly 24 hours, and 1,103 mm at Laupāhoehoe, about 33 km up the coast, over the storm. The worst damage and two direct deaths were at Nāʻālehu in Kaʻū, on the other side of Mauna Loa. Hilo airport measured about 321 mm in two days.",
+     "Between those storms came the opposite. The airport recorded about 1,493 mm in 2025, about 49% of normal and its lowest calendar-year total since the record began in 1949, and that October the Weather Service mapped severe drought over the Hilo district. A wet spring in 2026 ended it. Homes on rainwater tanks are among the first to feel such a year, the Weather Service notes."
+    ]
+   },
+   {
+    "id": "hilo-living-with-lava-and-waves",
+    "title": "Living between lava and the bay",
+    "paragraphs": [
+     "Parts of Hilo stand on lava from the late nineteenth century. The Mauna Loa eruption of 1880–1881 sent a flow to within the present town limits, and its hollow channel is now Kaumana Cave, about 6 km southwest of downtown. Flows headed for Hilo again in 1935, when aircraft bombed them in an attempt to turn them, and in 1984, when lava stopped about 6 km short of the town.",
+     "The 2022 eruption, Mauna Loa’s first since 1984, stayed high on the northeast rift zone and threatened no towns, but fine ash and strands of volcanic glass drifted downwind. USGS has published maps showing which areas downhill lie in the path of lava from which vents. Anyone buying here can look up a lot’s lava zone, its flood zone and its tsunami evacuation zone, and ask an insurer about all three.",
+     "The bay shaped the town’s plan. It funnels tsunamis from Alaska and Chile toward the shore, and after the second disaster in fourteen years the lowest blocks were not rebuilt; Wailoa River park was laid out there as a buffer. Homes now reach far uphill to Waiākea-Uka, and the university stands about 2.7 km south of downtown, while the harbour, the airport and the hotels of Banyan Drive remain close to the water."
     ]
    }
   ]
  },
  "history": {
-  "why": "Hilo’s climate is trade-wind orographic rain on a high volcanic island. Moist northeasterlies lift on Mauna Kea and Mauna Loa and can drop more than three metres of warm rain in a year, while Kona, on the same island, may receive an order of magnitude less. The trade inversion then caps the moisture, so a drive to the summits crosses into dry cold. Hilo Bay’s shape also amplifies tsunamis, a coastal hazard folded into the same topography. Nearby Puna is wet too, without the same urban bay. The windward/leeward asymmetry is the whole Hawaiian climate lesson, and Hilo is its rain-soaked textbook page.",
+  "why": "Hilo is wet because of where it sits on a tall island. Trade winds arrive from the northeast over warm ocean, meet the slopes of Mauna Kea and Mauna Loa, and rise; the moisture they carry falls as rain, about 3,512 mm in an average year in the station-corrected record. An inversion in the trade-wind air keeps most clouds below about 2,100 m, so the rain is concentrated on the lower slopes and the summits stay dry and cold. On the sheltered side of the same mountains Kailua-Kona gets about 601 mm. The ocean holds temperatures steady, with average afternoons between about 26 °C and 29 °C all year. The bay that gave the town its harbour also gathers tsunami waves.",
   "history": [
-   "Early on the morning of 1 April 1946, people in Hilo noticed that the sea in the bay had drained away, leaving fish flopping on the exposed reef. Some walked out to look. Then the first wave came. An earthquake in the Aleutian Islands, some 3,800 km to the north, had sent a tsunami racing across the Pacific, and it struck Hilo with waves up to 8 m high, smashing the waterfront and killing 96 people in the town. Up the coast at Laupāhoehoe, the sea swept away a seaside school, killing 16 children and 5 teachers. Because it was April Fool's Day, some people who heard warnings thought they were a joke. The disaster led to the creation of the Pacific Tsunami Warning Center three years later.",
-   "Hilo Bay was the heart of a rich Hawaiian district of taro fields, fishponds and villages, nourished by the rain that falls on the windward slopes of Mauna Kea and Mauna Loa. According to tradition, the young Kamehameha came here and overturned the Naha Stone, a huge rock that legend said only the future unifier of the islands could move; he went on to conquer all the Hawaiian Islands by 1810. American missionaries arrived in the 1820s, and in the late 1830s the preacher Titus Coan led a great religious revival in Hilo, baptising more than 1,700 people on a single day in 1838. In 1880 a lava flow from Mauna Loa began creeping toward the town, and it was still advancing the next summer when Princess Ruth Keʻelikōlani made offerings to Pele, the volcano goddess, at its edge. Within days, the flow stopped.",
-   "Sugar plantations spread across the windward coast in the nineteenth century, and workers came from China, Japan, Portugal, Puerto Rico, Korea and the Philippines, giving Hilo the rich mix of cultures it still has. Hilo grew into a busy port and railway town. Then, on 23 May 1960, another tsunami, this time from a giant earthquake in Chile, struck the town and killed 61 people. Afterwards the city moved its downtown back from the shore and turned the waterfront into parks. The sugar mills closed in the 1990s, but Hilo has found a new role as the base for the observatories on Mauna Kea and as the home of the Merrie Monarch Festival, the world's most important hula competition."
+   "Polynesian settlers reached Hilo around the year 1100, and oral history places its early people along the Wailuku and Wailoa rivers. The Naha Stone, which now stands outside the public library, belongs to that chiefly world: tradition said that whoever overturned it would unite the islands, and that the young Kamehameha did so. After his conquest of Oʻahu in 1795 Kamehameha returned to put down a rebellion at Hilo, and here he had a great fleet of double-hulled war canoes built. In 1810 he completed the unification of the islands by agreement with the ruler of Kauaʻi.",
+   "American missionaries founded a church at Waiākea in 1824. David and Sarah Lyman arrived in 1832 and opened a boarding school; their house of 1838 survives as part of the Lyman Museum. The minister Titus Coan, who came in 1835, spent decades sending observations of the volcanoes to the geologist James Dwight Dana. When lava from Mauna Loa crept toward the town in 1881, Princess Ruth Keʻelikōlani appealed to the goddess Pele, and many Hawaiians credited her when the flow stopped.",
+   "Sugar made Hilo a port. Plantations drew workers from China, Japan and other parts of Asia; a railway opened in 1900 to carry cane and later ran north along the Hāmākua coast on bridges up to 70 m high, and a breakwater across the bay was finished in 1929. On 1 August 1938 police fired on about 200 unarmed strikers from several ethnic groups on the docks, wounding at least 50, an event remembered as the Hilo Massacre.",
+   "Two tsunamis then remade the town. The first, on 1 April 1946, killed 96 people in Hilo and ended the railway; the second, on 23 May 1960, killed 61. Low bayfront blocks became parks and the town grew inland. The last sugar plantation on the island closed in the 1990s, and Hilo now leans on government, the university, health care, astronomy and visitors. The county seat counted 44,186 people in 2020."
   ],
-  "deepTitle": "Rain, lava, waves",
+  "deepTitle": "Waves, lava, hula",
   "deep": [
-   "A clock on a pole near the waterfront still stands with its hands stopped at 1:04, the moment the 1960 tsunami struck Hilo. The waves wrecked the Waiākea neighbourhood near the bay, which had been rebuilt after 1946, and this time the town decided not to rebuild in the danger zone. The Pacific Tsunami Museum in downtown Hilo tells the stories of the survivors and teaches visitors how to recognise the warning signs.",
-   "Banyan Drive, a road along the Waiākea peninsula, is lined with giant banyan trees planted by famous visitors in the 1930s and later. Babe Ruth, Amelia Earhart, Franklin Roosevelt and Cecil B. DeMille were among those who planted trees, each one marked with a plaque bearing the planter's name. Earhart planted hers in 1935, shortly before her historic solo flight from Hawaii to California.",
-   "The summit of Mauna Kea, more than 4,200 m above sea level and above most of the clouds and moisture in the atmosphere, is one of the best places on earth to study the stars, and since the late 1960s more than a dozen observatories have been built there. For many Native Hawaiians, the mountain is sacred, the home of gods and ancestors, and plans for a giant new telescope in 2019 led to months of protests by people who called themselves protectors of the mountain.",
-   "The Merrie Monarch Festival, named after King David Kalākaua, who revived hula in the nineteenth century after missionaries had suppressed it, began in Hilo in 1963 to boost the town's economy after the sugar decline and the 1960 tsunami. It became a hula competition in 1971 and is now the most prestigious hula event in the world, broadcast live across Hawaii every spring. Hilo, one of the wettest cities in the United States, also boasts lush gardens, waterfalls and orchid farms nourished by its rain."
+   "The 1946 earthquake struck near Unimak Island in the Aleutians, about 3,800 km north of Hilo, and its waves arrived 4.9 hours later. In Hilo 96 people died, 163 were hurt and 488 buildings were demolished. At Laupāhoehoe, up the coast, the sea overran the school: 16 children, four teachers and four residents drowned. No warning system existed at the time. The United States had one running in 1948, the origin of today’s Pacific Tsunami Warning Center.",
+   "In May 1960 there was a warning. An earthquake in Chile, the most powerful ever recorded, sent waves more than 10,000 km across the Pacific, and sirens sounded in Hilo, but many people did not leave. Waves as high as 10.7 m were recorded, and 61 people died. A clock found in the rubble of Waiākea, stopped at the moment the sea arrived, now serves as a memorial.",
+   "Banyan Drive circles the Waiākea peninsula under trees planted by visitors from 1933 onward. Cecil B. DeMille, on the island to film Four Frightened People, was among the first, as was Babe Ruth; Franklin Roosevelt came in 1934. Amelia Earhart’s tree dates from 1935, the year she became the first person to fly solo from Honolulu to Oakland. About fifty trees still stand, having outlived several tsunamis.",
+   "Mauna Kea, sacred in Hawaiian religion, is also among the best places on Earth for astronomy, and thirteen telescopes have been built there since a road reached the summit in 1964. Plans for a much larger one brought the conflict to a head in July 2019, when people who call themselves protectors blocked the access road and 33 of them, all elders, were arrested in one day.",
+   "The Merrie Monarch Festival grew out of an economic slump. The county’s leader, Helene Hale, proposed it in 1963 to draw visitors, and the first one, in 1964, featured a barbershop quartet contest and a King Kalākaua beard contest. Dottie Thompson and George Naʻope turned it toward Hawaiian culture and added a hula competition in 1971. It is now regarded as the most prestigious contest in hula."
   ]
  },
  "hero": {
   "file": "Rainbow Falls, Hilo (504333) (23502996901).jpg",
-  "alt": "Rainbow Falls in the wet windward country above Hilo Bay",
+  "alt": "Rainbow Falls on the Wailuku River in Hilo, Hawaiʻi, photographed in November 2014",
   "focusY": 28
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 3,512 mm of rain a year; afternoons 26 to 29 °C; nights 18 to 21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 3512.3; highC 26.5 to 29.1; lowC 17.9 to 21.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "No days above 35 °C; about 149 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; nightsAbove20C 149.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about 14.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 14.7; frostDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 4,988 growing degree days, base 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 4988; frostFreeDays 365",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Kailua-Kona gets about 601 mm a year and has dry spells of about 45 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "kailua-kona-hi annual precipMm 600.8; longestDrySpellDays 44.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Measurable rain on about 273 days a year at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00021504.csv",
+    "quote": "ANN-PRCP-AVGNDS-GE001HI 273.0; ANN-PRCP-NORMAL 120.39",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About nine days a year with 51 mm or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00021504.csv",
+    "quote": "ANN-PRCP-AVGNDS-GE200HI 9.3; ANN-PRCP-AVGNDS-GE100HI 28.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "January about 16 rain days, August about 27 days and about 287 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00021504.csv",
+    "quote": "MLY-PRCP-AVGNDS-GE001HI January 15.7, August 27.2; August MLY-PRCP-NORMAL 11.30",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "809 mm on 22–24 August 2018; about 744 mm on 1–2 November 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00021504.dly",
+    "quote": "PRCP 210.6, 217.4, 381.0 (Aug 2018); 333.0, 410.7 (Nov 2000) mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2025 total about 1,493 mm, lowest calendar year in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00021504.dly",
+    "quote": "PRCP sum 2025 = 1493.2 mm over 358 days; next lowest 2010 = 1608 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low 11.7 °C on 21 February 1962; record high 34.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00021504.dly",
+    "quote": "TMIN 11.7 on 1962-02-21; TMAX 34.4 maximum",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Average lows about 19.4 °C in the 1990s and 19.8 °C in the 2010s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00021504.dly",
+    "quote": "mean TMIN 1990–1999 19.44; 2010–2019 19.77",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Severe drought covered the Hilo district in October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/MediaAdvisory-2025-26HawaiiWetSeasonSummary-DrySeasonOutlook.pdf",
+    "quote": "as well as the Hāmākua, Hilo, and Ka‘u Districts of the Big Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Growth after the wet spring becomes fuel once dry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/MediaAdvisory-2025-26HawaiiWetSeasonSummary-DrySeasonOutlook.pdf",
+    "quote": "resulting vegetation growth provides abundant fuel",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Lala’s eyewall passed near South Point on 15 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_Summary.pdf",
+    "quote": "eyewall passing near South Point, Hawaii",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Two direct deaths at Nāʻālehu; 1,103 mm at Laupāhoehoe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_Summary.pdf",
+    "quote": "Two direct fatalities were reported in Naalehu",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Hilo airport had 173 mm on 15 August 2026, a record for the date",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/august2026monthlysummary",
+    "quote": "set a record daily rainfall record on the 15th with an amount of 6.82 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "First direct hurricane impact on the island since 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lala",
+    "quote": "first direct hurricane impact on the Big Island since an unnamed hurricane in 1871",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Iselle’s winds unroofed homes near Hilo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Iselle",
+    "quote": "Strong winds unroofed homes near Hilo and downed trees",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "100 people rescued in Reeds Island during Lane",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lane_(2018)",
+    "quote": "100 people required rescue in the Reeds Island subdivision",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A slide near Pāpaʻikou was held back with a wall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lane_(2018)",
+    "quote": "One landslide near Papaikou prompted the creation of a mechanically stabilized wall",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Tsunami of 23 May 1960 killed 61",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hilo_Bay",
+    "quote": "(the most powerful earthquake ever recorded) killed 61 people in Hilo",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Sirens sounded statewide in February 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2010_Chile_earthquake",
+    "quote": "Warning sirens were sounded throughout the state",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Sea level up about 5–20 cm since 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "sea level has risen between two and eight inches relative to Hawaii’s shoreline",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "96 dead, 163 hurt and 488 buildings demolished in Hilo in 1946",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1946_Aleutian_Islands_earthquake",
+    "quote": "163 were injured, 488 buildings were demolished",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Warning system running in 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Tsunami_Warning_Center",
+    "quote": "The facility became operational in 1948",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "16 children, four teachers and four residents died at Laupāhoehoe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laupāhoehoe,_Hawaii",
+    "quote": "16 were schoolchildren, four were teachers, and four were residents",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Trade winds mostly carry vog toward the Kona coast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawaii_(island)",
+    "quote": "a blanket of vog that the trade winds mostly deflect toward the Kona coast",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Ashfall advisory in November 2022, up to about 6 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2022_eruption_of_Mauna_Loa",
+    "quote": "up to a quarter-inch of ash could accumulate in some parts of the island",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Inversion present 50 to 70 percent of the time, usually 1,500–2,100 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "The inversion is present 50 to 70 percent of the time",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Hakalau refuge closed to self-guided visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hakalau-forest",
+    "quote": "currently closed to self-guided activities due to concerns about Rapid",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "USGS lava inundation maps for Mauna Loa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/volcano-watch-usgs-maps-identify-lava-inundation-zones-mauna-loa",
+    "quote": "constructed nine maps depicting 18 inundation zones on Mauna Loa",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "The 1984 lava stopped about 6 km short of Hilo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/havo/learn/nature/mauna-loa.htm",
+    "quote": "that ended 4 miles away from the town of Hilo",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hilo Benioff Medical Center has 276 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Hawaii",
+    "quote": "Hilo Benioff Medical Center - Hilo, 276 beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hilo’s hospital is a Level III trauma centre; the Level I centre is in Honolulu",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_trauma_centers_in_the_United_States",
+    "quote": "Level III Adventist Health Castle Hilo Medical Center",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "The Moku Ola footbridge collapsed in November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coconut_Island_(Hawaii_Island)",
+    "quote": "closing the popular Hilo park indefinitely",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "The islet was still cut off in October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hawaiinewsnow.com/2026/10/06/hawaii-mayor-offers-timeline-cost-estimates-mokuola-bridge-rebuild/",
+    "quote": "remains cut off as the only bridge connecting it sits in disrepair",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "The tsunami museum is back full time",
+    "verdict": "supported",
+    "sourceUrl": "https://hawaiitribune-herald.com/2026/11/01/hawaii-news/iconic-hilo-museum-is-back-full-time/",
+    "quote": "again open seven days a week with paid staffers",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Hilo soils are deep and well drained, at 15 to 335 m",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HILO.html",
+    "quote": "low-elevation windward slopes of Mauna Kea at 15 to 335 meters",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "The Kīlauea summit area can be about 7–8 °C cooler than sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/havo/planyourvisit/weather.htm",
+    "quote": "temperatures may be 12 to 15 degrees cooler than at sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "The national park is about 45 minutes by car",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/havo/planyourvisit/directions.htm",
+    "quote": "30 miles southwest on Highway 11 (45 minute drive)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "44,186 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hilo,_Hawaii",
+    "quote": "The population was 44,186 according to the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kamehameha had a fleet of double-hulled canoes built at Hilo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kamehameha_I",
+    "quote": "double-hulled war canoes called peleleu",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "At least 50 people shot on 1 August 1938",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hilo_massacre",
+    "quote": "at least 50 people were shot",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway bridges up to 70 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawaii_Consolidated_Railway",
+    "quote": "up to 1,006 ft (307 m) in length and 230 ft (70 m) high",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "First festival in 1964; hula competition added in 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Merrie_Monarch_Festival",
+    "quote": "In 1971 Thompson and Naʻope introduced a hula competition",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "33 elders arrested in July 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope_protests",
+    "quote": "33 protestors were arrested, all of whom were kūpuna, or elders",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 41 km to the west and",
+    "now": "about 41 km to the west-northwest and",
+    "why": "Bearing from Hilo to the summit is 285 degrees, computed from both coordinates."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In 2025 the airport recorded about 1,497 mm, about 49% of normal and its lowest calendar-year total since 1949, according to a local report of Weather Service figures.",
+    "now": "In 2025 the airport’s daily file adds up to about 1,493 mm, about 49% of normal and the lowest calendar-year total since the record began in October 1949; seven days are missing from it.",
+    "why": "Figure moved from a news snippet to the station file itself, recomputed by the checker."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "The airport recorded about 1,497 mm in 2025, about 49% of normal and its lowest calendar-year total since 1949",
+    "now": "The airport recorded about 1,493 mm in 2025, about 49% of normal and its lowest calendar-year total since the record began in 1949",
+    "why": "Recomputed from the opened GHCN-Daily file (358 days present)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Lane (2018) and Iselle (2014), whose winds unroofed homes near Hilo, also struck this coast.",
+    "now": "Iselle’s winds unroofed homes near Hilo in 2014, and Lane flooded the town in 2018 while its centre stayed west of the island.",
+    "why": "Lane did not strike this coast; its centre stayed west of the island."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "set off landslides that destroyed two homes on the island, and flooding closed parts of highways 11 and 19.",
+    "now": "set off landslides that destroyed two homes on the island, and a slide near Pāpaʻikou, about 8 km north, was later held back with a built wall.",
+    "why": "The Lane article documents a slide much nearer Hilo."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "After the Chile earthquake of 27 February 2010 sirens sounded, people evacuated and no one was hurt.",
+    "now": "After the Chile earthquake of 27 February 2010 sirens sounded across the state, and the waves recorded at Hilo were under 1 m high.",
+    "why": "“No one was hurt” was not found in any opened source; the recorded wave height was."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "During the November 2022 Mauna Loa eruption the state health department told people to stay indoors with windows shut.",
+    "now": "When Mauna Loa erupted in November 2022, the Weather Service issued an ashfall advisory, warning that up to about 6 mm of ash could settle in parts of the island.",
+    "why": "Health advice was not on any opened page and a search did not confirm it; replaced with the documented ashfall advisory."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the Hilo Benioff Medical Center (a Level III trauma centre whose expansion is due for completion in 2027), a University of Hawaiʻi campus and the island’s largest harbour. The airport is in town, with inter-island flights; Honolulu, where some serious cases are flown, is about 338 km northwest across the sea,",
+    "now": "the Hilo Benioff Medical Center (276 beds and a Level III trauma centre), a University of Hawaiʻi campus and one of the island’s main ports. The airport is in town, with most flights going to Honolulu or Maui. The state’s Level I trauma centre is in Honolulu, about 338 km west-northwest across the sea,",
+    "why": "Bed count and trauma levels now rest on opened pages; the bearing is 302 degrees; “largest harbour” had no source."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "338 km northwest",
+    "now": "338 km west-northwest",
+    "why": "Bearing is 302 degrees."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "on the rim of Kīlauea:",
+    "now": "near the northeast rim of Kīlauea’s summit caldera:",
+    "why": "The village lies near the rim, not on it."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "the river rises without warning and is among the deadliest in the state.",
+    "now": "the river is unguarded, can behave unpredictably and is among the deadliest bodies of water in the state.",
+    "why": "Brought into line with the source wording."
+   },
+   {
+    "field": "place.thingsToDo.1.label",
+    "was": "Walk Liliʻuokalani Gardens, Banyan Drive and Moku Ola",
+    "now": "Walk Liliʻuokalani Gardens and Banyan Drive",
+    "why": "Moku Ola has been cut off since its footbridge collapsed."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "and a footbridge to an islet that once held a temple of healing.",
+    "now": "and a view of Moku Ola, an islet that once held a temple of healing. Its footbridge collapsed in November 2025, and local news still reported the islet cut off in October 2026.",
+    "why": "The profile sent visitors over a bridge that collapsed on 14 November 2025."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "The museum laid off its staff in November 2024 and has leaned on volunteers, so check that it is open.",
+    "now": "The museum laid off its staff in November 2024 and was kept going partly by volunteers; the local paper reported it back full time in November 2026.",
+    "why": "Status was out of date; two newspaper headlines and a museum notice report the return."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "A week of hula beginning after Easter,",
+    "now": "A week of hula and Hawaiian culture beginning on Easter Sunday,",
+    "why": "The festival week starts on Easter Sunday."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "dancers gather for the Merrie Monarch Festival after Easter.",
+    "now": "dancers gather for the Merrie Monarch Festival in Easter week.",
+    "why": "The festival begins on Easter Sunday."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Clean mud from boots and tyres before moving between forests.",
+    "now": "Guided tours are still allowed there.",
+    "why": "No opened page carried the boot and tyre advice; the refuge page does mention guided tours."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.2",
+    "was": "after the second disaster in fifteen years",
+    "now": "after the second disaster in fourteen years",
+    "why": "April 1946 to May 1960 is fourteen years."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.2",
+    "was": "the university stands about 2.6 km inland",
+    "now": "the university stands about 2.7 km south of downtown",
+    "why": "Recomputed: 2.7 km, bearing 166 to 169 degrees."
+   },
+   {
+    "field": "history.history.2",
+    "was": "China, Japan, the Philippines and elsewhere",
+    "now": "China, Japan and other parts of Asia",
+    "why": "The opened Hilo page says Asia and names Chinese workers; Japanese settlers are documented at Shinmachi; the Philippines was not sourced."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "No warning system existed at the time. The United States set one up by 1949, the origin",
+    "now": "No warning system existed at the time. The United States had one running in 1948, the origin",
+    "why": "The Pacific Tsunami Warning Center article says it became operational in 1948."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "stands by the road as a memorial",
+    "now": "now serves as a memorial",
+    "why": "The source does not give its position."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The soil series description, hospital details, the 2025 rainfall ranking and the lava inundation maps rest on search results rather than opened pages.",
+    "now": "The 2025 rainfall total was added up from the airport’s daily file, which lacks seven days of that year. The soil series description, the state of the Moku Ola footbridge in October 2026 and the tsunami museum’s return to full-time opening rest on search results rather than opened pages. The 2020–2024 rent figure comes from the project’s census dataset.",
+    "why": "Kept in step with the changed sources."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "more than 4,000 mm in 2026 by 20 December",
+    "now": "about 3,986 mm in 2026 by 11 December",
+    "why": "The airport’s daily file ends on 11 December 2026 and sums to 3,985.6 mm."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "The extremes sit in this half of the year: the airport measured 3 mm in the whole of January 1998, and 411 mm in one day on 2 November 2000.",
+    "now": "The airport’s four wettest single days all fell in this half of the year, among them 411 mm on 2 November 2000, yet it measured only 3 mm in the whole of January 1998.",
+    "why": "The wettest three-day spell was in August 2018, so the blanket statement was wrong; the four wettest single days fell between November and March."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "are among the first to feel such a year, the Weather Service notes, even in one of the wettest towns in the country",
+    "now": "are among the first to feel such a year, the Weather Service notes",
+    "why": "The Weather Service bulletin says nothing about Hilo ranking among the wettest towns in the country."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "tropical-isothermal, cloud-forest, hyper-maritime",
+    "now": "tropical-isothermal, hyper-maritime",
+    "why": "The town is lowland rainforest climate at 18 m; no source or passage describes cloud forest there."
+   },
+   {
+    "field": "place.scores.resilience",
+    "was": "62",
+    "now": "50",
+    "why": "High flood and coastal risk, two deadly tsunamis, lava exposure and a severe dry year contradict 62; Honolulu, with lower or equal levels on most risks, has 48."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital expansion due for completion in 2027",
+    "why": "Search results conflict (end of 2026 against 2027) and no page could be opened."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Some serious cases are flown to Honolulu",
+    "why": "No source found for the statement."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "The state health department told people to stay indoors with windows shut in November 2022",
+    "why": "Not on any opened page and not confirmed by a search; health advice needs a firm source."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "No one was hurt in Hilo after the 2010 alert",
+    "why": "Not stated in the opened article."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Clean mud from boots and tyres before moving between forests",
+    "why": "Not on the opened refuge or species pages."
+   }
+  ]
  }
 }

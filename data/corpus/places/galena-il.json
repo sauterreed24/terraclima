@@ -10,9 +10,9 @@
   "name": "Galena (Driftless Mississippi)",
   "lat": 42.4157,
   "lon": -90.429,
-  "elevationM": 193,
-  "reliefContext": "Mississippi River bluffs and dissected uplands at the Illinois edge of the Driftless Area — unglaciated terrain in a glaciated state.",
-  "biome": "Oak savanna and prairie openings",
+  "elevationM": 216,
+  "reliefContext": "Galena climbs from the Galena River to wooded bluffs in the northwest corner of Illinois, about 5 km north-northeast of the point where that river meets the Mississippi at about 180 m. Its streets rise in tiers from Main Street to Bench and Prospect, and Horseshoe Mound, on the US 20 approach outside town, reaches 324 m. Charles Mound, the highest natural point in Illinois at 376 m, is about 18 km east-northeast.",
+  "biome": "Oak and maple-basswood woodland on the slopes, with former prairie and bur oak savanna on the ridges, now mixed with pasture and cropland",
   "koppen": "Dfa",
   "archetypes": [
    "driftless-relief",
@@ -22,11 +22,12 @@
   "drivers": [
    "aspect-slope",
    "river-moderation",
-   "cold-air-drainage"
+   "cold-air-drainage",
+   "continentality"
   ],
-  "summaryShort": "Steep bluffs and coulees in a corner of Illinois that glaciers missed — sharp frost and microclimates on a few miles’ scale.",
-  "summaryImmersive": "Galena lies among steep hills and bluffs near the Mississippi River in the northwest corner of Illinois. This is the Driftless Area, which the glaciers that flattened the rest of the state did not cover. On clear nights cold air drains into the valleys, so frost dates and spring bloom differ between the valley floors, the slopes and the ridge tops. Summer is warm and humid, with afternoons near 28°C. Winter is cold, with afternoons around freezing, nights near −10°C and about 105 cm of snow. About 980 mm of precipitation falls in a year, with the most in June and July. The Galena River has flooded the old town many times, and floodgates now protect it.",
-  "whyDistinct": "Driftless topography inside Illinois’ glaciated plain is geographically rare; elevation + aspect produce repeatable local climate gradients documented in Midwest agronomy literature.",
+  "summaryShort": "A brick river town in the unglaciated corner of Illinois, where bluffs and side valleys shift the frost dates and one July night in 2011 brought 342 mm of rain.",
+  "summaryImmersive": "Main Street in Galena bends with the river, and stairs climb from it to churches and houses on the bluff. The ice sheets that flattened most of Illinois did not cover this corner, so the land around town is still ridge and valley. Summer afternoons average near 28 °C, winter afternoons hover around freezing, and January nights average about −11 °C. About 979 mm of rain and snow falls in a year, most heavily in June, and the Galena station averages about 96 cm of snowfall (1991–2020). Lead mining made Galena rich before 1860; the slow decline that followed left its brick streets standing. Water is the hard edge. The gates that seal downtown from the river held in 2010, but in July 2011 a single night of rain did major damage to downtown businesses.",
+  "whyDistinct": "Glaciers left most of Illinois flat; here streams have kept cutting the same valleys, so slope, height and closeness to the big river change the weather over short distances. The 1991–2020 normals show it. Beside the Mississippi at Lock and Dam 11 in Dubuque, the median frost-free season runs 184 days. At the Galena station, listed at about 250 m and back from the big river, it is about 170. At a low station near Elizabeth, about 20 km east-southeast, it is 160, and the median last freeze waits until 1 May. The low station also has more freezing nights than a gauge about 90 m higher near Stockton, yet hotter afternoons. That pattern fits cold air draining into sheltered valleys, though none of these gauges measures the streets of Galena itself.",
   "climate": {
    "tempHighC": [
     -2,
@@ -71,81 +72,96 @@
     38
    ],
    "snowCm": [
-    28,
-    25,
-    18,
-    5,
+    26.2,
+    22.9,
+    13.0,
+    3.3,
+    0.8,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    8,
-    22
+    1.0,
+    5.1,
+    24.1
    ],
    "annualPrecipMm": 886,
    "frostFreeDays": 155,
    "hardinessZone": "5a"
   },
   "soil": {
-   "texture": "Silt loam on loess and colluvium",
+   "texture": "Silt loam formed in windblown loess, deep on gentle ridges and thin over dolomite or limestone on steep slopes",
    "drainage": "good",
    "phRange": [
     5.8,
     7
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Soils here follow the slope. The Palsgrove and Fayette series are silt loams in thicker loess, while the Dubuque and Elizabeth series sit on steeper ground with bedrock close below; the Elizabeth series was established in this county in 1987. Deep loess holds water well, but shallow slope soils dry quickly. No published pH was opened, so 5.8–7.0 is an editor’s estimate. Old mining matters more: near former lead workings, test garden soil for lead before growing food."
   },
   "growability": {
    "score": 68,
    "hardinessZone": "5a",
    "growsWell": [
     "Apples",
-    "Grape (hybrid)",
-    "Pasture",
-    "Cool greens"
+    "Cold-hardy wine grapes such as Marechal Foch and Frontenac",
+    "Pasture and hay",
+    "Lettuce, peas and other cool-season greens"
    ],
    "tricky": [
-    "Long-season heat lovers"
-   ]
+    "Tender crops set out before mid-May: one spring in ten still freezes after 11 May at the Galena station",
+    "Fruit blossom in low hollows, where the last freeze comes later",
+    "Melons and other long-season heat lovers in cooler years",
+    "Food gardens near old lead workings without a soil test"
+   ],
+   "orchard": "The county has working orchards and several vineyards. Galena lies inside the Upper Mississippi River Valley wine region, recognised in 2009, whose typical grapes are cold-hardy kinds such as Marechal Foch, Frontenac and Saint Croix. A slope that lets cold air drain away is the safer choice for blossom than a valley floor.",
+   "homeGarden": "About 176 frost-free days and roughly 1,650 growing degree days (base 10 °C) are enough for tomatoes, beans and squash planted after the mid-May risk has passed. The 2023 USDA map puts the county in zone 5a. June is the wettest month, so on slopes the first jobs are mulch and erosion control."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Rain falls in every month, about 979 mm a year, and the longest dry spell of an average year is about 21 days. No local wildfire turned up in the sources used, so the low level is an editorial reading."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Galena station measured 342 mm of rain in the 24 hours to 7 a.m. on 28 July 2011, and downtown businesses, trails and roads took major damage even with floodgates. On 17 April 2026 Davis Creek left its banks on the southeast side of town and ran over the road."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In 2012 the Galena station recorded about 576 mm for the whole year, little more than half its 1991–2020 normal of 1,006 mm, and only about 7 mm in July. EPA expects summer droughts in Illinois to become more severe."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about one day a year passes 35 °C in the record, but humidity adds to the strain: at Dubuque airport, about 23 km west, the heat index reached 39 °C on 1 September 2026. The Galena station reached 42.2 °C on 24 July 1901 and 37.8 °C in July 2012."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The Galena station fell to −35.6 °C on the morning of 31 January 2019, the lowest in a daily file that has no temperatures from 1904 to 2010; other summaries list −37 °C for February 1996. The coldest night of an average year is about −26.6 °C."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Canadian wildfire smoke spread over the Midwest on 27 June 2023, and Chicago’s air quality index reached 228 that day, a level normally treated as very unhealthy. No reading for Galena was found, so the local level is an editorial estimate."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 17 April 2026 an EF1 tornado began just east of The Galena Territory and tracked about 6 km, with hail near 3.8 cm across reported around Galena. Winds on 21 May 2024 brought down trees in town, and the 25 March 2023 snowstorm left about 32 cm at Elizabeth."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No recent slide in Galena itself was found, but the bluffs are steep: on the evening of 15 April 2026, after heavy rain, minor mudslides and trees blocked Route 84 just north of Savanna, about 41 km south-southeast. Look hard at drainage above and below any hillside lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the upper Mississippi valley, with no sea coast; river flooding is covered under flood."
    }
   },
   "scores": {
@@ -157,105 +173,858 @@
    "tradeoff": 40
   },
   "relocationFit": [
-   "historic-town lovers",
-   "remote workers"
+   "historic-town living",
+   "small-town retirees",
+   "remote workers",
+   "gardeners on sloping ground"
   ],
   "travelFit": [
-   "Mississippi Palisades",
-   "architecture"
+   "nineteenth-century architecture",
+   "Ulysses S. Grant history",
+   "bluff and river scenery",
+   "small-hill skiing",
+   "autumn colour"
   ],
-  "whoWouldLove": "Midwest topography fans who still want seasons.",
-  "whoMightNot": "Those avoiding cold winters or steep drives.",
-  "confidence": "high",
+  "whoWouldLove": "People who want four full seasons, old brick streets and steep green country, who like a town of about 3,300 with its own small hospital, and who are content to drive to Dubuque for the rest.",
+  "whoMightNot": "Anyone who needs scheduled flights close by, dislikes stairs and icy hills, wants land that is flat and simple to build on, or would not sleep well beside a creek on a night of heavy rain.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 36,
-   "accessFriction": 56,
+   "accessFriction": 46,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Galena",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Galena, Illinois (2020 census, housing vacancy, floods, tourism)",
+     "url": "https://en.wikipedia.org/wiki/Galena,_Illinois"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Dubuque Regional Airport (end of the Chicago service agreement)",
+     "url": "https://en.wikipedia.org/wiki/Dubuque_Regional_Airport"
+    },
+    {
+     "label": "Wikipedia — Dubuque, Iowa (regional hospitals)",
+     "url": "https://en.wikipedia.org/wiki/Dubuque,_Iowa"
     }
-   ]
-  }
+   ],
+   "note": "Galena had 3,308 residents in 2020 and is the county seat. Midwest Medical Center, a small hospital, is in town; the state’s hospital report card lists emergency department visits there, but check its hours and services yourself. Two larger hospitals are in Dubuque, about 26 km west-northwest. Dubuque’s airport lost its last scheduled flights in January 2026, when the city ended the Chicago service, so travellers use Cedar Rapids, Madison or the Quad Cities. US 20 is the main road, and it winds around Horseshoe Mound just outside town. About 21% of homes were vacant in 2020, and nearby resort housing is largely second homes; the cost figure is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Dubuque, IA",
+    "note": "About 26 km west-northwest, on the Mississippi itself. The riverside gauge at Lock and Dam 11 has a median frost-free season of 184 days, against about 170 at the Galena station and 165 at Dubuque’s airport on the upland (1991–2020 normals)."
+   },
+   {
+    "label": "Stockton, IL",
+    "note": "About 36 km east, just outside the Driftless Area on high ground near 297 m. The gauge north of the village has about 143 freezing nights a year, against 156 at the low station near Elizabeth, but fewer hot afternoons (1991–2020 normals)."
+   },
+   {
+    "placeId": "viroqua-wi",
+    "label": "Viroqua, WI",
+    "note": "About 132 km north-northwest, on a ridge in the same unglaciated country: winter afternoons average about 2 °C colder, summer afternoons near 26 °C rather than 28 °C, and about 162 frost-free days against Galena’s 176."
+   },
+   {
+    "label": "Chicago, IL",
+    "note": "About 238 km east-southeast. O’Hare airport gets about as much snow as the Galena station and its July afternoons are about 1.4 °C warmer. January nights there average about −7 °C against −12 °C, and nights of −18 °C or colder are far fewer (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Galena",
+    "role": "hub",
+    "population": "3,308 (2020)",
+    "note": "Seat of Jo Daviess County since the county was created in 1827; about 85 percent of the city lies in its historic district, and the median age in 2020 was 50."
+   },
+   {
+    "name": "The Galena Territory",
+    "role": "village",
+    "population": "1,500 (2020)",
+    "note": "A private development of about 28 km² begun in 1973, about 9 km east-southeast; in 2017 it counted three times as many vacation homes as permanent ones."
+   },
+   {
+    "name": "Elizabeth",
+    "role": "village",
+    "population": "694 (2020)",
+    "note": "About 19 km southeast near the Apple River; the rebuilt Apple River Fort recalls the fight of 24 June 1832."
+   },
+   {
+    "name": "Hanover",
+    "role": "village",
+    "population": "863 (2020)",
+    "note": "About 22 km southeast, where the Apple River winds through and around the village; it was once named Wapello after a Meskwaki leader."
+   },
+   {
+    "name": "East Dubuque",
+    "role": "town",
+    "population": "1,505 (2020)",
+    "note": "About 18 km west-northwest at the bridges to Iowa; it was platted in 1853 as Dunleith, and its post office took the present name in 1879."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Main, Bench and Prospect streets",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "More than 1,000 contributing buildings from before 1900 stand in three tiers above the river. Public stairs join the levels; expect ice in winter."
+   },
+   {
+    "label": "Tour the Ulysses S. Grant Home",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Italianate house that Galena residents gave Grant in 1865, across the river from downtown, still holds many of his family’s furnishings."
+   },
+   {
+    "label": "Look in at the Old Market House",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Greek Revival hall of 1845 that served as city hall and farmers’ market. The stalls closed about 1910, the city offices left in 1938, and it is now a state historic site."
+   },
+   {
+    "label": "Hike Apple River Canyon State Park",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 31 km east. The Apple River once ran east to the Pecatonica; at the end of the last ice age it reversed and cut this canyon toward the Mississippi."
+   },
+   {
+    "label": "See the cliffs at Mississippi Palisades State Park",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "About 38 km southeast, just north of Savanna. The park is a National Natural Landmark with large cliffs and many caves above the Mississippi."
+   },
+   {
+    "label": "Ski at Chestnut Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A resort on the Mississippi bluffs with about 130 m of vertical drop and 19 runs, open since 1959. Snowmaking supplements the natural snow."
+   },
+   {
+    "label": "Visit Apple River Fort",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A reconstruction beside the original site in Elizabeth, about 21 km east-southeast, where settlers held off Black Hawk’s party in June 1832."
+   }
+  ]
  },
  "experience": {
-  "feel": "Galena feels like a brick river town hidden in hills the glaciers missed. In the Driftless Area near the Mississippi, steep bluffs and ravines let cold air pool in the Galena River bottom on still nights, so frost lingers there while the slopes above stay clear and January lows average near −11°C; summers are humid and stormy, with July afternoons near 29°C, and June is the wettest month of a roughly 980 mm year.",
+  "feel": "Humid and green in summer, hard and bright in a cold snap. July afternoons average about 29 °C and nights about 17 °C, with humidity near 77%; January runs from about −2 °C down to −11 °C, and snow covers the ground at the Galena station on about 59 days a year.",
   "seasons": {
-   "winter": "Afternoons hover around freezing and nights average −10°C. On calm nights the river bottom is the coldest place in town, and about 75 cm of snow falls over the three months.",
-   "spring": "Quick and wet. Afternoons average 15°C, the Galena River can rise against the town's floodgates, and frost lingers in the hollows into May.",
-   "summer": "Warm, humid days near 28°C with thunderstorms; June is the wettest month. Nights cool to about 16°C, and a little further in the valleys.",
-   "autumn": "The bluffs color in mid October. Afternoons average 16°C, mornings are foggy along the river, and the first hard frost reaches the bottomland before the ridges."
+   "winter": "Afternoons sit near freezing and nights near −10 °C. December, January and February bring about 73 cm of the year’s snowfall at the Galena station, and an arctic outbreak can go far lower, as on 31 January 2019. Steep streets and stairs ice over.",
+   "spring": "Afternoons climb from about 8 °C in March to 22 °C in May, with a wet April and May. The station’s median last freeze is 26 April, but hollows can freeze later, and big storms arrive early: April 2026 brought a tornado, hail and flash floods.",
+   "summer": "Afternoons near 28 °C, nights near 16 °C and heavy, humid air. June is the wettest month at about 139 mm, and storms that keep crossing the same ridge can turn small creeks dangerous overnight. Days above 35 °C are rare.",
+   "autumn": "September still reaches about 24 °C; by November afternoons are near 8 °C. The first freeze at the Galena station falls around 15 October in a middling year and about a week sooner at the low station near Elizabeth. Rain eases from September into November."
   },
-  "travelerFit": "Visitors come for the nineteenth-century brick main street, Ulysses Grant's home, and the hill country along the Mississippi.",
-  "residentFit": "The town fits people who love old buildings and a small community, and who do not need a city nearby. Tourism sets the rhythm of the year.",
-  "texture": "The Galena River floods, and the town's levee and floodgates exist for that reason. Summer storms can be severe, and steep streets are awkward in ice."
+  "travelerFit": "Come for the brick main street, Grant’s house and the hill roads toward the Mississippi, with skiing in winter and bluff views in autumn. The Halloween parade draws thousands, so check event dates if you want quiet.",
+  "residentFit": "It suits people who like an old house, a small community and a hilly garden, and who can drive to Dubuque for larger hospitals and shopping. The population is older than most and slowly shrinking, and tourism shapes its downtown.",
+  "texture": "The bluffs and river that make Galena handsome also make it awkward. Visitors keep Main Street alive, while many nearby homes stand empty between holidays. Hills shed rain fast into short creeks that no downtown floodgate controls, and old lead workings mean a garden plot deserves a soil test."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Galena",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only, not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Galena (USC00113312)",
+    "kind": "noaa",
+    "note": "Precipitation normal 1,006 mm and snowfall 96 cm; temperature normals are marked as estimated from a short record.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00113312.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Elizabeth (USC00112745)",
+    "kind": "noaa",
+    "note": "Low station at about 206 m: 156 freezing nights, median freezes 1 May and 9 October, 11 days at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00112745.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Stockton 3 NNE (USC00118293)",
+    "kind": "noaa",
+    "note": "Upland station at about 296 m: 143 freezing nights, median freezes 27 April and 9 October, 8 days at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00118293.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Dubuque Lock and Dam 11 (USC00132364)",
+    "kind": "noaa",
+    "note": "Beside the Mississippi: median freezes 19 April and 21 October, 184 days between.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00132364.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Dubuque Regional Airport (USW00094908)",
+    "kind": "noaa",
+    "note": "Upland: median freezes 28 April and 11 October, 165 days between.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094908.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Galena (USC00113312)",
+    "kind": "noaa",
+    "note": "Monthly snowfall normals used for the snowfall series.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00113312.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Chicago O’Hare (USW00094846)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094846.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Chicago O’Hare (USW00094846)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094846.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Galena (USC00113312), 1895–2022",
+    "kind": "noaa",
+    "note": "Daily rain of 341.6 mm on 28 July 2011; low of −35.6 °C on 31 January 2019; 2012 total about 576 mm.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00113312.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Illinois",
+    "kind": "usda",
+    "note": "Jo Daviess County shaded 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IL300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Illinois (EPA 430-F-16-015, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf"
+   },
+   {
+    "label": "EPA — Proposed soil cleanup plan for the Bautsch-Gray Mine Superfund site, Galena, 12 July 2019",
+    "kind": "epa",
+    "url": "https://www.epa.gov/newsreleases/epa-begins-public-comment-period-proposed-soil-cleanup-plan-bautsch-gray-mine"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Heavy rains and flooding, 27–28 July 2011",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/072711_dubuqueflashflood"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Tornadoes, hail and flash floods, 17 April 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_041726"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Severe storms and heavy rain, 14–15 April 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_041426"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Late August to early September 2026 heat wave",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_lateAugearlySept_Heat26"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Record cold, 28–31 January 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_01302019"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Severe storms, 21 May 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_05212024"
+   },
+   {
+    "label": "National Weather Service Quad Cities — Snowstorm, 25 March 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dvn/summary_032523"
+   },
+   {
+    "label": "FEMA — Illinois Severe Storms and Flooding, DR-1935 (19 July–7 August 2010)",
+    "kind": "fema",
+    "url": "https://www.fema.gov/disaster/1935"
+   },
+   {
+    "label": "Wikipedia — Galena, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galena,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Galena River (Illinois)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galena_River_(Illinois)"
+   },
+   {
+    "label": "Wikipedia — Galena Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galena_Historic_District"
+   },
+   {
+    "label": "Wikipedia — Driftless Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Driftless_Area"
+   },
+   {
+    "label": "Wikipedia — Jo Daviess County, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jo_Daviess_County,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Ulysses S. Grant",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ulysses_S._Grant"
+   },
+   {
+    "label": "Wikipedia — Ulysses S. Grant Home",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ulysses_S._Grant_Home"
+   },
+   {
+    "label": "Wikipedia — John Aaron Rawlins",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Aaron_Rawlins"
+   },
+   {
+    "label": "Wikipedia — Ely S. Parker",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ely_S._Parker"
+   },
+   {
+    "label": "Wikipedia — Winnebago War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winnebago_War"
+   },
+   {
+    "label": "Wikipedia — Black Hawk War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Hawk_War"
+   },
+   {
+    "label": "Wikipedia — Apple River Fort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apple_River_Fort"
+   },
+   {
+    "label": "Wikipedia — Old Market House (Galena, Illinois)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Market_House_(Galena,_Illinois)"
+   },
+   {
+    "label": "Wikipedia — Charles Mound",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Mound"
+   },
+   {
+    "label": "Wikipedia — Apple River Canyon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apple_River_Canyon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Mississippi Palisades State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mississippi_Palisades_State_Park"
+   },
+   {
+    "label": "Wikipedia — Chestnut Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chestnut_Mountain"
+   },
+   {
+    "label": "Wikipedia — Upper Mississippi River Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Upper_Mississippi_River_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — The Galena Territory, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Galena_Territory,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Elizabeth, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Hanover, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanover,_Illinois"
+   },
+   {
+    "label": "Wikipedia — East Dubuque, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/East_Dubuque,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Stockton, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stockton,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Dubuque, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dubuque,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Dubuque Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dubuque_Regional_Airport"
+   },
+   {
+    "label": "USDA NRCS — Palsgrove official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PALSGROVE.html"
+   },
+   {
+    "label": "USDA NRCS — Elizabeth official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/ELIZABETH.html"
+   },
+   {
+    "label": "Illinois Hospital Report Card — Midwest Medical Center, Galena (search result)",
+    "kind": "other",
+    "url": "https://healthcarereportcard.illinois.gov/hospital/101295"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Illinois (Midwest Medical Center, Galena)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Illinois"
+   },
+   {
+    "label": "Visit Galena — Agritourism in Galena Country: orchards and vineyards (search result)",
+    "kind": "other",
+    "url": "https://www.visitgalena.org/blog/post/agritourism-in-galena-country/"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (Chicago, 27 June)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikimedia Commons — File:Galena, Illinois.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Galena,_Illinois.jpg"
+   },
+   {
+    "label": "Wikipedia — U.S. Route 20 in Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._Route_20_in_Illinois"
+   },
+   {
+    "label": "EPA — Bautsch-Gray Mine proposed for the National Priorities List, 14 March 2012",
+    "kind": "epa",
+    "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/83f374daf4146345852579c1007021d3.html"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 that have not been corrected to a station, so their confidence is low. They sit close to the Galena station’s 1991–2020 normals: about 979 mm against 1,006 mm a year, and July afternoons near 28.8 °C against 27.8 °C. That station’s temperature normals are themselves estimated from only a few years of readings, and NOAA’s files disagree about where it stood: about 250 m and 4 km east-southeast of town in the normals, 195 m and 2 km south-southwest in the daily record. The grid keeps snow on the ground for about 92 days a year, the station about 59, so the station figure is used. Snowfall, freeze dates and daily extremes are station values. The valley and river contrast compares stations with different record lengths, and cold-air drainage is inferred from it rather than measured in Galena. The hardiness zone is read from the 2023 USDA map; the coldest night of an average year, −26.6 °C, falls in the warmer half of zone 5a. Soil pH, scores and risk levels are editorial. Soil series, orchards and the town hospital’s emergency department rest on search results.",
   "climateChange": {
-   "outlook2050": "More intense spring rain on bluffs.",
-   "outlook2100": "Shorter ice season on the river.",
+   "outlook2050": "EPA reports that most of Illinois has warmed by about 0.6 °C in the last century, the north more than the south, and that the four wettest days of the year now bring about 35% more rain across the Midwest than half a century ago. It expects stronger rainstorms and wetter springs. No downscaled projection for Galena is used here.",
+   "outlook2100": "Over the century EPA expects spring rain and severe storms in Illinois to increase, along with flood risk, while summer droughts become more severe. Frost-free seasons should lengthen, and hotter summers are likely to cut corn yields. How far each change reaches in these valleys is not projected here.",
    "keyShifts": [
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Heavy rain and flood peaks",
+     "direction": "up",
+     "note": "Midwest rain on the four wettest days is up about 35% in fifty years, and the worst flood of the year carries over 20% more water in most streams (EPA)."
+    },
+    {
+     "variable": "Summer drought severity",
+     "direction": "up",
+     "note": "EPA expects higher evaporation and lower summer rainfall to reduce Illinois river flows."
+    },
+    {
+     "variable": "Frost-free growing season",
+     "direction": "up",
+     "note": "EPA expects longer frost-free seasons, which help some crops in an average year."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the grid record, January nights in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Topographic diversity aids adaptation."
-  }
- },
- "history": {
-  "why": "Galena’s hills are unglaciated Driftless relief inside a glaciated state, so cold air drains, south slopes green early, and a few miles can change frost. The Mississippi adds winter cloud and a little thermal mass without making this a lake town. Lead-bearing limestone is the geologic coincidence that became a city. Flat Illinois corn country cannot organize wind and phenology this way. Dubuque, across the river, shares the Driftless; the prairie counties east do not. The postcard stairs are a climate machine: climbing a side street is a lesson in aspect, one garden in tulips, the next still brown.",
-  "immersive": "Galena’s streets dive into a ravine like a river that forgot to stay water. On still April nights the bottoms frost while brick storefronts halfway up the bluff stay just above. Summer thunder echoes off limestone. In winter the Galena River, once called Fever River, can steam under a Mississippi overcast that feels imported from Minnesota. Climbing a side street is a lesson in aspect: one garden in tulips, the next still brown. The town is small enough that church bells and tour trolleys share the same canyon air, and humid enough that August still belongs to the Midwest, not to a mountain fantasy.",
-  "feel": "Galena feels like a nineteenth-century boomtown preserved in amber. Its main street of red-brick and limestone storefronts curves along the Galena River beneath steep, wooded bluffs, with church spires and mansions climbing the hillsides, in a corner of Illinois that the glaciers of the Ice Age never flattened. The climate is fully continental: winters are cold and snowy, with frigid air pooling in the valley, summers warm, humid and stormy, and spring and autumn short, colourful seasons.",
-  "seasons": {
-   "winter": "Cold and quiet — afternoons around freezing, nights near −10°C, and arctic outbreaks that can push the thermometer below −25°C, with cold air pooling in the narrow valley at the foot of the bluffs. Snow comes in moderate amounts, the brick streets and steep stairways turn icy, and the Mississippi freezes along its edges. Visitors come for cosy inns and Christmas walks.",
-   "spring": "Late and showery — afternoons rising from about 8°C in March to 22°C by late May, frost lingering into April, and rain becoming frequent as thunderstorms return in May. Redbuds and wildflowers bloom on the wooded bluffs, and the farm valleys green up.",
-   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and thunderstorms that roll across the bluffs, sometimes with flash floods on the Galena River. The wooded hills and farm valleys are lush, and the town's Main Street fills with visitors.",
-   "autumn": "Crisp and colourful — September afternoons near 24°C easing to about 8°C by November, cool nights, and the wooded bluffs turning red, orange and gold in mid-October, when visitors crowd the town for the colour and the harvest."
+   "resilienceNote": "The floodgates protect Main Street from the river, not from rain that falls on the town and its hills. In the editor’s reading, a home on a gentle ridge or mid-slope, with a clear path for runoff, carries the least of Galena’s climate risk."
   },
-  "travelerFit": "Visitors come for the remarkably preserved nineteenth-century main street, Ulysses S. Grant's home, the bluffs of the Mississippi Palisades, autumn colour and cosy inns in a corner of Illinois that looks nothing like the flat Midwest.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Dubuque, IA (≈25 km NW, across the Mississippi)",
-    "note": "The river city across the water has a nearly identical climate, though its broader valley floor doesn't trap cold air quite as sharply."
+    "id": "valley-ridge-river",
+    "title": "Valley, ridge and river: three frost calendars",
+    "paragraphs": [
+     "Four stations around Galena show what the terrain does. Beside the Mississippi at Dubuque’s Lock and Dam 11, the median last freeze comes on 19 April and the first on 21 October. On the upland at Dubuque’s airport, freezes bracket a shorter season, 28 April to 11 October. The Galena station, which the normals file places at about 250 m some 4 km east-southeast of town, falls between them at 26 April and 15 October (1991–2020 normals).",
+     "The low station near Elizabeth, at about 206 m, has the shortest season of the group, 1 May to 9 October. It records about 156 freezing nights a year, against 143 at a gauge 90 m higher near Stockton, and yet more hot afternoons: 11 days a year at 32.2 °C or above, against 8. Warm days and cold nights together are what a sheltered valley floor tends to produce.",
+     "Caution is due. The stations have records of different lengths, and Galena’s temperature normals rest on few years. None of this measures a particular garden. It does suggest where to look: a low, enclosed lot is likely to freeze first, and ground close to the big river last. Before planting fruit, a thermometer left on the lot for one spring will say more than a map."
+    ]
    },
    {
-    "label": "Chicago (≈230 km E)",
-    "note": "On Lake Michigan's shore, Chicago's summer afternoons are often cooled by lake breezes, and its winters are a touch milder."
+    "id": "floodgates-and-rain",
+    "title": "What the floodgates can and cannot stop",
+    "paragraphs": [
+     "Flooding has shaped Galena from the start. High water in 1828 let steamboats run on city streets, and in 1937 a flood put as much as 1.5 m of water on Main Street. The Army Corps of Engineers built a dike, and floodgates were added in 1951. In 1993 they held back almost 2.4 m of water. They closed again in July 2010, when an estimated 1.8 m would otherwise have covered Main Street, though basements still flooded and the county was declared a federal disaster area.",
+     "The night of 27 July 2011 was different. Storms formed over and over along the Highway 20 corridor, and by 7 a.m. the Galena observer had measured 341.6 mm of rain in 24 hours, the largest daily total in the station’s record, which begins in 1895. The Galena River rose to more than twice its normal height, and downtown businesses, trails and roads took major damage. Dubuque’s airport broke its own 24-hour record in the same storm.",
+     "The lesson carried into 2026. On the afternoon of 17 April, Davis Creek on the southeast side of town rose about 1.8 m above normal and ran across the road near Fourth Street, while a tornado and large hail struck the country just to the east. Buyers should ask about creeks, culverts and basements as well as about the river levee."
+    ]
+   },
+   {
+    "id": "lead-in-the-hills",
+    "title": "Lead in the hills, then and now",
+    "paragraphs": [
+     "Lead ore gave the town its name and its fortune, and some of it is still a problem. The Bautsch mine, in Rice Township near Galena, worked lead and zinc from 1946 to 1975. After it closed, its waste kept eroding toward homes, woods and Smallpox Creek, and in 2012 EPA placed the Bautsch-Gray Mine on the National Priorities List. In 2019 the agency proposed removing contaminated soil from residential and tailings areas.",
+     "That site is one property, not the whole town, but mining was widespread here in the nineteenth century. For anyone buying land the sensible steps are plain: ask what was dug or dumped nearby, test the soil before planting vegetables or letting small children dig, and have a private well checked. The area’s fractured limestone matters too, because water can move quickly underground through karst and carry contamination with it."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Galena sits in the Driftless Area, the hilly region around the upper Mississippi that the last ice sheets missed. Without a layer of glacial debris to bury them, its streams kept cutting the same valleys into limestone and dolomite, and windblown silt settled on the ridges. That relief decides much of the local climate: sheltered low ground freezes later into spring, land beside the Mississippi stays frost-free longest, and open ridges lie between. It also sends heavy rain downhill fast. The same bedrock held the lead ore that brought miners, steamboats and a brick town to a narrow, flood-prone valley.",
   "history": [
-   "In the spring of 1860, a 38-year-old army veteran with a drinking reputation and a string of failed businesses behind him moved his family to Galena to work as a clerk in his father's leather goods store. His name was Ulysses S. Grant, and the townspeople knew him mainly as the quiet man in the faded army coat who sold saddles. A year later, when the Civil War began, Grant helped drill Galena's volunteers and went off to rejoin the army. Four years later he returned as the general who had won the war. In August 1865 the grateful citizens of Galena presented him with a furnished brick house on a hill above the town. He went on to become president, and the house still stands, filled with his family's possessions.",
-   "Galena is named after the lead ore, galena, that lies close to the surface in the hills around it. The Ho-Chunk, Sauk and Meskwaki mined it for generations, using it for trade and later for bullets. In the 1820s, after the federal government began leasing mining land, thousands of miners rushed into the district, and by the 1840s it produced most of the lead in the United States. Galena became the busiest port on the upper Mississippi, with steamboats crowding its river and wealthy merchants building mansions on the bluffs. The Black Hawk War of 1832, fought nearby, drove the remaining Sauk and Meskwaki from the region.",
-   "By the late nineteenth century, the lead mines were played out, the Galena River had silted up so badly that steamboats could no longer reach the town, and the railroads had made Chicago the region's capital. Galena stopped growing. Because there was no money to tear down the old buildings and replace them with new ones, the town's nineteenth-century brick downtown survived almost untouched. Beginning in the 1960s, artists and tourists rediscovered it, and today nearly all of Galena is a historic district, its streets lined with shops, inns and restaurants."
+   "Meskwaki, Ho-Chunk, Sauk and Menominee people mined and traded galena, the lead ore, in these hills for more than a thousand years before American settlement. French trappers were digging it by the 1690s. The United States took control of the mines in 1822 and leased them out, and the population leapt from about 200 to an estimated 10,000 between 1825 and 1828. Many miners were trespassing on Ho-Chunk land. After the brief Winnebago War of 1827, the Ho-Chunk were compelled to give up the lead region.",
+   "Jo Daviess County was created in 1827 with Galena, then newly surveyed and platted, as its seat. In 1832 Black Hawk led Sauk, Meskwaki and Kickapoo people back across the Mississippi, and the war that followed ended with the killing of many of them at Bad Axe. Lead then boomed. By 1845 the county produced about 80 percent of the lead mined in the United States, and Galena was the largest steamboat hub on the river north of St. Louis. Fires in the 1850s led the city to ban new wooden buildings, which is why downtown is brick and stone.",
+   "The decline was long. Demand and prices for lead fell, railroads took the trade, and eroded soil silted the Galena River until steamboats could no longer reach the town. The city counted 8,196 people in 1860 and 3,308 in 2020. By the 1950s many downtown buildings were boarded up. A preservation ordinance passed in 1965, the historic district was listed in 1969, and tourism grew from the 1980s. The river still set limits: floodgates went in during 1951, and rain in July 2011 did major damage despite them."
   ],
-  "deepTitle": "Lead and Grant",
+  "deepTitle": "Grant, Rawlins, Parker",
   "deep": [
-   "Galena's lead rush began before the gold rushes of the West. Miners dug pits and short shafts called badger holes into the hillsides, and the region's people were nicknamed badgers; Wisconsin, just to the north, is still the Badger State. By 1845 the district produced tens of thousands of tonnes of lead a year, much of it shipped down the Mississippi to New Orleans.",
-   "Galena claims that nine Civil War generals came from the town, including Grant and his chief of staff, John Rawlins, and Ely Parker, a Seneca man from New York who had worked in Galena as an engineer and became Grant's military secretary. Parker wrote out the final copy of the surrender terms at Appomattox in 1865. He later became the first Native American Commissioner of Indian Affairs.",
-   "The Galena River, which gave the town its harbour, also brought floods. As the surrounding land was cleared for farming and mining, the river silted up and flooded the town repeatedly. In 1951 the town built a levee and floodgates, which are closed when the river rises, and Main Street has stayed dry since.",
-   "Galena lies in the Driftless Area, a region of hills, bluffs and valleys that was never covered by the ice sheets of the last ice ages. Its rugged landscape is unusual in Illinois, which is mostly flat, and it gives Galena a look more like New England or the hills of southern Wisconsin than the prairie state around it."
+   "In April 1860 Ulysses S. Grant, once an army captain and short of money, moved his family to Galena to work in his father’s leather goods business, which his brothers ran. He paid off his debts there. A year later, after Fort Sumter, a speech by the local lawyer John Rawlins stirred him, and he helped to drill the town’s volunteers. In 1865 residents gave the returning general a brick house on the east side of the river. He lived in it only at intervals, including during his 1868 presidential campaign, and last visited in 1880.",
+   "Rawlins, born near Galena in 1831, had grown up poor and studied law largely on his own. He became Grant’s closest aide in the war and then his Secretary of War. The town claims nine Civil War generals in all, counting Grant.",
+   "Ely S. Parker, a Seneca leader and engineer, came to Galena to supervise government building projects and made friends with Grant there. He joined Grant’s staff, and the surrender documents of April 1865 at Appomattox are in his handwriting. As president, Grant named him Commissioner of Indian Affairs in 1869, the first Native American in the post. He resigned in 1871 after accusations of corruption, although a House committee had cleared him of significant wrongdoing.",
+   "The river has carried several names. French traders’ “Riviere au Feve” meant river of the bean, and Americans knew it as the Fever River; upstream in Wisconsin, that has been its official name since 1992. The mining camp beside it was La Pointe and then The Point. Around 1826 a town meeting is said to have chosen “Galena” over Jackson, Harrison and Jo Daviess."
   ]
  },
  "hero": {
   "file": "Galena, Illinois.jpg",
-  "alt": "Galena's brick townscape in the Driftless Mississippi hills"
+  "alt": "Galena, Illinois, photographed on 2 September 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 979 mm a year, summer afternoons near 28 °C, January nights about −11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 978.8; summer meanHighC 27.9; January lowC -11.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 176 frost-free days and 1,650 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 176; growingDegreeDaysBase10C 1646; coldestNightOfAnAverageYearC -26.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Galena station about 170 frost-free days, 96 cm snow, 1,006 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00113312.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 170.0; ANN-SNOW-NORMAL 37.9; ANN-PRCP-NORMAL 39.60; ELEVATION 250.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lock and Dam 11 has a 184-day median season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00132364.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 184.0; PRBLST 04/19; PRBFST 10/21",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Elizabeth: 156 freezing nights, 1 May to 9 October, 11 hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00112745.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 156.1; PRBLST 05/01; PRBFST 10/09; GRTH090 11.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Stockton gauge: about 143 freezing nights, 8 hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00118293.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 142.7; ANN-TMAX-AVGNDS-GRTH090 7.6; ELEVATION 295.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "342 mm in 24 hours to 7 a.m. on 28 July 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/072711_dubuqueflashflood",
+    "quote": "24 hour totals ending at 7 am on 7/28 … GALENA 13.45 in.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−35.6 °C on 31 January 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_01302019",
+    "quote": "GALENA -32 F 0700 AM 01/31 COOP",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "EF1 tornado just east of The Galena Territory, about 6 km, 17 April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_041726",
+    "quote": "begun just east of the Galena Territories",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Davis Creek out of its banks, about 1.8 m above normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_041726",
+    "quote": "is out of its banks near 4th and Blackjack Road. 6 feet higher than normal.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Route 84 blocked near Savanna on 15 April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_041426",
+    "quote": "The road is blocked with trees, other debris, and minor mudslides.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 32 cm of snow at Elizabeth, 25 March 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_032523",
+    "quote": "Elizabeth, IL: 12.5\" (COOP Observer)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Trees down in Galena, 21 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_05212024",
+    "quote": "Galena and nearby territory had trees down",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Heat index of 39 °C at Dubuque airport, 1 September 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dvn/summary_lateAugearlySept_Heat26",
+    "quote": "Dubuque Arpt 103 F 0353 PM 09/01 ASOS",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2012 total about 576 mm; July about 7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00113312.csv",
+    "quote": "2012: 366 daily PRCP values, sum 576.2 mm; July sum 6.6 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Chicago reached an index of 228 on 27 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "causing Chicago to suffer from the worst air quality in the world, reaching 228 AQI",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Four wettest days bring about 35% more rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf",
+    "quote": "four wettest days of the year has increased about 35 percent",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Bautsch mine worked 1946–1975; listed 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/epa-begins-public-comment-period-proposed-soil-cleanup-plan-bautsch-gray-mine",
+    "quote": "The former Bautsch lead and zinc mine operated from 1946 to 1975.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The mine lies in Rice Township",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/83f374daf4146345852579c1007021d3.html",
+    "quote": "abandoned lead-zinc mine and milling operation in Rice Township, Jo Daviess County",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "80 percent of US lead in 1845",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galena,_Illinois",
+    "quote": "Jo Daviess County was producing 80 percent of the lead in the United States",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Fires led to a ban on new wooden buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galena_Historic_District",
+    "quote": "Those fires led city government to prohibit new construction using wood",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Parker first Native American commissioner; befriended Grant in Galena",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely_S._Parker",
+    "quote": "As a supervisor of government projects in Galena, Illinois, he befriended Ulysses S. Grant",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Grant last visited the house in 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ulysses_S._Grant_Home",
+    "quote": "He last visited the home in 1880.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Dubuque airport has no scheduled airline since January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dubuque_Regional_Airport",
+    "quote": "leaving the airport without scheduled commercial airline service",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Emergency department visits are reported for Midwest Medical Center",
+    "verdict": "supported",
+    "sourceUrl": "https://healthcarereportcard.illinois.gov/hospital/101295/services/ed-util",
+    "quote": "ED Utilization - Midwest Medical Center",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Three times as many vacation homes as permanent ones in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Galena_Territory,_Illinois",
+    "quote": "554 permanent residences, and 1,675 vacation residences",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.4.note",
+    "claim": "Platted in 1853 as Dunleith; post office renamed in 1879",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/East_Dubuque,_Illinois",
+    "quote": "the post office was renamed East Dubuque in 1879",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "At Galena’s own station, back from the big river, it is about 170.",
+    "now": "At the Galena station, listed at about 250 m and back from the big river, it is about 170.",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "though no survey has mapped it street by street in Galena",
+    "now": "though none of these gauges measures the streets of Galena itself",
+    "why": "Unsourced absence claim."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "Galena’s own station, about 2 km south-southwest of downtown, falls between them",
+    "now": "The Galena station, which the normals file places at about 250 m some 4 km east-southeast of town, falls between them",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the town station averages",
+    "now": "the Galena station averages",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "at the town station",
+    "now": "at the Galena station",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "at the town station",
+    "now": "at the Galena station",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "at the town station",
+    "now": "at the Galena station",
+    "why": "The 1991–2020 normals file places the station at 250.5 m, 4.0 km east-southeast of town, not in town; the daily file gives another position (195 m, 2.1 km south-southwest)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "That station’s temperature normals are themselves estimated from only a few years of readings.",
+    "now": "That station’s temperature normals are themselves estimated from only a few years of readings, and NOAA’s files disagree about where it stood: about 250 m and 4 km east-southeast of town in the normals, 195 m and 2 km south-southwest in the daily record.",
+    "why": "The station position conflict was not disclosed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil series, the town hospital, orchards and the 2023 smoke alert rest on search results.",
+    "now": "Soil series, orchards and the town hospital’s emergency department rest on search results.",
+    "why": "Smoke now rests on an opened page."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "on 14 April 2026 heavy rain sent minor mudslides and trees across Route 84 near Savanna, about 44 km southeast.",
+    "now": "on the evening of 15 April 2026, after heavy rain, minor mudslides and trees blocked Route 84 just north of Savanna, about 41 km south-southeast.",
+    "why": "NWS dates the report 15 April; distance and bearing recomputed from the report’s coordinates."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Canadian wildfire smoke brought Illinois a statewide air-quality alert in late June 2023, with “very unhealthy” readings in Chicago on 27 June.",
+    "now": "Canadian wildfire smoke spread over the Midwest on 27 June 2023, and Chicago’s air quality index reached 228 that day, a level normally treated as very unhealthy.",
+    "why": "A health fact resting on a search result, replaced by an opened page."
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "was": "O’Hare airport matches Galena for summer afternoons and snowfall, but its January nights average about −7 °C rather than −11 °C, and nights of −18 °C or colder are far fewer",
+    "now": "O’Hare airport gets about as much snow as the Galena station and its July afternoons are about 1.4 °C warmer. January nights there average about −7 °C against −12 °C, and nights of −18 °C or colder are far fewer",
+    "why": "Compared a station normal with a grid figure; station against station is 29.2 to 27.8 °C in July and −7.3 to −12.2 °C in January."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "A Greek Revival hall of 1845 that served as city hall and farmers’ market until about 1910; it is now a state historic site.",
+    "now": "A Greek Revival hall of 1845 that served as city hall and farmers’ market. The stalls closed about 1910, the city offices left in 1938, and it is now a state historic site.",
+    "why": "Only the market ended about 1910."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "The French called it Rivière aux Fèves, the river of beans, and Americans knew it",
+    "now": "French traders’ “Riviere au Feve” meant river of the bean, and Americans knew it",
+    "why": "Restored the form the source gives."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "The Bautsch mine, in the country south of Galena, worked",
+    "now": "The Bautsch mine, in Rice Township near Galena, worked",
+    "why": "EPA gives the township; the direction was not on the cited page."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Downtown businesses, trails and roads took major damage.",
+    "now": "The Galena River rose to more than twice its normal height, and downtown businesses, trails and roads took major damage.",
+    "why": "The text implied only rain was involved."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Midwest Medical Center, a critical access hospital with an emergency department, is in town, and two larger hospitals are in Dubuque, about 26 km west-northwest. Dubuque’s airport lost its Chicago flights when the city ended the service agreement in January 2026.",
+    "now": "Midwest Medical Center, a small hospital, is in town; the state’s hospital report card lists emergency department visits there, but check its hours and services yourself. Two larger hospitals are in Dubuque, about 26 km west-northwest. Dubuque’s airport lost its last scheduled flights in January 2026, when the city ended the Chicago service, so travellers use Cedar Rapids, Madison or the Quad Cities.",
+    "why": "Hospital wording rested on a vendor page; attributed it, and stated plainly that the airport has no scheduled service."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.note",
+    "was": "it was platted in 1853 as Dunleith and renamed in 1879.",
+    "now": "it was platted in 1853 as Dunleith, and its post office took the present name in 1879.",
+    "why": "The source dates the renaming of the post office, not of the town."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "US 20 is the main road, two lanes and winding east of town.",
+    "now": "US 20 is the main road, and it winds around Horseshoe Mound just outside town.",
+    "why": "The opened road article does not state a two-lane road east of town; the bend around Horseshoe Mound is stated."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Illinois had a statewide air-quality alert in late June 2023",
+    "why": "Known only from a search result; no opened page states it."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Midwest Medical Center is a critical access hospital",
+    "why": "A health-service status known only from search results; the hospital itself is on a page that was opened."
+   }
+  ]
  }
 }

@@ -10,23 +10,20 @@
   "name": "International Falls",
   "lat": 48.6011,
   "lon": -93.4101,
-  "elevationM": 340,
-  "reliefContext": "Rainy River lowland on the Canadian border; cold-air pooling along river corridors and lakes.",
-  "biome": "Boreal mixed forest",
+  "elevationM": 345,
+  "reliefContext": "International Falls lies on the south bank of the Rainy River, just below the outlet of Rainy Lake, on the nearly level floor of glacial Lake Agassiz. Fort Frances, Ontario, faces it across the water. Peat bog and black spruce lowland spread south and west, broken by ledges of ancient rock, and the island-studded lakes of the Canadian Shield begin to the east.",
+  "biome": "Southern boreal forest meeting mixed woods: black spruce, tamarack and cedar in the lowlands, with aspen, birch and pine on drier ground",
   "koppen": "Dfb",
   "archetypes": [
-   "cold-air-pool",
-   "subarctic-continental",
-   "lake-moderated"
+   "subarctic-continental"
   ],
   "drivers": [
-   "cold-air-drainage",
-   "lake-effect",
+   "continentality",
    "polar-jet-exposure"
   ],
-  "summaryShort": "Nicknamed 'Icebox of the Nation' — among the coldest mean annual temperatures of any US first-order station.",
-  "summaryImmersive": "International Falls sits on the Rainy River, facing Ontario, in flat forest and lake country. Nothing stands between it and the Arctic, and on calm winter nights cold air settles into the river lowland. Winter afternoons average about −7°C and nights about −18°C, and far colder spells come every year. The town trades on the nickname “Icebox of the Nation”. Summer is short and pleasant, with afternoons near 25°C, cool nights and long evenings. About 700 mm of precipitation falls in a year, most of it as summer rain. The frost-free season lasts about four months. Winter cold is the thing to weigh; little else here is extreme.",
-  "whyDistinct": "Continental northern interior position + river/lake network that organizes persistent cold pools in calm winter highs.",
+  "summaryShort": "A paper-mill and border town at the outlet of Rainy Lake, where January averages −15 °C, snow lasts over four months, and a national park of water begins nearby.",
+  "summaryImmersive": "On a still January night the air over the Rainy River can fall past −30 °C, and it does so in nearly every winter. International Falls sits deep inside the continent, far from any ocean, facing Fort Frances, Ontario, across a dam and a toll bridge. Winter afternoons average about −7 °C and nights about −18 °C, and the airport has snow on the ground on about 136 days a year. Then the year turns: summer afternoons reach about 25 °C, nights fall to about 11 °C, and most of the year’s 704 mm of precipitation arrives as warm-season rain. Rainy Lake and Voyageurs National Park begin just to the east, open to boats in summer and to snowmobiles, skis and an ice road in winter. The trade-offs are plain. The town leans on one paper mill, it has lost people since 2000, and in 2022 Rainy Lake rose to a record flood.",
+  "whyDistinct": "The cold here is a product of position more than height. The town stands only about 345 m above sea level, but it is far from any ocean, and the airport has at least 2.5 cm of snow on the ground on about 136 days a year (1991–2020). The airport’s 1991–2020 normals give a yearly mean of 3.0 °C and 57 nights at or below −17.8 °C. It is not the coldest place around: Embarrass and Tower, to the southeast, are colder, and so is Fraser, Colorado, its old rival for the “Icebox of the Nation” title. What sets International Falls apart is that a working town of nearly 6,000 people, with a mill, a hospital and scheduled flights, lives inside that climate at the outlet of a 930 km² border lake. The river lowland may well gather extra cold air on calm nights, but no paired measurements were found to show how much.",
   "climate": {
    "tempHighC": [
     -9,
@@ -75,179 +72,1162 @@
    "hardinessZone": "3b"
   },
   "soil": {
-   "texture": "Glacial lacustrine clay to loam",
+   "texture": "Clayey, calcareous lake-bed sediment (Indus and related series) on flat ground, with deep peat in the low areas",
    "drainage": "imperfect",
    "phRange": [
     5.8,
     7
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Indus soil series, whose type location is in Koochiching County, is deep and poorly to somewhat poorly drained, formed in limy glacial-lake clay on lake plains. Taylor soils, formed in similar clay, drain better. Peat between about 0.6 m and 15 m deep underlies three-quarters of the northern county. No published pH was found for town lots, so the 5.8–7.0 range is an editor’s estimate; test the soil, and check drainage before building or planting."
   },
   "growability": {
    "score": 34,
+   "hardinessZone": "3b",
    "growsWell": [
-    "Potatoes",
-    "Hay",
-    "Cold-hardy berries"
+    "Potatoes and other root vegetables",
+    "Hay and pasture grasses on drained clay",
+    "Blueberries",
+    "Raspberries",
+    "Strawberries"
    ],
    "tricky": [
-    "Long-season crops"
-   ]
+    "Tomatoes, peppers and melons: at the airport the median frost-free season is only 109 days",
+    "Tender plants set out before June, since the median last freeze at the airport is 29 May",
+    "Fruit trees and shrubs not rated for zone 3"
+   ],
+   "orchard": "This is not orchard country. The coldest night of an average year is about −37.5 °C, so any fruit tree must be rated for zone 3. The reliable fruit is wild: blueberries, raspberries and strawberries grow on the rocky shores of Voyageurs National Park, along with hazelnuts.",
+   "homeGarden": "The grid gives about 120 frost-free days a year and the airport a median of 109, from 29 May to 13 September. Heat is limited too, with about 939 growing degree days (base 10 °C). Potatoes, roots, greens and short-season crops suit that window. Raised beds help on wet clay, and row covers help in June, when the airport still records an occasional freeze."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Baudette fire of 7 October 1910, fed by drought and logging slash about 88 km to the west, burned at least 1,200 km² and destroyed most of Baudette and Spooner. In July 2026 fires near the Boundary Waters, well to the east, produced what the state DNR called its most intense smoke on record. Forest and peatland surround International Falls too, though much of the ground is wet."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 3 June 2022 Rainy Lake passed its 1950 record level after a deep snowpack melted in about two weeks and April rain reached nearly five times normal. MPR News quoted the county sheriff’s estimate that about 250 homes on the south shore had some damage. Lakeshore lots carry most of this risk."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Most rain falls in the growing season, and the longest dry spell of an average year is about 21.5 days. Dry years do come: the airport measured only 457 mm in 2003 and 459 mm in 2006, and most of the region began 2022 abnormally dry or in drought."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C in an average year, and the airport reaches 32.2 °C on only about 2 days a year (1991–2020). Hot spells still happen: it reached 36.7 °C on 12 July 2026, and the record is 39.4 °C, set on 22 July 1923."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport fell to −30 °C or lower in 29 of the 30 winters from 1996 to 2025, on about 13 nights a winter, and to −40 °C or lower in 10 of them. Recent lows include −43.3 °C on 21 January 2011 and −43.2 °C on 27 January 2019; the record is −48.3 °C, from 6 January 1909."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke from distant fires now interrupts some summers. The state extended an air-quality alert for Koochiching County on 14 May 2025, with International Falls in the category unhealthy for sensitive groups, and the alerts of 14–20 July 2026 named it again, during what the state DNR called the most intense smoke on record in Minnesota."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Snowstorms are the main hazard: the station file shows 35.8 cm on 10 January 1975 and 34.8 cm on 14 December 2008, and snow lay 96.5 cm deep in March 1966. Summer brings downpours, such as 101 mm on 31 July 2001."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on the fairly level former bed of glacial Lake Agassiz, broken only by low ledges of old rock, so there is little ground to slide."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland, with no sea coast; high water on Rainy Lake is a flood risk, covered under flooding."
    }
   },
   "scores": {
    "hiddenGem": 58,
-   "microclimateUniqueness": 82,
+   "microclimateUniqueness": 70,
    "comfort": 36,
    "growability": 34,
    "resilience": 62,
    "tradeoff": 72
   },
   "relocationFit": [
-   "snowmobilers",
-   "boreal researchers"
+   "ice anglers and boaters",
+   "snowmobilers and skiers",
+   "people with mill, border or health-care work",
+   "those who want a small town near a national park"
   ],
   "travelFit": [
-   "Voyageurs NP",
-   "ice fishing"
+   "Voyageurs National Park gateway",
+   "walleye and pike fishing",
+   "ice-road driving and ice fishing",
+   "dark skies",
+   "fur-trade and gold-rush history"
   ],
-  "whoWouldLove": "Hardy winter people who want true northern seasons.",
-  "whoMightNot": "Heat-lovers; thin-blood snowbirds.",
+  "whoWouldLove": "People who want a real northern winter with reliable snow, fishing and boating on a large lake, a small town with its own hospital and airport, and Ontario across the bridge.",
+  "whoMightNot": "Anyone worn down by more than four months of snow, gardeners who need a long season, people who need frequent specialist medical care, and job-seekers who want more than one large employer in town.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 56,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for International Falls",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — International Falls, Minnesota (population, mill, air service, highways)",
+     "url": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Falls International Airport (subsidised scheduled service)",
+     "url": "https://en.wikipedia.org/wiki/Falls_International_Airport"
+    },
+    {
+     "label": "Minnesota Department of Health — Critical Access Hospitals (search result)",
+     "url": "https://www.health.state.mn.us/facilities/ruralhealth/flex/cah/index.html"
     }
-   ]
-  }
+   ],
+   "note": "This county seat of 5,802 people (2020) has a small hospital, Rainy Lake Medical Center, listed as a 25-bed critical access hospital in a 2021 study. Falls International Airport, just south of the city, has scheduled flights to Minneapolis–Saint Paul supported by the federal Essential Air Service programme. Duluth, the medical and shopping centre for northern Minnesota, is about 224 km away in a straight line, and U.S. 53 runs there. Housing cost was not measured here, so the cost score is an editor’s estimate: the city’s 2020 rental vacancy rate was 10.9%, which suggests slack, while lakeshore property is a separate market."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "ely-mn",
+    "label": "Ely, MN",
+    "note": "About 138 km southeast, on the edge of the Boundary Waters: winters are almost as cold, with nights near −18 °C, but the atlas record gives about 134 frost-free days there against 120 here, and about 744 mm of precipitation a year against 704 mm."
+   },
+   {
+    "placeId": "duluth-mn",
+    "label": "Duluth, MN",
+    "note": "About 224 km south-southeast on Lake Superior, which softens both seasons: winter nights average about −12 °C rather than −18 °C, summer afternoons about 23 °C rather than 25 °C, and there are about 163 frost-free days against 120."
+   },
+   {
+    "label": "Embarrass and Tower, MN",
+    "note": "Two small communities about 138 km and 122 km southeast that are colder than the self-styled Icebox. Embarrass averages 2.4 °C over the year against 3.0 °C at the International Falls airport, and Tower holds the Minnesota record, −51 °C, set on 2 February 1996."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "International Falls",
+    "role": "hub",
+    "population": "5,802 (2020)",
+    "note": "County seat of Koochiching County, with the paper mill, the hospital, the airport and a border crossing."
+   },
+   {
+    "name": "Fort Frances, Ontario",
+    "role": "town",
+    "population": "7,466 (2021)",
+    "note": "The larger town, directly across the Rainy River by toll bridge; its own paper mill closed in 2014, and health care and social services are now among its main employers."
+   },
+   {
+    "name": "Ranier",
+    "role": "village",
+    "population": "569 (2020)",
+    "note": "About 5 km east, where Rainy Lake narrows into the Rainy River beneath a 1908 railway lift bridge; it was known for bootlegging during Prohibition."
+   },
+   {
+    "name": "Littlefork",
+    "role": "town",
+    "population": "553 (2020)",
+    "note": "About 25 km south-southwest on U.S. 71, named for the nearby Little Fork River; a post office has operated there since 1902."
+   },
+   {
+    "name": "Big Falls",
+    "role": "village",
+    "population": "175 (2020)",
+    "note": "About 54 km south-southwest on U.S. 71, named for a waterfall on the Big Fork River."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Explore Voyageurs National Park by boat",
+    "kind": "water",
+    "season": "summer",
+    "note": "The park begins about 18 km east of town and joins Rainy, Kabetogama, Namakan and Sand Point lakes. Most of its interior, including its campsites, is reached only by water; canoes, kayaks, houseboats and tour boats all work."
+   },
+   {
+    "label": "Drive the Rainy Lake Ice Road",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "When the ice allows, the Park Service ploughs a road for cars and light trucks from the Rainy Lake Visitor Center boat launch. Read the park’s current ice report first, and do not go past the ploughed section."
+   },
+   {
+    "label": "Ride, ski or snowshoe the frozen park",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Voyageurs keeps about 177 km of staked and groomed snowmobile trails, as well as ski and snowshoe routes; snowmobiles are kept off the ice road."
+   },
+   {
+    "label": "Stay or stop at the Kettle Falls Hotel",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Opened in 1913 between Namakan and Rainy lakes and reached only by water, about 58 km east of town. It served lumberjacks, fishermen and traders, and is on the National Register of Historic Places."
+   },
+   {
+    "label": "See the gold-rush sites near Black Bay",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The Little American mine and the traces of Rainy Lake City, incorporated in 1894 and gone by 1901, lie at the park’s northwest corner."
+   },
+   {
+    "label": "Watch the night sky over Voyageurs",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "A certified International Dark Sky Park since 2020. The upper car park at the Rainy Lake Visitor Center is one of two designated viewing areas reached by road; take warm layers even in summer."
+   },
+   {
+    "label": "Visit Kay-Nah-Chi-Wah-Nung (Manitou Mounds)",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Rainy River First Nations’ historical centre, about 49 km west on the Ontario side, interprets 15 burial mounds and 30 village sites going back about 5,000 years. It lies across the border, so carry travel documents and check that it is open."
+   },
+   {
+    "label": "Join Icebox Days",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "The town’s January festival plays up the cold, with 5 km and 10 km races called the Freeze Yer Gizzard Blizzard Run."
+   }
+  ]
  },
  "experience": {
-  "feel": "International Falls feels like a border town that wears its cold as a badge. In the low Rainy River country deep in the continent, arctic air settles in on still, clear winter nights, so January lows average near −20°C and can plunge toward −40°C; then summer arrives in a rush, with lakes opening, long northern evenings and July afternoons near 26°C.",
+  "feel": "Dry snow and hard cold for months, then a green, mild summer. January afternoons average about −9 °C and nights about −20 °C; by July the afternoons average about 26 °C and the nights about 12 °C. The year swings between the two quickly, with short springs and autumns.",
   "seasons": {
-   "winter": "Snow squeaks underfoot and car engines are plugged in overnight. Afternoons average −7°C and nights −18°C, and the calm, clear nights after a snowfall are the coldest.",
-   "spring": "Ice leaves Rainy Lake around early May. Afternoons average 10°C, nights still freeze, and snowmelt turns the bogs and forest roads to mud.",
-   "summer": "Warm days near 25°C, cool nights near 11°C, and light until well past nine. June is the wettest month, and the lakes fill with houseboats and fishing boats.",
-   "autumn": "Brief. Birch and aspen turn in late September, afternoons average 11°C, nights hover at freezing, and the lakes begin to skim over in November."
+   "winter": "Afternoons average about −7 °C and nights about −18 °C, and in most winters some nights pass −30 °C. The airport averages about 185 cm of snowfall a year (1991–2020), and little of it melts before spring.",
+   "spring": "Afternoons rise from about 2 °C in March to about 18 °C in May. Snow is still normal in April, when the airport averages about 18 cm, and nights often freeze well into May. In heavy-snow years the thaw sends the rivers and lakes up fast.",
+   "summer": "Warm rather than hot: afternoons near 25 °C and nights near 11 °C. June is the wettest month, with about 109 mm of rain. Boats and canoes fill the season on Rainy Lake, though smoke from distant fires hangs over some weeks.",
+   "autumn": "September afternoons still average about 20 °C, but the median first freeze at the airport is 13 September. By November afternoons are down to about 2 °C, nights to about −7 °C, and the first lasting snow is usually on the ground by late in the month."
   },
-  "travelerFit": "Visitors come for Voyageurs National Park, a park of water best reached by boat, for walleye fishing, and in winter for ice roads, snowmobiling and ice fishing.",
-  "residentFit": "A small paper-mill and border town. It suits people who fish, hunt and ride snowmobiles, and who regard a week of deep cold as weather, not an emergency.",
-  "texture": "Cold is the whole question: nights of −30°C arrive in most winters, and −40°C is on the record books. The town is also remote, hours from a major hospital or airport."
+  "travelerFit": "Most visitors come for Voyageurs National Park and Rainy Lake: walleye fishing, houseboats and paddling in summer, then ice fishing, snowmobiling and the ice road in winter. Bring layers in any month.",
+  "residentFit": "It suits people who enjoy being outside in winter, want a lake and a national park close by, and have work lined up at the mill, the border, the hospital, the schools or the park. Specialist care and big-city shopping mean a trip to Duluth or a flight.",
+  "texture": "The cold is well advertised; the quieter trade-off is size. The mill cut 394 jobs in 2013, the population fell from 6,703 in 2000 to 5,802 in 2020, and a small town has fewer fallbacks when a large employer shrinks. In return the forest, the lakes and Canada are all close to the front door."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — International Falls Intl AP",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid values, checked against the Fort Frances A station 5.7 km away; no correction was needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, International Falls Intl AP (USW00014918)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "January mean −15.0 °C, July mean 18.3 °C; about 644 mm of precipitation and 185 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014918.csv"
    },
    {
-    "label": "GLISA — International Falls station summary",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, International Falls Intl AP (USW00014918)",
+    "kind": "noaa",
+    "note": "Median last freeze 29 May, first freeze 13 September; 57 nights a year at or below −17.8 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014918.csv"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — GHCN-Daily station file, International Falls (USW00014918), 1906–2026",
+    "kind": "noaa",
+    "note": "Source for dated extremes, counts of very cold nights and yearly totals. Winters are counted July to June.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Minnesota",
+    "kind": "usda",
+    "note": "International Falls shaded 3b, with patches of 3a elsewhere in Koochiching County.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+   },
+   {
+    "label": "NWS Duluth — Weather-Ready Nation Ambassadors newsletter, June 2022 (Rainy basin flood)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/dlh/Outreach/WRNAmbassadorNews/June%202022%20WRN%20Ambassadors%20Newsletter.pdf"
+   },
+   {
+    "label": "NWS Duluth — Spring 2022 climate summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/22SpringClimate"
+   },
+   {
+    "label": "NWS Duluth — 2022 climate summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/2022Climate"
+   },
+   {
+    "label": "NWS Duluth — Rainy River and Rainy Lake basin briefing, 9 July 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/dlh/Rainy07924.pdf"
+   },
+   {
+    "label": "NWS Duluth — March 1966 blizzard",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/March1966Blizzard"
+   },
+   {
+    "label": "NWS Duluth — January 2014 cold",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/2014jan"
+   },
+   {
+    "label": "National Park Service — Voyageurs winter activities (ice roads, snowmobile trails)",
+    "kind": "other",
+    "url": "https://www.nps.gov/voya/planyourvisit/winter-activities.htm"
+   },
+   {
+    "label": "National Park Service — Voyageurs directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/voya/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Voyageurs native plants",
+    "kind": "other",
+    "url": "https://www.nps.gov/voya/learn/nature/plants.htm"
+   },
+   {
+    "label": "National Park Service — Voyageurs stargazing",
+    "kind": "other",
+    "url": "https://www.nps.gov/voya/planyourvisit/stargazing.htm"
+   },
+   {
+    "label": "Wikipedia — International Falls, Minnesota (history, population, mill, trademark dispute)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Koochiching County, Minnesota (glacial lake, peat, settlement)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Koochiching_County,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Rainy Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rainy_Lake"
+   },
+   {
+    "label": "Wikipedia — Rainy River (Minnesota–Ontario)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rainy_River_(Minnesota%E2%80%93Ontario)"
+   },
+   {
+    "label": "Wikipedia — Voyageurs National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Voyageurs_National_Park"
+   },
+   {
+    "label": "Wikipedia — Kettle Falls Hotel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kettle_Falls_Hotel"
+   },
+   {
+    "label": "Wikipedia — Fort Frances",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Frances"
+   },
+   {
+    "label": "Wikipedia — Fort Frances–International Falls International Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Frances%E2%80%93International_Falls_International_Bridge"
+   },
+   {
+    "label": "Wikipedia — Ranier, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ranier,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Littlefork, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Littlefork,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Big Falls, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Falls,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Falls International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Falls_International_Airport"
+   },
+   {
+    "label": "Wikipedia — U.S. Route 53",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._Route_53"
+   },
+   {
+    "label": "Wikipedia — Edward Wellington Backus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edward_Wellington_Backus"
+   },
+   {
+    "label": "Wikipedia — Ernest Oberholtzer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ernest_Oberholtzer"
+   },
+   {
+    "label": "Wikipedia — Bronko Nagurski",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bronko_Nagurski"
+   },
+   {
+    "label": "Wikipedia — Koochiching State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Koochiching_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Kay-Nah-Chi-Wah-Nung",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kay-Nah-Chi-Wah-Nung"
+   },
+   {
+    "label": "Wikipedia — Baudette fire of 1910",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baudette_fire_of_1910"
+   },
+   {
+    "label": "Wikipedia — Embarrass, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Embarrass,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Tower, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tower,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Fraser, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fraser,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Duluth, Minnesota (regional medical and shopping centre)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth,_Minnesota"
+   },
+   {
+    "label": "USDA NRCS — Indus official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INDUS.html"
+   },
+   {
+    "label": "USDA NRCS — Kab official soil series description (search result: hay on cleared areas)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KAB.html"
+   },
+   {
+    "label": "MPR News — Rainy Lake residents and record water, 2 June 2022: about 250 homes with damage (search result)",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2022/06/02/pure-devastation-rainy-lake-residents-fill-sandbags-fight-exhaustion-as-floodwaters-rise"
+   },
+   {
+    "label": "Minnesota Pollution Control Agency — air quality alert extended through 15 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.pca.state.mn.us/news-and-stories/air-quality-alert-extended-through-thursday-may-15-for-northeast-minnesota"
+   },
+   {
+    "label": "Minnesota DNR climate journal — smoke outbreak of 14–17 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.dnr.state.mn.us/climate/journal/extreme-smoke-july-2026.html"
+   },
+   {
+    "label": "Minnesota Pollution Control Agency — alert for 17–20 July 2026, naming International Falls (search result)",
+    "kind": "other",
+    "url": "https://www.pca.state.mn.us/news-and-stories/air-quality-alert-issued-due-to-wildfire-smoke-for-friday-july-17-through-monday-july-20-for-east"
+   },
+   {
+    "label": "MPR News — sub-zero temperatures and cold-weather testing, December 2013 (search result)",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2013/12/11/nevanen"
+   },
+   {
+    "label": "BMC Health Services Research, 2021 — table listing Rainy Lake Medical Center with 25 beds (search result)",
+    "kind": "academic",
+    "url": "https://bmchealthservres.biomedcentral.com/articles/10.1186/s12913-021-06859-6/tables/1"
+   },
+   {
+    "label": "Minneapolis Fed — International Falls and the cold-testing business, 1996 (search result)",
+    "kind": "other",
+    "url": "https://www.minneapolisfed.org/article/1996/international-fallsa-cold-climate-thats-warm-to-business"
+   },
+   {
+    "label": "Explore Minnesota — Icebox Days and Freeze Yer Gizzard Blizzard Run (search result)",
+    "kind": "other",
+    "url": "https://exploreminnesota.com/event/icebox-days/9787"
+   },
+   {
+    "label": "Wikimedia Commons — File:Voyageurs rainy lake.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Voyageurs_rainy_lake.JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 checked against the Fort Frances A station 5.7 km away, where monthly temperatures agree within 0.1 °C on average and precipitation within 5%. The airport weather station, about 5 km south, is a second check: its 1991–2020 normals agree on temperature within about 1.5 °C month by month and are about 8% drier over the year (644 mm against 704 mm). Snowfall, freeze dates and dated extremes come from the airport, where snow at least 2.5 cm deep lies on about 136 days a year, against about 167 days with any snowpack in the grid. The 2023 USDA map shades the town 3b, but the coldest night of an average year is about −37.5 °C in the grid and about −37.9 °C at the airport, both just inside 3a, so treat it as a boundary. Cold-air pooling in the river lowland is inferred, not measured. The soil pH range, risk levels and scores are editorial. The flood damage count, smoke alerts, soil series, hospital size, festival and cold-testing details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer winters; ice season shorter on Rainy River.",
-   "outlook2100": "Boreal shift pressures forest composition.",
+   "outlook2050": "EPA reports that Minnesota warmed by between about 0.6 °C and 1.7 °C over the last century, with the north warming more than twice as much as the south. It expects lake ice to keep forming later and melting sooner, which shortens the season for ice fishing, snowmobiling and ice roads. No local projection is used here.",
+   "outlook2100": "EPA expects heavier rainstorms and more flooding over the coming century, and a changed North Woods in which paper birch, quaking aspen, balsam fir and black spruce may decline while oak, hickory and pine gain ground. Around International Falls, that would alter the forest itself.",
    "keyShifts": [
     {
-     "variable": "Winter severity",
-     "direction": "down"
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "January nights averaged about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the gridded record."
     },
     {
-     "variable": "Precipitation intensity",
-     "direction": "up"
+     "variable": "Lake ice season",
+     "direction": "down",
+     "note": "EPA: ice on Minnesota lakes is forming later and melting sooner."
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up",
+     "note": "EPA: rain on the four wettest days of the year rose about 35% across the Midwest in half a century."
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up",
+     "note": "EPA: about 15 days longer in Minnesota than at the start of the 20th century."
     }
    ],
-   "resilienceNote": "Winter warming may reduce energy costs but increase ice-road hazard variability."
-  }
- },
- "history": {
-  "why": "International Falls sits where Arctic air masses arrive unimpeded at a river-and-lake outlet on the Canadian border. The Rainy system organizes persistent cold pools in calm winter highs, so the town’s mean annual temperature ranks among the lowest of any U.S. first-order station. Lakes shave the worst extremes only slightly and add some lake-effect snow. Summer is short and actually mild, which is the surprise the nickname erases. Nearby Duluth is lake-moderated; nearby interior muskeg is even harsher. The Icebox label is marketing built on a real mechanism: northern-interior continentality plus a lowland that collects cold air and holds it.",
-  "immersive": "January in International Falls is a study in dry cold. Breath loudens, the Rainy River becomes a road, and nights in the normals near −20°C feel like a floor, not a novelty. Steam from the mill hangs in a line over town. Then May arrives all at once: long evening light, blackflies, water opening, afternoons that can reach the middle twenties. Summer is brief enough to be cherished and warm enough to garden in a hurry. About 700 mm of precipitation falls across the year, much of the winter portion as snow that the lakes help wring. The Icebox nickname is earned. The pleasant July is real too, and both belong to the same continental interior.",
-  "feel": "International Falls feels like a border town at the edge of the boreal north, where winter is not just a season but an identity. On still January nights, cold air settles into the Rainy River lowland and the thermometer plunges toward −40°C; steam from the paper mill rises in white columns, and the snow squeaks. Then summer arrives — short, green, and full of long northern evenings on the lakes of Voyageurs National Park — and the town that calls itself the Icebox of the Nation turns surprisingly pleasant.",
-  "seasons": {
-   "winter": "Bitter and long — afternoons near −7°C, nights near −18°C, and arctic air masses that can push the thermometer below −40°C for several nights in a row. Snow covers the ground from November to April, the lakes freeze thick enough for ice roads and fishing houses, and automakers test their cars and parts in the cold. Clear, frozen nights often bring the northern lights.",
-   "spring": "Late and grudging — afternoons climbing from about 0°C in March to near 18°C by late May, with snowstorms possible into April and ice lingering on the lakes until early May. Then the ice goes out in a rush, the birch and aspen leaf out, and the fishing season opens.",
-   "summer": "Short, green and pleasant — afternoons near 25°C, nights cooling to about 12°C, and long northern evenings when the light lasts past ten o'clock. Thunderstorms are common, and so are mosquitoes. Rainy Lake and the waters of Voyageurs National Park fill with boaters and anglers chasing walleye.",
-   "autumn": "Brief and colourful — September afternoons near 18°C with crisp, clear air, aspens and birches turning gold, and the first frosts by mid-month. By late October the snow begins, and the lakes freeze in November."
+   "resilienceNote": "Milder winters ease heating bills and the worst nights, but the town sells winter: ice fishing, snowmobiling and cold-weather testing all need dependable cold. The 2022 flood is the other warning, since a wet spring on a deep snowpack can overwhelm the lakes upstream."
   },
-  "travelerFit": "Visitors come for Voyageurs National Park, boating and fishing on Rainy Lake in summer, ice fishing, snowmobiling and the bragging rights of a winter in the self-styled Icebox of the Nation.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Duluth (≈230 km SE)",
-    "note": "On Lake Superior's shore, Duluth's winters are a few degrees milder, though the lake brings more cloud and lake-effect snow."
+    "id": "how-cold-is-the-icebox",
+    "title": "How cold is the Icebox?",
+    "paragraphs": [
+     "The airport’s 1991–2020 normals put January at a mean of −15.0 °C, with afternoons near −9 °C and nights near −21 °C. About 104 days a year never rise above freezing. The daily file shows −30 °C or lower in 29 of the 30 winters from 1996 to 2025, on about 13 nights a winter, and −40 °C or lower in 10 of them.",
+     "Long spells are harder than single nights. In the winter of 1978–79 the temperature stayed below freezing for 101 days in a row. From 29 December 2013 to 2 January 2014 every night at the airport fell to about −36 °C or lower, which the Weather Service called the longest such run since records began there. The record low, −48.3 °C, dates from 6 January 1909.",
+     "The nickname is branding, all the same. Embarrass, Minnesota, averages 2.4 °C over the year against 3.0 °C here, and one station in Fraser, Colorado, averages 1.6 °C. On 2 February 1996, when International Falls fell to −42.8 °C, an observer near Tower recorded −51 °C, still the state record. Those places are far smaller, which leaves International Falls as the better-known cold town."
+    ]
    },
    {
-    "label": "Minneapolis (≈400 km S)",
-    "note": "In the south of the state, January runs about 6°C warmer on average, and summers are notably hotter and more humid."
+    "id": "record-water-of-2022",
+    "title": "The record water of 2022",
+    "paragraphs": [
+     "Rainy Lake collects water from a long chain of border lakes, including those of the Boundary Waters and Quetico, and empties through the dam at International Falls. In spring 2022 that chain filled. The Weather Service described a near-record store of water in the snowpack, most of which melted within about two weeks, and April precipitation of nearly five times normal.",
+     "Rainy Lake rose about 1.5 m in May and passed its 1950 record on 3 June. MPR News quoted the county sheriff’s estimate that about 250 homes on the south shore had some kind of damage, and residents spent weeks behind sandbags. By December the airport had measured about 900 mm for the year, more than in 1941, the previous record year.",
+     "The lesson for a house-hunter is specific. In 2022 the damage was reported along the lakeshore east of town, where high water comes slowly and stays for weeks. Before buying near the lake, ask where the water stood in June 2022 and look up the flood maps for that lot. High water also returned to the basin, at lower levels, in July 2024."
+    ]
+   },
+   {
+    "id": "lake-bed-and-rock",
+    "title": "Old lake bed, older rock",
+    "paragraphs": [
+     "Around 10,000 years ago glacial Lake Agassiz covered almost 90% of what is now Koochiching County. When it drained it left a flat clay floor and wet hollows that filled with peat, between about 0.6 m and 15 m deep, under three-quarters of the northern county. Black spruce, tamarack and northern white cedar grow on the wet ground, with aspen and pine on scattered rises.",
+     "To the east the ground changes to bare Canadian Shield. Rainy Lake is a remnant of Lake Agassiz with a surface near 338 m, a maximum depth of about 50 m and a rocky, broken shoreline. The Rainy Lake–Seine River fault crosses it, and gold-bearing quartz in the greenstone set off a short gold rush in 1893.",
+     "That split shapes daily life. Wet clay and peat drain slowly, so building sites and gardens need care, and cleared ground on the poorly drained soils of the region is used mainly for hay, small grains and pasture. A short drive east, the same border country is islands, granite and open water, which is where most visitors and many residents spend their free time."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "International Falls is cold because of where it sits, in the middle of the continent and far from any ocean that could soften winter. Snow lies on the ground on about 136 days a year at the airport, and a snow surface under a clear, calm sky loses heat fast after dark. The nearly level lake-bed terrain does little to stop Arctic air arriving, and the river lowland may hold it, though that local effect has not been measured. Rainy Lake is frozen in the coldest months, so it does little to warm midwinter. In summer the same inland position works the other way, and afternoons average about 25 °C.",
   "history": [
-   "International Falls has spent decades arguing over who owns the cold. For generations the town has called itself the Icebox of the Nation, but so did Fraser, Colorado, a mountain town that often recorded even lower temperatures. The two towns traded claims, letters and legal threats for years: International Falls once paid Fraser to give up the title, then let its own registration lapse, and Fraser tried to take it back. In 2008 International Falls finally secured the federal trademark for itself. Today the town's water tower, its Icebox Days winter festival — complete with frozen turkey bowling — and its thermometer-shaped sign all celebrate a climate that most places would rather hide.",
-   "The Ojibwe, who call the place Koochiching, lived along the lakes and rivers of the border country, travelling by canoe and harvesting wild rice. In the 1600s French voyageurs began paddling the border lakes, which formed a great water highway for the fur trade between Montreal and the far northwest; in 1731 the explorer La Vérendrye's men built a fort on Rainy Lake. The falls where Rainy Lake drains into the Rainy River threw up a mist that gave the lake and the town their names. A short-lived gold rush to Rainy Lake in the 1890s brought prospectors, and the town grew up around the falls.",
-   "In the early 1900s a lumber baron named Edward Backus saw the power in the falls and built a dam across them, drowning the waterfall and using its power to run a giant paper mill on the American side and another across the river in Fort Frances, Ontario. Backus wanted to dam the whole chain of border lakes, but a conservationist named Ernest Oberholtzer led a long fight against him, helping to protect the wilderness that later became the Boundary Waters and Voyageurs National Park. The paper mill still dominates the town's economy and its skyline, and the bridge to Canada keeps it busy with border traffic."
+   "The town’s first name was Koochiching, from the Ojibwe Gojijiing or the Cree Kocicīhk, “at the place of inlets”. People have lived along these waters for nearly 10,000 years; in the 1600s and 1700s Cree, Monsoni and Assiniboine people met the first French traders, and by 1780 the Ojibwe were the main residents. Jacques de Noyon wintered on the Rainy River in about 1688, and La Vérendrye built Fort Saint Pierre near the present site of Fort Frances in 1731. The voyageurs’ canoe route through these lakes later became the international border.",
+   "American settlement came late. The preacher and teacher L. A. Ogaard platted Koochiching for a land company in April 1895, the village was incorporated on 10 August 1901, and it took the name International Falls two years later. Koochiching County was split from Itasca County in 1906, two years after a land act took some of the last Ojibwe land there. From 1905 the industrialist Edward Backus built a hydroelectric dam at Koochiching Falls, between the two towns, to power paper mills, and its reservoir covered the rapids there.",
+   "Paper has carried the economy since. Boise Cascade bought the mill in 1965; in 2013 its successor cut 394 jobs and shut a paper machine shortly before the plant passed to Packaging Corporation of America. The Fort Frances mill across the river closed in 2014. International Falls had 6,703 people in 2000 and 5,802 in 2020, and the remaining mill is still its largest employer."
   ],
-  "deepTitle": "Icebox of the Nation",
+  "deepTitle": "Mill, lake and Icebox",
   "deep": [
-   "The cold of International Falls comes from its location in the heart of the continent, far from any ocean, and from its low-lying river valley, where cold air pools on calm nights. The town's average temperature is among the lowest of any major weather station in the lower forty-eight. The extreme cold has made it a testing ground for car companies, which bring prototypes north each winter to see how batteries, engines and plastics cope.",
-   "Ernest Oberholtzer spent much of his life on a small island in Rainy Lake, where he lived among books and Ojibwe friends. In the 1920s he became the leading voice against Backus's plan to raise the levels of the border lakes, testifying before Congress and the International Joint Commission. The fight led to the Shipstead-Nolan Act of 1930, which protected the shorelines of the border lakes, and to later wilderness protections. His island home, Mallard Island, is now a retreat for writers and artists.",
-   "Voyageurs National Park, established in 1975 just east of International Falls, protects the lakes and islands of the old fur-trade route. It is a park best explored by boat in summer and by ski, snowshoe or snowmobile in winter, when ice roads are ploughed across the frozen lakes. The park's name honours the French-Canadian canoemen who paddled these waters with loads of furs and trade goods.",
-   "International Falls is also the hometown of Bronko Nagurski, one of the strongest and most feared football players in history, who starred for the University of Minnesota and the Chicago Bears in the 1930s. A museum in the town honours him. The town's giant statue of Smokey Bear, erected in 1954, reflects its long ties to forestry and fire prevention."
+   "Backus wanted more than one dam. By the mid-1920s he was planning a series of seven across the border lakes. Ernest Oberholtzer, a Harvard graduate who had travelled the Rainy Lake watershed by canoe and spoke fluent Ojibwe, argued against it at a hearing of the International Joint Commission in International Falls in September 1925. He led the Quetico-Superior Council from 1928 and helped to found The Wilderness Society. His home for more than 50 years was tiny Mallard Island, in Rainy Lake.",
+   "In the summer of 1893 George Davis found a gold-bearing vein on a small island near Black Bay. Rainy Lake City sprang up beside the Little American mine and was incorporated on 17 March 1894, with a school, a bank, a newspaper and several saloons. Production was low. The rush was over by 1898, the town was empty by 1901, and its site now lies within Voyageurs National Park, established in 1975.",
+   "Bronko Nagurski was born across the border in Rainy River, Ontario, and grew up in International Falls, working on his parents’ farm and in nearby timber operations. He became an All-American at the University of Minnesota in 1929, won three NFL championships with the Chicago Bears, coming out of retirement for the last in 1943, and entered the Pro Football Hall of Fame in its first class in 1963. He died in International Falls in 1990.",
+   "The “Icebox of the Nation” title took decades to settle. International Falls claimed to have used it since 1948, and Fraser, Colorado, since 1956. International Falls paid Fraser to drop its claim in 1986, then forgot to renew the federal trademark in 1996, and Fraser applied for it. Part of the winning evidence was a photograph of a 1955 youth hockey team that had carried the slogan to Boston. The trademark was registered to International Falls on 29 January 2008; two weeks later the airport fell to −40 °C."
   ]
  },
  "hero": {
   "file": "Voyageurs rainy lake.JPG",
-  "alt": "Rocky pine islands on Rainy Lake in Voyageurs country near International Falls"
+  "alt": "Rainy Lake in Voyageurs National Park, Minnesota, photographed on 5 July 2019"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons about −7 °C, nights about −18 °C; summer 25 °C and 11 °C; 704 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -6.9, meanLowC -18.3; summer meanHighC 24.5, meanLowC 11.1; annual precipMm 703.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 120 frost-free days and 939 growing degree days in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 120, annual growingDegreeDaysBase10C 939",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 21.5 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 21.5; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid checked against Fort Frances A, 5.7 km away",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "FORT FRANCES A, 5.7 km, 20 overlapping years",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "January nights about 0.6 °C warmer than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "since 1991 to 2020: janLowDeltaC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 345 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "Elevation 1,132 ft (345 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "5,802 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "The population was 5,802 at the time of the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "City rental vacancy 10.9%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "the rental vacancy rate was 10.9%",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Boise laid off 394 people in 2013 and then sold to PCA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "In 2013 Boise laid off 394 employees and closed down a paper machine",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Platted in April 1895 by L. A. Ogaard as Koochiching",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "platted by L. A. Ogaard, a teacher and preacher for the Koochiching Company",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Village incorporated 10 August 1901, renamed two years later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "On August 10, 1901, the village was incorporated",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Trademark registered 29 January 2008; Fraser paid to drop its claim in 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "officially registered the slogan with International Falls on January 29, 2008",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "101 days below freezing in winter 1978–79 (also recomputed from the daily file)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+    "quote": "the temperature stayed below freezing for 101 days",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 185 cm of snowfall a year at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014918.csv",
+    "quote": "annual snowfall normal 73.0 (ANN-SNOW-NORMAL); ANN-SNWD-AVGNDS-GE001WI 135.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Yearly mean 3.0 °C and 57 nights at or below −17.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014918.csv",
+    "quote": "annual mean ANN-TAVG-NORMAL 37.4; annual ANN-TMIN-AVGNDS-LSTH000 57.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Median last freeze 29 May, first 13 September, 109-day season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014918.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/29; ANN-TMIN-PRBFST-T32FP50 09/13; ANN-TMIN-PRBGSL-T32FP50 109.0",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "About 18 cm of snow in April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014918.csv",
+    "quote": "04 MLY-SNOW-NORMAL 7.0 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−43.3 °C on 21 January 2011, −43.2 °C on 27 January 2019, record −48.3 °C on 6 January 1909",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv",
+    "quote": "2011-01-21 TMIN -433; 2019-01-27 TMIN -432; 1909-01-06 TMIN -483",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "36.7 °C on 12 July 2026; record 39.4 °C on 22 July 1923",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv",
+    "quote": "2026-07-12 TMAX 367; 1923-07-22 TMAX 394",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "35.8 cm of snow on 10 January 1975, 34.8 cm on 14 December 2008, 101 mm of rain on 31 July 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv",
+    "quote": "1975-01-10 SNOW 358; 2008-12-14 SNOW 348; 2001-07-31 PRCP 1011",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snow lay 96.5 cm deep in March 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/March1966Blizzard",
+    "quote": "International Falls March monthly record snow depth was set and still stands at 38 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Rainy Lake passed its 1950 record on 3 June 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/dlh/Outreach/WRNAmbassadorNews/June%202022%20WRN%20Ambassadors%20Newsletter.pdf",
+    "quote": "all time high water level set in 1950 on June 3, 2022",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "April 2022 precipitation nearly five times normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/dlh/Outreach/WRNAmbassadorNews/June%202022%20WRN%20Ambassadors%20Newsletter.pdf",
+    "quote": "normal April monthly precipitation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "2022 precipitation about 900 mm, beating 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2022Climate",
+    "quote": "International Falls broke their annual maximum precipitation with a total of 35.45 inches",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "High water returned to the basin in July 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/dlh/Rainy07924.pdf",
+    "quote": "High water, minor flooding continues",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Five nights at about −36 °C or lower, 29 December 2013 to 2 January 2014, the longest such run on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2014jan",
+    "quote": "This is the longest streak of seeing a daily temperature this low since records began",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 250 homes on the south shore with damage, as an estimate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mprnews.org/story/2022/06/02/pure-devastation-rainy-lake-residents-fill-sandbags-fight-exhaustion-as-floodwaters-rise",
+    "quote": "roughly 250 homes with some kind of damage",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Alert extended on 14 May 2025 covering Koochiching County and International Falls",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pca.state.mn.us/news-and-stories/air-quality-alert-extended-through-thursday-may-15-for-northeast-minnesota",
+    "quote": "St. Louis, Itasca, and Koochiching counties, including International Falls",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "July 2026 smoke the most intense on record in Minnesota",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dnr.state.mn.us/climate/journal/extreme-smoke-july-2026.html",
+    "quote": "the most intense smoke pollution on record in the state",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Rainy Lake Medical Center, a 25-bed critical access hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://bmchealthservres.biomedcentral.com/articles/10.1186/s12913-021-06859-6/tables/1",
+    "quote": "hospital with 25 beds and one primary care clinic",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Indus soils: deep, poorly to somewhat poorly drained, limy lake clay",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INDUS.html",
+    "quote": "formed in clayey calcareous, glacial lacustrine sediment on lake plains",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Baudette fire of 7 October 1910 burned at least 1,200 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baudette_fire_of_1910",
+    "quote": "was a large wildfire on October 7, 1910 that burned 1,200 to 1,450 square kilometres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Lake Agassiz covered almost 90% of the county; peat under three-quarters of the north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Koochiching_County,_Minnesota",
+    "quote": "About 10,000 years ago almost 90% of Koochiching County was covered by Lake Agassiz",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Scheduled Essential Air Service flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Falls_International_Airport",
+    "quote": "scheduled passenger service subsidized by the Essential Air Service program",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "La Vérendrye built Fort Saint Pierre in 1731 near Fort Frances",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Frances",
+    "quote": "In 1731, he built Fort Saint Pierre near that spot",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Jacques de Noyon wintered on the Rainy River about 1688",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Voyageurs_National_Park",
+    "quote": "French explorer Jacques de Noyon wintered along the Rainy River",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "George Davis found gold in summer 1893 near Black Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Voyageurs_National_Park",
+    "quote": "In the summer of 1893 George Davis, funded by Charles Moore, discovered gold",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Rainy Lake City incorporated 17 March 1894",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Voyageurs_National_Park",
+    "quote": "Rainy Lake City was incorporated on March 17, 1894",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "International Dark Sky Park since 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Voyageurs_National_Park",
+    "quote": "awarded the park its International Dark Sky Park certification",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Oberholtzer spoke against the dams in International Falls in September 1925",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ernest_Oberholtzer",
+    "quote": "held at International Falls in September 1925",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Nagurski was a charter member of the Hall of Fame in 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bronko_Nagurski",
+    "quote": "elected to the Pro Football Hall of Fame as a charter member on September 7, 1963",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "About 177 km of snowmobile trails",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/voya/planyourvisit/winter-activities.htm",
+    "quote": "110 miles of staked and groomed trails for snowmobiling",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Ice road starts at the Rainy Lake Visitor Center boat launch",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/voya/planyourvisit/winter-activities.htm",
+    "quote": "The Rainy Lake Ice Road begins at the Rainy Lake Visitor Center boat launch",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Kettle Falls Hotel opened in 1913, reached only by water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kettle_Falls_Hotel",
+    "quote": "remains accessible only by water",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tower recorded −51 °C on 2 February 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tower,_Minnesota",
+    "quote": "Tower set the Minnesota record for coldest temperature on February 2, 1996",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Embarrass averages 2.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Embarrass,_Minnesota",
+    "quote": "With an average annual temperature of 36.4 °F (2.4 °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Ranier: 569 people, a 1908 railway lift bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ranier,_Minnesota",
+    "quote": "The population was 569 at the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "International Falls shaded 3b on the 2023 USDA map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Minnesota: 3b, -35 to -30",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Wild blueberries, raspberries, strawberries and hazelnuts in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/voya/learn/nature/plants.htm",
+    "quote": "delicious blueberries, raspberries, strawberries, and hazelnuts",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Birch, aspen, balsam fir and black spruce may decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "birch, quaking aspen, balsam fir, and black spruce trees may decline",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The dam’s reservoir covers the rapids at the falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Frances%E2%80%93International_Falls_International_Bridge",
+    "quote": "The reservoir to the east of the dam conceals the rapids",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "snow lies for five months",
+    "now": "snow lasts over four months",
+    "why": "The airport records snow at least 2.5 cm deep on about 136 days a year and the grid counts any trace of snowpack on 167, so \"five months\" and \"more than five months\" overstated it and disagreed between fields."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "snow stays on the ground for more than five months",
+    "now": "the airport has snow on the ground on about 136 days a year",
+    "why": "The airport records snow at least 2.5 cm deep on about 136 days a year and the grid counts any trace of snowpack on 167, so \"five months\" and \"more than five months\" overstated it and disagreed between fields."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "snow covers the ground for about 167 days a year in the gridded record",
+    "now": "the airport has at least 2.5 cm of snow on the ground on about 136 days a year (1991–2020)",
+    "why": "The airport records snow at least 2.5 cm deep on about 136 days a year and the grid counts any trace of snowpack on 167, so \"five months\" and \"more than five months\" overstated it and disagreed between fields."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "five months of snow",
+    "now": "more than four months of snow",
+    "why": "The airport records snow at least 2.5 cm deep on about 136 days a year and the grid counts any trace of snowpack on 167, so \"five months\" and \"more than five months\" overstated it and disagreed between fields."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "International Falls is ringed by the same kind of forest and peatland, though its clay flats are usually wet and snow-covered for five months.",
+    "now": "In July 2026 fires near the Boundary Waters, well to the east, produced what the state DNR called its most intense smoke on record. Forest and peatland surround International Falls too, though much of the ground is wet.",
+    "why": "Dropped the five-month snow figure and added the recent fire season, which the note missed."
+   },
+   {
+    "field": "history.why",
+    "was": "Snow lies on the ground for about 167 days a year in the gridded record",
+    "now": "Snow lies on the ground on about 136 days a year at the airport",
+    "why": "The airport records snow at least 2.5 cm deep on about 136 days a year and the grid counts any trace of snowpack on 167, so \"five months\" and \"more than five months\" overstated it and disagreed between fields."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The county sheriff estimated that about 250 homes on the south shore were damaged.",
+    "now": "MPR News quoted the county sheriff’s estimate that about 250 homes on the south shore had some damage.",
+    "why": "Searches trace the estimate to an MPR News report; it is an estimate of any damage."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "The Star Tribune quoted the county sheriff’s estimate that about 250 homes on the south shore had been damaged",
+    "now": "MPR News quoted the county sheriff’s estimate that about 250 homes on the south shore had some kind of damage",
+    "why": "Searches attribute the estimate to MPR News, not the Star Tribune."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "and in July 2026 much of Minnesota was under alert in a week of record-poor air.",
+    "now": "and the alerts of 14–20 July 2026 named it again, during what the state DNR called the most intense smoke on record in Minnesota.",
+    "why": "More specific: the MPCA alert named the town and the DNR climate journal gives the ranking."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The town stands on a nearly level former lake bed, where the mapped clay soils have slopes of 0–2%, so there is little ground to slide.",
+    "now": "The town stands on the fairly level former bed of glacial Lake Agassiz, broken only by low ledges of old rock, so there is little ground to slide.",
+    "why": "The slope range could not be found; the county article describes the level ground."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "formed in limy glacial-lake clay on slopes of 0–2%. Nearby Taylor soils sit a little higher and drain better.",
+    "now": "formed in limy glacial-lake clay on lake plains. Taylor soils, formed in similar clay, drain better.",
+    "why": "Slope range and relative height were not in any result found; parent material and drainage were."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the county’s 2020 rental vacancy rate was 12.5%",
+    "now": "the city’s 2020 rental vacancy rate was 10.9%",
+    "why": "The city’s own census figure is available and more relevant than the county’s."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 186 cm",
+    "now": "about 185 cm",
+    "why": "The annual normal is 73.0 in, which is 185.4 cm; 186 came from adding rounded months."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Grid only: this record has not yet been corrected to the airport station.",
+    "now": "Grid values, checked against the Fort Frances A station 5.7 km away; no correction was needed.",
+    "why": "The data sheet records a station check that the text denied."
+   },
+   {
+    "field": "profile.citations.1.note",
+    "was": "186 cm",
+    "now": "185 cm",
+    "why": "73.0 in is 185.4 cm."
+   },
+   {
+    "field": "profile.citations.41",
+    "was": "https://www.startribune.com/water-rising-in-some-spots-as-northern-minnesota-continues-to-battle-historic-flooding/600178701",
+    "now": "https://www.mprnews.org/story/2022/06/02/pure-devastation-rainy-lake-residents-fill-sandbags-fight-exhaustion-as-floodwaters-rise",
+    "why": "The 250-home estimate is attributed to MPR News in two searches."
+   },
+   {
+    "field": "profile.citations.43",
+    "was": "https://www.mprnews.org/story/2026/07/17/wildfire-smoke-spreads-air-quality-alert-issued-through-monday-for-most-of-minnesota",
+    "now": "https://www.dnr.state.mn.us/climate/journal/extreme-smoke-july-2026.html",
+    "why": "The state climate journal is the better source for the ranking."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and have not yet been corrected to a station; the grid’s own validation is rated low. The airport, 4 km south, is a close check: its",
+    "now": "checked against the Fort Frances A station 5.7 km away, where monthly temperatures agree within 0.1 °C on average and precipitation within 5%. The airport weather station, about 5 km south, is a second check: its",
+    "why": "The data sheet says the grid was validated with high confidence; the station’s coordinates are 4.8 km from the place point."
+   },
+   {
+    "field": "history.history.0",
+    "was": "People have lived along these waters for about 10,000 years",
+    "now": "People have lived along these waters for nearly 10,000 years",
+    "why": "Wording of the source."
+   },
+   {
+    "field": "history.history.0",
+    "was": "built Fort Saint Pierre at the lake’s outlet in 1731",
+    "now": "built Fort Saint Pierre near the present site of Fort Frances in 1731",
+    "why": "The source places the fort near Fort Frances."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "In the 1920s he planned a series of seven across the border lakes.",
+    "now": "By the mid-1920s he was planning a series of seven across the border lakes.",
+    "why": "The source dates the hearing (1925), not the start of the plan."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "cold-air-pool, subarctic-continental, lake-moderated",
+    "now": "subarctic-continental",
+    "why": "The text says cold-air pooling is unmeasured and that Rainy Lake does little to warm winter."
+   },
+   {
+    "field": "place.drivers",
+    "was": "cold-air-drainage, lake-effect, polar-jet-exposure",
+    "now": "continentality, polar-jet-exposure",
+    "why": "The text attributes the cold to inland position and shows no lake effect or measured drainage."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "every night at the airport was colder than −35 °C, which",
+    "now": "every night at the airport fell to about −36 °C or lower, which",
+    "why": "The Weather Service record is for daily lows of −33 °F (about −36 °C) or colder, not −35 °C."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "built a dam at the falls to power paper mills, and the water behind it covered the rapids that gave the town its name.",
+    "now": "built a hydroelectric dam at Koochiching Falls, between the two towns, to power paper mills, and its reservoir covered the rapids there.",
+    "why": "Sources disagree on what the town was named for, so the naming claim is dropped. The covered rapids are supported by the bridge article."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "in timber camps",
+    "now": "in nearby timber operations",
+    "why": "The source says timbering operations, not camps."
+   },
+   {
+    "field": "place.thingsToDo[0].detail",
+    "was": "Most of its interior, including nearly all campsites, is reached only by water",
+    "now": "Most of its interior, including its campsites, is reached only by water",
+    "why": "The Park Service says the campsites are reached only by water, without an exception."
+   },
+   {
+    "field": "place.scores.microclimateUniqueness",
+    "was": "82",
+    "now": "70",
+    "why": "The profile puts the cold down to continental position and found no measured local effect."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.landslide.note / place.soil.notes",
+    "claim": "Mapped clay soils have slopes of 0–2%",
+    "why": "No opened page or search result showed the slope range."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Much of Minnesota was under alert in a week of record-poor air",
+    "why": "Replaced with the specific alert and the DNR ranking."
+   }
+  ]
  }
 }

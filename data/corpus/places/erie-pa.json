@@ -10,23 +10,22 @@
   "name": "Erie (Lake Erie Snowbelt)",
   "lat": 42.1292,
   "lon": -80.0851,
-  "elevationM": 200,
-  "reliefContext": "Presque Isle bay and shoreline on Lake Erie's southern shore; prime fetch for lake-effect snow.",
-  "biome": "Temperate deciduous forest and lakeshore dunes",
-  "koppen": "Dfb",
+  "elevationM": 222,
+  "reliefContext": "Erie stands on a narrow lake plain on Lake Erie’s south shore, about 222 m above sea level and some 48 m above the lake. The sand spit of Presque Isle curls around its harbour, and 3 to 6 km inland the Portage Escarpment climbs 61 to 91 m to the Appalachian Plateau.",
+  "biome": "Temperate deciduous forest on the plain and plateau; beach, dune, pond, marsh and forest in sequence on Presque Isle",
+  "koppen": "Dfa",
   "archetypes": [
    "lake-effect-snowbelt",
-   "lake-moderated",
-   "humidity-refuge"
+   "lake-moderated"
   ],
   "drivers": [
    "lake-effect",
-   "marine-layer",
-   "continentality"
+   "continentality",
+   "orographic-lift"
   ],
-  "summaryShort": "Streamers of snow off Erie can bury the city while Pittsburgh stays dry — classic Great Lakes lee convergence.",
-  "summaryImmersive": "Erie sits on the south shore of Lake Erie, sheltered by the sand spit of Presque Isle. In late autumn and early winter, cold winds crossing the open lake bring heavy snow to the city and even more to the higher ground just inland. A single storm can leave more than a metre. The snow eases if the lake freezes. Winter afternoons average about 2°C and nights about −5°C. The lake delays spring, cools summer afternoons to about 26°C and holds off the first autumn frost, which is why vineyards line the shore to the east. About 1150 mm of precipitation falls in a year, with the most in autumn.",
-  "whyDistinct": "Lake-effect snow + lake cooling in summer produces a dual seasonal moderation distinct from inland Pennsylvania.",
+  "summaryShort": "Lake Erie buries this Pennsylvania port in about 265 cm of snow a year, then pays it back with mild autumns, a late first freeze and sandy summer beaches.",
+  "summaryImmersive": "In late November the lake off Erie can still be near 10 °C when the first Arctic air arrives, and the bands that form over it can bury the city: the airport counted about 125 cm between 28 November and 4 December 2024. Snowfall averages about 265 cm a year (1991–2020), most of it from December to March, and it slackens if the shallow lake freezes. Winter afternoons average about 2 °C and nights about −5 °C. The same water works the other way for the rest of the year. It holds July afternoons near 27 °C, keeps the median first freeze back to 4 November, and lets grapes ripen along the shore to the northeast. Presque Isle, a sand spit that shelters the harbour, supplies the beaches. About 1,146 mm of rain and melted snow falls in a year, with October the wettest month.",
+  "whyDistinct": "Erie sits where a warm lake, a cold wind and a rising shore meet. Lake Erie is the shallowest of the Great Lakes, so it warms quickly, reaching about 22 °C at the surface in late summer, and it is still giving off heat and moisture when Arctic air crosses it in November. The air rises where it meets the shore and again at the Portage Escarpment, 3 to 6 km inland, which wrings out more snow. The reverse effect is just as local: cold water delays spring growth, stored warmth delays autumn frost, and the federal ruling that defined the Lake Erie wine region says the plateau limits that benefit to as little as 5 km inland here.",
   "climate": {
    "tempHighC": [
     0,
@@ -100,74 +99,115 @@
    ],
    "annualPrecipMm": 1150,
    "frostFreeDays": 165,
-   "hardinessZone": "6b"
+   "hardinessZone": "6b",
+   "snowCm": [
+    81,
+    49,
+    37,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24,
+    67
+   ]
   },
   "soil": {
-   "texture": "Clay loam on lake plain",
+   "texture": "Lake-laid clay and silt on the plain, sandier along old beach ridges, over glacial till and shale",
    "drainage": "imperfect",
    "phRange": [
     6.2,
     7.4
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Erie Plain is sediment laid down by a chain of glacial lakes, so much of it is heavy clay, with sandy ground where ancient beaches formed. Glacial till lies beneath, and Devonian shale and siltstone under that. No published pH range was found: 6.2–7.4 is an editor’s estimate, and drainage varies from lot to lot, so test and dig before planting."
   },
   "growability": {
    "score": 58,
    "growsWell": [
-    "Grapes (Concord belt)",
-    "Apples",
-    "Soybeans"
+    "Concord grapes for juice",
+    "Wine grapes such as Riesling, Vidal blanc and Chambourcin",
+    "Cherries",
+    "Tomatoes, beans and squash in a season of about 194 frost-free days"
    ],
    "tricky": [
-    "Peaches (late frost risk)"
-   ]
+    "Tender plants set out before mid-May, since one spring in ten still freezes after 13 May at the airport",
+    "Cold-sensitive wine grapes inland, away from the lake’s winter protection",
+    "Shrubs and young trees under heavy lake-effect snow, which damaged trees and bushes in the 2024 storm",
+    "Seedlings in wet clay during a cool, slow spring"
+   ],
+   "hardinessZone": "6b",
+   "orchard": "Grapes and cherries are the established fruit. The Chautauqua–Erie grape belt runs about 97 km along the shore in New York and Pennsylvania, planted mostly with Concord, and Welch’s largest plant is in North East, about 23 km up the shore. Sloping ground has the edge, because cold air drains off it toward the lake.",
+   "homeGarden": "The grid gives about 194 frost-free days and roughly 1,570 growing degree days (base 10 °C) — enough for tomatoes, beans and squash. The airport’s median last freeze is 26 April and its first is 4 November (1991–2020). The city is zone 6b, with a strip of 7a at the lakeshore."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain or snow falls in every month, at least 66 mm on average, and the longest dry spell of an average year lasts only about 15 days, so the landscape rarely dries enough to carry a large fire."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 3 August 1915 about 147 mm of rain in 13 hours burst a blocked culvert on Mill Creek; the flood killed 36 people and wrecked or damaged 225 houses. The creek now runs under the city in a concrete tube. The airport logged about 94 mm in one day on 2 September 2026."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Pennsylvania put Erie County under a drought watch on 29 September 2025. Erie Water Works, which draws on the lake, said its customers were not affected; private wells were the concern. The driest full year in the airport’s record, 1934, still brought about 606 mm."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The lake caps most hot spells: the airport averages about five days a year at 32.2 °C or more (1991–2020), with 15 in 2018. Summer afternoons in the grid are no warmer for 1996–2025 than for 1991–2020. Its record is 37.8 °C, on 25 June 1988. About 13 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −18.7 °C. The airport fell to −27.8 °C on 19 January 1994 and −27.7 °C on 16 February 2015, and averages about two nights a year at −17.8 °C or lower."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes from distant fires and is not an annual event. On 28 June 2023 smoke from Canadian wildfires put the whole of Pennsylvania, Erie County included, under a Code Red air-quality alert."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Lake-effect snow is the main hazard. From 28 November to 4 December 2024 the airport measured about 125 cm and Girard about 162 cm; parts of Interstates 90 and 86 closed and the National Guard helped stranded drivers. On 31 May 1985 an F4 tornado killed nine people in Albion."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city stands on a gently terraced lake plain. The slopes that fail are the lake bluffs and stream banks: in the 1915 storm, saturated banks along Mill Creek collapsed into the water and helped to block it."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Bluffs in Erie County retreated by about 0.2 m a year east of Presque Isle (1938–1998) and 0.3 m a year to the west (1938–2006), according to the U.S. Geological Survey, with a fastest rate of 1 m a year. Presque Isle’s beaches depend on 58 breakwaters and added sand."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Inland off the lakeshore",
-    "note": "South of the immediate shore the lake-effect snowbelt eases and growing seasons shorten away from the moderating reach of the water."
+    "placeId": "buffalo-ny",
+    "label": "Buffalo, NY",
+    "note": "About 130 km northeast, at the lake’s eastern end and in the same Lake Erie snowbelt. Buffalo has about 180 frost-free days against Erie’s 194, slightly colder winter nights, near −6 °C rather than −5 °C, and a little less precipitation, about 1,081 mm a year."
    },
    {
-    "label": "Lake Erie shore",
-    "note": "Right on the water the lake delays autumn frost and feeds the grape belt, then unloads heavy squall snow once it freezes over."
+    "placeId": "put-in-bay-oh",
+    "label": "Put-in-Bay, OH",
+    "note": "About 232 km west-southwest, on an island in the lake’s shallow western basin, and the anchorage from which Perry sailed to battle in 1813. It is drier, about 906 mm a year, with snow on the ground for about 50 days against Erie’s 80."
+   },
+   {
+    "label": "Edinboro and the plateau",
+    "note": "About 28 km south, at an elevation of about 370 m on the plateau, where most of Erie County falls in hardiness zone 6a rather than the city’s 6b. The 2024 storm left about 116 cm just northwest of town, nearly as much as at Erie’s airport."
+   },
+   {
+    "label": "Corry, PA",
+    "note": "About 43 km east-southeast on the plateau, and colder. It measured about 61 cm in the storm of November and December 2024, half of what fell at Erie’s airport, yet an older state climate record gives it about 298 cm of snow in an average year."
    }
   ],
   "scores": {
@@ -179,93 +219,959 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "lake-house seekers"
+   "snow-tolerant city seekers",
+   "people who want a large hospital close by",
+   "lake boaters and anglers",
+   "gardeners who want a late first frost"
   ],
   "travelFit": [
    "Presque Isle beaches",
-   "winter storm chasing"
+   "spring and autumn bird migration",
+   "War of 1812 naval history",
+   "lakeshore wine country",
+   "lake-effect snow watching"
   ],
-  "whoWouldLove": "Great Lakes culture and dramatic snow.",
-  "whoMightNot": "Snow shovel haters.",
+  "whoWouldLove": "People who want beaches, boating and birding within a few kilometres of a working city, warm but rarely hot summers, a late first frost for the garden, and a large hospital, a small airport and an interstate close by.",
+  "whoMightNot": "Anyone who cannot clear or drive through 30 cm of snow overnight, anyone who needs an early spring, and anyone expecting a big-city job market in a place that has lost population since 1960.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 22,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Erie",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Erie, Pennsylvania (population, hospitals, transport)",
+     "url": "https://en.wikipedia.org/wiki/Erie,_Pennsylvania"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Erie International Airport (routes, passengers)",
+     "url": "https://en.wikipedia.org/wiki/Erie_International_Airport"
+    },
+    {
+     "label": "Wikipedia — UPMC Hamot (beds, trauma level)",
+     "url": "https://en.wikipedia.org/wiki/UPMC_Hamot"
+    },
+    {
+     "label": "Talk Erie — Infinite Erie housing plan, 25 February 2026 (search result)",
+     "url": "https://talkerie.com/2026/02/25/infinite-erie-publishes-plan-to-combat-housing-crisis-support-eries-development"
     }
-   ]
-  }
+   ],
+   "note": "Erie is the service centre of northwestern Pennsylvania, with 94,831 people in 2020. UPMC Hamot, with more than 400 beds and a Level II trauma centre, and Saint Vincent are both in the city. The airport, about 9.5 km southwest of the centre, is small, with about 130,000 passengers in 2025 and flights to Charlotte, Chicago and Florida; Buffalo, Cleveland and Pittsburgh airports are within three hours by car. Interstates 90 and 79 meet south of the city, and Amtrak’s Lake Shore Limited stops downtown. A 2026 local housing plan reports a shortage of affordable homes."
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Erie",
+    "role": "hub",
+    "population": "94,831 (2020)",
+    "note": "County seat, port and hospital centre, laid out from 1795 on a grid around Perry Square above Presque Isle Bay."
+   },
+   {
+    "name": "Millcreek Township",
+    "role": "town",
+    "population": "54,070 (2020)",
+    "note": "The suburban township west and south of the city, with the airport, the Millcreek Mall and the entrance to Presque Isle State Park."
+   },
+   {
+    "name": "Harborcreek Township",
+    "role": "town",
+    "population": "16,633 (2020)",
+    "note": "East of the city, reaching from the lakeshore to ground above 420 m. In 1853 its residents tore up railway track in the Erie Gauge War."
+   },
+   {
+    "name": "North East",
+    "role": "town",
+    "population": "4,106 (2020)",
+    "note": "Grape and cherry borough about 23 km east-northeast, home of Welch’s largest plant and an autumn wine-country harvest festival."
+   },
+   {
+    "name": "Lawrence Park Township",
+    "role": "town",
+    "population": "3,824 (2020)",
+    "note": "Laid out in 1910 as a company town for General Electric, about 6 km east-northeast, and named after Perry’s flagship."
+   },
+   {
+    "name": "Girard",
+    "role": "town",
+    "population": "2,993 (2020)",
+    "note": "Borough about 24 km southwest on Elk Creek; it recorded about 162 cm of snow in the storm of late November 2024."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Swim and cycle at Presque Isle State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A sand spit of about 1,259 ha, 6 km west of the city, with 13 swimming beaches and about 34 km of trails. Swimming is allowed only when lifeguards are on duty, and beaches sometimes close after bacteria tests."
+   },
+   {
+    "label": "Watch migrating birds at Gull Point",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "More than 320 bird species have been recorded on the peninsula, which lies on the Atlantic Flyway. The core of Gull Point, at the eastern tip, is closed to visitors from April to November to protect resting and nesting birds."
+   },
+   {
+    "label": "Tour the Erie Maritime Museum and the brig Niagara",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The museum fills a former power station on the bayfront. The rebuilt Niagara, Pennsylvania’s state ship, berths behind it. She came home in July 2026 after a year of repairs in Maine and still needed certification before sailing, so check whether visitors can board."
+   },
+   {
+    "label": "Look over the bay from the Bicentennial Tower",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A 57 m tower at the end of Dobbins Landing, built for the city’s bicentennial, with views over Presque Isle Bay, the peninsula and downtown."
+   },
+   {
+    "label": "Taste wine and juice grapes around North East",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Most of Pennsylvania’s Lake Erie wineries are around this borough, about 23 km east-northeast, which holds a cherry festival in summer and a wine-country harvest festival in autumn."
+   },
+   {
+    "label": "Walk the edge of Erie Bluffs State Park",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "About 27 km west-southwest: 238 ha of old-growth patches, wetlands and bluffs about 27 m high above a stretch of undeveloped shore, with steelhead fishing nearby. Stay back from the edge, which erodes."
+   },
+   {
+    "label": "Explore the Tom Ridge Environmental Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Exhibits on the peninsula’s ecology and people at the park entrance, with a 23 m observation tower above the lake; it opened in 2006."
+   },
+   {
+    "label": "Ride the coasters at Waldameer",
+    "kind": "culture",
+    "season": "summer",
+    "note": "An amusement park dating from 1896, when a trolley company leased the grounds at the base of the peninsula. Its Ravine Flyer II roller coaster opened in 2008."
+   }
+  ]
  },
  "experience": {
-  "feel": "Erie feels like two different lake towns, one for July and one for December. In summer, Presque Isle's beaches fill and lake breezes keep afternoons near 27°C; from late fall, cold winds crossing the still-open lake throw narrow bands of heavy snow onto the city under weeks of grey sky, until the lake ices over and the snow machine shuts down.",
+  "feel": "Erie changes character with its lake. In July the afternoons average about 27 °C, the air is humid and Presque Isle’s beaches are busy. By December the wind off the open water brings snow in narrow bands that can bury one town and only whiten the next, and by January nights average about −6 °C.",
   "seasons": {
-   "winter": "Gray and snowy until the lake freezes. Afternoons average 2°C and nights −5°C, and a single lake-effect band can drop extraordinary totals, as one did at Christmas 2017.",
-   "spring": "Cold water holds the season back, with afternoons averaging about 14°C. The delay protects grape buds on the lake plain from late frost.",
-   "summer": "Presque Isle's beaches face the sunset over open water. Afternoons run near 26°C with a lake breeze, and nights near 16°C.",
-   "autumn": "The wettest season, about 340 mm, but the warm lake keeps frost away into late October while the grape harvest comes in. Afternoons average 16°C."
+   "winter": "Afternoons average about 2 °C and nights about −5 °C, and snow lies on the ground on about 80 days a year. January is the snowiest month, about 81 cm at the airport, with December close behind at about 67 cm; the bands weaken when the lake freezes.",
+   "spring": "Slow to warm. Afternoons rise from about 7 °C in March to 20 °C in May while the cold lake chills the shore. March still brings about 37 cm of snow, and the airport’s median last freeze falls on 26 April.",
+   "summer": "Afternoons average about 26 °C and nights about 16 °C, and an average year has no day above 35 °C. The lake warms to about 22 °C at the surface by late summer, and lifeguarded beaches line the outer side of Presque Isle.",
+   "autumn": "The wettest season, about 341 mm, with 127 mm in October alone. Afternoons slide from about 23 °C in September to 10 °C in November, the lake holds off the first freeze until about 4 November, and heavy snow can start before the month ends."
   },
-  "travelerFit": "Summer visitors come for Presque Isle's beaches and bay; autumn brings the grape harvest along the lakeshore wine country.",
-  "residentFit": "Housing is inexpensive and the summers are easy. The price is a cloudy, snowy winter that calls for a snowblower and patience.",
-  "texture": "Snow off the lake is the defining burden, along with weeks of overcast from November to February. Strong storms off the lake are the other thing to respect."
+  "travelerFit": "Come in summer for the beaches, the bay and the brig Niagara, in spring or autumn for migrating birds, and in autumn for the grape harvest around North East. From late November, keep travel plans loose: snow bands have closed Interstate 90.",
+  "residentFit": "It suits people who like living by the water and can handle snow removal from November to March. The city offers two major hospitals, universities and Interstate links, against a shrinking population, an older housing stock and a shortage of low-cost homes.",
+  "texture": "The hard part is less the cold than the unevenness of the snow. One winter brought about 63 cm to the airport and another more than 420 cm, and a single week can bring nearly half of a normal season. Ask how a roof was built and who clears the road."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Erie Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against the Erie airport station; no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Erie Intl AP (USW00014860)",
+    "kind": "noaa",
+    "note": "Snowfall by month: January about 81 cm, December about 67 cm; July normal high about 27.3 °C; yearly precipitation about 1,092 mm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Erie Intl AP (USW00014860)",
+    "kind": "noaa",
+    "note": "Snowfall about 265 cm a year; median last freeze 26 April, first freeze 4 November; about 28 days a year with 2.5 cm or more of new snow.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014860.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Erie Intl AP (USW00014860), 1926–2026",
+    "kind": "noaa",
+    "note": "Daily snowfall, rainfall and temperature extremes; season totals are July–June sums made for this profile.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014860.csv"
+   },
+   {
+    "label": "National Weather Service Cleveland — Historic lake effect snow, 28 November to 3 December 2024",
+    "kind": "noaa",
+    "note": "Airport total about 125 cm; Girard about 162 cm; Corry about 61 cm.",
+    "url": "https://www.weather.gov/cle/event_20241128_1203"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Pennsylvania",
+    "kind": "usda",
+    "note": "City shaded 6b, inland Erie County 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/PA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Pennsylvania (EPA 430-F-16-040, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-pa.pdf"
+   },
+   {
+    "label": "EPA — Presque Isle Bay Area of Concern, delisted",
+    "kind": "epa",
+    "url": "https://www.epa.gov/great-lakes-aocs/presque-isle-bay-aoc-delisted"
+   },
+   {
+    "label": "Wikipedia — Erie, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Erie County, Pennsylvania (climate, hardiness zones)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_County,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Lake Erie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Lake Erie AVA (growing season, lake moderation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie_AVA"
+   },
+   {
+    "label": "Wikipedia — Erie Plain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Plain"
+   },
+   {
+    "label": "Wikipedia — Portage Escarpment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Portage_Escarpment"
+   },
+   {
+    "label": "Wikipedia — Presque Isle State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presque_Isle_State_Park"
+   },
+   {
+    "label": "Wikipedia — Mill Creek (Lake Erie)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mill_Creek_(Lake_Erie)"
+   },
+   {
+    "label": "Wikipedia — Erie people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_people"
+   },
+   {
+    "label": "Wikipedia — Fort Presque Isle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Presque_Isle"
+   },
+   {
+    "label": "Wikipedia — Erie Triangle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Triangle"
+   },
+   {
+    "label": "Wikipedia — Battle of Lake Erie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Erie"
+   },
+   {
+    "label": "Wikipedia — USS Niagara (1813)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/USS_Niagara_(1813)"
+   },
+   {
+    "label": "Wikipedia — Daniel Dobbins",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Daniel_Dobbins"
+   },
+   {
+    "label": "Wikipedia — Oliver Hazard Perry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Hazard_Perry"
+   },
+   {
+    "label": "Wikipedia — Anthony Wayne",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anthony_Wayne"
+   },
+   {
+    "label": "Wikipedia — Erie Gauge War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Gauge_War"
+   },
+   {
+    "label": "Wikipedia — Erie Land Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Land_Light"
+   },
+   {
+    "label": "Wikipedia — GE Transportation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/GE_Transportation"
+   },
+   {
+    "label": "Wikipedia — Lawrence Park Township",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lawrence_Park_Township,_Erie_County,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Millcreek Township",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Millcreek_Township,_Erie_County,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Harborcreek Township",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harborcreek_Township,_Erie_County,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — North East, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_East,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Girard, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Girard,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Edinboro, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edinboro,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Welch’s",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Welch%27s"
+   },
+   {
+    "label": "Wikipedia — 1985 United States–Canada tornado outbreak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1985_United_States%E2%80%93Canada_tornado_outbreak"
+   },
+   {
+    "label": "Wikipedia — Erie International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_International_Airport"
+   },
+   {
+    "label": "Wikipedia — UPMC Hamot",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/UPMC_Hamot"
+   },
+   {
+    "label": "Wikipedia — Erie Maritime Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Maritime_Museum"
+   },
+   {
+    "label": "Wikipedia — Bicentennial Tower",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bicentennial_Tower"
+   },
+   {
+    "label": "Wikipedia — Erie Bluffs State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erie_Bluffs_State_Park"
+   },
+   {
+    "label": "Wikipedia — Waldameer & Water World",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waldameer_%26_Water_World"
+   },
+   {
+    "label": "U.S. Geological Survey — Open-File Report 2009-1042, Lake Erie bluff retreat rates (search result)",
+    "kind": "other",
+    "url": "https://pubs.usgs.gov/of/2009/1042/html/retreat_rates.html"
+   },
+   {
+    "label": "Pennsylvania DEP — Code Red air-quality day, whole state, 28 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.pa.gov/agencies/dep/newsroom/dep-declares-code-red-air-quality-action-day-for-fine-particulate-matter-for-june-28-2023-for-entire-state-of-pennsylvania"
+   },
+   {
+    "label": "Talk Erie — Erie Water Works customers not affected by drought watch, 15 October 2025 (search result)",
+    "kind": "other",
+    "url": "https://talkerie.com/2025/10/15/erie-water-works-customers-are-not-affected-by-erie-county-drought-watch"
+   },
+   {
+    "label": "Talk Erie — Infinite Erie housing plan, 25 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://talkerie.com/2026/02/25/infinite-erie-publishes-plan-to-combat-housing-crisis-support-eries-development"
+   },
+   {
+    "label": "Wikipedia — Corry, Pennsylvania (climate table)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corry,_Pennsylvania"
+   },
+   {
+    "label": "Wikimedia Commons — Erie PA skyline from tower observation deck (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Erie_PA_skyline_from_tower_observation_deck_(cropped).jpg"
+   },
+   {
+    "kind": "other",
+    "label": "Pennsylvania Historical and Museum Commission — U.S. Brig Niagara returns to Erie, 2026 (search result)",
+    "url": "https://www.pa.gov/agencies/phmc/newsroom/u-s--brig-niagara-returns-to-erie-"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025. They were checked against the Erie airport station, about 9.5 km away, and needed no correction; yearly precipitation is about 1,146 mm in the grid against 1,092 mm in the airport’s 1991–2020 normals. Snowfall, freeze dates and extremes are the airport’s. For Christmas 2017 the widely quoted two-day total, about 135 cm, is higher than the roughly 109 cm now in NOAA’s daily file, and the reported season total, about 504 cm, is higher than the file’s 423 cm. This profile gives both sets. Köppen Dfa is a boundary case: the grid’s July mean is only just above 22 °C, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb. The soil pH range, risk levels and scores are editorial. Bluff retreat rates, the 2023 smoke alert, the 2025 drought watch, the housing plan and the brig’s 2026 return rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Less ice cover may shift lake-effect patterns.",
-   "outlook2100": "More lake-moderated warmth in winter.",
+   "outlook2050": "EPA reported in 2016 that Pennsylvania had warmed by at least 0.3 °C over the past century. Shorter ice cover lengthened the Great Lakes shipping season by eight days between 1994 and 2011. For Erie, less ice means the lake can go on feeding snow later into winter whenever the air is cold enough, though how much more snow that would bring is not projected here.",
+   "outlook2100": "In 2016 EPA expected the Great Lakes to warm by another 1.7 to 3.9 °C in about 70 years, with more frequent downpours, wetter winters and springs, and drier soil in summer and autumn. Warmer water favours algal blooms. One study predicts more lake-effect snow; eventually milder air could turn part of it to rain, in the editor’s reading.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Lake ice cover",
+     "direction": "down",
+     "note": "Reduced ice added eight days to the Great Lakes shipping season between 1994 and 2011 (EPA)."
+    },
+    {
+     "variable": "Great Lakes water temperature",
+     "direction": "up",
+     "note": "EPA expected a further rise of 1.7 to 3.9 °C over about 70 years from 2016."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain from extremely heavy storms in the Northeast has increased 70% since 1958 (EPA)."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "The grid record for 1996–2025 is about 2.6% wetter than its own 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Shoreline erosion accelerates with storms."
-  }
+   "resilienceNote": "Erie has a large freshwater supply and little extreme heat, which are real advantages. Its weak points are drainage in cloudbursts, roads and roofs in heavy snow, and a shoreline of sand and bluff that has to be maintained."
+  },
+  "deepSections": [
+   {
+    "id": "how-the-lake-makes-snow",
+    "title": "How the lake makes snow",
+    "paragraphs": [
+     "Lake-effect snow becomes possible when the air is at least about 10 to 13 °C colder than the water beneath it. The lake warms and moistens the lowest air, which rises into cloud; where the wind reaches land, friction slows it and piles it up, and the snow falls harder. Bands can be narrow, so totals change sharply over a few kilometres.",
+     "The storm of late November 2024 shows the pattern. The Weather Service in Cleveland described water near 10 °C, a single dominant band and rates of about 2.5 to 7.5 cm an hour. By 4 December the airport had about 125 cm, Girard about 162 cm and a site near North East about 152 cm, while Corry, farther inland, had about 61 cm. NOAA’s daily file gives the airport about 57 cm for 29 November alone.",
+     "Christmas 2017 is the storm people remember. The two-day total was reported as about 135 cm, a Pennsylvania record; NOAA’s daily file now lists about 109 cm for 25 and 26 December. The season was reported at about 504 cm, the city’s snowiest, while the file adds up to about 423 cm. The winter of 2023–24 brought only about 63 cm. The long-term mean of about 265 cm hides swings of that size."
+    ]
+   },
+   {
+    "id": "frost-brake-and-grape-belt",
+    "title": "A brake on frost",
+    "paragraphs": [
+     "The lake’s surface runs from about 22 °C in late summer to 90 percent ice cover or more in a hard late winter, always a step behind the air. In early spring the cold water holds buds back during warm spells. From late April it buffers the shore against frost, and in autumn its stored warmth keeps freezing nights away for a month or more longer than inland, according to the federal ruling that created the Lake Erie wine region in 1983.",
+     "Erie’s airport shows the result: a median last freeze on 26 April, a median first freeze on 4 November and about 192 days between them (1991–2020). There is a margin of risk at each end. One spring in ten still brings a freeze after 13 May, and one autumn in ten brings one before 21 October, so tender plants need watching.",
+     "The benefit is narrow because the high plateau stands so close. The ruling says that here the lake effect can be limited to a belt as little as 5 km wide. Within it, vineyards on slopes do better than those on flat ground, since cold air drains downhill toward the lake. The Chautauqua–Erie belt has about 12,700 ha of vines, mostly Concord."
+    ]
+   },
+   {
+    "id": "a-peninsula-on-the-move",
+    "title": "A peninsula on the move",
+    "paragraphs": [
+     "Presque Isle began as a moraine left by the last ice sheet, and waves have been reworking it since. Sand drifts toward the northeast, and Gull Point, at the tip, keeps changing shape, losing beach on its north side while it grows to the east and south. The lake has cut the spit off from the mainland several times since 1819, the longest from 1832 to 1864, so the name, French for “almost an island”, has sometimes been too modest.",
+     "Keeping it in place takes work. Seawalls and groins went in during the 1950s, and 58 offshore breakwaters followed by 1992, yet sand still has to be moved and trucked in to rebuild beaches. The bay behind it is cleaner than it was: listed as a polluted Great Lakes Area of Concern in 1991, it came off the list in 2013. The return is a sheltered harbour, about 21 km of park roads and a walk of about 8 km through every stage from bare sand to mature forest.",
+     "The mainland shore moves too. The U.S. Geological Survey measured average bluff retreat of about 0.3 m a year in western Erie County and 0.2 m in the east, with 1 m a year at the worst places. Those are averages since 1938, not forecasts, so anyone buying near the edge should ask for a survey of that particular bluff."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Erie’s distinctness is a two-season lake effect on Pennsylvania’s only Great Lakes shore. In summer, onshore flow and a lake-breeze front keep afternoons milder and spark storms along the boundary. In autumn the warm water delays frost and makes a grape belt possible. In early winter, cold air crossing open Lake Erie buries the city in snow squalls that inland counties never see. Once the lake freezes, the snow machine weakens and continentality returns. Pittsburgh, a few hours south, shares none of this. The Presque Isle peninsula is the local amplifier: harbor, dunes, and fetch all in one sandspit.",
-  "feel": "Erie feels like a beach town that becomes a snow globe. In summer the lake is warm enough for swimming, the sandy peninsula of Presque Isle fills with sunbathers, and a gentle lake breeze takes the edge off the heat. In winter that same lake turns into a snow machine: frigid winds blowing across the open water pick up moisture and dump it on the city in long, narrow bands, sometimes burying Erie under more than a metre of snow while towns 50 km inland stay almost bare.",
+  "why": "Erie has Pennsylvania’s main outlet to the Great Lakes, and the lake decides its weather. Lake Erie is shallow, so it warms fast in summer and freezes more readily than the others. In autumn it stays warmer than the air, which puts off the first freeze and allows a grape belt on the shore. From November, Arctic air crossing the open water picks up heat and moisture and drops them as snow when it slows over the land and climbs the Portage Escarpment, 3 to 6 km inland. If the lake freezes, the supply weakens. The plateau behind the city keeps both effects close to the shore, and the sand spit of Presque Isle turns a straight coast into a harbour.",
+  "feel": "For half the year Erie is a port with beaches: pleasure boats on Presque Isle Bay, swimmers on the outer shore, July afternoons near 27 °C. For much of the other half it lives with the snow the lake makes, about 265 cm in an average year, arriving in bands that favour one part of the county over another.",
   "seasons": {
-   "winter": "Grey, cold and snowy — afternoons just above freezing, nights near −5°C, and lake-effect snow bands that can drop several centimetres an hour when arctic air blows across the open lake. Erie can see several metres of snow in a big winter; over Christmas 2017 it received more than 1.3 m in two days. Once the lake freezes over, usually in late winter, the heaviest snow ends.",
-   "spring": "Cool and slow — afternoons warming from about 6°C in March to 20°C by late May, but the lake's chilly water keeps the shore cooler than inland towns, and fog can roll in on warm days. Ice lingers on the bay into March, and migrating birds stream through Presque Isle.",
-   "summer": "Warm and breezy — afternoons near 27°C, nights around 17°C, and a lake breeze that keeps the shore pleasant on hot days. The lake warms enough for swimming by July, Presque Isle's beaches fill, and thunderstorms roll across the lake on humid afternoons.",
-   "autumn": "Mild and long — the lake holds its summer warmth, so September afternoons stay near 23°C, grapes ripen in the vineyards along the shore, and frost comes late. By November, cold winds off the lake bring the first bands of rain, then snow."
+   "winter": "Afternoons stay a little above freezing and nights average about −5 °C. The airport averages about 197 cm of snowfall from December to February, and ice dunes, built of snow and frozen spray, often top 1.8 m along the Presque Isle beaches until the lake freezes.",
+   "spring": "Afternoons average about 7 °C in March, 14 °C in April and 20 °C in May. Cold lake water keeps the shore behind the calendar, which protects vines from budding too soon, and migrating birds return to Presque Isle in April.",
+   "summer": "June to August afternoons average about 26 °C, and only about five days a year reach 32.2 °C at the airport. The air is humid, near 70% on average, and about 13 nights a year stay above 20 °C.",
+   "autumn": "September is still warm, near 23 °C in the afternoon, and vines on the shore keep ripening. October is the wettest month, about 127 mm. By late November the first heavy lake-effect storms can arrive, as they did in 2024."
   },
-  "residentFit": "It suits Great Lakes people who love summer beaches and boating on Presque Isle Bay, affordable housing and a mid-sized city, and who take lake-effect snowstorms that can bury the city in stride.",
+  "residentFit": "Erie offers a city’s hospitals, universities, theatres and minor-league sport beside a large lake, at the price of long snowy winters. It has lost about a third of its people since 1960 and is still working through old housing and industrial change.",
   "history": [
-   "At sunrise on 10 September 1813, a young American naval commander named Oliver Hazard Perry sailed out to fight the British squadron on Lake Erie in a fleet built in Erie's harbour from green timber cut in the surrounding forest. His flagship, the brig Lawrence, flew a blue battle flag stitched with the dying words of Perry's friend James Lawrence: Don't give up the ship. Within a couple of hours the Lawrence had been shot to pieces and most of its crew killed or wounded. Perry lowered the flag, climbed into a rowboat and, under heavy fire, rowed to his second brig, the Niagara, took command and sailed it straight through the British line. The British surrendered. Perry's message to his commander became famous: We have met the enemy and they are ours.",
-   "The Erie people, who gave the lake its name, farmed its southern shore until they were destroyed in wars with the Iroquois in the 1650s. In 1753 the French built a fort on the bay sheltered by the long sandy peninsula they called Presque Isle, almost an island; the British took it in 1760, and in Pontiac's War of 1763 Native warriors captured and burned it. Pennsylvania had no lake shore until 1792, when it bought a small triangle of land from the federal government to gain a port. In 1796 General Anthony Wayne, the hero of the Indian wars, died at the fort; his son later dug up the body, boiled the flesh from the bones, and carried the bones home to eastern Pennsylvania, leaving Wayne with two graves, one in Erie.",
-   "After the War of 1812 Erie grew into a lake port and a railroad town, a place of shipyards, foundries and factories. General Electric built a giant locomotive works here in 1910, and Erie's factories made paper, boilers and engines. The shore east of the city became a grape belt, where the lake's mild autumns allow Concord grapes to ripen; Welch's still processes them nearby. Today Erie is a smaller city than it was in its industrial heyday, but Presque Isle State Park, with its beaches and its birds, draws millions of visitors each year."
+   "The city and the lake carry the name of the Erie, an Iroquoian-speaking people who lived in palisaded villages along the southeastern shore, from the Buffalo River to Presque Isle Bay, and grew maize, beans and squash. Epidemics, then war with the Haudenosaunee, broke their confederacy in the 1650s; many survivors were taken into Seneca and Onondaga communities. In 1753 French soldiers built Fort de la Presqu’île above the bay. The British held a later fort there until June 1763, when about 250 Ottawa, Ojibwe, Wyandot and Seneca fighters captured it during Pontiac’s War.",
+   "Pennsylvania reached the lake by purchase. The Six Nations signed away their claim in 1789, the Seneca Nation settled separately in 1791, and in 1792 the federal government sold the state the Erie Triangle, 81,822 ha that gave it a freshwater port. Andrew Ellicott began laying out the town in 1795. In the winter of 1812–13 the sheltered bay became a shipyard, and the squadron finished there won control of Lake Erie for the United States on 10 September 1813.",
+   "Railways and heavy industry built the modern city. General Electric founded Lawrence Park for its workers in 1910, and the plant still assembles locomotives, now under Wabtec. The population peaked in the 1960 census at 138,440 and stood at 94,831 in 2020, as factories closed and families moved to suburbs such as Millcreek. Insurance, health care, universities, plastics and tourism now carry more of the economy, and refugees from countries including Bhutan, Bosnia, Syria and Sudan have settled here since the 1980s."
   ],
-  "deepTitle": "Perry's lake",
+  "deepTitle": "Perry, flood and rails",
   "deep": [
-   "Building a fleet in Erie in 1813 was a race against time. Shipwrights from New York, led by Noah Brown, worked through the winter, and Daniel Dobbins, a local sailor, gathered timber and supplies. Getting the brigs out of the bay was another challenge: a sandbar blocked the entrance, and the crews had to lift the ships over it with floating pontoons while the British fleet was briefly away. A reconstruction of the Niagara is docked in Erie today and still sails as Pennsylvania's flagship.",
-   "Anthony Wayne's double burial is one of the strangest stories in American history. Wayne died of complications from gout in 1796 and was buried at the foot of the fort's flagpole. In 1809 his son came to take the body home to the family church in Radnor, near Philadelphia, but found it surprisingly well preserved; to make it easier to carry, a doctor boiled the remains, and the flesh was reburied in Erie. Legend says some bones fell out along the road home, and that Wayne's ghost rides the route each year on his birthday looking for them.",
-   "Presque Isle is a 1,300-hectare sand spit that curves out into the lake and is slowly moving east, pushed by the waves. Its beaches, ponds and marshes are a stopover for hundreds of species of migrating birds. Perry built his ships in the sheltered bay behind it, and a monument to him stands at the place where his fleet wintered.",
-   "Erie's lake-effect snow happens when cold air crosses the lake from the west and northwest, picking up warmth and moisture from the open water. Over Christmas 2017 a band of snow stalled over the city and dropped more than 1.3 m of snow in two days, setting a Pennsylvania record. As Lake Erie freezes less often in a warming climate, the lake-effect season may stretch longer into the winter."
+   "The fleet of 1813 was built far from any foundry. Daniel Dobbins, a lake captain who had twice been captured by the British, persuaded Washington to use Presque Isle Bay, and Noah Brown, a New York shipwright, supervised the work. Builders used green timber because there was no time to dry it, wooden pins because iron was scarce, and lead in place of caulking. A sandbar kept British warships out, but it also held the new brigs in: in early August the crews stripped out the guns and floated each brig over between two barges, the “camels”, that lifted the hull as they were pumped dry.",
+   "The battle itself was fought far to the west, off Ohio, after Perry left his anchorage at Put-in-Bay. Four-fifths of the crew of his flagship, the Lawrence, were killed or wounded. He took down his flag, sewn by women of Erie with the words “Dont give up the ship”, was rowed through gunfire to the Niagara and broke the British line. The survivors came back to a hard winter of smallpox on the peninsula, remembered in the names Misery Bay and Graveyard Pond.",
+   "General Anthony Wayne died at the American fort in Erie on 15 December 1796 and was buried by its blockhouse. In 1809 his son Isaac came to take him home, had the body boiled to free the bones, and carried them in saddlebags to the family churchyard at Radnor. The rest was reburied in Erie and found again in 1878, so Wayne has two graves. A reconstruction of the blockhouse marks the first.",
+   "In the 1850s passengers between Buffalo and Cleveland had to change trains at Erie because the tracks did not match, and the town lived well on the delay. When the railroad began to standardise the gauge in December 1853, the mayor led special constables out to cut the bridges, and people in Harborcreek tore up the rails. Stranded travellers walked about 11 km through the snow. Through trains ran from 1 February 1854, though trouble flared again until 1856.",
+   "On 3 August 1915 debris jammed the culvert that carried Mill Creek beneath 26th Street, and a lake four blocks long built up behind it. When it gave way that evening, water swept through downtown and killed 36 people. The city answered with the Mill Creek Tube, finished in 1923: about 3.7 km of concrete, nearly 7 m wide, that still carries the creek under the streets to the bay."
   ]
  },
  "hero": {
   "file": "Erie PA skyline from tower observation deck (cropped).jpg",
-  "alt": "Downtown Erie and its bayfront on Presque Isle Bay, seen from the Bicentennial Tower, Pennsylvania"
+  "alt": "Downtown Erie, Pennsylvania, seen from the observation deck of the Bicentennial Tower on 14 May 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfa, on the 22 °C boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 26.9, lowC 17.2 (mean 22.05); January mean -2.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter about 2/−5 °C, July afternoons near 27 °C, 1,146 mm a year, October wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.4, meanLowC -5; July highC 26.9; annual precipMm 1145.7; October 127.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 194 frost-free days, 1,570 growing degree days, coldest night about −18.7 °C, 80 days of snow cover",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 194; growingDegreeDaysBase10C 1568; coldestNightOfAnAverageYearC -18.7; snowpackDays 80.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall about 265 cm a year; January 81, December 67, March 37 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv",
+    "quote": "MLY-SNOW-NORMAL 31.8, 19.4, 14.5, 2.6 … 0.1, 9.6, 26.3 inches",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Median last freeze 26 April, first 4 November; 13 May and 21 October at one in ten; 192 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014860.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/26; PRBFST-T32FP50 11/04; PRBLST FP10 05/13; PRBFST FP10 10/21; PRBGSL FP50 192.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "About five days a year at 32.2 °C or more and two at −17.8 °C or lower",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014860.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 4.7; ANN-TMIN-AVGNDS-LSTH000 2.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record 37.8 °C on 25 June 1988; −27.8 °C on 19 January 1994; −27.7 °C on 16 February 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014860.csv",
+    "quote": "TMAX 1988-06-25 37.8; TMIN 1994-01-19 -27.8; TMIN 2015-02-16 -27.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 94 mm at the airport on 2 September 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014860.csv",
+    "quote": "PRCP 2026-09-02 93.7 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 57 cm of snow on 29 November 2024; 2017–18 about 423 cm, 2023–24 about 63 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014860.csv",
+    "quote": "SNOW 2024-11-29 57.4 cm; July–June sums 422.9 cm (2017–18) and 63.0 cm (2023–24)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Interstates 90 and 86 partly closed and the National Guard helped, November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "Portions of Interstate 90 and Interstate 86 were shut down on November 29th, stranding motorists for hours.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Airport about 125 cm and Girard about 162 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "Erie Intl Airport 49.4 700 AM 12/04; Girard 63.8 612 PM 12/03",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Water near 10 °C, a single dominant band, 2.5 to 7.5 cm an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "The band produced heavy snow with rates of 1 to 3 inches per hour",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "An F4 tornado killed nine people in Albion on 31 May 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1985_United_States%E2%80%93Canada_tornado_outbreak",
+    "quote": "A ten-block area was completely destroyed, with nine people being killed.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "147 mm in 13 hours, 36 deaths, 225 houses wrecked or damaged in 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mill_Creek_(Lake_Erie)",
+    "quote": "In all, 225 houses were damaged or destroyed, along with over 300 other buildings and 36 fatalities.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lake Erie averages about 22 °C at the surface in late summer; benefit limited to about 5 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie_AVA",
+    "quote": "limits the \"lake effect\" to a width as little as three miles (4.8 km) inland",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Escarpment 3 to 6 km inland, 61 to 91 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portage_Escarpment",
+    "quote": "the escarpment rises to between 200 and 300 feet (61 and 91 m) in height",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext / elevationM",
+    "claim": "City about 222 m, lake about 174 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erie,_Pennsylvania",
+    "quote": "Lake Erie is about 571 ft (174 m) above sea level, while the city of Erie is about 728 ft (222 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "6b in the city, 7a on the shore, 6a in most of the county",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erie_County,_Pennsylvania",
+    "quote": "the area between the shore and a line a little south of Interstate 90 is 6b",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake-effect snow possible at a difference of about 10 to 13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "separate to at least 18 °F (10 °C) to 23 °F (13 °C) apart, then \"lake-effect snow becomes possible",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "One study predicts more lake-effect snow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake-effect_snow",
+    "quote": "global warming has been predicted to result in a further increase in lake-effect snow",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Shipping season eight days longer 1994–2011; Great Lakes to warm 1.7 to 3.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-pa.pdf",
+    "quote": "The Great Lakes are likely to warm another 3° to 7°F in the next 70 years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Spit cut off several times since 1819, longest 1832 to 1864; 58 breakwaters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_State_Park",
+    "quote": "cut off from the mainland several times since 1819—the longest stretch was from 1832 to 1864",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Bay listed in 1991 and delisted in 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/great-lakes-aocs/presque-isle-bay-aoc-delisted",
+    "quote": "In February 2013, Presque Isle Bay was removed from the binational list of AOCs",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Bluff retreat 0.2 m a year in the east, 0.3 m in the west",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.usgs.gov/of/2009/1042/html/retreat_rates.html",
+    "quote": "the average bluff-erosion rate was -0.2 ± 0.1 m/yr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Erie Water Works customers not affected by the 2025 drought watch",
+    "verdict": "supported",
+    "sourceUrl": "https://talkerie.com/2025/10/15/erie-water-works-customers-are-not-affected-by-erie-county-drought-watch",
+    "quote": "Erie Water Works customers do not need to conserve water beyond normal responsible use",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Corry averages about 298 cm of snow a year in an older record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corry,_Pennsylvania",
+    "quote": "Average snowfall inches (cm) … 117.5(298) … Source: Pennsylvania State University",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "About 250 fighters took the British fort in June 1763",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Presque_Isle",
+    "quote": "the fort was surrounded by about 250 Ottawas, Ojibwas, Wyandots, and Senecas",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Erie Triangle, 81,822 ha, sold to the state in 1792",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erie_Triangle",
+    "quote": "sold the final rights to the 202,187 acres (81,822 ha) of land to Pennsylvania",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Green timber, wooden pins and lead caulking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Niagara_(1813)",
+    "quote": "In place of the oakum and pitch normally used to caulk ships, lead was used.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Four-fifths of the Lawrence’s crew killed or wounded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Lake_Erie",
+    "quote": "Four-fifths of Lawrence's crew were killed or wounded.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Wayne’s bones moved in saddlebags; two graves",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anthony_Wayne",
+    "quote": "He then placed the bones into two saddlebags and relocated them to the family plot",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Mayor led constables to cut the bridges in December 1853; through trains 1 February 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+    "quote": "Finally, on February 1, 1854, the railroad ran a train through Erie without change.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Niagara went to Maine for a refit in June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Niagara_(1813)",
+    "quote": "The ship arrived in Boothbay Harbor, Maine to Samples Shipyard",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.koppen",
+    "was": "\"koppen\": \"Dfb\"",
+    "now": "\"koppen\": \"Dfa\"",
+    "why": "The data sheet’s July mean is 22.05 °C and the airport normal about 22.6 °C, both above the 22 °C line; Wikipedia also gives Dfa for the city."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The airport’s normals make July warm enough for Köppen Dfa, on the boundary with the Dfb shown here.",
+    "now": "Köppen Dfa is a boundary case: the grid’s July mean is only just above 22 °C, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb.",
+    "why": "Follows the corrected code."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "They have not yet been corrected to a station, but they sit close to Erie airport’s 1991–2020 normals, 9.5 km away: about 1,146 mm against 1,092 mm of yearly precipitation.",
+    "now": "They were checked against the Erie airport station, about 9.5 km away, and needed no correction; yearly precipitation is about 1,146 mm in the grid against 1,092 mm in the airport’s 1991–2020 normals.",
+    "why": "The data sheet records a completed station check."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only; not yet corrected to a station.",
+    "now": "Checked against the Erie airport station; no correction needed.",
+    "why": "The data sheet records a completed station check."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "is higher than the roughly 109 cm now in NOAA’s daily file, and this profile gives both.",
+    "now": "is higher than the roughly 109 cm now in NOAA’s daily file, and the reported season total, about 504 cm, is higher than the file’s 423 cm. This profile gives both sets.",
+    "why": "The gap in the season total was not disclosed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Bluff retreat rates, smoke days, the 2025 drought watch, housing details and the soil series rest on search results, not opened pages.",
+    "now": "Bluff retreat rates, the 2023 smoke alert, the 2025 drought watch and the housing plan rest on search results, not opened pages.",
+    "why": "Follows the changed sources."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "   \"lake-moderated\",\n   \"humidity-refuge\"\n",
+    "now": "   \"lake-moderated\"\n",
+    "why": "The profile calls the summer air humid, about 70% on average; the tag means dry summer air."
+   },
+   {
+    "field": "place.drivers",
+    "was": "   \"marine-layer\",\n   \"continentality\"",
+    "now": "   \"continentality\",\n   \"orographic-lift\"",
+    "why": "Nothing in the profile or sources describes a marine layer; the rise of the Portage Escarpment behind the shore is described."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "then pays it back with mild autumns, late frosts and sandy summer beaches",
+    "now": "then pays it back with mild autumns, a late first freeze and sandy summer beaches",
+    "why": "“Late frosts” reads as a spring hazard."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The wind slows and piles up at the shore, and the Portage Escarpment rises 3 to 6 km inland, so the snow falls on a strip that includes the city.",
+    "now": "The air rises where it meets the shore and again at the Portage Escarpment, 3 to 6 km inland, which wrings out more snow.",
+    "why": "Restated to what the lake-effect source says about rising ground."
+   },
+   {
+    "field": "risks.drought",
+    "was": "Pennsylvania put Erie County on a drought watch in October 2025, but the city’s supply comes from the lake and the water utility said it was unaffected.",
+    "now": "Pennsylvania put Erie County under a drought watch on 29 September 2025. Erie Water Works, which draws on the lake, said its customers were not affected; private wells were the concern.",
+    "why": "The watch was issued on 29 September; the utility’s caveat about wells matters to rural buyers."
+   },
+   {
+    "field": "deepSections[2]",
+    "was": "The U.S. Geological Survey puts average bluff retreat at about 0.3 m a year in western Erie County and 0.2 m in the east, and state officials describe dramatic losses during the high water that peaked in 2019. Retreat comes in bursts and varies from site to site, so anyone buying near the edge should ask for a survey of that particular bluff.",
+    "now": "The U.S. Geological Survey measured average bluff retreat of about 0.3 m a year in western Erie County and 0.2 m in the east, with 1 m a year at the worst places. Those are averages since 1938, not forecasts, so anyone buying near the edge should ask for a survey of that particular bluff.",
+    "why": "Same unsupported 2019 claim removed; the survey’s own caveat added."
+   },
+   {
+    "field": "deepSections[0]",
+    "was": "a site near North East about 143 cm, while Corry, near the snowbelt’s edge, had about 61 cm",
+    "now": "a site near North East about 152 cm, while Corry, farther inland, had about 61 cm",
+    "why": "The Weather Service table’s final report for that site is 59.7 in; 143 cm was an earlier report. Corry averages more snow a year than Erie, so it is not at the snowbelt’s edge."
+   },
+   {
+    "field": "nearbyContrasts[3]",
+    "was": "About 43 km east-southeast, near the edge of the snowbelt. It measured about 61 cm in the storm of November and December 2024, half of what fell at Erie’s airport.",
+    "now": "About 43 km east-southeast on the plateau, and colder. It measured about 61 cm in the storm of November and December 2024, half of what fell at Erie’s airport, yet an older state climate record gives it about 298 cm of snow in an average year.",
+    "why": "Corry’s listed yearly average is higher than Erie’s, so “near the edge of the snowbelt” misled."
+   },
+   {
+    "field": "deepSections[0]",
+    "was": "That winter, July to June, adds up to about 423 cm in the file, and the winter of 2023–24 to only about 63 cm.",
+    "now": "The season was reported at about 504 cm, the city’s snowiest, while the file adds up to about 423 cm. The winter of 2023–24 brought only about 63 cm.",
+    "why": "The published season total was left out."
+   },
+   {
+    "field": "nearbyContrasts[1]",
+    "was": "About 233 km",
+    "now": "About 232 km",
+    "why": "Great-circle distance recomputed from both places’ coordinates."
+   },
+   {
+    "field": "experience.texture",
+    "was": "more than a third of a normal season",
+    "now": "nearly half of a normal season",
+    "why": "About 125 cm of an average 265 cm is 47%."
+   },
+   {
+    "field": "liveSignals.note",
+    "was": "UPMC Hamot, a 446-bed hospital with a Level II trauma centre,",
+    "now": "UPMC Hamot, with more than 400 beds and a Level II trauma centre,",
+    "why": "The source gives both 446 and 412 beds."
+   },
+   {
+    "field": "liveSignals.note",
+    "was": "about 9.5 km west-southwest of the centre",
+    "now": "about 9.5 km southwest of the centre",
+    "why": "Bearing recomputed (235°) and matches the airport article."
+   },
+   {
+    "field": "liveSignals.note",
+    "was": "flights to Charlotte and Chicago;",
+    "now": "flights to Charlotte, Chicago and Florida;",
+    "why": "The airport’s Orlando and seasonal Tampa routes were missing."
+   },
+   {
+    "field": "relocationFit",
+    "was": "\"regional medical hub\"",
+    "now": "\"people who want a large hospital close by\"",
+    "why": "A description of the city, not of a person it suits."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "can rise nearly 2 m",
+    "now": "often top 1.8 m",
+    "why": "The source says they usually exceed 1.8 m."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "June–August afternoons show no change between 1991–2020 and 1996–2025 in the data sheet."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "NOAA’s daily file gives 29 November as the airport’s snowiest day since 1926, about 57 cm.",
+    "now": "NOAA’s daily file gives the airport about 57 cm for 29 November alone.",
+    "why": "The file holds many impossible snowfall values before 1945, so it cannot support a ranking back to 1926."
+   },
+   {
+    "field": "place.thingsToDo[2].detail",
+    "was": "berths behind it but often sails in the warm months, so check whether she is in port.",
+    "now": "berths behind it. She came home in July 2026 after a year of repairs in Maine and still needed certification before sailing, so check whether visitors can board.",
+    "why": "The ship was laid up from 2024 and away for repairs from June 2025, so “often sails” was out of date."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the 2025 drought watch and the housing plan rest",
+    "now": "the 2025 drought watch, the housing plan and the brig’s 2026 return rest",
+    "why": "The return to Erie rests on a search result."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Perry, a flood and the rails",
+    "now": "Perry, flood and rails",
+    "why": "The label was longer than the 22 characters allowed."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[81, 49, 37, 7, 0, 0, 0, 0, 0, 0, 24, 67]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00014860 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": " How much warmer one street is than another within the city has not been measured for this profile.",
+    "why": "Text about how the profile was made; it tells a reader nothing about Erie."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": " The Harborcreek soil series, whose type location is in Erie County, belongs to the same family as the gravelly Chenango soils.",
+    "why": "Rested on a search result that could not be opened and does not help a gardener."
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "In 2023, Canadian wildfires brought Erie nine air-quality alert days between 1 June and 17 July, three of them unhealthy for everyone.",
+    "why": "Health figure from one search result that a repeat search did not confirm; replaced with the state’s dated alert."
+   },
+   {
+    "field": "risks.coastal",
+    "claim": "Bluffs in Erie County retreat by about 0.2 m a year east of Presque Isle and 0.3 m a year to the west, according to the U.S. Geological Survey, and losses jumped when the lake ran high from 2015 to 2019.",
+    "why": "The 2015–2019 losses rested on a page that could not be opened or found again; the survey rates now carry their periods."
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "reports too few low-cost and one-bedroom homes",
+    "why": "The one-bedroom detail was only weakly supported."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Pennsylvania DEP — Lake Erie bluff recession and high lake levels (search result)",
+    "why": "No sentence depends on it any more, and it could not be opened."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "USDA NRCS — Harborcreek official soil series description (search result)",
+    "why": "No sentence depends on it any more, and it could not be opened."
+   }
+  ]
  }
 }
