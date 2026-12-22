@@ -1,6 +1,7 @@
-import { memo, useEffect, useRef } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { useFocusTrap } from "../../hooks/use-focus-trap";
+import { letterKeysOn, setLetterKeysOn } from "../../hooks/use-keyboard-shortcuts";
 import { CMD_KEY_LABEL } from "../../lib/app-constants";
 
 /**
@@ -14,6 +15,7 @@ import { CMD_KEY_LABEL } from "../../lib/app-constants";
 export const ShortcutsOverlay = memo(function ShortcutsOverlay({ onClose }: { onClose: () => void }) {
   const closeBtnRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const [letterKeys, setLetterKeys] = useState(letterKeysOn);
   const closeLabel = "Close keyboard shortcuts help";
   useFocusTrap(panelRef, true, true);
   useEffect(() => {
@@ -63,6 +65,19 @@ export const ShortcutsOverlay = memo(function ShortcutsOverlay({ onClose }: { on
           <Kbds keys={["Esc"]} />      <span className="text-frost">Close the open panel: shortcuts, Compare, filters, menu or a place profile. In the search box, clear the text</span>
           <Kbds keys={["?"]} />        <span className="text-frost">Show or hide this list</span>
         </div>
+        <label htmlFor="tc-letter-keys" className="mt-3 flex min-h-[44px] items-center gap-2 text-sm text-frost">
+          <input
+            id="tc-letter-keys"
+            type="checkbox"
+            className="h-4 w-4 shrink-0"
+            checked={letterKeys}
+            onChange={event => {
+              setLetterKeys(event.target.checked);
+              setLetterKeysOn(event.target.checked);
+            }}
+          />
+          Use single-key shortcuts (the letters, / and ?). {CMD_KEY_LABEL}+K and Esc always work.
+        </label>
         <div className="divider-contour my-3" />
         <div className="space-y-2 text-xs text-stone leading-relaxed">
           <p>

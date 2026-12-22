@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
 import { useReducedMotion } from "framer-motion";
+import { X } from "lucide-react";
+import { BookmarkButton } from "../BookmarkButton";
 import type { PlaceNavItem } from "./place-detail-nav";
 import { scrollDetailRootToSection } from "../../lib/detail-scroll-spy";
 import { childOverflowsContainer, scrollChildIntoContainer } from "../../lib/scroll-within-container";
@@ -33,9 +35,17 @@ function groupByChapter(items: PlaceNavItem[]): ChapterGroup[] {
 export function PlaceDetailReadingNav({
   items,
   activeAnchorId,
+  placeName,
+  onClose,
+  bookmarked = false,
+  onBookmarkToggle,
 }: {
   items: PlaceNavItem[];
   activeAnchorId?: string | null;
+  placeName: string;
+  onClose: () => void;
+  bookmarked?: boolean;
+  onBookmarkToggle?: () => void;
 }) {
   const reduceMotion = useReducedMotion();
   const mobileStripRef = useRef<HTMLDivElement>(null);
@@ -84,7 +94,7 @@ export function PlaceDetailReadingNav({
   }, [activeAnchorId, itemKey, reduceMotion]);
 
   const onNavClick = useCallback((event: ReactMouseEvent<HTMLAnchorElement>, id: string) => {
-    if (scrollDetailRootToSection(id, { behavior: reduceMotion ? "auto" : "smooth" })) {
+    if (scrollDetailRootToSection(id, { behavior: reduceMotion ? "auto" : "smooth", focus: true })) {
       event.preventDefault();
     }
   }, [reduceMotion]);
@@ -92,7 +102,7 @@ export function PlaceDetailReadingNav({
   const onChapterClick = useCallback((event: ReactMouseEvent<HTMLAnchorElement>, chapter: ChapterGroup) => {
     setOpenOverride(chapter.label);
     const target = chapter.items[0]?.id;
-    if (target && scrollDetailRootToSection(target, { behavior: reduceMotion ? "auto" : "smooth" })) {
+    if (target && scrollDetailRootToSection(target, { behavior: reduceMotion ? "auto" : "smooth", focus: true })) {
       event.preventDefault();
     }
   }, [reduceMotion]);
@@ -106,6 +116,20 @@ export function PlaceDetailReadingNav({
   const mobileLink = `${linkBase} shrink-0 snap-start whitespace-nowrap`;
   const desktopLink = `${linkBase} block w-full`;
 
+  // The header's own buttons scroll away, so the bar that stays carries a way
+  // out and a Save of its own.
+  const labelRow = (
+    <div className="flex flex-wrap items-center gap-1 mb-1">
+      <span className="flex-1 lg:basis-full text-[10px] uppercase tracking-[0.14em] text-stone px-0.5">On this page</span>
+      {onBookmarkToggle ? (
+        <BookmarkButton pinned={bookmarked} placeName={placeName} ariaContext="from this bar" onToggle={onBookmarkToggle} size="header" className="min-h-[44px]" />
+      ) : null}
+      <button type="button" onClick={onClose} className="btn-ghost !p-2 min-h-[44px] min-w-[44px] justify-center" aria-label="Close this profile" title="Close this profile">
+        <X className="w-4 h-4" aria-hidden />
+      </button>
+    </div>
+  );
+
   return (
     <>
       <nav
@@ -116,7 +140,7 @@ export function PlaceDetailReadingNav({
         <p id="tc-reading-nav-mobile-scroll-hint" className="sr-only">
           Swipe or scroll sideways for more sections.
         </p>
-        <div className="text-[10px] uppercase tracking-[0.18em] text-stone mb-2 px-0.5">On this page</div>
+        {labelRow}
         <div
           ref={mobileStripRef}
           className="flex gap-1.5 overflow-x-auto pb-2 -mx-1 px-1 scroll-smooth snap-x snap-mandatory [scrollbar-width:thin]"
@@ -164,7 +188,7 @@ export function PlaceDetailReadingNav({
         className="hidden lg:block sticky top-6 self-start max-h-[min(72vh,calc(100vh-5rem))] overflow-y-auto overscroll-contain tc-reading-nav-desktop"
         aria-label="On this page"
       >
-        <div className="text-[10px] uppercase tracking-[0.18em] text-stone mb-2.5 px-1">On this page</div>
+        {labelRow}
         <ul className="space-y-0.5">
           {chapters.map((chapter, chapterIdx) => {
             const chapterActive = chapter.label === chapterOfActive;

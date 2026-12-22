@@ -308,10 +308,30 @@ export function CompareView({
   // so the two mechanisms do not race on close.
   useFocusTrap(panelRef, open && places.length > 0 && !occluded, false);
 
+  const hasPlaces = places.length > 0;
   useEffect(() => {
-    if (!open || places.length === 0 || occluded) return;
+    if (!open || !hasPlaces || occluded) return;
     closeBtnRef.current?.focus({ preventScroll: true });
-  }, [occluded, open, places.length]);
+  }, [occluded, open, hasPlaces]);
+
+  // Removing a column hands focus to its neighbour's Remove button; adding from
+  // the tray by keyboard keeps it on that candidate, which moves. If the change
+  // took the focused control with it, fall back to Close.
+  const focusAfterChangeRef = useRef<string | null>(null);
+  const placeIdsKey = places.map(p => p.id).join(",");
+  useEffect(() => {
+    if (!open || !placeIdsKey || occluded) return;
+    const panel = panelRef.current;
+    const next = focusAfterChangeRef.current;
+    focusAfterChangeRef.current = null;
+    const button = next ? panel?.querySelector<HTMLElement>(next) : null;
+    if (button) {
+      button.focus({ preventScroll: true });
+      button.scrollIntoView?.({ block: "nearest", inline: "nearest" });
+    } else if (panel && !panel.contains(document.activeElement)) {
+      closeBtnRef.current?.focus({ preventScroll: true });
+    }
+  }, [placeIdsKey, occluded, open]);
 
   useEffect(() => {
     if (shareStatus !== "failed" || !shareFallbackUrl || occluded) return;
@@ -458,12 +478,15 @@ export function CompareView({
                   key={`${candidate.source}-${candidate.place.id}`}
                   type="button"
                   className="compare-workbench__candidate"
+                  data-compare-candidate={candidate.place.id}
                   data-active={active ? "true" : undefined}
                   data-source={candidate.source.toLowerCase()}
                   aria-pressed={active}
                   aria-label={action}
                   title={title}
-                  onClick={() => {
+                  onClick={event => {
+                    // detail is 0 for a click made with the keyboard.
+                    if (event.detail === 0) focusAfterChangeRef.current = `[data-compare-candidate="${candidate.place.id}"]`;
                     if (active) return onRemove(candidate.place.id);
                     if (replacementPlace) onAddPlace?.(candidate.place.id, replacementPlace.id);
                     else onAddPlace?.(candidate.place.id);
@@ -1082,13 +1105,17 @@ export function CompareView({
             </details>
             <div className="overflow-x-auto pb-3 -mx-1 px-1 snap-x snap-mandatory scroll-smooth" aria-label="Scrollable comparison columns" style={{ touchAction: "pan-x pan-y" }}>
               <div className="grid gap-4 min-w-full snap-mandatory" style={{ gridTemplateColumns: columnTemplate }}>
-              {places.map(p => {
+              {places.map((p, columnIndex) => {
                 const metrics = columnMetricsById.get(p.id)!;
                 const { geo, bio, utci } = metrics;
                 const decision = decisionById.get(p.id)!;
                 return (
                 <div key={p.id} className="panel p-4 relative snap-start tc-compare-col">
-                  <button type="button" onClick={() => onRemove(p.id)} aria-label={`Remove ${p.name} from comparison`} title={`Remove ${p.name} from comparison`} className="absolute top-2 right-2 text-stone hover:text-ice min-h-[44px] min-w-[44px] inline-flex items-center justify-center">
+                  <button type="button" data-compare-remove={p.id} onClick={() => {
+                    const neighbour = places[columnIndex + 1] ?? places[columnIndex - 1];
+                    focusAfterChangeRef.current = neighbour ? `[data-compare-remove="${neighbour.id}"]` : null;
+                    onRemove(p.id);
+                  }} aria-label={`Remove ${p.name} from comparison`} title={`Remove ${p.name} from comparison`} className="absolute top-2 right-2 text-stone hover:text-ice min-h-[44px] min-w-[44px] inline-flex items-center justify-center">
                     <X className="w-4 h-4" />
                   </button>
                   <div className="text-xs text-stone">{p.region}, {p.country}</div>
@@ -1122,7 +1149,7 @@ export function CompareView({
                     <Row label="Sunshine" value={sunshineDisplayValue(p)} />
                     <Row label="Frost-free" value={`${p.climate.frostFreeDays ?? "—"} d`} />
                     <Row label="Hardiness" value={p.growability.hardinessZone ?? p.climate.hardinessZone ?? "—"} />
-                    <Row label="Chill hours" value={`${p.climate.chillHours ?? "—"}`} />
+                    {places.some(q => q.climate.chillHours != null) ? <Row label="Chill hours" value={`${p.climate.chillHours ?? "—"}`} /> : null}
                     <Row label={SCORE_DEFINITIONS.liveFit.label} title={SCORE_DEFINITIONS.liveFit.definition} value={`${decision.liveFitScore}/100`} />
                     <Row label={SCORE_DEFINITIONS.livability.label} title={SCORE_DEFINITIONS.livability.definition} value={`${decision.livabilityScore}/100`} />
                     <Row label={SCORE_DEFINITIONS.feltComfort.label} title={SCORE_DEFINITIONS.feltComfort.definition} value={`${decision.feltComfort}/100`} />

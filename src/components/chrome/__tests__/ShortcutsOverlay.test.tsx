@@ -33,4 +33,17 @@ describe("ShortcutsOverlay", () => {
 
     expect(onClose).toHaveBeenCalledTimes(2);
   });
+
+  it("turns the single-key shortcuts off and remembers it", () => {
+    const { unmount } = render(<ShortcutsOverlay onClose={vi.fn()} />);
+    const box = screen.getByRole("checkbox", { name: /Use single-key shortcuts/ });
+    expect(box).toBeChecked();
+    fireEvent.click(box);
+    unmount();
+    render(<ShortcutsOverlay onClose={vi.fn()} />);
+    const again = screen.getByRole("checkbox", { name: /Use single-key shortcuts/ });
+    expect(again).not.toBeChecked();
+    fireEvent.click(again);
+    expect(window.localStorage.getItem("terraclima:letter-keys")).toBeNull();
+  });
 });

@@ -107,7 +107,7 @@ describe("mobile touch target CSS", () => {
   });
 
   it("keeps filter-sheet actions and collection chips at or above a 44px hit area", () => {
-    expectRule(".tc-filter-sheet-dialog__inner", /overflow-y:\s*auto;[\s\S]*scroll-padding-top:\s*4\.75rem;/);
+    expectRule(".tc-filter-sheet-dialog__inner", /overflow-y:\s*auto;[\s\S]*scroll-padding-top:\s*4\.75rem;[\s\S]*scroll-padding-bottom:\s*calc\(5\.5rem/);
     expectRule(".tc-filter-sheet-dialog__head", /position:\s*sticky;[\s\S]*top:\s*-1rem;[\s\S]*z-index:\s*3;/);
     expectRule(".tc-filter-sheet-dialog__head .btn-ghost", /min-width:\s*46px;[\s\S]*min-height:\s*46px;/);
     expect(styles).toMatch(/\.tc-filter-sheet-dialog__head \.btn-ghost,\s*\.tc-filter-sheet-dialog__inner \.climate-scenario__opt,\s*\.tc-filter-sheet-dialog__inner \.tc-filter-search-field button,\s*\.tc-filter-sheet-dialog__inner \.lens-receipt__clear,\s*\.tc-filter-sheet-dialog__inner \.lens-receipt__chip--dismiss,\s*\.tc-filter-sheet-dialog__inner \.chip-btn,\s*\.tc-filter-sheet-dialog__inner \.live-select-row__select,\s*\.tc-filter-sheet-dialog__inner \.rank-menu__select\s*\{[^}]*min-height:\s*46px;/);

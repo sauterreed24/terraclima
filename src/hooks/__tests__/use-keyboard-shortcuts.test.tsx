@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { render, cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { useKeyboardShortcuts, type KeyboardShortcutDeps } from "../use-keyboard-shortcuts";
+import { setLetterKeysOn, useKeyboardShortcuts, type KeyboardShortcutDeps } from "../use-keyboard-shortcuts";
 
 /** Mount a no-op component that wires the shortcut hook, then send keystrokes. */
 function MountShortcuts(props: KeyboardShortcutDeps) {
@@ -467,5 +467,26 @@ describe("useKeyboardShortcuts — compare (V) shortcut", () => {
     );
     fireEvent.keyDown(window, { key: "v" });
     expect(openCompare).not.toHaveBeenCalled();
+  });
+});
+
+describe("useKeyboardShortcuts — single-key shortcuts switched off", () => {
+  afterEach(() => { cleanup(); setLetterKeysOn(true); });
+
+  it("ignores letters, / and ? but keeps Escape and Ctrl+K", () => {
+    const deps = defaults({ selectedId: "sequim-wa", toggleBookmarkSelected: vi.fn() });
+    const { rerender } = render(<MountShortcuts {...deps} />);
+    setLetterKeysOn(false);
+    for (const key of ["b", "?"]) fireEvent.keyDown(window, { key });
+    expect(deps.toggleBookmarkSelected).not.toHaveBeenCalled();
+    expect(deps.setShowShortcuts).not.toHaveBeenCalled();
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(deps.closeDetail).toHaveBeenCalledTimes(1);
+
+    rerender(<MountShortcuts {...deps} selectedId={null} />);
+    for (const key of ["t", "/"]) fireEvent.keyDown(window, { key });
+    expect(deps.setView).not.toHaveBeenCalled();
+    fireEvent.keyDown(window, { key: "k", ctrlKey: true });
+    expect(deps.setView).toHaveBeenCalledWith("explorer");
   });
 });

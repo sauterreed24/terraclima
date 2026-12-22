@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { forwardRef, type HTMLAttributes, type ReactNode } from "react";
+import { forwardRef, useState, type HTMLAttributes, type ReactNode } from "react";
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
@@ -150,6 +150,25 @@ describe("CompareView", () => {
     fireEvent.click(screen.getByRole("button", { name: `Swap ${PLACES[4].name} into the comparison` }));
     expect(onRemove).not.toHaveBeenCalled();
     expect(onAddPlace).toHaveBeenCalledWith(PLACES[4].id, PLACES[1].id);
+  });
+
+  it("moves focus to the neighbouring column's Remove button, not to Close, when a place is removed", () => {
+    function Harness() {
+      const [places, setPlaces] = useState(PLACES.slice(0, 3));
+      return (
+        <UnitProvider>
+          <CompareView places={places} open onClose={() => undefined} onRemove={id => setPlaces(ps => ps.filter(p => p.id !== id))} />
+        </UnitProvider>
+      );
+    }
+    render(<Harness />);
+    const removeButton = (i: number) =>
+      screen.queryByRole("button", { name: `Remove ${PLACES[i]!.name} from comparison` });
+    fireEvent.click(removeButton(1)!);
+    expect(removeButton(1)).toBeNull();
+    expect(removeButton(2)).toHaveFocus();
+    fireEvent.click(removeButton(2)!);
+    expect(removeButton(0)).toHaveFocus();
   });
 
   it("offers direct shortcuts to decision, evidence, differences, and candidates", () => {

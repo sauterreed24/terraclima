@@ -150,7 +150,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
           {themeRows.map(({ theme, rows }) => {
             const active = theme.id === activeThemeId;
             const top = rows[0];
-            const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show only the stops of ${theme.title} in the atlas`;
+            const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show on map: only the stops of ${theme.title}`;
             const compareLabel = `Compare top stops for ${theme.title}`;
             return (
               <article
