@@ -524,7 +524,7 @@ describe("CompareView", () => {
     const readiness = screen.getByLabelText("How well sourced");
     expect(readiness).toHaveTextContent("Thin Evidence Test: Thinly sourced");
     expect(readiness).toHaveTextContent("0 web sources");
-    expect(readiness).toHaveTextContent("Low-confidence entry");
+    expect(readiness).toHaveTextContent("Low confidence in the written sources");
     expect(readiness).toHaveTextContent("Fewer than two web sources");
     expect(readiness).toHaveTextContent("No cost or access data");
 

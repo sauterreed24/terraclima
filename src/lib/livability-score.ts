@@ -725,9 +725,14 @@ export function livedFrictionScore(p: Place): number {
   }
   if (totalWeight === 0) return LIVED_FRICTION.neutralBaseline - LIVED_FRICTION.unratedCoveragePenalty;
 
-  // Normalise to a 0..100 friction reading across the graded axes.
-  const friction = weightedFriction / totalWeight;
+  // Read the graded axes, then pull the result toward neutral by the weight that
+  // is missing: a housing figure alone cannot settle "cost and access".
+  const graded = gradedFrictionScore(weightedFriction / totalWeight);
+  const coverage = totalWeight / (LIVED_FRICTION.costWeight + LIVED_FRICTION.accessWeight);
+  return LIVED_FRICTION.neutralBaseline + (graded - LIVED_FRICTION.neutralBaseline) * coverage;
+}
 
+function gradedFrictionScore(friction: number): number {
   if (friction <= LIVED_FRICTION.benignFloor) {
     const credit = (LIVED_FRICTION.benignFloor - friction) * LIVED_FRICTION.creditPerPoint;
     return clamp(LIVED_FRICTION.neutralBaseline + credit);

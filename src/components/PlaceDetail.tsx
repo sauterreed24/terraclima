@@ -1158,7 +1158,7 @@ function DetailBody({
                   label: "Housing pressure",
                   desc: place.liveSignals.housingBasis === "census-acs"
                     ? `Median home value against median household income in ${place.liveSignals.housingGeography}, ranked among the atlas’s US places. Census Bureau survey, ${place.liveSignals.housingPeriod}. Higher is harder.`
-                    : "Editor’s estimate of housing cost against local income. Not measured. Higher is harder.",
+                    : "Editor’s estimate, ranked among the atlas’s places in this country. Not measured. Higher is harder.",
                   value: effectiveHousingPressure(place.liveSignals),
                 },
                 {
@@ -1171,7 +1171,11 @@ function DetailBody({
                 },
               ] as const).map(axis => {
                 const value = axis.value;
-                if (value == null) return null;
+                if (value == null) return axis.key === "access" ? (
+                  <li key={axis.key} className="text-[11px] text-stone-readable">
+                    {axis.label}: no estimate yet. Check how far the nearest hospital and airport are.
+                  </li>
+                ) : null;
                 const level = value <= 35 ? "high" : value <= 60 ? "mid" : "low";
                 return (
                   <li key={axis.key} className="tc-livability-row tc-livability-row--signal" title={`${axis.label}: ${Math.round(value)}/100`}>
@@ -1690,7 +1694,7 @@ function DetailBody({
 
         <div className="panel-thin p-3 flex items-center justify-between">
           <div>
-            <div className="text-[10px] uppercase tracking-wider text-stone">Confidence</div>
+            <div className="text-[10px] uppercase tracking-wider text-stone">Confidence in the written sources</div>
             <div className="text-sm text-ice capitalize">{place.confidence}</div>
           </div>
           {place.confidenceNotes && <div className="text-xs text-stone italic max-w-[70%] text-right">{prose(place.confidenceNotes)}</div>}

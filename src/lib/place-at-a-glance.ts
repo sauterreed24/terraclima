@@ -6,6 +6,7 @@ import type { Place } from "../types";
 import { DRIVER_LABELS } from "../types";
 import { ARCHETYPE_BY_ID } from "../data/archetypes";
 import { PLACE_ANNUAL_PRECIP, PLACE_COUNTS } from "../data/places";
+import { overallConfidence } from "./climate-data-basis";
 import { getPlaceCorpusRanks } from "./atlas-corpus-stats";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { EARTH_OBSERVATION_SOURCES } from "./atlas-metadata";
@@ -86,8 +87,8 @@ export function buildAtAGlanceTiles(
 
   out.push({
     label: "Data confidence",
-    value: titleCase(place.confidence),
-    hint: "How far to trust this profile before checking its sources",
+    value: titleCase(overallConfidence(place)),
+    hint: `Written sources: ${place.confidence}. Climate figures: ${place.climateDataConfidence ?? "pending"}.`,
     tone: "glacier",
   });
 
@@ -109,7 +110,7 @@ export function buildAtAGlanceTiles(
       const gddTag = displayTemp === "F" ? "GDD base 50F" : "GDD base 10C";
       parts.push(`${gddTag} ~${Math.round(gddForUnit(g, displayTemp)).toLocaleString("en-US")}`);
     }
-    out.push({ label: "Growing season (est.)", value: parts.join(" / "), hint: "Estimated from the same monthly averages as the charts", tone: "sage" });
+    out.push({ label: "Growing season (est.)", value: parts.join(" / "), hint: "Counted from daily grid temperatures, 1996–2025", tone: "sage" });
   }
 
   const dSum = place.climate.diurnalSummerC ?? place.climate.tempHighC[6] - place.climate.tempLowC[6];

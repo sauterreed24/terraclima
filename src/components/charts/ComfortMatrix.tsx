@@ -97,7 +97,9 @@ function scoreMonth(p: Place, i: number): number {
   const hum = p.climate.humidity?.[i] ?? 65;
 
   let s = 4;
-  if (hi > 30) s -= Math.min(2, (hi - 30) * 0.2);
+  // Above 32°C a month is not an easy one anywhere in the app, so its cell must
+  // not read "very good": 32°C lands exactly on that line.
+  if (hi > 30) s -= Math.min(2.5, (hi - 30) * 0.6);
   if (hi > 35) s -= 1;
   // Cold days and hard-frost nights both cost comfort; a 0°C-high month with
   // −13°C nights should read "stressed", not "very good".

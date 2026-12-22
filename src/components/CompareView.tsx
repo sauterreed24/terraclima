@@ -32,6 +32,7 @@ import {
   type CompareCandidate,
   type ComparisonLensId,
 } from "../lib/compare-workbench";
+import { moistureLabel } from "../lib/atlas-corpus-stats";
 import { buildCompareCandidateSwapInsight, buildCompareCoachRecommendations, weakestLensProfile } from "../lib/compare-workbench-coach";
 import { buildHomeBaseComparison, homeBaseHeadline, pickHomeDeltaChips } from "../lib/home-base";
 import { formatHomeDelta } from "./place-detail/home-delta-format";
@@ -1111,7 +1112,7 @@ export function CompareView({
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-2 gap-y-0 lg:gap-2 mt-3 text-sm tc-compare-stats">
                     <Row label="Elevation" value={fmtElev(p.elevationM, dist)} />
                     <Row label="Köppen class" value={p.koppen} wide />
-                    <Row label="Moisture" title={`De Martonne aridity index. ${DE_MARTONNE_GLOSS}`} value={bio ? bioclimRow(bio.deMartonne, v => v.toFixed(1), prose) : "—"} wide />
+                    <Row label="Moisture" title={`De Martonne aridity index. ${DE_MARTONNE_GLOSS}`} value={bio ? bioclimRow(bio.deMartonne.value === null ? bio.deMartonne : { ...bio.deMartonne, classLabel: moistureLabel(bio) }, v => v.toFixed(1), prose) : "—"} wide />
                     <Row label="Seasonal swing" title={`Conrad continentality index. ${CONRAD_GLOSS}`} value={bio ? bioclimRow(bio.conrad, v => v.toFixed(1), prose) : "—"} wide />
                     <Row label="Growing-season moisture" title="Selianinov hydrothermal coefficient: rain in the growing season compared with its warmth; higher is wetter." value={bio ? bioclimRow(bio.selianinov, v => v.toFixed(2), prose) : "—"} wide />
                     <Row label="Rain vs evaporation" title="UNEP aridity index: yearly precipitation divided by potential evapotranspiration; higher is wetter." value={bio ? bioclimRow(bio.unepAridity, v => v.toFixed(2), prose) : "—"} wide />
@@ -1207,7 +1208,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       (hasSunshine ? 5 : 0),
     ));
     const gaps = [
-      ...(place.confidence === "low" ? ["Low-confidence entry"] : place.confidence === "moderate" ? ["Moderate-confidence entry"] : []),
+      ...(place.confidence === "low" ? ["Low confidence in the written sources"] : place.confidence === "moderate" ? ["Moderate confidence in the written sources"] : []),
       ...(httpsCitations < 2 ? ["Fewer than two web sources"] : []),
       ...(hasThinChapterDepth(place) ? ["Little in-depth text"] : []),
       ...(!hasLiveSignals ? ["No cost or access data"] : []),
@@ -1229,7 +1230,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       score,
       tone,
       facts: [
-        `${place.confidence} confidence`,
+        `written sources: ${place.confidence}`,
         `${httpsCitations} web source${httpsCitations === 1 ? "" : "s"}`,
         chapterCountLabel(chapters),
         hasLiveSignals ? "cost and access data" : "no cost or access data",
@@ -1292,13 +1293,13 @@ function buildGroupedComparisonRows(
     row("Living there", "Livability", places.map(place => decisionScore(place, profile => profile.livabilityScore))),
     row("Living there", "Cost & access", places.map(place => decisionScore(place, profile => profile.livedEase))),
     row("Access/cost", "Housing pressure", places.map(place => score(effectiveHousingPressure(place.liveSignals)))),
-    row("Access/cost", "Remoteness", places.map(place => score(effectiveAccessRemoteness(place.liveSignals)))),
+    row("Access/cost", "Remoteness", places.map(place => effectiveAccessRemoteness(place.liveSignals) == null ? "no estimate" : score(effectiveAccessRemoteness(place.liveSignals)))),
     row("Garden/land", "Growability", places.map(place => score(place.scores.growability))),
     row("Garden/land", "Hardiness", places.map(place => place.growability.hardinessZone ?? place.climate.hardinessZone ?? "no data")),
     row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
     row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
     row("Evidence", "Profile depth", places.map(place => place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index")),
-    row("Evidence", "Confidence", places.map(place => place.confidence)),
+    row("Evidence", "Written sources", places.map(place => place.confidence)),
     row("Evidence", "Climate figures", places.map(place => climateDataBasis(place).label)),
     row("Evidence", "Web sources", places.map(httpsCitations)),
     row("Evidence", "In-depth chapters", places.map(place => `${researchedChapterCount(place)}`)),

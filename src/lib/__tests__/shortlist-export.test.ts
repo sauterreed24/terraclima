@@ -173,7 +173,7 @@ describe("exportShortlistAsCSV", () => {
     expect(Number(records[0]!.annual_precip_in)).toBeLessThan(25);
     expect(Number(records[0]!.annual_snow_in)).toBeGreaterThan(0);
     expect(records[1]!.annual_snow_in).toBe("");
-    expect(records[1]!.best_months).toBe("Nov–Feb");
+    expect(records[1]!.best_months).toBe("Jul–Mar");
   });
 
   it("marks estimated sunshine, leaves unrecorded values blank and never formats numbers", () => {

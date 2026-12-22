@@ -9,6 +9,7 @@
 
 import type { Place } from "../types";
 import type { RankingProfile } from "./scoring";
+import { HOT_MONTH_HIGH_C, visitMonthScore } from "./climate-metrics";
 import type { TempUnit } from "./units";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] as const;
@@ -51,10 +52,14 @@ export function resonantWindowFor(profile: RankingProfile): BestWindow["id"] | n
   }
 }
 
-/** Monthly mean high at which a month carries the heat caution (about 90°F). */
-const HEAT_CAUTION_HIGH_C = 32;
-/** A month this dry counts as outdoor-friendly whatever the place's own mean (about 3 in). */
-const OUTDOOR_RAIN_ALLOWANCE_MM = 75;
+/** Visit score a month needs before it counts as comfortable outdoors. */
+const OUTDOOR_MONTH_SCORE = 70;
+/** A month further than this below the place's own best is not one of its good months. */
+const OUTDOOR_SCORE_SPREAD = 15;
+/** Monthly rain that makes even a mild month a wet one to visit (about 6 in). */
+const HEAVY_RAIN_MM = 150;
+/** Above this high, vegetables need shade and extra water (about 95°F). */
+const GARDEN_HEAT_HIGH_C = 35;
 
 export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): BestWindow[] {
   const highs = place.climate.tempHighC;
@@ -65,7 +70,7 @@ export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): Be
 
   const windows: BestWindow[] = [];
 
-  const gardenMask = highs.map((h, i) => h >= 15 && h <= 28 && lows[i] >= 4);
+  const gardenMask = highs.map((h, i) => h >= 15 && lows[i] >= 4);
   const gardenRange = formatMonthMask(gardenMask);
   if (gardenRange) {
     windows.push({
@@ -74,24 +79,32 @@ export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): Be
       label: "Gardening window",
       glyph: "\u{1F331}",
       range: gardenRange,
-      note: "Mild highs, nights above frost — safe for most annual vegetables.",
+      note: highs.some((h, i) => gardenMask[i] && h > GARDEN_HEAT_HIGH_C)
+        ? "Nights above frost and days warm enough for most annual vegetables. The hottest months need shade and extra water."
+        : "Nights above frost and days warm enough for most annual vegetables.",
     });
   }
 
-  const meanPrecip = precip.reduce((a, b) => a + b, 0) / 12;
-  // Rain within 10% of the place's own monthly mean, or under 75 mm outright:
-  // in a summer-wet continental climate the mild months are the wetter ones,
-  // and a 50 mm July is still a good month to be outside.
-  const comfortMask = highs.map((h, i) => h >= 12 && h <= 25 && precip[i] <= Math.max(meanPrecip * 1.1, OUTDOOR_RAIN_ALLOWANCE_MM));
-  const comfortRange = formatMonthMask(comfortMask);
+  // The same score as the "Best this month" ranking, never a hot month. Where
+  // no month reaches the line (the Arctic, the hottest coasts), the window names
+  // the months that come closest and says so.
+  const scores = highs.map((_, i) => visitMonthScore(place, i));
+  const best = Math.max(...scores);
+  const comfortMask = scores.map((score, i) =>
+    highs[i] <= HOT_MONTH_HIGH_C && score >= Math.max(OUTDOOR_MONTH_SCORE, best - OUTDOOR_SCORE_SPREAD));
+  const mild = comfortMask.some(Boolean);
+  const comfortRange = formatMonthMask(mild ? comfortMask : scores.map(score => score >= best - 5));
+  const wet = comfortMask.some((on, i) => on && precip[i] >= HEAVY_RAIN_MM);
   if (comfortRange) {
     windows.push({
       id: "outdoor",
       kind: "good",
-      label: "Outdoor comfort",
+      label: mild ? "Outdoor comfort" : "Mildest months",
       glyph: "\u{1F97E}",
       range: comfortRange,
-      note: "Walkable temperatures without a heavy-rain month.",
+      note: mild
+        ? wet ? "Walkable temperatures, though some of these months are very wet." : "Walkable temperatures without a heavy-rain month."
+        : "No month here is both mild and dry; these come closest.",
     });
   }
 
@@ -115,7 +128,7 @@ export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): Be
   // January is not a "road trip" window just because it is dry. Nor is a
   // desert June: months that carry the heat caution below are left out.
   const p33 = quantile(precip, 0.33);
-  const dryMask = precip.map((v, i) => v <= p33 && highs[i] >= 10 && highs[i] < HEAT_CAUTION_HIGH_C);
+  const dryMask = precip.map((v, i) => v <= p33 && highs[i] >= 10 && highs[i] <= HOT_MONTH_HIGH_C);
   const dryRange = formatMonthMask(dryMask);
   if (dryRange) {
     windows.push({
@@ -143,7 +156,7 @@ export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): Be
     }
   }
 
-  const heatMask = highs.map(h => h >= HEAT_CAUTION_HIGH_C);
+  const heatMask = highs.map(h => h > HOT_MONTH_HIGH_C);
   const heatRange = formatMonthMask(heatMask);
   if (heatRange) {
     windows.push({
@@ -154,8 +167,8 @@ export function computeBestMonths(place: Place, displayTemp: TempUnit = "F"): Be
       range: heatRange,
       note:
         displayTemp === "F"
-          ? "Typical daily highs at or above about 90°F."
-          : "Typical daily highs at or above 32°C.",
+          ? "Typical daily highs above about 90°F."
+          : "Typical daily highs above 32°C.",
     });
   }
 

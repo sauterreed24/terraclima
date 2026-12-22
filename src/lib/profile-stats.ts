@@ -25,9 +25,14 @@ export function httpsCitationCount(place: Counted): number {
     : STATS[place.id]?.[1] ?? 0;
 }
 
-/** Authored In depth chapters (the site-history chapter is counted separately). */
+/**
+ * Authored In depth chapters. An open profile also carries the site-history
+ * chapter, which `researchedChapterCount` adds for every place, so it is left
+ * out here; otherwise a score would change when the profile opens.
+ */
 export function deepSectionCount(place: Counted): number {
-  return place.deepSections?.length ?? STATS[place.id]?.[2] ?? 0;
+  const authored = place.deepSections?.filter(s => !s.id.endsWith("site-history")).length;
+  return authored || (STATS[place.id]?.[2] ?? 0);
 }
 
 export function outlook2050(place: Counted): string | null {
