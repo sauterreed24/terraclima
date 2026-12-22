@@ -59,6 +59,12 @@ export function gateFailures(entry: any): string[] {
   if (h.why !== undefined) atLeast("history.why words (the overview mechanism essay)", words(h.why), 70);
   atLeast("history paragraphs", (h.history ?? []).length, 3);
   atLeast("history deep paragraphs", (h.deep ?? []).length, 3);
+  // The site-history tests' own limits, so a writer meets them before the suite does.
+  const title = (h.deepTitle ?? "").trim().length;
+  if (title < 4 || title > 22) f.push(`history.deepTitle is ${title} characters (want 4–22)`);
+  for (const key of ["history", "deep"] as const) {
+    if ((h[key] ?? []).some((t: string) => t.trim().length <= 80)) f.push(`history.${key} has a paragraph of 80 characters or fewer`);
+  }
   const v = entry.verification;
   if (!v) f.push("verification block missing (independent check not recorded)");
   else {
