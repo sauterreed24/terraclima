@@ -20,6 +20,12 @@
  * line per place on stdout.
  *
  *   npx tsx scripts/climate-data/station-humidity.ts [--ids a,b] [--radius-km 40]
+ *     [--candidates 3] [--first-year 2011] [--break-year 2013] [--out file.json]
+ *     [--max-elevation-delta 300] [--min-month-days 150]
+ *
+ * --break-year reports the ratios separately before and from that year, for a
+ * place whose Daymet nights (and so its vapour pressure) jump when its
+ * stations stop feeding the grid; use it with an earlier --first-year.
  *
  * Needs the Daymet cache (.cache/daymet, from climate:data:fetch) and network
  * access to NOAA NCEI (ISD files are cached in .cache/isd). This is a review
@@ -38,21 +44,23 @@ const ROOT = new URL("../..", import.meta.url).pathname;
 const DAYMET_CACHE = join(ROOT, ".cache/daymet");
 const ISD_CACHE = join(ROOT, ".cache/isd");
 const ANCHORS_PATH = join(ROOT, "data/climate-v2/anchors.json");
-const OUT_PATH = join(ROOT, "data/climate-v2/stations/humidity-bias-diagnostics.json");
+const OUT_PATH = arg("--out") ?? join(ROOT, "data/climate-v2/stations/humidity-bias-diagnostics.json");
 const ISD_HISTORY = "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv";
 // NCEI's isd-lite path now answers with a 301 to an HTML index page (round 23); the files live on
 // NOAA's open-data mirror. A download that is not gzip is never cached (see isGzip).
 const ISD_LITE = "https://noaa-isd-pds.s3.amazonaws.com/isd-lite/data";
-const FIRST_YEAR = 2011;
+const FIRST_YEAR = Number(arg("--first-year") ?? 2011);
 const LAST_YEAR = 2025;
-const MAX_CANDIDATES = 3;
-const MAX_ELEVATION_DELTA_M = 300;
+const MAX_CANDIDATES = Number(arg("--candidates") ?? 3);
+const BREAK_YEAR = arg("--break-year") ? Number(arg("--break-year")) : null;
+/** 750 for a reviewed regional station; see docs/CLIMATE-DATA-V2.md for the check behind it. */
+const MAX_ELEVATION_DELTA_M = Number(arg("--max-elevation-delta") ?? 300);
 /** Vapour pressure falls off with height roughly as exp(−z / 2.5 km). */
 const VAPOUR_SCALE_HEIGHT_M = 2500;
 /** A station day needs this many dew points (synoptic stations report 3-hourly). */
 const MIN_DAY_OBS = 4;
 /** Months need this many paired days (≈ 5 years) to report a ratio. */
-const MIN_MONTH_DAYS = 150;
+const MIN_MONTH_DAYS = Number(arg("--min-month-days") ?? 150);
 /** A year counts as usable with this many paired days. */
 const MIN_YEAR_DAYS = 150;
 
@@ -249,7 +257,7 @@ async function main() {
   const history = await cachedBytes(ISD_HISTORY, "isd-history.csv");
   if (!history) throw new Error("Could not download the ISD station history");
   const stations = parseHistory(history.toString("utf8")).filter(
-    s => s.begin <= (LAST_YEAR - 7) * 10_000 + 101 && s.end >= (FIRST_YEAR + 7) * 10_000 + 101,
+    s => s.begin <= (LAST_YEAR - 7) * 10_000 + 101 && s.end >= (Math.max(FIRST_YEAR, 2011) + 7) * 10_000 + 101,
   );
 
   const results = await mapPool(anchors, 6, async anchor => {
@@ -286,6 +294,14 @@ async function main() {
         distanceKm: Math.round(c.km * 10) / 10,
         elevationDeltaM: Math.round(c.dz),
         ...stats,
+        ...(BREAK_YEAR
+          ? {
+              periods: [
+                { fromYear: 1991, toYear: BREAK_YEAR - 1, ...compare(daymet.rows.filter(r => r.year < BREAK_YEAR), days, vpScale) },
+                { fromYear: BREAK_YEAR, toYear: LAST_YEAR, ...compare(daymet.rows.filter(r => r.year >= BREAK_YEAR), days, vpScale) },
+              ],
+            }
+          : {}),
       });
     }
     const best = candidates.find(c => c.usableYears >= 5);

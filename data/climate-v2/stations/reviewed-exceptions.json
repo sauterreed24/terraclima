@@ -31,10 +31,10 @@
       "notes": "Owens Valley floor vs Sierra-adjacent pixel effects; winter low and precip outliers vs authored."
     },
     "real-catorce-mx": {
-      "status": "reviewed-exception",
+      "status": "grid-only",
       "stations": [],
-      "exceptionReason": "authored-blend-divergence",
-      "notes": "High desert pueblo: authored Tier C blend vs Daymet 1 km (~4°C summer high, ~34% precip). Mexico SMN station validation pending; Daymet retained as cross-border truth."
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "No representative station: the nearest gauges stand about 400 m or more below the town, and no dew-point station lies within 150 km. The grid's afternoons turn about 3.6 °C cooler after 2012, which no station confirms, and its dry-season humidity is probably too low."
     },
     "ensenada-mx": {
       "status": "reviewed-exception",
@@ -130,6 +130,12 @@
       "status": "grid-only",
       "stations": [],
       "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 3 m above the site elevation."
+    },
+    "puerto-escondido-mx": {
+      "status": "grid-only",
+      "stations": [],
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "The grid loses 40 % of its rain after about 2012, as it does wherever its Mexican stations stopped reporting, and no gauge with a usable record lies within 30 km. Rainfall is probably too low; treat it as a minimum."
     }
   }
 }

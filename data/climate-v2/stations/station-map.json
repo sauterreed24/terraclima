@@ -469,27 +469,6 @@
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
     },
-    "alamos-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00026053",
-          "name": "MINAS NUEVAS",
-          "lat": 27.05,
-          "lon": -109,
-          "elevationM": 479.8,
-          "distanceKm": 6.8,
-          "elevationDeltaM": 74,
-          "usableYears": 22,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.5
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00026053 (MINAS NUEVAS, 6.8 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 15 %. No correction needed; grid values shown."
-    },
     "anchorage-ak": {
       "status": "validated",
       "stations": [
@@ -573,27 +552,6 @@
         "annualTempMaeC": 0.4
       },
       "notes": "Daymet grid checked against GHCN-Daily USW00013904 (AUSTIN BERGSTROM INTL AP, 11.1 km, 31 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
-    },
-    "bacalar-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00023049",
-          "name": "I.N.I.ARROYO CAECHET",
-          "lat": 18.5667,
-          "lon": -88.45,
-          "elevationM": 25.9,
-          "distanceKm": 13.8,
-          "elevationDeltaM": 16,
-          "usableYears": 20,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.8
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00023049 (I.N.I.ARROYO CAECHET, 13.8 km, 20 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 4 %. No correction needed; grid values shown."
     },
     "banff-ab": {
       "status": "validated",
@@ -1057,27 +1015,6 @@
       },
       "notes": "Daymet grid checked against GHCN-Daily CAN01142160 (CRESTON, 0.3 km, 31 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 9 %. No correction needed; grid values shown."
     },
-    "cuernavaca-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00017004",
-          "name": "CUERNAVACA (DGE)",
-          "lat": 18.9167,
-          "lon": -99.2333,
-          "elevationM": 1510,
-          "distanceKm": 0.2,
-          "elevationDeltaM": 0,
-          "usableYears": 22,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.7
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00017004 (CUERNAVACA (DGE), 0.2 km, 22 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 11 %. No correction needed; grid values shown."
-    },
     "cypress-hills-sk": {
       "status": "validated",
       "stations": [
@@ -1372,27 +1309,6 @@
       },
       "notes": "Daymet grid checked against GHCN-Daily CAN08101925 (GRAND MANAN SAR CS, 4.3 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 4 %. No correction needed; grid values shown."
     },
-    "guanajuato-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00011094",
-          "name": "GUANAJUATO (DGE)",
-          "lat": 21,
-          "lon": -101.25,
-          "elevationM": 1994.9,
-          "distanceKm": 2.2,
-          "elevationDeltaM": -5,
-          "usableYears": 21,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.9
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00011094 (GUANAJUATO (DGE), 2.2 km, 21 overlapping years): monthly temperatures agree within 0.9 °C on average, precipitation within 10 %. No correction needed; grid values shown."
-    },
     "highlands-nc": {
       "status": "validated",
       "stations": [
@@ -1497,27 +1413,6 @@
         "annualTempMaeC": 0.1
       },
       "notes": "Daymet grid checked against GHCN-Daily USW00012836 (KEY W INTL AP, 2.5 km, 35 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 6 %. No correction needed; grid values shown."
-    },
-    "la-paz-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00003074",
-          "name": "LA PAZ (DGE)",
-          "lat": 24.1333,
-          "lon": -110.3333,
-          "elevationM": 15.8,
-          "distanceKm": 2.3,
-          "elevationDeltaM": 6,
-          "usableYears": 22,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.7
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00003074 (LA PAZ (DGE), 2.3 km, 22 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown."
     },
     "lander-sinks-canyon-wy": {
       "status": "validated",
@@ -2191,48 +2086,6 @@
       },
       "notes": "Daymet grid checked against GHCN-Daily CAN0615EMR7 (MOUNTAINVIEW, 12.8 km, 27 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
     },
-    "puerto-vallarta-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00018030",
-          "name": "SAN JOSE VALLE",
-          "lat": 20.7333,
-          "lon": -105.2167,
-          "elevationM": 19.8,
-          "distanceKm": 8.9,
-          "elevationDeltaM": 10,
-          "usableYears": 22,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 1.0
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00018030 (SAN JOSE VALLE, 8.9 km, 22 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 19 %. No correction needed; grid values shown."
-    },
-    "queretaro-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00022027",
-          "name": "E.T.A. 128 CARRILLO",
-          "lat": 20.6,
-          "lon": -100.4333,
-          "elevationM": 1805.9,
-          "distanceKm": 4.7,
-          "elevationDeltaM": -14,
-          "usableYears": 21,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.8
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00022027 (E.T.A. 128 CARRILLO, 4.7 km, 21 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 2 %. No correction needed; grid values shown."
-    },
     "rapid-city-sd": {
       "status": "validated",
       "stations": [
@@ -2295,27 +2148,6 @@
         "annualTempMaeC": 0.5
       },
       "notes": "Daymet grid checked against GHCN-Daily CAN01016995 (SALTSPRING ST MARY'S L, 4.9 km, 30 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 2 %. No correction needed; grid values shown."
-    },
-    "san-miguel-de-allende-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00011033",
-          "name": "LA BEGOA",
-          "lat": 20.8333,
-          "lon": -100.8167,
-          "elevationM": 1849.8,
-          "distanceKm": 11.8,
-          "elevationDeltaM": -60,
-          "usableYears": 22,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.5
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00011033 (LA BEGOA, 11.8 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 3 %. No correction needed; grid values shown."
     },
     "santa-fe-nm": {
       "status": "validated",
@@ -2778,48 +2610,6 @@
         "annualTempMaeC": 0.5
       },
       "notes": "Daymet grid checked against GHCN-Daily CAN08202810 (KENTVILLE CDA CS, 9.8 km, 29 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 11 %. No correction needed; grid values shown."
-    },
-    "xalapa-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00030452",
-          "name": "BRIONES",
-          "lat": 19.5,
-          "lon": -96.9333,
-          "elevationM": 1348.7,
-          "distanceKm": 5.4,
-          "elevationDeltaM": -78,
-          "usableYears": 20,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 0.8
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00030452 (BRIONES, 5.4 km, 20 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
-    },
-    "xilitla-mx": {
-      "status": "validated",
-      "stations": [
-        {
-          "network": "GHCNd",
-          "stationId": "MXN00024105",
-          "name": "XILITLA",
-          "lat": 21.3833,
-          "lon": -98.9833,
-          "elevationM": 675.7,
-          "distanceKm": 0.9,
-          "elevationDeltaM": 76,
-          "usableYears": 20,
-          "monthCompletenessMin": 0.8
-        }
-      ],
-      "bias": {
-        "annualTempMaeC": 1.0
-      },
-      "notes": "Daymet grid checked against GHCN-Daily MXN00024105 (XILITLA, 0.9 km, 20 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
     }
   }
 }

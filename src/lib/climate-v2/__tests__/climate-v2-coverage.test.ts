@@ -92,7 +92,8 @@ describe("Climate Data V2 coverage", () => {
     const validated = Object.values(byId).filter(r => r.validation.status === "validated");
     expect(validated.length).toBeGreaterThan(40);
     for (const rec of validated) {
-      expect(rec.validation.stations.length, rec.placeId).toBe(1);
+      // One station, or two where the rain gauge is not the temperature station (Querétaro).
+      expect([1, 2], rec.placeId).toContain(rec.validation.stations.length);
       expect(rec.validation.stations[0]!.distanceKm, rec.placeId).toBeLessThanOrEqual(15);
       // Either the grid was corrected to the station, or the station agreed with
       // the grid closely enough that no correction applies and the record says so.

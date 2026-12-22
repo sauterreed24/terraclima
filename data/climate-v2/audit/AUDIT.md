@@ -1,6 +1,6 @@
 # Climate Data V2 Audit Report
 
-Generated: 2026-12-22T21:51:12.206Z
+Generated: 2026-12-22T22:33:40.928Z
 
 ## Coverage
 - Authored places: 275
@@ -8,13 +8,13 @@ Generated: 2026-12-22T21:51:12.206Z
 - Missing: none
 
 ## Validation status
-- validated: 209
-- grid-only: 48
-- reviewed-exception: 18
+- validated: 189
+- grid-only: 38
+- reviewed-exception: 48
 
 ## Shadow diff (authored vs Daymet 1996–2025)
 - Temperature outliers (|Δ| > 2°C annual high or low): **67**
-- Precipitation outliers (|bias| > 30%): **17**
+- Precipitation outliers (|bias| > 30%): **18**
 - Elevation outliers (|Δ| > 250 m): **0**
 
 Large differences are a **review queue**, not automatic proof either value is wrong.

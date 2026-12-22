@@ -25,7 +25,7 @@ const correction: StationCorrection = {
   reason: "Cold-air pool.",
   tmaxDeltaC: [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
   tminDeltaC: [-4, -3, -2, -1, 0, 0, 0, 0, 0, -1, -2, -3],
-  precipRatio: 0.75,
+  precipRatio: 0.8,
 };
 
 describe("station correction", () => {
@@ -41,7 +41,7 @@ describe("station correction", () => {
       expect(after.tempHighC[m]).toBeCloseTo(before.tempHighC[m]! + correction.tmaxDeltaC![m]!, 5);
       expect(after.tempLowC[m]).toBeCloseTo(before.tempLowC[m]! + correction.tminDeltaC![m]!, 5);
     }
-    expect(after.annualPrecipMm).toBeCloseTo(before.annualPrecipMm * 0.75, 0);
+    expect(after.annualPrecipMm).toBeCloseTo(before.annualPrecipMm * 0.8, 0);
     // Derived daily indices follow the corrected days: colder nights, more frost.
     expect(after.frostDays!).toBeGreaterThanOrEqual(before.frostDays!);
   });
@@ -73,7 +73,7 @@ describe("station correction", () => {
     const v = stationValidation(correction);
     expect(v.status).toBe("validated");
     expect(v.stations[0]!.stationId).toBe("USC00000001");
-    expect(v.bias?.annualPrecipBiasPct).toBeCloseTo(33.3, 1);
+    expect(v.bias?.annualPrecipBiasPct).toBeCloseTo(25, 1);
     expect(v.notes).toContain("temperature and precipitation corrected to GHCN-Daily USC00000001");
   });
 
@@ -97,6 +97,79 @@ describe("station correction", () => {
     expect(() => validateStationCorrection("x", { ...coastal, regionalStandIn: true, precipRatio: 0.9 })).toThrow();
   });
 
+  const ones = Array(12).fill(1) as number[];
+  const zeros = Array(12).fill(0) as number[];
+  const halfThenDouble: StationCorrection = {
+    station: correction.station,
+    reason: "Grid breaks in 2013.",
+    precipPeriods: [
+      { fromYear: 1991, toYear: 2012, monthlyRatio: ones, gaugeYears: 20, gaugeMm: 730, gridMm: 730 },
+      { fromYear: 2013, toYear: 2025, monthlyRatio: ones.map((_, m) => (m < 6 ? 4 : 2)), gaugeYears: 10, gaugeMm: 1100, gridMm: 365 },
+    ],
+    tempPeriods: [
+      { fromYear: 1991, toYear: 2012, tmaxDeltaC: ones, tminDeltaC: zeros, pairedDaysMin: 500 },
+      { fromYear: 2013, toYear: 2025, tmaxDeltaC: ones.map(() => -5), tminDeltaC: ones, pairedDaysMin: 300 },
+    ],
+  };
+
+  it("applies each period's own monthly ratios and differences, and leaves years outside them alone", () => {
+    const c = { ...halfThenDouble, precipPeriods: halfThenDouble.precipPeriods!.slice(1) };
+    expect(() => validateStationCorrection("x", c)).not.toThrow();
+    for (const row of applyStationCorrection(syntheticYears(2011, 2014), c)) {
+      const late = row.year >= 2013;
+      expect(row.prcp).toBe(!late ? 2 : row.yday <= 181 ? 8 : row.yday > 182 ? 4 : row.prcp);
+      expect(row.tmax).toBe(late ? 5 : 11);
+      expect(row.tmin).toBe(late ? -1 : -2);
+    }
+  });
+
+  it("does not call rainfall validated after a large, thin, drift-only or doubtful correction", () => {
+    const periods = (gaugeMm: number, gaugeYears: number) => ({
+      station: correction.station,
+      reason: "x",
+      precipPeriods: [{ fromYear: 1991, toYear: 2025, monthlyRatio: ones, gaugeYears, gaugeMm, gridMm: 1000 }],
+    });
+    expect(stationValidation(periods(1200, 20)).status).toBe("validated");
+    expect(stationValidation(periods(1500, 20)).exceptionReason).toBe("large-precipitation-correction");
+    expect(stationValidation(periods(700, 20)).exceptionReason).toBe("large-precipitation-correction");
+    expect(stationValidation(periods(1200, 6)).exceptionReason).toBe("short-gauge-record");
+    const drift = { ...periods(1200, 20), driftGauges: [{ stationId: "A", name: "A", distanceKm: 9, elevationDeltaM: 0, gaugeYears: [15, 9], annualRatio: [1, 2] }] };
+    expect(stationValidation(drift).exceptionReason).toBe("precipitation-drift-only");
+    const doubtful = { ...periods(1200, 20), precipDoubt: { level: "low" as const, note: "No gauge." } };
+    expect(stationValidation(doubtful).status).toBe("grid-only");
+    expect(stationValidation({ ...correction, precipRatio: 0.65 }).status).toBe("reviewed-exception");
+    expect(stationValidation({ ...correction, precipRatio: 0.8 }).status).toBe("validated");
+  });
+
+  it("rejects overlapping periods, mixed fields and far gauges", () => {
+    const [early, late] = halfThenDouble.precipPeriods!;
+    expect(() => validateStationCorrection("x", { ...halfThenDouble, precipPeriods: [early!, { ...late!, fromYear: 2010 }] })).toThrow(/overlapping/);
+    expect(() => validateStationCorrection("x", { ...halfThenDouble, precipRatio: 1.2 })).toThrow(/not both/);
+    expect(() => validateStationCorrection("x", { ...halfThenDouble, precipPeriods: [{ ...early!, monthlyRatio: [1] }] })).toThrow(/12 ratios/);
+    expect(() => validateStationCorrection("x", { ...halfThenDouble, precipStation: { ...correction.station, distanceKm: 18 } })).toThrow(/rain gauge/);
+  });
+
+  it("names an SMN station and a separate rain gauge in the receipt", () => {
+    const v = stationValidation({ ...halfThenDouble, station: { ...correction.station, network: "SMN" }, precipStation: { ...correction.station, network: "SMN", stationId: "MXN00000002", name: "GAUGE" } });
+    expect(v.stations.map(s => s.stationId)).toEqual(["USC00000001", "MXN00000002"]);
+    expect(v.notes).toContain("SMN station USC00000001");
+    expect(v.notes).toContain("to SMN station MXN00000002 (GAUGE");
+  });
+
+  it("fits every place in the reviewed break plan", () => {
+    const read = (f: string) => JSON.parse(readFileSync(new URL(`../../../data/climate-v2/stations/${f}`, import.meta.url), "utf8"));
+    const plans = read("grid-breaks.json").plans as Record<string, { rain?: { method: string }; temperature?: unknown }>;
+    const corrections = (read("station-bias.json") as StationCorrectionFile).corrections;
+    for (const [id, plan] of Object.entries(plans)) {
+      const c = corrections[id]!;
+      expect(Boolean(c.precipPeriods), id).toBe(Boolean(plan.rain));
+      expect(Boolean(c.tempPeriods), id).toBe(Boolean(plan.temperature));
+      expect(Boolean(c.driftGauges), id).toBe(plan.rain?.method === "drift");
+      // Each period reproduces its gauge: the ratios keep the gauge's total.
+      for (const p of c.precipPeriods ?? []) if (p.gaugeMm) expect(p.gaugeMm / p.gridMm!, id).toBeGreaterThan(0.4);
+    }
+  });
+
   it("keeps the reviewed corrections file well-formed", () => {
     const file = JSON.parse(
       readFileSync(new URL("../../../data/climate-v2/stations/station-bias.json", import.meta.url), "utf8"),
@@ -107,7 +180,7 @@ describe("station correction", () => {
       const c = file.corrections[id]!;
       expect(() => validateStationCorrection(id, c)).not.toThrow();
       // A regional stand-in (precipitation only) or a coastal stand-in may sit up to 30 km away.
-      expect(c.station.distanceKm, id).toBeLessThanOrEqual(c.regionalStandIn || c.coastalStandIn ? 30 : 15);
+      expect(c.station.distanceKm, id).toBeLessThanOrEqual(c.regionalStandIn || c.coastalStandIn || c.driftGauges ? 30 : 15);
       // Within 100 m of the climate anchor, or of the place's published elevation when the
       // anchor's terrain sample sits off the town (Alta: Wikipedia's point samples 2,840 m on the
       // hillside; the town is published at 2,600 m and its station stands at 2,655 m).

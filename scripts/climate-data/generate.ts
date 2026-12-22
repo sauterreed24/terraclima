@@ -29,6 +29,7 @@ import {
 } from "./lib/humidity-correction";
 import {
   applyStationCorrection,
+  networkLabel,
   stationValidation,
   validateStationCorrection,
   type StationCorrectionFile,
@@ -215,7 +216,7 @@ async function main(): Promise<void> {
       ? stationValidation(correction)
       : resolveValidation(anchor.id, anchor.tier, stationMap, exceptions);
     const corrected = correction
-      ? `, bias-corrected month by month to GHCN-Daily ${correction.station.stationId} (${correction.station.name})`
+      ? `, bias-corrected month by month to ${networkLabel(correction.station)} ${correction.station.stationId} (${correction.station.name})`
       : "";
     const provenance: ClimateMetricProvenance[] = [
       ...metricProvenance(
@@ -281,7 +282,7 @@ async function main(): Promise<void> {
       validation,
       climateDataConfidence: climateDataConfidence(
         validation,
-        correction?.tmaxDeltaC ? (correction.station.elevationDeltaM ?? 0) : elevDelta,
+        correction?.tmaxDeltaC || correction?.tempPeriods ? (correction.station.elevationDeltaM ?? 0) : elevDelta,
       ),
       projection: {
         product: "NASA NEX-GDDP-CMIP6",

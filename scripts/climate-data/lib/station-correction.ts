@@ -15,8 +15,33 @@ import type { ClimateStationRef, ClimateValidation } from "../../../src/lib/clim
 import { daymetYdayToMonthIndex } from "./calendar";
 import type { DaymetDailyRow } from "./daymet-parse";
 
+type StationRef = Omit<ClimateStationRef, "monthCompletenessMin"> & { name: string };
+
+/** One stretch of years with its own twelve precipitation ratios (station ÷ grid). */
+export interface PrecipPeriod {
+  fromYear: number;
+  toYear: number;
+  monthlyRatio: number[];
+  /** Gauge years behind the thinnest calendar month. */
+  gaugeYears: number;
+  /** Gauge and grid annual totals over the same days, mm. */
+  gaugeMm?: number;
+  gridMm?: number;
+  /** Years after the gauge closed, held at the corrected mean of the period before. */
+  basis?: "held-at-gauge-level";
+}
+
+/** One stretch of years with its own monthly temperature differences (station minus grid). */
+export interface TempPeriod {
+  fromYear: number;
+  toYear: number;
+  tmaxDeltaC: number[];
+  tminDeltaC: number[];
+  pairedDaysMin: number;
+}
+
 export interface StationCorrection {
-  station: Omit<ClimateStationRef, "monthCompletenessMin"> & { name: string };
+  station: StationRef;
   reason: string;
   /** Station minus grid, °C, Jan..Dec. */
   tmaxDeltaC?: number[];
@@ -42,6 +67,22 @@ export interface StationCorrection {
    * (Mendocino against Fort Bragg 5 N, round 18).
    */
   coastalStandIn?: boolean;
+  /**
+   * For a grid that breaks part-way through the record: its own twelve ratios
+   * or differences before and after the break. Fitted by period-bias.py from
+   * the reviewed plan in grid-breaks.json; replaces the whole-record fields.
+   */
+  precipPeriods?: PrecipPeriod[];
+  tempPeriods?: TempPeriod[];
+  /** The rain gauge, where it is not the temperature station. */
+  precipStation?: StationRef;
+  /**
+   * Gauges within 30 km that show the grid's change at the break. Then only
+   * that change is repaired and the place keeps the grid's own level.
+   */
+  driftGauges?: Array<{ stationId: string; name: string; distanceKm: number; elevationDeltaM: number; gaugeYears: number[]; annualRatio: number[] }>;
+  /** Rainfall stays doubtful whatever was corrected; caps the confidence. */
+  precipDoubt?: { level: "moderate" | "low"; note: string };
 }
 
 export interface StationCorrectionFile {
@@ -58,7 +99,54 @@ function assertMonthly(values: number[] | undefined, label: string): void {
   }
 }
 
+/** Validated allows a precipitation bias of at most 30 % (docs/CLIMATE-DATA-V2.md, "Validation"). */
+const MAX_VALIDATED_PRECIP_BIAS = 0.3;
+/** Fewer gauge years than this behind any month of a period is a thin record. */
+const THIN_GAUGE_YEARS = 8;
+
+const biasTooLarge = (ratio: number) => Math.abs(1 / ratio - 1) > MAX_VALIDATED_PRECIP_BIAS;
+
+/** Why a corrected place cannot be called validated on its rainfall, or undefined. */
+export function precipExceptionReason(c: StationCorrection): string | undefined {
+  if (c.precipDoubt) return "precipitation-doubtful";
+  if (c.driftGauges) return "precipitation-drift-only";
+  if (c.precipRatio !== undefined && biasTooLarge(c.precipRatio)) return "large-precipitation-correction";
+  for (const p of c.precipPeriods ?? []) {
+    if (p.basis || p.gaugeYears < THIN_GAUGE_YEARS) return "short-gauge-record";
+    if (p.gaugeMm !== undefined && p.gridMm !== undefined && biasTooLarge(p.gaugeMm / p.gridMm)) return "large-precipitation-correction";
+  }
+  return undefined;
+}
+
+function assertPeriods(placeId: string, periods: Array<{ fromYear: number; toYear: number }>): void {
+  periods.forEach((p, i) => {
+    const next = periods[i + 1];
+    if (!Number.isInteger(p.fromYear) || !Number.isInteger(p.toYear) || p.toYear < p.fromYear || (next && next.fromYear <= p.toYear)) {
+      throw new Error(`${placeId}: correction periods must be whole years, in order and not overlapping`);
+    }
+  });
+}
+
 export function validateStationCorrection(placeId: string, c: StationCorrection): void {
+  if (c.precipPeriods && c.precipRatio !== undefined) throw new Error(`${placeId}: give precipPeriods or precipRatio, not both`);
+  if (c.tempPeriods && c.tmaxDeltaC) throw new Error(`${placeId}: give tempPeriods or tmaxDeltaC, not both`);
+  assertPeriods(placeId, c.precipPeriods ?? []);
+  assertPeriods(placeId, c.tempPeriods ?? []);
+  for (const p of c.precipPeriods ?? []) {
+    if (p.monthlyRatio.length !== 12 || p.monthlyRatio.some(v => !Number.isFinite(v) || v < 0.1 || v > 12)) {
+      throw new Error(`${placeId}: monthlyRatio needs 12 ratios within 0.1–12`);
+    }
+  }
+  for (const p of c.tempPeriods ?? []) {
+    // A break in the grid can exceed the ±8 °C of a whole-record difference (Creel nights and afternoons).
+    if ([p.tmaxDeltaC, p.tminDeltaC].some(d => d.length !== 12 || d.some(v => !Number.isFinite(v) || Math.abs(v) > 10))) {
+      throw new Error(`${placeId}: tempPeriods need 12 finite monthly deltas within ±10°C`);
+    }
+  }
+  if (c.precipStation && !(c.precipStation.distanceKm <= (c.driftGauges ? 30 : 15))) {
+    throw new Error(`${placeId}: rain gauge ${c.precipStation.distanceKm} km away`);
+  }
+  for (const g of c.driftGauges ?? []) if (!(g.distanceKm <= 30)) throw new Error(`${placeId}: drift gauge ${g.name} beyond 30 km`);
   assertMonthly(c.tmaxDeltaC, `${placeId} tmaxDeltaC`);
   assertMonthly(c.tminDeltaC, `${placeId} tminDeltaC`);
   if ((c.tmaxDeltaC === undefined) !== (c.tminDeltaC === undefined)) {
@@ -67,7 +155,8 @@ export function validateStationCorrection(placeId: string, c: StationCorrection)
   if (c.regionalStandIn && (c.tmaxDeltaC !== undefined || c.precipRatio === undefined)) {
     throw new Error(`${placeId}: a regional stand-in corrects precipitation only`);
   }
-  const maxKm = c.regionalStandIn || c.coastalStandIn ? 30 : 15;
+  const driftOnly = c.driftGauges && !c.tmaxDeltaC && !c.tempPeriods;
+  const maxKm = c.regionalStandIn || c.coastalStandIn || driftOnly ? 30 : 15;
   if (!(c.station.distanceKm <= maxKm)) {
     throw new Error(`${placeId}: station ${c.station.distanceKm} km away; at most ${maxKm} km`);
   }
@@ -86,7 +175,7 @@ export function validateStationCorrection(placeId: string, c: StationCorrection)
   if (c.precipFromYear !== undefined && (c.precipRatio === undefined || !Number.isInteger(c.precipFromYear))) {
     throw new Error(`${placeId}: precipFromYear needs a precipRatio and a whole year`);
   }
-  if (c.tmaxDeltaC === undefined && c.precipRatio === undefined) {
+  if (!c.tmaxDeltaC && c.precipRatio === undefined && !c.precipPeriods && !c.tempPeriods) {
     throw new Error(`${placeId}: correction changes nothing`);
   }
 }
@@ -95,8 +184,10 @@ export function validateStationCorrection(placeId: string, c: StationCorrection)
 export function applyStationCorrection(rows: DaymetDailyRow[], c: StationCorrection): DaymetDailyRow[] {
   return rows.map(row => {
     const m = daymetYdayToMonthIndex(row.year, row.yday);
-    let tmax = row.tmax + (c.tmaxDeltaC?.[m] ?? 0);
-    let tmin = row.tmin + (c.tminDeltaC?.[m] ?? 0);
+    const inPeriod = (p: { fromYear: number; toYear: number }) => row.year >= p.fromYear && row.year <= p.toYear;
+    const temp = c.tempPeriods?.find(inPeriod) ?? c;
+    let tmax = row.tmax + (temp.tmaxDeltaC?.[m] ?? 0);
+    let tmin = row.tmin + (temp.tminDeltaC?.[m] ?? 0);
     if (tmin > tmax) {
       // Opposite-signed deltas on a near-isothermal day: keep the day's mean.
       const mid = (tmax + tmin) / 2;
@@ -104,31 +195,46 @@ export function applyStationCorrection(rows: DaymetDailyRow[], c: StationCorrect
       tmin = mid;
     }
     const scalePrecip = c.precipFromYear === undefined || row.year >= c.precipFromYear;
-    return { ...row, tmax, tmin, prcp: scalePrecip ? row.prcp * (c.precipRatio ?? 1) : row.prcp };
+    const ratio = c.precipPeriods ? (c.precipPeriods.find(inPeriod)?.monthlyRatio[m] ?? 1) : scalePrecip ? (c.precipRatio ?? 1) : 1;
+    return { ...row, tmax, tmin, prcp: row.prcp * ratio };
   });
 }
 
 const round1 = (n: number) => Math.round(n * 10) / 10;
 
+export const networkLabel = (s: { network: string }) => (s.network === "SMN" ? "SMN station" : "GHCN-Daily");
+const years = (p: { fromYear: number; toYear: number }) => `${p.fromYear}–${p.toYear}`;
+
 /** Validation receipt for a corrected place. */
 export function stationValidation(c: StationCorrection): ClimateValidation {
   const parts: string[] = [];
-  const temps = [...(c.tmaxDeltaC ?? []), ...(c.tminDeltaC ?? [])];
-  if (temps.length) parts.push("temperature");
+  const temps = c.tempPeriods
+    ? c.tempPeriods.flatMap(p => [...p.tmaxDeltaC, ...p.tminDeltaC])
+    : [...(c.tmaxDeltaC ?? []), ...(c.tminDeltaC ?? [])];
+  if (temps.length) parts.push(c.tempPeriods && c.tempPeriods.length > 1 ? `temperature (${c.tempPeriods.map(years).join(" and ")} separately)` : "temperature");
   if (c.precipRatio !== undefined) parts.push(c.precipFromYear === undefined ? "precipitation" : `precipitation from ${c.precipFromYear}`);
+  if (c.precipPeriods && !c.precipStation) parts.push(`precipitation month by month (${c.precipPeriods.map(years).join(", ")})`);
+  const standIn = c.regionalStandIn ? "regional-stand-in" : c.coastalStandIn ? "coastal-stand-in" : undefined;
+  // A stand-in is a neighbour's gauge, not the place's own record, so it does not earn "validated"
+  // (and with it high data confidence). Neither does rainfall that needed a large correction, rests
+  // on few gauge years or stays doubtful.
+  const exceptionReason = standIn ?? precipExceptionReason(c);
+  const rain = c.precipStation;
   return {
-    // A stand-in is a neighbour's gauge, not the place's own record, so it
-    // does not earn "validated" (and with it high data confidence).
-    status: c.regionalStandIn || c.coastalStandIn ? "reviewed-exception" : "validated",
-    ...(c.regionalStandIn ? { exceptionReason: "regional-stand-in" } : {}),
-    ...(c.coastalStandIn ? { exceptionReason: "coastal-stand-in" } : {}),
-    stations: [{ ...c.station, monthCompletenessMin: 0.8 }],
+    status: c.precipDoubt?.level === "low" ? "grid-only" : exceptionReason ? "reviewed-exception" : "validated",
+    ...(exceptionReason ? { exceptionReason } : {}),
+    stations: [c.station, ...(rain ? [rain] : [])].map(s => ({ ...s, monthCompletenessMin: 0.8 })),
     bias: {
       ...(temps.length ? { annualTempMaeC: round1(temps.reduce((a, v) => a + Math.abs(v), 0) / temps.length) } : {}),
       ...(c.precipRatio !== undefined && c.precipFromYear === undefined ? { annualPrecipBiasPct: round1((1 / c.precipRatio - 1) * 100) } : {}),
     },
     notes:
-      `Daymet ${parts.join(" and ")} corrected to GHCN-Daily ${c.station.stationId} (${c.station.name}, ` +
-      `${c.station.distanceKm} km, ${c.station.usableYears} overlapping years): ${c.reason}`,
+      `Daymet ${parts.join(" and ")} corrected to ${networkLabel(c.station)} ${c.station.stationId} (${c.station.name}, ` +
+      `${c.station.distanceKm} km, ${c.station.usableYears} overlapping years)` +
+      (rain && c.precipPeriods
+        ? `; precipitation month by month (${c.precipPeriods.map(years).join(", ")}) to ${networkLabel(rain)} ${rain.stationId} (${rain.name}, ${rain.distanceKm} km)`
+        : "") +
+      (c.driftGauges ? `; only the grid's change at the break is repaired, from ${c.driftGauges.length} gauge${c.driftGauges.length > 1 ? "s" : ""} within 30 km` : "") +
+      `: ${c.reason}${c.precipDoubt ? ` ${c.precipDoubt.note}` : ""}`,
   };
 }

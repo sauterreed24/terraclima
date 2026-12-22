@@ -6,7 +6,8 @@
   "Selection: a GHCN-Daily station within 15 km and 100 m of elevation of the climate anchor with at least 15 usable years (11 for Marfa), a material gap (mean |ΔT| ≥ 1.2°C, a month ≥ 2°C, or rainfall off by more than 20%), and no disagreeing nearby station. Mexican and other places where nearby stations disagree keep the uncorrected grid.",
   "precipFromYear limits the precipitation ratio to the years after a grid lost the station it tracked: Whitehorse matched Whitehorse A until 2012, then drifted half again too wet against its successor gauge, Whitehorse Auto (per-year paired totals in the diagnostics). Palenque (from 2012) is the second case: its grid cell lost the town’s SMN gauge and fell to about half its former rain.",
   "Lone Pine is a reviewed regional stand-in (regionalStandIn): it has no long-record gauge of its own, and Independence, 25 km up the same Owens Valley floor, is the nearest. A stand-in may sit up to 30 km away, must be within 100 m of elevation, and corrects precipitation only. Independence measures 139 mm a year and Bishop Airport, farther up the valley, 133 mm; the uncorrected grid gave Lone Pine 255 mm.",
-  "Night-only corrections (tmaxDeltaC all zero) are used where the frost season is wrong but afternoons agree with the grid or two stations disagree about them: Ojai, Jackson, Prescott and Port Townsend. A monthly mean shift cannot reproduce the coldest still nights, so the frost-free season still runs longer than the station’s own where cold air pools (Ojai 267 against 235 days, Jackson 77 against about 46)."
+  "Night-only corrections (tmaxDeltaC all zero) are used where the frost season is wrong but afternoons agree with the grid or two stations disagree about them: Ojai, Jackson, Prescott and Port Townsend. A monthly mean shift cannot reproduce the coldest still nights, so the frost-free season still runs longer than the station’s own where cold air pools (Ojai 267 against 235 days, Jackson 77 against about 46).",
+  "Entries with precipPeriods or tempPeriods are fitted by scripts/climate-data/period-bias.py from the reviewed plan in grid-breaks.json; do not edit their figures by hand."
  ],
  "period": "1991-2025",
  "corrections": {
@@ -1007,10 +1008,73 @@
     "elevationM": 673.6,
     "distanceKm": 1.4,
     "elevationDeltaM": 4,
-    "usableYears": 29
+    "usableYears": 30
    },
-   "reason": "Town station; the grid overstates precipitation in the Coast Mountains' lee.",
-   "precipRatio": 0.69
+   "reason": "Town station; the grid overstates precipitation in the Coast Mountains' lee, and more so from about 2013. The gauge stopped in 2021 and the grid then doubled its precipitation, with no gauge to correct it: 2021–2025 are left out of the precipitation normal, which rests on 25 years.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "monthlyRatio": [
+      0.77,
+      0.79,
+      0.83,
+      0.78,
+      0.87,
+      0.89,
+      0.89,
+      0.82,
+      0.81,
+      0.77,
+      0.68,
+      0.73
+     ],
+     "gaugeYears": 19,
+     "gaugeMm": 377,
+     "gridMm": 477
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2020,
+     "monthlyRatio": [
+      0.61,
+      0.52,
+      0.62,
+      0.57,
+      0.68,
+      0.69,
+      0.64,
+      0.61,
+      0.56,
+      0.47,
+      0.57,
+      0.51
+     ],
+     "gaugeYears": 8,
+     "gaugeMm": 345,
+     "gridMm": 597
+    },
+    {
+     "fromYear": 2021,
+     "toYear": 2025,
+     "monthlyRatio": [
+      0.25,
+      0.23,
+      0.17,
+      0.27,
+      0.28,
+      0.43,
+      0.4,
+      0.44,
+      0.23,
+      0.17,
+      0.37,
+      0.25
+     ],
+     "gaugeYears": 0,
+     "basis": "held-at-gauge-level"
+    }
+   ]
   },
   "fernie-elk-valley-bc": {
    "station": {
@@ -1123,7 +1187,18 @@
     "elevationDeltaM": 0,
     "usableYears": 16
    },
-   "reason": "Churchill airport station; Hudson Bay keeps early summer cooler than the grid.",
+   "reason": "The airport's staffed gauges, which reported to 2008 and 2009 and agree with each other. The grid measures about a quarter less all year. The automatic gauge that followed catches too little snow, and the grid copies it. Temperature corrections to the airport stay as they were.",
+   "precipStation": {
+    "network": "GHCNd",
+    "stationId": "CAN05060606",
+    "name": "CHURCHILL UA",
+    "lat": 58.7382,
+    "lon": -94.0742,
+    "elevationM": 28.5,
+    "distanceKm": 6.2,
+    "elevationDeltaM": 0,
+    "usableYears": 17
+   },
    "tmaxDeltaC": [
     0,
     -0.7,
@@ -1151,6 +1226,29 @@
     0.1,
     0.3,
     0.1
+   ],
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.4,
+      1.36,
+      1.31,
+      1.31,
+      1.3,
+      1.26,
+      1.26,
+      1.24,
+      1.38,
+      1.38,
+      1.37,
+      1.31
+     ],
+     "gaugeYears": 17,
+     "gaugeMm": 475,
+     "gridMm": 363
+    }
    ]
   },
   "iqaluit-nu": {
@@ -1239,44 +1337,128 @@
   },
   "morelia-mx": {
    "station": {
-    "network": "GHCNd",
-    "stationId": "MXN00016512",
-    "name": "EL COLEGIO",
-    "lat": 19.7667,
-    "lon": -101.1667,
-    "elevationM": 1879.7,
-    "distanceKm": 7.4,
-    "elevationDeltaM": -40,
-    "usableYears": 18
+    "network": "SMN",
+    "stationId": "MXN00016080",
+    "name": "MORELIA (OBS)",
+    "lat": 19.7,
+    "lon": -101.1833,
+    "elevationM": 1912.7,
+    "distanceKm": 1.4,
+    "elevationDeltaM": -7,
+    "usableYears": 33
    },
-   "reason": "Station on the city's edge; warmer days and colder nights than the grid; Cuitzillo agrees on nights.",
-   "tmaxDeltaC": [
-    1,
-    1,
-    0.7,
-    0.6,
-    0.9,
-    1.4,
-    1.5,
-    1.6,
-    1.6,
-    1.5,
-    1.3,
-    1.1
+   "reason": "The city observatory, 1.4 km from the point. It replaces El Colegio on the city's edge, whose nights run 2–3 °C colder than both stations inside the city.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.12,
+      1.2,
+      1.27,
+      1.5,
+      1.27,
+      1.08,
+      1.07,
+      1.06,
+      1.0,
+      1.22,
+      1.22,
+      1.19
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 809,
+     "gridMm": 747
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.95,
+      1.78,
+      1.88,
+      1.42,
+      1.65,
+      1.64,
+      1.85,
+      1.65,
+      1.5,
+      1.73,
+      1.99,
+      1.81
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 876,
+     "gridMm": 523
+    }
    ],
-   "tminDeltaC": [
-    -2,
-    -2,
-    -2.9,
-    -2.9,
-    -1.8,
-    -1.2,
-    -1,
-    -1.1,
-    -1,
-    -1.6,
-    -1.5,
-    -1.9
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "tmaxDeltaC": [
+      0.6,
+      1.1,
+      0.9,
+      1.1,
+      1.0,
+      0.7,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.7,
+      0.8
+     ],
+     "tminDeltaC": [
+      1.3,
+      1.2,
+      1.2,
+      1.4,
+      1.3,
+      0.8,
+      0.9,
+      1.2,
+      1.3,
+      1.1,
+      0.7,
+      1.0
+     ],
+     "pairedDaysMin": 534
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.6,
+      1.1,
+      1.5,
+      2.7,
+      1.4,
+      0.3,
+      -0.2,
+      -0.3,
+      -0.1,
+      -0.0,
+      0.7,
+      1.0
+     ],
+     "tminDeltaC": [
+      0.1,
+      0.5,
+      0.6,
+      0.7,
+      0.5,
+      0.0,
+      -0.1,
+      -0.1,
+      -0.0,
+      -0.1,
+      -0.0,
+      0.0
+     ],
+     "pairedDaysMin": 405
+    }
    ]
   },
   "hermosillo-mx": {
@@ -1291,7 +1473,7 @@
     "elevationDeltaM": 21,
     "usableYears": 22
    },
-   "reason": "City station; much warmer nights than the grid.",
+   "reason": "City station; much warmer nights than the grid, and about a fifth more rain.",
    "tmaxDeltaC": [
     -0.5,
     -0.5,
@@ -1319,6 +1501,50 @@
     4,
     4.3,
     4
+   ],
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "monthlyRatio": [
+      1.05,
+      1.12,
+      1.14,
+      1.13,
+      1.16,
+      1.12,
+      1.13,
+      1.08,
+      1.23,
+      1.1,
+      1.15,
+      1.1
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 368,
+     "gridMm": 326
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.4,
+      1.29,
+      1.35,
+      1.26,
+      1.34,
+      1.23,
+      1.49,
+      1.51,
+      1.0,
+      1.26,
+      1.45,
+      1.57
+     ],
+     "gaugeYears": 11,
+     "gaugeMm": 414,
+     "gridMm": 318
+    }
    ]
   },
   "mazatlan-mx": {
@@ -1333,7 +1559,7 @@
     "elevationDeltaM": -1,
     "usableYears": 23
    },
-   "reason": "Coastal station; sea-cooled afternoons the grid misses.",
+   "reason": "The coastal observatory (rain and the earlier whole-record temperature correction); Siqueros, 20 km inland, shows the same loss of rain in the grid.",
    "tmaxDeltaC": [
     -1.2,
     -1.6,
@@ -1361,6 +1587,50 @@
     0.8,
     1,
     0.8
+   ],
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.07,
+      1.06,
+      1.08,
+      1.55,
+      1.07,
+      1.26,
+      1.02,
+      0.99,
+      1.0,
+      1.39,
+      1.12,
+      1.07
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 815,
+     "gridMm": 786
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.66,
+      1.77,
+      1.74,
+      1.73,
+      1.85,
+      1.58,
+      1.72,
+      1.82,
+      1.92,
+      2.35,
+      2.11,
+      1.76
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 823,
+     "gridMm": 444
+    }
    ]
   },
   "puebla-mx": {
@@ -1375,7 +1645,18 @@
     "elevationDeltaM": -28,
     "usableYears": 18
    },
-   "reason": "City station; milder nights than the grid.",
+   "reason": "Rain from the city observatory, which lies between the other two city gauges; the earlier temperature correction to Puebla (DGE) stays.",
+   "precipStation": {
+    "network": "SMN",
+    "stationId": "MXN00021065",
+    "name": "PUEBLA (OBS)",
+    "lat": 19.05,
+    "lon": -98.1667,
+    "elevationM": 2179.0,
+    "distanceKm": 4.3,
+    "elevationDeltaM": 29,
+    "usableYears": 34
+   },
    "tmaxDeltaC": [
     0.2,
     0.1,
@@ -1403,6 +1684,50 @@
     1,
     1.2,
     1
+   ],
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2015,
+     "monthlyRatio": [
+      1.1,
+      1.0,
+      1.14,
+      1.1,
+      1.14,
+      1.04,
+      0.89,
+      0.97,
+      0.99,
+      1.04,
+      1.03,
+      1.07
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 893,
+     "gridMm": 892
+    },
+    {
+     "fromYear": 2016,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.61,
+      1.71,
+      1.51,
+      1.38,
+      1.93,
+      1.39,
+      1.25,
+      1.47,
+      1.41,
+      1.71,
+      1.64,
+      1.41
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 1010,
+     "gridMm": 694
+    }
    ]
   },
   "driggs-id": {
@@ -1517,7 +1842,11 @@
     -2,
     -1.6,
     -1.4
-   ]
+   ],
+   "precipDoubt": {
+    "level": "low",
+    "note": "Rainfall is uncorrected: four gauges within 15 km disagree, from about 770 mm at the airport to about 1,290 mm at the river, and the grid lies between them."
+   }
   },
   "prince-rupert-bc": {
    "station": {
@@ -1816,44 +2145,128 @@
   },
   "ensenada-mx": {
    "station": {
-    "network": "GHCNd",
-    "stationId": "MXN00002104",
-    "name": "El CIPRES",
-    "lat": 31.7833,
-    "lon": -116.5833,
-    "elevationM": 7.9,
-    "distanceKm": 9.9,
-    "elevationDeltaM": -7,
-    "usableYears": 15
+    "network": "SMN",
+    "stationId": "MXN00002072",
+    "name": "PRESA EMILIO LOPEZ ZAMORA",
+    "lat": 31.8958,
+    "lon": -116.5972,
+    "elevationM": 43.0,
+    "distanceKm": 2.7,
+    "elevationDeltaM": 28,
+    "usableYears": 35
    },
-   "reason": "Coastal station south of town; the grid runs summer afternoons 4–5°C warm (Punta Banda agrees).",
-   "tmaxDeltaC": [
-    -1.4,
-    -1.4,
-    -1.7,
-    -2.3,
-    -3.2,
-    -4.1,
-    -4.6,
-    -4.7,
-    -4,
-    -3.1,
-    -2.4,
-    -1.5
+   "reason": "The dam at the city's edge, with a complete record. It replaces El Ciprés, which stopped in 2014. Afternoons agree with El Ciprés and nights are much warmer than the grid, which turned about 5 °C too cold at night at the break. SMN's printed longitude (−115.597) is a misprint for −116.597.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.04,
+      1.01,
+      1.07,
+      1.09,
+      1.15,
+      1.1,
+      1.1,
+      1.1,
+      1.12,
+      1.07,
+      1.07,
+      1.22
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 268,
+     "gridMm": 250
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.55,
+      1.56,
+      1.57,
+      1.51,
+      1.49,
+      1.48,
+      1.28,
+      1.67,
+      1.38,
+      1.56,
+      1.57,
+      1.24
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 243,
+     "gridMm": 166
+    }
    ],
-   "tminDeltaC": [
-    1.1,
-    1.1,
-    1.3,
-    1.7,
-    1.6,
-    1.8,
-    1.8,
-    1.5,
-    2.3,
-    1.6,
-    1.6,
-    0.8
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      0.2,
+      -0.1,
+      -0.2,
+      -0.6,
+      -1.5,
+      -2.4,
+      -2.9,
+      -2.5,
+      -2.1,
+      -1.0,
+      0.0,
+      0.1
+     ],
+     "tminDeltaC": [
+      0.9,
+      0.8,
+      0.9,
+      1.0,
+      1.3,
+      1.6,
+      1.5,
+      1.8,
+      1.8,
+      1.2,
+      1.1,
+      0.9
+     ],
+     "pairedDaysMin": 622
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.3,
+      -2.8,
+      -3.6,
+      -4.2,
+      -4.9,
+      -6.2,
+      -6.3,
+      -6.0,
+      -5.2,
+      -4.0,
+      -3.0,
+      -3.1
+     ],
+     "tminDeltaC": [
+      5.2,
+      6.4,
+      6.0,
+      7.7,
+      6.1,
+      8.9,
+      8.3,
+      8.2,
+      8.2,
+      9.0,
+      7.5,
+      5.7
+     ],
+     "pairedDaysMin": 367
+    }
    ]
   },
   "marfa-tx": {
@@ -1980,7 +2393,7 @@
     "lon": -135.0978,
     "elevationM": 707,
     "distanceKm": 2.6,
-    "elevationDeltaM": 1,
+    "elevationDeltaM": 67,
     "usableYears": 16
    },
    "reason": "Airport gauges; the grid matched Whitehorse A year by year (×0.97) until that station stopped reporting in 2012, then ran half again too wet against Whitehorse Auto (×0.66 over 2013–2025).",
@@ -2604,75 +3017,313 @@
   },
   "todos-santos-mx": {
    "station": {
-    "network": "GHCNd",
+    "network": "SMN",
     "stationId": "MXN00003066",
     "name": "TODOS SANTOS (DGE)",
-    "lat": 23.4333,
-    "lon": -110.2167,
-    "elevationM": 9.8,
-    "distanceKm": 1.8,
+    "lat": 23.4486,
+    "lon": -110.2233,
+    "elevationM": 10.0,
+    "distanceKm": 0.0,
     "elevationDeltaM": -30,
-    "usableYears": 19
+    "usableYears": 31
    },
-   "reason": "Town station; fog and sea air hold spring and summer afternoons 2–3 °C below the grid. El Pescadero, 13 km south on the same coast, is also cooler than its grid cell reading; La Muela, inland and 100 m higher, is warmer, as expected away from the sea.",
-   "tmaxDeltaC": [
-    -1.4,
-    -1.5,
-    -2.2,
-    -2.9,
-    -3.3,
-    -3.3,
-    -2.4,
-    -1.6,
-    -1.6,
-    -1.5,
-    -1.5,
-    -1.2
+   "reason": "The town's own station. Fog and sea air hold afternoons below the grid, by 2 °C before the break and more than 4 °C after it; El Pescadero, on the same coast, shows the same step.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.04,
+      0.9,
+      0.89,
+      0.88,
+      0.88,
+      0.9,
+      0.77,
+      0.84,
+      0.85,
+      0.99,
+      0.86,
+      0.93
+     ],
+     "gaugeYears": 18,
+     "gaugeMm": 195,
+     "gridMm": 225
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.55,
+      1.4,
+      1.52,
+      1.34,
+      1.43,
+      1.49,
+      1.14,
+      1.74,
+      1.4,
+      1.62,
+      1.45,
+      1.5
+     ],
+     "gaugeYears": 8,
+     "gaugeMm": 248,
+     "gridMm": 169
+    }
    ],
-   "tminDeltaC": [
-    0.5,
-    0.4,
-    0.2,
-    0,
-    0.1,
-    0,
-    -0.4,
-    -0.4,
-    -0.2,
-    0.7,
-    0.6,
-    0.6
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      -1.2,
+      -1.3,
+      -2.0,
+      -2.7,
+      -3.1,
+      -3.1,
+      -2.2,
+      -1.3,
+      -1.4,
+      -1.3,
+      -1.3,
+      -1.0
+     ],
+     "tminDeltaC": [
+      0.7,
+      0.6,
+      0.4,
+      0.2,
+      0.3,
+      0.2,
+      -0.2,
+      -0.2,
+      -0.1,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "pairedDaysMin": 572
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -1.2,
+      -2.8,
+      -4.0,
+      -6.4,
+      -8.1,
+      -8.8,
+      -6.4,
+      -5.3,
+      -4.0,
+      -3.1,
+      -1.5,
+      -0.9
+     ],
+     "tminDeltaC": [
+      -0.4,
+      -1.0,
+      -1.4,
+      -3.0,
+      -3.6,
+      -4.1,
+      -2.9,
+      -2.4,
+      -2.3,
+      -1.5,
+      -0.3,
+      0.2
+     ],
+     "pairedDaysMin": 351
+    }
    ]
   },
   "san-cristobal-mx": {
    "station": {
-    "network": "GHCNd",
-    "stationId": "MXM00076845",
-    "name": "SN. CRISTOBAL LAS CASAS  CHIS",
-    "lat": 16.75,
-    "lon": -92.633,
-    "elevationM": 2116,
-    "distanceKm": 1.5,
-    "elevationDeltaM": -84,
-    "usableYears": 19
+    "network": "SMN",
+    "stationId": "MXN00007087",
+    "name": "LA CABAÑA",
+    "lat": 16.7142,
+    "lon": -92.6289,
+    "elevationM": 2113.0,
+    "distanceKm": 2.7,
+    "elevationDeltaM": -87,
+    "usableYears": 32
    },
-   "reason": "City synoptic station; the grid spreads the wetter ridges' rain over the valley floor. A second valley station, La Cabaña, is also about 20 % drier than the grid.",
-   "precipRatio": 0.65
+   "reason": "La Cabaña, 3 km away on the valley floor. It replaces the synoptic station, whose record has gaps that count as dry days. Rain: the grid ran a fifth too wet until about 2014. Afternoons: the grid turned about 2.5 °C too warm at the break, and the synoptic station shows the same step.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2014,
+     "monthlyRatio": [
+      0.75,
+      0.74,
+      1.06,
+      1.06,
+      1.02,
+      0.83,
+      0.79,
+      0.75,
+      0.74,
+      0.75,
+      0.7,
+      0.7
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 1155,
+     "gridMm": 1445
+    },
+    {
+     "fromYear": 2015,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.88,
+      1.15,
+      1.57,
+      1.76,
+      2.18,
+      1.09,
+      0.92,
+      0.96,
+      1.11,
+      0.74,
+      0.81,
+      1.21
+     ],
+     "gaugeYears": 7,
+     "gaugeMm": 1200,
+     "gridMm": 1124
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      -0.2,
+      -0.2,
+      0.2,
+      0.0,
+      -0.2,
+      -0.3,
+      0.0,
+      -0.1,
+      -0.4,
+      0.0,
+      0.2,
+      -0.6
+     ],
+     "tminDeltaC": [
+      -1.7,
+      -1.4,
+      -1.1,
+      -0.3,
+      -0.0,
+      0.5,
+      0.2,
+      0.1,
+      0.3,
+      0.1,
+      -0.3,
+      -1.1
+     ],
+     "pairedDaysMin": 389
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.6,
+      -2.8,
+      -3.4,
+      -2.6,
+      -3.3,
+      -2.9,
+      -2.2,
+      -2.5,
+      -2.5,
+      -2.4,
+      -1.8,
+      -1.2
+     ],
+     "tminDeltaC": [
+      -0.3,
+      -1.0,
+      -0.8,
+      -0.9,
+      -0.7,
+      -0.3,
+      -0.4,
+      -0.3,
+      -0.3,
+      -0.1,
+      -0.1,
+      -0.5
+     ],
+     "pairedDaysMin": 280
+    }
+   ]
   },
   "saltillo-mx": {
    "station": {
-    "network": "GHCNd",
+    "network": "SMN",
     "stationId": "MXN00005048",
     "name": "SALTILLO (DGE)",
-    "lat": 25.4333,
-    "lon": -101,
-    "elevationM": 1699.9,
-    "distanceKm": 0.8,
+    "lat": 25.4367,
+    "lon": -100.9197,
+    "elevationM": 1700.0,
+    "distanceKm": 8.1,
     "elevationDeltaM": 100,
-    "usableYears": 20
+    "usableYears": 34
    },
-   "reason": "City station; the grid is too dry, and El Tunal and Arteaga to the east also measure more than it.",
-   "precipRatio": 1.3
+   "reason": "The city's own station. The grid ran a third too dry until the break and a third too wet after it, so the single ratio used before overshot. SMN places the station 8 km east of the point; NOAA's copy says 0.8 km.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "monthlyRatio": [
+      1.36,
+      1.39,
+      1.42,
+      1.54,
+      1.51,
+      1.36,
+      1.34,
+      1.29,
+      1.49,
+      1.46,
+      1.46,
+      1.33
+     ],
+     "gaugeYears": 19,
+     "gaugeMm": 342,
+     "gridMm": 246
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "monthlyRatio": [
+      0.97,
+      0.85,
+      0.66,
+      0.66,
+      1.1,
+      0.65,
+      1.11,
+      0.6,
+      0.57,
+      0.88,
+      0.77,
+      0.89
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 321,
+     "gridMm": 430
+    }
+   ]
   },
   "mount-charleston-nv": {
    "station": {
@@ -2780,14 +3431,3106 @@
     "name": "PALENQUE (SMN)",
     "lat": 17.5092,
     "lon": -91.9822,
-    "elevationM": 60,
-    "distanceKm": 0,
+    "elevationM": 60.0,
+    "distanceKm": 0.0,
     "elevationDeltaM": 0,
-    "usableYears": 20
+    "usableYears": 5
    },
-   "reason": "The town's own station, from the SMN daily file (to 2021). The grid stayed within about 10 % of it until 2011, then lost it and fell to half its former rain, while Chacamax, 29 km east, stayed as wet as before (×2.42 against this cell over 2012–2025). Ratio from 1,676 paired days of 2012–2014 and 2019–2021, without December 2013, whose readings repeat October's. One ratio cannot restore lost winter rain: June to September read too wet and November to March too dry. Temperatures stay on the grid: afternoons agree, and the station's nights fell about 3 °C after 2000 with no such change at Emiliano Zapata.",
-   "precipRatio": 2.23,
-   "precipFromYear": 2012
+   "reason": "The town's own station (to 2021). The grid stayed within 10 % of it until 2011, then lost it and fell to half its former rain, mostly between November and March, while Chacamax, 29 km east, stayed as wet as before. Temperatures stay on the grid: afternoons agree, and the station's nights fell about 3 °C after 2000 with no such change at Emiliano Zapata.",
+   "precipPeriods": [
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "monthlyRatio": [
+      9.06,
+      4.76,
+      5.91,
+      3.57,
+      2.15,
+      1.42,
+      2.98,
+      1.43,
+      2.06,
+      3.0,
+      3.99,
+      7.4
+     ],
+     "gaugeYears": 3,
+     "gaugeMm": 2612,
+     "gridMm": 1139
+    }
+   ]
+  },
+  "xilitla-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00024105",
+    "name": "XILITLA",
+    "lat": 21.3856,
+    "lon": -98.9906,
+    "elevationM": 676.0,
+    "distanceKm": 0.1,
+    "elevationDeltaM": 76,
+    "usableYears": 31
+   },
+   "reason": "The town's own station. The grid followed it to 2011, then fell to a quarter of its rain while the gauge and nine others within 27 km stayed as wet as before; grid afternoons then also ran about 3 °C warm.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "monthlyRatio": [
+      0.9,
+      0.97,
+      0.94,
+      0.91,
+      0.98,
+      1.01,
+      1.0,
+      1.18,
+      1.04,
+      1.1,
+      0.92,
+      0.96
+     ],
+     "gaugeYears": 20,
+     "gaugeMm": 2547,
+     "gridMm": 2472
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "monthlyRatio": [
+      5.97,
+      5.45,
+      6.15,
+      6.5,
+      5.15,
+      4.55,
+      4.72,
+      4.71,
+      3.82,
+      4.33,
+      6.65,
+      5.92
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 2465,
+     "gridMm": 537
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "tmaxDeltaC": [
+      -0.5,
+      -0.8,
+      -0.9,
+      -0.7,
+      -0.5,
+      -0.2,
+      0.0,
+      0.1,
+      0.2,
+      0.1,
+      -0.3,
+      -0.2
+     ],
+     "tminDeltaC": [
+      2.0,
+      1.8,
+      1.6,
+      1.7,
+      1.5,
+      1.4,
+      1.6,
+      1.6,
+      1.7,
+      1.7,
+      1.8,
+      2.1
+     ],
+     "pairedDaysMin": 563
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.8,
+      -3.0,
+      -2.9,
+      -3.0,
+      -2.7,
+      -2.5,
+      -2.5,
+      -2.6,
+      -2.3,
+      -2.1,
+      -2.3,
+      -1.9
+     ],
+     "tminDeltaC": [
+      1.1,
+      1.1,
+      0.7,
+      1.0,
+      -0.1,
+      -0.1,
+      -0.1,
+      -0.2,
+      -0.1,
+      0.5,
+      1.0,
+      1.7
+     ],
+     "pairedDaysMin": 307
+    }
+   ]
+  },
+  "alamos-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00026053",
+    "name": "MINAS NUEVAS",
+    "lat": 27.0594,
+    "lon": -109.0064,
+    "elevationM": 480.0,
+    "distanceKm": 7.8,
+    "elevationDeltaM": 74,
+    "usableYears": 35
+   },
+   "reason": "Minas Nuevas, the nearest gauge, 8 km away. The grid lost two thirds of its rain at the break; four other gauges within 30 km fell far less or not at all.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.21,
+      1.13,
+      1.23,
+      1.16,
+      1.24,
+      1.62,
+      1.15,
+      1.13,
+      1.13,
+      1.27,
+      1.18,
+      1.15
+     ],
+     "gaugeYears": 19,
+     "gaugeMm": 705,
+     "gridMm": 606
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      3.1,
+      3.18,
+      3.37,
+      3.03,
+      3.12,
+      3.42,
+      4.09,
+      2.96,
+      2.56,
+      2.77,
+      2.88,
+      3.53
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 521,
+     "gridMm": 169
+    }
+   ]
+  },
+  "cuernavaca-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00017004",
+    "name": "CUERNAVACA (DGE)",
+    "lat": 18.9186,
+    "lon": -99.2342,
+    "elevationM": 1510.0,
+    "distanceKm": 0.0,
+    "elevationDeltaM": 0,
+    "usableYears": 35
+   },
+   "reason": "The city's own station. The grid lost almost half its rain at the break; 26 gauges within 30 km did not. City nights are 1–2 °C warmer than the grid.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.1,
+      1.15,
+      1.16,
+      1.2,
+      1.18,
+      1.08,
+      1.12,
+      1.11,
+      1.13,
+      1.18,
+      1.19,
+      1.21
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 1361,
+     "gridMm": 1215
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      2.4,
+      2.23,
+      2.24,
+      1.6,
+      1.87,
+      2.23,
+      1.99,
+      2.52,
+      2.54,
+      2.74,
+      2.43,
+      2.15
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 1466,
+     "gridMm": 640
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "tmaxDeltaC": [
+      -0.7,
+      -0.9,
+      -0.8,
+      -0.9,
+      -0.8,
+      -0.5,
+      -0.5,
+      -0.5,
+      -0.6,
+      -0.5,
+      -0.5,
+      -0.5
+     ],
+     "tminDeltaC": [
+      1.1,
+      1.3,
+      1.4,
+      1.2,
+      1.1,
+      0.9,
+      0.8,
+      0.8,
+      0.8,
+      1.0,
+      1.2,
+      1.4
+     ],
+     "pairedDaysMin": 537
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.6,
+      1.7,
+      1.9,
+      2.5,
+      1.0,
+      -0.3,
+      -0.0,
+      -0.1,
+      -0.7,
+      -0.1,
+      0.3,
+      0.9
+     ],
+     "tminDeltaC": [
+      2.6,
+      3.0,
+      3.1,
+      2.6,
+      1.7,
+      0.7,
+      0.8,
+      0.7,
+      0.4,
+      1.4,
+      2.4,
+      3.1
+     ],
+     "pairedDaysMin": 452
+    }
+   ]
+  },
+  "coatepec-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00030026",
+    "name": "COATEPEC",
+    "lat": 19.4556,
+    "lon": -96.9444,
+    "elevationM": 1188.0,
+    "distanceKm": 1.8,
+    "elevationDeltaM": -62,
+    "usableYears": 19
+   },
+   "reason": "The town's own station; Briones and Teocelo, 6–8 km away, show the same loss of rain in the grid and the same false warming.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.07,
+      1.23,
+      1.11,
+      1.06,
+      1.04,
+      0.92,
+      1.08,
+      0.97,
+      1.11,
+      1.0,
+      1.04,
+      0.96
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 1891,
+     "gridMm": 1835
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      3.22,
+      2.95,
+      2.6,
+      3.65,
+      2.21,
+      1.77,
+      1.38,
+      1.53,
+      1.79,
+      1.88,
+      2.57,
+      3.47
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 1854,
+     "gridMm": 1010
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "tmaxDeltaC": [
+      0.7,
+      1.2,
+      1.0,
+      1.4,
+      1.5,
+      1.2,
+      1.6,
+      1.6,
+      1.5,
+      1.6,
+      1.7,
+      1.6
+     ],
+     "tminDeltaC": [
+      -0.5,
+      -0.7,
+      -0.9,
+      -0.5,
+      -0.2,
+      0.1,
+      -0.3,
+      -0.6,
+      -0.2,
+      -0.2,
+      -0.8,
+      -0.9
+     ],
+     "pairedDaysMin": 270
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.1,
+      -1.4,
+      -1.2,
+      -0.1,
+      -0.2,
+      -0.7,
+      -0.2,
+      -0.3,
+      -0.6,
+      -1.3,
+      -2.0,
+      -1.4
+     ],
+     "tminDeltaC": [
+      -1.7,
+      -1.9,
+      -2.2,
+      -2.2,
+      -2.2,
+      -1.9,
+      -2.3,
+      -2.3,
+      -1.8,
+      -1.5,
+      -1.5,
+      -1.2
+     ],
+     "pairedDaysMin": 298
+    }
+   ]
+  },
+  "xalapa-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00030452",
+    "name": "BRIONES",
+    "lat": 19.5083,
+    "lon": -96.9494,
+    "elevationM": 1349.0,
+    "distanceKm": 5.7,
+    "elevationDeltaM": -78,
+    "usableYears": 34
+   },
+   "reason": "Briones, 6 km from the city; Banderilla on the other side gives the same rain within 7 % and the same false warming in the grid (3–4 °C by day).",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.22,
+      1.25,
+      1.35,
+      1.17,
+      1.25,
+      1.01,
+      1.0,
+      1.04,
+      1.03,
+      1.09,
+      1.11,
+      1.21
+     ],
+     "gaugeYears": 20,
+     "gaugeMm": 1747,
+     "gridMm": 1621
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      3.51,
+      2.89,
+      2.96,
+      3.16,
+      1.84,
+      1.7,
+      1.33,
+      1.38,
+      1.58,
+      1.62,
+      2.07,
+      3.21
+     ],
+     "gaugeYears": 12,
+     "gaugeMm": 1788,
+     "gridMm": 1063
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "tmaxDeltaC": [
+      -0.7,
+      -0.5,
+      -0.3,
+      -0.1,
+      -0.2,
+      0.1,
+      0.5,
+      0.5,
+      0.5,
+      0.4,
+      -0.3,
+      -0.9
+     ],
+     "tminDeltaC": [
+      -1.4,
+      -1.5,
+      -1.6,
+      -1.2,
+      -0.9,
+      -0.3,
+      -0.4,
+      -0.4,
+      0.1,
+      -0.3,
+      -0.8,
+      -1.2
+     ],
+     "pairedDaysMin": 584
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -5.6,
+      -4.4,
+      -3.7,
+      -2.6,
+      -2.8,
+      -3.4,
+      -3.0,
+      -2.8,
+      -3.1,
+      -3.4,
+      -4.7,
+      -4.8
+     ],
+     "tminDeltaC": [
+      -1.0,
+      -1.3,
+      -1.5,
+      -1.3,
+      -1.6,
+      -1.2,
+      -1.6,
+      -1.4,
+      -1.1,
+      -0.8,
+      -0.9,
+      -0.5
+     ],
+     "pairedDaysMin": 396
+    }
+   ]
+  },
+  "valle-de-bravo-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00015130",
+    "name": "PRESA VALLE DEL BRAVO (CFE)",
+    "lat": 19.2333,
+    "lon": -100.1333,
+    "elevationM": 1942.0,
+    "distanceKm": 4.3,
+    "elevationDeltaM": 92,
+    "usableYears": 12
+   },
+   "reason": "The dam gauge on the lake, from the break on; before it the grid agreed with the town station within 5 %.",
+   "precipPeriods": [
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.86,
+      1.73,
+      1.75,
+      1.0,
+      1.52,
+      1.65,
+      1.59,
+      1.56,
+      1.89,
+      2.32,
+      1.94,
+      1.67
+     ],
+     "gaugeYears": 11,
+     "gaugeMm": 969,
+     "gridMm": 576
+    }
+   ]
+  },
+  "guanajuato-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00011024",
+    "name": "GUANAJUATO (OBS)",
+    "lat": 21.0147,
+    "lon": -101.2661,
+    "elevationM": 1999.4,
+    "distanceKm": 1.0,
+    "elevationDeltaM": -1,
+    "usableYears": 35
+   },
+   "reason": "The city observatory. The Valenciana, Calderones and Santa Julia gauges also measure more than the grid; the shortfall widened at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "monthlyRatio": [
+      1.25,
+      1.16,
+      1.18,
+      1.22,
+      1.35,
+      1.1,
+      1.16,
+      1.13,
+      1.12,
+      1.29,
+      1.2,
+      1.19
+     ],
+     "gaugeYears": 23,
+     "gaugeMm": 744,
+     "gridMm": 645
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "monthlyRatio": [
+      2.03,
+      1.98,
+      2.04,
+      1.71,
+      1.73,
+      1.99,
+      1.97,
+      2.63,
+      1.92,
+      2.04,
+      1.81,
+      2.0
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 778,
+     "gridMm": 380
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "tmaxDeltaC": [
+      0.2,
+      0.7,
+      0.9,
+      1.4,
+      1.3,
+      1.3,
+      1.1,
+      1.1,
+      0.9,
+      0.8,
+      0.5,
+      0.1
+     ],
+     "tminDeltaC": [
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.7,
+      1.6,
+      1.4,
+      1.4,
+      1.5,
+      1.5,
+      1.3,
+      1.4
+     ],
+     "pairedDaysMin": 634
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.8,
+      1.5,
+      1.9,
+      3.0,
+      2.8,
+      1.8,
+      2.0,
+      1.9,
+      1.8,
+      1.4,
+      1.4,
+      1.3
+     ],
+     "tminDeltaC": [
+      2.1,
+      2.3,
+      2.6,
+      2.5,
+      1.9,
+      1.2,
+      1.1,
+      1.0,
+      1.0,
+      1.3,
+      1.8,
+      2.5
+     ],
+     "pairedDaysMin": 339
+    }
+   ]
+  },
+  "san-miguel-de-allende-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00011093",
+    "name": "SAN MIGUEL DE ALLENDE (SMN)",
+    "lat": 20.9119,
+    "lon": -100.7436,
+    "elevationM": 1917.0,
+    "distanceKm": 0.3,
+    "elevationDeltaM": 7,
+    "usableYears": 32
+   },
+   "reason": "The town's own station; La Begoña, 11 km away, agrees on rain within 5 %.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "monthlyRatio": [
+      1.09,
+      1.09,
+      1.02,
+      1.2,
+      0.97,
+      0.91,
+      1.01,
+      0.99,
+      0.98,
+      1.08,
+      1.27,
+      1.05
+     ],
+     "gaugeYears": 15,
+     "gaugeMm": 612,
+     "gridMm": 614
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.84,
+      1.55,
+      1.79,
+      1.3,
+      1.4,
+      1.65,
+      1.79,
+      1.69,
+      1.61,
+      1.88,
+      1.93,
+      1.7
+     ],
+     "gaugeYears": 15,
+     "gaugeMm": 666,
+     "gridMm": 400
+    }
+   ]
+  },
+  "parras-de-la-fuente-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00005024",
+    "name": "PARRAS",
+    "lat": 25.4383,
+    "lon": -102.1728,
+    "elevationM": 1500.0,
+    "distanceKm": 0.7,
+    "elevationDeltaM": -20,
+    "usableYears": 33
+   },
+   "reason": "The town's own station; the only gauge within 30 km.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.46,
+      1.54,
+      1.49,
+      1.54,
+      1.63,
+      1.56,
+      1.87,
+      1.59,
+      1.36,
+      1.64,
+      1.46,
+      1.43
+     ],
+     "gaugeYears": 21,
+     "gaugeMm": 320,
+     "gridMm": 204
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.1,
+      1.26,
+      1.18,
+      0.87,
+      1.39,
+      0.94,
+      1.09,
+      1.21,
+      1.0,
+      1.31,
+      1.17,
+      1.09
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 313,
+     "gridMm": 288
+    }
+   ]
+  },
+  "monterrey-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00019052",
+    "name": "MONTERREY (OBS)",
+    "lat": 25.7336,
+    "lon": -100.3047,
+    "elevationM": 515.0,
+    "distanceKm": 5.4,
+    "elevationDeltaM": -25,
+    "usableYears": 34
+   },
+   "reason": "The city observatory: wetter than the grid throughout, and more so after the break, with warmer city nights.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "monthlyRatio": [
+      1.47,
+      1.52,
+      1.58,
+      1.49,
+      1.75,
+      1.17,
+      1.32,
+      1.41,
+      1.24,
+      1.35,
+      1.93,
+      1.52
+     ],
+     "gaugeYears": 21,
+     "gaugeMm": 646,
+     "gridMm": 477
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.93,
+      1.63,
+      2.13,
+      1.55,
+      2.33,
+      1.43,
+      1.46,
+      1.37,
+      1.81,
+      1.67,
+      1.93,
+      2.21
+     ],
+     "gaugeYears": 13,
+     "gaugeMm": 762,
+     "gridMm": 454
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "tmaxDeltaC": [
+      0.4,
+      0.1,
+      0.4,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      1.1,
+      0.8,
+      0.5,
+      -0.1,
+      0.0
+     ],
+     "tminDeltaC": [
+      2.6,
+      2.5,
+      2.4,
+      2.1,
+      2.1,
+      1.6,
+      1.7,
+      1.9,
+      1.9,
+      2.3,
+      2.4,
+      2.4
+     ],
+     "pairedDaysMin": 559
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.6,
+      -0.0,
+      -0.8,
+      -0.6,
+      -0.7,
+      -0.9,
+      -0.9,
+      -0.9,
+      -1.2,
+      -1.0,
+      -0.2,
+      0.8
+     ],
+     "tminDeltaC": [
+      3.1,
+      2.6,
+      2.1,
+      2.0,
+      1.7,
+      1.7,
+      1.5,
+      1.8,
+      2.0,
+      2.4,
+      2.3,
+      2.8
+     ],
+     "pairedDaysMin": 396
+    }
+   ]
+  },
+  "taxco-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00012169",
+    "name": "TAXCO (DGE)",
+    "lat": 18.55,
+    "lon": -99.6,
+    "elevationM": 1710.0,
+    "distanceKm": 0.9,
+    "elevationDeltaM": -63,
+    "usableYears": 22
+   },
+   "reason": "The town's own station. Rain: 22 gauges within 30 km show the same loss in the grid. Nights: the grid turned about 3 °C too cold at the break, as at Cacalotenango. Afternoons are left alone because the stations disagree about them.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "monthlyRatio": [
+      1.05,
+      0.97,
+      0.96,
+      1.16,
+      0.97,
+      0.95,
+      0.92,
+      0.88,
+      0.88,
+      0.93,
+      1.17,
+      0.98
+     ],
+     "gaugeYears": 15,
+     "gaugeMm": 1146,
+     "gridMm": 1251
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2025,
+     "monthlyRatio": [
+      2.18,
+      2.0,
+      2.11,
+      2.14,
+      2.76,
+      1.41,
+      1.75,
+      2.24,
+      2.18,
+      2.38,
+      1.91,
+      2.28
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 1253,
+     "gridMm": 637
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "tmaxDeltaC": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tminDeltaC": [
+      0.7,
+      0.7,
+      0.2,
+      -0.1,
+      -0.5,
+      -0.7,
+      -0.4,
+      -0.5,
+      -0.4,
+      -0.1,
+      0.6,
+      1.1
+     ],
+     "pairedDaysMin": 434
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tminDeltaC": [
+      4.8,
+      5.3,
+      4.9,
+      4.0,
+      1.9,
+      0.6,
+      1.4,
+      0.9,
+      0.6,
+      2.2,
+      4.1,
+      5.6
+     ],
+     "pairedDaysMin": 293
+    }
+   ]
+  },
+  "puerto-vallarta-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00014339",
+    "name": "EL CUALE",
+    "lat": 20.5964,
+    "lon": -105.22,
+    "elevationM": 53.0,
+    "distanceKm": 6.4,
+    "elevationDeltaM": 43,
+    "usableYears": 32
+   },
+   "reason": "No gauge represents the whole city: El Cuale at the foot of the southern hills measures about 1,780 mm a year, San José del Valle on the northern plain about 1,100 mm. Both show the grid losing half its rain at the break, so only that loss is repaired.",
+   "precipPeriods": [
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.89,
+      2.29,
+      2.29,
+      1.28,
+      1.69,
+      2.4,
+      1.66,
+      2.1,
+      2.2,
+      2.16,
+      1.76,
+      1.86
+     ],
+     "gaugeYears": 9
+    }
+   ],
+   "driftGauges": [
+    {
+     "stationId": "MXN00014339",
+     "name": "EL CUALE",
+     "distanceKm": 6.4,
+     "elevationDeltaM": 43,
+     "gaugeYears": [
+      22,
+      10
+     ],
+     "annualRatio": [
+      1.3,
+      2.74
+     ]
+    },
+    {
+     "stationId": "MXN00018030",
+     "name": "SAN JOSE VALLE",
+     "distanceKm": 10.1,
+     "elevationDeltaM": 10,
+     "gaugeYears": [
+      19,
+      9
+     ],
+     "annualRatio": [
+      0.82,
+      1.54
+     ]
+    }
+   ]
+  },
+  "patzcuaro-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00016146",
+    "name": "ZIRAHUEN",
+    "lat": 19.4542,
+    "lon": -101.7319,
+    "elevationM": 2090.0,
+    "distanceKm": 14.4,
+    "elevationDeltaM": -50,
+    "usableYears": 21
+   },
+   "reason": "The town gauge turned drier than its neighbours and repeats months after the break, so only the grid's change at the break is repaired, from the gauges around the town.",
+   "precipPeriods": [
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.22,
+      1.39,
+      1.39,
+      0.86,
+      1.36,
+      1.79,
+      1.53,
+      1.68,
+      1.21,
+      1.83,
+      1.57,
+      1.38
+     ],
+     "gaugeYears": 6
+    }
+   ],
+   "driftGauges": [
+    {
+     "stationId": "MXN00016146",
+     "name": "ZIRAHUEN",
+     "distanceKm": 14.4,
+     "elevationDeltaM": -50,
+     "gaugeYears": [
+      13,
+      8
+     ],
+     "annualRatio": [
+      1.1,
+      1.79
+     ]
+    },
+    {
+     "stationId": "MXN00016118",
+     "name": "SANTA FE",
+     "distanceKm": 18.6,
+     "elevationDeltaM": 63,
+     "gaugeYears": [
+      15,
+      11
+     ],
+     "annualRatio": [
+      0.7,
+      1.35
+     ]
+    },
+    {
+     "stationId": "MXN00016001",
+     "name": "ACUITZIO DEL CANJE",
+     "distanceKm": 27.8,
+     "elevationDeltaM": 60,
+     "gaugeYears": [
+      14,
+      10
+     ],
+     "annualRatio": [
+      0.93,
+      1.47
+     ]
+    },
+    {
+     "stationId": "MXN00016087",
+     "name": "PATZCUARO",
+     "distanceKm": 0.3,
+     "elevationDeltaM": 0,
+     "gaugeYears": [
+      14,
+      12
+     ],
+     "annualRatio": [
+      0.99,
+      1.31
+     ]
+    },
+    {
+     "stationId": "MXN00016247",
+     "name": "CAPULA",
+     "distanceKm": 29.1,
+     "elevationDeltaM": -43,
+     "gaugeYears": [
+      14,
+      6
+     ],
+     "annualRatio": [
+      0.88,
+      1.28
+     ]
+    }
+   ]
+  },
+  "durango-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00010011",
+    "name": "COLONIA INSURGENTES",
+    "lat": 23.9864,
+    "lon": -104.6361,
+    "elevationM": 1870.0,
+    "distanceKm": 4.9,
+    "elevationDeltaM": -10,
+    "usableYears": 19
+   },
+   "reason": "The gauges at the city's edge disagree about the level (about 480 and 560 mm), so only the grid's change at the break is repaired, from four gauges around the city.",
+   "precipPeriods": [
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.07,
+      1.34,
+      1.23,
+      1.16,
+      0.84,
+      1.19,
+      1.23,
+      1.17,
+      1.22,
+      1.35,
+      1.27,
+      1.24
+     ],
+     "gaugeYears": 9
+    }
+   ],
+   "driftGauges": [
+    {
+     "stationId": "MXN00010011",
+     "name": "COLONIA INSURGENTES",
+     "distanceKm": 4.9,
+     "elevationDeltaM": -10,
+     "gaugeYears": [
+      10,
+      9
+     ],
+     "annualRatio": [
+      0.78,
+      1.37
+     ]
+    },
+    {
+     "stationId": "MXN00010023",
+     "name": "EL PUEBLITO",
+     "distanceKm": 10.9,
+     "elevationDeltaM": 20,
+     "gaugeYears": [
+      20,
+      11
+     ],
+     "annualRatio": [
+      1.18,
+      1.35
+     ]
+    },
+    {
+     "stationId": "MXN00010076",
+     "name": "SANTIAGO BAYACORA",
+     "distanceKm": 15.2,
+     "elevationDeltaM": 20,
+     "gaugeYears": [
+      19,
+      11
+     ],
+     "annualRatio": [
+      1.21,
+      1.22
+     ]
+    },
+    {
+     "stationId": "MXN00010054",
+     "name": "PEÑA DEL AGUILA",
+     "distanceKm": 19.8,
+     "elevationDeltaM": 10,
+     "gaugeYears": [
+      20,
+      12
+     ],
+     "annualRatio": [
+      1.19,
+      1.5
+     ]
+    }
+   ]
+  },
+  "zacatlan-de-las-manzanas-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00021107",
+    "name": "ZACATLAN",
+    "lat": 19.96,
+    "lon": -97.96,
+    "elevationM": 2084.0,
+    "distanceKm": 2.8,
+    "elevationDeltaM": 44,
+    "usableYears": 23
+   },
+   "reason": "The town's own station, on the plateau edge. The grid turned about 3 °C too warm by day and 2 °C by night at the break, as at five stations within 30 km.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "monthlyRatio": [
+      1.29,
+      0.87,
+      1.17,
+      0.93,
+      1.02,
+      0.89,
+      0.91,
+      0.94,
+      0.93,
+      1.24,
+      1.36,
+      1.19
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 1087,
+     "gridMm": 1108
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.95,
+      1.76,
+      1.73,
+      1.57,
+      1.13,
+      1.17,
+      1.25,
+      1.33,
+      1.21,
+      1.99,
+      2.37,
+      2.17
+     ],
+     "gaugeYears": 12,
+     "gaugeMm": 856,
+     "gridMm": 627
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "tmaxDeltaC": [
+      -0.4,
+      -0.2,
+      -0.4,
+      0.5,
+      -0.4,
+      -0.4,
+      -0.7,
+      -1.0,
+      -1.4,
+      -2.2,
+      -1.9,
+      -0.6
+     ],
+     "tminDeltaC": [
+      -0.5,
+      -0.3,
+      -0.4,
+      -0.5,
+      -0.8,
+      -0.5,
+      -0.1,
+      0.1,
+      -0.5,
+      -0.8,
+      -0.7,
+      -0.7
+     ],
+     "pairedDaysMin": 248
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -4.8,
+      -4.6,
+      -5.0,
+      -4.1,
+      -4.7,
+      -5.5,
+      -5.3,
+      -5.6,
+      -5.4,
+      -5.5,
+      -5.1,
+      -4.0
+     ],
+     "tminDeltaC": [
+      -2.4,
+      -2.8,
+      -3.1,
+      -3.2,
+      -3.8,
+      -3.6,
+      -3.6,
+      -3.8,
+      -3.7,
+      -3.7,
+      -3.1,
+      -2.4
+     ],
+     "pairedDaysMin": 396
+    }
+   ]
+  },
+  "ajijic-lake-chapala-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00014040",
+    "name": "CHAPALA",
+    "lat": 20.29,
+    "lon": -103.1892,
+    "elevationM": 1530.0,
+    "distanceKm": 7.2,
+    "elevationDeltaM": 0,
+    "usableYears": 33
+   },
+   "reason": "Chapala, 7 km along the same lake shore at the same height. The lake keeps nights 3 °C warmer than the grid shows; stations behind the hills are colder, as expected.",
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "tmaxDeltaC": [
+      -0.8,
+      -0.6,
+      -0.5,
+      -0.5,
+      -0.5,
+      -0.1,
+      0.5,
+      -0.0,
+      -0.0,
+      -0.3,
+      -0.7,
+      -1.0
+     ],
+     "tminDeltaC": [
+      3.9,
+      3.7,
+      3.4,
+      3.2,
+      2.6,
+      1.8,
+      1.9,
+      1.9,
+      2.0,
+      2.7,
+      3.6,
+      4.0
+     ],
+     "pairedDaysMin": 534
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.6,
+      -1.9,
+      -1.7,
+      -0.4,
+      -1.2,
+      -1.8,
+      -2.0,
+      -2.4,
+      -1.9,
+      -2.1,
+      -2.1,
+      -2.5
+     ],
+     "tminDeltaC": [
+      4.5,
+      4.5,
+      4.8,
+      5.1,
+      3.8,
+      2.3,
+      1.9,
+      2.0,
+      2.3,
+      3.0,
+      3.9,
+      4.4
+     ],
+     "pairedDaysMin": 409
+    }
+   ]
+  },
+  "bacalar-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00023049",
+    "name": "I.N.I.A. CAECHET",
+    "lat": 18.5722,
+    "lon": -88.4594,
+    "elevationM": 26.0,
+    "distanceKm": 13.7,
+    "elevationDeltaM": 16,
+    "usableYears": 32
+   },
+   "reason": "The INIFAP station inland of the lagoon, 14 km away; Chetumal, 22 km away, agrees on rain within 10 % and on the false warming of afternoons at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      0.96,
+      1.08,
+      1.12,
+      1.16,
+      1.12,
+      1.06,
+      1.05,
+      1.15,
+      0.97,
+      1.04,
+      1.01,
+      0.99
+     ],
+     "gaugeYears": 19,
+     "gaugeMm": 1363,
+     "gridMm": 1295
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.98,
+      1.78,
+      1.41,
+      2.08,
+      2.41,
+      1.22,
+      1.3,
+      1.17,
+      1.01,
+      1.0,
+      1.35,
+      2.37
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 1398,
+     "gridMm": 1104
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "tmaxDeltaC": [
+      0.9,
+      1.1,
+      1.2,
+      1.4,
+      1.3,
+      0.9,
+      1.1,
+      1.3,
+      1.4,
+      1.3,
+      1.0,
+      1.0
+     ],
+     "tminDeltaC": [
+      -0.9,
+      -1.2,
+      -0.9,
+      -0.5,
+      -0.0,
+      0.4,
+      -0.1,
+      0.1,
+      0.3,
+      0.1,
+      -0.4,
+      -0.6
+     ],
+     "pairedDaysMin": 600
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -1.5,
+      -1.6,
+      -1.9,
+      -1.3,
+      -1.4,
+      -1.6,
+      -2.0,
+      -1.8,
+      -1.4,
+      -1.1,
+      -1.1,
+      -1.0
+     ],
+     "tminDeltaC": [
+      0.7,
+      0.3,
+      -0.2,
+      -0.1,
+      0.5,
+      0.9,
+      0.9,
+      1.0,
+      0.7,
+      0.9,
+      1.0,
+      0.5
+     ],
+     "pairedDaysMin": 318
+    }
+   ]
+  },
+  "cuatrocienegas-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00005055",
+    "name": "CUATRO CIENEGAS (SMN)",
+    "lat": 26.9728,
+    "lon": -102.0678,
+    "elevationM": 730.0,
+    "distanceKm": 1.4,
+    "elevationDeltaM": -10,
+    "usableYears": 33
+   },
+   "reason": "The town's own station. The grid ran 40 % too dry until the break and half again too wet after it.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.75,
+      1.67,
+      1.66,
+      1.65,
+      1.69,
+      1.96,
+      1.48,
+      1.85,
+      1.83,
+      1.68,
+      1.48,
+      1.6
+     ],
+     "gaugeYears": 21,
+     "gaugeMm": 221,
+     "gridMm": 131
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      0.62,
+      0.6,
+      0.7,
+      0.47,
+      0.41,
+      0.72,
+      0.6,
+      0.65,
+      0.64,
+      0.64,
+      0.47,
+      0.66
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 203,
+     "gridMm": 347
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "tmaxDeltaC": [
+      0.5,
+      0.5,
+      0.7,
+      0.5,
+      0.5,
+      0.3,
+      0.2,
+      0.5,
+      0.2,
+      0.6,
+      0.5,
+      -0.2
+     ],
+     "tminDeltaC": [
+      1.7,
+      2.0,
+      2.5,
+      2.9,
+      3.0,
+      3.2,
+      3.3,
+      3.6,
+      2.8,
+      2.6,
+      1.7,
+      1.2
+     ],
+     "pairedDaysMin": 574
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.2,
+      -0.4,
+      -1.5,
+      -1.7,
+      -1.7,
+      -2.8,
+      -2.4,
+      -1.9,
+      -1.8,
+      -1.9,
+      -0.5,
+      -0.1
+     ],
+     "tminDeltaC": [
+      0.3,
+      0.1,
+      0.2,
+      1.0,
+      0.9,
+      0.6,
+      0.7,
+      1.2,
+      0.9,
+      0.6,
+      0.3,
+      0.2
+     ],
+     "pairedDaysMin": 344
+    }
+   ]
+  },
+  "valle-guadalupe-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00002036",
+    "name": "OLIVARES MEXICANOS",
+    "lat": 32.0492,
+    "lon": -116.6808,
+    "elevationM": 340.0,
+    "distanceKm": 9.5,
+    "elevationDeltaM": -60,
+    "usableYears": 19
+   },
+   "reason": "Olivares Mexicanos, 10 km away; Agua Caliente, 14 km away, shows the same change: grid nights turned about 5 °C too cold at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      0.89,
+      0.96,
+      0.96,
+      1.11,
+      1.14,
+      1.04,
+      1.04,
+      0.98,
+      1.0,
+      1.04,
+      1.04,
+      0.67
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 294,
+     "gridMm": 312
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.61,
+      1.52,
+      1.5,
+      1.43,
+      1.3,
+      1.52,
+      1.16,
+      1.45,
+      1.28,
+      1.48,
+      1.48,
+      1.22
+     ],
+     "gaugeYears": 12,
+     "gaugeMm": 297,
+     "gridMm": 208
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "tmaxDeltaC": [
+      1.1,
+      0.6,
+      0.7,
+      1.5,
+      0.6,
+      0.1,
+      0.3,
+      0.4,
+      -0.1,
+      0.8,
+      0.9,
+      1.5
+     ],
+     "tminDeltaC": [
+      -0.2,
+      -0.7,
+      -0.8,
+      -0.4,
+      -0.2,
+      -1.2,
+      -0.8,
+      0.1,
+      -0.5,
+      0.7,
+      -0.4,
+      0.1
+     ],
+     "pairedDaysMin": 334
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.6,
+      0.3,
+      -1.1,
+      -1.6,
+      -0.8,
+      -1.3,
+      -0.5,
+      0.2,
+      0.7,
+      -0.1,
+      0.7,
+      -0.6
+     ],
+     "tminDeltaC": [
+      4.4,
+      4.5,
+      3.8,
+      4.9,
+      3.5,
+      5.0,
+      4.7,
+      5.5,
+      5.4,
+      6.4,
+      6.7,
+      4.6
+     ],
+     "pairedDaysMin": 328
+    }
+   ]
+  },
+  "la-paz-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00003074",
+    "name": "LA PAZ (DGE)",
+    "lat": 24.1347,
+    "lon": -110.3361,
+    "elevationM": 16.0,
+    "distanceKm": 2.5,
+    "elevationDeltaM": 6,
+    "usableYears": 32
+   },
+   "reason": "The city's own station; three other gauges show the same change at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "monthlyRatio": [
+      0.99,
+      1.04,
+      0.98,
+      0.96,
+      0.96,
+      0.99,
+      1.11,
+      0.9,
+      0.87,
+      1.02,
+      1.02,
+      0.97
+     ],
+     "gaugeYears": 19,
+     "gaugeMm": 172,
+     "gridMm": 188
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.36,
+      1.27,
+      1.2,
+      1.17,
+      1.22,
+      1.2,
+      1.16,
+      1.49,
+      1.08,
+      1.68,
+      0.88,
+      1.32
+     ],
+     "gaugeYears": 12,
+     "gaugeMm": 187,
+     "gridMm": 150
+    }
+   ]
+  },
+  "tapalpa-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00014142",
+    "name": "TAPALPA (SMN)",
+    "lat": 19.945,
+    "lon": -103.7581,
+    "elevationM": 2060.0,
+    "distanceKm": 0.2,
+    "elevationDeltaM": 40,
+    "usableYears": 26
+   },
+   "reason": "The town's own station; El Nogal, 6 km away, also shows the grid's nights turning about 3 °C too warm at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "monthlyRatio": [
+      1.12,
+      1.13,
+      1.09,
+      1.1,
+      1.36,
+      1.06,
+      0.91,
+      0.96,
+      1.04,
+      1.35,
+      1.3,
+      1.18
+     ],
+     "gaugeYears": 18,
+     "gaugeMm": 920,
+     "gridMm": 877
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.82,
+      1.69,
+      2.04,
+      1.03,
+      3.71,
+      1.64,
+      1.2,
+      1.27,
+      0.88,
+      1.63,
+      1.63,
+      2.29
+     ],
+     "gaugeYears": 8,
+     "gaugeMm": 1049,
+     "gridMm": 817
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      -0.3,
+      0.0,
+      0.5,
+      0.7,
+      0.5,
+      -0.0,
+      0.1,
+      0.0,
+      0.5,
+      0.3,
+      0.1,
+      0.0
+     ],
+     "tminDeltaC": [
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.2,
+      0.0,
+      -0.2,
+      0.0,
+      0.5,
+      -0.2,
+      0.0,
+      0.0
+     ],
+     "pairedDaysMin": 521
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.4,
+      0.5,
+      0.1,
+      0.8,
+      -0.1,
+      -1.1,
+      -0.3,
+      0.0,
+      0.1,
+      0.1,
+      0.6,
+      0.8
+     ],
+     "tminDeltaC": [
+      -3.2,
+      -3.8,
+      -4.0,
+      -3.9,
+      -3.3,
+      -2.2,
+      -1.8,
+      -1.9,
+      -1.9,
+      -2.0,
+      -2.5,
+      -2.4
+     ],
+     "pairedDaysMin": 279
+    }
+   ]
+  },
+  "tequila-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00014187",
+    "name": "TEQUILA",
+    "lat": 20.8828,
+    "lon": -103.8367,
+    "elevationM": 1180.0,
+    "distanceKm": 0.4,
+    "elevationDeltaM": 0,
+    "usableYears": 31
+   },
+   "reason": "The town's own station. The grid's afternoons turned about 3 °C too cool at the break, as at five stations within 30 km.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.06,
+      1.05,
+      1.03,
+      1.0,
+      1.17,
+      0.96,
+      1.05,
+      0.96,
+      0.93,
+      1.01,
+      1.07,
+      0.99
+     ],
+     "gaugeYears": 20,
+     "gaugeMm": 883,
+     "gridMm": 892
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.21,
+      1.43,
+      1.44,
+      0.82,
+      1.66,
+      1.51,
+      1.5,
+      1.3,
+      1.17,
+      1.05,
+      1.09,
+      1.36
+     ],
+     "gaugeYears": 10,
+     "gaugeMm": 967,
+     "gridMm": 737
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2011,
+     "tmaxDeltaC": [
+      -1.5,
+      -1.6,
+      -1.4,
+      -1.4,
+      -0.7,
+      -1.0,
+      -1.0,
+      -0.8,
+      -1.1,
+      -1.2,
+      -1.3,
+      -0.9
+     ],
+     "tminDeltaC": [
+      0.7,
+      0.4,
+      0.4,
+      0.2,
+      0.5,
+      -0.3,
+      -0.6,
+      -0.6,
+      -0.3,
+      -0.1,
+      0.7,
+      0.8
+     ],
+     "pairedDaysMin": 559
+    },
+    {
+     "fromYear": 2012,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      1.7,
+      2.8,
+      3.8,
+      5.0,
+      4.5,
+      2.5,
+      0.6,
+      0.8,
+      1.0,
+      1.1,
+      1.6,
+      1.4
+     ],
+     "tminDeltaC": [
+      0.2,
+      0.5,
+      0.7,
+      0.9,
+      0.4,
+      0.3,
+      -0.1,
+      0.1,
+      0.5,
+      0.6,
+      0.5,
+      0.3
+     ],
+     "pairedDaysMin": 338
+    }
+   ]
+  },
+  "mazamitla-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00014099",
+    "name": "MAZAMITLA",
+    "lat": 19.9156,
+    "lon": -103.0194,
+    "elevationM": 2240.0,
+    "distanceKm": 0.5,
+    "elevationDeltaM": 20,
+    "usableYears": 30
+   },
+   "reason": "The town's own station; La Manzanilla de la Paz, 16 km away, confirms its wetter years after the break. Its temperatures jump against every neighbour and are not used.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2013,
+     "monthlyRatio": [
+      1.02,
+      1.16,
+      1.01,
+      0.96,
+      1.11,
+      0.86,
+      0.92,
+      0.86,
+      0.91,
+      1.15,
+      1.16,
+      1.02
+     ],
+     "gaugeYears": 22,
+     "gaugeMm": 951,
+     "gridMm": 1024
+    },
+    {
+     "fromYear": 2014,
+     "toYear": 2025,
+     "monthlyRatio": [
+      2.32,
+      2.25,
+      2.4,
+      1.25,
+      3.68,
+      2.21,
+      1.81,
+      1.94,
+      1.62,
+      2.54,
+      1.99,
+      2.85
+     ],
+     "gaugeYears": 8,
+     "gaugeMm": 1458,
+     "gridMm": 748
+    }
+   ]
+  },
+  "zacatecas-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00032086",
+    "name": "ZACATECAS (DGE)",
+    "lat": 22.7614,
+    "lon": -102.5767,
+    "elevationM": 2352.0,
+    "distanceKm": 1.3,
+    "elevationDeltaM": -88,
+    "usableYears": 32
+   },
+   "reason": "The city's own station; ten of twelve other gauges within 30 km show the same loss of rain in the grid at the break.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2015,
+     "monthlyRatio": [
+      1.15,
+      1.16,
+      1.27,
+      1.05,
+      1.18,
+      1.18,
+      1.07,
+      1.16,
+      1.1,
+      1.2,
+      1.15,
+      1.25
+     ],
+     "gaugeYears": 21,
+     "gaugeMm": 514,
+     "gridMm": 452
+    },
+    {
+     "fromYear": 2016,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.39,
+      1.51,
+      1.21,
+      1.1,
+      0.79,
+      1.55,
+      1.2,
+      1.59,
+      1.54,
+      1.17,
+      1.16,
+      1.13
+     ],
+     "gaugeYears": 8,
+     "gaugeMm": 474,
+     "gridMm": 356
+    }
+   ]
+  },
+  "queretaro-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00022013",
+    "name": "QUERETARO (OBS)",
+    "lat": 20.5833,
+    "lon": -100.4,
+    "elevationM": 1861.0,
+    "distanceKm": 1.2,
+    "elevationDeltaM": 41,
+    "usableYears": 23
+   },
+   "reason": "Rain from Carrillo, 5 km away, which agrees with El Pueblito and stays steady across the break; the observatory's rain does not. Temperature from the city observatory, whose warm nights three other city stations confirm.",
+   "precipStation": {
+    "network": "SMN",
+    "stationId": "MXN00022027",
+    "name": "E.T.A. 128 CARRILLO",
+    "lat": 20.6,
+    "lon": -100.4333,
+    "elevationM": 1806.0,
+    "distanceKm": 4.7,
+    "elevationDeltaM": -14,
+    "usableYears": 32
+   },
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "monthlyRatio": [
+      1.13,
+      1.1,
+      1.04,
+      1.15,
+      1.22,
+      1.03,
+      0.96,
+      1.07,
+      1.02,
+      1.09,
+      1.03,
+      1.05
+     ],
+     "gaugeYears": 21,
+     "gaugeMm": 574,
+     "gridMm": 553
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "monthlyRatio": [
+      1.35,
+      1.49,
+      1.47,
+      1.06,
+      1.13,
+      1.47,
+      1.37,
+      1.43,
+      1.14,
+      1.44,
+      1.32,
+      1.31
+     ],
+     "gaugeYears": 9,
+     "gaugeMm": 565,
+     "gridMm": 428
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2010,
+     "tmaxDeltaC": [
+      0.1,
+      0.3,
+      0.5,
+      0.8,
+      0.8,
+      0.4,
+      0.1,
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.1
+     ],
+     "tminDeltaC": [
+      1.8,
+      1.9,
+      1.8,
+      2.2,
+      2.2,
+      1.6,
+      1.6,
+      1.5,
+      1.4,
+      1.4,
+      1.3,
+      1.7
+     ],
+     "pairedDaysMin": 513
+    },
+    {
+     "fromYear": 2011,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -0.0,
+      0.4,
+      0.5,
+      1.3,
+      0.4,
+      0.3,
+      0.8,
+      0.5,
+      0.5,
+      0.3,
+      0.4,
+      0.1
+     ],
+     "tminDeltaC": [
+      2.6,
+      2.6,
+      2.7,
+      3.2,
+      2.5,
+      1.5,
+      1.8,
+      1.7,
+      1.5,
+      2.1,
+      2.2,
+      2.7
+     ],
+     "pairedDaysMin": 298
+    }
+   ]
+  },
+  "toluca-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00015211",
+    "name": "NUEVA OXTOTITLAN",
+    "lat": 19.2789,
+    "lon": -99.6858,
+    "elevationM": 2695.0,
+    "distanceKm": 3.7,
+    "elevationDeltaM": 32,
+    "usableYears": 26
+   },
+   "reason": "Nueva Oxtotitlán in the city. The grid turned about 1.5 °C too warm at the break, as at 28 stations within 30 km. Rain is left alone: its thirty-year mean already agrees with this gauge within 5 %.",
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      -0.9,
+      -0.7,
+      -0.8,
+      -0.5,
+      -0.4,
+      -0.4,
+      -0.4,
+      -0.1,
+      -0.3,
+      -0.3,
+      -0.3,
+      -0.3
+     ],
+     "tminDeltaC": [
+      -0.8,
+      -0.5,
+      -0.0,
+      -0.2,
+      -0.4,
+      -0.3,
+      -0.4,
+      -0.2,
+      -0.4,
+      -0.0,
+      0.3,
+      -0.1
+     ],
+     "pairedDaysMin": 397
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -0.9,
+      -1.5,
+      -2.0,
+      -1.5,
+      -2.5,
+      -2.0,
+      -1.5,
+      -1.5,
+      -1.2,
+      -0.9,
+      -0.2,
+      -0.2
+     ],
+     "tminDeltaC": [
+      -2.6,
+      -1.9,
+      -2.8,
+      -2.4,
+      -2.1,
+      -1.4,
+      -1.1,
+      -0.9,
+      -1.4,
+      -1.2,
+      -1.3,
+      -2.3
+     ],
+     "pairedDaysMin": 334
+    }
+   ]
+  },
+  "la-ventosa-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00020039",
+    "name": "IXTEPEC",
+    "lat": 16.5519,
+    "lon": -95.0844,
+    "elevationM": 69.0,
+    "distanceKm": 13.0,
+    "elevationDeltaM": 29,
+    "usableYears": 34
+   },
+   "reason": "Ixtepec, 13 km away on the same plain; Juchitán shows the same false warming in the grid. Its rain agrees with the grid within 5 %.",
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2015,
+     "tmaxDeltaC": [
+      -1.1,
+      -0.8,
+      -0.7,
+      -0.1,
+      -0.0,
+      -0.2,
+      -0.4,
+      0.0,
+      -0.3,
+      -0.4,
+      -0.8,
+      -0.6
+     ],
+     "tminDeltaC": [
+      1.9,
+      2.0,
+      1.9,
+      2.0,
+      1.9,
+      1.8,
+      1.9,
+      2.0,
+      1.7,
+      2.0,
+      2.2,
+      2.3
+     ],
+     "pairedDaysMin": 682
+    },
+    {
+     "fromYear": 2016,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -2.9,
+      -2.3,
+      -1.4,
+      -1.2,
+      -1.2,
+      -4.0,
+      -4.7,
+      -4.2,
+      -4.2,
+      -4.3,
+      -4.4,
+      -3.7
+     ],
+     "tminDeltaC": [
+      0.1,
+      0.6,
+      0.3,
+      0.3,
+      -0.8,
+      -2.5,
+      -3.0,
+      -3.1,
+      -3.5,
+      -2.6,
+      -2.1,
+      -1.8
+     ],
+     "pairedDaysMin": 283
+    }
+   ]
+  },
+  "merida-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00031044",
+    "name": "MERIDA (OBS)",
+    "lat": 20.95,
+    "lon": -89.65,
+    "elevationM": 11.0,
+    "distanceKm": 6.3,
+    "elevationDeltaM": 2,
+    "usableYears": 27
+   },
+   "reason": "The city observatory: hotter afternoons and warmer nights than the grid; the airport also reads 1.6 °C hotter by day. Rain agrees within 10 %.",
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "tmaxDeltaC": [
+      1.1,
+      1.3,
+      1.5,
+      1.6,
+      1.7,
+      1.2,
+      1.2,
+      1.1,
+      0.7,
+      1.0,
+      1.0,
+      1.1
+     ],
+     "tminDeltaC": [
+      1.5,
+      1.6,
+      1.6,
+      1.8,
+      1.9,
+      1.8,
+      1.6,
+      1.5,
+      1.4,
+      1.5,
+      1.4,
+      1.5
+     ],
+     "pairedDaysMin": 524
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.7,
+      1.4,
+      1.8,
+      2.8,
+      2.7,
+      0.9,
+      0.7,
+      0.4,
+      -0.1,
+      -0.1,
+      0.1,
+      0.8
+     ],
+     "tminDeltaC": [
+      0.7,
+      0.7,
+      1.2,
+      1.0,
+      1.0,
+      0.6,
+      0.5,
+      0.4,
+      0.4,
+      0.3,
+      0.6,
+      0.7
+     ],
+     "pairedDaysMin": 231
+    }
+   ]
+  },
+  "creel-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00008038",
+    "name": "CREEL (CFE)",
+    "lat": 27.75,
+    "lon": -107.6375,
+    "elevationM": 2348.0,
+    "distanceKm": 0.3,
+    "elevationDeltaM": 10,
+    "usableYears": 7
+   },
+   "reason": "The two stations in town, one before the break and one from 2019. The grid turned 7–9 °C too warm at the break. The later record is short, but the gap is many times larger than any year-to-year change.",
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2012,
+     "tmaxDeltaC": [
+      -0.5,
+      -0.4,
+      1.0,
+      2.2,
+      2.7,
+      2.9,
+      2.5,
+      3.0,
+      2.6,
+      1.9,
+      0.7,
+      -2.2
+     ],
+     "tminDeltaC": [
+      -0.2,
+      -2.6,
+      -2.2,
+      -1.0,
+      0.8,
+      2.7,
+      2.9,
+      2.6,
+      2.6,
+      1.8,
+      -1.3,
+      -2.8
+     ],
+     "pairedDaysMin": 227
+    },
+    {
+     "fromYear": 2013,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -8.3,
+      -8.9,
+      -9.9,
+      -7.3,
+      -7.0,
+      -4.2,
+      -6.9,
+      -6.7,
+      -7.0,
+      -6.1,
+      -5.5,
+      -5.8
+     ],
+     "tminDeltaC": [
+      -7.4,
+      -7.5,
+      -8.6,
+      -7.4,
+      -8.0,
+      -5.1,
+      -5.2,
+      -5.1,
+      -5.7,
+      -5.7,
+      -5.6,
+      -4.4
+     ],
+     "pairedDaysMin": 111
+    }
+   ],
+   "precipDoubt": {
+    "level": "low",
+    "note": "Rainfall is uncorrected: the grid loses half its rain after 2012 and the town gauges cover too few complete years to repair it."
+   }
+  },
+  "orizaba-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00030120",
+    "name": "ORIZABA (OBS)",
+    "lat": 18.85,
+    "lon": -97.1,
+    "elevationM": 1237.0,
+    "distanceKm": 0.4,
+    "elevationDeltaM": 7,
+    "usableYears": 14
+   },
+   "reason": "The city observatory. Its file has unit errors to 2003 and gaps to 2018, so rain is corrected only from 2019, when the grid gives about a third of what the gauge measures; for 2013–2018 the grid may still be too dry. Afternoons follow the observatory throughout.",
+   "precipPeriods": [
+    {
+     "fromYear": 2019,
+     "toYear": 2025,
+     "monthlyRatio": [
+      3.71,
+      3.18,
+      2.16,
+      3.45,
+      2.6,
+      2.59,
+      2.95,
+      3.15,
+      2.9,
+      3.25,
+      5.39,
+      4.55
+     ],
+     "gaugeYears": 6,
+     "gaugeMm": 2434,
+     "gridMm": 827
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2009,
+     "tmaxDeltaC": [
+      -1.3,
+      -1.2,
+      -1.1,
+      -1.4,
+      -0.9,
+      -0.5,
+      -0.0,
+      -0.1,
+      -0.2,
+      -0.7,
+      -0.9,
+      -1.2
+     ],
+     "tminDeltaC": [
+      1.3,
+      1.5,
+      1.9,
+      1.8,
+      2.0,
+      1.9,
+      1.5,
+      1.5,
+      1.7,
+      1.6,
+      1.4,
+      1.6
+     ],
+     "pairedDaysMin": 203
+    },
+    {
+     "fromYear": 2010,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      -3.4,
+      -3.0,
+      -2.9,
+      -1.5,
+      -1.4,
+      -2.5,
+      -2.6,
+      -2.5,
+      -2.4,
+      -3.1,
+      -3.3,
+      -2.0
+     ],
+     "tminDeltaC": [
+      0.6,
+      0.7,
+      0.3,
+      0.7,
+      0.1,
+      -0.2,
+      -0.6,
+      -0.6,
+      -0.2,
+      0.2,
+      0.1,
+      1.1
+     ],
+     "pairedDaysMin": 186
+    }
+   ]
+  },
+  "sunshine-coast-bc": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "CAN01047172",
+    "name": "SECHELT AUT",
+    "lat": 49.458,
+    "lon": -123.7153,
+    "elevationM": 86.2,
+    "distanceKm": 3.4,
+    "elevationDeltaM": 46,
+    "usableYears": 18
+   },
+   "reason": "Sechelt's automatic station, 3 km from the point. Rain: Merry Island and Pender Harbour also measure about a quarter less than the grid; Gibsons, 18 km east, is wetter. Nights: both Sechelt stations are 1.5–2 °C colder than the grid all year; afternoons agree.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2025,
+     "monthlyRatio": [
+      0.81,
+      0.82,
+      0.79,
+      0.87,
+      0.92,
+      0.87,
+      0.81,
+      0.87,
+      0.84,
+      0.82,
+      0.77,
+      0.75
+     ],
+     "gaugeYears": 15,
+     "gaugeMm": 1003,
+     "gridMm": 1239
+    }
+   ],
+   "tempPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2025,
+     "tmaxDeltaC": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tminDeltaC": [
+      -1.6,
+      -1.8,
+      -1.7,
+      -2.0,
+      -1.9,
+      -1.8,
+      -2.1,
+      -2.1,
+      -2.1,
+      -2.0,
+      -2.0,
+      -1.8
+     ],
+     "pairedDaysMin": 500
+    }
+   ]
+  },
+  "haida-gwaii-bc": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "CAN01057050",
+    "name": "SANDSPIT A",
+    "lat": 53.2539,
+    "lon": -131.8131,
+    "elevationM": 6.4,
+    "distanceKm": 17.8,
+    "elevationDeltaM": -9,
+    "usableYears": 28
+   },
+   "reason": "Until 2007 the grid gave twice the precipitation of Sandspit Airport, 18 km east; from 2008 it matches the airport's three successive gauges within 5 %. Only that change is repaired.",
+   "precipPeriods": [
+    {
+     "fromYear": 1991,
+     "toYear": 2007,
+     "monthlyRatio": [
+      0.57,
+      0.54,
+      0.45,
+      0.42,
+      0.48,
+      0.46,
+      0.59,
+      0.54,
+      0.42,
+      0.45,
+      0.5,
+      0.54
+     ],
+     "gaugeYears": 13
+    }
+   ],
+   "driftGauges": [
+    {
+     "stationId": "CAN01057050",
+     "name": "SANDSPIT A",
+     "distanceKm": 17.8,
+     "elevationDeltaM": -9,
+     "gaugeYears": [
+      13,
+      15
+     ],
+     "annualRatio": [
+      0.46,
+      0.92
+     ]
+    }
+   ],
+   "precipDoubt": {
+    "level": "low",
+    "note": "No gauge in the village itself could be found to check the level."
+   }
   }
  }
 }

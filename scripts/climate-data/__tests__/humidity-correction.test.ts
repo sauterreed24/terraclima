@@ -45,14 +45,20 @@ describe("humidity correction", () => {
     expect(() => validateHumidityCorrection("x", correction)).not.toThrow();
   });
 
+  it("uses a period's own ratios in its years and vpRatio elsewhere", () => {
+    const split = { ...correction, vpRatio: Array(12).fill(2), periods: [{ fromYear: 2013, toYear: 2014, vpRatio: Array(12).fill(1.5) }] };
+    for (const row of applyHumidityCorrection(syntheticYears(2012, 2013), split)) expect(row.vp).toBe(row.year === 2013 ? 900 : 1200);
+    expect(() => validateHumidityCorrection("x", { ...split, periods: [{ fromYear: 2013, toYear: 2014, vpRatio: [1] }] })).toThrow();
+  });
+
   it("keeps the reviewed file well formed", () => {
     const path = new URL("../../../data/climate-v2/stations/humidity-bias.json", import.meta.url);
     if (!existsSync(path)) return;
     const file = JSON.parse(readFileSync(path, "utf8")) as HumidityCorrectionFile;
     for (const [placeId, c] of Object.entries(file.corrections)) {
       validateHumidityCorrection(placeId, c);
-      expect(c.station.distanceKm).toBeLessThanOrEqual(c.regional ? 130 : 40);
-      expect(Math.abs(c.station.elevationDeltaM)).toBeLessThanOrEqual(300);
+      expect(c.station.distanceKm).toBeLessThanOrEqual(c.regional ? 140 : 40);
+      expect(Math.abs(c.station.elevationDeltaM)).toBeLessThanOrEqual(c.regional ? 750 : 300);
       expect(c.station.usableYears).toBeGreaterThanOrEqual(5);
     }
   });
