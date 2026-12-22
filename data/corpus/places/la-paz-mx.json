@@ -11,21 +11,21 @@
   "lat": 24.1426,
   "lon": -110.3128,
   "elevationM": 10,
-  "reliefContext": "Sheltered Bahía de La Paz on the Sea of Cortez side of Baja Sur.",
-  "biome": "Sonoran desert coast / mangrove",
+  "reliefContext": "La Paz lies on low alluvial ground beside the Bay of La Paz, on the Gulf of California side of the Baja California peninsula, between sea level and about 27 m. To the southeast and south the land climbs towards the Sierra de la Laguna, which reaches 2,080 m. To the southwest, towards the Pacific, no mountain spine blocks the wind.",
+  "biome": "Dry desert scrub at the northern edge of the San Lucan xeric scrub, with small trees, cholla and organ pipe cactus, and mangroves on parts of the bay",
   "koppen": "BWh",
   "archetypes": [
-   "desert-oasis",
-   "humidity-refuge",
-   "hurricane-coast"
+   "hurricane-coast",
+   "gap-wind-corridor"
   ],
   "drivers": [
+   "gap-winds",
    "sea-breeze",
    "hurricane-track"
   ],
-  "summaryShort": "A warm desert coast facing the Sea of Cortez — winter perfection, hurricane-season heat, and clear turquoise water.",
-  "summaryImmersive": "La Paz sits on a sheltered bay of the Gulf of California, near the southern end of the Baja California peninsula. Winter is the season people come for, with sunny afternoons near 26°C and nights near 12°C. Summer is hot, with afternoons near 37°C, and it turns humid from August as the Gulf warms. On many summer evenings a breeze known as the Coromuel crosses the peninsula from the Pacific and cools the city. Only about 160 mm of rain falls in a year, and nearly half of it comes in September, usually from a passing tropical storm. Water is scarce, and hurricanes are the main hazard.",
-  "whyDistinct": "Cortez warm-water surround produces a distinctly humid summer signature not found on the Pacific-facing Baja coast.",
+  "summaryShort": "A desert capital on a warm gulf bay, where a night wind from the Pacific eases summer and one tropical storm can bring years of rain.",
+  "summaryImmersive": "Late on a summer afternoon in La Paz, the wind can turn southwest and strengthen across the bay. This is the Coromuel, cool Pacific air drawn across a low part of the peninsula, and it often blows until mid-morning. It is welcome: afternoons average near 37 °C in July and August, and about 116 days a year pass 35 °C. Winter is the easy season, with afternoons near 26 °C, nights near 12 °C and no frost in the record. About 162 mm of rain falls in an average year, almost half of it in September, but averages hide the pattern here. The city’s weather station measured 524 mm in 2023 and 17 mm in 2024. Water is the lasting worry, because the local aquifer is overdrawn and taking in seawater. Hurricanes are the other: Liza killed more than 400 people in the city in 1976.",
+  "whyDistinct": "Mountains line most of the Baja California peninsula, but near La Paz there is a break in them. On late spring and summer evenings, cool marine air from the Pacific is drawn through it towards the warmer gulf, arriving as the south to southwest wind called the Coromuel. The city still has a gulf climate by day. Its water reaches about 30 °C in late summer, and its July afternoons average about 37 °C, against about 32 °C at Todos Santos on the Pacific shore. The same warm gulf side brings humid air in late summer, when humidity averages about 71% in September. The wind lowers the heat of the evening; it does not remove the hot season.",
   "climate": {
    "tempHighC": [
     23.6,
@@ -71,180 +71,920 @@
    ],
    "annualPrecipMm": 158,
    "frostFreeDays": 365,
-   "hardinessZone": "11 equiv."
+   "hardinessZone": "11b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Sandy alluvial / coastal",
+   "texture": "Sandy to stony alluvium and thin soils (Regosol, Leptosol and Fluvisol under the urban area)",
    "drainage": "excessive",
    "phRange": [
     7.4,
     8.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s municipal compendium says the urban areas are spreading over ground that was originally Leptosol, Fluvisol and Regosol, on an alluvial plain and gentle hills. Across the whole municipality Regosol covers about 40%, Leptosol 30% and Calcisol 15%. These are young, shallow or lime-rich soils. The drainage class and the pH range of 7.4–8.2 are an editor’s estimate, so test the soil and the irrigation water for salt before planting."
   },
   "growability": {
    "score": 46,
-   "hardinessZone": "11 equiv.",
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
     "Date palms",
-    "Mango",
-    "Citrus"
+    "Coconut palms",
+    "Figs",
+    "Mangoes with irrigation",
+    "Papayas with irrigation",
+    "Citrus with irrigation",
+    "Tamarind",
+    "Nopal and pitaya cactus"
    ],
    "tricky": [
-    "Temperate crops"
-   ]
+    "Anything without irrigation, since an average year has a dry spell of about 186 days",
+    "Apples, cherries and other fruit that needs winter chill",
+    "Leafy greens and other cool-season vegetables after April, as afternoons pass 31 °C",
+    "Salt-sensitive crops where wells are drawing in seawater"
+   ],
+   "orchard": "An American officer who landed in 1847 described a beach lined with palm, date, fig, tamarind and coconut trees, and local sweets still use mango, papaya, guava, fig and pitaya. Todos Santos, about 78 km south, farms mangoes, avocados and papayas, though its aquifer is also overdrawn.",
+   "homeGarden": "There is no frost in the 1996–2025 record and the coldest night of an average year is about 7.6 °C, so winter is the main season for tomatoes, herbs and greens. Summer needs shade, mulch and careful watering: the city station’s evaporation pan loses about 1,829 mm a year (1991–2020), about ten times the rain it measures."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Desert scrub covers about 79% of the municipality (INEGI), and in most years the plants are too widely spaced to carry a large fire. This is an editor’s judgement; no local fire history was found. Growth after a wet year such as 2023 is the time to take more care."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The streambeds are dry most of the year and dangerous in a tropical storm. The city station logged 261 mm on 1 September 2017 and 214 mm on 20 October 2023, as Hurricane Norma approached; the storm flooded many streets and canals. In 1976 a dam failure on El Cajoncito creek swept away hundreds of people."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 162 mm of rain falls in an average year, and the city station logged only 17 mm in all of 2024. Overpumping of the aquifer has long troubled the city’s supply, and a study published in 2023 (seen as a search result) links seawater entering the La Paz aquifer to pumping above natural recharge, so dry years add to an existing shortage."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The climate record averages about 116 days a year above 35 °C and 132 nights above 20 °C. The city station reached 44.0 °C on 10 July 2016, and logged 46 days at 40 °C or more in 2023, against about 19 a year in 1991–2020."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No frost appears in the 1996–2025 record, and the coldest night of an average year is about 7.6 °C. The city station’s lowest reading since 1940 is 2.0 °C, on 27 December 1973 and 16 January 1975."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The sea and thinly planted desert surround the city, so there is little nearby fuel for long smoke episodes. The known air problem is exhaust: Spanish Wikipedia attributes 43% of the city’s pollution to three power plants, with cars and ships adding more, and says official monitoring is weak. No record of smoke days was found."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Hurricane Liza passed about 84 km east on 1 October 1976 and killed 412 people in the city. Marty in 2003, Odile in 2014 and Norma in 2023 also caused damage here. Years can pass between serious storms, but each August to October needs a plan."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "INEGI places the urban area on an alluvial plain and gently sloping hills, which limits the hazard. The concern is mud and debris in the streambeds: Liza’s flood filled the ground floors of many houses with mud in 1976."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city runs from sea level to about 27 m. A storm surge of 2.4 m was reported in La Paz during Liza in 1976, and one of 1.5 m flooded parts of the city during Marty in 2003, when 35 yachts sank in various ports."
    }
   },
   "scores": {
    "hiddenGem": 38,
    "microclimateUniqueness": 62,
-   "comfort": 72,
+   "comfort": 60,
    "resilience": 44,
    "growability": 46,
    "tradeoff": 48
   },
   "relocationFit": [
-   "snowbirds",
-   "marine-adjacent"
+   "warm, frost-free winters",
+   "state capital with a general hospital",
+   "marine science and sailing",
+   "airport in town"
   ],
   "travelFit": [
    "whale sharks",
-   "island tourism"
+   "Isla Espíritu Santo",
+   "sea lions",
+   "Balandra",
+   "warm winter coast"
   ],
-  "whoWouldLove": "Those wanting winter perfection on clear turquoise water.",
-  "whoMightNot": "Year-round heat-averse.",
+  "whoWouldLove": "People who want a working state capital on the water, with frost-free winters near 26 °C by day, a hospital and an airport close by, and boats, diving and desert islands within easy reach.",
+  "whoMightNot": "Anyone who struggles with four months of afternoons near 35 °C or higher, who needs a dependable water supply without a storage tank, or who would not want to prepare for hurricanes every August to October.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 62,
+   "costPressure": 62,
+   "accessFriction": 24,
    "sources": [
     {
-     "label": "INEGI — La Paz municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — La Paz, Baja California Sur (health, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — La Paz International Airport",
+     "url": "https://en.wikipedia.org/wiki/La_Paz_International_Airport"
+    },
+    {
+     "label": "POSTA — Baja California Sur housing second most expensive in Mexico (search result)",
+     "url": "https://www.posta.com.mx/bcs/baja-california-sur-tiene-la-segunda-vivienda-mas-cara-de-mexico-cuanto-cuesta/vl2068829"
     }
-   ]
-  }
+   ],
+   "note": "La Paz is a state capital of about 250,000 people (2020) with the Juan María de Salvatierra general hospital and other public hospitals. Its international airport is about 9 km south-southwest, with flights to several Mexican cities and Los Angeles. Goods and drivers reach the mainland by ferry from Pichilingue or by a long road north. Cost pressure is an editor’s estimate within Mexico: press reports citing the federal mortgage agency ranked the state second in the country for average housing price in early 2025 (search result)."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "todos-santos-mx",
+    "label": "Todos Santos, BCS",
+    "note": "About 78 km south on the Pacific side, where fog and sea air cool the days. July afternoons average about 32 °C against about 37 °C in La Paz, and about 31 days a year pass 35 °C, against 116."
+   },
+   {
+    "label": "El Triunfo, BCS",
+    "note": "About 43 km south-southeast in the hills at an elevation of 483 m. Its station averages about 421 mm of rain a year against about 185 mm at the La Paz station (both 1991–2020), and its September mean low is about 19 °C, against about 25 °C."
+   },
+   {
+    "label": "Cabo San Lucas, BCS",
+    "note": "About 145 km south-southeast at the tip of the peninsula. Station normals for 1991–2020 put its July afternoons near 34 °C, against about 38 °C at the La Paz station, and its rain at about 265 mm a year, against about 185 mm."
+   },
+   {
+    "placeId": "mazatlan-mx",
+    "label": "Mazatlán, Sinaloa",
+    "note": "About 410 km east-southeast across the gulf, linked by ferry. It receives about 606 mm of rain a year, more than three times the total in La Paz, and most of it falls from June to September."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "La Paz",
+    "role": "hub",
+    "population": "250,141 (2020)",
+    "note": "State capital and largest city of Baja California Sur, with the general hospital, the state university and marine research centres."
+   },
+   {
+    "name": "El Centenario",
+    "role": "town",
+    "population": "6,221 (2020)",
+    "note": "About 11 km west-southwest on the bay. It was founded in the 1960s as a farming and fishing ejido, and most working residents now commute to La Paz or nearby."
+   },
+   {
+    "name": "Pichilingue",
+    "role": "village",
+    "note": "Deep-water port about 15 km north on the bay, with ferries to Mazatlán and Topolobampo in Sinaloa."
+   },
+   {
+    "name": "La Ventana",
+    "role": "village",
+    "population": "255 (2010)",
+    "note": "Fishing village about 34 km east-southeast, founded in the early 1940s by the La Paz pearl diver Salomé León when pearl diving stopped paying."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or cycle the malecón",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "The bayfront road runs about 5 km, with a wide pavement and a cycle lane added in 2011. In summer, evening is the time to come, when the Coromuel may be blowing."
+   },
+   {
+    "label": "Wade across Balandra Bay",
+    "kind": "nature",
+    "season": "winter to spring",
+    "note": "About 20 km north of the centre. The bay is shallow enough to walk across, and the mushroom-shaped rock called El Hongo stands on one of its beaches. Visitor numbers are limited, so check the current rules first."
+   },
+   {
+    "label": "Take a boat to Isla Espíritu Santo",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "An uninhabited volcanic island that rises to 562 m, part of a World Heritage Site since 2005. The sea lion colony at Los Islotes lies off the northern tip of the island group; strong wind can change plans."
+   },
+   {
+    "label": "Swim with whale sharks in the bay",
+    "kind": "wildlife",
+    "season": "autumn to spring",
+    "note": "Whale sharks feed in the bay in the cooler months. Swimming is allowed only in one zone of a managed refuge and depends on how many animals are present, so choose a licensed operator."
+   },
+   {
+    "label": "See the whale skeletons and the regional museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Museum of the Whale and Marine Sciences shows 36 cetacean skeletons, and the Regional Museum of Anthropology and History, opened in 1981, covers fossils, rock art and the missions."
+   },
+   {
+    "label": "Visit the mining town of El Triunfo",
+    "kind": "historic",
+    "season": "winter",
+    "note": "About 43 km south-southeast in the hills. Its 47 m smokestack, La Ramona, dates from 1890 and was repaired from 2018; mining stopped in 1926 and restored buildings now hold museums and restaurants."
+   },
+   {
+    "label": "Windsurf or kitesurf at Los Barriles",
+    "kind": "water",
+    "season": "winter",
+    "note": "About 81 km southeast on Bahía las Palmas, or about 105 km by road. Winter winds there average about 37–46 km/h, stronger than many beginners will want."
+   }
+  ]
  },
  "experience": {
-  "feel": "La Paz feels like a desert city with its feet in warm water. Its sheltered bay on the Sea of Cortez sees barely 160 mm of rain a year, so winters are bright, dry and near 25°C, while summer pushes afternoons toward 37°C and warms the bay like bathwater, with the evening coromuel breeze off the Pacific bringing relief until hurricane season peaks in September.",
+  "feel": "Dry, bright and warm for much of the year, then hot and heavy at the end of summer. About 162 mm of rain falls in an average year. January afternoons average near 25.5 °C, August afternoons near 37 °C, and by September the humidity averages about 71%.",
   "seasons": {
-   "winter": "Clear and dry, afternoons near 26°C and nights near 12°C. Northerly winds can blow for days down the gulf, and gray whales are in the Pacific lagoons across the peninsula.",
-   "spring": "No rain to speak of, and afternoons climbing to about 31°C. The sea is calm and clearing, and the islands offshore are at their best.",
-   "summer": "Hot, near 37°C by day, and increasingly humid as the gulf warms. The evening breeze across the peninsula is what makes the malecón usable after dark.",
-   "autumn": "September is the one wet month and the heart of hurricane season. By November the humidity breaks, afternoons fall to about 30°C, and whale sharks gather in the bay."
+   "winter": "Afternoons near 26 °C and nights near 12 °C, with about 11 mm of rain in the whole season. The bay cools to about 19 °C in February. Gray whales calve in Magdalena Bay, about 178 km west-northwest on the Pacific coast.",
+   "spring": "Almost no rain, about 2 mm from March to May, while afternoons climb from about 29 °C in March to 34 °C in May. Nights still fall to about 15 °C, and by late spring the Coromuel begins to blow in the evenings.",
+   "summer": "Afternoons near 37 °C and nights rising to about 25 °C in August. June is still dry and July brings about 8 mm of rain; by August the air is more humid and the gulf is near 29 °C. The Coromuel can blow from late afternoon to mid-morning.",
+   "autumn": "September is the wettest month, about 79 mm, and tropical storms bring much of it. Afternoons stay near 36 °C in September and 34 °C in October. By November they ease to about 30 °C, with nights near 17 °C."
   },
-  "travelerFit": "Visitors come for Isla Espíritu Santo, swimming with whale sharks and sea lions, Balandra's shallow bay, and a waterfront city that still belongs to its residents.",
-  "residentFit": "Winter residents, sailors and divers settle in well. Staying through August and September takes tolerance for heat and a plan for storms.",
-  "texture": "Fresh water is scarce in a desert this dry, and the city leans on a limited aquifer. Hurricanes are infrequent but serious, and late-summer heat and humidity are a yearly trial."
+  "travelerFit": "Visitors use the city as a base for Isla Espíritu Santo, whale sharks, Balandra and the hill town of El Triunfo. Winter and spring are the most comfortable seasons; from August to October a trip needs flexible dates.",
+  "residentFit": "It suits people who want a full-service capital with mild winters, sailing and marine science, and who can live with a long hot season, allow for a strained water supply and prepare a house for tropical storms.",
+  "texture": "Rain here is either missing or too much. The city station logged 17 mm in 2024, a year after it logged 524 mm. Dry years put more strain on an aquifer that is already drawing in seawater, and the storms that refill the ground can also flood streets, cut power and sink boats."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — La Paz 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily MXN00003074 (La Paz DGE, 2.3 km, 22 overlapping years); no correction needed."
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3074 La Paz (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03074.txt",
+    "note": "July normal high 38.2 °C; 184.7 mm of rain a year; record high 44.0 °C on 10 July 2016."
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1981–2010, station 3074 La Paz (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/bcs/nor8110_03074.txt",
+    "note": "Used only to compare the two periods."
+   },
+   {
+    "label": "SMN/CONAGUA — daily record from 1940, station 3074 La Paz (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+    "note": "Storm-day rain, yearly totals, days at 40 °C or more, and lowest temperatures."
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3005 Cabo San Lucas",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03005.txt",
+    "note": "July normal high 34.4 °C; 265 mm of rain a year."
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, La Paz",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/03/03003.pdf",
+    "note": "Soils, land cover, urban terrain."
+   },
+   {
+    "label": "Wikipedia — La Paz, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — La Paz Municipality, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Paz_Municipality,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — La Paz International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Paz_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Coromuel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coromuel"
+   },
+   {
+    "label": "Wikipedia — Gulf of California (sea temperatures)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_of_California"
+   },
+   {
+    "label": "Wikipedia — San Lucan xeric scrub",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Lucan_xeric_scrub"
+   },
+   {
+    "label": "Wikipedia — Sierra de la Laguna",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna"
+   },
+   {
+    "label": "Wikipedia — Hurricane Liza (1976)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Marty (2003)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Marty_(2003)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Odile",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Odile"
+   },
+   {
+    "label": "Wikipedia — Hurricane Norma (2023)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Norma_(2023)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Lidia (2017)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Lidia_(2017)"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Isla Espíritu Santo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Isla_Espíritu_Santo"
+   },
+   {
+    "label": "Wikipedia — Playa Balandra",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Playa_Balandra"
+   },
+   {
+    "label": "Wikipedia — Pichilingue",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pichilingue"
+   },
+   {
+    "label": "Wikipedia — El Centenario, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Centenario,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — La Ventana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Ventana"
+   },
+   {
+    "label": "Wikipedia — Los Barriles",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Barriles"
+   },
+   {
+    "label": "Wikipedia — Magdalena Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Magdalena_Bay"
+   },
+   {
+    "label": "Wikipedia — El Triunfo, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Triunfo,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — Todos Santos, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — Cabo San Lucas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cabo_San_Lucas"
+   },
+   {
+    "label": "Wikipedia — Mazatlán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mazatlán"
+   },
+   {
+    "label": "Wikipedia — Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — Pericúes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pericúes"
+   },
+   {
+    "label": "Wikipedia — Misión de Nuestra Señora del Pilar de La Paz Airapí",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Misión_de_Nuestra_Señora_del_Pilar_de_La_Paz_Airapí"
+   },
+   {
+    "label": "Wikipedia — Sebastián Vizcaíno",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sebastián_Vizcaíno"
+   },
+   {
+    "label": "Wikipedia — Battle of La Paz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_La_Paz"
+   },
+   {
+    "label": "Wikipedia — Siege of La Paz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_La_Paz"
+   },
+   {
+    "label": "Wikipedia — Republic of Lower California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Lower_California"
+   },
+   {
+    "label": "Wikipedia — Pinctada mazatlanica (pearl oyster)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinctada_mazatlanica"
+   },
+   {
+    "label": "Wikipedia — The Pearl (novella)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Pearl_(novella)"
+   },
+   {
+    "label": "Wikipedia — The Log from the Sea of Cortez",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Log_from_the_Sea_of_Cortez"
+   },
+   {
+    "label": "Terra Latinoamericana 41, e1636 (2023) — seawater intrusion in the La Paz aquifer (search result)",
+    "kind": "other",
+    "url": "https://www.scielo.org.mx/pdf/tl/v41/2395-8030-tl-41-e1636.pdf"
+   },
+   {
+    "label": "Recharge and water balance of the La Paz aquifer, 2013 study record (search result)",
+    "kind": "other",
+    "url": "https://repositorioslatinoamericanos.uchile.cl/handle/2250/2258027"
+   },
+   {
+    "label": "Hidrobiológica 27(1) — rainfall projections for Baja California Sur (search result)",
+    "kind": "other",
+    "url": "https://www.scielo.org.mx/pdf/hbio/v27n1/0188-8897-hbio-27-01-00013.pdf"
+   },
+   {
+    "label": "San Diego Natural History Museum, Ocean Oasis — pearl farm at San Gabriel Bay (search result)",
+    "kind": "other",
+    "url": "https://www.sdnhm.org/oceanoasis/conservation/study8.html"
+   },
+   {
+    "label": "GIA, Gems & Gemology, summer 1995 — Pearling in Baja California (search result)",
+    "kind": "other",
+    "url": "https://gia.edu/gems-gemology/summer-1995-pearling-baja-california"
+   },
+   {
+    "label": "CONANP — Whale shark management plan, La Paz, 2021 season (search result)",
+    "kind": "other",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/667929/Plan_de_Manejo_TB_La_Paz_Temporada_2021.pdf"
+   },
+   {
+    "label": "The Cabo Sun — whale shark swimming rules (search result)",
+    "kind": "other",
+    "url": "https://thecabosun.com/swimming-with-whale-sharks-near-los-cabos-mexico-unveils-strict-new-3-year-rules-for-tourists/"
+   },
+   {
+    "label": "POSTA — Baja California Sur housing second most expensive in Mexico (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/bcs/baja-california-sur-tiene-la-segunda-vivienda-mas-cara-de-mexico-cuanto-cuesta/vl2068829"
+   },
+   {
+    "label": "Mongabay Latam, November 2024 — mangroves of the Bay of La Paz (search result)",
+    "kind": "other",
+    "url": "https://es.mongabay.com/2024/11/mexico-herramienta-cientifica-preve-perdidas-de-manglar-e-impulsa-defensa-comunitaria/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Playa Balandra, Baja California Sur, México.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Playa_Balandra,_Baja_California_Sur,_M%C3%A9xico.jpg"
+   },
+   {
+    "label": "Spanish Wikipedia — La Paz (Baja California Sur)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/La_Paz_(Baja_California_Sur)",
+    "note": "Overpumped aquifers and air quality."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the La Paz (DGE) station, 2.3 km away, over 22 overlapping years and needed no correction. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and wetter (about 185 mm a year against 162 mm); a few storm days change such averages a great deal. Daily rain and temperature extremes come from the station’s log, which has gaps (no rain readings in 2018 or 2021, almost none in 2020, and part of 2017 missing), and assigns rain to the day it was read. The Köppen code BWh is computed from the climate record. The hardiness zone is an estimate from the coldest night of an average year (7.6 °C), just on the warm side of the 11a–11b boundary. The soil pH range, scores and risk levels are editorial. The seawater studies, housing, pearl farm, bay mangroves, whale shark rules and state rainfall projection rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Intensifying heat; stronger hurricanes.",
-   "outlook2100": "Habitability constrained in summer.",
+   "outlook2050": "Research cited in a Mexican journal projects 3–9% less rain by 2050 for the Baja California peninsula, with heavy downpours becoming more frequent in the state. National projections compiled on Wikipedia give a rise of 1.1–3.0 °C by 2060. No projection for the city itself is used here.",
+   "outlook2100": "National projections give warming of 1.3–4.8 °C by 2090 and point to stronger hurricanes and higher seas on Mexican coasts. In a low city with an overdrawn coastal aquifer, both would matter, but how much is not calculated here.",
    "keyShifts": [
     {
-     "variable": "Heat",
-     "direction": "up"
+     "variable": "Station temperatures",
+     "direction": "up",
+     "note": "The annual mean low at the city station rose from 16.9 °C in the 1981–2010 normals to 18.1 °C in 1991–2020, and the mean high from 31.3 °C to 32.3 °C. City growth or station changes may explain part of it."
     },
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Days at 40 °C or more",
+     "direction": "up",
+     "note": "The station logged 46 in 2023, 26 in 2024, 18 in 2025 and 30 by mid-December 2026, against an average of about 19 in 1991–2020."
+    },
+    {
+     "variable": "Heavy tropical rain",
+     "direction": "up",
+     "note": "The two wettest days in the station’s log since 1940 came in 2017 and 2023; climate models also point to more frequent extreme rain in the state."
+    },
+    {
+     "variable": "Fresh groundwater",
+     "direction": "down",
+     "note": "Pumping exceeds natural recharge, and seawater has moved into the aquifer (studies seen in search results)."
     }
    ],
-   "resilienceNote": "Winter climate stable; summer pressure mounting."
-  }
- },
- "history": {
-  "why": "Bahía de La Paz faces the warm Gulf of California, so winter days stay near 25 °C and nights mild, while summer puts 35 °C afternoons together with rising humidity. Pacific-side Baja, including Todos Santos, stays cooler in the same months because of upwelling. Hurricane tracks from August into October are a real season, not a footnote. At 10 m elevation there is no lapse-rate rescue. The bay’s shelter helps boats; it does not cancel heat.",
-  "immersive": "Winter light on the malecón is the easy Mexico people advertise: dry, bright, water in view, a sweater at night. By July the same bay feels close and hot; the Cortez does not cool like the Pacific, and the breeze can arrive already warm. Mangroves at the margins smell of salt mud at low tide. Storm season is a calendar you watch, not a rumor—choppy water, then the long wait on a forecast. Most years the rain still totals little, so dust and desalination talk never leave. Espíritu Santo sits on the horizon as a marine fact: clear water, sea lions, and a city that lives between desert and a warm gulf.",
-  "feel": "La Paz feels like the desert running straight into a turquoise bay. The capital of Baja California Sur sits on a sheltered inlet of the Sea of Cortez, ringed by bare, rust-coloured mountains and cactus-studded hills, and its long seafront promenade, the malecón, faces west across the water, so the sun sets over the bay every evening. It almost never rains. Winters are warm, dry and glorious; summers are fiercely hot, tempered on good evenings by a cool southerly breeze the locals call the coromuel, and late summer and autumn bring the threat of hurricanes.",
-  "seasons": {
-   "winter": "Near-perfect — afternoons near 26°C, nights around 12°C, almost no rain, and day after day of clear blue sky. Northwesterly winds sometimes whip the bay into whitecaps, and whale sharks gather in the plankton-rich water, drawing snorkellers from around the world.",
-   "spring": "Hot and parched — afternoons climbing from about 29°C in March to 34°C by May, with almost no rain at all and the desert at its driest. The evening coromuel breeze starts to blow in from the Pacific, and the water clears to its most dazzling blue.",
-   "summer": "Scorching — afternoons near 37°C, nights around 24°C, and the bay as warm as bathwater. The coromuel cools the evenings, and the town lives outdoors after dark, but by August the air grows humid and the first tropical storms can roll up from the south.",
-   "autumn": "Hot and storm-watched — September is the wettest and most dangerous month, when hurricanes from the Pacific can bring a year's rain in a single night. By November afternoons ease to about 30°C, the skies clear and the snowbirds and sailors return."
+   "resilienceNote": "Water is the main limit. A home with a storage tank, shade and a secure roof copes better with both dry years and storms, and a lot well away from streambeds avoids the flooding seen in 1976 and 2023."
   },
-  "travelerFit": "Visitors come for swimming with whale sharks in the bay, playing with sea lions at Espíritu Santo, kayaking and sailing in the Sea of Cortez, sunsets on the malecón and fish tacos.",
-  "residentFit": "It suits snowbirds, sailors, divers, marine biologists and retirees who want a relaxed, safe seaside capital with glorious winters, and who accept blistering summers, scarce water and the risk of hurricanes.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Todos Santos (≈75 km S, on the Pacific coast)",
-    "note": "Across the peninsula on the Pacific side, the cold California Current keeps Todos Santos several degrees cooler in summer, with fresher, foggier mornings."
+    "id": "coromuel-wind",
+    "title": "The Coromuel, a borrowed Pacific wind",
+    "paragraphs": [
+     "Two seas shape the weather at La Paz. By day the city belongs to the Gulf of California, whose water at La Paz warms from about 19 °C in February to about 30 °C in September. By late spring the desert and the gulf are much warmer than the Pacific shore, and cool marine air is drawn across the peninsula towards them. Mountains block that flow along most of Baja California. Near La Paz they do not.",
+     "The wind blows from the south to southwest, mostly in late spring and summer. It starts in the late afternoon or early evening, often suddenly, and can last through the night into mid-morning. It can be very strong on the bay, which matters to anyone sailing or anchoring there. The Pacific shore stays much cooler in this season: at Todos Santos June afternoons average about 29 °C, against about 36 °C in La Paz.",
+     "The relief has limits. In the 1996–2025 record La Paz still averages about 132 nights a year above 20 °C, and August nights sit near 25 °C. No comparison of nights with and without the Coromuel was found, so its cooling is described here, not measured. How much of it reaches a particular street or house will depend on buildings and hills to the southwest."
+    ]
    },
    {
-    "label": "Cabo San Lucas (≈140 km S, at the tip of the peninsula)",
-    "note": "At the meeting of the Pacific and the Sea of Cortez, Cabo has slightly milder summers but sits more squarely in the path of hurricanes."
+    "id": "rain-that-arrives-in-storms",
+    "title": "Rain that arrives in storms",
+    "paragraphs": [
+     "The average year brings about 162 mm of rain, and about 117 mm of it falls in August and September. The longest dry spell of an average year lasts about 186 days, roughly half the year. The hills are wetter: El Triunfo, at an elevation of 483 m, averages about 421 mm a year in the 1991–2020 normals, against about 185 mm at the La Paz station.",
+     "Few years look like the average. The station’s daily log adds up to 524 mm in 2023 and 17 mm in 2024. As Tropical Storm Lidia approached and crossed the peninsula in 2017, the log shows 459 mm in three days, from 30 August to 1 September, with 261 mm credited to the last of them. That is well over two years of normal rain at the same station.",
+     "This is why the dry streambeds matter to anyone choosing a house. On 30 September 1976 the station logged 137 mm as Hurricane Liza approached. A dam on El Cajoncito creek, at the edge of the city, burst and sent water and mud through the neighbourhoods below. In La Paz 412 people died, about 20,000 lost their homes, and the governor ordered low-lying residents to move permanently."
+    ]
+   },
+   {
+    "id": "water-under-pressure",
+    "title": "A desert capital’s water",
+    "paragraphs": [
+     "La Paz has very little surface water and depends heavily on wells in its coastal aquifer. A study published in 2023 followed the seawater moving into that aquifer and blames pumping from coastal wells that exceeds recharge from rain. A 2013 study set out to estimate the fresh recharge and the seawater coming in. Both were seen as search results and not opened here, so no volumes are quoted.",
+     "The demand side has grown quickly. The municipality counted 51,521 people in 1970 and 292,241 in 2020, more than five times as many, and about 250,000 of them live in the city. Meanwhile the city station’s evaporation pan loses about 1,829 mm of water a year, about ten times the rain that falls into its gauge (1991–2020 normals).",
+     "For a household this turns into practical questions. Before renting or buying, ask how reliable the supply to the street is, how large the storage tank is, and whether the well or supply has turned salty. A garden of desert plants, or fruit trees watered by drip in the evening, asks far less of the system than a lawn."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "La Paz faces the warm Gulf of California, so its days are hotter than those on the Pacific side: July afternoons average about 37 °C, against about 32 °C at Todos Santos. Mountains line most of the peninsula, but not here, and on many late spring and summer evenings cool Pacific air crosses to the bay as the Coromuel wind. Winter stays mild, with nights near 12 °C and no frost in the record. Rain averages about 162 mm a year and depends on tropical storms, so one year can bring many times as much as the next. The city sits between sea level and about 27 m, close to the storm surge as well as the breeze.",
   "history": [
-   "In 1940 the novelist John Steinbeck sailed into the bay of La Paz aboard a sardine boat with his friend, the marine biologist Ed Ricketts, on a voyage to collect specimens in the Sea of Cortez. In the town, he heard a story about a poor Indian boy who found an enormous pearl, thought that it would make him rich and free, and discovered that it brought him only greed, violence and grief, until he threw it back into the sea. Steinbeck turned the tale into a novella, The Pearl, published in 1947, which has been read by generations of schoolchildren. The story touched something real. For four centuries the pearls of La Paz had drawn adventurers, merchants and divers to this desert bay, and made a few men rich at the expense of many others.",
-   "The Pericú and Guaycura peoples fished and gathered pearls in the bay long before Europeans arrived. In 1533 a Spanish mutineer named Fortún Ximénez landed here and was killed by the locals, but his surviving crew brought pearls back to the mainland, and in 1535 Hernán Cortés himself came to found a colony, which failed within two years for lack of food and water. The explorer Sebastián Vizcaíno named the bay La Paz, peace, in 1596, for the friendly welcome he received, and a Jesuit mission was finally founded in 1720, only to be destroyed in the great Pericú revolt of 1734. In 1830, after a hurricane damaged the old capital of Loreto, La Paz became the capital of the territory.",
-   "In November 1853 an American adventurer named William Walker, a filibuster who dreamed of carving out his own empire, captured La Paz with a small private army and proclaimed himself president of the Republic of Lower California. He soon moved his headquarters north, and within a few months his ragged force had been driven back across the border. Through the nineteenth century the pearl beds of the bay made fortunes, as divers in heavy copper helmets harvested the oysters, until overfishing and disease wiped them out by the 1940s. Baja California Sur became a state in 1974, with La Paz as its capital, and today the city lives on government, fishing and tourism, the pearls replaced by whale sharks, sea lions and the islands of the bay."
+   "People have lived with this gulf for a very long time: fishhooks cut from pearl oyster shell on Isla Espíritu Santo are more than 8,000 years old. The Pericú, who travelled by wooden raft and lived on fish, shellfish and desert plants, held the islands and the cape to the south. Historians still debate whether the bay itself was Pericú or Guaycura land, or disputed between them. In 1533 mutineers under Fortún Ximénez landed, plundered and raped, and he was killed in the fight that followed. Hernán Cortés arrived on 3 May 1535, but his colony failed for lack of food.",
+   "Sebastián Vizcaíno gave the bay the name La Paz, peace, in 1596, though his settlement was soon abandoned too. The Jesuits Juan de Ugarte and Jaime Bravo founded a mission in 1720 at a place known as Airapí. It was sacked in the Pericú revolt of 1734 and abandoned in 1748, when its remaining converts were moved to Todos Santos. War and disease had destroyed the Pericú as a separate people by the late eighteenth century. After heavy rains ruined Loreto in 1828, the territorial government moved first to San Antonio and by 1830 to La Paz.",
+   "United States troops occupied the town in July 1847, during the war with Mexico, and fought off attacks and a siege by Captain Manuel Pineda’s militia that November and December. In November 1853 the American adventurer William Walker seized La Paz with 45 men and declared a republic that nobody recognised; he soon left for the north. Baja California Sur became a state on 8 October 1974, with La Paz as its capital. The municipality grew from 51,521 people in 1970 to 292,241 in 2020, and government, services, fishing, marine research and tourism now support the city."
   ],
-  "deepTitle": "Pearls of the bay",
+  "deepTitle": "Pearls, wind, flood",
   "deep": [
-   "In the early twentieth century a local businessman named Gastón Vives founded what is often called the world's first commercial pearl farm, on the island of Espíritu Santo, raising millions of pearl oysters in a system of canals and cages. The farm produced pearls for the markets of Europe, but it was destroyed during the Mexican Revolution, and the ruins of its canals can still be seen on the island.",
-   "Espíritu Santo, a short boat ride from La Paz, is a desert island of red cliffs, white beaches and turquoise coves, protected as part of a UNESCO World Heritage Site covering the islands of the Gulf of California. Visitors swim with a colony of playful sea lions at Los Islotes, and the explorer Jacques Cousteau is said to have called the Gulf the aquarium of the world.",
-   "The coromuel, the breeze that cools La Paz on spring and summer evenings, blows from the Pacific across the narrow neck of the peninsula. Legend says it is named after an English pirate, or a ship, called Cromwell, which used the wind to slip in and out of the bay. Without it, the summer nights would be far more oppressive.",
-   "On 1 October 1976 Hurricane Liza struck La Paz, and the earthen dam of El Cajoncito, above the city, burst, sending a wall of water and mud through the poor neighbourhoods built in the dry streambed below. Hundreds of people were killed, making it one of the deadliest disasters in the history of Baja California."
+   "Pearls drew outsiders to this bay for four centuries. In 1586 the Spanish crown claimed the right to gather the oysters, by the 1840s the shells were worth as much as the pearls because they made buttons, and compressed-air diving gear made the harvest easier from 1874. By the early 1900s some 200,000 to 500,000 oysters were taken each year across the gulf. The beds were depleted, and the Mexican government closed the fishery in 1940.",
+   "Gastón Vives tried another way. From about 1903 to 1914 his company raised the native oyster, Pinctada mazatlanica, at San Gabriel Bay on Isla Espíritu Santo, one of the earliest large pearl oyster farms known. It was destroyed in 1914, during the years of the Mexican Revolution, though accounts differ on who was responsible.",
+   "John Steinbeck and the marine biologist Ed Ricketts reached La Paz in March 1940 aboard a hired sardine boat, the Western Flyer, collecting specimens around the gulf. In the town Steinbeck heard a folk tale about a pearl and the trouble it brought. He retold it as a short story in 1945 and as the novella The Pearl in 1947, set in La Paz.",
+   "The Coromuel has a story as well as a cause. According to local legend the wind is named after Samuel Cromwell, a sailor and supposed pirate of the nineteenth century, who visited La Paz often and hid treasure on a beach that carries his name. Local people, the story goes, turned Cromwell into Coromuel.",
+   "In the 1990s a developer planned a casino resort on Isla Espíritu Santo. Tim Means, a conservationist based in La Paz, brought together Mexican and American donors who bought part of the island from the ejido that was selling it and gave it to the nation. The sea around the islands became a national marine park in 2007, and a dove sculpture on the La Paz waterfront marks the gift."
   ]
  },
  "hero": {
   "file": "Playa Balandra, Baja California Sur, México.jpg",
-  "alt": "Turquoise shallows of Playa Balandra on the Bay of La Paz, Sea of Cortez"
+  "alt": "Clear, shallow turquoise water and pale sand at Playa Balandra, north of La Paz, photographed on 1 June 2019"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Coromuel blows here because no mountain spine blocks Pacific air",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coromuel",
+    "quote": "this is the only place on the peninsula that does not have a spine of mountains blocking such an air flow",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.coromuel-wind",
+    "claim": "South to southwest wind, late afternoon to mid-morning, late spring and summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coromuel",
+    "quote": "typically starts late in the afternoon or early evening and blows throughout the night into the mid-morning",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The city lies between sea level and about 27 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur",
+    "quote": "it has an altitude of 0 to 27 meters above the sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sierra de la Laguna reaches 2,080 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna",
+    "quote": "is the highest point of the range and in Baja California Sur state",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "La Paz is at the northern edge of the San Lucan xeric scrub",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Lucan_xeric_scrub",
+    "quote": "The city of La Paz lies at the northern edge of the ecoregion",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Urban areas are spreading over Leptosol, Fluvisol and Regosol",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/03/03003.pdf",
+    "quote": "denominados Leptosol, Fluvisol y Regosol",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Desert scrub covers about 79% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/03/03003.pdf",
+    "quote": "Matorral (78.52%), selva (13.71%), bosque",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "1847 description of a beach lined with fruit trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_La_Paz",
+    "quote": "The whole beach was lined with palms, date, fig, tamarind and coconut trees",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Todos Santos farms mangoes, avocados and papayas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "The town now prospers from farming vegetables, chilies, avocados, papayas and mangoes",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Liza killed 412 people in La Paz and left 20,000 homeless",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)",
+    "quote": "412 people died and 20,000 were left homeless",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Liza passed about 84 km east of La Paz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)",
+    "quote": "52 mi (84 km) east of La Paz",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Dam failure on El Cajoncito creek in 1976",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)",
+    "quote": "hundreds of people were swept away by flood waters",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Storm surge of 2.4 m reported in La Paz during Liza",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Liza_(1976)",
+    "quote": "a storm surge of 8 ft (2.4 m) was reported",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Marty: 1.5 m surge flooded parts of La Paz, 35 yachts sank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Marty_(2003)",
+    "quote": "storm surge flooded parts of La Paz, and sank 35 yachts moored in various ports",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Norma flooded streets and canals in La Paz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Norma_(2023)",
+    "quote": "Numerous streets and canals across La Paz flooded",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "261 mm logged on 1 September 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+    "quote": "2017-09-01 261 6.05 28 24.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "214 mm logged on 20 October 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+    "quote": "2023-10-20 214 NULO 30.1 24.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Lowest reading since 1940 is 2.0 °C, 27 December 1973 and 16 January 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03074.txt",
+    "quote": "1973-12-27 0 1.8 22 2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record 44.0 °C on 10 July 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03074.txt",
+    "quote": "MÁXIMA DIARIA 35.2 37.7 38.4 41 42.6 43.4 44",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Evaporation pan loses about 1,829 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03074.txt",
+    "quote": "NORMAL 93.1 114.6 150.9 168 204.2 207.2 215.6 191.3 148.6 140.1 108.4 86.8 1828.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Average rain about 162 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 162.2 (data sheet)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 116 days above 35 °C and 132 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 116.1, nightsAbove20C 132.1 (data sheet)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Juan María de Salvatierra general hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur",
+    "quote": "the Secretariat of Health operates the Juan María de Salvatierra general hospital",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "El Centenario founded in the 1960s as an ejido",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Centenario,_Baja_California_Sur",
+    "quote": "El Centenario was founded in the 1960s as an agrarian/fishing ejido",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Government moved from Loreto to San Antonio, then La Paz by 1830",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baja_California_Sur",
+    "quote": "a transfer that was completed by 1830",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Mission sacked in 1734, abandoned in 1748",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Misión_de_Nuestra_Señora_del_Pilar_de_La_Paz_Airapí",
+    "quote": "It was sacked in the Pericú Revolt of 1734 and finally abandoned in 1748",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "William Walker sailed with 45 men in 1853",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Lower_California",
+    "quote": "Walker left California with 45 American mercenaries on October 15, 1853",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Pearl fishery closed by the government in 1940",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pinctada_mazatlanica",
+    "quote": "in 1940 the fishery was closed by the Mexican Government",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Dove sculpture marks the donation of Isla Espíritu Santo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isla_Espíritu_Santo",
+    "quote": "commemorated by a famous sculpture of a dove on the boardwalk in La Paz",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "National warming of 1.1–3.0 °C by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Aquifers are overexploited and supply has long been a problem",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/La_Paz_(Baja_California_Sur)",
+    "quote": "históricamente ha sufrido problemas de abasto de agua para la población",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Three power plants cause 43% of the city’s air pollution",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/La_Paz_(Baja_California_Sur)",
+    "quote": "estas tres instalaciones son responsables del 43% de la contaminación en la ciudad",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct, nearbyContrasts (Cabo San Lucas)",
+    "was": "August water near 26 °C at Cabo San Lucas",
+    "now": "Comparison dropped; Cabo contrast now uses station rainfall (265 mm)",
+    "why": "The Cabo San Lucas article’s own monthly table gives 28.5 °C in August, so the 26 °C figure is contradicted."
+   },
+   {
+    "field": "experience.seasons, profile.deepSections",
+    "was": "Gulf about 19 °C in January and 30 °C in August",
+    "now": "About 19 °C in February and 30 °C in September; near 29 °C in August",
+    "why": "The monthly table for La Paz has its low in February and its high in September."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "Norma flooded streets on 20 October 2023",
+    "now": "Log reading as Norma approached, flooding stated separately",
+    "why": "Landfall was on 21 October."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Commercial fruit is better known at Todos Santos, on spring and well water",
+    "now": "Todos Santos farms these fruits; its aquifer is overdrawn",
+    "why": "The comparison had no source; the article reports over-extraction."
+   },
+   {
+    "field": "place.risks.drought, water-under-pressure",
+    "was": "Aquifer overdrawn for many years; Spanish journal paper",
+    "now": "Attributed to the 2023 and 2013 studies found in a repeated search",
+    "why": "Wording limited to what the search results show."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Log gaps include much of 2017 and 2018",
+    "now": "Gaps in rain readings named: 2018, 2020, 2021 and part of 2017",
+    "why": "Counted from the daily log."
+   },
+   {
+    "field": "profile.citations",
+    "was": "The Log from the Sea of Cortez page labelled as an aquifer study, and a wrong journal name",
+    "now": "Labels match their pages",
+    "why": "Mislabelled citations."
+   },
+   {
+    "field": "place.scores.comfort",
+    "was": "72",
+    "now": "60",
+    "why": "About 116 days a year above 35 °C and 132 nights above 20 °C contradict 72; 60 sits near Mazatlán (58)."
+   },
+   {
+    "field": "place.climate.hardinessZone, place.growability.hardinessZone",
+    "was": "11 equiv.",
+    "now": "11b equivalent (estimate)",
+    "why": "The coldest night of an average year, 7.6 °C, falls in 11b."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "This is an editor’s judgement from land cover; no local record of smoke days was found.",
+    "now": "The known air problem is exhaust: Spanish Wikipedia attributes 43% of the city’s pollution to three power plants, with cars and ships adding more, and says official monitoring is weak. No record of smoke days was found.",
+    "why": "The note left out a documented air-quality problem."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "A study published in 2023",
+    "now": "Overpumping of the aquifer has long troubled the city’s supply, and a study published in 2023",
+    "why": "The overpumping is now supported by an opened page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The aquifer, housing,",
+    "now": "The seawater studies, housing,",
+    "why": "Overpumping itself now has an opened source."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Steep rent rises in the city",
+    "why": "The press report could not be found again."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "UnoTV rent report and Boletín Geológico y Minero paper",
+    "why": "Neither page was found again in the repeated searches."
+   }
+  ]
  }
 }

@@ -11,20 +11,20 @@
   "lat": 25.426,
   "lon": -100.9996,
   "elevationM": 1600,
-  "reliefContext": "High Chihuahuan Desert basin at the eastern Sierra Madre Oriental foothills.",
-  "biome": "Chihuahuan desert grassland transition",
-  "koppen": "BSh / BSk margin",
+  "reliefContext": "Saltillo sits at about 1,600 m on the high desert side of the Sierra Madre Oriental. The Serranía de Zapalinamé, a westward extension of that range, rises immediately south of the city to 3,140 m at El Penitiente; Ramos Arizpe lies lower to the north and Monterrey, about 74 km east-northeast, at 540 m.",
+  "biome": "Chihuahuan Desert scrub, with pine–oak forest on the higher slopes of the Serranía de Zapalinamé and the Sierra de Arteaga",
+  "koppen": "BSk",
   "archetypes": [
    "high-desert-escape",
    "mild-winter-foothills"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "continentality"
+   "rain-shadow"
   ],
-  "summaryShort": "Northern Mexico's dry, elevation-tempered urban alternative to the deep-desert heat of Monterrey — 8°C cooler on summer afternoons.",
-  "summaryImmersive": "Saltillo lies at 1600 m in a high desert valley behind the Sierra Madre Oriental, about 85 km west of Monterrey and more than 1000 m above it. That height makes summer afternoons about 6°C cooler than in Monterrey; they average about 30°C, with nights near 15°C. Winter is dry and clear, with afternoons near 20°C and nights near 5°C, and cold fronts from the north bring frost and, now and then, a dusting of snow. Only about 340 mm of rain falls in a year, most of it from June to September. The air is dry in every season. Water supply is the long-term concern for a fast-growing industrial city.",
-  "whyDistinct": "Significant elevation gain above Monterrey's lowland basin produces a strikingly different summer climate in a short geographic distance.",
+  "summaryShort": "Coahuila’s capital, a carmaking city at 1,600 m between desert scrub and pine-topped mountains, with summer afternoons about 6 °C cooler than Monterrey’s and a strained aquifer.",
+  "summaryImmersive": "South of Saltillo the ground rises from dry scrub to pine and oak on the Serranía de Zapalinamé, whose highest peak reaches 3,140 m. The city itself, at about 1,600 m, has a drier and gentler version of northern Mexico’s heat: June afternoons average about 30 °C, nights near 16 °C, and only about four days a year pass 35 °C. Winter afternoons run near 20 °C and nights near 5 °C, with frost on about eight nights. Rain is scarce and bunched, about 436 mm a year in the station-corrected record, with September the wettest month; then weeks go by with nothing. Nearly 880,000 people lived in the municipality in 2020, car plants anchor the economy, and the taps depend mainly on wells. The mountains bring the relief and hold the recharge, which makes water the question behind every new neighbourhood.",
+  "whyDistinct": "Two things separate Saltillo from Monterrey, about 74 km east-northeast: height and the Sierra Madre Oriental. The city stands roughly 1,060 m above Monterrey, and its summer afternoons average about 29.6 °C against about 36.1 °C there; Monterrey has about 95 days a year above 35 °C and Saltillo about four. The range also stands between the Chihuahuan Desert and the Gulf of Mexico and blocks much of the Gulf’s moisture, so the air on this side is drier and nights cool quickly. Rain varies over short distances: the 1991–2020 normals give about 330 mm at the city station and about 479 mm at the observatory, which stands farther south at 1,790 m.",
   "climate": {
    "tempHighC": [
     16.8,
@@ -70,65 +70,82 @@
    ],
    "annualPrecipMm": 416,
    "frostFreeDays": 280,
-   "hardinessZone": "9a equiv."
+   "hardinessZone": "9a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Calcareous loam",
+   "texture": "Calcareous loam on alluvium, shallow and stony toward the slopes",
    "drainage": "good",
    "phRange": [
     7.4,
     8.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s municipal compendium lists Calcisols, the lime-rich soils of dry country, as the commonest soil in the municipality (36.3%), then shallow Leptosols (29.9%) and Kastanozems (10.3%). It says the urban area is spreading over those same three groups, on Quaternary sediments, and that limestone is the main bedrock mapped (24%). The loam texture and the pH range of 7.4–8.2 are an editor’s estimate from those soil groups, not a measurement; test any plot."
   },
   "growability": {
    "score": 60,
-   "hardinessZone": "9a equiv.",
+   "hardinessZone": "9a equivalent (estimate)",
    "growsWell": [
-    "Drought-tolerant fruit",
-    "Nopal",
-    "Grapes"
+    "Nopal (prickly pear) and agave",
+    "Yucca and other Chihuahuan Desert natives",
+    "Wine grapes with irrigation, as at Parras to the west",
+    "Tomatoes, chiles, beans and squash with summer water",
+    "Wheat with irrigation, a historic Saltillo crop",
+    "Apples and quinces, up in the Sierra de Arteaga"
    ],
    "tricky": [
-    "Humidity crops"
-   ]
+    "Anything unirrigated through a dry spell that averages about 76 days",
+    "Acid-loving plants in lime-rich soil",
+    "Citrus and other tender trees in a hard freeze such as −13 °C in February 2011"
+   ],
+   "orchard": "The apple and quince country is in the mountains, not the city: San Antonio de las Alazanas, at 2,180 m about 46 km east-southeast, is known for both and holds an apple fair each September. Saltillo had large orchards of its own until factories replaced them in the second half of the twentieth century. Parras, a wine town founded in 1598, lies about 118 km west.",
+   "homeGarden": "The corrected record gives about 305 frost-free days and roughly 2,985 growing degree days (base 10 °C), so tomatoes, chiles and beans have ample time. Water sets the limit: only about 103 mm of rain falls from November to May. Frost can still come in March; the city station recorded one on 30 March 2003. The 9a zone is an estimate, because no official zone map was used for this part of Mexico."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city is ringed by scrub, but the forests above it burn. A fire that began on 16 March 2021 at La Pinalosa, in the Sierra de Arteaga, spread into Nuevo León; El Siglo de Torreón put the area burned in the two states at about 12,000 ha. A study of the Zapalinamé range also found that repeated fires have shrunk its woodland."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Several normally dry arroyos cross the city, some of them channelled or buried. A storm on 15 June 2026 cut off at least eight families in the north, near the Arroyo El Cuatro, press reports say, and the city’s safety committee has said that some homes were built over arroyo courses. The wettest day in the city station’s 1944–2010 daily file brought 159.8 mm, on 16 September 1988."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A 2024 Conagua study found no water left for new concessions in the Saltillo–Ramos Arizpe aquifer, Vanguardia reported. Rain is erratic too: SMN’s daily file for the city station adds up to only about 112 mm in 2011 and 176 mm in 2012. The longest dry spell of an average year runs about 76 days."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Altitude keeps this in check: about four days a year pass 35 °C, against about 95 in Monterrey. It is not immunity, since the city station reached 41 °C on 31 May 2012."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Frost comes on about eight nights a year, and the coldest night of an average year is about −3 °C in the corrected record. Outbreaks from the north can go far lower: the city station fell to −13 °C on 4 February 2011 and −10 °C on 13 December 1997."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke depends on mountain fires to the east and south. In March 2021 forest fires in the sierra shared with Nuevo León worsened the air in metropolitan Monterrey and dropped ash on some towns there, according to press reports. No count of smoke days for Saltillo was found."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Saltillo observatory averages about 42 days a year with thunder, most from May to September, and about three with hail (1991–2020). Remnants of Gulf storms matter too: Hurricane Alex in 2010 washed out the divided highway to Monterrey in several places."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city stands on alluvial ground below the mountains. The exposure is on steep canyon edges of the Zapalinamé range and on the mountain road to Monterrey, where floodwater removed a section of Highway 40 in June 2024."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 1,600 m, behind the Sierra Madre Oriental and hundreds of kilometres from the Gulf; there is no coastal exposure."
    }
   },
   "scores": {
@@ -140,17 +157,21 @@
    "tradeoff": 32
   },
   "liveSignals": {
-   "costPressure": 32,
+   "costPressure": 42,
    "accessFriction": 18,
-   "note": "A real industrial and university city with Monterrey access; dry highland comfort is easier to live with because services are broad and daily logistics are normal.",
+   "note": "Saltillo is a state capital with a metropolitan area of 1,031,779 people (2020), several universities and a city bus network. Its airport, about 15 km north-north-east at Ramos Arizpe, handled only 17,513 passengers in 2025, on a few domestic routes, so Monterrey’s airport, which has a bus link to Saltillo, is the wider choice. Work on a large IMSS regional hospital began in February 2026, according to press reports. Cost is an editor’s estimate within Mexico: press reports describe rising rents in the centre and north, and industry keeps demand up.",
    "sources": [
     {
-     "label": "INEGI - Saltillo municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Saltillo (population, industry, transport)",
+     "url": "https://en.wikipedia.org/wiki/Saltillo"
     },
     {
-     "label": "Municipio de Saltillo - local services",
-     "url": "https://www.saltillo.gob.mx/"
+     "label": "Wikipedia — Saltillo International Airport (routes, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Saltillo_Airport"
+    },
+    {
+     "label": "Posta — Rent rises in Saltillo (search result)",
+     "url": "https://www.posta.com.mx/mexico/alza-en-las-rentas-en-saltillo-optan-ciudadanos-por-roomies-ante-crisis-habitacional/vl1634826"
     }
    ]
   },
@@ -158,147 +179,953 @@
    {
     "name": "Saltillo",
     "role": "hub",
-    "population": "~880,000 (metro ~1 million)",
-    "note": "The core service base: hospitals, universities, manufacturing jobs, and dry highland neighborhoods."
-   },
-   {
-    "name": "Arteaga",
-    "role": "town",
-    "note": "Foothill and orchard edge with cooler pockets, weekend cabins, and stronger Sierra Madre influence."
+    "population": "879,958 (municipality, 2020)",
+    "note": "State capital and largest city of Coahuila, founded in 1577; the metropolitan area, with Ramos Arizpe and Arteaga, counted 1,031,779 people in 2020."
    },
    {
     "name": "Ramos Arizpe",
     "role": "town",
-    "note": "Industrial corridor toward Monterrey where commute practicality matters more than historic atmosphere."
+    "population": "114,010 (2020)",
+    "note": "About 14 km north-north-east, at roughly 1,400 to 1,500 m: the airport and the General Motors plant that opened in 1981 are here."
+   },
+   {
+    "name": "Arteaga",
+    "role": "town",
+    "population": "15,534 (2020)",
+    "note": "A Pueblo Mágico at 1,680 m, about 15 km east, and the way into the mountain villages of its municipality."
+   },
+   {
+    "name": "San Antonio de las Alazanas",
+    "role": "village",
+    "population": "2,576 (2020)",
+    "note": "A valley village at 2,180 m, about 46 km east-southeast, ringed by pine-covered mountains and known for apples, quinces and fruit preserves."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Arteaga foothill loop",
-    "kind": "vista",
-    "season": "spring and fall",
-    "note": "A short drive that reveals how fast elevation and slope sharpen the local climate."
-   },
-   {
-    "label": "Historic centre dry-season walk",
+    "label": "See the Museo del Desierto",
     "kind": "culture",
-    "season": "dry season",
-    "note": "Clear air, mild afternoons, and cool nights are the urban comfort signature."
-   },
-   {
-    "label": "Desert garden check",
-    "kind": "nature",
     "season": "year-round",
-    "note": "Native planting and water discipline are the practical garden story."
+    "note": "Opened in November 1999, about 4 km east-southeast of the centre, with pavilions on fossils and dinosaurs, desert peoples and evolution, and live reptiles kept by herpetologists."
    },
    {
-    "label": "Monterrey contrast drive",
-    "kind": "urban",
-    "season": "summer",
-    "note": "The heat difference over a short distance is the simplest proof of Saltillo's elevation value."
+    "label": "Hike or climb in San Lorenzo Canyon",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "A canyon in Jurassic rock on the south-east side of the city, in the Zapalinamé range, used for hiking, rock climbing and mountain biking; its ground also feeds the city’s aquifers."
+   },
+   {
+    "label": "Visit the Cathedral of Santiago",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Begun in 1745 on the Plaza de Armas and mixing baroque and Churrigueresque work, it is 81 m tall and holds 45 oil paintings and an eighteenth-century silver altar front."
+   },
+   {
+    "label": "Follow the sarape at its museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Museo del Sarape shows nineteenth- and twentieth-century pieces and regional dress, in the city where Tlaxcalan settlers brought the weaving tradition."
+   },
+   {
+    "label": "Browse the Museo de las Aves de México",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "More than 2,500 mounted birds, most of them from Mexico, in the former Jesuit college of San Juan Nepomuceno."
+   },
+   {
+    "label": "Try pan de pulque",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Sweet wheat bread raised with pulque, the fermented drink made from agave; bakers shape it into pecan empanadas, braids and buns."
+   },
+   {
+    "label": "Go up to the Sierra de Arteaga",
+    "kind": "nature",
+    "season": "summer and autumn",
+    "note": "Pine-covered mountains and orchard valleys east of the city; San Antonio de las Alazanas, at 2,180 m, holds its apple fair each September."
    }
   ],
   "relocationFit": [
-   "northern-Mexico expats"
+   "automotive and manufacturing work",
+   "dry air and cool nights",
+   "state capital services",
+   "university city"
   ],
   "travelFit": [
-   "colonial center"
+   "desert and dinosaur museum",
+   "colonial centre",
+   "sarape weaving",
+   "mountain day trips",
+   "Mexican–American War history"
   ],
-  "whoWouldLove": "Those needing an escape from Monterrey heat.",
-  "whoMightNot": "Tropical-seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who work in industry or at a university and want a full-size northern city with dry air, cool nights and forested mountains close by, without Monterrey’s run of days above 35 °C.",
+  "whoMightNot": "Anyone who wants lush greenery, reliable rain or a choice of flights from the local airport, and anyone uneasy about a fast-growing city whose main aquifer has no water left for new concessions.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "monterrey-mx",
+    "label": "Monterrey, Nuevo León",
+    "note": "About 74 km east-northeast on the far side of the sierra, at an elevation of about 540 m. Summer afternoons average about 36 °C against Saltillo’s 30 °C, and about 125 nights a year stay above 20 °C, against about three."
+   },
+   {
+    "placeId": "parras-de-la-fuente-mx",
+    "label": "Parras de la Fuente, Coahuila",
+    "note": "About 118 km west in the same desert, at an elevation of about 1,520 m: a wine and denim town that is about 2 °C warmer on summer afternoons and drier in the atlas record, about 246 mm a year."
+   },
+   {
+    "placeId": "real-catorce-mx",
+    "label": "Real de Catorce, San Luis Potosí",
+    "note": "About 194 km south, a former silver town at an elevation of about 2,699 m: summer afternoons near 23 °C and about 40 nights of frost a year, against about eight in Saltillo."
+   },
+   {
+    "label": "Jamé, Sierra de Arteaga",
+    "note": "About 39 km east in the mountains, at 2,759 m. The 1991–2020 station normals give June afternoons near 25 °C, January nights near freezing and an annual mean of 13.1 °C, about 5.5 °C cooler than Saltillo’s city station."
+   }
+  ]
  },
  "experience": {
-  "feel": "Saltillo feels like Monterrey's cooler, drier upstairs neighbour. At about 1,600 m in a high Chihuahuan Desert basin against the Sierra Madre Oriental, altitude trims the heat, so even June afternoons peak near 30°C and nights cool off, while clear winter nights drop near 4°C with the odd frost; only about 335 mm of rain falls, mostly in summer and early-autumn thunderstorms, on khaki hills of yucca and agave.",
+  "feel": "Bright, dry and rarely sticky. June afternoons average about 30 °C and the air cools about 14 °C by night; in January it goes from about 19 °C to about 4 °C. Desert scrub covers the lower ground, and pines darken the mountains to the south and east.",
   "seasons": {
-   "winter": "Winter days are sunny and dry, about 20°C, and the nights cold, near 5°C. Nortes bring the occasional freeze and, rarely, snow.",
-   "spring": "Warm and windy, averaging 27°C in the afternoon. The desert hills are at their driest.",
-   "summer": "Days near 30°C and nights near 16°C make a real escape from Monterrey, down the mountain. Storms bring most of the year's rain.",
-   "autumn": "Early autumn is the wettest stretch; then the air dries and clears. Afternoons average 25°C."
+   "winter": "Afternoons near 20 °C and nights near 5 °C, with only about 26 mm of rain from December to February. Cold air from the north brings frost on some nights and, in some years, a little snow.",
+   "spring": "Afternoons climb from about 25 °C in March to about 30 °C in May, and relative humidity falls to its lowest of the year, about 38%. Rain stays light, about 61 mm over the three months.",
+   "summer": "Afternoons near 30 °C and nights near 16 °C, with thunderstorms building through the season: the observatory averages about nine days of thunder in July and again in August. June to August brings about 204 mm.",
+   "autumn": "September is the wettest month, about 102 mm, and afternoons drop to about 27 °C. The rain then shuts off quickly: October brings about 27 mm and November about 16 mm, with nights near 7 °C by then."
   },
-  "travelerFit": "The cathedral and old center, the Museo del Desierto and its dinosaurs, and the city's woven sarapes are the reasons to stop.",
-  "residentFit": "An automotive manufacturing city and state capital. It suits people who work in industry and prefer dry air and cool nights to Monterrey's heat.",
-  "texture": "Water scarcity is the long-term risk in a growing desert city that relies on aquifers. Winter cold snaps are sharper than most of Mexico sees."
+  "travelerFit": "Stop for the desert museum, the cathedral, the bird collection and the sarape, then go east to Arteaga’s orchards and pine valleys. The battlefield of La Angostura lies about 12 km south of the city.",
+  "residentFit": "It suits people with work in the car plants, their suppliers, the state government or the universities who want cooler nights than Monterrey offers and can live with a dry garden and careful water use.",
+  "texture": "The industry that supplies the jobs also draws people into a dry basin. The census population grew from about 285,000 in 1980 to nearly 880,000 in 2020, while the city still relies mainly on wells. Mild weather is the easy part of living here; water needs planning."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Saltillo 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Saltillo (DGE) station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Corrected to GHCN-Daily MXN00005048 (20 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s)."
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN / Conagua — Normales climatológicas 1991–2020, station 5048 Saltillo (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt",
+    "note": "About 329.9 mm a year; record 41 °C on 31 May 2012 and −13 °C on 4 February 2011."
+   },
+   {
+    "label": "WMO Climate Normals 1991–2020 — Saltillo observatory (76390), via NOAA NCEI",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-4-WMO-Normals-9120/Mexico/CSV/Saltillo_76390.csv",
+    "note": "At 1,790 m: about 479.3 mm a year, 42.3 days with thunder, 2.9 with hail, 2,986.5 hours of sunshine."
+   },
+   {
+    "label": "SMN / Conagua — Normales climatológicas 1991–2020, station 5176 Jamé",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05176.txt",
+    "note": "At 2,759 m in the Sierra de Arteaga: annual mean 13.1 °C, about 439 mm a year."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Saltillo (DGE) daily records (MXN00005048)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/MXN00005048.dly",
+    "note": "159.8 mm on 16 September 1988; frost on 30 March 2003."
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Saltillo",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05030.pdf",
+    "note": "Soils, rock, vegetation and land use of the municipality."
+   },
+   {
+    "label": "Wikipedia — Saltillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saltillo"
+   },
+   {
+    "label": "Wikipedia — Serranía de Zapalinamé",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_Zapalinam%C3%A9"
+   },
+   {
+    "label": "Wikipedia — Zapalinamé (Guachichil leader)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zapalinam%C3%A9"
+   },
+   {
+    "label": "Wikipedia — Chihuahuan Desert (rain shadow, rainy season)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahuan_Desert"
+   },
+   {
+    "label": "Wikipedia — Monterrey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterrey"
+   },
+   {
+    "label": "Wikipedia — Arteaga, Coahuila",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arteaga,_Coahuila"
+   },
+   {
+    "label": "Wikipedia — Ramos Arizpe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ramos_Arizpe"
+   },
+   {
+    "label": "Wikipedia — San Antonio de las Alazanas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Antonio_de_las_Alazanas"
+   },
+   {
+    "label": "Wikipedia — Parras",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Parras"
+   },
+   {
+    "label": "Wikipedia — Saltillo International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saltillo_Airport"
+   },
+   {
+    "label": "Wikipedia — Ramos Arizpe Assembly",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ramos_Arizpe_Assembly"
+   },
+   {
+    "label": "Wikipedia — Desert Museum (Mexico)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Desert_Museum_(Mexico)"
+   },
+   {
+    "label": "Wikipedia — Saltillo Cathedral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saltillo_Cathedral"
+   },
+   {
+    "label": "Wikipedia — Serape",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Serape"
+   },
+   {
+    "label": "Wikipedia — Saltillo tile",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saltillo_tile"
+   },
+   {
+    "label": "Wikipedia — Alberto del Canto",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alberto_del_Canto"
+   },
+   {
+    "label": "Wikipedia — San Esteban de Nueva Tlaxcala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Esteban_de_Nueva_Tlaxcala"
+   },
+   {
+    "label": "Wikipedia — Coahuila y Tejas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coahuila_y_Tejas"
+   },
+   {
+    "label": "Wikipedia — Battle of Buena Vista",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Buena_Vista"
+   },
+   {
+    "label": "Wikipedia — Saint Patrick’s Battalion",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Battalion"
+   },
+   {
+    "label": "Wikipedia — Plan of Guadalupe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plan_of_Guadalupe"
+   },
+   {
+    "label": "Wikipedia — Mexican prairie dog",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_prairie_dog"
+   },
+   {
+    "label": "Wikipedia — Hurricane Alex (2010)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Alberto (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Vanguardia — Conagua confirms critical deficit in the Saltillo–Ramos Arizpe aquifer (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/saltillo/alerta-hidrica-conagua-confirma-deficit-critico-en-acuifero-saltillo-ramos-arizpe-GL15961896"
+   },
+   {
+    "label": "Vanguardia — Saltillo’s utility turns to new catchments to protect wells (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/saltillo/con-deficit-en-acuiferos-agsal-prioriza-nuevas-captaciones-para-proteger-pozos-BD16155602"
+   },
+   {
+    "label": "Vanguardia — Water level rises 13 m in the San Lorenzo well field (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/saltillo/saltillo-logra-zona-de-captacion-san-lorenzo-recuperacion-de-13-metros-en-sus-niveles-de-agua-JM18722821"
+   },
+   {
+    "label": "Vanguardia — Zapalinamé well levels fall 10 m (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/saltillo/alarma-en-acuifero-de-zapaliname-cae-10-metros-nivel-de-sus-pozos-BI18670441"
+   },
+   {
+    "label": "El Siglo de Torreón — La Pinalosa fire in Arteaga, control reports, March 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.elsiglodetorreon.com.mx/noticia/2021/incendio-de-la-pinalosa-en-arteaga-tiene-un-control-del-70-y-40-de-liquidacion.html"
+   },
+   {
+    "label": "El Siglo de Torreón — Coahuila and Nuevo León forest fires reach 12,000 ha, March 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.elsiglodetorreon.com.mx/noticia/2021/incendio-forestal-en-coahuila-y-nuevo-leon-acumula-12000-hectareas-afectadas.html"
+   },
+   {
+    "label": "El Congresista — Arroyo El Cuatro floods and the delayed drainage works, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://elcongresista.mx/inundaciones-saltillo-demanda-obra-pluvial"
+   },
+   {
+    "label": "Vanguardia — Floods in northern Saltillo, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/inundaciones-al-norte-de-saltillo-reavivan-reclamo-por-obra-aprobada-que-permanece-sin-ejecutarse-en-arroyo-el-cuatro-IH21405926"
+   },
+   {
+    "label": "Botanical Sciences — Vegetation of the Sierra de Zapalinamé (search result)",
+    "kind": "academic",
+    "url": "https://www.scielo.org.mx/pdf/bs/v97n4/2007-4476-bs-97-04-630.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Sierra Zapalinamé from Saltillo (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sierra_Zapaliname_desde_la_colonia_Salomon_Abredop_Saltillo_Coahuila_-_panoramio_(1).jpg"
+   },
+   {
+    "label": "SMN / Conagua — daily record, station 5048 Saltillo (DGE), 1944–2026",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05048.txt",
+    "note": "About 112 mm in 2011 and 176 mm in 2012; −14.5 °C on 12 January 1962."
+   },
+   {
+    "label": "INEGI — 2020 census by locality (ITER), Coahuila",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_05_cpv2020_csv.zip",
+    "note": "Population, position and altitude of Arteaga, Ramos Arizpe and San Antonio de las Alazanas."
+   },
+   {
+    "label": "Crónica — start of work on the Saltillo regional hospital, 21 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.cronica.com.mx/nacional/2026/02/21/la-presidenta-claudia-sheinbaum-da-banderazo-de-inicio-de-obra-del-hospital-regional-de-especialidades-de-saltillo/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, corrected to the Saltillo (DGE) station, and the validation is rated high. Rain is the weak point: the corrected record gives about 436 mm a year for 1996–2025 and 388 mm for 1991–2020, SMN’s own 1991–2020 normal for the same station is about 330 mm, and the observatory about 9 km to the south-south-west, at 1,790 m, averages about 479 mm. The annual mean, about 18.0 °C, sits on the line between cool (BSk) and hot (BSh) semi-arid climate, and the station’s own 18.6 °C normal falls on the hot side; Wikipedia calls the city hot desert (BWh). Zone 9a is an estimate: the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file, while the corrected grid’s −3 °C would suggest 9b. Aquifer, fire, smoke, recent flood and rent details rest on search results, not opened pages. NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one. Soil texture and pH, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer; water stress.",
-   "outlook2100": "Drying.",
+   "outlook2050": "Mexico warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. If that pace held, Saltillo’s afternoons would keep edging closer to those of lower desert towns, though its height would still set it apart from Monterrey. No downscaled projection for the city is used here.",
+   "outlook2100": "No local figure is available for the end of the century. A study of 40 protected areas in Mexico expected all of them to warm and 30 to receive less precipitation; for a city that leans on mountain recharge, less rain on the sierra would matter more than a slightly hotter afternoon.",
    "keyShifts": [
     {
-     "variable": "Heat waves",
-     "direction": "up"
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "About 0.3 °C a decade across Mexico, 1991–2023 (WMO)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "From about 3.5 a year in 1991–2020 to about 4.2 in 1996–2025 in the corrected record."
+    },
+    {
+     "variable": "Groundwater levels",
+     "direction": "down",
+     "note": "Zapalinamé wells fell about 10 m in the latest yearly audit, while the San Lorenzo field recovered 13 m in the year to mid-2025, by the utility’s account."
+    },
+    {
+     "variable": "Yearly rain",
+     "direction": "mixed",
+     "note": "The corrected record is about 12% wetter in 1996–2025 than in 1991–2020, but single years at the city station have ranged from about 112 mm in 2011 to about 528 mm in 2003."
     }
    ],
-   "resilienceNote": "Elevation buffer holds; water supply tight."
+   "resilienceNote": "Height is a lasting advantage against heat. Water is the weak side: wells supply most of the city, the main aquifer is without water for new concessions, and the forested mountains that feed the recharge are themselves exposed to fire."
   },
   "deepSections": [
    {
     "id": "saltillo-monterrey-relief",
-    "title": "Cooler and drier than Monterrey, an hour away",
+    "title": "What a thousand metres does to a summer",
     "paragraphs": [
-     "Saltillo is about 85 km west of Monterrey and roughly 1000 m higher. The highway climbs through the Sierra Madre Oriental, and the air at the top is cooler and much drier. Summer afternoons average 29 to 30°C here against about 36°C in Monterrey, and nights fall to about 16°C.",
-     "The city is bright, dry and often windy, with desert scrub on the hills around it. It is also the capital of Coahuila and a large car-manufacturing center, so it has hospitals, universities and steady work."
+     "Saltillo and Monterrey are about 74 km apart in a straight line and roughly 1,060 m apart in height. In the atlas record Monterrey’s summer afternoons average about 36.1 °C and Saltillo’s about 29.6 °C. The gap at night is just as useful: Saltillo has about three nights a year above 20 °C, Monterrey about 125, so houses here can usually cool down with the windows open.",
+     "It is still a sunny desert climate. The observatory records about 2,987 hours of sunshine a year (1991–2020), and the city station has touched 41 °C, on 31 May 2012. Winter shows the other side of altitude: about eight nights of frost in the corrected record, and an occasional outbreak such as the −13 °C of 4 February 2011."
     ]
    },
    {
-    "id": "saltillo-water-and-foothills",
-    "title": "Little rain, and a greener side toward Arteaga",
+    "id": "saltillo-rain-and-wells",
+    "title": "Uneven rain, and a city that drinks from wells",
     "paragraphs": [
-     "The year's rain comes to only about 335 mm, mostly between June and September, and the city depends on groundwater. Gardens here are desert gardens, household water tanks are normal, and a long drought reaches the tap.",
-     "The east side of the valley, toward Arteaga and the pine-covered sierra, is higher, cooler and greener. The north side, toward Ramos Arizpe and the car plants, is lower, flatter and hotter. A few times each winter a norther arrives, and nights can then fall below freezing."
+     "How much it rains depends on the gauge. SMN’s 1991–2020 normal for the city station is about 330 mm a year; the observatory, about 9 km south-south-west and higher up, averages about 479 mm. The corrected 1996–2025 record used here falls between them at about 436 mm. All agree on the season: June to September brings most of it, and the longest dry spell of an average year lasts about 76 days.",
+     "The taps depend less on last week’s storm than on groundwater. Press reports put about 80% of the city’s supply down to wells outside the urban area, in fields such as Loma Alta, Zapalinamé and Carneros. Levels have moved both ways: the utility reported a 13 m recovery at San Lorenzo in the year to mid-2025, and a fall of about 10 m at Zapalinamé."
+    ]
+   },
+   {
+    "id": "saltillo-zapaliname",
+    "title": "The mountain behind the city",
+    "paragraphs": [
+     "The Serranía de Zapalinamé begins immediately south of Saltillo and carries the name of a sixteenth-century Guachichil leader who fought the Spanish; a local legend sees his figure in the ridgeline. The lower slopes are dry shrubland and the higher ones pine–oak forest. Coahuila made about 254 km² of it a protected area in 1996, partly to look after water quality and soften floods downstream.",
+     "The same rock that makes good climbing in San Lorenzo Canyon also lets water sink in and recharge the aquifers used by the city. The forest is not secure, though. A vegetation study found that fires have reduced the wooded communities, which mountain chaparral has replaced. For residents the ridge is a park, a view and part of the water system at once."
     ]
    }
   ]
  },
  "history": {
-  "why": "A Chihuahuan basin at about 1600 m sits only tens of kilometres from Monterrey yet several degrees cooler on summer afternoons because of that extra elevation. Dry air and continentality mean hot days still happen, but nights and winters cool hard, with frost possible. Sierra Madre Oriental foothills at Arteaga wring a little more moisture and orchard weather. The livable pocket is elevation plus a spring. The surrounding desert is the default.",
-  "feel": "Saltillo feels like Monterrey's cooler, drier older sibling. An hour's drive up the Sierra Madre Oriental from the steamy industrial capital of Nuevo León, the city sits at about 1,600 m in a high Chihuahuan Desert basin, and the climb buys it summer afternoons several degrees kinder and nights that actually cool off. The air is thin and dry, the light hard and bright, the hills around town khaki-coloured and studded with yucca and agave. Winters are sunny and crisp, with the odd frost, and the rain, what little there is, comes in late-summer thunderstorms.",
+  "why": "Saltillo owes its weather to height and to a wall of mountains. At about 1,600 m its summer afternoons average near 30 °C, about 6 °C cooler than in Monterrey on the lowland side. The Sierra Madre Oriental blocks much of the moisture coming from the Gulf, so the corrected record gives about 436 mm a year, most of it from June to September. A small spring-fed waterfall drew the first town in 1577; wells below the Zapalinamé range now carry most of a city of nearly 880,000. The pocket exists because high ground cools the air and catches water that the desert around it does not get.",
+  "feel": "The light is strong, the air is dry and evenings call for a jacket for much of the year. June afternoons average about 30 °C and nights about 16 °C; by January the range is about 19 °C to 4 °C. The lower hills carry desert scrub with yucca and prickly pear, and the Zapalinamé ridge stands over the south side of the city. In late summer clouds pile up on the mountains and the storms that follow send water down streets and arroyos that were dry an hour before.",
   "seasons": {
-   "winter": "Clear, dry and crisp — afternoons near 20°C, nights dropping to about 5°C, and frost on the coldest mornings, when a blast of northern air can spill over the plains. Most days are sunny and still; a sweater in the morning, shirtsleeves by lunch. The pine-covered Sierra de Arteaga just east of town sometimes wears a dusting of snow.",
-   "spring": "Warm, dry and windy — afternoons climbing from about 25°C in March to 30°C by May, dust blowing off the desert on gusty days, and barely a drop of rain. The yuccas send up tall stalks of creamy white flowers, and the evenings stay pleasantly cool.",
-   "summer": "Warm days and cool nights — afternoons near 30°C, nights around 16°C, and thunderstorms building over the mountains in the afternoons, bringing most of the year's scant rain in short, heavy bursts. Down in Monterrey it is several degrees hotter and sticky; up here the desert air dries the sweat as fast as it forms.",
-   "autumn": "Mild and briefly green — afternoons near 25°C, nights around 11°C, and September the wettest month of the year, when the desert scrub flushes green. By November the skies have cleared and the first cold fronts arrive from the north."
+   "winter": "Clear and dry, with afternoons near 20 °C and nights near 5 °C. Frost comes on about eight nights a year. Snow and hard freezes are possible but do not come every winter; −13 °C on 4 February 2011 is the city station’s lowest reading since 1991.",
+   "spring": "Warming and very dry: about 25 °C on March afternoons and about 30 °C by May, with relative humidity near 38%. The three months bring about 61 mm of rain. This is also when mountain fires have caused trouble, as in March 2021.",
+   "summer": "Afternoons near 30 °C, nights near 16 °C, and about 204 mm of rain from June to August, much of it in thunderstorms. Monterrey, about 1,060 m lower, averages about 36 °C on the same afternoons.",
+   "autumn": "September is the wettest month at about 102 mm and the average afternoon falls to about 27 °C. By November rain is down to about 16 mm, afternoons are near 22 °C and nights near 7 °C."
   },
-  "travelerFit": "Visitors come for the Churrigueresque cathedral and colonial centre, the Museo del Desierto and its dinosaurs, sarapes and Saltillo pan de pulque, and the orchards and pine forests of the Sierra de Arteaga nearby.",
+  "travelerFit": "The cathedral and old centre, the desert museum and its dinosaurs, the bird collection, sarapes and pan de pulque fill a couple of days; the orchards and pine forests of the Sierra de Arteaga are an easy addition.",
   "contrasts": [
    {
-    "label": "Monterrey (≈85 km E, ≈1,050 m lower)",
-    "note": "Down on the plain beyond the mountains, Monterrey runs several degrees hotter on summer afternoons, with heavy, humid air that Saltillo's altitude escapes."
+    "label": "Monterrey (≈74 km ENE, ≈1,060 m lower)",
+    "note": "On the lowland side of the mountains, Monterrey averages about 36 °C on summer afternoons and has about 95 days a year above 35 °C, against about four in Saltillo."
    },
    {
-    "label": "Sierra de Arteaga (≈30 km E, ≈1,000 m higher)",
-    "note": "Up in the pine and fir forests of the sierra, summers are cool, winters bring hard frosts and occasional snow, and the valleys are full of apple orchards."
+    "label": "Jamé, Sierra de Arteaga (≈39 km E, ≈1,160 m higher)",
+    "note": "The mountain station’s 1991–2020 normals give June afternoons near 25 °C and January nights near freezing, in a mountain climate about 5.5 °C cooler over the year than the city station’s."
    }
   ],
   "history": [
-   "On the morning of 22 February 1847, General Antonio López de Santa Anna, president of Mexico and veteran of the Alamo, arrived in the mountain pass of La Angostura, a few kilometres south of Saltillo, with an army of some 15,000 men he had marched across the desert from San Luis Potosí. Waiting for him at the hacienda of Buena Vista was the American general Zachary Taylor with fewer than 5,000. For two days the armies fought across the gullies and plateaus of the pass. Santa Anna's troops came close to breaking the American line, a battalion of Irish deserters called the San Patricios pounded the American lines with its cannon, and a young colonel named Jefferson Davis held a crucial position with his Mississippi riflemen. Then, on the second night, Santa Anna withdrew, claiming victory. Taylor, the hero of Buena Vista, rode the fame of it to the White House the following year.",
-   "Long before the armies came, Saltillo was a lonely Spanish outpost on the edge of Chichimeca country. Around 1577 a Portuguese-born captain named Alberto del Canto founded the Villa de Santiago del Saltillo beside a spring and a small waterfall, the salto that gave it its name, in a high desert roamed by nomadic hunter-gatherers who resisted the newcomers fiercely. The village barely survived until 1591, when the viceroy sent families of Tlaxcalans, the Indigenous allies of the Spanish conquest, to found a town of their own next door, San Esteban de Nueva Tlaxcala, with special privileges, including the right to bear arms and govern themselves. For more than two centuries Saltillo and San Esteban were twin towns separated by a single street, the Spanish one smaller than its Tlaxcalan neighbour.",
-   "The Tlaxcalans brought the weaving that gave the world the Saltillo sarape, a blanket woven with bright bands and a central diamond, and Saltillo's great annual fair on the royal road north became one of the busiest markets of northern New Spain. After independence the city was the capital of the vast state of Coahuila y Tejas, which meant that for a time Texas was governed from Saltillo. In 1913 Venustiano Carranza, governor of Coahuila, launched the revolution against the dictator Victoriano Huerta from the Hacienda de Guadalupe, some 100 km to the north. In the late twentieth century General Motors, Chrysler and their suppliers built huge plants around the city, and Saltillo became one of the centres of Mexico's car industry."
+   "The valley was Guachichil country when the Spanish arrived, and one of the leaders who fought them in the sixteenth century, Zapalinamé, gave his name to the mountains above the city. Captain Alberto del Canto, born in the Azores, founded the Villa de Santiago del Saltillo in 1577; 25 July, the feast of Saint James, is the accepted date. The name comes from a small waterfall fed by a spring, still visited in the church of the Santo Cristo del Ojo de Agua. Attacks and water shortages kept the settlement tiny: by 1591 only about 20 Spanish householders remained.",
+   "Tlaxcalans changed its fortunes. In July 1591, after long negotiation with the viceroy, 71 families and 16 single men from Tlaxcala founded San Esteban de Nueva Tlaxcala on the west side of an irrigation ditch from the Spanish town. They governed themselves, answered to the viceroy, paid no tribute, bore arms and rode horses, and wrote wills in Nahuatl. In the 1670s San Esteban had about 1,750 people and the Spanish town only about 300. Its fields supplied much of the fruit and vegetables eaten in Saltillo, and it stayed a separate town until 1834, though its privileges were worn down from the 1780s.",
+   "After independence Saltillo became capital of Coahuila y Tejas, a state that included most of what is now Texas, until the government moved to Monclova in 1833. War followed Texas’s annexation. On 22 and 23 February 1847, at La Angostura, a narrow pass about 12 km south of the city, Santa Anna’s army of about 15,000 fought Zachary Taylor’s force of fewer than 5,000. Known in the United States as Buena Vista, it cost hundreds of lives on both sides, and each claimed victory; Santa Anna withdrew south, and Taylor’s fame helped carry him to the White House.",
+   "The railway came in 1880. In March 1913 the governor of Coahuila, Venustiano Carranza, who had studied in Saltillo, issued the Plan of Guadalupe against Victoriano Huerta, and the city changed hands during the Revolution that followed. Factories overtook farming and textiles in the twentieth century. General Motors opened its Ramos Arizpe plant in 1981 and Chrysler and many suppliers also came, earning the area the nickname “Detroit of Mexico”. The census population grew from 23,996 in 1900 to 879,958 in 2020."
   ],
   "deepTitle": "Sarapes and sierras",
   "deep": [
-   "The San Patricio Battalion was made up mostly of Irish Catholic immigrants who had deserted from the American army, many of them angered by the anti-Catholic prejudice of their officers, and joined Mexico. At Buena Vista their artillery fought with distinction. Six months later, after their capture at the Battle of Churubusco, around fifty of them were hanged as deserters. In Mexico and Ireland they are still remembered as heroes.",
-   "Saltillo's cathedral of Santiago, built between 1745 and 1800, has one of the finest Churrigueresque façades in northern Mexico, its pink-grey stone carved with saints, shells and twisting columns. Its tower gives sweeping views across the city to the mountains. Nearby, the Museo del Desierto displays the dinosaur fossils, cacti and wildlife of the Chihuahuan Desert, and Coahuila is one of the richest dinosaur-hunting grounds in Mexico.",
-   "The Saltillo sarape, woven of wool in brilliant stripes, was the fashionable cloak of nineteenth-century Mexican horsemen, and its pattern became a symbol of Mexico itself. The city also gave its name to Saltillo tile, the unglazed terracotta floor tile made from local clay and dried in the desert sun, which became a staple of houses in the American Southwest.",
-   "The Sierra de Arteaga, east of the city, rises to more than 3,500 m and catches enough moisture from the Gulf of Mexico to support forests of pine and fir. Its valleys are full of apple orchards and weekend cabins for families from Saltillo and Monterrey, and in winter its peaks are among the few places in northeastern Mexico where snow falls regularly."
+   "The Saint Patrick’s Battalion, the San Patricios, fought for Mexico at La Angostura. Most were Irish and other Catholic European immigrants, many of them deserters from the United States Army, led by John Riley from Clifden in Connemara. Their guns covered a Mexican retreat, and about a third of them were killed or wounded. After the Battle of Churubusco that August, the United States executed 50 of the battalion’s men. Mexico honours them as heroes, and Ireland and Mexico issued a joint stamp in 1997.",
+   "The sarape is a rectangular wool blanket worn as a cloak, and its ancestry is traced to Tlaxcala, whose settlers raised sheep at San Esteban; records mention two master weavers sent north in 1650. The striped Saltillo style became one of the best-known images of Mexico. Weavers here have objected to foreign fashion houses using their designs, and Mexico’s industrial-property institute has an entry for the “Sarape fino de Saltillo”.",
+   "Saltillo tile takes its name from the city too. It is an unglazed terracotta tile, pressed in a frame or cut from quarried clay, and its colour runs from yellow to rich orange according to where it sat in the kiln. Fingerprints and chips are part of its appeal. It is so porous that it needs sealing, and it is a poor choice outdoors where the ground freezes and thaws.",
+   "The plains of southern Coahuila are among the last homes of the Mexican prairie dog, an endangered animal that lives on rock-free ground between about 1,600 and 2,200 m. It gets all its water from plants. Its burrows shelter burrowing owls and rattlesnakes, but farmers long poisoned it as a pest, and it now holds less than 4% of its former range."
   ]
  },
  "hero": {
   "file": "Sierra Zapaliname desde la colonia Salomon Abredop Saltillo Coahuila - panoramio (1).jpg",
-  "alt": "The Sierra de Zapaliname rising behind Saltillo"
+  "alt": "The Serranía de Zapalinamé rising behind a neighbourhood of Saltillo, photographed on 8 June 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.climate text",
+    "claim": "June afternoons about 30 °C, September about 102 mm, 436 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June highC 30.3, lowC 15.7; September precipMm 101.6; annual precipMm 435.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 8 frost nights, 4 days above 35 °C, 76-day dry spell, coldest night about −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 8.4; daysAbove35C 4.2; longestDrySpellDays 75.5; coldestNightOfAnAverageYearC -3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 26 mm, spring 61 mm, summer 204 mm; summer afternoons 29.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 26.2; spring precipMm 60.6; summer meanHighC 29.6, precipMm 204.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 305 frost-free days and 2,985 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 305; growingDegreeDaysBase10C 2985",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Monterrey: 36.1 °C summer afternoons, 95 days above 35 °C, 125 warm nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monterrey-mx summer meanHighC 36.1; daysAbove35C 95.4; nightsAbove20C 124.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Parras: about 2 °C warmer on summer afternoons, 246 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "parras-de-la-fuente-mx summer meanHighC 31.5; annual precipMm 245.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Real de Catorce: summer afternoons near 23 °C, about 40 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "real-catorce-mx summer meanHighC 23.4; frostDays 40",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Rain about 12% wetter in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0, janLowDeltaC 0, annualPrecipDeltaPct 12.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "City station normal about 330 mm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt",
+    "quote": "63.3 25.8 9.2 9.3 329.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "41 °C on 31 May 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt",
+    "quote": "MÁXIMA DIARIA 31.5 35 37 38 41; FECHA MÁX DIARIA 09/2009 17/2011 26/2020 29/2011 31/2012",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−13 °C on 4 February 2011; −10 °C on 13 December 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt",
+    "quote": "MÍNIMA DIARIA -7 -13 -4.2 0 1 0 7 9 1.3 -3 -5 -10",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "42 thunder days and about 3 hail days a year at the observatory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-4-WMO-Normals-9120/Mexico/CSV/Saltillo_76390.csv",
+    "quote": "76390,26,Count,5, 0.2, 0.8, 0.9, 2.4, 5.4, 7.1, 9.2, 8.7, 4.4, 2.3, 0.6, 0.1, 42.3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 2,987 hours of sunshine a year; 479 mm of rain; station at 1,790 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-4-WMO-Normals-9120/Mexico/CSV/Saltillo_76390.csv",
+    "quote": "76390,8,Sum,4, 225.6, 226.9, 265.3, 275.4, 288.4, 277.8, 256.1, 261.3, 212.8, 247.8, 230.6, 218.5, 2986.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Jamé at 2,759 m: June high 24.8 °C, January low 0.3 °C, annual mean 13.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05176.txt",
+    "quote": "ALTITUD : 2759 msnm; 14.7 13.6 11 9.1 13.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "159.8 mm on 16 September 1988, the largest daily total in the file",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/MXN00005048.dly",
+    "quote": "MXN00005048198809PRCP 0 m 13 m 0 m 38 m … 1598 m (16th value, tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Frost on 30 March 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/MXN00005048.dly",
+    "quote": "MXN00005048200303TMIN 100 m 111 m 89 m … -22 m (30th value, tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Calcisols 36.3%, Leptosols 29.9%, Kastanozems 10.3%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05030.pdf",
+    "quote": "Calcisol (36.3%), Leptosol (29.9%), Kastañozem (10.3%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "El Penitiente, 3,140 m, is the highest peak of the range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_Zapalinam%C3%A9",
+    "quote": "The highest peak in the range is El Penitiente at 3,140 meters elevation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "State conservation area since 1996, about 254 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_Zapalinam%C3%A9",
+    "quote": "designated an ecological conservation area in 1996 by the state government",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "879,958 people in 2020; metropolitan area 1,031,779",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saltillo",
+    "quote": "population of 879,958 people, while the Saltillo metropolitan area population was 1,031,779",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The railway came in 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saltillo",
+    "quote": "arrival of the railroad in 1880, during the Porfiriato",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Large orchards gave way to factories in the later twentieth century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saltillo",
+    "quote": "huge orchards disappeared and factories began to dominate the landscape",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "17,513 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saltillo_Airport",
+    "quote": "The airport handled 17,513 passengers in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "San Antonio de las Alazanas at 2,180 m, apples, quinces and a September fair",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Antonio_de_las_Alazanas",
+    "quote": "traditional Apple Fair celebrated each September",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "GM’s Ramos Arizpe plant opened in 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ramos_Arizpe_Assembly",
+    "quote": "It opened in 1981 and has manufactured Buick, Cadillac, Chevrolet",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "The Museo del Desierto opened in November 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Desert_Museum_(Mexico)",
+    "quote": "inaugurated on 25 November 1999 by then-President Ernesto Zedillo",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Founded by Alberto del Canto in 1577; 25 July assumed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alberto_del_Canto",
+    "quote": "it is assumed to be July 25, the feast day of James the Great",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "71 Tlaxcalan families and 16 single men founded San Esteban in July 1591",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Esteban_de_Nueva_Tlaxcala",
+    "quote": "In July 1591, 71 Tlaxcalan families and 16 bachelors arrived in Saltillo",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The capital moved to Monclova in 1833",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coahuila_y_Tejas",
+    "quote": "In March 1833, the capital of the state was transferred from Saltillo to Monclova",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "La Angostura is about 12 km south of the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Buena_Vista",
+    "quote": "about 12 km (7.5 mi) south of Saltillo, Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "50 San Patricios were executed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Patrick%27s_Battalion",
+    "quote": "In all, 50 Saint Patrick's Battalion members were officially executed by the U.S. Army",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Two master weavers were sent north in 1650",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Serape",
+    "quote": "records of two master weavers being sent from Tlaxcala to Saltillo in 1650",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The Mexican prairie dog holds less than 4% of its former territory",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_prairie_dog",
+    "quote": "currently inhabit less than 4% of their former territory",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane Alex closed the divided highway to Monterrey in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)",
+    "quote": "Multiple washouts caused the closure of the divided highway between Monterrey and Saltillo",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Floodwater removed a section of Highway 40 in June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+    "quote": "Floodwaters washed out a segment of Fed. 40 between Monterrey and Saltillo",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "About 0.3 °C a decade across Mexico, 1991–2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "average increase of 0.3°C every decade between 1991 and 2023",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "No water left for new concessions in the Saltillo–Ramos Arizpe aquifer (Conagua, 2024)",
+    "verdict": "supported",
+    "sourceUrl": "https://vanguardia.com.mx/coahuila/saltillo/alerta-hidrica-conagua-confirma-deficit-critico-en-acuifero-saltillo-ramos-arizpe-GL15961896",
+    "quote": "el acuífero ya no dispone de agua para el otorgamiento de nuevas concesiones",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 80% of supply comes from wells outside the urban area",
+    "verdict": "supported",
+    "sourceUrl": "https://vanguardia.com.mx/coahuila/saltillo/con-deficit-en-acuiferos-agsal-prioriza-nuevas-captaciones-para-proteger-pozos-BD16155602",
+    "quote": "alrededor del 80 por ciento del agua potable que se distribuye proviene de pozos extraurbanos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "San Lorenzo recovered 13 m between mid-2024 and mid-2025",
+    "verdict": "supported",
+    "sourceUrl": "https://vanguardia.com.mx/coahuila/saltillo/saltillo-logra-zona-de-captacion-san-lorenzo-recuperacion-de-13-metros-en-sus-niveles-de-agua-JM18722821",
+    "quote": "recuperación de 13 metros en sus niveles entre julio de 2024 y julio de 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "A storm on 15 June 2026 cut off at least eight families in the north",
+    "verdict": "supported",
+    "sourceUrl": "https://elcongresista.mx/inundaciones-saltillo-demanda-obra-pluvial",
+    "quote": "al menos ocho familias incomunicadas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "−13 °C on 4 February 2011, lowest since 1991 (computed from the daily file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05048.txt",
+    "quote": "2011-02-04 0 NULO 12 -13",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Arteaga: 15,534 people at 1,680 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_05_cpv2020_csv.zip",
+    "quote": "Arteaga 100°50'58.641\" W 25°27'02.234\" N 1680 15534",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "at the observatory, 190 m higher and nearer the mountains.",
+    "now": "at the observatory, which stands farther south at 1,790 m.",
+    "why": "The 190 m was measured from the published town elevation; SMN lists the city station itself at 1,700 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Nearly 880,000 people lived in the municipality in 2020, many of them drawn by car plants, and they depend mainly on wells.",
+    "now": "Nearly 880,000 people lived in the municipality in 2020, car plants anchor the economy, and the taps depend mainly on wells.",
+    "why": "No source gives the share of residents who came for car work."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "In June 2026 storms flooded homes in the south-west and cut off families in the north, press reports say, and the mayor has blamed decades of building beside natural channels. The city station’s wettest day since 1948 brought 159.8 mm, on 16 September 1988.",
+    "now": "A storm on 15 June 2026 cut off at least eight families in the north, near the Arroyo El Cuatro, press reports say, and the city’s safety committee has said that some homes were built over arroyo courses. The wettest day in the city station’s 1944–2010 daily file brought 159.8 mm, on 16 September 1988.",
+    "why": "The south-west flooding and the attribution to the mayor could not be found again; the daily file ends in 2010, so “since 1948” overstated its reach."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "so many trips go through Monterrey’s airport, which has a bus link to Saltillo.",
+    "now": "so Monterrey’s airport, which has a bus link to Saltillo, is the wider choice.",
+    "why": "No source measures how many travellers use Monterrey."
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "was": "at an elevation of about 2,756 m",
+    "now": "at an elevation of about 2,699 m",
+    "why": "The Real de Catorce profile now uses INEGI’s 2,699 m."
+   },
+   {
+    "field": "history.contrasts[1]",
+    "was": "January nights near freezing: apple and pine country rather than desert scrub.",
+    "now": "January nights near freezing, in a mountain climate about 5.5 °C cooler over the year than the city station’s.",
+    "why": "No source places orchards at Jamé itself."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "the utility reported a 13 m recovery at San Lorenzo to June 2025, and its audit a fall of about 10 m at Zapalinamé.",
+    "now": "the utility reported a 13 m recovery at San Lorenzo in the year to mid-2025, and a fall of about 10 m at Zapalinamé.",
+    "why": "Two reports give the period as June to June and July to July, so the month is not firm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "sits on the line between cool (BSk) and hot (BSh) semi-arid climate; Wikipedia",
+    "now": "sits on the line between cool (BSk) and hot (BSh) semi-arid climate, and the station’s own 18.6 °C normal falls on the hot side; Wikipedia",
+    "why": "The SMN normal for the same station gives an annual mean of 18.6 °C, which bears on the code."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "is the lowest reading in the city station’s record",
+    "now": "is the city station’s lowest reading since 1991",
+    "why": "SMN’s daily file has −14.5 °C on 12 January 1962."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "the city station measured only 179 mm in 1979",
+    "now": "SMN’s daily file for the city station adds up to only about 112 mm in 2011 and 176 mm in 2012",
+    "why": "1979 was not the driest year; the fuller SMN file runs past 2010 and shows much drier ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "from under 200 mm to over 500 mm",
+    "now": "from about 112 mm in 2011 to about 528 mm in 2003",
+    "why": "Totals of SMN’s daily file since 1991."
+   },
+   {
+    "field": "history.why",
+    "was": "A spring at the foot of the slopes allowed a town in 1577",
+    "now": "A small spring-fed waterfall drew the first town in 1577",
+    "why": "The town was founded below the waterfall; the spring is on a hillside, not at the foot of the range."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "6,042 (2000)",
+    "now": "15,534 (2020)",
+    "why": "INEGI 2020 census replaces the 2000 figure."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].population",
+    "was": "2,235 (2000)",
+    "now": "2,576 (2020)",
+    "why": "INEGI 2020 census replaces the 2000 figure."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 17 km east",
+    "now": "about 15 km east",
+    "why": "Recomputed from INEGI’s coordinates (15.3 km); Wikipedia’s are rounded."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 14 km north,",
+    "now": "About 14 km north-north-east,",
+    "why": "Bearing from INEGI’s coordinates is 21°."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 9 km to the south, at",
+    "now": "about 9 km to the south-south-west, at",
+    "why": "Bearing from the station’s coordinates is 196°."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the city station’s coldest night averaged about −5 °C in 17 usable years between 1991 and 2011",
+    "now": "the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file",
+    "why": "The fuller SMN file gives −4.1 °C over all 30 years."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hospitals were not checked one by one.",
+    "now": "NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one.",
+    "why": "Station position conflict stated; hospital source stated."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "(0.8 km, 20 overlapping years)",
+    "now": "(20 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s)",
+    "why": "SMN and NOAA list different positions for the station."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": " Cost is an editor’s",
+    "now": " Work on a large IMSS regional hospital began in February 2026, according to press reports. Cost is an editor’s",
+    "why": "Hospital gap partly filled from a search result."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The rain sources for the city disagree by up to 45 %, and the correction station’s position is in doubt."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9a equiv.",
+    "now": "9a equivalent (estimate)",
+    "why": "Labelled as an estimate."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9a equiv.",
+    "now": "9a equivalent (estimate)",
+    "why": "Labelled as an estimate."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The La Pinalosa fire burned more than 3,600 ha in Coahuila and took 18 days to put out",
+    "why": "A repeated search did not return either figure; replaced with the two-state total and the vegetation study, both found again."
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Water-table drops of up to 15 m in urban areas in the 2024 Conagua study",
+    "why": "A repeated search confirmed the concession finding but not the 15 m figure; replaced with a complete station year."
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "The March 2021 plume stretched at least 100 km north-west and was visible from Saltillo and Monterrey",
+    "why": "Not found again in a repeated search; replaced with the effects the search did return."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Conagua’s 2024 study reported drops of up to 15 m in urban areas",
+    "why": "The 15 m figure could not be found again."
+   }
+  ]
  }
 }

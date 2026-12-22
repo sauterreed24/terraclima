@@ -6,28 +6,26 @@
   "tier": "C",
   "country": "Mexico",
   "region": "Oaxaca",
-  "municipality": "La Ventosa / Tehuantepec",
+  "municipality": "Juchitán de Zaragoza",
   "name": "La Ventosa (Tehuantepec Gap)",
   "lat": 16.5631,
   "lon": -94.9633,
-  "elevationM": 40,
-  "reliefContext": "The low-elevation gap at the Isthmus of Tehuantepec — the narrowest and lowest crossing between the Sierra Madre de Chiapas and the Sierra Madre de Oaxaca.",
-  "biome": "Tropical dry thorn forest",
+  "elevationM": 37,
+  "reliefContext": "La Ventosa lies on the flat southern plain of the Isthmus of Tehuantepec, at an elevation of about 37 m. The pass that feeds its wind, Chivela, is about 18 km to the north: there the mountains of Oaxaca sink to a broad ridge, and the railway crosses it at only 224 m before the ranges of Chiapas rise again to the east.",
+  "biome": "Tropical dry deciduous forest, with mesquite and guanacaste, much of it cleared for fields, pasture and wind farms",
   "koppen": "Aw",
   "archetypes": [
    "gap-wind-corridor",
-   "tropical-dry",
-   "hurricane-coast"
+   "tropical-dry"
   ],
   "drivers": [
    "gap-winds",
    "trade-wind",
-   "continentality",
    "hurricane-track"
   ],
-  "summaryShort": "The windiest place in the Americas — a narrow mountain gap where Gulf of Mexico high pressure forces air through to the Pacific at sustained 40–70 km/h for months at a time.",
-  "summaryImmersive": "La Ventosa sits in the Isthmus of Tehuantepec, the one spot where the continental mountain chain flattens to a pass only 250 m high. Whenever the Caribbean's pressure rises above the Pacific's — which is most of the time from October through February — air accelerates through this gap in a fierce northerly wind called the Tehuano. Sustained winds regularly reach 60 km/h with gusts over 100 km/h; at peak events truck traffic is shut down. The wind is so reliable that this region hosts the densest concentration of wind farms in Latin America (over 2,000 MW installed). The gap-wind corridor also strips moisture and sun from the land; La Ventosa is tropical-dry where the rest of Oaxaca is tropical-wet.",
-  "whyDistinct": "Tehuano gap wind is one of only four major gap-wind regimes on Earth (the others being the Papagayo Gulf, the Panama Gulf, and the Columbia Gorge). Cross-isthmus pressure differences combined with the constrictive gap geometry create some of the most intense sustained winds on the continent.",
+  "summaryShort": "A farming town on Mexico’s narrowest stretch, where winter air from the Gulf of Mexico pours through a low pass hard enough to topple trucks and drive wind farms.",
+  "summaryImmersive": "The town’s name means “the windy one”. From October to February, cold air that has pushed down the Gulf of Mexico finds the low point in the mountains at Chivela Pass, about 18 km to the north, and rushes across the plain toward the Pacific as the Tehuano. Trucks go over on the highway and classes are sometimes called off. The same wind turns the turbines that stand around the town. It is a hot place all year: afternoons average about 31 °C in winter and 34 °C in spring and summer. Almost no rain falls from December to March, then about 909 mm of the year’s 987 mm arrives between June and October. Those figures come from a gridded estimate that has not been corrected to a station, and no public wind record for the town was found, so its best-known feature is also its least documented.",
+  "whyDistinct": "Most of southern Mexico has a mountain wall between the Gulf of Mexico and the Pacific. Here the wall drops to a ridge that the railway crosses at 224 m. When a cold front leaves dense, high-pressure air over the Gulf side, that air is held back by the mountains to either side and accelerates through the gap. La Ventosa stands on the open plain just south of it, in line with the flow. The wind comes from the north to north-northeast and can last from a few hours to six days. A study quoted by Wikipedia calls the isthmus Mexico’s windiest region. How hard it blows in the town itself, compared with Juchitán or Ixtepec, is not shown by any station record found here.",
   "climate": {
    "tempHighC": [
     30.4,
@@ -87,82 +85,104 @@
    ],
    "annualPrecipMm": 816,
    "frostFreeDays": 365,
-   "hardinessZone": "11b equiv."
+   "hardinessZone": "12b equiv."
   },
   "soil": {
-   "texture": "Sandy loam over alluvium",
-   "drainage": "good",
+   "texture": "Clay-rich Vertisols and dark Phaeozems on river alluvium, with some wind-blown sand in the municipality",
+   "drainage": "moderate",
    "phRange": [
     6.5,
     7.8
    ],
    "waterHolding": "moderate",
-   "notes": "Wind-eroded in many places; irrigation-dependent in dry season."
+   "notes": "INEGI’s 2010 compendium for Juchitán maps Vertisols on about 21% of the municipality and Phaeozems on 16%, with sandy Arenosols on 7%; nearly half of the total area is lagoon. Vertisols are clays that swell when wet and crack when dry. The pH range, drainage and water holding are an editor’s estimate, since no soil test for La Ventosa was found."
   },
   "growability": {
    "score": 48,
+   "hardinessZone": "12b equivalent (estimate)",
    "growsWell": [
+    "Sorghum",
+    "Maize",
+    "Sesame",
+    "Watermelon and melon",
+    "Peanuts",
+    "Squash and pumpkin",
     "Mango",
-    "Tropical crops adapted to wind",
-    "Sorghum"
+    "Tamarind",
+    "Papaya",
+    "Coconut"
    ],
    "tricky": [
-    "Tall or tender crops vulnerable to wind"
+    "Anything unwatered from November to April, with a longest dry spell of about 116 days",
+    "Tall, brittle or shallow-rooted plants in the winter northers",
+    "Apples, cherries and other fruit that need winter chill",
+    "Lettuce and other cool-season greens, with January afternoons near 31 °C"
    ],
-   "homeGarden": "Anything taller than a person needs a windbreak."
+   "orchard": "Mango, tamarind, coconut and papaya are listed among the fruit trees of Unión Hidalgo, about 17 km southeast on the same plain. The wider region lost about 3,500 ha of mango crop to Hurricane Barbara in May 2013. In La Ventosa itself fruit trees need a windbreak and dry-season water.",
+   "homeGarden": "There is no frost, so warmth never limits a garden; wind and water do. Put beds behind a wall, hedge or tall crop on the north side, and plan to irrigate for roughly half the year. Ixtepec’s station loses about 2,650 mm a year to evaporation from an open pan, nearly three times its rain. Then expect downpours: the wettest five days average about 162 mm."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell averages about 116 days and trees in the region’s dry forest drop their leaves, so fuel is dry in the windiest months. No dated fire near the town was found; the level is an editor’s estimate."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In June 2025 rain from Hurricane Erick sent the Los Perros and Las Nutrias rivers into thousands of homes in Juchitán, the municipal seat. Ixtepec’s station, about 13 km west, recorded 282 mm in one day on 5 June 2008."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Winter brings about 3 mm of rain in three months, and pan evaporation at Ixtepec runs to about 2,650 mm a year against 940 mm of rain (1991–2020). National projections point to less rain by 2090."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid gives about 71 days a year above 35 °C, more than three nearby stations averaged in 1981–2010, about 40 to 55. Ixtepec reached 43 °C on 23 May 1995."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No frost in the record: the coldest night of an average year is about 14.8 °C, and Juchitán’s lowest reading in 1991–2020 was 10 °C."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No air-quality monitor or dated smoke event was found for the town, so the low level is an editor’s estimate; the 116-day dry spell is when smoke or dust would be likeliest."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening",
-    "note": "Both hurricane tracks and gap-wind storms."
+    "level": "high",
+    "trend": "mixed",
+    "note": "The northers are the main hazard. Vehicles were restricted at La Ventosa in November 2018, and a Quadratín headline, undated in the search result, counted 14 trailers overturned by wind on the isthmus. Northers are stronger in El Niño winters; Pacific hurricanes add a summer risk."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The town is on a flat coastal plain at an elevation of about 37 m. Slides are a problem on the mountain roads: Erick’s rain closed highways in Oaxaca in June 2025."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "La Ventosa is inland, about 50 km north-northeast of the port of Salina Cruz and about 37 m above the sea. The 2017 earthquake’s tsunami of about 1 m at Salina Cruz was a hazard for the shore, not for this plain."
    }
   },
-  "localContrast": [
-   {
-    "radiusKm": 60,
-    "summerHighDeltaC": 1,
-    "winterLowDeltaC": -2,
-    "note": "Gap-wind acceleration changes the felt climate more than the monthly mean: Tehuano events can feel sharply cooler than surrounding lowlands even though seasonal averages stay similar."
-   }
-  ],
   "nearbyContrasts": [
    {
     "placeId": "oaxaca-mx",
     "label": "Oaxaca City",
-    "note": "About 200 km north-west across the sierra — cool, calm, spring-like compared to windswept-tropical La Ventosa."
+    "note": "About 196 km west-northwest across the sierra, at an elevation of 1,555 m: winter nights near 9 °C against about 19 °C on the isthmus, spring afternoons near 33 °C, and about 724 mm of rain a year."
+   },
+   {
+    "placeId": "puerto-escondido-mx",
+    "label": "Puerto Escondido",
+    "note": "About 238 km west-southwest on the open Pacific. The grid shows much the same heat and rain, about 967 mm a year; what it lacks is the gap in the mountains and the winter gales that come through it."
+   },
+   {
+    "placeId": "san-cristobal-mx",
+    "label": "San Cristóbal de las Casas",
+    "note": "About 249 km east in the Chiapas highlands, at an elevation of 2,200 m: summer afternoons near 24 °C rather than 34 °C, and winter nights near 7 °C."
    }
   ],
   "scores": {
@@ -174,107 +194,881 @@
    "tradeoff": 74
   },
   "relocationFit": [
-   "wind energy workers",
-   "meteorology enthusiasts"
+   "wind-industry work",
+   "irrigated farming",
+   "isthmus transport and trade"
   ],
   "travelFit": [
    "wind farms",
-   "kite/windsurfing",
-   "Zapotec cultural tours"
+   "Isthmus Zapotec culture",
+   "velas and markets",
+   "archaeology"
   ],
-  "whoWouldLove": "Meteorologists, kite sportspeople, anyone who likes feeling the planet's weather machinery at work.",
-  "whoMightNot": "Anyone whose hat would fly off.",
-  "confidence": "high",
+  "whoWouldLove": "People working in wind energy, farming or transport, weather watchers, and travellers drawn to Isthmus Zapotec towns more than to beaches, who do not mind heat in every month.",
+  "whoMightNot": "Anyone who needs still air, cool nights or a full hospital in town, anyone uneasy about earthquakes, and drivers of high-sided vehicles who cannot wait out a norther.",
+  "confidence": "low",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 38,
+   "accessFriction": 54,
    "sources": [
     {
-     "label": "INEGI — La Ventosa / Tehuantepec municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — La Ventosa (population, highways, elevation)",
+     "url": "https://en.wikipedia.org/wiki/La_Ventosa"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Ixtepec Airport (flights, passengers, larger airports)",
+     "url": "https://en.wikipedia.org/wiki/Ixtepec_Airport"
+    },
+    {
+     "label": "INEGI — 2020 census, results by locality, Oaxaca",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip"
     }
-   ]
-  }
+   ],
+   "note": "A town of 5,508 people (2020) where highways 185 and 190 meet, about 16 km from the shops and services of Juchitán. Ixtepec airport, about 19 km southwest, is mainly an air base and handled 18,306 passengers in 2025; Huatulco and Oaxaca have the larger airports, each more than 160 km away in a straight line. The federal health service, IMSS, has reported a public hospital working in Juchitán (search result), but its services could not be confirmed on an opened page: ask before moving. High winds can restrict the highways. The cost figure is an editor’s estimate, set below the middle for Mexico because this is a small farming town; no rent or price series was found."
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "La Ventosa",
+    "role": "town",
+    "population": "5,508 (2020)",
+    "note": "Part of the municipality of Juchitán de Zaragoza, at the junction of federal highways 185 and 190."
+   },
+   {
+    "name": "Juchitán de Zaragoza",
+    "role": "hub",
+    "population": "88,280 (2020)",
+    "note": "About 16 km south-southwest: the municipal seat, the state’s third-largest city, and a centre of Isthmus Zapotec language and culture."
+   },
+   {
+    "name": "Ciudad Ixtepec",
+    "role": "town",
+    "population": "26,015 (2020)",
+    "note": "About 14 km west. A former railway hub on the Tren Interoceánico line, with a weather station whose 1991–2020 normals are used here."
+   },
+   {
+    "name": "Unión Hidalgo",
+    "role": "town",
+    "population": "14,542 (municipality, 2020)",
+    "note": "About 17 km southeast, a farming municipality whose residents fought the Gunaa Sicarú wind project in court."
+   },
+   {
+    "name": "Santo Domingo Ingenio",
+    "role": "town",
+    "population": "7,681 (municipality, 2020)",
+    "note": "About 21 km east on the Pan-American Highway, growing maize, sorghum, peanuts, melons, sesame and sugar cane."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the wind farms from Highway 190",
+    "kind": "vista",
+    "season": "winter",
+    "note": "Turbines stand near the road around the town. Eurus, about 2 to 3 km south, has 167 machines rated at 250.5 MW. Check the wind warnings before driving in a norther, above all in a high-sided vehicle."
+   },
+   {
+    "label": "Visit Juchitán’s market and town hall",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The 1860 municipal palace has 31 arches along its front and partly collapsed in the September 2017 earthquake. The large market beside it is a place to hear Isthmus Zapotec spoken."
+   },
+   {
+    "label": "Attend one of Juchitán’s velas",
+    "kind": "culture",
+    "season": "May and November",
+    "note": "In May the city honours San Vicente Ferrer with processions and all-night dances. The Vela de las Intrépidas, organised by a muxe association, is held in early November. These are community celebrations: ask before photographing people."
+   },
+   {
+    "label": "Bathe at the Nizanda hot springs",
+    "kind": "water",
+    "season": "year-round",
+    "note": "In the neighbouring municipality of Asunción Ixtaltepec, a path follows a small river with water lilies to pools fed from caves in the forest."
+   },
+   {
+    "label": "Walk the Zapotec city of Guiengola",
+    "kind": "historic",
+    "season": "winter",
+    "note": "About 43 km west-southwest, on a plateau that is hard to reach. Lidar and ground surveys between 2018 and 2023 mapped more than 1,000 structures over about 360 ha, with walls, roads and ball courts."
+   },
+   {
+    "label": "See the isthmus museum in Tehuantepec",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Casa de Cultura, in the former Santo Domingo monastery about 40 km southwest, has rooms on archaeology, regional dress, housing and the Reform War."
+   }
+  ]
  },
  "experience": {
-  "feel": "La Ventosa feels like a town living in a wind tunnel. The mountains of southern Mexico sink to a low gap across the Isthmus of Tehuantepec, and from November to March northerly gales from the Gulf of Mexico pour through it as the Tehuano, bending trees and spinning ranks of wind turbines; those months are almost rainless, May afternoons reach about 35°C, and the summer rains bring nearly all of the year's roughly 990 mm.",
+  "feel": "Hot air that moves. In winter it is dry and comes hard from the north, sometimes for days, under skies that are usually clear. Afternoons reach about 31 °C even then, and about 35 °C in May. The wet months bring heavier air, with humidity around 76% and nights around 23 °C.",
   "seasons": {
-   "winter": "Wind is the season. Northerly gales pour through the gap for days on end, strong enough to overturn trucks on the highway, under cloudless skies and afternoons near 31°C.",
-   "spring": "The gales ease and the heat peaks. Afternoons average 34°C, the thorn forest is leafless, and the first storms arrive in late May.",
-   "summer": "Rain comes in bursts, about 560 mm over three months, and the land turns green. Days stay near 34°C and nights near 23°C, with a drier pause in midsummer.",
-   "autumn": "September is as wet as June. Then the first northers arrive in October, the rain shuts off, and the wind returns for the winter."
+   "winter": "The windy, dry season. Afternoons near 31 °C, nights near 19 °C, and only about 3 mm of rain from December to February. When a cold front crosses the Gulf of Mexico, the Tehuano can blow for anything from a few hours to six days.",
+   "spring": "The northers fade and the heat builds, from about 33 °C on March afternoons to 35 °C in May. The dry forest stays bare until the first real rain, about 39 mm in May.",
+   "summer": "Afternoons near 34 °C and nights near 23 °C, with about 559 mm of rain in three months. June is wetter than July or August, and July is when northers are rarest.",
+   "autumn": "September is the wettest month, about 238 mm, and storms from the Pacific can add to it. By November rain is down to about 27 mm, and the first strong northers have usually arrived."
   },
-  "travelerFit": "Few travelers stop except to see the wind farms or pass through to Juchitán and the coast. Wind and kite sports use the lagoons nearby.",
-  "residentFit": "This is a Zapotec farming and wind-industry community on a major highway. Daily life is arranged around the wind for half the year.",
-  "texture": "The wind is a hazard as well as a resource, closing the highway to high-sided vehicles. The isthmus is also earthquake country: the September 2017 quake did heavy damage in nearby Juchitán."
+  "travelerFit": "It works as a short stop to see the wind farms on the way between Oaxaca, Chiapas and Veracruz. Juchitán, about 16 km away, has the market and the velas.",
+  "residentFit": "It suits people with work in the wind industry, on the land or on the highways, and those with family in the isthmus. Newcomers should expect to live around the wind in winter and to ask what the hospital in Juchitán can treat.",
+  "texture": "The wind is a resource and a burden. It has filled the plain with turbines, and it also damages buildings and power lines, and can halt traffic on two federal highways. The isthmus also shakes: the magnitude 8.2 earthquake of 7 September 2017 destroyed entire streets in Juchitán."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — La Ventosa / Salina Cruz stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only: no station correction. Annual rain about 987 mm; the grid holds no wind.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/Conagua — Normales climatológicas 1991–2020, Ixtepec (20039)",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "note": "About 13 km west. Rain 940 mm, evaporation 2,654 mm, mean daily high 31.7 °C. No wind normals.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20039.txt"
    },
    {
-    "label": "Academic: Chelton et al. on Tehuantepec wind jets",
-    "kind": "academic"
+    "label": "SMN/Conagua — Normales climatológicas 1991–2020, Juchitán de Zaragoza (20048)",
+    "kind": "smn",
+    "note": "About 14 km south-southwest. Rain 1,174 mm, mean daily high 30.9 °C. No wind normals.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20048.txt"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN/Conagua — Normales climatológicas 1991–2020, Chicapa de Castro (20027)",
+    "kind": "smn",
+    "note": "About 17 km east. Rain 1,121 mm, mean daily high 32.2 °C. No wind normals.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20027.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Ixtepec (MXN00020039)",
+    "kind": "noaa",
+    "note": "Days above 35 °C counted from the daily readings for 1981–2010, in years with more than 330 readings.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00020039.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Juchitán de Zaragoza (MXN00020048)",
+    "kind": "noaa",
+    "note": "Days above 35 °C counted from the daily readings for 1981–2010, in years with more than 330 readings.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00020048.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Chicapa de Castro (MXN00020027)",
+    "kind": "noaa",
+    "note": "Days above 35 °C counted from the daily readings for 1981–2010, in years with more than 330 readings.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00020027.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Juchitán de Zaragoza",
+    "kind": "inegi",
+    "note": "Soils, climate class, rivers and land use of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20043.pdf"
+   },
+   {
+    "label": "Wikipedia — La Ventosa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Ventosa"
+   },
+   {
+    "label": "Wikipedia — Tehuantepecer (Tehuano wind)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tehuantepecer"
+   },
+   {
+    "label": "Wikipedia — Chivela Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chivela_Pass"
+   },
+   {
+    "label": "Wikipedia — Isthmus of Tehuantepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_of_Tehuantepec"
+   },
+   {
+    "label": "Wikipedia — Wind power in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wind_power_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Eurus Wind Farm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eurus_Wind_Farm"
+   },
+   {
+    "label": "Wikipedia — Juchitán de Zaragoza",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juchit%C3%A1n_de_Zaragoza"
+   },
+   {
+    "label": "Wikipedia — Ciudad Ixtepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ixtepec,_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Ixtepec Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ixtepec_Airport"
+   },
+   {
+    "label": "Wikipedia — Unión Hidalgo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Uni%C3%B3n_Hidalgo"
+   },
+   {
+    "label": "Wikipedia — Santo Domingo Ingenio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santo_Domingo_Ingenio"
+   },
+   {
+    "label": "Wikipedia — Asunción Ixtaltepec (Nizanda hot springs)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Asunci%C3%B3n_Ixtaltepec"
+   },
+   {
+    "label": "Wikipedia — Santo Domingo Tehuantepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santo_Domingo_Tehuantepec"
+   },
+   {
+    "label": "Wikipedia — Salina Cruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salina_Cruz"
+   },
+   {
+    "label": "Wikipedia — Guiengola",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guiengola"
+   },
+   {
+    "label": "Wikipedia — Huave people (Ikoots)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huave_people"
+   },
+   {
+    "label": "Wikipedia — Muxe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Muxe"
+   },
+   {
+    "label": "Wikipedia — 2017 Chiapas earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2017_Chiapas_earthquake"
+   },
+   {
+    "label": "Wikipedia — Hurricane Erick (2025)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Erick_(2025)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Barbara (2013)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Barbara_(2013)"
+   },
+   {
+    "label": "Wikipedia — Interoceanic Corridor of the Isthmus of Tehuantepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Interoceanic_Corridor_of_the_Isthmus_of_Tehuantepec"
+   },
+   {
+    "label": "Wikipedia — Tren Interoceánico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tren_Interoce%C3%A1nico"
+   },
+   {
+    "label": "Wikipedia — 2025 Oaxaca train derailment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Oaxaca_train_derailment"
+   },
+   {
+    "label": "Wikipedia — Southern Pacific dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_Pacific_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "WindHarvest — wind speeds at Mexican wind farms, 2020 compilation (search result)",
+    "kind": "other",
+    "note": "Accuracy level stated as unknown; the 20 m values are calculated from 15 m.",
+    "url": "https://library.windharvest.com/wp-content/uploads/sites/3/2022/03/Mexico-Wind-Farms-with-15-and-20m-agl-wind-speeds-updated-8.25.20.pdf"
+   },
+   {
+    "label": "Quadratín — trailers overturned by wind on the isthmus, 14 so far (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/Vuelcan-traileres-en-el-Itsmo-por-viento-van-14/"
+   },
+   {
+    "label": "Mexico Business News — CFE cancels Gunaa Sicarú contract, 2022 (search result)",
+    "kind": "other",
+    "url": "https://mexicobusiness.news/energy/news/cfe-cancels-gunaa-sicaru-wind-farm-contract-oaxaca"
+   },
+   {
+    "label": "Business & Human Rights Resource Centre — judges order suspension of the Gunaa Sicarú consultation, 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.business-humanrights.org/ja/最新ニュース/méxico-jueces-ordenan-suspensión-de-consulta-para-construcción-y-operación-de-eólica-gunaa-sicarú-de-edf/"
+   },
+   {
+    "label": "FIDH — civil suit in Paris against EDF over Gunaa Sicarú (search result)",
+    "kind": "other",
+    "url": "https://www.fidh.org/es/temas/defensores-de-derechos-humanos/mexico-demanda-civil-la-compania-francesa-de-energia-edf-debe-cumplir"
+   },
+   {
+    "label": "Revista Mexicana de Ciencias Agrícolas — maize agroecosystems of the isthmus coastal plain, 2020 (search result)",
+    "kind": "academic",
+    "url": "https://cienciasagricolas.inifap.gob.mx/index.php/agricolas/article/download/2344/3545"
+   },
+   {
+    "label": "Wikimedia Commons — File:WindTurbinesLaVentosa.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:WindTurbinesLaVentosa.jpg"
+   },
+   {
+    "label": "INEGI — 2020 census, results by locality, Oaxaca",
+    "kind": "inegi",
+    "note": "Population and coordinates of La Ventosa, Juchitán, Ixtepec, Unión Hidalgo and Santo Domingo Ingenio.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip"
+   },
+   {
+    "label": "IMSS — bulletin 384, IMSS-Bienestar works and specialists (search result)",
+    "kind": "other",
+    "note": "One of several IMSS bulletins returned by the search that reported the hospital; not opened.",
+    "url": "https://imss.gob.mx/sites/all/statics/i2f_news/IMSS.%20Boleti%CC%81n%20384.%20IMSS-Bienestar%20consolida%20en%2023%20estados%20infraestructura%20y%20contratacio%CC%81n%20de%20me%CC%81dicos%20especialistas.docx"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The climate figures are Daymet 1 km grid means for 1996–2025 with no station correction, and climate confidence is low. Three nearby SMN stations with 1991–2020 normals, about 13 to 17 km away, do not agree closely with the grid: their afternoons average about 1 to 2 °C cooler over the year, their nights about 1 °C warmer, and their rain runs from 5% less (Ixtepec) to 19% more (Juchitán). Neither the grid nor those normals include wind. Wind strength is therefore described from articles on the Tehuano, press reports and one compilation of wind-farm estimates known only from a search result. Distances are measured from the profile’s point, which lies about 2 km northwest of the town centre given by Wikipedia. The hardiness zone is an estimate from the coldest night of an average year; the map it imitates does not cover Mexico. Ixtepec’s record also shows implausible nights through 2020, with a lowest reading of 3 °C, which look like an instrument fault and are not used as extremes here. Risk levels, scores, soil pH and the cost and access figures are editorial.",
   "climateChange": {
-   "outlook2050": "Stronger and more persistent gap-wind events as thermal gradients intensify.",
-   "outlook2100": "The wind regime is likely to strengthen; temperature rise continues.",
+   "outlook2050": "Mexico has warmed by about 2 °C since 1960, and Wikipedia’s summary of national projections gives a further rise of 1.1 to 3.0 °C by 2060. No local projection for La Ventosa is used here, and no source opened for this profile says whether the Tehuano will strengthen or weaken.",
+   "outlook2100": "National projections point to a rise of 1.3 to 4.8 °C by 2090 and to 3 to 15% less rain, with heavier downpours and longer droughts between them. The largest rainfall changes are expected in summer in southern Mexico, which is when La Ventosa gets most of its water.",
    "keyShifts": [
     {
-     "variable": "Gap-wind intensity",
-     "direction": "up"
+     "variable": "Heat",
+     "direction": "up",
+     "note": "In the grid, June–August afternoons in 1996–2025 were about 0.2 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Heat stress",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "About 3% less in 1996–2025 than in 1991–2020 in the grid; national projections also point down."
     },
     {
-     "variable": "Dry-season drought",
-     "direction": "up"
+     "variable": "Intensity of downpours and droughts",
+     "direction": "up",
+     "note": "National models project more variable and more intense rainfall."
     }
    ],
-   "resilienceNote": "The wind is the resource and the hazard — wind energy expansion continues, structural/transport disruption will worsen."
-  }
+   "resilienceNote": "Strong points are the absence of frost, flat land and a large wind resource. Weak points are a dry season of about half the year, homes and power lines exposed to gales, earthquakes, and dependence on Juchitán, where river floods reached thousands of homes in June 2025."
+  },
+  "deepSections": [
+   {
+    "id": "how-the-gap-makes-the-wind",
+    "title": "How the gap makes the wind",
+    "paragraphs": [
+     "The Tehuano starts with a cold front far to the north. Behind the front, dense air spreads down the Gulf of Mexico and piles up against the mountains of southern Mexico. At Chivela Pass the barrier falls to a broad ridge, and the air escapes through it toward lower pressure on the Pacific side. On ordinary days the same gap lets the trade winds through without much force. The season for the strong northers runs mainly from October to February, with a minimum in July.",
+     "Over the Gulf of Tehuantepec these winds commonly run at 40 to 80 km/h and on rare occasions reach about 190 km/h. They are felt some 160 km out to sea. They drag cooler water up to the surface, lowering its temperature by as much as 9 °C, and that water feeds plankton and fisheries. Events are stronger and more frequent in El Niño winters, when more cold fronts reach the Gulf of Mexico."
+    ]
+   },
+   {
+    "id": "what-the-stations-leave-out",
+    "title": "What the stations leave out",
+    "paragraphs": [
+     "No weather station in La Ventosa itself was found, and the neighbours do not settle the matter. Three nearby stations have 1991–2020 normals: Ixtepec, about 13 km west, Juchitán, about 14 km south-southwest, and Chicapa de Castro, about 17 km east. Their January afternoons average 28.4 to 29.1 °C, about 2 °C cooler than the 30.9 °C in the grid used here. Their January nights are up to 1.2 °C warmer.",
+     "Rain differs too: 940 mm a year at Ixtepec, 1,121 mm at Chicapa de Castro and 1,174 mm at Juchitán, against 987 mm in the grid. The Juchitán gap is about 19%. The periods differ, and showers that hit one gauge can miss the next, but the grid may also be running dry and hot. Treat every figure here as a regional estimate, good to a couple of degrees and perhaps a fifth of the rain.",
+     "The larger gap is wind. The grid does not hold it, and the published normals of those three stations list temperature, rain and rain days, with no wind at all. One compilation of wind-farm estimates puts the mean at the La Ventosa wind farm near 34 km/h at 80 m above the ground and near 25 km/h at 20 m. It is known here only from a search result, and it calls its own accuracy unknown."
+    ]
+   },
+   {
+    "id": "five-wet-months",
+    "title": "Five wet months, seven dry ones",
+    "paragraphs": [
+     "About 909 mm of the year’s 987 mm falls between June and October. June and September are the peaks, at about 235 mm and 238 mm, with a slacker spell in July and August. From December to March the four months together bring about 5 mm. The longest dry spell of an average year lasts about 116 days, which is why the native forest drops its leaves.",
+     "Rain here can come all at once. Ixtepec recorded 282 mm on 5 June 2008 and Juchitán 251 mm on 23 June 1999. In the dry months the wind works the other way: Ixtepec’s evaporation pan loses about 213 mm in January, when rain averages 1 mm. Crops outside the wet season depend on irrigation. A 2020 study of maize growing here describes a La Venta–La Ventosa system on the plain, in an area that coincides with Irrigation District 19."
+    ]
+   },
+   {
+    "id": "who-gains-from-the-wind",
+    "title": "Who gains from the wind",
+    "paragraphs": [
+     "Wind farms turned the nuisance into an industry. In 2008, 18 of the 27 wind farms being planned or built in Mexico were based in La Ventosa. The Eurus farm, a partnership of Cemex and Acciona just south of the town, cost 550 million US dollars and runs 167 turbines rated at 250.5 MW. The New York Times summed up the result in a 2016 headline: the farms brought prosperity, “but Not for Everyone”.",
+     "The dispute is about land and consent. Gunaa Sicarú, a project of the French company EDF, was planned for land at Unión Hidalgo and La Ventosa. Zapotec residents said they had not been properly consulted, and went to court in Mexico and later in Paris. In 2018 judges in Oaxaca suspended both the consultation and the building of the farm. In June 2022 the project’s power contract with the state utility, CFE, was cancelled."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Across the Isthmus of Tehuantepec the continental ranges flatten to a low pass, and High pressure over the Gulf of Mexico against a relatively lower Pacific forces air through that gap. From roughly October through February the Tehuano can hold at 40–70 km/h for days, with gusts that stop trucks. That geometry is one of a handful of major gap-wind regimes on Earth, kin to Papagayo and Panama. It also strips moisture, which is why this lowland is tropical-dry while much of upland Oaxaca stays wetter. Elevation near 40 m offers no lapse-rate rescue. The wind is the climate.",
-  "feel": "La Ventosa feels like living inside a wind tunnel. The name means simply the windy one, and it is no exaggeration: this small town in the Isthmus of Tehuantepec, where the mountains of Mexico dip to their lowest point, sits in the path of a northerly gale, the Tehuano, that pours through the gap from the Gulf of Mexico to the Pacific for days at a time. Trees grow bent and stunted, dust and plastic bags fly past, trucks are sometimes blown off the highway, and around the town stand hundreds of tall white wind turbines, their blades turning almost constantly. It is hot all year, dry and windy in winter, and wet in summer.",
-  "seasons": {
-   "winter": "Hot, dry and blasting — afternoons near 31°C, nights around 19°C, and the Tehuano blowing hard for days at a stretch, with gusts strong enough to topple trucks. Skies are clear, the air is dusty, and almost no rain falls. The wind turbines spin at full speed.",
-   "spring": "The hottest season — afternoons climbing to about 35°C by May, nights warm, and the wind gradually easing as the season turns. The land is parched and brown, and the first thunderstorms arrive in late May.",
-   "summer": "Hot, humid and stormy — afternoons near 34°C, nights around 23°C, and heavy afternoon thunderstorms, especially in June and September. The wind drops, the humidity rises, and the countryside turns green.",
-   "autumn": "Wet then windy — September and October bring heavy rains and the risk of tropical storms, before the first northerly gales roar back through the gap in late October, drying the land and blowing away the humidity."
-  },
-  "residentFit": "It suits wind-farm technicians and the Zapotec farming families who have lived in the Isthmus for generations, and few others: the near-constant wind, heat and dust make it a hard place to settle for comfort.",
+  "why": "La Ventosa’s climate is set by a hole in a wall. The mountains that separate the Gulf of Mexico from the Pacific sink at Chivela Pass, about 18 km north, to a ridge the railway crosses at 224 m. In the cool season, dense air behind cold fronts banks up on the Gulf side and rushes through, and the town stands on the flat ground just beyond. The rest follows the tropical calendar: heat in every month, about 5 mm of rain from December to March, and more than nine-tenths of the year’s 987 mm between June and October. At about 37 m above the sea there is no height to cool the air, so only wind breaks the heat. No nearby station publishes a wind normal, so the wind is known by its effects more than by numbers.",
   "history": [
-   "On 23 January 1907, President Porfirio Díaz rode a train across the Isthmus of Tehuantepec to open a railway that, he hoped, would make Mexico the crossroads of world trade. Here, between the Gulf of Mexico and the Pacific, the continent narrows to about 200 km, and the mountains drop to a pass only about 250 m high. For centuries dreamers had imagined a canal or a railway across it; in the 1880s the American engineer James Eads even proposed carrying ocean-going ships across on a railway. Díaz's railway, built by a British firm, was briefly one of the busiest in the world, carrying sugar from Hawaii and goods between the oceans. Then, in 1914, the Panama Canal opened, and the trade vanished almost overnight.",
-   "The Isthmus has been home for centuries to the Zapotec people, who call themselves the Binnizá, and to the Ikoots, or Huave, who fish in the lagoons along the Pacific coast. The Zapotec towns of Juchitán and Tehuantepec are famous for their markets, run by women in brightly embroidered blouses and long skirts, the costume that the painter Frida Kahlo made famous around the world. After the Revolution, agrarian reform gave much of the land to communal farms called ejidos, and the people of the Isthmus have long been known for their fierce independence.",
-   "The wind that had always plagued the Isthmus became its newest resource. In 1994 the national electricity commission built a small pilot wind farm at La Venta, and after studies in the early 2000s confirmed that the gap had some of the best wind in the world, companies raced to lease land. Since 2009 dozens of wind farms have been built around La Ventosa, making the region one of the largest concentrations of wind power in Latin America. Some landowners welcomed the rent; others protested that the contracts were unfair and that turbines had been planted near their homes without proper consultation, and the conflicts continue. In 2017 a powerful earthquake devastated the Zapotec city of Juchitán nearby."
+   "The Ikoots, or Huave, settled the isthmus before the Zapotec and have lived there for more than 3,000 years; their villages are on the sandspits and lagoons of the coast. Zapotec people moved in later, and Juchitán’s founding is usually placed in the 1480s. The town has a long record of resisting outside control. In 1834 Che Gorio Melendre led a revolt over local autonomy and the coastal salt mines, and on 5 September 1866 people from Juchitán and neighbouring towns defeated a French force.",
+   "The low pass drew people who wanted to join two oceans. In the early sixteenth century Hernán Cortés sent ship supplies across to his yard on the Pacific. In the nineteenth century James B. Eads proposed a railway that would carry whole ships. An ordinary line was finished in 1894 but proved too light, so Mexico hired the London firm S. Pearson & Son to rebuild it. President Porfirio Díaz opened it on 23 January 1907, with Hawaiian sugar as its first cargo. The Panama Canal opened in 1914, and the railway’s freight fell by a third that year and by 77% the next.",
+   "Wind became the new resource in the early twenty-first century, and in 2008 most of the wind farms then being built in Mexico were based at La Ventosa. The benefits were uneven, and Zapotec residents fought at least one project that they said had been imposed without proper consultation. Just before midnight on 7 September 2017 a magnitude 8.2 earthquake struck beneath the Gulf of Tehuantepec. It killed 98 people across the region, levelled entire streets in Juchitán and brought down much of its 1860 town hall."
   ],
-  "deepTitle": "The Tehuano wind",
+  "deepTitle": "Wind, rails and velas",
   "deep": [
-   "The Tehuano blows when cold, high-pressure air spreads south across the Gulf of Mexico behind cold fronts from North America and finds the gap in the mountains at Tehuantepec. Squeezed through the pass, the wind accelerates and roars out over the Pacific, where it can churn up the sea for hundreds of kilometres offshore, a hazard for ships and small boats.",
-   "The women of the Isthmus, the Tehuanas, wear a costume of a short blouse, called a huipil, and a long, flowing skirt, both richly embroidered with flowers, with gold coin jewellery for festivals. Frida Kahlo adopted the dress as a symbol of Mexican identity and wore it in many of her self-portraits. The Zapotec towns hold lavish festivals, called velas, with dances, parades and feasts.",
-   "Juchitán is also famous for its muxes, people who are born male but live as women or as a third gender, accepted for generations by Zapotec society. They play important roles in the family, in crafts and in festivals, and their annual Vela of the Intrepid Seekers of Danger draws thousands of visitors.",
-   "Since 2023 a new Interoceanic Railway has again linked the Pacific port of Salina Cruz with Coatzacoalcos on the Gulf, part of a government plan to turn the Isthmus into a trade corridor to rival the Panama Canal, more than a century after Díaz's railway faded."
+   "In February 1974 a ship in the Gulf of Tehuantepec recorded sustained winds of about 180 km/h with gusts near 217 km/h, and the sand in the air scoured its paint. Swell from such storms has been noticed some 1,600 km away, around the Galápagos Islands. The sky during a Tehuano is usually clear, so there is little cloud to warn a small boat.",
+   "Guiengola, on a plateau about 43 km west-southwest, was long described as a fortress because colonial papers called it one. Surveys led by Ramón Celis between 2018 and 2023 used airborne lidar to see through the dry forest. They found a planned Zapotec city of about 360 ha, with more than 1,000 structures, defensive walls and its own road network. The name means “large stone”.",
+   "Juchitán is known for its muxes, people assigned male at birth who take on roles and dress associated with women and are commonly described as a third gender. Many work as artisans, making the embroidered dress worn at the festivals called velas. Muxes were barred from wearing that dress to the velas for sixteen years and won the right back in 2019. Acceptance is real but uneven, and some still face hostility from relatives or outside the town.",
+   "Passenger trains came back to the isthmus on 22 December 2023, when the rebuilt line between Coatzacoalcos and Salina Cruz opened. On 28 December 2025 one of them derailed on a curve between Nizanda and Chivela, about 14 km north-northwest of La Ventosa. Fourteen people died and 98 were injured. The official investigation blamed excessive speed, while federal auditors had criticised earlier repair work on the line."
   ]
  },
  "hero": {
   "file": "WindTurbinesLaVentosa.jpg",
-  "alt": "Wind turbines across the Isthmus of Tehuantepec gap-wind corridor at La Ventosa"
+  "alt": "Wind turbines near La Ventosa, Oaxaca, photographed on 22 April 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 31 °C, spring and summer near 34 °C; about 987 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 31.2, spring 34.3, summer 33.9; annual precipMm 987.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Longest dry spell about 116 days; wettest five days about 162 mm; coldest night 14.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 14.8, wettest5DayMm 162.4, longestDrySpellDays 115.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons 0.2 °C warmer and rain about 3% less than 1991–2020 in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2, janLowDeltaC 0.2, annualPrecipDeltaPct -3.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "The town is at 37 m, where highways 185 and 190 meet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Ventosa",
+    "quote": "The town is 37 meters above sea level.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Vehicles were restricted at La Ventosa in November 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Ventosa",
+    "quote": "Restringen paso de vehículos en la Ventosa, Oaxaca, por fuertes vientos",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Tehuano blows from the north to north-northeast and lasts from hours to six days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tehuantepecer",
+    "quote": "The wind's direction is from the north to north-northeast.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Northers peak October to February with a July minimum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tehuantepecer",
+    "quote": "It is most common between October and February, with a summer minimum in July.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Trade winds usually pass through the gap without much force",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isthmus_of_Tehuantepec",
+    "quote": "Normally, these winds are not particularly strong",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The railway crosses the ridge at Chivela at 224 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isthmus_of_Tehuantepec",
+    "quote": "at the highest point reached by the Ferrocarril Transistmico railway at Chivela Pass",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "A study calls the isthmus Mexico’s windiest region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isthmus_of_Tehuantepec",
+    "quote": "This region has long been known to be Mexico's windiest region",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "A February 1974 event sandblasted the observing ship",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tehuantepecer",
+    "quote": "with a wind event in February 1974 which sandblasted the ship which took the observation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Ixtepec 1991–2020: rain 940 mm, evaporation 2,654 mm; 282 mm on 5 June 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20039.txt",
+    "quote": "NORMAL 213.3 225.2 256 255.6 249.5 201.3 222.2 216.5 176.9 204.3 219.6 214 2654.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Ixtepec reached 43 °C on 23 May 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20039.txt",
+    "quote": "MÁXIMA DIARIA 36 39.5 41 40.5 43",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Juchitán 1991–2020: rain 1,174 mm, mean daily high 30.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20048.txt",
+    "quote": "NORMAL 2 1.5 5.6 8.8 76.2 293.7 195.5 201.7 249.2 109 25.5 5 1173.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Chicapa de Castro 1991–2020: rain 1,121 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20027.txt",
+    "quote": "NORMAL 4.1 2.6 4.5 13.9 63.6 255.9 169.1 192.2 258.4 138.2 15 3.8 1121.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Two rivers flooded thousands of homes in Juchitán in June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Erick_(2025)",
+    "quote": "The Las Nutrias and Los Perros Rivers overflowed, affecting thousands of houses",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Vertisols about 21%, Phaeozems 16%, Arenosols 7% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20043.pdf",
+    "quote": "Vertisol (20.89%), Phaeozem (16.39%), Arenosol (7.29%",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ixtepec airport handled 18,306 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ixtepec_Airport",
+    "quote": "In 2025, the airport served 18,306 passengers.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Hurricane Barbara destroyed about 3,500 ha of mango in the region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Barbara_(2013)",
+    "quote": "Approximately 3,500 ha (8,600 acres) of mango crops",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Maize, sorghum, peanuts, melons, pumpkin and sesame are grown on the plain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santo_Domingo_Ingenio",
+    "quote": "with crops such as maize, sorghum, peanuts, watermelon, melon, sweet potato, cucumber, pumpkin, sesame and sugar cane",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Eurus has 167 turbines rated at 250.5 MW",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eurus_Wind_Farm",
+    "quote": "Its 167 wind turbines combine to generate 250.5 megawatts",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "A tsunami of about 1 m reached Salina Cruz in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2017_Chiapas_earthquake",
+    "quote": "was generated by the earthquake and was recorded at Salina Cruz",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rail freight fell by a third, then by 77% after the canal opened",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Interoceanic_Corridor_of_the_Isthmus_of_Tehuantepec",
+    "quote": "the cargo of the Railway fell by a third, and in the following year by 77%",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Guiengola was a fortified city of 360 ha with more than 1,000 structures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guiengola",
+    "quote": "a fortified city of 360 hectares and more than 1000 structures",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Muxes were barred from traditional dress at the velas for sixteen years, until 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Muxe",
+    "quote": "Muxes were banned from wearing traditional clothing to the vela festivities for sixteen years",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The December 2025 derailment killed 14 and injured 98",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Oaxaca_train_derailment",
+    "quote": "The derailment killed 14 people and injured another 98.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Rise of 1.3–4.8 °C by 2090 and 3–15% less rain nationally",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Precipitation is expected to decrease by −3% to −15% by 2090 for the country as a whole.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "CFE cancelled the Gunaa Sicarú contract in June 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://mexicobusiness.news/energy/news/cfe-cancels-gunaa-sicaru-wind-farm-contract-oaxaca",
+    "quote": "CFE Cancels Gunaa Sicarú Wind Farm Contract in Oaxaca",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "La Ventosa had 5,508 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip",
+    "quote": "La Ventosa, Juchitán de Zaragoza, POBTOT 5508, 16.5528, -94.9465",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.hardinessZone / place.climate.hardinessZone",
+    "was": "13a equivalent (estimate)",
+    "now": "12b equivalent (estimate)",
+    "why": "The sheet’s coldest night of an average year is 14.8 °C, which falls in the 12.8–15.6 °C band (12b); 13a starts at about 15.6 °C."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "on Mexico’s narrowest isthmus",
+    "now": "on Mexico’s narrowest stretch",
+    "why": "The article says the isthmus is the shortest distance between the two seas in Mexico."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Vehicles were restricted at La Ventosa in November 2018, and a 2015 press report counted 14 trucks overturned in one season.",
+    "now": "Vehicles were restricted at La Ventosa in November 2018, and a Quadratín headline, undated in the search result, counted 14 trailers overturned by wind on the isthmus.",
+    "why": "A repeated search shows the headline count but not its year or that it covers one season."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": " Juchitán’s 60-bed civil hospital collapsed in the 2017 earthquake and was demolished; what has replaced it was not confirmed.",
+    "now": " Ixtepec air base has a hospital for Air Force personnel, but no page opened for this profile shows what public hospital care is running in Juchitán since the 2017 earthquake: ask before moving.",
+    "why": "Health fact known only from search results that disagree about the hospital; replaced by what an opened page says and a plain gap."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "a large hospital close by",
+    "now": "a hospital confirmed close by",
+    "why": "No opened source describes the hospitals of the area."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "to travel for hospital care",
+    "now": "to find out for themselves what hospital care is running nearby",
+    "why": "No opened source shows where hospital care is available."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Turbines stand along the road east of town. Eurus, about 3 km south-southeast,",
+    "now": "Turbines stand near the road around the town. Eurus, about 2 to 3 km south,",
+    "why": "The profile’s point lies 2.1 km northwest of the published town centre. Eurus is 2.7 km south-southeast of the point but 1.6 km south-southwest of the centre. No source gives the side of town for the roadside turbines."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "with the nearest long-running weather station to the west",
+    "now": "with a weather station whose 1991–2020 normals are used here",
+    "why": "“Nearest long-running” was not established."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "The season runs mainly",
+    "now": "On ordinary days the same gap lets the trade winds through without much force. The season for the strong northers runs mainly",
+    "why": "The trade-wind driver tag was not explained anywhere in the text; the isthmus article supports it."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "The three nearest with 1991–2020 normals are Ixtepec,",
+    "now": "Three nearby stations have 1991–2020 normals: Ixtepec,",
+    "why": "That these are the nearest three could not be shown: the station files tried for several others are not published."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "puts the mean at La Ventosa near",
+    "now": "puts the mean at the La Ventosa wind farm near",
+    "why": "The table lists wind farms, not the town."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "it does not state its period",
+    "now": "it calls its own accuracy unknown",
+    "why": "The repeated search shows the table’s caveat that its accuracy level is unknown."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "on the plain served by Irrigation District 19",
+    "now": "on the plain, in an area that coincides with Irrigation District 19",
+    "why": "The study says its area coincides with the district, not that all of it is served."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "18 of Mexico’s 27 wind projects were based in La Ventosa",
+    "now": "18 of the 27 wind farms being planned or built in Mexico were based in La Ventosa",
+    "why": "The article counts construction projects, not finished farms."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "a partnership of Cemex and Acciona south-southeast of the town",
+    "now": "a partnership of Cemex and Acciona just south of the town",
+    "why": "Direction depends on which published point is used for the town."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "and in 2018 a federal judge suspended the consultation",
+    "now": "and in 2018 judges ordered the consultation suspended",
+    "why": "The source title speaks of judges and does not say federal."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The three nearest SMN stations with 1991–2020 normals are about 13 to 17 km away and do not agree",
+    "now": "Three nearby SMN stations with 1991–2020 normals, about 13 to 17 km away, do not agree",
+    "why": "“Nearest” was not established."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is",
+    "now": "Distances are measured from the profile’s point, which lies about 2 km northwest of the town centre given by Wikipedia. The hardiness zone is",
+    "why": "Offset between the two points was not disclosed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A town of 6,123 people",
+    "now": "A town of 5,508 people (2020)",
+    "why": "INEGI’s 2020 census by locality counts 5,508 people; 6,123 appears only in a Wikipedia infobox."
+   },
+   {
+    "field": "place.settlementsWithinZone.0.population",
+    "was": "6,123 (2020)",
+    "now": "5,508 (2020)",
+    "why": "INEGI’s 2020 census by locality counts 5,508 people; 6,123 appears only in a Wikipedia infobox."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.population",
+    "was": "12,983 (municipality, 2005)",
+    "now": "14,542 (municipality, 2020)",
+    "why": "Replaces a 2005 count with INEGI’s 2020 municipal total."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.population",
+    "was": "7,299 (municipality, 2005)",
+    "now": "7,681 (municipality, 2020)",
+    "why": "Replaces a 2005 count with INEGI’s 2020 municipal total."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 15 km from",
+    "now": "about 16 km from",
+    "why": "15.7 km to the city by INEGI coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "About 15 km",
+    "now": "About 16 km",
+    "why": "15.7 km to the city by INEGI coordinates."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "about 15 km",
+    "now": "about 16 km",
+    "why": "15.7 km to the city by INEGI coordinates."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "about 51 km",
+    "now": "about 50 km",
+    "why": "49.5 km to Salina Cruz by INEGI coordinates."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "probably too many: three nearby stations averaged about 43 to 55 in 1981–2010.",
+    "now": "more than three nearby stations averaged in 1981–2010, about 40 to 55.",
+    "why": "A recount of the GHCN-Daily records gave 41, 43 and 55 days, and Chicapa de Castro has been hotter since, so “probably too many” was too strong."
+   },
+   {
+    "field": "history.history.0",
+    "was": "Juchitán dates its founding to 1486, under the Zapotec ruler Cosijopí.",
+    "now": "Juchitán’s founding is usually placed in the 1480s.",
+    "why": "English Wikipedia gives 1486 and Spanish Wikipedia 1480; the ruler’s name is not needed."
+   },
+   {
+    "field": "history.history.2",
+    "was": "by 2008 most of Mexico’s wind projects were based at La Ventosa",
+    "now": "in 2008 most of the wind farms then being built in Mexico were based at La Ventosa",
+    "why": "The source counts 18 of 27 construction projects, not all wind projects."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "now a stop on the Tren Interoceánico",
+    "now": "on the Tren Interoceánico line",
+    "why": "No source opened says whether passenger trains are running since the December 2025 derailment."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "Zapotec residents said they had not been properly consulted, went to court in Mexico and then in Paris, and in 2018 judges ordered the consultation suspended.",
+    "now": "Zapotec residents said they had not been properly consulted, and went to court in Mexico and later in Paris. In 2018 judges in Oaxaca suspended both the consultation and the building of the farm.",
+    "why": "A repeated search gave the detail: the 2018 suspension covered construction as well as the consultation."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Ixtepec air base has a hospital for Air Force personnel, but no page opened for this profile shows what public hospital care is running in Juchitán since the 2017 earthquake: ask before moving.",
+    "now": "The federal health service, IMSS, has reported a public hospital working in Juchitán (search result), but its services could not be confirmed on an opened page: ask before moving.",
+    "why": "IMSS bulletins found by search report a hospital in operation in Juchitán; the air base hospital serves only Air Force personnel and does not help a resident."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "to find out for themselves what hospital care is running nearby",
+    "now": "to ask what the hospital in Juchitán can treat",
+    "why": "Follows the hospital change in liveSignals."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "or a hospital confirmed close by",
+    "now": "or a full hospital in town",
+    "why": "Follows the hospital change in liveSignals."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Juchitán’s 60-bed civil hospital collapsed in the 2017 earthquake and was demolished",
+    "why": "Rests on a search result only; a repeated search did not confirm the demolition and pointed to a newer 60-bed hospital. Its citation and source entry were removed too."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Crónica — sorghum and migratory birds, 22 April 2026",
+    "why": "Search result only and not used by any sentence; sorghum on this plain is supported by the articles on Unión Hidalgo and Santo Domingo Ingenio."
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Juchitán has more places to stay",
+    "why": "No source opened covers lodging."
+   }
+  ]
  }
 }

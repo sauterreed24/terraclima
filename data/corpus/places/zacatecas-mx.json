@@ -11,21 +11,22 @@
   "lat": 22.7709,
   "lon": -102.5832,
   "elevationM": 2440,
-  "reliefContext": "Northern Sierra Madre silver-mining highlands; higher and drier than the Bajío cities.",
-  "biome": "Semi-arid highland / mesquite-acacia steppe",
+  "reliefContext": "The old city fills a ravine (cañada) in the Sierras y Valles Zacatecanos, a rugged part of what INEGI maps as the Sierra Madre Occidental, with rhyolite and volcanic tuff over about 40% of the municipality. Hills ring it: La Bufa, just over 2,600 m, stands about 2 km east-northeast and El Grillo rises to 2,690 m. The ground falls away east-southeast to Guadalupe, at about 2,280 m.",
+  "biome": "Semi-arid highland grassland and scrub, with nopal, mesquite and maguey, and pines and live oaks on higher ground",
   "koppen": "BSk",
   "archetypes": [
-   "eternal-spring-highland",
+   "monsoon-edge",
    "high-desert-escape",
    "volcanic-upland"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "continentality"
+   "monsoon-lift",
+   "cold-air-drainage"
   ],
-  "summaryShort": "Mexico's 'cool' colonial city — at 2440 m, afternoons peak near 27°C before the rains and winter frosts are routine.",
-  "summaryImmersive": "Zacatecas lies at 2440 m in a ravine among dry hills, on the northern part of Mexico's central plateau. It is one of the highest and coolest cities in the country. Afternoons reach only about 19°C in winter and about 27°C in May, the warmest month. Winter nights fall to about 4°C, frost is not unusual, and the wind is cold. Only about 410 mm of rain falls in a year, most of it from June to September. The sky is clear for most of the year and the sun is strong at this height. The city was built from pink stone on the wealth of its silver mines. Drought is the main risk.",
-  "whyDistinct": "Higher interior-highland position produces colder eternal-spring than the Bajío; real frost and dry cold distinguish it.",
+  "summaryShort": "This silver-mining state capital sits in a ravine at 2,440 m, where May afternoons average about 27 °C and three quarters of a thin rainfall arrives in four months.",
+  "summaryImmersive": "A dry, bright winter morning in Zacatecas can start near 3 °C and reach 19 °C by mid-afternoon. The city was squeezed into a ravine below the Cerro de la Bufa because the silver was there, and at 2,440 m the thin, dry air warms and cools quickly. May is the warmest month, with afternoons near 27 °C; then the summer storms arrive and hold July and August to about 24 °C. The climate grid gives about 411 mm of rain a year, 77% of it from June to September, and a longest dry spell of about 101 days. Pink-stone churches and mansions, paid for by the mines, climb the slopes above Hidalgo Avenue, which covers the old stream bed. Water is the hard limit: the aquifers behind the taps are overdrawn, and in 2011 the station on La Bufa caught little more than half its normal rain.",
+  "whyDistinct": "Height does the cooling: May afternoons average 26.8 °C at the city’s weather station, at 2,352 m, against 31.5 °C at the Aguascalientes station, some 460 m lower. Relief then rearranges the nights. In the 1991–2020 normals the January low is 6.4 °C on La Bufa at 2,600 m, 5.6 °C in the city, 4.7 °C in Guadalupe and 3.7 °C at Fresnillo on the plain, so on an ordinary winter night the lower stations are the colder ones. That pattern fits cold air draining off the hills and settling on lower ground; it is an inference from four stations, and street-by-street differences have not been measured here.",
   "climate": {
    "tempHighC": [
     18.6,
@@ -71,65 +72,81 @@
    ],
    "annualPrecipMm": 376,
    "frostFreeDays": 260,
-   "hardinessZone": "8b equiv."
+   "hardinessZone": "9b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Stony calcareous loam",
+   "texture": "Mainly thin, stony Leptosols and dark Phaeozems, with small areas of Fluvisol",
    "drainage": "good",
    "phRange": [
     7.2,
     8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 municipal compendium maps Leptosol on 45.5% of the municipality and Phaeozem on 44.0%, and says the city itself has spread over Leptosols, on metamorphic, sedimentary and igneous rock. Leptosols are shallow, so little water stays in the root zone. No published pH was found: the 7.2–8.0 range is an editor’s estimate, so test your own plot."
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "8b equiv.",
+   "hardinessZone": "9b equivalent (estimate)",
    "growsWell": [
-    "Cold-hardy fruit",
-    "Nopal",
-    "Grapes (at lower elev.)"
+    "Nopal (prickly pear)",
+    "Maguey",
+    "Beans and maize sown with the summer rains",
+    "Chili peppers",
+    "Peaches, with water and late-frost cover"
    ],
    "tricky": [
-    "Heat-tropical crops"
-   ]
+    "Citrus, avocado and other tender fruit: the city station fell to −11 °C in December 1997",
+    "Anything left unwatered from November to May, when only about 70 mm falls",
+    "Deep-rooted trees on thin hillside soil"
+   ],
+   "orchard": "Zacatecas state is a leading producer of beans, chili peppers, guavas and nopal, and also grows grapes and peaches, but much of that comes from other parts of the state. Its vineyards are mostly around Ojocaliente and Valle de la Macarena. In the city, a peach on a slope with stored water is a fairer bet than anything tender on low ground.",
+   "homeGarden": "The grid shows about 300 frost-free days and about 2,055 growing degree days (base 10 °C), enough for beans, chilies and maize but slow for heat-lovers. Rain covers roughly June to September; the rest of the year needs stored water. The 9b rating is an estimate from the grid’s coldest night of an average year, −3.3 °C, not an official Mexican zone."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "El Sol de Zacatecas reported on 16 March 2025 that a fire at the Ecoparque had burned 50 ha and taken more than four hours to control. Grass and scrub dry out through spring, before the June rains."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On the night of 17 August 2021 a storm flooded dozens of neighbourhoods in Guadalupe and the capital, La Jornada reported; gauges in the two cities measured 44 to 45 mm that day. Hidalgo Avenue runs over the buried Arroyo de la Plata, and some houses stand on the edges of creeks."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The La Bufa station measured only 202 mm in 2011, against a 1991–2020 normal of 371 mm. The Benito Juárez, Calera and Guadalupe–Bañuelos aquifers that supply the urban area are reported to be overexploited."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The city station reached 35 °C on three days in May 2024 and tied its record of 36 °C on 3 May 2026; lower Guadalupe reached 37.6 °C on 22 May 2024. The grid averages about one day a year above 35 °C and no nights above 20 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The grid’s coldest night of an average year is −3.3 °C. On 13 December 1997 La Bufa fell to −12.2 °C and the city station to −11 °C, with the afternoon also below freezing; on 9 December 2017 the city fell to −5 °C and Guadalupe to −9 °C."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "No air-quality record for smoke was found for the city. The nearby fuel is mostly grass and scrub, and the fires reported close to town, such as the 50 ha burn of March 2025, were small, so smoke is likely to be brief and local."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Summer storms bring rain on about 10 to 12 days a month from June to September. The La Bufa station measured 99.7 mm on 21 August 1987 and 66.7 mm on 20 June 2007; high winds also stop the cable car."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No dated landslide was found, but the city is built on steep slopes and some houses stand over old mine waste. The last notable earthquake, in 1995, caused minor damage. Check slope, drainage and fill on any hillside lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland plateau city at 2,440 m; Mazatlán, on the Pacific, is roughly 400 km to the west, so there is no coastal exposure."
    }
   },
   "scores": {
@@ -142,16 +159,20 @@
   },
   "liveSignals": {
    "costPressure": 34,
-   "accessFriction": 34,
-   "note": "Cool, walkable, and comparatively affordable for a historic capital, but water stress, thin air-service depth, and winter cold are real daily filters.",
+   "accessFriction": 28,
+   "note": "A state capital in an urban area of more than 300,000 people with neighbouring Guadalupe. The airport, about 18 km northwest, handled 423,818 passengers in 2025, with flights to Mexico City, Guadalajara, Tijuana and several US cities. The state’s Hospital General Zacatecas, in the capital’s Ciudad Gobierno district, trains residents in surgery, internal medicine, paediatrics and emergency care, according to state health documents. Federal highways lead to Aguascalientes, San Luis Potosí, Guadalajara, Torreón and Saltillo. The cost score is an editor’s estimate within Mexico, for a mid-sized capital far from the biggest markets; no rent series was found.",
    "sources": [
     {
-     "label": "INEGI - Zacatecas municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Zacatecas International Airport (destinations, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Zacatecas_International_Airport"
     },
     {
-     "label": "Gobierno de Zacatecas - state services",
-     "url": "https://www.zacatecas.gob.mx/"
+     "label": "Wikipedia — Zacatecas (city) (highways, population, universities)",
+     "url": "https://en.wikipedia.org/wiki/Zacatecas_(city)"
+    },
+    {
+     "label": "La Jornada — flooding in Guadalupe and the capital, 19 August 2021 (search result)",
+     "url": "https://www.jornada.com.mx/2021/08/19/estados/024n2est"
     }
    ]
   },
@@ -159,151 +180,951 @@
    {
     "name": "Zacatecas",
     "role": "hub",
-    "population": "~140,000 city",
-    "note": "Historic core, university life, health services, and the steep daily walking profile all sit at cool highland elevation."
+    "population": "149,607 (municipality, 2020)",
+    "note": "State capital and university city, with its World Heritage centre in the ravine. The climb from Hidalgo Avenue to the side streets is part of any errand on foot."
    },
    {
     "name": "Guadalupe",
     "role": "town",
-    "population": "~200,000",
-    "note": "The practical metro extension with flatter growth, shopping, and warmer exposed edges."
+    "population": "170,029 (2020)",
+    "note": "About 7 km east-southeast at about 2,280 m and larger than the capital; the two form one metropolitan area. Its former Franciscan missionary college is a World Heritage component, and the town has been a Pueblo Mágico since 2018."
    },
    {
     "name": "Vetagrande",
     "role": "village",
-    "note": "High, dry mining-country edge useful for reading wind, frost, and road exposure."
+    "population": "10,276 (municipality, 2020)",
+    "note": "The old mining municipality that borders Zacatecas to the north, named after one of the early silver veins. INEGI maps farmland on just over half of it, with grassland and scrub on much of the rest."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Cerro de la Bufa ridge check",
+    "label": "Go up the Cerro de la Bufa",
     "kind": "vista",
-    "season": "dry season",
-    "note": "A fast way to feel the altitude, wind, sun, and basin exposure in one stop."
-   },
-   {
-    "label": "Historic centre night walk",
-    "kind": "culture",
     "season": "year-round",
-    "note": "Cool evenings and stone canyons are the lived comfort signature."
+    "note": "The hill, just over 2,600 m, holds the 1914 battle museum, statues of Villa and two other generals, a 16th-century hermitage chapel and the weather observatory whose record is quoted in this profile."
    },
    {
-    "label": "Mina El Eden",
+    "label": "Ride the Teleférico",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A cable car built in 1979 crosses about 650 m between La Bufa and the Cerro del Grillo, above the old city. It does not run in high winds, so keep the day flexible."
+   },
+   {
+    "label": "Walk into the El Edén mine",
     "kind": "historic",
     "season": "year-round",
-    "note": "The mining layer explains why this dry highland city exists where it does."
+    "note": "Worked from 1586 to 1960 and open to visitors since 1975. A small train runs about half a kilometre into the hill, then guides lead the way along narrow passages."
    },
    {
-    "label": "Guadalupe service loop",
-    "kind": "urban",
+    "label": "See the cathedral façade in late afternoon",
+    "kind": "historic",
     "season": "year-round",
-    "note": "A practical relocation check for groceries, clinics, traffic, and flatter neighborhoods."
+    "note": "Three tiers of carved pink stone, finished in 1745. The low sun falls directly on them late in the day; the streets are so tight that there is little room to step back."
+   },
+   {
+    "label": "Spend a morning at the Rafael Coronel Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Thousands of masks from across Mexico, with puppets and terracotta figures, shown in the partly ruined former convent of San Francisco."
+   },
+   {
+    "label": "Visit La Quemada",
+    "kind": "historic",
+    "season": "dry season",
+    "note": "A walled hilltop site of stone platforms and a columned hall, occupied between about AD 300 and 1200, south of the city, about 56 km along Highway 54."
+   },
+   {
+    "label": "Come for the Morismas de Bracho",
+    "kind": "culture",
+    "season": "late August",
+    "note": "In the last three days of August about 5,000 costumed people stage a mock war of Moors and Christians at El Bracho, behind La Bufa. It falls in the rainy season."
    }
   ],
   "relocationFit": [
-   "historic-city expats"
+   "university and public-sector work",
+   "cool, dry highland climate",
+   "historic-city living on foot"
   ],
   "travelFit": [
-   "UNESCO architecture",
-   "silver-mine tourism"
+   "UNESCO World Heritage architecture",
+   "silver-mine history",
+   "museums and masks",
+   "Mexican Revolution history"
   ],
-  "whoWouldLove": "Those who want Mexican eternal spring with a colder twist.",
-  "whoMightNot": "Tropical-seeking.",
-  "confidence": "high"
+  "whoWouldLove": "People who like cool, dry air, strong sun and a walkable old city with serious museums and a university, and who would rather put on a jacket at night than run a fan.",
+  "whoMightNot": "Anyone who struggles with thin air at 2,440 m, steep streets or stairs, anyone who wants green hills all year or warm evenings, and anyone who is not prepared to ask how a house stores water.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Aguascalientes",
+    "note": "About 104 km south-southeast at about 1,880 m, a much larger city on the lower plateau. Its May afternoons average 31.5 °C against 26.8 °C at the Zacatecas city station, yet the January lows are almost the same, 5.8 °C and 5.6 °C (1991–2020)."
+   },
+   {
+    "label": "Fresnillo",
+    "note": "About 54 km north-northwest on the plain at 2,210 m, a working silver city. May afternoons average 29.7 °C and January nights 3.7 °C (1991–2020), so it is hotter by day and colder at dawn than Zacatecas."
+   },
+   {
+    "placeId": "guanajuato-mx",
+    "label": "Guanajuato",
+    "note": "About 238 km southeast, another silver city built in a ravine but some 400 m lower. The grid gives winter afternoons near 23 °C, less than one frost night a year and about 528 mm of rain."
+   },
+   {
+    "placeId": "real-catorce-mx",
+    "label": "Real de Catorce",
+    "note": "About 201 km east-northeast and higher still, at about 2,700 m. Summer afternoons average about 23 °C, and the grid counts about 40 frost nights a year against 10 here."
+   }
+  ]
  },
  "experience": {
-  "feel": "Zacatecas feels like a cool, thin-aired perch above the dry north. Wedged into a ravine beneath the Cerro de la Bufa at about 2,440 m, the city rarely gets hot — May, the warmest month, peaks near 27°C. Winter pairs hard, bright sun with nights near 3°C and occasional frost, and brief summer storms, sometimes with hail, green a semi-arid plateau of mesquite and wind.",
+  "feel": "Bright, dry and mild rather than hot. The sun is strong at 2,440 m, but step into shade or wait for dusk and the warmth goes quickly: winter days swing about 16 °C between afternoon and dawn, and summer days about 13 °C.",
   "seasons": {
-   "winter": "Hard, bright sun and cold shade. Afternoons reach about 19°C, nights fall to 4°C, and frost is common on clear mornings.",
-   "spring": "The warmest afternoons of the year, near 25°C, come with dry wind and dust off the plateau.",
-   "summer": "Brief afternoon storms, sometimes with hail, bring most of the year's rain. It stays mild: about 25°C by day and 12°C at night.",
-   "autumn": "Once the rains end in early October, the nights turn cold quickly. Afternoons average 22°C."
+   "winter": "Afternoons average about 19 °C and nights about 4 °C, with January near 3 °C. Frost comes on some clear mornings, and only about 27 mm of rain falls in three months.",
+   "spring": "The dry peak of the year. Afternoons climb from about 23 °C in March to 27 °C in May, humidity drops to about 26% in April, and the hills stay brown until the rains.",
+   "summer": "Storms break the warmth. June still averages 26 °C, then July and August settle near 24 °C by day and 12 °C at night, and about 235 mm of rain falls, more than half the year’s total.",
+   "autumn": "September is still wet, with about 81 mm, but October drops to about 26 mm and November to about 10 mm. Afternoons average about 22 °C, and nights cool from 11 °C to under 6 °C."
   },
-  "travelerFit": "The pink-stone cathedral is the centerpiece, along with the cable car across the ravine to La Bufa, the Edén mine, and a remarkably intact colonial center.",
-  "residentFit": "A state capital of students, officials and miners. It suits people who like cool, dry air and steep streets.",
-  "texture": "Water is scarce on this semi-arid plateau, and drought is tightening it. The altitude takes a few days to get used to."
+  "travelerFit": "Good for two or three days of architecture, museums, a mine and hilltop views, with La Quemada as a day trip. Take the first day gently at this height, and pack a warm layer in any month.",
+  "residentFit": "It suits students, academics, public employees and others who want a compact capital with cool summers, with an airport and Guadalupe close by, and who can live with hills, thin air and a careful water routine.",
+  "texture": "The ravine that makes the centre beautiful also makes it awkward: streets are narrow, flat land is scarce, and growth has spread to creek edges and old mine waste. Guadalupe, lower and warmer by day, now has more people than the capital."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Zacatecas 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only for this place: no station correction has been applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Normales climatológicas 1991–2020, station 32086 Zacatecas (DGE), 2,352 m",
+    "kind": "smn",
+    "note": "May mean high 26.8 °C, January mean low 5.6 °C, about 526 mm of rain a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32086.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 32031 La Bufa observatory, 2,600 m",
+    "kind": "smn",
+    "note": "May mean high 23.0 °C, January mean low 6.4 °C, about 371 mm a year; −12.2 °C on 13 December 1997.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32031.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 32121 Guadalupe, 2,262 m",
+    "kind": "smn",
+    "note": "May mean high 29.2 °C, January mean low 4.7 °C, about 480 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32121.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 32020 Fresnillo, 2,201 m",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32020.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 1030 Aguascalientes",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ags/nor9120_01030.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 32031 La Bufa observatory",
+    "kind": "smn",
+    "note": "Annual totals (202 mm in 2011, 722 mm in 2015) are sums of the daily values.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32031.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 32086 Zacatecas (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32086.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 32121 Guadalupe",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32121.txt",
+    "note": "−9 °C on 14 December 1997 and 9 December 2017; 37.6 °C on 15 June 2023 and 22 May 2024."
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Zacatecas",
+    "kind": "inegi",
+    "note": "Relief, geology, soils, vegetation and land use.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/32/32056.pdf"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Vetagrande",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/32/32050.pdf"
+   },
+   {
+    "label": "Wikipedia — Zacatecas (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zacatecas_(city)"
+   },
+   {
+    "label": "Wikipedia — Zacatecas (state)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zacatecas"
+   },
+   {
+    "label": "Wikipedia — Guadalupe, Zacatecas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalupe,_Zacatecas"
+   },
+   {
+    "label": "Wikipedia — Bufa Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bufa_Hill"
+   },
+   {
+    "label": "Wikipedia — Fresnillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fresnillo"
+   },
+   {
+    "label": "Wikipedia — Aguascalientes (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Aguascalientes_(city)"
+   },
+   {
+    "label": "Wikipedia — Zacatecas International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zacatecas_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Battle of Zacatecas (1914)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)"
+   },
+   {
+    "label": "Wikipedia — Cathedral Basilica of Zacatecas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Zacatecas"
+   },
+   {
+    "label": "Wikipedia — Juan de Tolosa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juan_de_Tolosa"
+   },
+   {
+    "label": "Wikipedia — Chichimeca War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chichimeca_War"
+   },
+   {
+    "label": "Wikipedia — Zacateco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zacateco"
+   },
+   {
+    "label": "Wikipedia — Camino Real de Tierra Adentro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Camino_Real_de_Tierra_Adentro"
+   },
+   {
+    "label": "Wikipedia — Rafael Coronel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rafael_Coronel"
+   },
+   {
+    "label": "Wikipedia — Pedro Coronel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pedro_Coronel"
+   },
+   {
+    "label": "Wikipedia — La Quemada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Quemada"
+   },
+   {
+    "label": "Wikipedia — Mexican wine (Zacatecas vineyards)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_wine"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Universidad Autónoma de Zacatecas, Filha — aquifers of the Zacatecas–Guadalupe urban area (search result)",
+    "kind": "other",
+    "url": "https://revistas.uaz.edu.mx/index.php/filha/article/download/2770/2591/12560"
+   },
+   {
+    "label": "El Sol de Zacatecas — over-extraction of the Benito Juárez, Calera and Guadalupe–Bañuelos aquifers (search result)",
+    "kind": "other",
+    "url": "https://oem.com.mx/elsoldezacatecas/local/sobreexplotacion-esta-dejando-sin-agua-a-zacatecas-16947822"
+   },
+   {
+    "label": "Servicios de Salud de Zacatecas — medical internship document giving the general hospital’s address (search result)",
+    "kind": "other",
+    "url": "https://saludzac.gob.mx/home/docs/ensenanza/Coordinacion%20de%20Pregrado/Info-Internado-Medico-de-Pregrado.pdf"
+   },
+   {
+    "label": "Proyectos México — Presa Milpillas project (search result)",
+    "kind": "other",
+    "url": "https://www.proyectosmexico.gob.mx/proyecto_inversion/0988-presa-milpillas/"
+   },
+   {
+    "label": "La Jornada — flooding in Guadalupe and the capital, 19 August 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2021/08/19/estados/024n2est"
+   },
+   {
+    "label": "El Sol de Zacatecas — Ecoparque fire, 16 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://oem.com.mx/elsoldezacatecas/local/incendio-forestal-en-el-ecoparque-consume-50-hectareas-22205552"
+   },
+   {
+    "label": "Wikimedia Commons — File:Zacatecas Panoramic View.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Zacatecas_Panoramic_View.jpg"
+   },
+   {
+    "label": "Universidad Autónoma de Zacatecas, Observatorio del Desarrollo — statement on the Milpillas dam, 2019 (search result)",
+    "kind": "academic",
+    "url": "https://estudiosdeldesarrollo.mx/observatoriodeldesarrollo/wp-content/uploads/2019/11/OD22-10.pdf"
+   },
+   {
+    "label": "Servicios de Salud de Zacatecas — requirements for medical residents 2025, Hospital General Zacatecas (search result)",
+    "kind": "other",
+    "url": "https://saludzac.gob.mx/home/Ensenanza/Posgrado/REQUISITOS-PARA-MEDICOS-RESIDENTES-2025.pdf"
+   },
+   {
+    "label": "INEGI — 2020 census by locality (ITER), Zacatecas state",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_32_cpv2020_csv.zip",
+    "note": "Population, position and altitude of Zacatecas, Guadalupe and Vetagrande."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, uncorrected, with low validation confidence. Nearby SMN stations agree on afternoons but have milder January nights (4.7 to 6.4 °C against the grid’s 3.0 °C) and fewer freezing nights (about 3 to 7 a year against 10). Rainfall differs by gauge: the grid gives 411 mm, La Bufa 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020). The cold-air drainage reading is an inference from station normals. The hardiness zone, soil pH, risk levels and scores are editorial estimates. Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; drought intensifying.",
-   "outlook2100": "Water-constrained.",
+   "outlook2050": "No downscaled projection for Zacatecas is used here. For Mexico as a whole, warming of 1.1 to 3.0 °C is expected by 2060, with rain arriving in more variable and more intense bursts. In this city that would mean warmer springs and more evaporation from a supply that is already short.",
+   "outlook2100": "National projections put warming at 1.3 to 4.8 °C by 2090 and annual rainfall 3 to 15% lower, with wide regional differences. Height would still keep Zacatecas cooler than the lower plateau, but it does nothing for the aquifers.",
    "keyShifts": [
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the grid, June–August afternoons in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "The 1996–2025 grid mean is about 4% below 1991–2020; single years still range widely, from 202 mm in 2011 to 722 mm in 2015 on La Bufa."
+    },
+    {
+     "variable": "Winter night lows",
+     "direction": "mixed",
+     "note": "January nights show almost no change between the two periods in the grid, so frost remains part of the climate."
     }
    ],
-   "resilienceNote": "Elevation buffers temperature; water is limiting."
+   "resilienceNote": "Height is a buffer against heat, and nights stay cool even in the warmest months. Water is the weak point: the urban area relies on overdrawn aquifers, and the planned Milpillas dam, meant to supply the Fresnillo–Zacatecas corridor, is criticised by local researchers as no real solution."
   },
   "deepSections": [
    {
     "id": "zacatecas-cool-highland-feel",
-    "title": "The cool Mexican highland with real frost",
+    "title": "Warm hill, cold plain: a night turned upside down",
     "paragraphs": [
-     "Zacatecas is built in a ravine below the Cerro de la Bufa at about 2440 m. The height keeps it cool: summer afternoons average 23 to 26°C, the air is dry, and winter mornings are near 3°C, with frost on some nights. Houses are built of stone and most have no heating, so January feels colder indoors than the numbers suggest.",
-     "The setting is open and windy. The hills around the city are dry grassland and scrub with nopal and few trees, and the wind is strongest in late winter and spring. The sun is strong all year at this height, and the dry air is hard on skin in the cool months."
+     "By day the rule is simple: the higher, the cooler. In the 1991–2020 normals, May afternoons average 23.0 °C at the La Bufa observatory at 2,600 m, 26.8 °C at the city station at 2,352 m and 29.2 °C in Guadalupe at 2,262 m. Aguascalientes, lower again at about 1,890 m, averages 31.5 °C.",
+     "On January nights the order reverses. La Bufa averages 6.4 °C, the city 5.6 °C, Guadalupe 4.7 °C and Fresnillo 3.7 °C. Clear, dry nights let the ground lose heat, and cold air is heavy enough to slide downhill and collect; that is the likely reason, though differences in instruments and sites may add to it. On 1991–2020 winter nights when Guadalupe froze, La Bufa was the milder of the two about nine times in ten. Guadalupe’s complete years average about 7 nights at or below freezing, the city’s 3 or 4.",
+     "A big outbreak of northern air can overturn this. On 13 December 1997 La Bufa fell to −12.2 °C and did not rise above −3.2 °C all day; the next morning Guadalupe reached −9 °C. In an ordinary year the grid’s coldest night is about −3.3 °C, and snow on the ground is close to nil."
+    ]
+   },
+   {
+    "id": "zacatecas-summer-rain",
+    "title": "Four months of rain, unevenly shared",
+    "paragraphs": [
+     "Most of the year’s water comes with the summer monsoon, when heated ground and moist air build afternoon storms. June to September brings about 315 mm of the grid’s 411 mm. From November to May the total is only about 70 mm, and an average year includes a dry spell of about 101 days.",
+     "The storms are small enough to miss half the city. On 17 August 2017 the city station measured 78 mm, La Bufa, about 2 km away, 36 mm, and Guadalupe about 5 mm. That may be part of why the normals differ so much: 371 mm on La Bufa, 480 mm in Guadalupe and 526 mm in the city. The grid’s 411 mm is about a fifth below the city gauge.",
+     "Years differ as much as streets do. The daily record on La Bufa adds up to 202 mm in 2011 and 722 mm in 2015. A garden, a well or a cistern sized for the average will be wrong in many years, so plan for the low end."
     ]
    },
    {
     "id": "zacatecas-service-and-water",
-    "title": "A working city with a short water supply",
+    "title": "A working capital on borrowed water",
     "paragraphs": [
-     "Zacatecas and the adjoining city of Guadalupe form one urban area with universities, hospitals, supermarkets and museums. The old silver-mining center is a UNESCO World Heritage Site, with steep lanes and a cable car across the ravine to La Bufa. Daily errands are easier than the mining-town look suggests.",
-     "Water is the constraint. The year brings about 410 mm of rain, three quarters of it from June to September, and the city draws on aquifers that are pumped faster than they refill. In some neighborhoods water arrives on a schedule. Ask how often it comes on a given street, and what storage the house has."
+     "Zacatecas and Guadalupe form one urban area of more than 300,000 people. The state government, the Autonomous University of Zacatecas and a line of museums are in the capital, while Guadalupe has the larger population. The centre has kept its old street plan of alleys and small plazas, which suits walking and does not suit parking.",
+     "Three aquifers, Benito Juárez, Calera and Guadalupe–Bañuelos, supply the urban area, and all three are described as overexploited in research from the state university. A dam at Milpillas has been proposed to bring water to the Fresnillo–Zacatecas corridor; in 2019 researchers at the same university argued that its water would cover only a fraction of the shortfall.",
+     "For a household this comes down to storage and location. Ask how often water arrives on the street, how large the cistern is, and where rain runs off the slope above. Growth has reached creek edges and mounds of mine waste, and one published account of the city reports flooding and structural problems in several neighbourhoods."
     ]
    }
   ]
  },
  "history": {
-  "why": "At about 2440 m, this interior mining ravine sits hundreds of metres above Bajío cities and farther from tropical moisture. Summer afternoons often stall in the low 20s °C; winter nights routinely frost, with hard freezes possible. Annual precipitation stays in a semi-arid band, near 400 mm. Continentality and elevation, not a lake or a marine layer, make the cool. Guadalupe’s flatter edge runs a little warmer. The Bufa is a wind and sun instrument as much as a landmark.",
-  "immersive": "Thin air on the cañada is the first fact: stairs cost more, sun bites harder, and shade is a civic resource. Summer does not cook the stone the way Saltillo’s lower desert can; a 25 °C afternoon feels like the ceiling, not a pause before 35. Winter mornings can glaze the cathedral’s pink cantera with frost, and a norther makes the Bufa cruel. Dry-season light is mineral-sharp; the short wet season smells of dust turned to mud in the alleys. Nights are the reason blankets exist in Mexican hotels. You came for silver Baroque. You stay, if you stay, because the highland is genuinely cool.",
-  "feel": "Zacatecas feels like a silver city clinging to the side of a mountain. Its pink-stone cathedral, churches and mansions fill a narrow ravine beneath the rocky crest of the Cerro de la Bufa, at nearly 2,500 m, one of the highest cities in Mexico. The air is thin and dry, the sun intense; summers are mild and stormy, winters cool and frosty, and the surrounding countryside is a high plateau of mesquite, cactus and wind.",
+  "why": "Silver chose the site and height set the climate. The mines lay in hills above a narrow ravine at 2,440 m, so the city grew where the air is thin and dry and May afternoons average only about 27 °C. Moisture comes mainly with the summer monsoon: about 411 mm a year in the climate grid, 77% of it from June to September. The rest of the year is sunny, dry and quick to cool, with winter nights near 4 °C. On most winter nights the lower ground towards Guadalupe is colder than La Bufa, the reverse of what elevation alone would suggest, though in some hard cold spells, as on 13 December 1997, the hill is the colder place.",
+  "immersive": "Stairs are the first thing you notice, then the light. The old streets follow a ravine, so most walks go up, and at 2,440 m a flight of steps takes a little longer than it should. The cathedral’s pink stone is carved from top to bottom, but the lanes are so narrow that you see it at an angle, best in late afternoon when the sun reaches it. Around the city the hills are bare and brown for much of the year. Evenings are cool in every month: even in June, the mildest month for nights, the average low is about 12 °C.",
+  "feel": "A steep stone city in a dry land. Buildings press close along the ravine floor, plazas are small, and the hills above are bare. The sun is strong at this height, and the shade cools quickly.",
   "seasons": {
-   "winter": "Cool, dry and frosty — afternoons near 19°C, nights near 4°C and often dipping below freezing, with bright sunshine and occasional cold, windy spells. Snow falls on rare occasions. The plazas are sunny by day and chilly by night.",
-   "spring": "Warm, dry and windy — afternoons climbing to about 27°C by May, with dust storms blowing off the plateau and the countryside parched. It is the warmest time of year, before the rains.",
-   "summer": "Mild and stormy — afternoons near 25°C, nights around 12°C, and afternoon thunderstorms that sweep across the plateau, sometimes with hail. The surrounding fields of beans and maize turn green, and the city's festivals fill the streets.",
-   "autumn": "Cool and clear — afternoons near 22°C, the rains ending in October, and crisp, clear nights. The first frosts arrive in November."
+   "winter": "Clear and dry, with afternoons near 19 °C and nights near 4 °C. A few nights freeze in an ordinary year, and now and then a northern air mass keeps even the afternoon cold.",
+   "spring": "Dry, bright and increasingly warm, up to about 27 °C in May. It is the hardest season for water and the likeliest one for grass fires on the hills around the city.",
+   "summer": "Afternoon storms and mild days near 24 to 26 °C. Rain falls on roughly one day in three, often on one side of the city and not the other.",
+   "autumn": "The September fair at the foot of La Bufa comes at the end of the wet season. By November the days are dry, near 21 °C, and the nights are back below 6 °C."
   },
-  "travelerFit": "Visitors come for the pink-stone cathedral, the cable car to the Cerro de la Bufa, the Mina El Edén silver mine, the mask museum and the history of Pancho Villa's great victory.",
-  "residentFit": "It suits students, professionals and retirees who want a historic city with cool summers and crisp, sunny winters, and who can handle thin air, cold nights and a dry climate.",
+  "travelerFit": "Visitors come for the World Heritage centre, the El Edén mine, the cable car between two hills, the Coronel brothers’ museums and the hilltop battlefield of 1914.",
+  "residentFit": "It works for people tied to the university, the state government or the mines, and for those who want a compact historic city with cool summers and accept its slopes and water limits.",
   "contrasts": [
    {
-    "label": "Aguascalientes (≈120 km S, ≈550 m lower)",
-    "note": "Lower on the plateau, Aguascalientes is several degrees warmer, with milder winter nights."
+    "label": "Aguascalientes (≈104 km SSE, ≈550 m lower)",
+    "note": "Much warmer afternoons in May, 31.5 °C on average, but January nights that are no milder than those at the Zacatecas city station."
    },
    {
-    "label": "Fresnillo (≈60 km NW)",
-    "note": "Out on the high plain, the mining town of Fresnillo, home to one of the world's largest silver mines, is drier and windier."
+    "label": "Fresnillo (≈54 km NNW, ≈230 m lower)",
+    "note": "Home to one of the world’s richest silver mines. Out on the plain it has hotter afternoons and colder January dawns than the capital."
    }
   ],
   "history": [
-   "On 23 June 1914, Pancho Villa's Division of the North, the most powerful army of the Mexican Revolution, attacked the federal troops of the dictator Victoriano Huerta, who had fortified the hills around Zacatecas. Villa's artillery pounded the Cerro de la Bufa, and his cavalry and infantry stormed the city from several directions. By evening the federal army had collapsed, and thousands of soldiers were killed, many of them shot as they fled. It was the bloodiest battle of the revolution, and it broke Huerta's regime, which fell within weeks. A museum on the summit of La Bufa now commemorates the battle, and a statue of Villa on horseback looks over the city.",
-   "The Zacatecos, a Chichimec people, lived on the high plains around the mountain the Spanish called La Bufa. In September 1546 a Spanish captain named Juan de Tolosa was shown silver ore at the foot of the mountain, and a rush of prospectors followed. Zacatecas quickly became one of the richest silver cities in the Spanish empire, and its silver was carried south along the Camino Real to Mexico City and across the oceans to Europe and China. The city's wealthy miners built a cathedral with one of the most elaborate Baroque façades in Mexico, completed in 1752, and a maze of churches and mansions in the narrow ravine.",
-   "Zacatecas continued to mine silver through the colonial era and independence, and its mines still produce today. The city has been its state's capital since the 1820s and grew into a university town in the twentieth century, and its historic centre, carved into the mountainside, was declared a UNESCO World Heritage Site in 1993. Today visitors can ride a cable car from one hill to another across the city, explore the tunnels of an old mine, and visit the museums of the brothers Pedro and Rafael Coronel, two painters whose collections of masks and art are among the finest in Mexico."
+   "The Zacatecos, one of the peoples the Spanish grouped as Chichimecas, had an important centre around the Cerro de la Bufa, and silver was already being mined in these hills. In 1546 local people at Tlaltenango showed the Basque soldier Juan de Tolosa rocks that held silver, and on 8 September he traced them to La Bufa. He and three partners, Diego de Ibarra, Cristóbal de Oñate and Baltasar Temiño de Bañuelos, formally founded the town on 20 January 1548, the year the first great vein was struck at San Bernabé.",
+   "The rush set off a long conflict. From 1550 Zacateco, Guachichil and other bands fought Spanish settlement and raided the wagon trains on the silver road, and the Chichimeca War lasted until about 1590, when Spain began sending large quantities of goods north to buy the peace that soldiers had not won. The road itself became part of the Camino Real de Tierra Adentro, the route of some 2,560 km that linked Mexico City with San Juan Pueblo (Ohkay Owingeh) in New Mexico. The mines drew Indigenous workers and also used enslaved Africans.",
+   "Philip II granted the settlement the title of city in 1585, and by the end of the 16th century it ranked second in New Spain after Mexico City. Mining boomed again in the 18th century, when many of the mansions and churches of the centre were built. The cathedral, begun around 1730 on the site of earlier parish churches, opened for worship in 1752. After Independence the city became capital of the new state, and the railway reached it from Mexico City and El Paso in 1884.",
+   "On 23 June 1914 Pancho Villa’s División del Norte, more than 20,000 strong, attacked Victoriano Huerta’s federal garrison. Felipe Ángeles directed the artillery against La Bufa and El Grillo, and by late afternoon both hills had fallen. Retreating soldiers were shot down on the road to Guadalupe; an estimated 6,000 to 7,000 of the defenders were killed. Huerta resigned on 15 July. The historic centre became a World Heritage Site in 1993, and mining remains an important industry; INEGI’s 2010 compendium lists silver, lead and copper mines in the municipality."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Silver, masks, battle",
   "deep": [
-   "The Mina El Edén, which operated from the sixteenth century until 1960, runs beneath the city, and visitors can ride a small train into its tunnels to see how silver was mined, often by Indigenous and enslaved workers in terrible conditions. Part of the mine was once turned into a nightclub, deep underground.",
-   "The cathedral of Zacatecas, built of pink stone between 1730 and 1752, is considered one of the finest examples of Mexican Baroque architecture. Its main façade is covered with intricate carvings of saints, angels, flowers and vines — a riot of stone that took more than twenty years to carve.",
-   "The Museo Rafael Coronel, housed in a former Franciscan convent, contains thousands of masks from across Mexico, used in Indigenous dances and festivals, along with puppets and pre-Hispanic pottery. Its founder, the painter Rafael Coronel, was married to Diego Rivera's daughter Ruth.",
-   "Zacatecas's cool, dry climate comes from its height, nearly 2,500 m above sea level, and its location on the high central plateau, far from the sea. It gets less rain than the cities further south, and its winters bring frosts that are rare in most of Mexico."
+   "El Edén was worked from 1586, with its best years in the 17th and 18th centuries. It closed in 1960 with ore still in the ground, because the entrance opens in the middle of the city and mining there had become too dangerous. It reopened to visitors in 1975, and a former rock-crushing room was turned into a nightclub.",
+   "The cathedral’s main façade, finished in 1745, is a screen of pink stone in three tiers, crowded with apostles, angels, shells and vines. The interior is plain by comparison: its Baroque altarpieces were replaced in the 19th century. In 2010 a new altarpiece by Javier Marín, 17 m high and covered in gold leaf, was completed.",
+   "Two painter brothers left their collections on show in the city. Pedro Coronel’s, which ranges from ancient art to Goya, Picasso and Miró, fills a former Jesuit college. Rafael Coronel’s thousands of Mexican masks hang in the former convent of San Francisco. Rafael was married to Ruth Rivera, the daughter of Diego Rivera and Lupe Marín.",
+   "La Quemada, south of the city and about 56 km along Highway 54, was a hilltop centre long before the silver rush, occupied between about AD 300 and 1200. Its builders used slabs of rhyolite, a volcanic rock, bound with clay and plant fibre. A wall about 4 m high closes the northern side, and burnt remains point to a violent end that gave the site its Spanish name."
   ]
  },
  "hero": {
   "file": "Zacatecas Panoramic View.jpg",
-  "alt": "The cable car gliding over Zacatecas's pink-stone historic centre, Mexico"
+  "alt": "The cable car above the pink-stone historic centre of Zacatecas, Mexico"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January 3 to 19 °C, May near 27 °C, July and August about 24 °C, 411 mm a year, dry spell of about 101 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 18.6, lowC 3; May highC 27.2; July and August highC 24.1; precipMm 411.4; longestDrySpellDays 101.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 27 mm, spring peak in May, summer about 235 mm, September 81 mm, October 26 mm, November 10 mm; April humidity 26%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 27; summer precipMm 234.5; September 80.9, October 25.6, November 10.5; April humidityPct 26.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 300 frost-free days, 2,055 growing degree days, coldest night −3.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 300; growingDegreeDaysBase10C 2055; coldestNightOfAnAverageYearC -3.3; frostDays 10.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer highs 0.8 °C up, rainfall about 4% down, January lows almost unchanged",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.8; janLowDeltaC -0.1; annualPrecipDeltaPct -4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: annual mean below 18 °C and rainfall above half the dryness threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 411.4; coldestMonthLowC 3; warmestMonthHighC 27.2; July precipMm 93.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "City station: May high 26.8 °C, January low 5.6 °C, 526 mm a year at 2,352 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32086.txt",
+    "quote": "ALTITUD    : 2352 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "La Bufa: May high 23.0 °C, January low 6.4 °C, 371 mm at 2,600 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32031.txt",
+    "quote": "ALTITUD    : 2600 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Guadalupe: May high 29.2 °C, January low 4.7 °C, 480 mm at 2,262 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32121.txt",
+    "quote": "ALTITUD    : 2262 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Fresnillo: May high 29.7 °C, January low 3.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/zac/nor9120_32020.txt",
+    "quote": "ALTITUD    : 2201 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Aguascalientes: May high 31.5 °C, January low 5.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ags/nor9120_01030.txt",
+    "quote": "ALTITUD    : 1888.7 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "La Bufa fell to −12.2 °C on 13 December 1997 and stayed below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32031.txt",
+    "quote": "1997-12-13 0 NULO -3.2 -12.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "99.7 mm at La Bufa on 21 August 1987; 202 mm in 2011 and 722 mm in 2015 as sums of complete daily years",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32031.txt",
+    "quote": "1987-08-21 99.7 NULO 18.4 10.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "City station: 35 °C on three days in May 2024, 36 °C on 3 May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32086.txt",
+    "quote": "2026-05-03 0 NULO 36 10",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Guadalupe reached 37.6 °C on 22 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/zac/dia32121.txt",
+    "quote": "2024-05-22 0 10.05 37.6 16.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Rhyolite and volcanic tuff over about 40% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/32/32056.pdf",
+    "quote": "Ígnea extrusiva: riolita toba ácida (36.9%), toba ácida (2.8%) y riolita (0.2%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol 45.5% and Phaeozem 44.0%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/32/32056.pdf",
+    "quote": "Leptosol (45.5%), Phaeozem (44.0%), Fluvisol (2.8%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Farmland on just over half of Vetagrande municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/32/32050.pdf",
+    "quote": "Agricultura (54.6%), no aplicable (1.1%) y zona",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Guadalupe has 170,029 people and forms a metropolitan area with Zacatecas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guadalupe,_Zacatecas",
+    "quote": "With a population of 170,029 inhabitants, it is the most populated city in the state",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Cable car of about 650 m, built in 1979, stopped by high winds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_(city)",
+    "quote": "does not operate when there are high winds",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "El Edén ran from 1586 to 1960 and opened to visitors in 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_(city)",
+    "quote": "the entrance is located in the middle of the city making this too hazardous",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Morismas de Bracho: last three days of August, about 5,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_(city)",
+    "quote": "This event involves approximately 5,000 people in costume",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Houses stand over mine waste; a 1995 earthquake caused minor damage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_(city)",
+    "quote": "houses now balance on the edge of a creek and over the mounds of waste from mines",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "423,818 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas_International_Airport",
+    "quote": "In 2024, the airport handled 371,280 passengers, increasing to 423,818 in 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "State is a leading producer of beans, chili peppers, guavas and nopal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatecas",
+    "quote": "main producer of beans, chili peppers, guavas and nopal",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Vineyards mostly around Ojocaliente and Valle de la Macarena",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_wine",
+    "quote": "Most vineyards in Zacatecas are in the municipalities of Ojocaliente and Valle de la Macarena.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Town formally founded on 20 January 1548 by Tolosa and three partners",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juan_de_Tolosa",
+    "quote": "On January 20, 1548 Tolosa along with Diego de Ibarra",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Villa’s División del Norte defeated the federal garrison on 23 June 1914; Huerta resigned on 15 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+    "quote": "demoralized Huerta's supporters, leading to his resignation on July 15",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Altarpiece by Javier Marín, completed in 2010, 17 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Zacatecas",
+    "quote": "It is 17 meters high and ten meters wide",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "La Quemada occupied between about AD 300 and 1200",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Quemada",
+    "quote": "La Quemada developed between 300 and 1200 AD",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Warming of 1.1 to 3.0 °C by 2060 and 1.3 to 4.8 °C by 2090 for Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Storm on the night of 17 August 2021 flooded dozens of neighbourhoods in Guadalupe and the capital",
+    "verdict": "supported",
+    "sourceUrl": "https://www.jornada.com.mx/2021/08/19/estados/024n2est",
+    "quote": "decenas de colonias se inundaron en la zona conurbada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Ecoparque fire took more than four hours to control",
+    "verdict": "supported",
+    "sourceUrl": "https://oem.com.mx/elsoldezacatecas/local/incendio-forestal-en-el-ecoparque-consume-50-hectareas-22205552",
+    "quote": "Más de cuatro horas llevó al personal de Protección Civil controlarlo",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Guadalupe at 2,279 m, 170,029 people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_32_cpv2020_csv.zip",
+    "quote": "Guadalupe 102°31'07.686\" W 22°44'48.415\" N 2279 170029",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rocks shown at Tlaltenango; traced to La Bufa on 8 September 1546",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juan_de_Tolosa",
+    "quote": "Indians showed him rocks containing silver and, on September 8, 1546, he found his way to the origin of the rocks",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The ground falls away southeast to Guadalupe",
+    "now": "The ground falls away east-southeast to Guadalupe",
+    "why": "Recomputed bearing from the city point to Guadalupe is 109°, which is also what the settlement note says."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Height does the cooling: the city, at 2,440 m, averages about 27 °C on May afternoons, against nearly 32 °C at Aguascalientes, some 460 m lower.",
+    "now": "Height does the cooling: May afternoons average 26.8 °C at the city’s weather station, at 2,352 m, against 31.5 °C at the Aguascalientes station, some 460 m lower.",
+    "why": "The 460 m gap is between the two stations (2,352 m and 1,889 m), not from the 2,440 m city elevation; the profile elsewhere said 560 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "so the lower stations are the colder ones at dawn. That pattern",
+    "now": "so on an ordinary winter night the lower stations are the colder ones. That pattern",
+    "why": "The averages do not describe every dawn: in the big cold outbreaks La Bufa is the coldest."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "on 3 May 2026. The grid",
+    "now": "on 3 May 2026; lower Guadalupe reached 37.6 °C on 22 May 2024. The grid",
+    "why": "Added the hotter reading from the lower half of the urban area (SMN daily record)."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The outlier was 13 December 1997, when La Bufa fell to −12.2 °C and the city station to −11 °C, with the afternoon also below freezing.",
+    "now": "On 13 December 1997 La Bufa fell to −12.2 °C and the city station to −11 °C, with the afternoon also below freezing; on 9 December 2017 the city fell to −5 °C and Guadalupe to −9 °C.",
+    "why": "1997 was not a lone outlier: the La Bufa record holds −14.0 °C on 2 January 1959, and December 2017 was as cold in Guadalupe."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "is about 395 km to the west",
+    "now": "is roughly 400 km to the west",
+    "why": "Computed 396 km; rounded."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Federal highways lead to",
+    "now": "State health service documents place a general hospital in the capital’s government district (search result; services not confirmed). Federal highways lead to",
+    "why": "The access score had no hospital behind it."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "statues of Villa and two of his generals",
+    "now": "statues of Villa and two other generals",
+    "why": "The source says \"two other generals\"; Pánfilo Natera was not simply Villa’s subordinate."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "about 56 km south of the city on Highway 54.",
+    "now": "south of the city, about 56 km along Highway 54.",
+    "why": "56 km is the source’s figure along the highway, not a straight line."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "but some 440 m lower",
+    "now": "but some 400 m lower",
+    "why": "Published elevations are 2,440 m and 2,045 m."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "La Quemada, about 56 km south, was",
+    "now": "La Quemada, south of the city and about 56 km along Highway 54, was",
+    "why": "56 km is the figure along the highway, not a straight line."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Much of the everyday city now lies towards Guadalupe, lower, flatter and warmer by day.",
+    "now": "Guadalupe, lower and warmer by day, now has more people than the capital.",
+    "why": "No opened source describes where everyday life lies, or Guadalupe as flat."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "an airport and Guadalupe’s flatter districts close by",
+    "now": "with an airport and Guadalupe close by",
+    "why": "\"Flatter districts\" had no source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Guadalupe’s complete years average about 7 nights at or below freezing, the city’s 3 or 4.",
+    "now": "On 1991–2020 winter nights when Guadalupe froze, La Bufa was the milder of the two about nine times in ten. Guadalupe’s complete years average about 7 nights at or below freezing, the city’s 3 or 4.",
+    "why": "Added a direct night-by-night test of the pattern, computed from the two daily records (110 of 122 nights)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and Wikipedia’s account of the city names flooding and structural problems in several of those districts.",
+    "now": "and one published account of the city reports flooding and structural problems in several neighbourhoods.",
+    "why": "Naming the reference work is about how the profile was made; the citation list already carries it."
+   },
+   {
+    "field": "history.why",
+    "was": "On the coldest mornings the lower ground towards Guadalupe is usually colder than the hills, the reverse of what the elevation alone would suggest.",
+    "now": "On most winter nights the lower ground towards Guadalupe is colder than La Bufa, the reverse of what elevation alone would suggest, but in the hardest cold spells the hill is the colder place.",
+    "why": "Wrong for the coldest mornings: when La Bufa itself froze, Guadalupe was colder on only 10 of 50 nights (1991–2020 daily records)."
+   },
+   {
+    "field": "history.feel",
+    "was": "and nearly every gap between roofs ends in a bare hill. The sun is strong and the shade is cold, so people cross the street to change temperature.",
+    "now": "and the hills above are bare. The sun is strong at this height, and the shade cools quickly.",
+    "why": "Invented local behaviour removed."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "Aguascalientes (≈104 km SSE, ≈560 m lower)",
+    "now": "Aguascalientes (≈104 km SSE, ≈550 m lower)",
+    "why": "2,440 m less 1,888 m is 552 m."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "the route of some 2,400 km that linked Mexico City with Santa Fe",
+    "now": "the route of some 2,560 km that linked Mexico City with San Juan Pueblo (Ohkay Owingeh) in New Mexico",
+    "why": "The opened article gives 2,560 km and San Juan Pueblo as the end point."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "when gifts of food, tools and land did what soldiers had not",
+    "now": "when Spain began sending large quantities of goods north to buy the peace that soldiers had not won",
+    "why": "The opened article describes the Purchase for Peace as sending goods; land grants went to Tlaxcalan settlers."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "estimates of the federal dead run from about 5,000 to 7,000",
+    "now": "estimates of federal losses run from about 5,000 casualties to 7,000 dead",
+    "why": "The 5,000 figure is casualties, not deaths."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "and silver and lead are still mined in the hills nearby.",
+    "now": "and mining remains an important industry; INEGI’s 2010 compendium lists silver, lead and copper mines in the municipality.",
+    "why": "Replaced a vague present-day claim with the dated INEGI listing."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Two painter brothers gave the city their collections.",
+    "now": "Two painter brothers left their collections on show in the city.",
+    "why": "Pedro Coronel gave his to the Mexican people, not to the city."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Aquifer, flood and fire details rest on search results rather than opened pages, and hospital services were not checked.",
+    "now": "Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
+    "why": "A general hospital is now noted."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "eternal-spring-highland",
+    "now": "monsoon-edge",
+    "why": "January nights near 3 °C, about 10 frost nights a year and −11 °C in the city in 1997 are not \"eternal spring\"; 77% of the rain falls from June to September."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "estimates of federal losses run from about 5,000 casualties to 7,000 dead",
+    "now": "an estimated 6,000 to 7,000 of the defenders were killed",
+    "why": "The cited battle article says an estimated 6,000–7,000 defenders were killed; 5,000 was the wounded figure in one account."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "at about 2,750 m",
+    "now": "at about 2,700 m",
+    "why": "Real de Catorce is listed at 2,699 m."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "km northeast",
+    "now": "km east-northeast",
+    "why": "Bearing computed from both files is 59°."
+   },
+   {
+    "field": "history.why",
+    "was": "but in the hardest cold spells the hill is the colder place",
+    "now": "though in some hard cold spells, as on 13 December 1997, the hill is the colder place",
+    "why": "The daily files show the usual order held on 14 December 1997 and 9 December 2017."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "ignores all this",
+    "now": "can overturn this",
+    "why": "On 9 December 2017 Guadalupe fell to −9 °C and La Bufa only to −6.4 °C."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "On 8 September 1546, near La Bufa, local people showed the Basque soldier Juan de Tolosa pieces of silver-rich ore.",
+    "now": "In 1546 local people at Tlaltenango showed the Basque soldier Juan de Tolosa rocks that held silver, and on 8 September he traced them to La Bufa.",
+    "why": "The cited article places the showing of the rocks at Tlaltenango, not La Bufa."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Mexico’s silver capital sits",
+    "now": "This silver-mining state capital sits",
+    "why": "“Mexico’s silver capital” is an unsourced superlative."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "about 2,330 m",
+    "now": "about 2,280 m",
+    "why": "INEGI’s 2020 census file lists Guadalupe at 2,279 m, 7.1 km from our point; SMN’s station there is at 2,262 m."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 8 km east-southeast at about 2,330 m",
+    "now": "About 7 km east-southeast at about 2,280 m",
+    "why": "INEGI’s 2020 census file lists Guadalupe at 2,279 m, 7.1 km from our point; SMN’s station there is at 2,262 m."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "9,353 (municipality, 2010)",
+    "now": "10,276 (municipality, 2020)",
+    "why": "INEGI 2020 census replaces the 2010 figure."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "km northwest",
+    "now": "km north-northwest",
+    "why": "Bearing computed from the coordinates is 327°."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "km NW",
+    "now": "km NNW",
+    "why": "Bearing computed from the coordinates is 327°."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": " Another fire burned 18 ha of trees and grass on La Bufa itself (undated report).",
+    "now": "(removed)",
+    "why": "Undated and known only from a search result."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "State health service documents place a general hospital in the capital’s government district (search result; services not confirmed).",
+    "now": "The state’s Hospital General Zacatecas, in the capital’s Ciudad Gobierno district, trains residents in surgery, internal medicine, paediatrics and emergency care, according to state health documents.",
+    "why": "A new search returned the hospital’s name, address and residency specialties in the state’s 2025 document."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "some researchers at the same university doubt that it would solve the problem",
+    "now": "in 2019 researchers at the same university argued that its water would cover only a fraction of the shortfall",
+    "why": "A new search tied the criticism to a February 2019 statement and gave its argument."
+   }
+  ],
+  "removed": [
+   {
+    "field": "experience.texture",
+    "claim": "Much of the everyday city lies towards flatter Guadalupe",
+    "why": "No opened source supports it."
+   },
+   {
+    "field": "history.feel",
+    "claim": "People cross the street to change temperature; nearly every gap between roofs ends in a bare hill",
+    "why": "Invented local colour."
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Silver and lead are still mined in the hills nearby",
+    "why": "No current source for those metals close to the city; replaced by the dated INEGI listing."
+   }
+  ]
  }
 }

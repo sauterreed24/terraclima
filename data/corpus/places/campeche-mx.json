@@ -11,21 +11,21 @@
   "lat": 19.8301,
   "lon": -90.5349,
   "elevationM": 5,
-  "reliefContext": "Walled colonial port on the Gulf of Mexico; flat coastal plain with tropical wet-dry regime.",
-  "biome": "Tropical moist forest margin and mangrove",
+  "reliefContext": "Campeche stands on the Gulf shore at about 5 m above sea level, on young coastal sediments at the foot of low limestone hills. The two forts that once covered the town look out from nearby hills, and the municipality as a whole reaches only about 200 m.",
+  "biome": "Mangrove and wetland along the shore to the north, tropical dry forest and low limestone hills inland, with the built-up city between",
   "koppen": "Aw",
   "archetypes": [
    "hurricane-coast",
-   "tropical-isothermal"
+   "tropical-dry"
   ],
   "drivers": [
    "hurricane-track",
    "tropical-convection",
    "sea-breeze"
   ],
-  "summaryShort": "Gulf humidity, tropical cyclone exposure, and a UNESCO fort city — slower pace than Cancún with real storm history.",
-  "summaryImmersive": "Campeche is a walled colonial port on the Gulf of Mexico side of the Yucatán Peninsula, built on a low, flat coastal plain. It is hot all year. Afternoons average about 30°C in winter and reach about 36°C in May, before the rains, and winter nights average about 18°C. About 1080 mm of rain falls in a year, nearly all of it from June to October, and March and April are almost completely dry. A sea breeze eases the afternoon heat but not the humidity. The ground is so low that hurricane storm surge and flooding are the serious risks.",
-  "whyDistinct": "Western Gulf track exposure differs from Caribbean Yucatán resorts; rainfall seasonality still monsoon-like.",
+  "summaryShort": "A walled Gulf port where the sea trims the spring heat, five months bring most of the rain, and water collects in the low streets.",
+  "summaryImmersive": "Campeche faces west across the Gulf of Mexico from the western shore of the Yucatán Peninsula. Part of its colonial wall still stands, built after pirates held the town for two months in 1685. It is hot all year: afternoons average about 30 °C in January and 36 °C in May, and about 95 days a year pass 35 °C. June to October brings about 84% of the year’s 1,080 mm of rain, while March and April together get about 13 mm. In winter a norte, a north wind off the Gulf, can hold afternoons near 20 °C for a day or two. The serious risk is water. The city lies about 5 m above the sea, and in three days of 1995, as the storm that became Hurricane Opal lingered, its station logged about 578 mm.",
+  "whyDistinct": "Two things separate Campeche from the country behind it. The first is the sea: at Hecelchakán, about 57 km northeast and away from the shore, April and May afternoons average about 37 °C in the 1991–2020 station normals, against about 36 °C at Campeche, and its nights run cooler. The second is where the city sits, on a low strip between the Gulf and limestone hills. Storms that wander or stall in the Bay of Campeche can rain on it for days, and the ground offers little slope to carry the water off.",
   "climate": {
    "tempHighC": [
     28,
@@ -71,64 +71,85 @@
    ],
    "annualPrecipMm": 1320,
    "frostFreeDays": 365,
-   "hardinessZone": "11"
+   "hardinessZone": "12a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Coastal alluvium and limestone",
+   "texture": "Clays and coastal sediments under the city, with thin, stony Leptosols on the limestone hills",
    "drainage": "imperfect",
    "phRange": [
     7,
     8.2
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "INEGI’s 2010 compendium says the city is growing over ground that was Phaeozem, Vertisol, Luvisol, Solonchak and Gleysol, some of it former mangrove. Across the municipality Vertisol, a clay, covers about 28% of the land and shallow Leptosol about 27%. The pH range is an editor’s estimate for soils over limestone, so test any plot, and check for salt near the shore."
   },
   "growability": {
    "score": 70,
+   "hardinessZone": "12a equivalent (estimate)",
    "growsWell": [
-    "Coconut",
-    "Citrus",
-    "Chile"
+    "Mangoes",
+    "Coconuts",
+    "Papayas",
+    "Citrus, including oranges and grapefruit",
+    "Tamarind",
+    "Nance",
+    "Cashew fruit (marañón)",
+    "Jalapeño chiles"
    ],
    "tricky": [
-    "Cool-climate perennials"
-   ]
+    "Apples, peaches and other fruit that needs winter chill",
+    "Cool-season greens from March to May",
+    "Anything left unwatered in a dry spell that averages about 78 days",
+    "Plants that dislike wet feet, on clay that stays soaked from June to October"
+   ],
+   "orchard": "INEGI’s notes on local food list mango, papaya, coconut, tamarind, nance, cashew fruit, orange and grapefruit among the sweets and drinks of the municipality. Across the state, citrus and mango lead the fruit trees, though only about 3.3% of its land is under crops.",
+   "homeGarden": "The record shows no frost and about 6,269 growing degree days (base 10 °C), so tropical fruit can stay outdoors all year. November to April brings only about 125 mm of rain, so plan to water. In the wet months the problem reverses, and raised beds help on heavy clay."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The built-up coast has little to burn, but forest covers about 72% of the municipality in INEGI’s 2010 compendium. It is driest in March and April, which together bring about 13 mm of rain."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station logged about 578 mm from 30 September to 2 October 1995, and flood water in the city was reported up to 1.8 m deep. It logged about 342 mm from 15 to 18 June 2024. In October 2026 a cold front’s rain flooded main avenues and affected about 500 people in the city, according to Por Esto."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 78 days. The station’s yearly total was about 756 mm in 2009 and about 1,703 mm in 2022, so gardens and rain-fed fields face large swings."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 95 days a year pass 35 °C. The station logged 40 °C or more on 39 days in 2023, when no year before 2013 had more than 19. It reached 43.4 °C on 16 June 2023, and has a record of 45 °C from 1 May 1964."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No frost appears in the record. The coldest night of an average year is about 12 °C, and the station’s lowest reading since 1952 is 8 °C, on 11 January 2010."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "No published smoke record for the city was found. Fields and forest inland are driest in March and April, when only about 13 mm of rain falls, so that is when smoke is likeliest."
    },
    "storm": {
-    "level": "very-high",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The usual danger is a slow storm more than a direct strike. Hurricane Isidore stayed over the peninsula for about 36 hours in September 2002, and the station logged about 214 mm on the 24th. Opal and Roxanne came within two weeks of each other in 1995."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is mostly flat, about 5 m above sea level, and the surrounding limestone hills are low, with the municipality’s highest ground near 200 m. Small cuts on the hill edges are the exception."
    },
    "coastal": {
-    "level": "very-high",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The seafront stands only about 5 m above the sea. In October 1995 Roxanne drove water inland along the Gulf coast for nearly a week and destroyed the road between Ciudad del Carmen and Campeche; Milton’s waves flooded part of the Carmen–Isla Aguada highway in October 2024."
    }
   },
   "scores": {
@@ -140,105 +161,897 @@
    "tradeoff": 56
   },
   "relocationFit": [
-   "remote workers",
-   "history buffs"
+   "warm winters",
+   "mid-sized state capital",
+   "colonial centre",
+   "year-round tropical gardening"
   ],
   "travelFit": [
-   "fort walls",
-   "Gulf beaches"
+   "colonial walls and forts",
+   "Maya sites",
+   "Gulf seafood",
+   "mangrove birdlife"
   ],
-  "whoWouldLove": "Gulf tropical life with colonial architecture.",
-  "whoMightNot": "Hurricane-risk averse.",
+  "whoWouldLove": "People who want a mid-sized, historic state capital by the sea, warm winters, Gulf seafood and Maya sites within a day’s reach, and who can plan their day around the heat.",
+  "whoMightNot": "Anyone who struggles with heat or cannot rely on air conditioning, who needs a wide choice of flights, or who would worry each time a storm stalls in the Gulf while the street outside fills.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 46,
+   "accessFriction": 22,
+   "note": "Campeche is a state capital of 249,623 people (2020 census) with a public specialist hospital, the Dr. Javier Buenfil Osorio. The airport, on the southeast side of the city, handles domestic flights and saw 127,492 passengers in 2025, with scheduled flights only to Mexico City’s two airports listed; Mérida lies about 160 km northeast in a straight line. Tren Maya has stopped outside the centre since December 2023, and a guided bus has linked the centre, airport and station since July 2025. The cost figure is an editor’s estimate within Mexico: no price series for the city was found, but Por Esto reported in December 2025 that a local union said its members’ pay does not stretch to buying a home.",
    "sources": [
     {
-     "label": "INEGI — San Francisco de Campeche municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "INEGI — 2020 census by locality, Campeche state",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_04_cpv2020_csv.zip"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Campeche International Airport (passengers, flights)",
+     "url": "https://en.wikipedia.org/wiki/Campeche_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Campeche Light Train (route, opening)",
+     "url": "https://en.wikipedia.org/wiki/Campeche_Light_Train"
+    },
+    {
+     "label": "IMSS — hospital investment plan for Campeche, December 2023 (search result)",
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/892480/CAMP.pdf"
+    },
+    {
+     "label": "Por Esto — housing costs and wages in Campeche, 31 December 2025 (search result)",
+     "url": "https://www.poresto.com/campeche/2025/12/31/vivienda-se-encarece-y-salario-no-alcanza-para-comprar-casa-en-campeche.amp.html"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "merida-mx",
+    "label": "Mérida, Yucatán",
+    "note": "About 160 km northeast and inland. Afternoons are much alike, about 36 °C in May in both, but Mérida’s January nights average about 17 °C against 18 °C here, and it gets less rain, about 961 mm a year against 1,080 mm."
+   },
+   {
+    "label": "Hecelchakán, Campeche",
+    "note": "About 57 km northeast, away from the shore. Its 1991–2020 station normals give April afternoons of about 37 °C, some 2 °C hotter than Campeche’s station, and January nights about 1.4 °C cooler."
+   },
+   {
+    "placeId": "palenque-mx",
+    "label": "Palenque, Chiapas",
+    "note": "About 300 km south-southwest, at the foot of the Chiapas mountains. The rain lasts much longer there: about 2,354 mm a year against 1,080 mm, with about 76 mm in January, when Campeche gets about 19 mm."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "San Francisco de Campeche",
+    "role": "hub",
+    "population": "249,623 (2020)",
+    "note": "State capital, with the walled historic centre near the middle of its seafront."
+   },
+   {
+    "name": "Lerma",
+    "role": "town",
+    "population": "8,971 (2020)",
+    "note": "On the coast about 7 km west-southwest, where a traditional rooster dance is held on 3 May for the feast of the Holy Cross."
+   },
+   {
+    "name": "Chiná",
+    "role": "town",
+    "population": "6,295 (2020)",
+    "note": "About 8 km south-southeast, at about 11 m. Well fields here supply part of the capital’s water, according to local reports."
+   },
+   {
+    "name": "Seybaplaya",
+    "role": "town",
+    "population": "9,515 (2020)",
+    "note": "About 27 km southwest, on a small bay between two headlands; seat of its own municipality."
+   },
+   {
+    "name": "Tenabo",
+    "role": "town",
+    "population": "8,748 (2020)",
+    "note": "About 40 km northeast and inland, seat of a municipality that reaches west to the Gulf."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the walls and gates",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The Land Gate of 1732 and the Sea Gate still mark the way in and out of the old centre. The wall once ran about 2.6 km around it, in an uneven hexagon with eight bastions."
+   },
+   {
+    "label": "See Maya stone carving at the Soledad bastion",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The largest bastion, built to guard the Sea Gate, houses the Museum of Maya Architecture, with carved slabs and building fragments from Calakmul, Edzná and Río Bec."
+   },
+   {
+    "label": "Visit the Fort of San Miguel",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "One of two hill forts built to cover the town with long-range guns, now a museum of pre-Hispanic pieces, including a Maya stela."
+   },
+   {
+    "label": "Day trip to Edzná",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A Maya city about 41 km southeast, with a five-storey temple on a high platform and a network of canals that drained and watered its valley."
+   },
+   {
+    "label": "Watch birds in Los Petenes",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "The biosphere reserve begins at the city’s northern edge. More than 300 bird species have been identified there, among them flamingos, jabirus and wood storks."
+   },
+   {
+    "label": "Eat pan de cazón",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Tortillas layered with shredded shark, black beans and a tomato sauce made with habanero, a dish closely tied to the state."
+   },
+   {
+    "label": "Join Carnival",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "Carnival was introduced here in 1582. It fills the streets with dance and opens with a funeral walk and the burning of “bad mood”, played by a rag doll."
+   }
+  ]
  },
  "experience": {
-  "feel": "Campeche feels like a walled port simmering on the edge of the Gulf of Mexico. Winters are the easy season, near 30°C and stirred by the occasional norte; by May the flat limestone coast bakes toward 36°C, and from June the rains arrive in heavy afternoon downpours that flood the streets, with hurricane season watched closely into October.",
+  "feel": "Warm even at dawn for most of the year. About 264 nights a year stay above 20 °C, May afternoons reach about 36 °C, and from September to December the air holds more than 80% humidity.",
   "seasons": {
-   "winter": "Dry, sunny and as cool as it gets: about 30°C by day and 18°C at night. A norte now and then brings a day or two of wind and cloud off the Gulf.",
-   "spring": "The hot, dry build-up. Afternoons average 35°C and peak in May before the rains, with a late-day sea breeze along the malecón as the main relief.",
-   "summer": "Rain starts in June and falls mostly as afternoon downpours, about 550 mm over three months. Days hold near 35°C, nights near 23°C, and the air is heavy.",
-   "autumn": "Still wet through October, the part of hurricane season watched most closely on this coast. By November the rain stops and afternoons ease to about 31°C."
+   "winter": "The easiest season. Afternoons average about 30 °C and nights about 18 °C, with some 52 mm of rain from December to February. When a norte blows in, afternoons can stay near 20 °C, as they did on 10 and 11 January 2010.",
+   "spring": "Hot, dry weeks. Only about 4 mm of rain falls in March and 9 mm in April. Afternoons average about 35 °C over the season and 36 °C in May, though the sea keeps April a little less fierce than it is inland.",
+   "summer": "June turns the season with about 213 mm, the wettest month. Afternoons still average about 35 °C and nights about 23 °C. The station counts rain on 13 to 15 days in each summer month, mostly out of humid air that holds the warmth after dark.",
+   "autumn": "September brings about 194 mm and October about 169 mm, and the great floods of 1995 came in these weeks. November eases to about 31 °C by day and 20 °C at night but can still bring about 60 mm."
   },
-  "travelerFit": "Visitors come for the walled colonial center, its bastions and pastel streets, and for Maya sites such as Edzná inland. November to March is the comfortable season.",
-  "residentFit": "Best for people drawn to a calm, historic Gulf city who can live with heat for most of the year. Air conditioning is a necessity here, not a comfort.",
-  "texture": "Hurricanes and storm surge are the serious risk on this low, shallow coast, and heavy rains flood streets in the old center. The heat of April and May is the yearly test."
+  "travelerFit": "Good for travellers who like a compact walled centre, museums in old bastions, Gulf seafood and Maya sites with room to look around. December to February is the kindest time to walk; from April onward, plan outdoor visits for early morning.",
+  "residentFit": "It suits people who want a state capital’s hospital, university and offices without a very large city around them. Budget for cooling, ask neighbours how high the water came in the last big rain, and ask how the tap water is treated on the street you choose.",
+  "texture": "Heat and water shape the choice of house here. The centre and the seafront stand only about 5 m above the Gulf, so a home close to the old streets needs a careful look at drains and floor height, and one on higher ground means a longer trip to the shore."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Campeche",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against station MXN00004038, about 2 km away, over 21 shared years.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — climate normals 1991–2020, station 4038 Campeche (DGE)",
+    "kind": "smn",
+    "note": "May afternoon normal 36 °C; 1,178.5 mm of rain a year; days with rain by month.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/camp/nor9120_04038.txt"
+   },
+   {
+    "label": "SMN — daily record, station 4038 Campeche (DGE), 1952–2026",
+    "kind": "smn",
+    "note": "Used for storm totals, hot days, yearly rainfall, records and the January 2010 cold spell.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt"
+   },
+   {
+    "label": "INEGI — geographic compendium, Campeche municipality, 2010",
+    "kind": "inegi",
+    "note": "Soils, rocks, relief, vegetation and local foods.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/04/04002.pdf"
+   },
+   {
+    "label": "INEGI — 2020 census by locality, Campeche state",
+    "kind": "inegi",
+    "note": "Populations, altitudes and coordinates.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_04_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — San Francisco de Campeche (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campeche_City"
+   },
+   {
+    "label": "Wikipedia — Campeche (state)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campeche"
+   },
+   {
+    "label": "Wikipedia — Hurricane Opal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Opal"
+   },
+   {
+    "label": "Wikipedia — Hurricane Roxanne",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Roxanne"
+   },
+   {
+    "label": "Wikipedia — Hurricane Isidore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Isidore"
+   },
+   {
+    "label": "Wikipedia — Hurricane Milton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Milton"
+   },
+   {
+    "label": "Wikipedia — Tropical storms Amanda and Cristobal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_storms_Amanda_and_Cristobal"
+   },
+   {
+    "label": "Wikipedia — Hecelchakán (1991–2020 station normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hecelchak%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Petenes mangroves",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Petenes_mangroves"
+   },
+   {
+    "label": "Wikipedia — Los Petenes Biosphere Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Petenes_Biosphere_Reserve"
+   },
+   {
+    "label": "Wikipedia — Yucatán Peninsula (nortes, aquifer)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yucat%C3%A1n_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Tropical cyclones and climate change",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_cyclones_and_climate_change"
+   },
+   {
+    "label": "Wikipedia — Sea level rise",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sea_level_rise"
+   },
+   {
+    "label": "Wikipedia — Edzna",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edzna"
+   },
+   {
+    "label": "Wikipedia — Pan de cazón",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pan_de_caz%C3%B3n"
+   },
+   {
+    "label": "Wikipedia — Seybaplaya",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seybaplaya"
+   },
+   {
+    "label": "Wikipedia — Campeche International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campeche_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Campeche Light Train",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campeche_Light_Train"
+   },
+   {
+    "label": "Wikipedia — San Francisco de Campeche railway station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_de_Campeche_railway_station"
+   },
+   {
+    "label": "Wikipedia — Francisco Hernández de Córdoba (Yucatán conquistador)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Hern%C3%A1ndez_de_C%C3%B3rdoba_(Yucat%C3%A1n_conquistador)"
+   },
+   {
+    "label": "Wikipedia — Sack of Campeche (1663)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Campeche_(1663)"
+   },
+   {
+    "label": "Wikipedia — Laurens de Graaf",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laurens_de_Graaf"
+   },
+   {
+    "label": "Wikipedia — Haematoxylum campechianum (logwood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haematoxylum_campechianum"
+   },
+   {
+    "label": "Wikipedia — Republic of Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Caste War of Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Sisal, Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sisal,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Jaina Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jaina_Island"
+   },
+   {
+    "label": "Wikipedia — Cantarell Field",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cantarell_Field"
+   },
+   {
+    "label": "Por Esto — cold front floods homes in Campeche, 20 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/campeche/2026/10/20/frente-frio-deja-afectados-casas-inundadas-vehiculos-varados-campeche.html"
+   },
+   {
+    "label": "Por Esto — ageing pipes and contaminated wells, 11 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/campeche/2025/7/11/infraestructura-obsoleta-y-pozos-contaminados-ponen-en-riesgo-el-abasto-de-agua-en-campeche.html"
+   },
+   {
+    "label": "Por Esto — new works to replace contaminated wells, 18 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/campeche/2025/7/18/capae-y-conagua-impulsan-obras-hidricas-para-campeche-sustituiran-pozos-contaminados-.html"
+   },
+   {
+    "label": "Por Esto — Chiná landholders and the city’s wells, 1 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/campeche/2026/7/1/ejidatarios-de-china-amenazan-con-dejar-sin-agua-a-campeche.html"
+   },
+   {
+    "label": "Por Esto — city pays the Chiná landholders, 4 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/campeche/2026/7/4/amenaza-de-suspender-agua-surte-efecto-ayuntamiento-de-campeche-paga-900-mil-pesos-a-ejidatarios.html"
+   },
+   {
+    "label": "Wikimedia Commons — historic centre of Campeche (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:15-07-15-Centro_hist%C3%B3rico_de_San_Francisco_de_Campeche-RalfR-WMA_0826.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against SMN station 4038 about 2 km away: temperatures agree within 0.5 °C and rain within 1% over 21 shared years. The station’s 1991–2020 normal is wetter, 1,178.5 mm a year, partly because it includes the storms of 1995. Station readings are nearly all in whole degrees from 2010 to 2022 and again from 2024, so counts of days at 40 °C or more are less exact than the averages, and 1997 rainfall looks incomplete and was not used. INEGI gives the city’s altitude as 5 m; Wikipedia gives 10 m. Hardiness 12a is an estimate from the coldest night of an average year, about 12 °C. Soil pH, cost and access figures, risk levels and scores are editorial. The hospital, tap water, housing and October 2026 flood details rest on search results rather than opened pages; the searches were repeated on 22 December 2026 and agreed. Averages of days at 40 °C or more leave out 1972–1974 and 1981, when many readings are missing.",
   "climateChange": {
-   "outlook2050": "Heavier hurricane rain rates.",
-   "outlook2100": "Coastal mangrove squeeze.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1–3.0 °C by 2060. Where May afternoons already average about 36 °C, that means a longer hot season and heavier use of cooling. No downscaled projection for the city is used here.",
+   "outlook2100": "National projections give about 1.3–4.8 °C of warming by 2090 and 3 to 15% less rain, falling in more uneven bursts. Global sea level could stand roughly 0.3–1.0 m higher by 2100 even with deep emission cuts, a large step for a city about 5 m above the water and for the mangroves beside it.",
    "keyShifts": [
     {
+     "variable": "Extreme heat",
+     "direction": "up",
+     "note": "The station averaged about 7 days a year at 40 °C or more in 1955–1995, 5 in 1996–2010 and 13 in 2011–2023, although the grid’s average summer afternoon has barely changed."
+    },
+    {
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Every model in a 2019 review showed tropical cyclones bringing heavier rain in a warmer climate, on a coast where slow storms already do the most harm."
+    },
+    {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "The global average rose about 4.6 mm a year in 2013–2022, faster than in earlier decades, and higher seas lift every storm surge."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "Expected to fall by 3 to 15% across Mexico by 2090, with wide uncertainty from region to region."
     }
    ],
-   "resilienceNote": "Historic core elevation modest; drainage is key."
-  }
- },
- "history": {
-  "why": "Western Gulf tracks, not Caribbean ones, set Campeche’s cyclone file, while summer waves still deliver monsoon-like deluges on a flat limestone plain. Sea breeze cuts the peak heat without cutting humidity. Surge and street flooding follow from that lack of relief. Cancún faces a different fetch; Mérida sits inland without the wall. The walled centro is a pirate-era answer to a port that could not hide; it is not a climate wall. About 1,080 mm falls mostly in the wave-and-hurricane months, onto streets with nowhere to drain but the mangrove.",
-  "immersive": "Heat in San Francisco de Campeche is Gulf heat: afternoons near 36 °C with a humidity that a sea breeze only stirs. Winter is the kind season, nights near 18 °C and less rain, which is when the ramparts are easiest to walk. About 1,080 mm falls mostly in the wave-and-hurricane months, onto a coastal plain with nowhere to drain but the streets and the mangrove. The ochre walls hold a colonial plan; they do not hold back surge. Compared with Caribbean Cancún, this is a slower, hotter, more historically armed shore, with the same tropical-cyclone arithmetic under a different compass heading.",
-  "feel": "Campeche feels like a fortress that turned into a jewel box. Behind thick stone walls and bastions built to keep out pirates, the old city is a grid of quiet streets lined with low colonial houses painted in every shade of pastel, from pink and lemon to turquoise, their windows protected by iron grilles. Beyond the walls, a long seafront promenade faces the shallow, muddy-green Gulf of Mexico, where the sunsets are spectacular. It is hot all year: winters are warm and pleasant, spring brutal, and summers humid and stormy, with the threat of hurricanes.",
-  "seasons": {
-   "winter": "Warm and pleasant — afternoons near 30°C, nights around 18°C, and mostly dry weather, interrupted by cold fronts from the north, the nortes, that bring wind, choppy seas, cloud and a refreshing drop in temperature. It is the most comfortable time to walk the walls.",
-   "spring": "The hottest season — afternoons climbing to about 36°C by May, nights warm and still, and the countryside parched. The heat is intense in the middle of the day, and the city comes to life in the evenings, when the sea breeze blows.",
-   "summer": "Hot, humid and stormy — afternoons near 35°C, nights around 23°C, and thunderstorms most afternoons, bringing torrential downpours that flood the streets. The air is heavy and the jungle inland lush.",
-   "autumn": "Wet and storm-watched — September and October bring heavy rain and the greatest risk of hurricanes from the Gulf or the Caribbean, before the first nortes arrive in November and cool the air."
+   "resilienceNote": "Low hills close behind the shore give the city somewhere higher to build, and mangroves still line the coast to the north. Against that, the centre, the seafront and the main roads along the Gulf all lie low, and the water supply depends on wells that need protecting."
   },
-  "residentFit": "It suits families, history lovers and remote workers who want a safe, quiet, walled colonial city on the Gulf with a low cost of living, and who accept heavy heat, humidity and hurricane season.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mérida (≈160 km NE, inland)",
-    "note": "The capital of Yucatán, inland on the flat limestone plain, is a touch drier, with a little less of Campeche's sea breeze on summer afternoons."
+    "id": "storms-that-stay",
+    "title": "Storms that stay",
+    "paragraphs": [
+     "Campeche’s great floods of 1995 came from storms that hardly moved. At the end of September 1995 the system that became Hurricane Opal drifted across the peninsula and into the Bay of Campeche. The city’s station logged about 254 mm on 30 September, 145 mm on 1 October and 179 mm on 2 October. Flood water in the city was reported up to 1.8 m deep, and the governor ordered offices, businesses and schools to close.",
+     "Roxanne followed within two weeks. It crossed the peninsula as a hurricane, reached the Gulf on 12 October and then looped offshore for days. More than 20,000 people sought refuge in the state, and the road to Ciudad del Carmen was destroyed. A gauge near Champotón, about 56 km south-southwest, recorded 676 mm. In September and October together the Campeche station logged about 1,145 mm, more than it averages in a whole year on the 1996–2025 grid.",
+     "Smaller versions keep coming. The station logged about 320 mm between 29 May and 6 June 2020 around Tropical Storm Cristobal, and about 342 mm from 15 to 18 June 2024. Rain from Hurricane Milton flooded the city in October 2024 although its centre stayed well offshore. Cold fronts can do it too, as local reports of about 500 people affected on 20 October 2026 show."
+    ]
    },
    {
-    "label": "Ciudad del Carmen (≈190 km SW, on the Gulf)",
-    "note": "Further down the coast, the oil town on its island in the Laguna de Términos is wetter and more humid, surrounded by mangroves."
+    "id": "what-the-sea-does",
+    "title": "What the sea does to the heat",
+    "paragraphs": [
+     "The Gulf takes the edge off the hottest months without making them mild. In the 1991–2020 station normals, April afternoons average 35.3 °C at Campeche and 37.2 °C at Hecelchakán, about 57 km northeast and away from the shore. In winter the difference turns around after dark: January nights average 18.3 °C on the coast and 16.9 °C inland, because the sea gives back some of its warmth.",
+     "Relief from the north is brief. Nortes, the north winds that follow cold fronts across the Gulf, reach the peninsula from late autumn to spring. In January 2010 one cold spell held afternoons at 20 °C for two days and let the night of the 11th fall to 8 °C, the lowest reading since the station’s record begins in 1952. A week later afternoons were back at 32 °C.",
+     "The upper end has climbed at the station in recent years. It logged 40 °C or more on 39 days in 2023. The average was about 7 a year in the well-covered years from 1955 to 1995, about 5 from 1996 to 2010 and about 13 from 2011 to 2023. It reached 43.4 °C on 16 June 2023 and 43 °C on 17 May 2024. Average summer afternoons on the grid have changed little, so what stands out is the number of extreme days in spring and early summer, before the clouds build."
+    ]
+   },
+   {
+    "id": "springs-in-the-mangrove",
+    "title": "Springs in the mangrove",
+    "paragraphs": [
+     "North of the city the coast turns into the Petenes, a belt of mangrove about 150 km long that reaches into Yucatán. Few rivers feed it. Rain sinks into the limestone inland, travels underground and rises near the sea, and where a freshwater spring comes up through the salt marsh, trees that could not stand salt grow in a dense round island. In Spanish each of these is a petén.",
+     "The city’s edge meets the Los Petenes Biosphere Reserve, protected in 1999 and listed as a wetland of international importance in 2004. More than 300 bird species have been identified in it, over half of them resident all year. INEGI notes that Campeche itself is growing over ground once covered by forest, pasture and some mangrove, so part of the city’s flood problem is where it has spread.",
+     "The same limestone supplies the taps. Por Esto reported in July 2025 that the main sources were well fields at Chiná and Santa Rosa, that the water agency’s director acknowledged coliform bacteria in the city’s wells, and that a new main from Chiná was planned. In July 2026 landholders at Chiná threatened to shut the wells on their land over unpaid rent, and the city paid within days. Ask how the water on your street is treated, and do not assume the tap is safe to drink untreated."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Campeche’s weather is set by the water in front of it and the flat rock behind. The shallow warm Gulf keeps nights mild and trims spring afternoons, which still average about 35 °C. From November to April only about 125 mm of rain falls. Then moist tropical air, thunderstorms and passing cyclones bring about 910 mm between June and October. The limestone hills carry few streams: rain sinks into the rock or gathers on the coastal flat, and when a storm stalls in the Bay of Campeche the city’s lowest streets become the basin.",
   "history": [
-   "In July 1685 a fleet of pirates led by the Dutch buccaneer Laurens de Graaf and the Frenchman Michel de Grammont sailed into the bay of Campeche, landed hundreds of men and took the town after a short fight. They held it for nearly two months, looting houses and churches, torturing residents to reveal hidden treasure, and demanding ransom for their prisoners. When the Spanish governor refused to pay, Grammont is said to have executed several of them. Before they left, the pirates burned much of the town. It was the last straw for a city that had been sacked again and again for a century and a half, and the following year the Spanish began to build the great hexagonal wall, with eight bastions, that still surrounds the old city.",
-   "The Maya town of Can Pech stood on this shore when, in 1517, the expedition of the Spanish explorer Francisco Hernández de Córdoba landed here to take on water, one of the first Spanish landings on the mainland of Mexico. On 4 October 1540, Francisco de Montejo the Younger founded the Spanish town of San Francisco de Campeche, and it became the main port of the Yucatán Peninsula, shipping logwood, a tree used to make dye, as well as salt, timber and other goods to Spain. Its wealth made it a target for English, French and Dutch pirates, who sacked the town repeatedly in the seventeenth century.",
-   "The walls, built between 1686 and 1704, made Campeche one of the most strongly fortified ports in the Spanish Americas, and in the late eighteenth century two forts were added on the hills overlooking the town. In the nineteenth century, Campeche lost its trade to other ports and became the capital of its own state, separated from Yucatán in 1863. Parts of the walls were demolished to let the city breathe, but much survived, and in 1999 the historic fortified town was declared a UNESCO World Heritage Site. Today its restored streets, bastions and museums draw visitors, and the surrounding state is home to the great Maya ruins of Calakmul and Edzná."
+   "The Spanish town was laid over a Maya one. Can Pech was the seat of a chiefdom when Francisco Hernández de Córdoba’s expedition landed for water in March 1517, and in Yucatec Maya the city is still called Ahkʼìin Pech. The Spanish founded San Francisco de Campeche here on 4 October 1540, after earlier attempts at conquest had failed. They lived in the centre, while Maya families, Indigenous people brought from central Mexico and enslaved Africans were settled in separate neighbourhoods around it.",
+   "As the peninsula’s main port, Campeche shipped logwood, a dye tree, along with salt and tropical hardwoods, and it was known for its shipyards. The trade drew raiders. In February 1663 Christopher Myngs landed about 1,000 men near the town, beat a militia of about 150 and sailed off two weeks later with 14 captured vessels. On 6 July 1685 Laurens de Graaf’s fleet took it again, stayed two months and began burning houses when no ransom came. The next year work began on a wall, finished in 1704, that enclosed the centre with eight bastions.",
+   "The walls outlasted the wealth. A rival port opened at Sisal in 1811, closer to Mérida, and trade drained away after independence. Rivalry between the two cities ended in an agreement to divide the peninsula in 1858, and Campeche was admitted as a state in 1863. Offshore oil, found in the 1970s, brought growth again: the state’s population rose from 251,556 in 1970 to 420,553 in 1980. Money from it helped restore the old centre from the 1980s, and UNESCO listed the fortified town as World Heritage in 1999."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Reeds, logwood, siege",
   "deep": [
-   "The Fuerte de San Miguel, on a hill south of the old city, now houses a museum of Maya archaeology, displaying jade funerary masks found in the royal tombs of Calakmul, one of the most powerful Maya cities, hidden in the jungle in the south of the state. The masks, made of hundreds of pieces of green jade, are among the finest treasures of the ancient Maya.",
-   "Logwood, a tree that grows in the swamps of Campeche and Belize, was one of the most valuable products of the colonial Americas, because its heartwood produced a dark dye used to colour cloth black, blue and purple in Europe. English loggers settled illegally along the coast to cut it, and the trade drew pirates and smugglers to the region.",
-   "When Francisco Hernández de Córdoba's expedition sailed on from Campeche in 1517, it was attacked by the Maya at Champotón, further down the coast. More than half of his men were killed, and Hernández de Córdoba himself died of his wounds soon after returning to Cuba. The bay was later called the Bay of Bad Fight.",
-   "Campeche's malecón, a promenade several kilometres long along the Gulf, is the place to watch the sunset and to escape the heat of the old city in the evening breeze. The shallow, warm waters of the Bay of Campeche are rich in fish and shrimp, and the city's seafood, such as pan de cazón, layers of tortilla and shark meat in tomato sauce, is famous across Mexico."
+   "The meeting of March 1517 ended without a fight. Hernández de Córdoba’s crew, short of water, filled their casks at a stone well and were led into the town. There priests in white tunics had a pile of dry reeds lit and made clear by signs that the strangers must be gone before it burned out. They went. Days later, out of water again, they landed at Champotón, where Maya fighters killed more than 50 of them. The captain died of his wounds soon after reaching Cuba, and maps for years marked the shore as the “coast of the bad fight”.",
+   "Logwood gave Campeche’s name to a colour trade. The heartwood of Haematoxylum campechianum yields a dye that turns yellow to red in acid and purple in alkali, and Europe’s cloth makers paid well for it from the seventeenth to the nineteenth century. English crews cut it illegally along these coasts, and camps like theirs grew into modern Belize. The tree still grows in the wetlands north of the city, and an extract of it is used in laboratories to stain tissue for the microscope.",
+   "The wall was tested again long after the pirates had gone. In 1842 Yucatán was governing itself, and President Santa Anna sent ships and an army to bring it back into Mexico. The troops took Champotón, then failed in several attempts on Campeche, whose colonial defences still held, and moved on toward Mérida. Five years later, when Maya communities rose in the Caste War and held most of the peninsula by the spring of 1848, walled Campeche was one of the few places they did not take.",
+   "About 42 km north of Campeche lies Jaina, a small limestone island separated from the mainland by a tidal inlet. Settled from about 300 to 1200, it became a burial place for the Maya elite. Of an estimated 20,000 graves, more than 1,000 have been excavated, and many held clay figures laid on the chest or in the hands of the dead. Some are whistles, others rattles, and their clothes, tools and scarred faces show how people of rank wished to be seen. Visiting needs special permission."
   ]
  },
  "hero": {
   "file": "15-07-15-Centro histórico de San Francisco de Campeche-RalfR-WMA 0826.jpg",
-  "alt": "Pastel colonial houses on a street in Campeche's walled historic centre, Mexico"
+  "alt": "Yellow and red colonial buildings on a street corner in Campeche's historic centre, Mexico"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January 30 °C, May 36 °C, about 95 days above 35 °C, 1,080 mm a year, 84% from June to October",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan 29.9, May 35.9; daysAbove35C 95.5; annual precipMm 1080.2; June–October 910.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 264 nights above 20 °C; humidity above 80% September to December",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nightsAbove20C 263.5; humidityPct Sep 81.7, Oct 81.5, Nov 81.1, Dec 81.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoons, nights and rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 30.4/18.2 °C, 51.8 mm; spring 34.8 °C; summer 34.6/23.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "No frost, 6,269 growing degree days, about 125 mm November to April",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0; growingDegreeDaysBase10C 6269; November–April precipMm 124.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / deepSections[0]",
+    "claim": "254, 145 and 179 mm on 30 September to 2 October 1995, about 578 mm in all",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+    "quote": "1995-09-30 254.3; 1995-10-01 145; 1995-10-02 179",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 1,145 mm in September and October 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/camp/nor9120_04038.txt",
+    "quote": "MÁXIMA MENSUAL SEP 576.1 OCT 569.2; AÑO DE MÁXIMA 1995 1995",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 342 mm from 15 to 18 June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+    "quote": "2024-06-15 88.3; 2024-06-16 34; 2024-06-17 85; 2024-06-18 135",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 214 mm on 24 September 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+    "quote": "2002-09-24 213.6 mm, TMAX 25, TMIN 23.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "8 °C on 11 January 2010, the lowest reading",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+    "quote": "2010-01-11 PRECIP 0 TMAX 20 TMIN 8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "45 °C on 1 May 1964; 43.4 °C on 16 June 2023; 43 °C on 17 May 2024; 39 days at 40 °C or more in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/camp/dia04038.txt",
+    "quote": "1964-05-01 TMAX 45; 2023-06-16 TMAX 43.4; 2024-05-17 TMAX 43; 39 readings of 40 or more in 2023",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[1]",
+    "claim": "Hecelchakán April 37.2 °C, May 37.5 °C, January nights 16.9 °C, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hecelchak%C3%A1n",
+    "quote": "Apr high C = 37.2 |May high C = 37.5; Jan low C = 16.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Campeche station April 35.3 °C, January nights 18.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/camp/nor9120_04038.txt",
+    "quote": "NORMAL 29.1 31.1 33 35.3 36 34.8; NORMAL 18.3 19.2 20.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flood water up to 1.8 m; offices, businesses and schools closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Opal",
+    "quote": "In San Francisco de Campeche, flood waters reached a depth of",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Roxanne pushed water inland for nearly a week and destroyed the Carmen road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Roxanne",
+    "quote": "The road between the City of Carmen and Campeche was completely destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "More than 20,000 people sought refuge in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Roxanne",
+    "quote": "more than 20,000 people sought refuge from the storm throughout the state",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Isidore stayed about 36 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Isidore",
+    "quote": "remained over the area for around 36 hours",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Milton’s rain flooded the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Milton",
+    "quote": "Heavy rainfall from Milton caused flooding in the city of Campeche",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "City growing over Phaeozem, Vertisol, Luvisol, Solonchak and Gleysol and former mangrove; Vertisol 28%, Leptosol 27%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/04/04002.pdf",
+    "quote": "terrenos previamente ocupados por selvas, agricultura, pastizal y manglar",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "2020 populations of the city, Lerma, Chiná, Seybaplaya and Tenabo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_04_cpv2020_csv.zip",
+    "quote": "San Francisco de Campeche 249623; Lerma 8971; Chiná 6295; Seybaplaya 9515; Tenabo 8748",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "127,492 passengers in 2025, domestic flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche_International_Airport",
+    "quote": "It handled 127,492 passengers in 2025 and 133,377 in 2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Guided bus between centre, airport and station since July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche_Light_Train",
+    "quote": "It opened to the public on July 20, 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Specialist hospital named for Dr. Javier Buenfil Osorio",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gob.mx/cms/uploads/attachment/file/892480/CAMP.pdf",
+    "quote": "Hospital General de Especialidades “Dr. Javier Buenfil Osorio”",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Coliform bacteria in the city’s wells; Chiná and Santa Rosa supply",
+    "verdict": "supported",
+    "sourceUrl": "https://www.poresto.com/campeche/2025/7/18/capae-y-conagua-impulsan-obras-hidricas-para-campeche-sustituiran-pozos-contaminados-.html",
+    "quote": "all of the city’s wells now show coliform problems (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Landholders’ dispute settled by payment",
+    "verdict": "supported",
+    "sourceUrl": "https://www.poresto.com/campeche/2026/7/4/amenaza-de-suspender-agua-surte-efecto-ayuntamiento-de-campeche-paga-900-mil-pesos-a-ejidatarios.html",
+    "quote": "amenaza de suspender agua surte efecto, ayuntamiento de campeche paga",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "October 2026 cold front affected about 500 people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.poresto.com/campeche/2026/10/20/frente-frio-deja-afectados-casas-inundadas-vehiculos-varados-campeche.html",
+    "quote": "alrededor de 500 afectados, tres viviendas inundadas y 15 vehículos varados",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Wall of about 2.6 km, irregular hexagon, eight bastions; Land Gate 1732",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche_City",
+    "quote": "the wall surrounding the city of Campeche was 2,560 meters in length",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Soledad museum shows pieces from Calakmul, Edzná and Río Bec",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche_City",
+    "quote": "architectural elements from sites such as Calakmul, Edzná, and Río Bec",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Over 300 bird species in Los Petenes, over half resident",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Petenes_Biosphere_Reserve",
+    "quote": "over 300 species identified. 56% of species are year-round residents",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Myngs landed about 1,000 men in February 1663 and left with 14 vessels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sack_of_Campeche_(1663)",
+    "quote": "taking an additional fourteen vessels from the harbour when they left two weeks later",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "De Graaf attacked on 6 July 1685 and stayed two months",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laurens_de_Graaf",
+    "quote": "The pirates attacked on 6 July 1685",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Sisal opened in 1811; peninsula divided 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche",
+    "quote": "In 1811, the port of Sisal was opened",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Oil money restored the centre from the 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche",
+    "quote": "The oil money allowed for the revitalization of the city of Campeche starting in the 1980s",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "More than 50 killed at Champotón in 1517",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Hern%C3%A1ndez_de_C%C3%B3rdoba_(Yucat%C3%A1n_conquistador)",
+    "quote": "The Spaniards had lost 57 companions, including two who were taken alive",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Belize grew from English logwood camps",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haematoxylum_campechianum",
+    "quote": "The modern nation of Belize developed from 17th- and 18th-century logging camps",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Champotón taken, Campeche held in 1842",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Yucat%C3%A1n",
+    "quote": "The Mexican army took the city of Champoton",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Campeche not taken in the Caste War by spring 1848",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n",
+    "quote": "except the walled cities of Campeche and Mérida and the southwest coast",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Jaina: estimated 20,000 graves, over 1,000 excavated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jaina_Island",
+    "quote": "estimated 20,000 graves, of which over 1,000 have been archaeologically excavated",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Visiting Jaina needs special permission",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campeche",
+    "quote": "It requires special permission to visit",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico to warm 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090; rain 3 to 15% lower",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Precipitation is expected to decrease by −3% to −15% by 2090",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "from the drier side of the Yucatán Peninsula",
+    "now": "from the western shore of the Yucatán Peninsula",
+    "why": "No opened source calls this the drier side; the position is what the sources give."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "opens with the mock burial of “bad mood”, a rag doll",
+    "now": "opens with a funeral walk and the burning of “bad mood”, played by a rag doll",
+    "why": "The source says funeral walk and burning, not a burial."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "reaches the mangrove coast",
+    "now": "reaches west to the Gulf",
+    "why": "The source gives a coast on the Gulf and does not mention mangrove."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station logged 40 °C or more on 39 days in 2023, reached",
+    "now": "The station logged 40 °C or more on 39 days in 2023, when no year before 2013 had more than 19. It reached",
+    "why": "Added the earlier record for scale."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "affected about 500 people in the city, according to local reports",
+    "now": "flooded main avenues and affected about 500 people in the city, according to Por Esto",
+    "why": "Named the outlet; the search was repeated and gave the same figure, with three homes flooded."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "so many trips go through Mérida, about 160 km northeast",
+    "now": "with scheduled flights only to Mexico City’s two airports listed; Mérida lies about 160 km northeast in a straight line",
+    "why": "The routing through Mérida was an inference; the airport article lists the destinations."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "no price series for the city was found, but a union leader said in December 2025 that local wages do not stretch to buying a home",
+    "now": "no price series for the city was found, but Por Esto reported in December 2025 that a local union said its members’ pay does not stretch to buying a home",
+    "why": "Attributed to the outlet and to the union, as the repeated search shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Campeche’s worst weeks came from storms that hardly moved.",
+    "now": "Campeche’s great floods of 1995 came from storms that hardly moved.",
+    "why": "“Worst weeks” is a ranking no source gives."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Champotón, about 56 km south-southwest, had a gauge total of 676 mm.",
+    "now": "A gauge near Champotón, about 56 km south-southwest, recorded 676 mm.",
+    "why": "The source places the gauge near Champotón, not in it."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The upper end is climbing at the station. It logged 40 °C or more on 39 days in 2023, against an average of about 5 a year between 1996 and 2010, and it reached 43 °C on 17 May 2024.",
+    "now": "The upper end has climbed at the station in recent years. It logged 40 °C or more on 39 days in 2023. The average was about 7 a year in the well-covered years from 1955 to 1995, about 5 from 1996 to 2010 and about 13 from 2011 to 2023. It reached 43 °C on 17 May 2024.",
+    "why": "Comparing only with 1996–2010, a quiet spell, overstated the rise; the daily record from 1955 shows earlier hot years."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 5 days a year at 40 °C or more in 1996–2010 and about 13 in 2011–2023, although",
+    "now": "about 7 days a year at 40 °C or more in 1955–1995, 5 in 1996–2010 and 13 in 2011–2023, although",
+    "why": "Same missing earlier baseline."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "The same limestone supplies the taps. Local reports from July 2025 describe well fields at Chiná and Santa Rosa as main sources, bacteria from untreated sewage in some city wells, and plans to replace those wells and the old main from Chiná. In July 2026 landholders at Chiná threatened to shut wells on their land in a dispute over unpaid fees. Ask about pressure and storage tanks before renting.",
+    "now": "The same limestone supplies the taps. Por Esto reported in July 2025 that the main sources were well fields at Chiná and Santa Rosa, that the water agency’s director acknowledged coliform bacteria in the city’s wells, and that a new main from Chiná was planned. In July 2026 landholders at Chiná threatened to shut the wells on their land over unpaid rent, and the city paid within days. Ask how the water on your street is treated, and do not assume the tap is safe to drink untreated.",
+    "why": "A repeated search shows the 2026 dispute was settled on 4 July and that the coliform finding was wider than “some” wells."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "and the place was remembered as the Bay of the Bad Fight",
+    "now": "and maps for years marked the shore as the “coast of the bad fight”",
+    "why": "The opened source gives Costa de Mala Pelea, “coast”, not “bay”."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "along with salt and hardwoods, and it built ships",
+    "now": "along with salt and tropical hardwoods, and it was known for its shipyards",
+    "why": "Matched to the source wording."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "check how reliable the tap water is on the street you choose",
+    "now": "ask how the tap water is treated on the street you choose",
+    "why": "Matches the supply reports in the In depth section."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hospital, tap water, housing and October 2026 flood details rest on search results rather than opened pages.",
+    "now": "The hospital, tap water, housing and October 2026 flood details rest on search results rather than opened pages; the searches were repeated on 22 December 2026 and agreed. Averages of days at 40 °C or more leave out 1972–1974 and 1981, when many readings are missing.",
+    "why": "Records how the claims were checked."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Pastel colonial houses on a street in Campeche's walled historic centre, Mexico",
+    "now": "Yellow and red colonial buildings on a street corner in Campeche's historic centre, Mexico",
+    "why": "The photo shows strong yellow and red facades, not pastel ones."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "It reached 43 °C on 17 May 2024, and has",
+    "now": "It reached 43.4 °C on 16 June 2023, and has",
+    "why": "The daily file shows a higher recent reading than 17 May 2024."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "It reached 43 °C on 17 May 2024.",
+    "now": "It reached 43.4 °C on 16 June 2023 and 43 °C on 17 May 2024.",
+    "why": "The daily file shows a higher recent reading than 17 May 2024."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Station readings are written in whole degrees in recent years",
+    "now": "Station readings are nearly all in whole degrees from 2010 to 2022 and again from 2024",
+    "why": "2023 has readings in tenths, including the 43.4 °C now quoted."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "about 1,799 mm a year against 1,080 mm, with about 70 mm in January",
+    "now": "about 2,354 mm a year against 1,080 mm, with about 76 mm in January",
+    "why": "Palenque’s record has since been corrected to the town’s own station."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Many trips go through Mérida",
+    "why": "An inference; no source describes how residents travel."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Campeche is on the drier side of the peninsula",
+    "why": "Not stated by any opened source."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "These were Campeche’s worst weeks",
+    "why": "A ranking no opened source gives for the city."
+   }
+  ]
  }
 }

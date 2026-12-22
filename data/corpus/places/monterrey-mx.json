@@ -11,23 +11,23 @@
   "lat": 25.6866,
   "lon": -100.3161,
   "elevationM": 540,
-  "reliefContext": "Northeastern Mexico at the foot of the Sierra Madre Oriental; semi-arid basin opening to Gulf moisture.",
-  "biome": "Tamaulipan thornscrub and urban heat island",
+  "reliefContext": "Monterrey spreads over valley floor and low hills at the north foot of the Sierra Madre Oriental, along the usually dry Santa Catarina River. The Cerro de Chipinque ridge (2,229 m) rises to the south, the Cerro de las Mitras (2,060 m) to the west and the Cerro de la Silla (1,820 m) to the southeast, while the land opens north and east toward the plain that leads to the Gulf.",
+  "biome": "Thornscrub and submontane scrub around a large urban area, with oak and pine-oak forest on the sierra slopes",
   "koppen": "BSh",
   "archetypes": [
-   "monsoon-edge",
    "basin-inversion",
-   "urban-heat-contrast"
+   "urban-heat-contrast",
+   "limestone-karst"
   ],
   "drivers": [
-   "monsoon-lift",
-   "continentality",
+   "orographic-lift",
+   "hurricane-track",
    "elevation-lapse-rate",
    "inversion"
   ],
-  "summaryShort": "Hot continental city where summer monsoon storms break afternoon heat and winter cold fronts occasionally reach the tropics of Cancer.",
-  "summaryImmersive": "Monterrey lies at about 540 m at the foot of the Sierra Madre Oriental, in a valley framed by the saddle-shaped Cerro de la Silla. The lowlands are semi-arid and hot. Summer afternoons average about 36°C and the heat lasts from May to September. Winter is mild, with afternoons near 23°C and nights near 8°C, broken by short, sharp cold fronts from the north. About 480 mm of rain falls in a year, and September brings nearly a third of it, often from tropical storms off the Gulf that flood the dry bed of the Santa Catarina River. Drought empties the reservoirs in other years. The forested slopes of Chipinque, above the city, are much cooler.",
-  "whyDistinct": "Strong elevation contrast between basin floor and summits within a one-hour drive creates tourist-popular microclimates (Chipinque, Garcia).",
+  "summaryShort": "Mexico’s big industrial city of the northeast sits where dry scrub meets a wall of limestone, with long 36 °C summers and rain that arrives mostly in bursts.",
+  "summaryImmersive": "From most streets in Monterrey a mountain closes the view: the saddle of the Cerro de la Silla to the southeast, the ridge of Chipinque to the south. The city lies at about 540 m at their feet. Summer afternoons average about 36 °C, about 95 days a year pass 35 °C, and most summer nights stay above 20 °C. Winters are mild, with afternoons near 23 °C, until a cold front pushes south and drops the city toward freezing. The atlas grid gives about 475 mm of rain a year; the city observatory averages about 676 mm, with nearly a third of it in September. The averages hide the real pattern. The observatory measured only about 402 mm in 1999 and about 1,515 mm in 2010, a third of that from Hurricane Alex. The Santa Catarina River is a dry bed for most of the year and a flood channel in the worst storms.",
+  "whyDistinct": "Rain changes sharply over short distances around this city. In the 1991–2020 station normals, La Boca reservoir, about 34 km to the south-southeast at the foot of the sierra, gets about 1,079 mm a year, the city observatory about 676 mm, La Huastequita on the western edge about 412 mm, and Chupaderos del Indio, about 50 km west-northwest, about 269 mm. Moist Gulf air rises against the front of the Sierra Madre Oriental and leaves less for the valleys behind; that explanation fits the pattern but is inferred from terrain. The mountains also slow the clearing of polluted air in autumn and winter, and they put cool forest within sight of a very hot city.",
   "climate": {
    "tempHighC": [
     20,
@@ -73,64 +73,82 @@
    ],
    "annualPrecipMm": 643,
    "frostFreeDays": 365,
-   "hardinessZone": "10a"
+   "hardinessZone": "10a equiv."
   },
   "soil": {
-   "texture": "Alluvium and limestone residuum",
+   "texture": "Shallow, stony soils over limestone and shale on the slopes; deeper alluvium on the valley floor",
    "drainage": "good",
    "phRange": [
     7,
     8.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s municipal compendium gives no soil type for about 65% of Monterrey, much of it built over; elsewhere shallow Leptosols cover 24% of the whole municipality, Phaeozems 7.5% and lime-rich Calcisols 3.5%. Alluvium underlies 44% of the area and shale 31%, with limestone on another 15%. The pH range of 7–8.2 and the drainage are an editor’s estimate from those groups, so test any plot."
   },
   "growability": {
    "score": 58,
+   "hardinessZone": "10a equiv.",
    "growsWell": [
-    "Citrus (protected)",
-    "Agave",
-    "Xeriscape natives"
+    "Oranges and other citrus, with irrigation and cover on frost nights",
+    "Nopal (prickly pear) and agave",
+    "Mesquite, huizache and anacahuita, all native to the area",
+    "Chiles, okra and sweet potatoes, with water",
+    "Maize and beans, planted around the worst heat"
    ],
    "tricky": [
-    "Cool-climate fruit"
-   ]
+    "Apples, cherries and other fruit that needs a cold winter",
+    "Lettuce and other cool-season greens after April",
+    "Anything unwatered through a dry spell that averages about 79 days",
+    "Tender tropical trees in a freeze such as the −4.5 °C of February 2021"
+   ],
+   "orchard": "Citrus is the regional orchard crop, but its home is the Citrícola region southeast of the city: Allende, General Terán, Hualahuises, Linares, Montemorelos and Rayones, which supply about 7% of Mexico’s oranges. Monterrey’s own winters are mild enough to grow citrus at garden scale, with drought and the occasional hard freeze as the main risks.",
+   "homeGarden": "The grid gives about 338 frost-free days and about 4,671 growing degree days (base 10 °C), so the calendar has two gardens: one in autumn and winter for greens, one in spring for chiles and beans. Water and heat are the limits. Only about 76 mm of rain falls from November to April in the grid record, and the observatory drops to 0 °C or below about once a year. Zone 10a is an estimate, from an observatory record whose coldest night of the year averaged about 0.8 °C in 1996–2025."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In March 2021 a fire in the Sierra de Santiago, south of the city, burned more than 8,500 ha over 16 days, according to La Jornada; another had burned about 1,200 ha there by 31 March 2022, according to Diario Libre. The danger is greatest on the forested southern edge and much lower in the built-up valley."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "Flash floods have killed people here again and again. Hurricane Gilbert in September 1988 sent the Santa Catarina River over its banks and killed more than 100 people; Hurricane Alex brought about 514 mm to the observatory in three days in 2010, and Tropical Storm Alberto in June 2024 killed five people in the metropolitan area."
    },
    "drought": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "In summer 2022 parts of the city lost piped water for weeks and others had it for only six hours a day; the Cerro Prieto reservoir fell to 1% of capacity and La Boca to 8%. In the dry year of 2011, La Huastequita station on the western edge measured about 224 mm, against a normal of about 412 mm."
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages about 95 days a year above 35 °C. At the observatory, days of 40 °C or more averaged about 13 a year in 1996–2025 but reached 54 in 2023; its record is 46 °C, on 2 May 2002."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −1.2 °C in the grid and about 0.8 °C at the warmer observatory. Hard freezes are rare but real: −4.5 °C on 15 and 16 February 2021, and −8 °C on 25 December 1983."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Everyday pollution matters more here than wildfire smoke. Milenio counted 188 days in 2025 when the metropolitan area’s air exceeded the Mexican standard, although ABC Noticias reports that average concentrations have fallen over two decades."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Gulf tropical storms and weakened hurricanes are the main storm threat. Fernand dropped about 302 mm on the observatory on 4 September 2019, Hanna flooded streets and cut power across large parts of the city on 26 July 2020, and Alberto brought about 392 mm from 19 to 21 June 2024."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Hurricane Alex in July 2010 caused landslides along with its floods, and 5,000 families were ordered out of the city’s high-lying districts before it arrived. Steep plots on the sierra, Mitras and Silla slopes carry the risk; the valley floor does not."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is far inland at about 540 m, with no coastal exposure; Gulf storms reach it as rain and flood, not as surge."
    }
   },
   "scores": {
@@ -142,106 +160,927 @@
    "tradeoff": 56
   },
   "relocationFit": [
-   "manufacturing",
-   "startup scene"
+   "manufacturing and engineering work",
+   "large hospitals and universities",
+   "international airport",
+   "mountain access from a big city"
   ],
   "travelFit": [
-   "Chipinque",
-   "Cola de Caballo"
+   "Fundidora Park and its steelworks",
+   "Chipinque forest trails",
+   "Huasteca canyon",
+   "García caves",
+   "cabrito"
   ],
-  "whoWouldLove": "Business travelers who want mountain access near a major hub.",
-  "whoMightNot": "Clean-air purists on stagnant inversion days.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a large city’s jobs, hospitals, universities and flights, and who will use the mountains: Chipinque, the Huasteca canyon and the Cerro de la Silla are all at the edge of town.",
+  "whoMightNot": "Anyone who wilts through three months of 36 °C afternoons and warm nights, anyone with lung trouble who would dread the polluted days of autumn and winter, and anyone unwilling to store water against a shortage.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 76,
-   "accessFriction": 62,
+   "accessFriction": 8,
+   "note": "Access is easy. Greater Monterrey had about 5.34 million people in 2020, and its international airport, about 23 km east-northeast of the centre, handled 15.6 million passengers in 2025, the fourth-highest total in Mexico. The public University Hospital has a high-level trauma unit, IMSS runs regional specialty hospitals in the city, and three hospitals held international accreditation. Metrorrey runs three rail lines. No ferry or seasonal road is involved, though Alberto washed out part of Highway 40 toward Saltillo in June 2024. Cost is an editor’s estimate within Mexico, set high because Nuevo León’s output per person is the third-highest of any state and San Pedro Garza García, next door, is considered the richest city in the country.",
    "sources": [
     {
-     "label": "INEGI — Monterrey municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Monterrey International Airport (2025 passengers, location)",
+     "url": "https://en.wikipedia.org/wiki/Monterrey_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Monterrey (hospitals, Metrorrey, roads)",
+     "url": "https://en.wikipedia.org/wiki/Monterrey"
+    },
+    {
+     "label": "Wikipedia — Monterrey metropolitan area (2020 population)",
+     "url": "https://en.wikipedia.org/wiki/Monterrey_metropolitan_area"
+    },
+    {
+     "label": "Wikipedia — Nuevo León (output per person)",
+     "url": "https://en.wikipedia.org/wiki/Nuevo_Le%C3%B3n"
+    },
+    {
+     "label": "Wikipedia — San Pedro Garza García",
+     "url": "https://en.wikipedia.org/wiki/San_Pedro_Garza_Garc%C3%ADa"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "saltillo-mx",
+    "label": "Saltillo, Coahuila",
+    "note": "About 74 km west-southwest across the sierra, at an elevation of about 1,600 m. Summer afternoons average about 30 °C against Monterrey’s 36 °C, and only about three nights a year stay above 20 °C, against about 125."
+   },
+   {
+    "placeId": "cuatrocienegas-mx",
+    "label": "Cuatro Ciénegas, Coahuila",
+    "note": "About 227 km northwest in the Chihuahuan Desert, at an elevation of about 740 m. Its summer afternoons are just as hot, near 36 °C, but the grid gives it about 224 mm of rain a year, less than half of Monterrey’s 475 mm."
+   },
+   {
+    "label": "Laguna de Sánchez, Santiago",
+    "note": "About 38 km south in the sierra, at an elevation of 1,879 m. The 1991–2020 station normals give June afternoons near 26 °C, January nights near 2 °C and about 785 mm of rain a year; the annual mean is about 8.8 °C cooler than at the city observatory."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Monterrey",
+    "role": "hub",
+    "population": "about 1.14 million (2020)",
+    "note": "State capital of Nuevo León and centre of a metropolitan area of about 5.34 million people."
+   },
+   {
+    "name": "San Pedro Garza García",
+    "role": "town",
+    "population": "132,128 (2020)",
+    "note": "Adjoins the southwest side of Monterrey, between the Loma Larga ridge and the sierra; a wealthy business suburb with Chipinque on its slopes."
+   },
+   {
+    "name": "Guadalupe",
+    "role": "town",
+    "population": "643,143 (2020)",
+    "note": "About 6 km east, beneath the Cerro de la Silla; founded in 1716 and now home to the BBVA stadium."
+   },
+   {
+    "name": "San Nicolás de los Garza",
+    "role": "town",
+    "population": "412,199 (2020)",
+    "note": "About 8 km north-northeast; home of the Autonomous University of Nuevo León and of the observatory whose record is quoted here."
+   },
+   {
+    "name": "Santa Catarina",
+    "role": "town",
+    "population": "304,052 (2020)",
+    "note": "About 13 km west on the road to Saltillo, drier than the centre; La Huasteca canyon and much of the national park lie in the municipality."
+   },
+   {
+    "name": "Santiago",
+    "role": "town",
+    "population": "46,784 (2020)",
+    "note": "About 34 km south-southeast on the wet side of the sierra; a Pueblo Mágico since 2006, with La Boca reservoir and the Cola de Caballo waterfall."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk among the furnaces at Fundidora Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A 144 ha park on the grounds of the steelworks that closed in 1986, about 3 km east-southeast of the centre, with blast furnaces and old machinery kept in place."
+   },
+   {
+    "label": "Follow the Paseo Santa Lucía",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "An artificial river and walkway of about 2.4 km, finished in 2007, that links the Macroplaza and Fundidora Park; most comfortable after dark in summer."
+   },
+   {
+    "label": "Hike at Chipinque",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Oak and pine-oak forest on the north slope of the sierra, between about 800 and 2,200 m, about 10 km south-southwest of the centre. The mean temperature is about 20 °C, and black bears have been seen there, so keep food packed away."
+   },
+   {
+    "label": "See La Huasteca canyon",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "Limestone walls in Santa Catarina, inside Cumbres de Monterrey National Park, some carrying glyphs thousands of years old. Stay out of the canyon when storms are forecast."
+   },
+   {
+    "label": "Climb the Cerro de la Silla",
+    "kind": "trail",
+    "season": "winter",
+    "note": "A hard 5.3 km trail, about three hours up, leads to views over the whole city; the north peak reaches 1,820 m. Start early and avoid hot months."
+   },
+   {
+    "label": "Ride up to the García caves",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The Grutas de García, about 28 km northwest, are reached by aerial tramway or a steep path. Marine fossils show in the limestone, and the air inside stays near 18 °C."
+   },
+   {
+    "label": "Visit the MARCO museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Contemporary Latin American art in a building by Ricardo Legorreta, opened in 1991 beside the Macroplaza and the old quarter, Barrio Antiguo."
+   },
+   {
+    "label": "Cool off at Cola de Caballo",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "A 25 m waterfall near Santiago, about 39 km south-southeast, reached by a walking path through greener country than the city’s."
+   }
+  ]
  },
  "experience": {
-  "feel": "Monterrey feels like a hot industrial valley pressed against a mountain wall. The Sierra Madre Oriental rises abruptly on the south side of the city, with the saddle-shaped Cerro de la Silla above it, and the basin traps heat: summer afternoons average 36°C. Rain is scarce until September, when Gulf moisture and tropical systems bring the wettest month of the year.",
+  "feel": "Hot, bright and enclosed. Summer afternoons average about 36 °C and the nights only fall to about 22 °C, a little warmer still at the city observatory. Mountains stand to the south, west and southeast, so much of the horizon is rock, and on still days the haze stays in front of it.",
   "seasons": {
-   "winter": "Mostly mild and sunny, near 23°C by day and 8°C at night, but changeable. A norte can drop the temperature sharply in an afternoon and leave drizzle for days.",
-   "spring": "Heat arrives early. Afternoons average 31°C and can run far higher by May, with dry wind off the plateau.",
-   "summer": "For three months the afternoons average 36°C and the nights stay near 22°C. Rain is sparse, and people escape to the canyons and pine forest of Chipinque above the city.",
-   "autumn": "By a wide margin the wettest month is September, often because of tropical systems coming off the Gulf. October and November are the reward: clear, with afternoons near 29°C and easing."
+   "winter": "Afternoons near 23 °C and nights near 8 °C in the grid, about 11 °C at the observatory. The mild spells break when a cold front, a norte, arrives: the observatory reached 29 °C on 5 December 2017 and only 7 °C two days later.",
+   "spring": "Afternoons climb from about 28 °C in March to 34 °C in May, and the worst heat can come before summer: the 46 °C record was set on 2 May. Only about 59 mm of rain falls in three months.",
+   "summer": "For three months afternoons average about 36 °C and nights about 22 °C. June and July bring about 64 mm of rain each, usually in a few storms, and people look to the canyons and the forest of Chipinque for relief.",
+   "autumn": "September is the wettest month, about 141 mm in the grid and 198 mm at the observatory, some of it from tropical systems off the Gulf. By November afternoons ease to about 25 °C, but the season of trapped, hazy air begins."
   },
-  "travelerFit": "Business brings most visitors. Those with time go to Chipinque, the Huasteca canyon, the Cola de Caballo waterfall and the city's museums.",
-  "residentFit": "Mexico's main industrial city pays well by national standards and has first-rate hospitals and universities. The price is heat, traffic and poor air.",
-  "texture": "Water supply failed for months in the 2022 drought, when taps ran dry across the city. Hurricanes do the opposite: Gilbert in 1988 and Alex in 2010 sent the Santa Catarina River through town in flood."
+  "travelerFit": "Good for a few days of steelworks, museums and grilled meat, with canyon, cave and waterfall trips around the edge. October to March suits hiking best; in summer keep the outdoors for early morning or for higher ground.",
+  "residentFit": "It suits people who come for industry, medicine or study and can run on a hot-climate routine: early starts, air conditioning, a water tank. The price is heat, polluted days, and a river that needs respect whenever a tropical storm heads inland.",
+  "texture": "The city has had to live with too little water and too much. In the summer of 2022 taps ran dry in some districts for weeks. In early September the same year nearly 200 mm fell on the observatory in a single day, and the reservoirs began to recover."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Monterrey / INEGI climate summaries",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only, not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN / Conagua — Normal climatológica 1991–2020, station 19052 Monterrey (Obs)",
+    "kind": "smn",
+    "note": "About 676 mm a year, 198 mm in September; annual mean 23.6 °C; 515 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19052.txt"
+   },
+   {
+    "label": "SMN / Conagua — Daily record, station 19052 Monterrey (Obs), 1951–2026",
+    "kind": "smn",
+    "note": "Yearly totals, days of 40 °C or more, coldest nights and storm totals were counted from this file. Its 2011 rain is incomplete and is not used.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19052.txt"
+   },
+   {
+    "label": "SMN / Conagua — Daily record, station 19069 La Boca",
+    "kind": "smn",
+    "note": "About 2,084 mm in 2010, 638 mm in 2011 and 300 mm on 4 September 2019.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19069.txt"
+   },
+   {
+    "label": "SMN / Conagua — Daily record, station 19096 La Huastequita",
+    "kind": "smn",
+    "note": "About 224 mm in 2011, of which 110 mm fell on 30 June.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19096.txt"
+   },
+   {
+    "label": "SMN / Conagua — Extremes, station 19052 Monterrey (Obs)",
+    "kind": "smn",
+    "note": "46 °C on 2 May 2002; −8 °C on 25 December 1983.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/nl/medex19052.txt"
+   },
+   {
+    "label": "SMN / Conagua — Normal climatológica 1991–2020, station 19069 La Boca",
+    "kind": "smn",
+    "note": "About 1,079 mm a year at 460 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19069.txt"
+   },
+   {
+    "label": "SMN / Conagua — Normal climatológica 1991–2020, station 19096 La Huastequita",
+    "kind": "smn",
+    "note": "About 412 mm a year at 720 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19096.txt"
+   },
+   {
+    "label": "SMN / Conagua — Normal climatológica 1991–2020, station 19165 Chupaderos del Indio",
+    "kind": "smn",
+    "note": "About 269 mm a year at 900 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19165.txt"
+   },
+   {
+    "label": "SMN / Conagua — Normal climatológica 1991–2020, station 19033 Laguna de Sánchez",
+    "kind": "smn",
+    "note": "About 785 mm a year; annual mean 14.8 °C; 1,879 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19033.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Monterrey (City), MXM00076393",
+    "kind": "noaa",
+    "note": "Same observatory, less complete; used as a cross-check.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076393.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Monterrey",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/19/19039.pdf"
+   },
+   {
+    "label": "Wikipedia — Monterrey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterrey"
+   },
+   {
+    "label": "Wikipedia — Monterrey metropolitan area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterrey_metropolitan_area"
+   },
+   {
+    "label": "Wikipedia — Monterrey International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monterrey_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Santa Catarina River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Catarina_River_(Mexico)"
+   },
+   {
+    "label": "Wikipedia — Cerro de la Silla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_de_la_Silla"
+   },
+   {
+    "label": "Wikipedia — Cerro de Chipinque",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_de_Chipinque"
+   },
+   {
+    "label": "Wikipedia — Cerro de las Mitras",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_de_las_Mitras"
+   },
+   {
+    "label": "Wikipedia — Cumbres de Monterrey National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cumbres_de_Monterrey_National_Park"
+   },
+   {
+    "label": "Wikipedia — Sierra Madre Oriental",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Madre_Oriental"
+   },
+   {
+    "label": "Wikipedia — Hurricane Gilbert",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Gilbert"
+   },
+   {
+    "label": "Wikipedia — Hurricane Alex (2010)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hanna (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hanna_(2020)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Fernand (2019)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Fernand_(2019)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Alberto (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)"
+   },
+   {
+    "label": "Wikipedia — Fundidora Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fundidora_Park"
+   },
+   {
+    "label": "Wikipedia — Santa Lucía riverwalk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Luc%C3%ADa_riverwalk"
+   },
+   {
+    "label": "Wikipedia — Museo de Arte Contemporáneo de Monterrey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_Monterrey"
+   },
+   {
+    "label": "Wikipedia — Grutas de García",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grutas_de_Garc%C3%ADa"
+   },
+   {
+    "label": "Wikipedia — Cola de Caballo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cola_de_Caballo"
+   },
+   {
+    "label": "Wikipedia — Cabrito",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cabrito"
+   },
+   {
+    "label": "Wikipedia — Cuauhtémoc Moctezuma Brewery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Moctezuma_Brewery"
+   },
+   {
+    "label": "Wikipedia — Luis de Carvajal y de la Cueva",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Luis_de_Carvajal_y_de_la_Cueva"
+   },
+   {
+    "label": "Wikipedia — Diego de Montemayor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diego_de_Montemayor"
+   },
+   {
+    "label": "Wikipedia — Battle of Monterrey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Monterrey"
+   },
+   {
+    "label": "Wikipedia — San Pedro Garza García",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Pedro_Garza_Garc%C3%ADa"
+   },
+   {
+    "label": "Wikipedia — Guadalupe, Nuevo León",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalupe,_Nuevo_Le%C3%B3n"
+   },
+   {
+    "label": "Wikipedia — San Nicolás de los Garza",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Nicol%C3%A1s_de_los_Garza"
+   },
+   {
+    "label": "Wikipedia — Santa Catarina, Nuevo León",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Catarina,_Nuevo_Le%C3%B3n"
+   },
+   {
+    "label": "Wikipedia — Santiago, Nuevo León",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santiago,_Nuevo_Le%C3%B3n"
+   },
+   {
+    "label": "Milenio — 188 days outside the air standard in 2025 (search result)",
+    "kind": "other",
+    "url": "https://amp.milenio.com/comunidad/nuevo-leon-fueron-sucios-mas-de-la-mitad-de-dias-durante-2025"
+   },
+   {
+    "label": "ABC Noticias — Polluted days rising in Nuevo León, 5 May 2024 (search result)",
+    "kind": "other",
+    "url": "https://abcnoticias.mx/local/2024/5/5/dias-contaminados-en-nuevo-leon-van-en-aumento-observatorio-del-aire-212760.html"
+   },
+   {
+    "label": "El Congresista — Thermal inversion in Monterrey (search result)",
+    "kind": "other",
+    "url": "https://www.elcongresista.mx/politica/nacional/inversion-termica-monterrey-riesgos-salud"
+   },
+   {
+    "label": "La Jornada — Sierra de Santiago fire, 8 April 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2021/04/08/estados/025n3est"
+   },
+   {
+    "label": "Diario Libre — Sierra de Santiago fire, 31 March 2022 (search result)",
+    "kind": "other",
+    "url": "https://diariolibre.com/mundo/america-latina/2022/03/31/incendio-en-sierra-de-santiago-ha-afectado1200-hectareas/1742390"
+   },
+   {
+    "label": "Wikipedia — Nuevo León (citrus region, economy, reservoirs)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nuevo_Le%C3%B3n"
+   },
+   {
+    "label": "ABC Noticias — INECC temperature projections for Nuevo León, 8 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://abcnoticias.mx/local/2024/1/8/caera-45-menos-lluvia-durante-proximo-sexenio-206736.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:View of Monterrey (2015).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Monterrey_(2015).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, not corrected to a station, and that record is rated low. Rain is the clearest conflict: the grid gives about 475 mm a year and SMN’s 1991–2020 normal for the city observatory, about 5 km north-northeast, gives about 676 mm, some 42% more. INEGI’s range for the municipality, 500–1,000 mm, sides with the station. The observatory’s nights are also about 3 °C warmer in winter. Its daily file has two weak spots, neither used in the text. It gives 533 mm on 26 July 2020, when La Boca had about 221 mm and La Huastequita about 201 mm; that raises the July normal. It also shows zero rain on 30 June 2011, when both neighbours logged more than 110 mm, and lacks temperatures for half that year, so its 2011 zeros look like missing data. The climate is hot semi-arid (BSh) by either record. Hardiness 10a is an estimate, with the grid’s −1.2 °C just inside 9b and the observatory’s 0.8 °C well inside 10a. The cause of the rain gradient and the role of the built-up area in warm nights are inferred. Air-quality counts, inversion details, fire areas and the INECC projection rest on search results. Soil pH, risk levels, the access and cost values and the scores are editorial.",
   "climateChange": {
-   "outlook2050": "More heat-wave days; variable monsoon.",
-   "outlook2100": "Water stress dominates regional planning.",
+   "outlook2050": "Mexico’s climate institute, INECC, projects about 1.2 to 1.4 °C of extra warmth for Nuevo León by 2040 under its most moderate scenario, according to a January 2024 report in ABC Noticias. In Monterrey that would add hot days to a list that is already long, and raise demand for water in the months when the reservoirs are lowest. No downscaled projection for the city is used here.",
+   "outlook2100": "The same report gives a rise of 1.6 to 5.1 °C for 2081–2100 under INECC’s most pessimistic scenario. What happens to rain is less certain, and here it matters as much as heat: the observatory’s wettest year on file since 1996 already brought nearly four times the rain of its driest complete one.",
    "keyShifts": [
     {
-     "variable": "Urban heat",
-     "direction": "up"
+     "variable": "Days of 40 °C or more",
+     "direction": "up",
+     "note": "About 9 a year at the observatory in 1991–2020 and about 13 in 1996–2025, with 54 in 2023; years with near-complete records only."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in the grid ran about 0.5 °C warmer in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "Yearly rain",
+     "direction": "mixed",
+     "note": "The observatory measured about 402 mm in 1999, 1,515 mm in 2010, 544 mm in 2023 and 1,285 mm in 2024."
+    },
+    {
+     "variable": "Pressure on reservoirs",
+     "direction": "up",
+     "note": "Cerro Prieto fell to 1% of capacity in 2022; Alberto then lifted it from about 5% to about 58% within days in June 2024."
     }
    ],
-   "resilienceNote": "Sierra reservoirs buffer but compete with growth."
-  }
- },
- "history": {
-  "why": "A semi-arid basin at 540 m opens toward Gulf moisture while the Sierra Madre Oriental walls the west. Summer convection slams into that escarpment; winter norte fronts can still arrive near the Tropic of Cancer. Urban heat and industrial inversions make nights warmer than the surrounding thornscrub. Annual rain is only about 475 mm, so most of the year is bright, dusty, and thirsty. Chipinque, an hour uphill, is oak-pine, a different climate, which is the local relief in a single sentence. The sierra does not cool the valley floor. It only offers an exit.",
-  "immersive": "Cerro de la Silla’s saddle is the first thing the eye reads, but the skin reads heat. Monterrey’s basin floor spends long stretches with afternoon highs in the mid-30s °C, then a summer storm against the sierra that can throw hail and a flash of cool air. Winter nights near 7 °C feel like a norte, not like highland Mexico. Inversion mornings smear the skyline. The Santa Catarina channel is dry until it is not. Elevation contrast, not a sea breeze, is the escape hatch.",
-  "feel": "Monterrey feels like an industrial powerhouse built in a frying pan. Mexico's wealthiest big city spreads across a basin at the foot of the Sierra Madre Oriental, ringed by jagged limestone mountains, among them the twin-humped Cerro de la Silla, the saddle, which towers over the skyline of glass office towers, steelworks and breweries. The heat is the defining fact: summers are long and blistering, often humid, and the mountains trap the haze, while winters are mild and dry, interrupted by sudden, biting cold fronts from Texas. Late summer and autumn bring the year's rain, sometimes in torrents.",
-  "seasons": {
-   "winter": "Mild and changeable — afternoons near 23°C on most days, nights around 8°C, but every so often a cold front sweeps down from Texas and drops the temperature sharply, with grey skies, wind and drizzle. Between fronts, it is sunny and pleasant.",
-   "spring": "Hot and getting hotter — afternoons climbing from about 28°C in March to 34°C by May, with dry, dusty air, the occasional violent thunderstorm, and the long summer heat already arriving by late spring.",
-   "summer": "Blistering — afternoons near 36°C, nights around 22°C, and spells of humid heat that push the thermometer past 40°C. The mountains trap the haze, the air conditioners hum, and occasional thunderstorms bring brief relief.",
-   "autumn": "Hot then wet — September is the rainiest month, when tropical storms and hurricanes from the Gulf can unleash floods down the Santa Catarina River, before the weather cools to about 25°C by November."
+   "resilienceNote": "Water storage decides how well the city copes. Three reservoirs and the limestone aquifers of the sierra supply it, and a second aqueduct from the El Cuchillo reservoir was announced in 2022. The storms that refill the reservoirs are also the ones that flood the Santa Catarina River, so the two risks cannot be planned for separately."
   },
-  "travelerFit": "Visitors come for the dramatic mountains around the city — Cerro de la Silla, the Huasteca canyon, the García caves and Cola de Caballo waterfall — Parque Fundidora, cabrito and the city's football rivalries.",
-  "residentFit": "It suits professionals, engineers and families drawn by one of the strongest job markets in Mexico and excellent universities, and who can handle long, blistering summers, smog and traffic.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Saltillo (≈85 km W, ≈1,050 m higher)",
-    "note": "Up on the high desert beyond the mountains, Saltillo is several degrees cooler on summer afternoons, with drier air and cooler nights."
+    "id": "rain-against-the-sierra",
+    "title": "Rain against the sierra",
+    "paragraphs": [
+     "Four SMN stations tell the story in their 1991–2020 normals. La Boca, at an elevation of 460 m under the wet front of the sierra, averages about 1,079 mm of rain a year. The city observatory, at 515 m, averages about 676 mm. La Huastequita, at 720 m on the western edge of the city, gets about 412 mm, and Chupaderos del Indio, at 900 m toward Coahuila, about 269 mm. From the wettest to the driest is about 79 km.",
+     "The pattern fits humid Gulf air climbing the first high ridges and arriving drier in the valleys beyond. When Hurricane Alex broke up against the range in July 2010, the lift along its eastern side kept torrential rain falling after the storm’s centre was gone. The link between terrain and the everyday gradient is an inference here, but the measured totals are not in doubt.",
+     "The atlas grid shows about 475 mm for the central point, well below the observatory. A one-kilometre estimate in a place where rainfall changes this fast is easily out by a wide margin, so for gardens, roofs and drainage the station figure is the safer guide. Both records agree on timing: about 30% of the year’s rain falls in September."
+    ]
    },
    {
-    "label": "Chipinque (≈10 km S, ≈800 m higher)",
-    "note": "Up on the forested slopes of the Sierra Madre above the city, the park of Chipinque is cooler and greener, a refuge from the heat of the basin."
+    "id": "feast-and-famine",
+    "title": "Flood years and empty years",
+    "paragraphs": [
+     "The observatory’s daily file makes the word average look thin. In 2010 it recorded about 1,515 mm, of which about 514 mm fell from 30 June to 2 July as Hurricane Alex came inland. The next year went the other way, as two neighbouring stations with near-complete records show: La Boca fell from about 2,084 mm in 2010 to about 638 mm in 2011, and La Huastequita had about 224 mm in 2011, almost half of it on a single day, 30 June.",
+     "The same swing came back a decade later. By the summer of 2022 the Cerro Prieto reservoir held 1% of its capacity and La Boca 8%, and water was cut off for weeks in some districts. Two years later Tropical Storm Alberto brought about 392 mm to the observatory in three days, La Boca filled past its limit and opened its gates, and five people died in the metropolitan area.",
+     "Because the Santa Catarina River is dry on the surface for most of the year, its bed has been a tempting place to build. A linear park laid out there in 2007, along with sports grounds and a market, disappeared in the 2010 flood. The riverside avenues had to be rebuilt, and the bed was then left to grow back as habitat."
+    ]
+   },
+   {
+    "id": "heat-nights-and-air",
+    "title": "Hot nights and trapped air",
+    "paragraphs": [
+     "Afternoons are alike across the valley, but nights are not. The observatory, inside the continuous city, averages about 9.9 °C on January nights, while La Huastequita, about 200 m higher near the canyon mouth, averages about 5.6 °C. Height explains only part of that gap; warm walls and pavement probably add to it, though no study of the city’s heat island was consulted here.",
+     "Summer gives little rest. The observatory’s near-complete years in 1996–2025 average about 162 nights above 20 °C, against about 125 in the grid. In 2023 it logged 54 days of 40 °C or more, spread from March to September. Local reports describe thermal inversions from about October to February, when a warm layer aloft holds pollution down and the surrounding mountains block it sideways.",
+     "The trend in the air is mixed. Data from the state’s monitors, as reported by ABC Noticias, show average concentrations falling over two decades, yet more days above the Mexican health limit in 2023 than in 2022. Milenio counted 188 such days in 2025, more than half the year. Anyone sensitive to dirty air should look at recent station readings before choosing a district, and visit in autumn or winter, not only in the clearer months."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Monterrey sits at about 540 m where low, dry country meets the first high ridges of the Sierra Madre Oriental. Its summers are long and very hot, near 36 °C in the afternoon, because it is low, inland and at about 26 degrees north. Its rain depends on Gulf air and on whether a tropical storm comes far enough inland, so one year can bring three or four times as much as another. The limestone mountains shape the rest: they catch the rain to the south, leave the country to the west dry, feed the aquifers and send floods down the Santa Catarina River. In still autumn and winter weather they also help hold polluted air over the city.",
   "history": [
-   "In 1579 King Philip II of Spain granted a Portuguese-born adventurer named Luis de Carvajal y de la Cueva a vast territory in the northeast of New Spain, called the New Kingdom of León, and Carvajal brought with him settlers from Spain and Portugal, many of them conversos, Jews who had been forced to convert to Christianity. Some secretly kept their old faith. The Inquisition arrested Carvajal for failing to denounce them, and he died in prison in 1591. In December 1596 his nephew, Luis de Carvajal the Younger, his mother and several of his sisters were burned at the stake in Mexico City for practising Judaism. That same year, on 20 September 1596, Carvajal's former lieutenant, Diego de Montemayor, founded a small town beside the springs of Santa Lucía, at the foot of the Sierra Madre, and named it Monterrey.",
-   "For two centuries Monterrey was a small, isolated frontier town, threatened by floods from the Santa Catarina River and by the nomadic peoples of the north, who fought the Spanish slave raids and settlements. In September 1846, during the war with the United States, the American general Zachary Taylor attacked the city, and after three days of house-to-house fighting, its defenders surrendered. In the second half of the nineteenth century, Monterrey grew rich from trade with Texas, especially during the American Civil War, when Confederate cotton was smuggled across the border.",
-   "With the arrival of the railway in the 1880s, Monterrey became Mexico's first great industrial city. In 1890 the Cuauhtémoc brewery was founded, followed by glassworks, cement plants and, in 1900, the Fundidora, the first steelworks in Latin America. Its business families built powerful companies that still dominate the Mexican economy. The Fundidora closed in 1986, and its site is now a park, its old blast furnaces turned into a museum. Today Monterrey's metropolitan area is Mexico's second-largest, home to multinational companies, universities and a booming manufacturing industry."
+   "In the late sixteenth century the valley was the country of nomadic peoples whom the Spanish recorded under names such as Guachichiles, Borrados and Coahuiltecos. In 1579 King Philip II granted Luis de Carvajal y de la Cueva, a Portuguese-born officer from a family of Jewish converts, a vast territory to be called the New Kingdom of León. Two early settlements here, Santa Lucía and San Luis, did not last. Carvajal was accused of enslaving Indigenous people on a large scale; the Inquisition convicted him of concealing his relatives’ Judaism, and he died in a Mexico City jail in 1591. His nephew, Luis de Carvajal the Younger, was burned at the stake in 1596.",
+   "On 20 September 1596 Diego de Montemayor, Carvajal’s successor as governor, brought about forty people from Saltillo and founded Monterrey beside the springs of Santa Lucía, naming it for the viceroy, the Count of Monterrey. It stayed small for two centuries, and became the capital of the new state of Nuevo León in 1824. On 21–24 September 1846, during the United States invasion, Zachary Taylor’s army took the city from General Pedro de Ampudia after house-to-house fighting, and the Mexican force was allowed to march out under an armistice.",
+   "Railways reached Monterrey late in the nineteenth century, and industry followed fast. The Cuauhtémoc brewery opened in 1890, and the Fundidora steelworks was founded in 1900. A glass company grew out of the brewery’s need for bottles in 1909, and in 1943 a group led by the brewer Eugenio Garza Sada founded the Monterrey Institute of Technology. Factory workers built a strong tradition of strikes and mutual support across companies. The steelworks went bankrupt in 1986, but steel, cement, glass, car parts and beer still mark a metropolitan area that counted about 5.34 million people in 2020."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Steel, storms, stone",
   "deep": [
-   "In September 1988 Hurricane Gilbert dumped torrential rain on the mountains around Monterrey, and the normally dry bed of the Santa Catarina River became a raging torrent that swept away buses, cars and people. Hundreds of people died across the region. In 2010 Hurricane Alex brought similar floods, and the river, now lined with roads and parks, is a constant reminder of the danger.",
-   "The Cerro de la Silla, the saddle mountain, rises east of the city to about 1,800 m, its two peaks resembling a horse's saddle. It is the symbol of Monterrey, and hikers climb its steep trails for views over the city. To the west, the Huasteca canyon and the caves of García offer dramatic limestone landscapes within an hour's drive.",
-   "Monterrey's signature dish is cabrito, young goat roasted slowly over coals, a tradition that some trace to the Sephardic conversos who settled the region. The city is also famous for its carne asada, eaten at weekend barbecues, and for its beer, brewed in the city since the nineteenth century.",
-   "Monterrey's heat comes from its position in a low basin, far from the sea, shielded by mountains. In summer the air stagnates, and haze and pollution are trapped against the mountains, making Monterrey one of the most polluted cities in Mexico. The same mountains, though, offer relief: the forested heights of Chipinque are only a short drive from the city centre."
+   "The Fundidora was the first iron and steel foundry in Latin America, and for years the most important in the region. After it failed in 1986 the state expropriated the land, kept the historic structures and opened a park in 2001. It now covers 144 ha, with 27 large industrial structures and 127 pieces of steelmaking machinery. The canal walk of Santa Lucía, finished in 2007, ends there; it begins near the springs where the city was founded.",
+   "The Cerro de la Silla, the saddle hill, is the city’s emblem. It has four peaks, and the northern one is the highest at 1,820 m. A cable car opened on its north side on 2 June 1961 and closed the same day, after an accident that killed five people, among them its designer, Jesús Fernández. Only the upper station remains. The mountain became a protected natural monument in 1991.",
+   "The mountains around the city are folded limestone and shale, much of it laid down under a Cretaceous sea. Water has dissolved the limestone into caves, underground rivers and aquifers, and those aquifers are one of Monterrey’s main water sources. The García caves, found in 1843, still show marine fossils in their walls. President Lázaro Cárdenas made the range a national park in 1939, partly to protect it from the growing city.",
+   "Cabrito, kid goat, is the dish most tied to Monterrey and Nuevo León, and is usually traced to the Spanish cooking of the founders. In the best-known version, al pastor, the whole animal is opened flat on a spit and roasted slowly beside glowing embers with little or no seasoning. INEGI’s municipal compendium lists it first among local foods, with flour tortillas and grilled meats, and names beer as the local drink."
   ]
  },
  "hero": {
   "file": "View of Monterrey (2015).jpg",
-  "alt": "Cerro de la Silla rising above Monterrey"
+  "alt": "Cerro de la Silla rising above Monterrey, 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 36 °C, about 95 days above 35 °C, winter afternoons near 23 °C, about 475 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 36.1; daysAbove35C 95.4; winter meanHighC 22.9; annual precipMm 474.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March about 28 °C to May 34 °C; spring rain 59 mm; June and July about 64 mm each; September about 141 mm; November about 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 28.4, May 34.2, Nov 25.1; precipMm Jun 64.6, Jul 64.3, Sep 140.9; spring 59.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 338 frost-free days, 4,671 growing degree days, dry spell about 79 days, coldest night −1.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 338; growingDegreeDaysBase10C 4671; longestDrySpellDays 78.6; coldestNightOfAnAverageYearC -1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Saltillo: summer afternoons about 30 °C, about three nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "saltillo-mx: summer meanHighC 29.6; nightsAbove20C 3.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Cuatro Ciénegas: summer near 36 °C, about 224 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "cuatrocienegas-mx: summer meanHighC 36.3; annual precipMm 224",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Observatory normal about 676 mm, 198 mm in September, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19052.txt",
+    "quote": "PRECIPITACIÓN NORMAL 19.7 16.1 27.4 35 57.9 59.8 73.7 69.5 197.9 62.1 35.5 20.9 675.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "La Boca normal about 1,079 mm at 460 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19069.txt",
+    "quote": "NORMAL 23.3 23.2 37.5 46.5 72.1 115.2 114.7 138.4 324.5 118.2 37.6 28.1 1079.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "La Huastequita normal about 412 mm at 720 m; January nights 5.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19096.txt",
+    "quote": "NORMAL 6.4 5.5 12.4 13 22.9 44.8 56.8 53 133.7 45.5 8.7 9.3 412",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Chupaderos del Indio normal about 269 mm at 900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19165.txt",
+    "quote": "NORMAL 11.2 8 9.8 9.2 22.9 20.8 44.8 22.8 66.3 19.6 20.1 13.6 269.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Laguna de Sánchez: about 785 mm, annual mean 14.8 °C, 1,879 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/nl/nor9120_19033.txt",
+    "quote": "NORMAL 26.6 14.4 25.7 29.2 65.4 80.6 93.9 120.2 213.1 72.4 27.7 15.5 784.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 46 °C on 2 May 2002; −8 °C on 25 December 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/nl/medex19052.txt",
+    "quote": "MAY 1951 2026 66 46 02/05/2002",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Alex: about 514 mm in three days at the observatory",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19052.txt",
+    "quote": "2010-06-30 95.8 NULO 26 23.4; 2010-07-01 332.1 NULO 25 22; 2010-07-02 86.3 NULO 27.6 22.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Alberto: about 392 mm from 19 to 21 June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19052.txt",
+    "quote": "2024-06-19 158 NULO 31 25.5; 2024-06-20 159.2 NULO 26 23; 2024-06-21 74.6 12.6 29 22",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 13 days of 40 °C or more a year in 1996–2025, 54 in 2023 (counted from the daily rows; 26 near-complete years; one row quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19052.txt",
+    "quote": "2023-06-21 0 8.87 45 28",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "La Huastequita about 224 mm in 2011 (sum of 364 daily rows: 224.0; one row quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19096.txt",
+    "quote": "2011-06-30 110 NULO 25 21",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "La Boca about 2,084 mm in 2010 and 638 mm in 2011 (sums of complete daily rows: 2084.1 and 637.7; two rows quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/nl/dia19069.txt",
+    "quote": "2010-07-01 389.3 NULO 25 23; 2011-06-30 116.6 NULO 24 22.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Gilbert in 1988: river overflowed, over 100 deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey",
+    "quote": "the previously dry Santa Catarina River overflowed, causing over 100 deaths and economic damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2022: weeks of cuts, six hours a day, Cerro Prieto 1%, La Boca 8%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey",
+    "quote": "Cerro Prieto Reservoir dropped to 1% of its capacity and La Boca Reservoir dropped to 8%",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Alberto killed five in the metropolitan area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+    "quote": "Five deaths occurred in Nuevo León as a result of Alberto, all associated with flooding and storm-related hazards in the Monterrey metropolitan area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Cerro Prieto rose from about 5% to about 58%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+    "quote": "El Cuchillo had reached approximately 85% capacity and Cerro Prieto about 58%",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hanna flooded streets and cut power on 26 July 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hanna_(2020)",
+    "quote": "Electrical power was cut in large sections of Monterrey and neighboring areas",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "5,000 families evacuated from high districts before Alex",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)",
+    "quote": "5,000 families in the highlands of the city",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lift along the range kept rain falling after Alex’s centre was gone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Alex_(2010)",
+    "quote": "the interaction with the mountain range caused orographic lift on the eastern side of the storm after the low-level circulation center had ceased to exist",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The 2007 linear park disappeared; avenues rebuilt; no more building on the bed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Catarina_River_(Mexico)",
+    "quote": "The 2007 linear park disappeared completely, along with other sports facilities and the market under the Puente del Papa",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Airport: 15.6 million passengers in 2025, fourth in Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey_International_Airport",
+    "quote": "In 2025, it served over 15.6 million passengers, making it the fourth busiest airport in Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "University Hospital with a high-level trauma unit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey",
+    "quote": "runs the public University Hospital, with a high-level shock-trauma unit",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals",
+    "claim": "Greater Monterrey about 5.34 million in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monterrey_metropolitan_area",
+    "quote": "with an estimated 5,341,177 inhabitants as of 2020",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.costPressure",
+    "claim": "Nuevo León’s output per person is third-highest among states",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nuevo_Le%C3%B3n",
+    "quote": "it stands as the third-highest among Mexican states",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Citrícola region municipalities and orange share",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nuevo_Le%C3%B3n",
+    "quote": "in the Citrícola region, which comprises the municipalities of Allende, General Terán, Hualahuises, Linares, Montemorelos, and Rayones",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Leptosol 24%, Phaeozem 7.5%, Calcisol 3.5%; no soil type for about 65%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/19/19039.pdf",
+    "quote": "No aplicable (64.8), Leptosol (24.0%), Phaeozem (7.5%), Calcisol (3.5%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cable car opened and closed on 2 June 1961 after five deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_de_la_Silla",
+    "quote": "was also the day of its closure, as an accident killed five people, including the engineer Jesús Fernández, its designer",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Karst aquifers are a main water source; García caves found in 1843",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumbres_de_Monterrey_National_Park",
+    "quote": "which provide one of the primary sources of water for the city of Monterrey",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Fundidora: first foundry in Latin America; park of 144 ha opened 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fundidora_Park",
+    "quote": "the first steel and iron foundry in Latin America, and, for many years, the most important one in the region",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 20 September 1596 with forty people from Saltillo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Montemayor",
+    "quote": "Montemayor brought forty people with him from Saltillo to populate Monterrey",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Carvajal’s conviction and death in jail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Luis_de_Carvajal_y_de_la_Cueva",
+    "quote": "only the charge of concealing that his relatives secretly practiced Judaism was upheld",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Battle of 21–24 September 1846 and armistice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Monterrey",
+    "quote": "The battle ended with both sides negotiating a two-month armistice",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "188 days over the standard in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.milenio.com/comunidad/nuevo-leon-fueron-sucios-mas-de-la-mitad-de-dias-durante-2025",
+    "quote": "registran 188 días fuera de la norma",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "March 2021 fire: more than 8,500 ha over 16 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.jornada.com.mx/2021/04/08/estados/025n3est",
+    "quote": "duró 16 días y consumió más de 8 mil 500 hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "INECC: 1.2 to 1.4 °C by 2040 in the moderate scenario; 1.6 to 5.1 °C in 2081–2100",
+    "verdict": "supported",
+    "sourceUrl": "https://abcnoticias.mx/local/2024/1/8/caera-45-menos-lluvia-durante-proximo-sexenio-206736.html",
+    "quote": "en el escenario más moderado la temperatura en Nuevo León podría subir entre 1.2 y 1.4 grados",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Montemayor’s founding was the third attempt, after Santa Lucía and San Luis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Montemayor",
+    "quote": "Montemayor's founding was the third effort",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive; place.risks.drought; profile.climateChange.keyShifts[2]; profile.climateChange.outlook2100; profile.deepSections[1]; history.why",
+    "was": "The observatory measured only about 177 mm in 2011; years differ by a factor of eight",
+    "now": "402 mm in 1999 against 1,515 mm in 2010; the 2011 drought is given from La Huastequita and La Boca; three to four times",
+    "why": "The 2011 file shows zero rain on 30 June 2011, when both neighbours logged over 110 mm, and lacks half the year’s temperatures: the zeros look like missing data"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "La Boca about 35 km southeast; Chupaderos about 49 km",
+    "now": "About 34 km south-southeast; about 50 km",
+    "why": "Recomputed from station coordinates: 34.2 km at 147°, 49.5 km"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Observatory about 5.5 km away; 533 mm not confirmed",
+    "now": "About 5 km; neighbours’ 221 and 201 mm that day are given, and the 2011 gap is explained",
+    "why": "Recomputed (5.3 km) and compared with neighbouring daily files"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "was": "San Nicolás about 7 km",
+    "now": "About 8 km",
+    "why": "7.8 km from the published coordinates"
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "No soil mapped because the ground is built over",
+    "now": "No soil type for about 65%, much of it built over",
+    "why": "INEGI gives 64.8% not applicable but only 43% urban"
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "The city’s deadliest natural hazard",
+    "now": "Flash floods have killed people here again and again",
+    "why": "No source states the superlative"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "About 8,500 ha, inside the national park, cited to 30 March 2021",
+    "now": "More than 8,500 ha over 16 days, La Jornada of 8 April 2021; the 2022 figure is attributed to Diario Libre",
+    "why": "The later report gives the final figure"
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "A 2018 state congress text listing citrus towns",
+    "now": "The Citrícola region’s six municipalities and orange share",
+    "why": "Replaced a search result with an opened page"
+   },
+   {
+    "field": "place.liveSignals.note (access and cost)",
+    "was": "Cost reason rested on a press home-price figure",
+    "now": "Cost reason is the state’s output per person and San Pedro’s wealth; access value of 8 kept, with airport, hospitals and population checked",
+    "why": "A cost figure from a snippet could not be repeated; the access facts are sourced"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "INECC projects 1.2 to 1.4 °C by 2040",
+    "now": "The same, under its most moderate scenario",
+    "why": "The report ties the figure to that scenario"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "A first settlement here, San Luis, did not last.",
+    "now": "Two early settlements here, Santa Lucía and San Luis, did not last.",
+    "why": "San Luis was the second attempt; Alberto del Canto’s Santa Lucía came before it."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 19 km from downtown",
+    "now": "about 10 km south-southwest of the centre",
+    "why": "The 19 km figure is not on the opened page; the ridge is about 10.6 km from the city point by coordinates."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "another burned about 1,200 ha there in March 2022, according to Diario Libre.",
+    "now": "another had burned about 1,200 ha there by 31 March 2022, according to Diario Libre.",
+    "why": "The 1,200 ha is a count made while the fire was still burning, not a final area."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "La Boca, at 460 m below the wet front of the sierra,",
+    "now": "La Boca, at an elevation of 460 m under the wet front of the sierra,",
+    "why": "The wording could be read as 460 m lower than the front."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke; profile.deepSections[2]",
+    "claim": "Fine-particle levels fell about 37% between 2005 and 2023",
+    "why": "The figure could not be found again; only the direction of change was confirmed"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Home prices up about 9.4% in 2025, against 8.7% nationally",
+    "why": "Cost fact resting only on a search result"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The state publishes readings by station",
+    "why": "No source opened; replaced with plain advice"
+   }
+  ]
  }
 }

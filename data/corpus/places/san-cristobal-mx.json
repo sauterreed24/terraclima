@@ -11,22 +11,22 @@
   "lat": 16.737,
   "lon": -92.6376,
   "elevationM": 2200,
-  "reliefContext": "Highland basin in the Chiapas Plateau; surrounded by cloud-forest ridges at 2400–2800 m.",
-  "biome": "Montane pine-oak with cloud-forest fringe",
+  "reliefContext": "The city lies in a small valley in the Chiapas Highlands, ringed by hills that include Huitepec, a volcanic dome of 2,761 m whose summit is about 3.6 km west-northwest of the centre. INEGI maps the municipality as mostly high sierra, with land from 800 m to 2,800 m. The valley is described as a closed water basin.",
+  "biome": "Pine–oak forest, with cloud-forest variants on the wetter slopes, much of it cleared around the city",
   "koppen": "Cwb",
   "archetypes": [
    "eternal-spring-highland",
    "cloud-forest",
-   "basin-inversion"
+   "limestone-karst"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "orographic-lift",
    "cold-air-drainage"
   ],
-  "summaryShort": "A highland basin in Chiapas where tropical latitude meets cool highland climate — mist-draped mornings and crisp nights year-round.",
-  "summaryImmersive": "San Cristóbal sits at 2200 m in a high basin surrounded by cloud-forest ridges that rise another 600 m. At a latitude of 17°N, it should be sweltering — but altitude transforms everything. July afternoons rarely reach 23°C; January mornings can hover near freezing. Mornings frequently emerge from a low stratus deck, the surrounding ridges cloud-wrapped, the basin floor slowly lighting as the fog lifts. The local climate is further shaped by cold-air pooling: calm clear winter nights can bring the basin floor close to 1°C on the coldest night of the year while ridges just 200 m above stay mild. A remarkable number of the world's 'eternal spring' lists miss San Cristóbal because its spring is cooler, stranger, and cloudier than the Cuernavaca archetype — more Scottish highland than Mediterranean.",
-  "whyDistinct": "2200 m elevation at subtropical latitude, in a closed basin, bordered by cloud-forest ridges, produces a genuinely cool tropical highland climate with strong diurnal variability.",
+  "summaryShort": "A highland city in a small Chiapas valley, where 2,200 m of height turns tropical latitude into mild afternoons, cold winter mornings and a long wet season.",
+  "summaryImmersive": "On many dry-season mornings San Cristóbal wakes in fog, which usually clears as the day warms. The city sits near 17°N, well inside the tropics, but at an elevation of about 2,200 m, and height sets the terms. Afternoons average about 22 °C in January and 25 °C in April, the warmest month; January nights average near 7 °C, and low ground in the valley has frost in most winters. Rain comes mostly from May to October. The climate record used here gives about 883 mm a year; the La Cabaña station on the valley’s south side averages about 1,153 mm. Red-tiled streets, Tzotzil and Tzeltal markets, and pine–oak hills fill the bowl. The same enclosed floor is why the Amarillo and Fogótico rivers flood neighbourhoods, and why springs, wetlands and hillsides matter so much here.",
+  "whyDistinct": "Three things meet here: tropical latitude, about 2,200 m of height, and a valley closed in by hills. Height makes afternoons about 8 to 11 °C cooler, depending on the month, than in Tuxtla Gutiérrez, about 51 km west in the lowlands. The valley floor then adds its own detail. On the 1,811 nights from 2005 to 2011 when two stations about 4 km apart both reported, La Cabaña froze on 27 and the city station on 13, though their average lows were the same. Cold air settling on low ground is a likely reason, though that is inferred from terrain and not measured.",
   "climate": {
    "tempHighC": [
     19.1,
@@ -101,96 +101,106 @@
    "annualPrecipMm": 1248,
    "frostFreeDays": 320,
    "gdd10": 3200,
-   "hardinessZone": "10a equiv.",
+   "hardinessZone": "10a equivalent (estimate)",
    "chillHours": 250,
    "diurnalSummerC": 11,
    "diurnalWinterC": 17
   },
   "soil": {
-   "texture": "Andisol on volcanic substrate; deep forest loams on ridges",
+   "texture": "Mainly Alisols and Luvisols, clay-enriched forest soils, with thin Leptosols, over limestone and some volcanic rock",
    "drainage": "moderate",
    "phRange": [
     5.4,
     6.4
    ],
-   "organicMatterPct": [
-    4,
-    10
-   ],
-   "waterHolding": "high"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium lists Alisol on about 46% of the municipality, Luvisol on 35% and thin Leptosol on 10%, over bedrock that is 82% limestone with some volcanic rock, and alluvium on the valley floor. It rates about 70% of the land unsuitable for farming. No published pH was found: the 5.4–6.4 range, drainage and water holding are editor’s estimates, so test your own plot."
   },
   "growability": {
    "score": 72,
+   "hardinessZone": "10a equivalent (estimate)",
    "growsWell": [
-    "Maize",
-    "Beans",
-    "Potatoes",
-    "Cold-tolerant tree fruit (apples, pears)",
-    "Stone fruit at mid-slope",
-    "Flowers",
-    "Herbs"
+    "Maize, beans and squash sown with the rains",
+    "Cabbage",
+    "Cut flowers, as grown at Zinacantán",
+    "Cool-season greens, with water in the dry months"
    ],
    "tricky": [
-    "Tropical-lowland crops (too cool)",
-    "Heat-loving vegetables"
+    "Coffee and other frost-tender crops on the valley floor: highland coffee grows lower, at about 1,200 to 1,700 m",
+    "Heat-loving vegetables, since no month’s afternoons average above about 25 °C",
+    "Anything unwatered from November to April",
+    "Tender plants in low spots, where La Cabaña station has recorded −5 °C or below in November, January, February and March"
    ],
-   "orchard": "Cold-tolerant apple and pear varieties succeed on surrounding slopes.",
-   "homeGarden": "A year-round garden climate, but cold-season greenhouses extend cropping into winter."
+   "orchard": "Plan a home orchard here, not a commercial one. Tenejapa, about 16 km northeast, sells mandarins as a cash crop, and coffee grows on the flanks of the highlands. Winters are cool but short of steady cold, so fruit that needs long chill is a gamble.",
+   "homeGarden": "The climate record shows almost no frost, about 0.3 nights a year, but La Cabaña station on the valley’s south side logged about 16 freezing nights a year in 1991–1999 about 5 a year in 2000–2010, and two or three a year since. Keep covers ready from November to March on low ground. With about 2,380 growing degree days (base 10 °C), growth is slow and steady, and winter beds need watering: only about 70 mm falls from November to March."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "San Cristóbal was among the municipalities hit in April 2018, when fires set by people burned more than 3,000 ha across Chiapas. Fires are also one of the causes given for the loss of forest on the hills around the city."
    },
    "flood": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Saturated wet-season soils + convective storms."
+    "note": "The Amarillo and Fogótico rivers damaged many neighbourhoods during the rains of Hurricane Eta in November 2020. Press reports describe floods and damage in several neighbourhoods in late May 2025, and flooded streets with trapped vehicles on 27 July 2026."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 66 days. Of the city’s 25 springs, deforestation has dried up seven and left twelve flowing only in the rainy season, so a weak wet season reaches the taps."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages no days above 35 °C, and La Cabaña station’s highest reading in 1991–2020 was 33.5 °C, in July 2002 and December 2009."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "Cold is brief but real in unheated houses: La Cabaña station fell to −7.5 °C on 6 March 1991, and the coldest night of an average year is near 1 °C in the grid record. The station’s mean low rose from 8.1 °C (1961–1990) to 8.8 °C (1991–2020)."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Many homes burn firewood on cold nights, which leaves the city smelling of smoke, though fewer do than two decades ago. Fires in the dry months add to it. No public air-quality series was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "La Cabaña station measured 105 mm on 4 October 2005 and 525.8 mm in September 1998. Rain from Hurricane Eta and a cold front destroyed more than 2,000 homes across the Chiapas highlands in November 2020."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In September 2010 a slope gave way in La Almolonguilla and swept away an empty house; civil groups blamed the Salsipuedes quarries. About 80% of the surrounding hills’ forest has been lost, and slopes on Huitepec reach a 60% gradient, so check what stands above any hillside lot. No recent local count of slides was found, so the level is an editor’s judgement."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in the highlands at an elevation of about 2,200 m; there is no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 100,
-    "summerHighDeltaC": -8,
-    "note": "vs lowland Tuxtla Gutiérrez — highland is dramatically cooler."
+    "radiusKm": 60,
+    "summerHighDeltaC": -9,
+    "note": "Against Tuxtla Gutiérrez, about 51 km west at an elevation of 543 m, where June to August afternoons average about 32.5 °C (SMN normals, 1991–2020)."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Tuxtla Gutiérrez (500 m)",
-    "note": "Hot humid tropical; afternoons routinely over 32°C."
+    "label": "Tuxtla Gutiérrez",
+    "note": "About 51 km west in the lowland Central Valley, at an elevation of 543 m at its SMN station: April afternoons average 35.9 °C and January nights 16.8 °C (1991–2020 normals), with about 1,001 mm of rain a year. It is the state capital."
    },
    {
-    "label": "Montebello lakes district",
-    "note": "Slightly lower; similar character, different setting."
+    "placeId": "palenque-mx",
+    "label": "Palenque",
+    "note": "About 104 km northeast, down in the wet lowlands: its station-corrected record has May afternoons near 35 °C, January nights near 19 °C and about 2,354 mm of rain a year, more than two and a half times San Cristóbal’s."
+   },
+   {
+    "label": "Lagunas de Montebello National Park",
+    "note": "About 122 km southeast near the Guatemalan border, between 1,500 m and 1,800 m: 59 lakes set in pine forest, about three hours by road through Comitán."
    }
   ],
   "scores": {
@@ -202,142 +212,910 @@
    "tradeoff": 42
   },
   "liveSignals": {
-   "costPressure": 24,
-   "accessFriction": 38,
-   "note": "Cool-highland Chiapas cost-of-living remains low; political tensions surface periodically, and Tuxtla airport is a 70-minute drive.",
+   "costPressure": 30,
+   "accessFriction": 30,
+   "note": "A city of 183,509 people in 2020 and the centre of trade and services for the highlands. Its public hospitals include the Hospital de las Culturas, a general hospital, a women’s hospital, and hospitals run by the IMSS and ISSSTE systems. The nearest scheduled airport is Tuxtla Gutiérrez’s, about 45 km west-southwest in a straight line; it handled 1,708,535 passengers in 2025. Tuxtla itself is 80 km by Highway 190. The city’s own airport closed in 2010. The cost figure is an editor’s estimate within Mexico: the surrounding highlands are officially rated highly marginalised, but tourism and foreign residents add demand in the centre, and no rent survey was found. Water supply has been cut in some neighbourhoods; in May 2025 the Mexico Daily Post reported that a land dispute had left more than 10,000 residents of Cuxtitali and Las Delicias without it.",
    "sources": [
     {
-     "label": "INEGI — San Cristóbal de las Casas urban profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — San Cristóbal de las Casas (population, highway, former airport, economy)",
+     "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
     },
     {
-     "label": "INECC — Chiapas highland climate vulnerability assessment",
-     "url": "https://www.gob.mx/inecc"
+     "label": "Wikipedia — Ángel Albino Corzo International Airport (area served, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Albino_Corzo_International_Airport"
+    },
+    {
+     "label": "Mexico Daily Post — Residents without water in an agrarian conflict, May 2025 (search result)",
+     "url": "https://mexicodailypost.news/2025/05/14/more-than-10000-residents-of-san-cristobal-are-without-water-due-to-agrarian-conflict"
+    },
+    {
+     "label": "Wikipedia (Spanish) — San Cristóbal de las Casas (public hospitals, airport)",
+     "url": "https://es.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
     }
    ]
   },
   "relocationFit": [
-   "creatives",
    "cool-climate seekers in the tropics",
-   "cultural immersion"
+   "craft and textile workers",
+   "people learning or working in Tzotzil or Tzeltal",
+   "small-city life with museums and markets"
   ],
   "travelFit": [
-   "Maya culture",
-   "cloud-forest hikes",
-   "weaving villages"
+   "Maya textiles and markets",
+   "highland villages",
+   "colonial churches",
+   "caves and pine–oak forest"
   ],
-  "whoWouldLove": "Those drawn to cool highlands, mist, and Mesoamerican cultural depth.",
-  "whoMightNot": "Heat-seekers; rainy-season-averse travelers.",
-  "confidence": "high"
+  "whoWouldLove": "People who like afternoons in the low to mid twenties all year, cold mornings, a walkable old centre, and a city where Tzotzil and Tzeltal life is part of every market day.",
+  "whoMightNot": "Anyone who wants warm evenings, a heated house as standard or a dry summer, and anyone uneasy about flooding on low streets, patchy water supply, protests, or reports of cartel activity in Chiapas.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "San Cristóbal de las Casas",
+    "role": "hub",
+    "population": "183,509 (2020)",
+    "note": "The largest city of the Chiapas Highlands and their trading centre, known in Tzotzil as Jovel. It was the state capital until 1892."
+   },
+   {
+    "name": "San Juan Chamula",
+    "role": "town",
+    "population": "3,329 (2010)",
+    "note": "Tzotzil town about 7 km northwest, seat of a municipality of 76,941 people in 2010 that keeps its own police. Maize, beans and squash are its main crops."
+   },
+   {
+    "name": "Zinacantán",
+    "role": "town",
+    "population": "5,575 (2020)",
+    "note": "Tzotzil town about 8 km west-northwest, a trading community before the Spanish came. The Pan-American Highway let its growers take maize and flowers to market."
+   },
+   {
+    "name": "Tenejapa",
+    "role": "town",
+    "population": "1,998 (2010)",
+    "note": "About 16 km northeast, seat of a municipality of 40,268 people in 2010, in a region where Tzeltal and Tzotzil are the main rural languages."
+   },
+   {
+    "name": "Teopisca",
+    "role": "town",
+    "population": "16,240 (2010)",
+    "note": "About 25 km southeast; its municipality borders San Cristóbal’s and grew from 26,996 people in 2005 to 37,607 in 2010."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Casa Na Bolom",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The former home of the archaeologist Frans Blom and the photographer Gertrude Duby Blom, bought in 1950 and now a museum, library, hotel and research centre just northeast of the old centre, with a botanical garden behind it."
+   },
+   {
+    "label": "See the Santo Domingo church and craft market",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A Baroque stucco front and gilded altarpieces, with a large open-air craft market outside. The complex also holds a museum of highland textiles and a weavers’ shop, Sna Jolobil."
+   },
+   {
+    "label": "Look at amber in the La Merced monastery",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Mercedarian monastery founded in 1537 later served as barracks and as the city jail; since 2000 it has housed the amber museum, with more than 300 pieces. Chiapas amber comes from Simojovel, to the north."
+   },
+   {
+    "label": "Walk in the forest on Huitepec",
+    "kind": "trail",
+    "season": "dry season",
+    "note": "Pronatura México set up a reserve of about 135 ha on the volcano’s eastern slope in 1986, in oak, pine–oak and cloud forest; a Zapatista community reserve of 102 ha followed in 2007. Ask locally about access before you go."
+   },
+   {
+    "label": "Go into the Rancho Nuevo cave",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "One of the limestone caves in the mountains off Highway 190 towards Comitán. A lit path runs about 750 m inside, with campsites and horse riding nearby."
+   },
+   {
+    "label": "Visit the church at San Juan Chamula",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "People pray among candles on a floor covered in pine needles, in a practice that joins Maya and Catholic belief. Photography inside is forbidden, and the rule is enforced."
+   },
+   {
+    "label": "Climb to the Cerro de Guadalupe church",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "Seventy-nine steps lead to an 1834 church whose forecourt looks over the city and the hills that enclose the valley."
+   }
+  ]
  },
  "experience": {
-  "feel": "San Cristóbal feels less like tropical Mexico than a Scottish highland that wandered south. At 2,200 m the basin wakes under a low stratus deck most mornings, the cloud-forest ridges wrapped in mist, and even July afternoons rarely top 23°C — a cooler, stranger 'eternal spring' than the postcard version.",
+  "feel": "Mild by day, cold by night. Afternoons stay between about 21 and 25 °C in every month of the climate record, while January mornings average near 7 °C and low ground can freeze. Humidity is high all year, and an unheated house feels colder than the numbers suggest.",
   "seasons": {
-   "winter": "Clear, calm nights drain cold air onto the basin floor, dropping mornings near freezing while the ridges above stay milder — then afternoons recover to a bright, woodsmoke-scented 22°C.",
-   "spring": "The warmest, driest window — afternoons near 24°C, mornings still crisp, and the dry-season light at its sharpest before the rains gather in May.",
-   "summer": "Cool and wet: mist-draped mornings burn off slowly, afternoons hold near 23°C, and heavy highland rains build daily over the surrounding cloud forest.",
-   "autumn": "September is the wettest month before the skies begin to clear — mild afternoons near 22°C, saturated green ridges, and lengthening, crisp nights as the dry season returns."
+   "winter": "Afternoons near 22 °C and nights near 7 °C, a swing of about 15 °C. Only about 30 mm of rain falls from December to February, yet fog is common in the mornings and usually clears by day. Woodsmoke hangs around on the coldest nights.",
+   "spring": "The warmest stretch, with April afternoons near 25 °C and nights near 10 °C. March and early April are dry, and fires can burn in the hills. The rains build in May, which brings about 73 mm.",
+   "summer": "Afternoons near 24 °C and nights near 12 °C. June is wet, about 179 mm, July eases to about 109 mm, and August picks up again. La Cabaña station counts rain on 14 to 19 days in each of these months (1991–2020).",
+   "autumn": "September is the wettest month, about 191 mm, when rivers and drains are most likely to fail. October still brings about 102 mm; by November the total is near 36 mm and nights drop below 9 °C."
   },
-  "travelerFit": "Visitors come for the colonial highland streets, Tzotzil and Tzeltal Maya markets and villages, and the cool cloud-forest country of the Chiapas plateau.",
-  "residentFit": "It rewards travelers-turned-residents who love cool, misty highland air, a deep Indigenous cultural fabric, and a slower, layered mountain-town life.",
-  "texture": "A cool, characterful place to settle that asks for some adjustment: the things to weigh are chilly, often-unheated mornings, a long damp wet season, and the realities of a small highland city far from major services."
+  "travelerFit": "Visitors come for the old centre, the Santo Domingo market, amber and textile museums, and the Tzotzil towns of Chamula and Zinacantán. The dry months, November to April, suit walking best; bring warm clothes for the nights.",
+  "residentFit": "It suits people who prefer cool air to heat, want a small city with markets and museums, and are ready to store water, dry out a damp house and follow local politics.",
+  "texture": "The setting that keeps the city cool also hems it in. Rivers flood a floor that has filled with houses, wetlands that supply the water are being built over, and quarries have cut into the hills. Politics is close at hand too: protests outside the city hall are fairly frequent."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — San Cristóbal station",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the San Cristóbal station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily MXM00076845, 1.5 km away, 19 overlapping years.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 7087 La Cabaña",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "note": "Mean high 22.1 °C, mean low 8.8 °C, rain about 1,153 mm a year; daily extremes.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07087.txt"
    },
    {
-    "label": "INECC vulnerability assessments (Chiapas highland)",
-    "kind": "inecc",
-    "url": "https://www.gob.mx/inecc"
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 7087 La Cabaña",
+    "kind": "smn",
+    "note": "Mean high 21.3 °C, mean low 8.1 °C, rain about 1,042 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/chis/nor6190_07087.txt"
    },
    {
-    "label": "WorldClim 2.1",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 7202 Tuxtla Gutiérrez (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07202.txt"
    },
    {
-    "label": "Atlas Nacional de Riesgos — Chiapas hazard context",
-    "kind": "atlas-riesgos",
-    "url": "https://www.atlasnacionalderiesgos.gob.mx/"
+    "label": "NOAA NCEI — GHCN-Daily, San Cristóbal de las Casas (MXM00076845)",
+    "kind": "noaa",
+    "note": "Source of the count of freezing nights, 2005–2024; the series has gaps.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076845.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, La Cabaña (MXN00007087)",
+    "kind": "noaa",
+    "note": "Source of the freezing nights, 1991–2011; the series has gaps.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00007087.csv"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, San Cristóbal de las Casas",
+    "kind": "inegi",
+    "note": "Relief, climate, bedrock, soils and land use.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/07/07078.pdf"
+   },
+   {
+    "label": "Wikipedia — San Cristóbal de las Casas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
+   },
+   {
+    "label": "Wikipedia — Chiapas Highlands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chiapas_Highlands"
+   },
+   {
+    "label": "Wikipedia — Chiapas (state: history, geology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chiapas"
+   },
+   {
+    "label": "Wikipedia — Huitepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huitepec"
+   },
+   {
+    "label": "Wikipedia — Chamula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chamula"
+   },
+   {
+    "label": "Wikipedia — Zinacantán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zinacant%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Tenejapa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tenejapa"
+   },
+   {
+    "label": "Wikipedia — Teopisca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teopisca"
+   },
+   {
+    "label": "Wikipedia — Tuxtla Gutiérrez",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez"
+   },
+   {
+    "label": "Wikipedia — Ángel Albino Corzo International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Albino_Corzo_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Lagunas de Montebello National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lagunas_de_Montebello_National_Park"
+   },
+   {
+    "label": "Wikipedia — Palenque (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palenque"
+   },
+   {
+    "label": "Wikipedia — Hurricane Eta (Mexico section)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Eta"
+   },
+   {
+    "label": "Wikipedia — Pink-headed warbler",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pink-headed_warbler"
+   },
+   {
+    "label": "Wikipedia — Casa Na Bolom",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Na_Bolom"
+   },
+   {
+    "label": "Wikipedia — Zapatista uprising",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zapatista_uprising"
+   },
+   {
+    "label": "Wikipedia — Rebel Zapatista Autonomous Municipalities",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rebel_Zapatista_Autonomous_Municipalities"
+   },
+   {
+    "label": "Wikipedia — Diego de Mazariegos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diego_de_Mazariegos"
+   },
+   {
+    "label": "Wikipedia — Bartolomé de las Casas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Science News — Warming is chasing cloud forests steadily uphill (search result)",
+    "kind": "other",
+    "url": "https://www.sciencenews.org/article/warming-shrink-cloud-forests"
+   },
+   {
+    "label": "Expansión — Fires set by people burn more than 3,000 ha in Chiapas, 18 April 2018 (search result)",
+    "kind": "other",
+    "url": "https://expansion.mx/nacional/2018/04/18/incendios-provocados-por-personas-arrasan-mas-de-3-000-hectareas-en-chiapas"
+   },
+   {
+    "label": "El Imparcial — Floods and damage in San Cristóbal, 28 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/mexico/2025/05/28/inundaciones-y-danos-severos-dejan-lluvias-en-san-cristobal-de-las-casas/"
+   },
+   {
+    "label": "Meteored — Severe floods in San Cristóbal, July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.meteored.mx/noticias/prediccion/inundaciones-en-san-cristobal-de-las-casas-chiapas-causan-caos-vial-y-danos-a-infrestructuras.html"
+   },
+   {
+    "label": "IMEZINAL, UNAM — Civil groups’ statement on the Salsipuedes quarries, 2010 (search result)",
+    "kind": "other",
+    "url": "https://www.imezinal.unam.mx/docs/1589.pdf"
+   },
+   {
+    "label": "Mongabay Latam — Citizens defend the last wetlands of San Cristóbal, February 2022 (search result)",
+    "kind": "other",
+    "url": "https://es.mongabay.com/2022/02/mexico-la-defensa-ciudadana-de-los-ultimos-humedales-de-san-cristobal-de-las-casas/"
+   },
+   {
+    "label": "Mexico Daily Post — Residents without water in an agrarian conflict, May 2025 (search result)",
+    "kind": "other",
+    "url": "https://mexicodailypost.news/2025/05/14/more-than-10000-residents-of-san-cristobal-are-without-water-due-to-agrarian-conflict"
+   },
+   {
+    "label": "Ponce-Reyes et al. 2012, Nature Climate Change — Vulnerability of cloud forest reserves in Mexico to climate change (search result)",
+    "kind": "academic",
+    "url": "https://www.nature.com/articles/nclimate1453"
+   },
+   {
+    "label": "CNDH — Recommendation 18/2022 on the La Kisst and María Eugenia wetlands (search result)",
+    "kind": "other",
+    "url": "https://www.fge.chiapas.gob.mx/documentos/servicios/recomendaciones_cndh/recomendacion_18_2022/532.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Panorama coleta.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_coleta.JPG"
+   },
+   {
+    "label": "Wikipedia (Spanish) — San Cristóbal de las Casas (hospitals, airport closure, climate)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record since 1956, station 7087 La Cabaña",
+    "kind": "smn",
+    "note": "Source of the frost counts after 2010 and the yearly lows for 1996–2025.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07087.txt"
+   },
+   {
+    "label": "SEMARNAT — Report on the La Kisst and María Eugenia wetlands (search result)",
+    "kind": "other",
+    "url": "https://eventos.semarnat.gob.mx/files/uploads/rodolfo/2024/06/12/informe_la_kisst_m_eugenia.pdf"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rain corrected to the city’s own station (GHCN-Daily MXM00076845, 1.5 km from the centre). Rain is the weak point. The corrected record gives about 883 mm a year, but SMN’s La Cabaña station, about 2.7 km south of the centre, averages about 1,153 mm (1991–2020), some 31% more. On days when both reported in 2005–2011, La Cabaña caught about 40% more, and the city series has many missing days, so the corrected figure may be low. Temperatures are uncorrected: the grid’s afternoons run about 1 to 2 °C warmer and its nights up to about 1.6 °C warmer than La Cabaña’s, and it misses most valley frost. The published elevation is 2,200 m, while the grid cell averages 2,130 m and both stations stand near 2,115 m. The cell averages 1 km of valley floor and the published figure is a round number for a city that climbs its hillsides, so hillside homes will be a little cooler. The Köppen code Cwb is computed from the record and is not near a boundary. The hardiness zone is an estimate from the grid’s coldest night, 1.2 °C; La Cabaña’s yearly low averaged about −1.7 °C in 1996–2025, just inside the colder 9b, but about −0.4 °C in 2011–2025, which is 10a. Cold-air pooling is inferred from terrain and the two stations. Soil pH, risk levels and scores are editorial, and flood, quarry, fire and water-supply details marked as search results were not read in full.",
   "climateChange": {
-   "outlook2050": "Warming ~1.5°C; cloud-forest cloud base rises, stressing montane ecosystems.",
-   "outlook2100": "Cloud-forest retreat on ridges; warmer basin; rain-season intensification.",
+   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. At La Cabaña station the mean low has already risen from 8.1 °C (1961–1990) to 8.8 °C (1991–2020), so milder winter nights are the change most likely to be noticed first.",
+   "outlook2100": "National estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest rainfall changes in summer in the south. Summer is when this valley gets most of its water. A 2012 study in Nature Climate Change projected that about 68% of Mexico’s cloud forest could vanish by 2080. Hills that rise only a few hundred metres above the city leave cloud forest little room to climb.",
    "keyShifts": [
     {
-     "variable": "Cloud base elevation",
+     "variable": "Mean nightly low",
      "direction": "up",
-     "note": "Cloud forests retreat upslope."
+     "note": "At La Cabaña station it rose from 8.1 °C (1961–1990) to 8.8 °C (1991–2020)."
     },
     {
-     "variable": "Wet-season intensity",
-     "direction": "up"
+     "variable": "Mean afternoon high",
+     "direction": "up",
+     "note": "At the same station it rose from 21.3 °C to 22.1 °C between those periods."
     },
     {
-     "variable": "Winter cold nights",
-     "direction": "down"
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The station’s normal rose from about 1,042 mm to 1,153 mm, while national projections point to less rain."
+    },
+    {
+     "variable": "Cloud-forest plants",
+     "direction": "up",
+     "note": "Across Mesoamerica they have been moving uphill by about 1.8 to 2.7 m a year on average."
     }
    ],
-   "resilienceNote": "Elevation provides thermal resilience; ecosystem pressure on the surrounding ridges is the key concern."
+   "resilienceNote": "Height gives real protection from heat: even a few degrees of warming would leave afternoons mild. Water and slopes are the weaker side. In the editor’s reading, keeping the wetlands, springs and hill forests that remain will matter more here than the temperature itself."
   },
   "deepSections": [
    {
     "id": "san-cristobal-basin-cold",
-    "title": "Tropical latitude, basin cold",
+    "title": "Tropical latitude, cold mornings",
     "paragraphs": [
-     "San Cristóbal is a reminder that elevation can dominate latitude. The city sits in a highland basin where dense air drains off surrounding slopes at night, so mornings can feel almost temperate-mountain despite the tropical sun angle.",
-     "That basin geometry also means pollution, fog, and cold air can linger until daytime mixing breaks the layer. The comfort is real, but the microclimate is more complex than a simple eternal-spring label."
+     "At about 17°N the sun is high all year, and the lowlands to the west show what that means at low elevation: Tuxtla Gutiérrez averages 35.9 °C on April afternoons (SMN normals, 1991–2020). San Cristóbal, about 1,650 m higher, averages about 25 °C in the same month. Its warmest and coldest months differ by only about 4 °C in the afternoon, so the day–night swing matters more than the season.",
+     "That swing is about 15 °C in winter and 12 °C in summer. On clear dry-season nights the ground loses heat quickly, and cold air tends to settle on low ground. La Cabaña station, on the south side of the valley, logged about 16 freezing nights a year in 1991–1999 about 5 in 2000–2010 and two or three in 2011–2025. The city station, at almost the same elevation, averaged about 2 in 2005–2024. On nights when both reported, La Cabaña froze about twice as often, so ask about frost before you choose a low lot.",
+     "Fog belongs to the same season. It is reported on roughly 13 to 17 days a month in winter and usually clears during the day. Average humidity stays above 70% in every month of the record, and many homes burn firewood for warmth, so damp and cold mornings are a bigger part of living here than any extreme."
     ]
    },
    {
-    "id": "san-cristobal-cloud-forest-rim",
-    "title": "Cloud-forest rim and wet-season pulse",
+    "id": "san-cristobal-rain-measured",
+    "title": "How wet is it? Two answers",
     "paragraphs": [
-     "The surrounding Chiapas highlands lift moist air from the Gulf and Caribbean side of Mexico. During the wet season, ridges collect cloud and rain while the basin cycles through misty mornings and afternoon convection.",
-     "This is why the region supports pine-oak, cloud-forest fragments, maize fields, and cool-weather crops in close proximity. Small changes in exposure and elevation produce visible ecological changes."
+     "Almost everyone agrees on the pattern. The rains start in May, peak in June, ease in July, and peak again in September, while December to April is dry. In the corrected record September brings about 191 mm and March about 5 mm. The longest dry spell of an average year runs about 66 days, long enough to matter for springs, gardens and fire.",
+     "The total is less certain. The corrected record gives about 883 mm a year, following the city’s own station. La Cabaña, a few kilometres south, averages about 1,153 mm (SMN normals, 1991–2020), and INEGI maps the municipality at 1,000 to 1,500 mm. Showers are patchy and the city series has gaps, so plan drainage for the larger figure and a garden’s dry season for the smaller one.",
+     "Slopes above the valley are wetter still in places. In the Chiapas Highlands cloud forest grows on north- and east-facing slopes that meet the moist wind, and pine and pine–oak cover much of the rest. Huitepec, just west of the city, carries oak, pine–oak and cloud-forest variants. The pink-headed warbler, found only in these highlands and western Guatemala, lives in such forest."
     ]
    },
    {
-    "id": "san-cristobal-cultural-climate",
-    "title": "A climate people organize around",
+    "id": "san-cristobal-water-wetlands",
+    "title": "A closed basin and its water",
     "paragraphs": [
-     "Markets, weaving villages, and highland agriculture all use the cool basin setting. The climate makes long walking days possible in a part of Mexico where nearby lowlands can be oppressive in heat and humidity.",
-     "For travelers the choice is by season. The dry months bring brighter walking weather. The wet months bring green hillsides, more cloud and roads that can wash out."
+     "Local groups describe the valley as a closed water basin, and the rock under most of the municipality is limestone, so water moves underground through caves and springs as well as along rivers. The Amarillo and Fogótico rivers cross the city. When rain is heavy they leave their banks, as they did in November 2020 during the rains of Hurricane Eta. Storms flooded several neighbourhoods again in late May 2025.",
+     "The same basin supplies the taps. Mexico’s environment ministry and a 2022 Mongabay report both say the wetlands provide about 70% of the city’s water. Two of them, La Kisst and María Eugenia, are Ramsar sites designated in 2008 and 2012, and they also hold back floodwater. Both are under pressure from building and pumping: in 2022 the national human rights commission faulted the authorities for not stopping invasion, clearing and fill there.",
+     "The hills matter for the same reasons. About 80% of the forest on them has been lost, some 15,000 ha since 1980, to firewood, farming, fire and housing. Of 25 springs, seven have dried up and twelve run only in the rainy season. Quarries for sand and gravel have cut into the slopes too. One, Salsipuedes, lies near the old centre. Accounts of its closure differ: one says it shut in the 2000s, while civil groups were still demanding closure in 2010."
     ]
    },
    {
-    "id": "san-cristobal-warming-ridge-risk",
-    "title": "Warming pressure on a cloud-dependent landscape",
+    "id": "san-cristobal-people-place",
+    "title": "A Maya highland and its market city",
     "paragraphs": [
-     "The main climate-change concern is not only warmer afternoons. Rising cloud bases, altered wet-season intensity, and forest fragmentation can move the ecological band upslope and stress water reliability.",
-     "The weather record here comes from the basin floor, and conditions on the slopes differ. For a particular lot, check the slope, the drainage and any history of landslides."
+     "San Cristóbal is the trading centre of a region where Tzotzil and Tzeltal are the main languages outside the city. In 2010, 59,943 people in the municipality spoke an Indigenous language. Farmers from the villages sell in the city, and weavers from different towns bring their own textiles; the climate suits maize, beans, cabbage and flowers, though high fields often yield little more than a family needs.",
+     "The relationship has never been equal. For centuries the city lived off the work and taxes of the villages around it, and the 1994 uprising put that history in front of the world. Today tourism, trade and services employ about two thirds of workers. Protests at the city hall are fairly frequent. In 2023 the Zapatistas reported cartel road blockades, robberies and kidnappings in Chiapas and named San Cristóbal among the cities they said cartels controlled, so check current conditions before you travel or settle."
     ]
    }
   ]
  },
  "history": {
-  "why": "At 16–17°N this basin should feel like lowland Chiapas heat. Elevation near 2200 m and a closed highland bowl reverse that: July afternoons often stay near 20–23 °C, while calm winter nights pool cold air on the floor until mornings brush frost. Cloud-forest ridges at 2400–2800 m wring Gulf and Pacific moisture into mist and a long wet season. The result is a cool, cloudy highland climate, not the Cuernavaca-style spring that tourism copy prefers.",
+  "why": "San Cristóbal lies near 17°N, where the lowlands are hot all year. The city’s published elevation is about 2,200 m, so afternoons average between about 21 and 25 °C and January nights near 7 °C. Hills close the valley in, and in dry-season calm cold air and fog gather on the floor; one station on the low ground has frost most winters. From May to October moist air brings the rains, with peaks in June and September, and cloud forest holds on where slopes face the wind. The result is a cool, often damp highland climate a short drive above the heat of Tuxtla Gutiérrez.",
   "history": [
-   "In the early hours of 1 January 1994, the day the North American Free Trade Agreement came into force, several thousand masked rebels, most of them Tzotzil and Tzeltal Maya, seized the town hall of San Cristóbal de las Casas and several other towns in the highlands of Chiapas. They called themselves the Zapatista Army of National Liberation, after the revolutionary hero Emiliano Zapata, and they demanded land, justice and rights for Mexico's Indigenous peoples. Their spokesman, a pipe-smoking masked man known as Subcomandante Marcos, became an international celebrity. After twelve days of fighting with the army, a ceasefire was declared, and the Zapatistas withdrew into the jungle and mountains, where they still govern their own autonomous communities.",
-   "The highland valley of Jovel, where San Cristóbal stands, has been home to the Tzotzil and Tzeltal Maya for centuries. In 1528 the Spanish conquistador Diego de Mazariegos founded a town here, and it became the colonial capital of Chiapas. In 1544 a Dominican friar named Bartolomé de las Casas became bishop of Chiapas. He had once been a colonist and slave owner himself, but he became the most famous defender of Indigenous peoples in the Spanish empire, denouncing the cruelty of the conquest and arguing for their rights before the king. The city later took his name. For centuries, San Cristóbal was a town of Spanish and mestizo landowners and merchants, surrounded by Maya villages whose people were forced to work on their estates.",
-   "In 1892 the state government moved to the warmer lowland city of Tuxtla Gutiérrez, and San Cristóbal became a quiet provincial town, its colonial churches and houses preserved. In the twentieth century, anthropologists and travellers came to study the Maya communities of the highlands, and after 1994 the Zapatista uprising drew activists, journalists and tourists from around the world. Today San Cristóbal is a lively city of cobblestone streets, colourful houses, markets and cafés, where Maya women in traditional dress sell textiles in the plazas."
+   "The valley is called Jovel in Tzotzil and Tzeltal, and Maya towns such as Zinacantán were trading salt, amber and feathers with Aztec merchants long before Europeans arrived. The Tzotzil of the highlands fiercely resisted an expedition led by Luis Marín in the 1520s. Diego de Mazariegos came after him, and in 1528 he founded a Spanish town here as a military base. It changed its name several times and was known as Ciudad Real, or Royal City, for most of the colonial period.",
+   "The Dominican friar Bartolomé de las Casas took up his post as bishop of Chiapas in 1545. He refused absolution to colonists who would not free their slaves, and the settlers’ anger drove him out within about a year. The city added his name in 1848. In the centuries between, the town lived off the labour and tribute of the Maya villages around it, and in 1712 Tzeltal communities rose against heavy tribute, joined by Tzotzil and Ch’ol neighbours, before colonial forces put the revolt down.",
+   "Chiapas joined Mexico in 1824 with its capital here. Conservative San Cristóbal and liberal Tuxtla fought over the state government through the nineteenth century, until it moved to Tuxtla for good in 1892. An attempt to win it back by force in 1911, with allies from Chamula, failed. The loss of the capital left San Cristóbal as a highland market and church town, and its old centre was declared a national historic monument in 1974.",
+   "On 1 January 1994, the day the North American Free Trade Agreement took effect, the Zapatista Army of National Liberation seized San Cristóbal and several other towns. Most of its fighters were Tzotzil, Tzeltal, Tojolabal and Ch’ol, and they demanded land and Indigenous rights. The army pushed them out within days, and a ceasefire came on 12 January. Bishop Samuel Ruiz helped mediate talks that led to the San Andrés Accords of 1996. The city has drawn visitors interested in the movement ever since."
   ],
-  "deepTitle": "Highland Maya",
+  "deepTitle": "Jovel and its villages",
   "deep": [
-   "Na Bolom, a house in San Cristóbal, was the home of the Danish archaeologist Frans Blom and his Swiss wife, Gertrude Duby Blom, a journalist and photographer, from 1950. They devoted their lives to studying and defending the Lacandon Maya of the Chiapas rainforest and campaigning against the destruction of the jungle. Their house is now a museum and research centre, and guests can stay in its rooms.",
-   "In the Tzotzil village of San Juan Chamula, just outside San Cristóbal, the church is a centre of a unique blend of Catholic and Maya religion. There are no pews; the floor is covered with pine needles, and families kneel among hundreds of candles, praying in Tzotzil, sometimes with offerings of eggs, chickens and soft drinks. Taking photographs inside is strictly forbidden.",
-   "The Zapatistas' autonomous communities, known as caracoles, run their own schools, health clinics and courts, independent of the Mexican government. The movement inspired activists around the world with its rejection of globalisation and its slogans, such as a world where many worlds fit. Its relationship with the government remains tense.",
-   "San Cristóbal's market is one of the busiest in southern Mexico, where Maya traders from the surrounding villages sell vegetables, flowers, textiles and pottery. The weavers of the highlands produce brightly coloured fabrics, and each village has its own patterns, worn proudly by its women. The city also has museums of Maya medicine, textiles and amber, a fossil resin found in Chiapas."
+   "Casa Na Bolom was built in 1891 and was meant to be a seminary. In 1950 the Danish archaeologist Frans Blom and his wife, the Swiss journalist and photographer Gertrude Duby Blom, bought it and made it a base for work in the Lacandon rainforest. She later campaigned against the forest’s destruction and in 1975 started a tree nursery in the garden. An association now runs the house as a museum, library and hotel.",
+   "In San Juan Chamula, a Tzotzil town about 7 km northwest, the church has no pews. Families kneel on pine needles among candles and pray in Tzotzil, and healers may prescribe candles, flower petals, feathers or a live chicken for a ceremony. The town keeps its own police, and visitors who photograph the inside of the church can be fined and sent away.",
+   "After 1994 the Zapatistas built their own schools, clinics and local councils, organised from 2003 around community centres called caracoles. In November 2023 they dissolved their autonomous municipalities and replaced them with smaller local governments, while reporting growing cartel violence near the Guatemalan border and in cities, San Cristóbal among them. The Mexican government has not recognised their autonomy.",
+   "On 12 October 1992, the 500th anniversary of Columbus’s landing, Maya protesters pulled down the statue of the conquistador Diego de Mazariegos in San Cristóbal. The uprising followed less than fifteen months later. It was one of many Indigenous protests across the Americas around that anniversary."
   ]
  },
  "hero": {
   "file": "Panorama coleta.JPG",
-  "alt": "Red-tile highland rooftops and parish church of San Cristóbal de las Casas"
+  "alt": "Panorama of the city of San Cristóbal de las Casas, photographed in October 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January afternoons near 22 °C and nights near 7 °C, April afternoons near 25 °C, about 883 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 22, lowC 6.7; April highC 25.2; annual precipMm 883",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "June 179 mm, July 109 mm, September 191 mm, October 102 mm, December to February 30 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June 179.1, July 109, September 190.6, October 102.4; winter precipMm 30",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 0.3 frost nights and 2,380 growing degree days a year in the grid record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0.3; growingDegreeDaysBase10C 2380; coldestNightOfAnAverageYearC 1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The grid cell averages 2,130 m against the published 2,200 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "authoredM 2200; gridCellM 2130; differenceM -70",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 66 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 66.3; March precipMm 4.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "La Cabaña averages about 1,153 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07087.txt",
+    "quote": "NORMAL 9.9 8.5 16 37.2 140.4 236 141.9 183 231.8 106.4 32.8 9.2 1153.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "105 mm on 4 October 2005 and 525.8 mm in September 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+    "quote": "the wettest day recorded was on October 4, 2005, with 105 millimetres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "La Cabaña fell to −7.5 °C on 6 March 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07087.txt",
+    "quote": "MÍNIMA DIARIA -5.5 -6 -7.5 -2 3.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Mean low 8.1 °C and rain 1,042 mm in 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/chis/nor6190_07087.txt",
+    "quote": "NORMAL 4.4 4.8 6.2 7.7 9.6 11.6 10.7 10.5 11.1 9.5 6.8 4.6 8.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tuxtla: April afternoons 35.9 °C, elevation 543 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07202.txt",
+    "quote": "NORMAL 29.5 31.8 33.9 35.9 35.4 32.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "On 1,811 shared nights in 2005–2011, 13 freezing nights at the city station; about 2 a year in 2005–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076845.csv",
+    "quote": "SN. CRISTOBAL LAS CASAS CHIS, MX; TMIN at or below 0 °C counted from daily rows",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "La Cabaña: about 16 freezing nights a year in 1991–1999, about 5 in 2000–2010, 27 on the shared nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00007087.csv",
+    "quote": "LA CABAA, MX; TMIN at or below 0 °C counted from daily rows",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Alisol 46%, Luvisol 35%, Leptosol 10%; 82% limestone; about 70% unsuitable for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/07/07078.pdf",
+    "quote": "Alisol (46.25%), Luvisol (35.12%), Leptosol (9.70%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Huitepec reaches 2,761 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Huitepec",
+    "quote": "It reaches an elevation of 2,761 metres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The Amarillo and Fogótico damaged many neighbourhoods during Eta in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Eta",
+    "quote": "many neighborhoods were damaged by the flooding Amarillo and Fogótico rivers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Floods and damage in late May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/mexico/2025/05/28/inundaciones-y-danos-severos-dejan-lluvias-en-san-cristobal-de-las-casas/",
+    "quote": "Inundaciones y daños severos dejan lluvias en San Cristóbal de las Casas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Of 25 springs, seven dried up and twelve are seasonal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+    "quote": "deforestation has dried up seven and twelve flow only during the rainy season",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Homes burn firewood; fewer than two decades ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+    "quote": "This can give the city a slightly smoky smell",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "April 2018 fires across Chiapas",
+    "verdict": "supported",
+    "sourceUrl": "https://expansion.mx/nacional/2018/04/18/incendios-provocados-por-personas-arrasan-mas-de-3-000-hectareas-en-chiapas",
+    "quote": "3,383 hectáreas afectadas en 157 eventos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Water cut to more than 10,000 residents, May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://mexicodailypost.news/2025/05/14/more-than-10000-residents-of-san-cristobal-are-without-water-due-to-agrarian-conflict",
+    "quote": "more than 10000 residents of san cristobal are without water due to agrarian conflict",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The Tuxtla airport handled 1,708,535 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81ngel_Albino_Corzo_International_Airport",
+    "quote": "the airport handled 1,708,535 passengers in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Highland coffee grows at about 1,200 to 1,700 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiapas_Highlands",
+    "quote": "On the flanks of the highlands between an altitude of 4,000 and 5,500 ft coffee can be produced",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Fog on 13 to 17 days a month in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiapas_Highlands",
+    "quote": "fog or mist is quite common during the winter months, occurring 13–17 days per month",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "The Zapatistas named San Cristóbal among cities they said cartels controlled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rebel_Zapatista_Autonomous_Municipalities",
+    "quote": "(including San Cristóbal de las Casas , Comitán , Las Margaritas and Palenque ) were controlled by the cartels",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "State capital moved to Tuxtla for good in 1892",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+    "quote": "The state government was moved from San Cristóbal to Tuxtla for good in 1892",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Las Casas refused absolution and left after about a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+    "quote": "After a year he had made himself so unpopular among the Spaniards of the area that he had to leave",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Mazariegos statue pulled down on 12 October 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Mazariegos",
+    "quote": "torn down by Mayan anti-colonial activists on October 12, 1992",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico about 1.1–3.0 °C warmer by 2060 and 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Public hospitals include the general Hospital de las Culturas",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+    "quote": "Hospital General de segundo nivel con capacidad de 62 camas",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "Height alone makes afternoons about 9 to 10 °C cooler than in Tuxtla Gutiérrez, about 51 km west in the lowlands. The valley floor then adds its own detail. Two stations at almost the same elevation, about 4 km apart, record very different frost: about 11 freezing nights a year at La Cabaña (1991–2010) and about 2 at the city station (2005–2024).",
+    "now": "Height makes afternoons about 8 to 11 °C cooler, depending on the month, than in Tuxtla Gutiérrez, about 51 km west in the lowlands. The valley floor then adds its own detail. On the 1,811 nights from 2005 to 2011 when two stations about 4 km apart both reported, La Cabaña froze on 27 and the city station on 13, though their average lows were the same.",
+    "why": "The old contrast compared different periods (1991–2010 and 2005–2024); on shared nights the gap is about two to one. The monthly gap to Tuxtla runs from 7.5 to 10.7 °C."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "La Cabaña station on the valley’s south side averaged about 11 freezing nights a year in 1991–2010.",
+    "now": "La Cabaña station on the valley’s south side logged about 16 freezing nights a year in 1991–1999 and about 5 a year in 2000–2010.",
+    "why": "The 1991–2010 average hid a sharp drop between the 1990s and the 2000s."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "averaged about 11 freezing nights a year in 1991–2010; the city station, at almost the same elevation, averaged about 2 in 2005–2024. The periods differ, but the gap is a warning about low lots.",
+    "now": "logged about 16 freezing nights a year in 1991–1999 and about 5 in 2000–2010. The city station, at almost the same elevation, averaged about 2 in 2005–2024. On nights when both reported, La Cabaña froze about twice as often, so ask about frost before you choose a low lot.",
+    "why": "Different periods were compared as if the gap were all local."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Source of the count of freezing nights, 1991–2010.\"",
+    "now": "Source of the freezing nights, 1991–2011; the series has gaps.\"",
+    "why": "The shared-night comparison runs to 2011."
+   },
+   {
+    "field": "history.why",
+    "was": "Its valley floor stands at about 2,200 m, so",
+    "now": "The city’s published elevation is about 2,200 m, so",
+    "why": "Both stations on the valley floor stand near 2,115 m."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In May 2025 the Amarillo overflowed again and shelters were opened. Streets also flooded on 27 July 2026.",
+    "now": "Press reports describe floods and damage in several neighbourhoods in late May 2025, and flooded streets with trapped vehicles on 27 July 2026.",
+    "why": "The search repeated for this check confirmed the May 2025 floods but not the river overflow or the shelters."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "as they did in November 2020 during Hurricane Eta and again in May 2025.",
+    "now": "as they did in November 2020 during the rains of Hurricane Eta. Storms flooded several neighbourhoods again in late May 2025.",
+    "why": "No dated source confirmed that these rivers overflowed in May 2025."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Citizens’ groups say the wetlands provide about 70% of the city’s water.",
+    "now": "A 2022 Mongabay report says the wetlands provide about 70% of the city’s water.",
+    "why": "Named the source found again in the repeated search."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Both are under pressure from building and pumping; reports in May 2026 still described protected wetland being filled in.",
+    "now": "Both are under pressure from building and pumping: in 2022 the national human rights commission faulted the authorities for not stopping invasion, clearing and fill there.",
+    "why": "The May 2026 report could not be found again; the commission’s recommendation 18/2022 could."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "one, Salsipuedes, near the old centre, closed in the 2000s after protests.",
+    "now": "at one, Salsipuedes, near the old centre, civil groups were still demanding closure in 2010.",
+    "why": "Contradicted the landslide note: a September 2010 statement still called for the mines to close, though Wikipedia says they closed in the 2000s."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In 2010 a cut slope from the Salsipuedes quarries slid onto a house in La Almolonguilla, according to civil groups.",
+    "now": "In September 2010 a slope gave way in La Almolonguilla and swept away an empty house; civil groups blamed the Salsipuedes quarries.",
+    "why": "The cause is the groups’ own claim, and the collapse can be dated."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A city of 183,509 people in 2020, with a public general hospital, the Hospital de las Culturas, that also serves the surrounding highlands.",
+    "now": "A city of 183,509 people in 2020 and the centre of trade and services for the highlands. Check emergency and specialist hospital care for yourself before you move.",
+    "why": "The hospital claim rested on search results that could not be repeated, and people act on health facts."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "in May 2025 a land dispute left more than 10,000 residents of Cuxtitali and Las Delicias without it.",
+    "now": "in May 2025 the Mexico Daily Post reported that a land dispute had left more than 10,000 residents of Cuxtitali and Las Delicias without it.",
+    "why": "A search-result claim, now attributed in the text."
+   },
+   {
+    "field": "place.relocationFit",
+    "was": "small-city life with a general hospital",
+    "now": "small-city life with museums and markets",
+    "why": "The hospital claim was removed."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "want a small city with a hospital, markets and museums,",
+    "now": "want a small city with markets and museums,",
+    "why": "The hospital claim was removed."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "In 2023 the Zapatistas reported cartel road blockades, robberies and kidnappings in Chiapas, mainly towards the Guatemalan border, so check current conditions before travelling in rural areas.",
+    "now": "In 2023 the Zapatistas reported cartel road blockades, robberies and kidnappings in Chiapas and named San Cristóbal among the cities they said cartels controlled, so check current conditions before you travel or settle.",
+    "why": "The source names San Cristóbal itself; the old wording placed the danger mainly at the border."
+   },
+   {
+    "field": "history.deep",
+    "was": "while reporting growing cartel violence near the Guatemalan border.",
+    "now": "while reporting growing cartel violence near the Guatemalan border and in cities, San Cristóbal among them.",
+    "why": "Same omission."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "patchy water supply, protests and road blockades.",
+    "now": "patchy water supply, protests, or reports of cartel activity in Chiapas.",
+    "why": "States the trade-off the 2023 communiqué describes."
+   },
+   {
+    "field": "history.deep",
+    "was": "Both acts put the same question to the city: whose history its squares and street names should tell.",
+    "now": "It was one of many Indigenous protests across the Americas around that anniversary.",
+    "why": "Unsourced interpretation replaced with what the article says."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": " A 2012 study modelled a loss of 54 to 76% of cloud forest in eastern and southern Mexico by 2050, mostly in the Sierra Madre Oriental and on the Pacific slope of Chiapas, rather than in these central highlands.",
+    "now": " At La Cabaña station the mean low has already risen from 8.1 °C (1961–1990) to 8.8 °C (1991–2020), so milder winter nights are the change most likely to be noticed first.",
+    "why": "The 54–76% figures and their regional detail could not be found again."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Hills that rise only",
+    "now": "A 2012 study in Nature Climate Change projected that about 68% of Mexico’s cloud forest could vanish by 2080. Hills that rise only",
+    "why": "Replaces the unconfirmed 2050 figure with the published study’s."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "would be about one zone colder",
+    "now": "would be about half a zone colder (9b)",
+    "why": "1.2 °C falls in zone 10a and about −3.4 °C in 9b, one half-zone apart."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "yearly low averaged about −3.5 °C in 1996–2011",
+    "now": "yearly low averaged about −3.4 °C over the ten best-covered years of 1996–2011",
+    "why": "Recomputed from the daily file, using years with at least 300 nights."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "flood, quarry, hospital and water-supply details",
+    "now": "flood, quarry, fire and water-supply details",
+    "why": "The hospital details were removed."
+   },
+   {
+    "field": "hero.alt",
+    "was": "photographed on 23 October 2013",
+    "now": "photographed in October 2013",
+    "why": "23 October is the upload date; the camera data says 11 October."
+   },
+   {
+    "field": "history.deep",
+    "was": "built their own schools, clinics and courts, organised",
+    "now": "built their own schools, clinics and local councils, organised",
+    "why": "The article describes councils of good government; no opened page mentions courts."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No source opened describes commercial orchards in this valley, so none are claimed. Citrus belongs lower down.",
+    "now": "Plan a home orchard here, not a commercial one.",
+    "why": "Research commentary belongs in confidenceNotes, and no source places citrus by elevation."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "; at one, Salsipuedes, near the old centre, civil groups were still demanding closure in 2010.",
+    "now": ". One, Salsipuedes, lies near the old centre. Accounts of its closure differ: one says it shut in the 2000s, while civil groups were still demanding closure in 2010.",
+    "why": "Audit fix: the town article says the quarry closed in the 2000s, and the text gave only the other side."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "down in the wet lowlands at an elevation of about 150 m: the grid record has May afternoons near 34 °C, January nights near 18 °C and about 1,799 mm of rain a year, roughly double San Cristóbal’s. That record has not been checked against a station.",
+    "now": "down in the wet lowlands: its station-corrected record has May afternoons near 35 °C, January nights near 19 °C and about 2,354 mm of rain a year, more than two and a half times San Cristóbal’s.",
+    "why": "Palenque’s record has since been corrected to a station; the old figures and the remark that it was unchecked no longer hold."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Check emergency and specialist hospital care for yourself before you move.",
+    "now": "Its public hospitals include the Hospital de las Culturas, a general hospital, a women’s hospital, and hospitals run by the IMSS and ISSSTE systems.",
+    "why": "The Spanish-language city article, now opened, lists the public hospitals."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The remnants of Hurricane Eta destroyed more than 2,000 homes across the Chiapas highlands in November 2020.",
+    "now": "Rain from Hurricane Eta and a cold front destroyed more than 2,000 homes across the Chiapas highlands in November 2020.",
+    "why": "The source blames Eta’s rains together with a cold front, not Eta’s remnants alone."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "and about 5 a year in 2000–2010.",
+    "now": "about 5 a year in 2000–2010, and two or three a year since.",
+    "why": "Counted from the weather service’s daily file, which runs to 2026; the older figures alone overstated today’s frost."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "and about 5 in 2000–2010.",
+    "now": "about 5 in 2000–2010 and two or three in 2011–2025.",
+    "why": "Same: the daily file continues after 2010 and shows fewer frosts."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "La Cabaña’s yearly low averaged about −3.4 °C over the ten best-covered years of 1996–2011, which would be about half a zone colder (9b).",
+    "now": "La Cabaña’s yearly low averaged about −1.7 °C in 1996–2025, just inside the colder 9b, but about −0.4 °C in 2011–2025, which is 10a.",
+    "why": "The full daily file covers 1996–2025; the old average stopped in 2011 and overstated the cold."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "so check what stands above any hillside lot.",
+    "now": "so check what stands above any hillside lot. No recent local count of slides was found, so the level is an editor’s judgement.",
+    "why": "The evidence is one dated event; the note now says so."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "eternal-spring-highland, cloud-forest, basin-inversion, limestone-karst",
+    "now": "eternal-spring-highland, cloud-forest, limestone-karst",
+    "why": "No temperature inversion is documented: on shared nights the two valley stations had the same average low. Cold-air drainage stays as a driver because both stations freeze where the grid does not."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a equiv.",
+    "now": "10a equivalent (estimate)",
+    "why": "Same wording in both hardiness fields."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "A 2022 Mongabay report says the wetlands provide about 70% of the city’s water.",
+    "now": "Mexico’s environment ministry and a 2022 Mongabay report both say the wetlands provide about 70% of the city’s water.",
+    "why": "A search turned up the same figure in a federal environment ministry report."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The Amarillo overflowed in May 2025 and shelters were opened.",
+    "why": "The shelter report found has no visible date and cannot be tied to May 2025."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "54 to 76% of cloud forest in eastern and southern Mexico lost by 2050.",
+    "why": "Not found in a repeated search."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Reports in May 2026 described protected wetland being filled in.",
+    "why": "Not found in a repeated search."
+   }
+  ]
  }
 }

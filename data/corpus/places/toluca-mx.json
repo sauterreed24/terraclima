@@ -11,22 +11,20 @@
   "lat": 19.2925,
   "lon": -99.6532,
   "elevationM": 2663,
-  "reliefContext": "Valley of Toluca at 2,663 m, the highest major valley in Mexico; Nevado de Toluca volcano (4,680 m) rises about 22 km southwest.",
-  "biome": "Pine-fir montane on volcanic ash",
+  "reliefContext": "Toluca stands at about 2,660 m in the Toluca Valley, a broad highland basin in the Trans-Mexican Volcanic Belt whose floor averages an elevation of about 2,570 m. The Sierra de las Cruces closes it off from the Valley of Mexico to the east. The Nevado de Toluca volcano, whose highest peak reaches an elevation of 4,680 m, rises about 24 km south-southwest of the city.",
+  "biome": "Temperate pine, fir and oak forest on the surrounding slopes; farmland, factories and city on the valley floor",
   "koppen": "Cwb",
   "archetypes": [
    "volcanic-upland",
-   "frost-hollow",
-   "basin-inversion"
+   "frost-hollow"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "cold-air-drainage",
-   "inversion"
+   "cold-air-drainage"
   ],
-  "summaryShort": "At 2,663 m, the highest large city in North America — where winter nights commonly drop below freezing and summer afternoons rarely pass 23°C, even at 19°N.",
-  "summaryImmersive": "Toluca sits in one of the highest basins on Earth with a population over a million, more than 1,000 m higher than Denver and 400 m higher than Mexico City. The elevation alone strips nearly 20°C from what the tropical latitude would otherwise suggest. Afternoons rarely top 28°C even at peak sun; winter nights average near 2°C, with frost on about 18 nights a year. Despite the latitude, snow falls lightly on some winter days. On clear mornings, the snow-capped Nevado de Toluca volcano looms over the valley. The basin geometry creates pronounced nocturnal inversions that trap cold air and urban emissions.",
-  "whyDistinct": "Extreme elevation (one of the highest major cities on Earth) + basin geometry + tropical latitude = the coldest-feeling city in Mexico despite its subtropical position.",
+  "summaryShort": "Mexico’s highest state capital, about 400 m above Mexico City: bright winter afternoons near 21 °C, frosty dawns on the valley floor, and cool, wet summers under a volcano.",
+  "summaryImmersive": "In January an afternoon in Toluca can pass 20 °C and the next dawn can bring frost. The city lies at about 2,660 m, about 57 km west-southwest of Mexico City and roughly 400 m higher, behind the forested Sierra de las Cruces. It is a separate city, the capital of the State of Mexico, with its own valley, river and industries. The gridded record puts May, the warmest month, near 25 °C by day, and about 824 mm of rain falls in a year, most of it from June to September. Frost depends on where you stand: the observatory west of town averages just below freezing on January nights, while a station in the city averages about 5.6 °C warmer. The trade-offs are winter air pollution, flooding on the low ground by the Lerma River, and a shrinking aquifer.",
+  "whyDistinct": "Height does most of the work: at 19° north, an elevation of about 2,660 m keeps even May afternoons near 25 °C. The valley does the rest. Dry-season air is thin and dry, so the ground loses heat quickly after sunset, and mountains to the east and southwest enclose the basin. National weather service normals for 1991–2020 show January nights averaging −0.5 °C at the Toluca observatory and −0.3 °C at Calixtlahuaca, but 2.9 °C at San Francisco Tlalcilalcalpan, which is higher than both. A slope or a city street can therefore be milder than lower open ground. That cold air pools here is our reading of those stations, not a direct measurement.",
   "climate": {
    "tempHighC": [
     19.8,
@@ -100,78 +98,99 @@
    ],
    "annualPrecipMm": 820,
    "frostFreeDays": 200,
-   "hardinessZone": "9b",
+   "hardinessZone": "9b equiv.",
    "diurnalSummerC": 12,
    "diurnalWinterC": 20
   },
   "soil": {
-   "texture": "Volcanic andisol, deep",
-   "drainage": "good",
+   "texture": "Volcanic soils, with lake and river sediments on the valley floor",
+   "drainage": "moderate",
    "phRange": [
     5.6,
     6.8
    ],
    "waterHolding": "moderate",
-   "notes": "Fertile volcanic soils supporting some of Mexico's most productive agriculture."
+   "notes": "The valley’s soils are mostly of volcanic origin, and its floor is made of lake and river sediments. Volcanic soils of this kind can be very fertile but may lock up phosphorus. Over 75% of the valley’s surface shows some erosion damage. The pH range is an editor’s estimate, so test the soil of any plot."
   },
   "growability": {
    "score": 58,
+   "hardinessZone": "9b equiv.",
    "growsWell": [
     "Maize",
     "Potatoes",
-    "Oats",
-    "Stone fruit",
-    "Mexican highland vegetables"
+    "Oats and wheat",
+    "Fava beans and peas",
+    "Beans"
    ],
    "tricky": [
-    "Heat-loving crops",
-    "Frost-tender perennials in open valleys"
+    "Frost-tender plants on open ground, where frost comes mainly from October to April",
+    "Potatoes in the wet season, because late blight is long established in this valley",
+    "Heat-loving crops, since no month averages much above 25 °C by day"
    ],
-   "homeGarden": "Cool-season gardening year-round with frost protection December–February."
+   "orchard": "No source consulted here describes commercial orchards around Toluca, so none is claimed. Anyone trying fruit trees should plan around late frost: in the observatory’s daily record the last freeze of spring came as early as 1 March and, in most years, by mid-April.",
+   "homeGarden": "Cool-season vegetables suit the long, mild days. The grid gives about 1,600 growing degree days (base 10 °C), which is little heat for melons or long-season peppers. Water is needed through a dry spell that averages about 70 days, and tender plants need cover on winter nights. The hardiness zone is an estimate; open ground near the observatory is colder than the grid suggests."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fire is a dry-season danger on the forested slopes more than in the city. State forestry crews put a three-day fire in March 2024 near the Nevado de Toluca at 187 hectares, and press reports say the park shut to visitors from 31 March that year as more fires burned."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The low ground along the Lerma River east of the city is the exposed part. San Mateo Atenco, about 13 km east, called in the army’s disaster plan after heavy rain on 2 June 2025, and Lerma floods in the rainy season as building spreads over the floodplain; its dikes are described as insufficient."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The longest dry spell averages about 70 days a year, and the valley pumps more groundwater than is replaced. Press reports say a pumping-plant fault cut part of the supply to about 50 neighbourhoods, some 250,000 people, around the start of September 2026."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid shows no days above 35 °C in an average year, and May afternoons average near 25 °C. The observatory’s one outlying maximum in its 1991–2020 normals is 37.4 °C, on 30 April 2003."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The observatory froze on about 77 mornings a year in 1991–2020 and fell to −10.6 °C on 12 January 1997. The 1 km grid is milder, at about 18.5 frost nights a year, so the danger depends on the site."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening",
-    "note": "Basin traps urban emissions and regional smoke; frequent PM2.5 peaks."
+    "trend": "mixed",
+    "note": "Emissions from the industrial corridor and road transport give Toluca some of the dirtiest city air in Mexico. According to press reports, the state declared a Phase I alert for fine particles in the Toluca Valley on 25 December 2025, blaming the holiday festivities, and it was still in force the next day."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls on about 24 days in July at the observatory. Its wettest day in the 1991–2020 normals brought 79.4 mm, on 2 September 2018, and the university station in the city recorded 103 mm on 28 September 2013."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "Most of the city stands on a broad valley floor, so slope failure concerns mainly the hills at its edge. The better-documented ground problem is sinking: pumping lowered parts of the valley by about 40 cm between 2003 and 2008."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A highland city at about 2,660 m, far inland, has no exposure to the sea."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Mexico City (2,240 m)",
-    "note": "Toluca is 400 m higher — 2–3°C cooler year-round and noticeably frostier in winter."
+    "label": "Mexico City (the national capital)",
+    "note": "About 57 km east-northeast, at an elevation of 2,240 m. At the Tacubaya observatory January nights average 8.3 °C and May afternoons 27.3 °C (1991–2020), against −0.5 °C and 24.8 °C at Toluca’s. The figures on this page are Toluca’s and should not be read as the capital’s."
+   },
+   {
+    "placeId": "cuernavaca-mx",
+    "label": "Cuernavaca",
+    "note": "About 61 km southeast, at an elevation of about 1,510 m: May afternoons near 31 °C, January nights near 10 °C, and almost no frost in the gridded record."
+   },
+   {
+    "placeId": "valle-de-bravo-mx",
+    "label": "Valle de Bravo",
+    "note": "About 52 km west-southwest, on a reservoir at an elevation of about 1,820 m: January nights near 7 °C and May afternoons near 29 °C, about 4 °C warmer than Toluca’s."
    }
   ],
   "scores": {
@@ -183,102 +202,804 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "altitude-loving urbanites"
+   "people who prefer cool weather",
+   "manufacturing and state-government work",
+   "rail access to Mexico City",
+   "a full-service city"
   ],
   "travelFit": [
-   "Nevado de Toluca hiking",
-   "colonial architecture",
-   "traditional markets"
+   "Cosmovitral and city museums",
+   "views of the Nevado de Toluca",
+   "Matlatzinca and Aztec sites",
+   "markets, chorizo and sugar figures"
   ],
-  "whoWouldLove": "Altitude enthusiasts, cool-climate seekers in Mexico.",
-  "whoMightNot": "Anyone sensitive to thin air or winter cold.",
-  "confidence": "high",
+  "whoWouldLove": "People who want cool days all year, a working city with a university, hospitals and an airport, and a rail link to Mexico City without living in the capital.",
+  "whoMightNot": "Anyone troubled by altitude or by winter particle pollution, anyone who expects warm evenings, and gardeners who want tender plants to survive outdoors on open ground.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 45,
+   "accessFriction": 12,
+   "note": "Toluca is a state capital in a metropolitan area of about 2.35 million people, with public hospitals in the city that include a regional general hospital of the national social-security system. Its airport, about 10 km east-northeast of the centre, handled about 1.9 million passengers in 2025 but had no scheduled international passenger flights. The railway to Mexico City has run its full length since 2 February 2026, in about 40 to 50 minutes. Cost pressure is an editor’s estimate within Mexico: jobs and commuting to the capital push demand up, but no house-price source was opened.",
    "sources": [
     {
-     "label": "INEGI — Toluca de Lerdo municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Toluca International Airport (passengers, location, services)",
+     "url": "https://en.wikipedia.org/wiki/Toluca_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — El Insurgente (Toluca–Mexico City railway)",
+     "url": "https://en.wikipedia.org/wiki/El_Insurgente"
+    },
+    {
+     "label": "IMSS — hospital directory, HGR 220 Toluca (search result)",
+     "url": "https://www.imss.gob.mx/directorio?page=854"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Toluca de Lerdo",
+    "role": "hub",
+    "population": "223,876 city; 910,608 municipality (2020)",
+    "note": "Named capital of the State of Mexico in 1830, and the core of a metropolitan area of about 2.35 million people."
+   },
+   {
+    "name": "Metepec",
+    "role": "town",
+    "population": "242,307 municipality (2020)",
+    "note": "About 7 km southeast, at the foot of the hill it is named after; known for its potters and their clay Trees of Life."
+   },
+   {
+    "name": "Lerma de Villada",
+    "role": "town",
+    "population": "170,327 municipality (2020)",
+    "note": "About 15 km east, beside former marshland of the Lerma River, with an industrial park and a station on the line to Mexico City."
+   },
+   {
+    "name": "Zinacantepec",
+    "role": "town",
+    "population": "203,872 municipality (2020)",
+    "note": "About 8 km west; its 16th-century Franciscan monastery houses the state’s museum of the colonial period."
+   },
+   {
+    "name": "San Mateo Atenco",
+    "role": "town",
+    "population": "88,734 town (2020)",
+    "note": "About 13 km east by the Lerma River, best known for shoemaking and leather goods, and exposed to rainy-season floods."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Cosmovitral",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A 1910 iron market hall in the centre, reopened in 1980 as a botanical garden inside a stained-glass mural by Leopoldo Flores made of about half a million pieces of glass."
+   },
+   {
+    "label": "See the Nevado de Toluca",
+    "kind": "nature",
+    "season": "dry season",
+    "note": "The volcano fills the skyline to the south-southwest. Two crater lakes, the Sun and the Moon, lie at an elevation of about 4,200 m, but the crater closed after an accident in August 2025 and was still reported shut in mid-2026. Check with the park authority before planning a visit."
+   },
+   {
+    "label": "Visit Calixtlahuaca",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Matlatzinca and later Aztec city about 6 km northwest, spread over the Cerro Tenismo hill, with a round temple linked to the wind god Ehécatl."
+   },
+   {
+    "label": "Climb to Teotenango",
+    "kind": "historic",
+    "season": "dry season",
+    "note": "A walled hilltop city about 21 km south-southeast, lived in for about 1,000 years, with pyramid bases, a ball court and a site museum."
+   },
+   {
+    "label": "Browse the Portales and the Alfeñique Fair",
+    "kind": "food-drink",
+    "season": "October to early November",
+    "note": "The 19th-century arcades begun in 1832 have 120 arches in the centre, and shops nearby sell traditional sweets. The fair of sugar figures is held for the Day of the Dead."
+   },
+   {
+    "label": "Walk in Sierra Morelos Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "About 3 km² of pine, eucalyptus and oak on the slopes of Cerro de la Teresona, about 3 km from the centre."
+   }
+  ]
  },
  "experience": {
-  "feel": "Toluca feels like the tropics with the heat switched off. At about 2,660 m, higher than Mexico City, the thin air makes the sun sharp and the shade chilly: winter afternoons near 20°C fall to frosty dawns, May tops out near 25°C, and the summer rains, often with hail, turn the maize valley green beneath the Nevado de Toluca.",
+  "feel": "Cool, bright and thin-aired. Sunlit afternoons run from about 20 °C in December to 25 °C in May, but the temperature drops about 19 °C between a winter afternoon and the following dawn. From June to September rain falls on most days at the observatory, about 637 mm in all on the grid.",
   "seasons": {
-   "winter": "Frost whitens the valley on many mornings. Nights average 2°C, and sunny afternoons recover to about 21°C. The Nevado de Toluca is often white at the summit.",
-   "spring": "The warmest season, though only about 25°C by day. Skies turn hazy, and the first storms arrive in May.",
-   "summer": "Rain on most afternoons, often with hail, about 490 mm over three months. Days reach only about 22°C and nights fall to 9°C.",
-   "autumn": "When the rains stop in October the air sharpens. Afternoons average 22°C, nights 7°C, and frost returns in November."
+   "winter": "Dry and sunny, with afternoons near 21 °C and only about 20 mm of rain in three months. Nights average about 2 °C on the grid, but close to freezing at the observatory, where January brings frost on about 22 mornings.",
+   "spring": "The warmest season, with afternoons near 25 °C and nights near 6.5 °C. March is still dry, at about 10 mm; storms build through May, which brings about 68 mm.",
+   "summer": "Cool and wet: about 485 mm of rain in three months, afternoons near 22 °C and nights near 9 °C. The observatory counts rain on about 24 days in July.",
+   "autumn": "September is still a rainy month, at about 152 mm, but November brings only about 13 mm. Afternoons stay near 22 °C while nights fall from about 9 °C to 4 °C, and frost returns to open ground, often in late October."
   },
-  "travelerFit": "Visitors come for the Cosmovitral, a botanical garden under stained glass, the arcades of the center, and the crater lakes of the Nevado de Toluca.",
-  "residentFit": "An industrial state capital an hour west of Mexico City. It suits people who work in manufacturing or government and prefer cool weather.",
-  "texture": "The cold is modest by northern standards but hard to escape in unheated buildings. Air quality in the basin is often poor, with smoke from seasonal burning adding to industrial and traffic pollution."
+  "travelerFit": "Come for the stained glass of the Cosmovitral, the arcades, the ruins at Calixtlahuaca and Teotenango, and the sight of the Nevado de Toluca above the city; its crater was still reported closed to visitors in mid-2026, so check its status. Allow time to adjust to the altitude, and pack for a cold evening after a warm afternoon.",
+  "residentFit": "It suits people who work in industry, government or at the state university, or who travel to Mexico City by train, and who prefer cool nights to warm ones. Check heating, water supply and flood history before choosing a home.",
+  "texture": "Toluca is one of the more polluted cities in Mexico, because of its industrial corridor and road transport, and the state declared a particle-pollution alert at Christmas 2025. Growth adds pressure: wells draw down the aquifer, springs and marshes have dried up, and new housing spreads over farmland and the river’s floodplain."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Toluca observatory 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid only, not yet checked against a station; low confidence."
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Normales climatológicas 1991–2020, station 15126 Toluca (Obs)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15126.txt",
+    "note": "At 2,726 m, 6.4 km west of the city point: January low −0.5 °C, May high 24.8 °C, 628.5 mm of rain a year."
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 15367 Observatorio UAEM",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15367.txt",
+    "note": "At 2,668 m in the city: January low 5.1 °C, 1,041.9 mm a year."
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 15203 Calixtlahuaca",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15203.txt",
+    "note": "At 2,630 m: January low −0.3 °C, 839.2 mm a year."
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 15089 San Francisco Tlalcilalcalpan",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15089.txt",
+    "note": "At 2,773 m, 12 km west: January low 2.9 °C."
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 9048 Tacubaya, Mexico City",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/df/nor9120_09048.txt",
+    "note": "At 2,309 m: January low 8.3 °C, May high 27.3 °C, annual mean 18.1 °C."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Toluca Obs (MXM00076675)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076675.csv",
+    "note": "Frost mornings and freeze dates counted here from quality-passed daily minimums, 1991–2020; the record has gaps."
+   },
+   {
+    "label": "Wikipedia — Toluca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toluca"
+   },
+   {
+    "label": "Wikipedia — Toluca Valley (relief, water, subsidence, late blight)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toluca_Valley"
+   },
+   {
+    "label": "Wikipedia — Greater Toluca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greater_Toluca"
+   },
+   {
+    "label": "Wikipedia — Nevado de Toluca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nevado_de_Toluca"
+   },
+   {
+    "label": "Wikipedia — Nevado de Toluca National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nevado_de_Toluca_National_Park"
+   },
+   {
+    "label": "Wikipedia — Mexico City (elevation, population, drainage)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexico_City"
+   },
+   {
+    "label": "Wikipedia — Calixtlahuaca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calixtlahuaca"
+   },
+   {
+    "label": "Wikipedia — Axayacatl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Axayacatl"
+   },
+   {
+    "label": "Wikipedia — Teotenango",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teotenango"
+   },
+   {
+    "label": "Wikipedia — Cosmovitral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cosmovitral"
+   },
+   {
+    "label": "Wikipedia — Alfeñique",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alfe%C3%B1ique"
+   },
+   {
+    "label": "Wikipedia — Chorizo (green chorizo of Toluca)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chorizo"
+   },
+   {
+    "label": "Wikipedia — Metepec, State of Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metepec,_State_of_Mexico"
+   },
+   {
+    "label": "Wikipedia — Lerma, State of Mexico (aqueduct, floods)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lerma,_State_of_Mexico"
+   },
+   {
+    "label": "Wikipedia — Zinacantepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zinacantepec"
+   },
+   {
+    "label": "Wikipedia — San Mateo Atenco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Mateo_Atenco"
+   },
+   {
+    "label": "Wikipedia — Lerma River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lerma_River"
+   },
+   {
+    "label": "Wikipedia — Sierra de las Cruces",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_de_las_Cruces"
+   },
+   {
+    "label": "Wikipedia — El Insurgente (railway)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Insurgente"
+   },
+   {
+    "label": "Wikipedia — Toluca International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toluca_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Andosol (volcanic soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Andosol"
+   },
+   {
+    "label": "Wikipedia — Phytophthora infestans (late blight)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phytophthora_infestans"
+   },
+   {
+    "label": "Expansión Política — Edomex air-pollution alert, 25 December 2025 (search result)",
+    "kind": "other",
+    "url": "https://politica.expansion.mx/cdmx/2025/12/25/edomex-activa-contingencia-ambiental-25-de-diciembre"
+   },
+   {
+    "label": "Vanguardia — Nevado de Toluca forest fires, March 2024 (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/noticias/nacional/incendio-forestal-en-nevado-de-toluca-va-para-dos-dias-es-el-segundo-en-marzo-2024-IF11413902"
+   },
+   {
+    "label": "El Financiero — Nevado de Toluca closed until further notice, 3 April 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.elfinanciero.com.mx/edomex/2024/04/03/se-cancela-el-nevado-de-toluca-por-que-el-parque-estara-cerrado-hasta-nuevo-aviso/"
+   },
+   {
+    "label": "Infobae — Army activates Plan DN-III-E after rain in the State of Mexico, 4 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.infobae.com/mexico/2025/06/04/ejercito-activa-plan-dn-iii-e-por-fuertes-lluvias-en-el-estado-de-mexico/"
+   },
+   {
+    "label": "El Financiero — Water shortage in eight northern Toluca neighbourhoods, 25 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.elfinanciero.com.mx/estados/2024/01/25/escasez-de-agua-potable-llega-a-ocho-colonias-de-la-zona-norte-de-toluca/"
+   },
+   {
+    "label": "Wikipedia — State of Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/State_of_Mexico"
+   },
+   {
+    "label": "Chilango — Nevado de Toluca closed from 31 March 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.chilango.com/noticias/que-paso-en-el-nevado-de-toluca-2024/"
+   },
+   {
+    "label": "Ecoosfera — Nevado de Toluca after a year without tourists, 2026 (search result)",
+    "kind": "other",
+    "url": "https://ecoosfera.com/medio-ambiente/nevado-de-toluca-recuperacion-2026/"
+   },
+   {
+    "label": "POSTA — San Mateo Atenco activates Plan DN-III-E after rain on 2 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/edomex/lluvias-en-edomex-este-municipio-declara-el-plan-dn-iii-e-por-las-inundaciones/vl2047944"
+   },
+   {
+    "label": "adn40 — Toluca water interruption affecting 250,000 people, 5 September 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.adn40.mx/mexico/2026-09-05/el-pedido-de-la-comision-del-agua-del-estado-de-mexico-a-los-habitantes-de-toluca-en-medio-de-la-crisis-que-dejo-a-250-mil-personas-sin-suministro/"
+   },
+   {
+    "label": "N+ — State of Mexico air-pollution alert still in force, 26 December 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/estado-de-mexico/sigue-contingencia-ambiental-hoy-25-de-diciembre-2025-edomex-se-mantiene-fase-1-navidad/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Toluca a los pies del nevado.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Toluca_a_los_pies_del_nevado.jpg"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Zinacantepec (2020 population)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Zinacantepec"
+   },
+   {
+    "label": "Wikipedia (Spanish) — San Mateo Atenco (2020 population)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/San_Mateo_Atenco"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The climate record is a 1 km Daymet grid for 1996–2025 that has not been validated against a station, and its confidence is rated low. It is milder at night than open ground: about 18.5 frost nights a year against about 77 counted in the Toluca observatory’s 1991–2020 daily record, which has gaps. Stations also disagree on rain, from about 629 mm a year at the observatory to 839 mm at Calixtlahuaca and 1,042 mm at the university station, against 824 mm on the grid; siting, local storms and missing days may all contribute. The Köppen code Cwb follows from the grid. The hardiness zone is an estimate from the grid’s coldest night of an average year (−2.9 °C); the observatory’s mean annual minimum, near −7 °C, would put open ground about a zone colder. The atlas has no separate entry for Mexico City, so searches for the capital may lead here. Local news events, hospital details and the crater’s closure in 2026 rest on search results rather than opened pages, and risk levels, soil pH and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Warming moderated by elevation; frost nights decreasing; summer afternoon highs rising 1–2°C.",
-   "outlook2100": "Valley may lose its frost character; basin-inversion pollution events may change character.",
+   "outlook2050": "No downscaled projection for Toluca was opened, so no future temperature is given here. If the recent direction holds, frost would become less frequent and summer afternoons a little warmer, while altitude would still keep the city far cooler than lowland Mexico.",
+   "outlook2100": "The larger open question is water. The valley has already lost springs, marshes and river flow to pumping and to transfers toward Mexico City, and hotter dry seasons would add to demand. How rainfall will change is not projected here.",
    "keyShifts": [
     {
-     "variable": "Frost nights",
-     "direction": "down"
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 averaged about 0.5 °C warmer than in 1991–2020 on the grid."
     },
     {
-     "variable": "Urban heat + pollution",
-     "direction": "up"
+     "variable": "January night temperature",
+     "direction": "up",
+     "note": "January nights averaged about 0.4 °C warmer over the same comparison."
     },
     {
-     "variable": "Monsoon intensity",
-     "direction": "up"
+     "variable": "Groundwater and wetlands",
+     "direction": "down",
+     "note": "Of 10,705 hectares of wetland recorded in 1943, about 3,000 now flood in the rainy season."
     }
    ],
-   "resilienceNote": "Elevation is a buffer; the basin pollution problem is the most immediate risk."
-  }
+   "resilienceNote": "Height protects Toluca from extreme heat but not from water shortage or dirty air. In the editor’s reading those two, both tied to growth in an enclosed valley, matter more to a resident than warming alone."
+  },
+  "deepSections": [
+   {
+    "id": "not-mexico-city",
+    "title": "Toluca is not Mexico City",
+    "paragraphs": [
+     "The names invite confusion. Toluca is the capital of the State of Mexico, which surrounds Mexico City on three sides but is a different federal entity. The two centres are about 57 km apart, with the Sierra de las Cruces between their valleys. In 2020 the municipality of Toluca had 910,608 people and its metropolitan area about 2.35 million, against 9.2 million in Mexico City proper and 21.8 million in its metropolitan area.",
+     "The climates differ most at night. In the 1991–2020 normals of the national weather service, January nights average −0.5 °C at the Toluca observatory and 8.3 °C at Tacubaya in Mexico City, about 9 °C warmer in the capital. May afternoons are closer, 24.8 °C against 27.3 °C. Toluca’s station is about 417 m higher; the rest of the winter gap probably reflects open ground at one site and a vast built-up area around the other.",
+     "The water runs differently too. The Toluca Valley drains through the Lerma River toward Lake Chapala, while the Valley of Mexico has no natural outlet. An aqueduct begun in 1940 carries water from the upper Lerma to the capital. People now cross as well: the railway from Zinacantepec through Toluca reached Observatorio station in Mexico City on 2 February 2026."
+    ]
+   },
+   {
+    "id": "frost-by-address",
+    "title": "Frost depends on the address",
+    "paragraphs": [
+     "The gridded record averages the valley into 1 km squares and gives January nights near 1.7 °C and about 18.5 frost nights a year. The observatory, about 6 km west of the centre, tells a colder story: its 1991–2020 normal for January nights is −0.5 °C, and its daily record for those years shows about 77 freezing mornings a year, about 22 of them in January.",
+     "The city’s own station, at the state university, averages 5.1 °C on January nights. San Francisco Tlalcilalcalpan, about 12 km west and higher than the observatory, averages 2.9 °C, while Calixtlahuaca, lower and to the north, averages −0.3 °C. Height alone cannot explain that order. Cold air settling on open ground and heat held by buildings are the likely reasons, though no study of them was opened.",
+     "For a gardener the dates matter as much as the averages. In the years with a nearly complete daily record between 1991 and 2020, the observatory’s last spring freeze typically fell around the start of April and its first autumn freeze in the second half of October. Snow is another matter: the last officially recorded snowfall in the city was on 10 January 1967."
+    ]
+   },
+   {
+    "id": "water-leaving-the-valley",
+    "title": "A wet valley running short of water",
+    "paragraphs": [
+     "The floor of the valley was once a chain of lagoons and marshes fed by springs along the upper Lerma. Of 10,705 hectares recorded in 1943, only about 3,000 now flood in the rainy season. Pumping for the city and its industry, and water sent to Mexico City, dried springs at Almoloya del Río and elsewhere, and parts of the river can go dry before the rains.",
+     "The ground has responded. Estimates put the sinking at more than two metres in places since 1962, with about 40 cm confirmed between 2003 and 2008. Shortage reaches households. In January 2024 El Financiero reported a lack of drinking water in eight neighbourhoods in the north of Toluca. Around the start of September 2026, adn40 reported, a fault at a pumping plant cut part of the supply from the Cutzamala system to about 50 neighbourhoods, some 250,000 people, and the city turned to its own wells and water trucks.",
+     "Too much water is a problem in the same season that refills the aquifer. Heavy rain in early June 2025 flooded parts of Toluca, Lerma, Metepec and San Mateo Atenco. Around Lerma the dikes are insufficient, especially when rubbish clogs the drains, and new housing keeps spreading onto the floodplain. A buyer on low ground east of the city should ask about both supply and drainage."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "At 2,663 m, Toluca is high enough to subtract roughly a climate zone from its 19 °N latitude. Peak-sun afternoons often stay near or below 23 °C; winter nights regularly frost, with tens of mornings a year glazing windshields. Basin inversions pond cold air and urban emissions until the sun breaks them. Mexico City, 400 m lower, is the nearest lesson that a few hundred metres of elevation is a different winter.",
-  "feel": "Toluca feels like a city on the roof of Mexico. At about 2,660 m, it is the highest major city in North America, sprawling across a broad, flat valley of maize fields and factories beneath the great volcano of the Nevado de Toluca, whose summit is often dusted with snow. The air is thin, cool and bright, the sun burns but the shade is chilly, and every evening the temperature plunges. Winters are dry and frosty, summers cool and rainy, and no month is ever truly hot.",
-  "seasons": {
-   "winter": "Cold, dry and brilliant — afternoons near 21°C in the strong sun, but nights dropping to about 2°C and often below freezing, with heavy frosts in the valley and the occasional dusting of snow. The Nevado gleams white on the horizon. Houses are rarely heated, so residents bundle up at night.",
-   "spring": "Mild and windy — afternoons near 25°C, the warmest of the year, nights still chilly, and dust blowing across the dry fields until the first thunderstorms arrive in May.",
-   "summer": "Cool and wet — afternoons near 22°C, nights around 9°C, and heavy rain most afternoons, often with hail. The valley turns green, the maize grows tall, and the city sees more grey skies than sunshine.",
-   "autumn": "Fresh and gradually drying — afternoons near 22°C, the rains easing in October, and cold, clear nights returning by November, when the first frosts touch the fields."
-  },
-  "residentFit": "It suits families, factory and government workers who want a cool, high-altitude city near Mexico City without its prices, and who are content with cold nights, frosty winters and summer rains.",
+  "why": "At about 2,660 m, Toluca has a tropical latitude and a cool climate. Afternoons range only from about 20 °C in December to 25 °C in May on the gridded record, while the daily swing in winter is about 19 °C. Rain follows the calendar: about 637 of the year’s 824 mm falls from June to September, and the longest dry spell averages about 70 days. The Sierra de las Cruces separates this valley from Mexico City’s, and the Nevado de Toluca stands over it to the south-southwest. On still winter nights the open valley floor frosts while parts of the city do not. Factories and traffic add polluted air to the same enclosed basin.",
   "history": [
-   "In the 1470s the Aztec emperor Axayácatl led his armies over the mountains from Tenochtitlan into the Toluca valley, a land of lakes and maize fields shared by the Matlatzinca, Otomí, Mazahua and Nahua peoples. At the town of Xiquipilco an Otomí warrior wounded the emperor in the leg, and he barely escaped with his life. But the Aztecs conquered the valley, and its people were forced to pay tribute in maize, beans and warriors. Flushed with victory, Axayácatl then marched west against the Purépecha empire, and suffered one of the worst defeats in Aztec history. The Matlatzinca capital, Calixtlahuaca, with its circular temple to the wind god Ehécatl, still stands on a hill just outside Toluca.",
-   "After the Spanish conquest, the Toluca valley became part of the vast estates granted to Hernán Cortés by the king, and Franciscan friars built churches and converted its people in the 1520s. The town grew into a market centre and granary for Mexico City, and in 1830 it became the capital of the State of Mexico. In 1861 it added the name of the liberal politician Miguel Lerdo de Tejada, becoming Toluca de Lerdo. Its long arcaded streets, the portales, built in the nineteenth century, still shelter shops selling local sweets, cheeses and the famous chorizo of Toluca.",
-   "In the twentieth century, highways and railways linked Toluca to Mexico City, only about 60 km away, and the valley filled with factories, including car plants, breweries and food processors. Its population boomed, and today it is the centre of one of the largest metropolitan areas in Mexico. The Nevado de Toluca, which looms over the valley, was declared a national park in 1936, and every weekend crowds of city dwellers drive up its slopes to walk around the lakes in its crater."
+   "Speakers of Matlatzinca, Otomí, Mazahua and Nahuatl shared this valley before the Aztec conquest, and the city now called Calixtlahuaca ruled much of it. The Aztec ruler Axayácatl took the valley in the 1470s. One account says a slingshot wound to his leg, received in the fighting, never fully healed. He stripped Calixtlahuaca of its power and made Tollocan the provincial capital, which collected tribute in maize, cloth and warriors’ costumes. In 1476 or 1477 his army lost badly to the Purépecha on the valley’s western edge.",
+   "Gonzalo de Sandoval took the valley for Spain in 1521 with Otomí allies, and the lands around Toluca entered the grant made to Hernán Cortés. Franciscan friars began work here in 1524; one of them, Andrés de Castro, learned Matlatzinca. In colonial times the town first earned its living from smoked and cured meats, chorizo above all. Spain confirmed Toluca as a city in 1799, and in October 1810 Miguel Hidalgo passed through on his way to the Battle of Monte de las Cruces, in the mountains to the east.",
+   "Toluca was named capital of the State of Mexico in 1830, though the seat of government moved away for periods afterwards, and took the name Toluca de Lerdo in 1861. Work on the arcades began in 1832, and the railway opened in 1881. Industry changed the valley from the 1940s: carmaking arrived in 1968, and farm work fell from 60% of the valley’s jobs in 1950 to less than 7% in 2000. By 2020 the metropolitan area held about 2.35 million people, the fifth largest in Mexico, and in February 2026 a railway to Mexico City opened along its full length."
   ],
   "deepTitle": "Under the Nevado",
   "deep": [
-   "The Nevado de Toluca, or Xinantécatl, rises to about 4,680 m, the fourth highest peak in Mexico. Its crater holds two lakes, the Lake of the Sun and the Lake of the Moon, at more than 4,200 m above sea level. Archaeologists diving in the icy water have found ancient offerings of copal incense, carved wooden sceptres and other objects, left by people who believed the lakes were sacred.",
-   "The Cosmovitral, in the centre of Toluca, is an old market hall transformed in 1980 into a botanical garden, its walls filled with huge stained-glass windows designed by the artist Leopoldo Flores. The windows, covering thousands of square metres of glass, depict the struggle between light and darkness, and as the sun moves through the sky they bathe the garden's plants in coloured light.",
-   "Toluca's chorizo is famous across Mexico, especially the green chorizo, coloured with chillies, tomatillos and herbs, and the city's sweets, such as candied fruits and alfeñique, sugar figures made for the Day of the Dead, are sold under the portales. The Alfeñique Fair, held each October, fills the arcades with sugar skulls and animals.",
-   "Toluca's cool climate comes from its great height. At about 2,660 m, it is some 400 m higher than Mexico City and a few degrees colder, with frosts on many winter nights. The valley's rich volcanic soil and cool, wet summers are ideal for growing maize, and also for flowers, which are grown in greenhouses in the surrounding towns and sent all over the country."
+   "The Nevado de Toluca, also called Xinantécatl, is Mexico’s fourth-highest mountain. Its last major eruption, about 10,500 years ago, laid about 1.5 m of pumice over the Toluca area. The open crater holds two lakes at an elevation of about 4,200 m, where people left burning copal and other offerings before the Spanish conquest. Archaeological work found that priests had met in the crater to forecast the growing season.",
+   "The Cosmovitral began as the 16 de Septiembre market, an iron and glass hall built for the centenary of independence in 1910. When the market moved out in 1975, the artist Leopoldo Flores argued for filling its windows with a mural. He and sixty artisans worked from 1978 to 1980 on 71 panels that contain about half a million pieces of glass. At the spring equinox the late-afternoon sun lines up with the figure called the Sun Man.",
+   "Toluca’s food is known by its sausage: the city’s green chorizo takes its colour from tomatillo, coriander and chillies. Before the Day of the Dead, stalls sell alfeñique, a sugar paste pressed into moulds and shaped as skulls, coffins, deer, sheep and angels. The sweet came to Mexico from Islamic Spain, where a version was used to treat coughs, and Toluca is one of the main places that make it.",
+   "The disease that ruined Ireland’s potato harvests in the 1840s may have begun near here. Many plant pathologists place the origin of the late-blight organism, Phytophthora infestans, in the highlands of central Mexico, and a 2014 study supported that view. Larger genome studies published since 2016 point to the Andes instead, so the question is open. In the 1950s John Niederhauser found its second mating type in this valley while working for the Rockefeller Foundation’s farm programme."
   ]
  },
  "hero": {
   "file": "Toluca a los pies del nevado.jpg",
-  "alt": "Toluca at the foot of the Nevado on the high Mexican volcanic belt"
+  "alt": "Toluca spread across its valley at the foot of the Nevado de Toluca, photographed on 17 March 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.reliefContext",
+    "claim": "The city stands at about 2,660 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca",
+    "quote": "2,660 m (8,730 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley floor averages about 2,570 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+    "quote": "average elevation of 2,570 meters above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest peak of the Nevado reaches 4,680 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nevado_de_Toluca",
+    "quote": "The highest summit, the 4,680-metre",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May averages near 25 °C by day and a year brings about 824 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual.precipMm 824.2; warmestMonthHighC 25.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights average −0.5 °C at the observatory",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15126.txt",
+    "quote": "NORMAL -0.5 0.7 2.2 4.5 6.4 8.3 8 8.3 8.3 5.7 2.1 -0.1 4.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "January nights average 5.1 °C at the university station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15367.txt",
+    "quote": "NORMAL 5.1 6.3 7.6 9.8 10.9 11.4 10.9 11.1 11.1 9.6 7.2 5.5 8.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0",
+    "claim": "January nights average 8.3 °C at Tacubaya",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/df/nor9120_09048.txt",
+    "quote": "NORMAL 8.3 9.5 11.1 13.1 13.7 13.8 13 13.2 13.1 11.8 9.9 8.4 11.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0",
+    "claim": "Mexico City stands at 2,240 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexico_City",
+    "quote": "the city sits at an altitude of 2,240 meters",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "The Valley of Mexico has no natural outlet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexico_City",
+    "quote": "This valley has no natural drainage outlet",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "The state surrounds Mexico City on three sides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/State_of_Mexico",
+    "quote": "The State of Mexico surrounds Mexico City on three sides.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "The railway reached Observatorio on 2 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Insurgente",
+    "quote": "On 2 February 2026, the third section from Santa Fe to Observatorio was inaugurated, completing the line.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "An aqueduct begun in 1940 takes upper Lerma water to the capital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lerma,_State_of_Mexico",
+    "quote": "In 1940, the construction of an aqueduct called \"Alto Lerma\" was begun to divert water to Mexico City.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Only about 3,000 of 10,705 hectares still flood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+    "quote": "Of the 10,705 hectares registered in 1943 only 3,000 today flood during the rainy season.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Pumping has made the ground sink",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+    "quote": "a confirmed loss of about forty cm from 2003 to 2008",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "The last officially recorded snowfall in the city was in January 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca",
+    "quote": "The last officially recorded snowfall in the city occurred on 10 January 1967",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Lerma floods in the rainy season as building spreads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lerma,_State_of_Mexico",
+    "quote": "pushing development onto what is left of the undeveloped floodplain, leading to more flooding problems",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "San Mateo Atenco called in Plan DN-III-E after rain on 2 June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.posta.com.mx/edomex/lluvias-en-edomex-este-municipio-declara-el-plan-dn-iii-e-por-las-inundaciones/vl2047944",
+    "quote": "el municipio de San Mateo Atenco activó el Plan DN-III-E",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The airport handled about 1.9 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_International_Airport",
+    "quote": "It served 1,927,498 passengers in 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "claim": "The volcano park closed after an accident in August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nevado_de_Toluca",
+    "quote": "closed indefinitely in August 2025 after an accident",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Maize, wheat, beans, potatoes, peas, fava beans and oats are grown in the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca",
+    "quote": "raising corn, wheat, beans, potatoes, peas, fava beans and oats",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Axayácatl’s army lost to the Purépecha in 1476 or 1477",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca_Valley",
+    "quote": "the Aztecs confronted the Purépecha armies on the western edge of the Toluca Valley but were decisively defeated",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Flores and sixty artisans worked from 1978 to 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cosmovitral",
+    "quote": "Flores and sixty artisans worked for three years, from 1978 to 1980.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "The last major eruption was about 10,500 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nevado_de_Toluca",
+    "quote": "The last major eruption of Nevado de Toluca occurred about 10,500 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Newer genome work supports an Andean origin of late blight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phytophthora_infestans",
+    "quote": "Speciation in the 1c clade and evolution of P. infestans occurred in the Andes.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "The Toluca Valley and the city’s site were part of the grant to Hernán Cortés",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Toluca",
+    "quote": "were included in the concession made by King Carlos V of Spain to Hernán Cortés",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.3",
+    "claim": "Zinacantepec municipality had 203,872 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Zinacantepec",
+    "quote": "Según el censo de 2020 su población ronda los 203,872 habitantes",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "stays about 5 °C warmer",
+    "now": "averages about 5.6 °C warmer",
+    "why": "SMN normals: 5.1 °C against −0.5 °C."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Dry-season air is thin and clear",
+    "now": "Dry-season air is thin and dry",
+    "why": "“Clear” had no source and clashed with the winter pollution; the grid shows humidity of 40–48% in winter and spring."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "and the park was closed the next month because of further fires; it closed for fire again in April 2025.",
+    "now": "and press reports say the park shut to visitors from 31 March that year as more fires burned.",
+    "why": "Closure began on 31 March 2024, not the next month; the April 2025 closure could not be confirmed."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In January 2024 eight neighbourhoods in northern Toluca were reported short of drinking water.",
+    "now": "Press reports say a pumping-plant fault cut part of the supply to about 50 neighbourhoods, some 250,000 people, around the start of September 2026.",
+    "why": "A much larger and more recent interruption was reported."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Bonfires and fireworks add to traffic and industrial emissions when a winter inversion holds air in the valley. The state declared a Phase I air-pollution alert for fine particles over the Toluca Valley at Christmas 2025, as it had at Christmas 2023.",
+    "now": "Emissions from the industrial corridor and road transport give Toluca some of the dirtiest city air in Mexico. According to press reports, the state declared a Phase I alert for fine particles in the Toluca Valley on 25 December 2025, blaming the holiday festivities, and it was still in force the next day.",
+    "why": "No source found names bonfires, fireworks or an inversion as the cause; the 2023 alert was not confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 10 km northeast of the centre",
+    "now": "about 10 km east-northeast of the centre",
+    "why": "Bearing from coordinates is 62°."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "had no international flights",
+    "now": "had no scheduled international passenger flights",
+    "why": "A cargo service to Memphis operates."
+   },
+   {
+    "field": "place.settlementsWithinZone.0.note",
+    "was": "Capital of the State of Mexico since 1830 and the core",
+    "now": "Named capital of the State of Mexico in 1830, and the core",
+    "why": "The seat of government moved away again after 1830 (1836, and Lerma before 1868)."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "About 51 km west,",
+    "now": "About 52 km west-southwest,",
+    "why": "Distance 51.5 km, bearing 258°."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "About 60 km",
+    "now": "About 61 km",
+    "why": "Computed 60.6 km."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "about 6 km north-northwest",
+    "now": "about 6 km northwest",
+    "why": "Bearing from coordinates is about 324°."
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "was": "Walk to the Nevado de Toluca crater lakes: reported reopened for access on foot in October 2025",
+    "now": "See the Nevado de Toluca: crater still reported shut in mid-2026",
+    "why": "Searches found 2026 reports that the crater stayed shut, and Wikipedia says closed indefinitely; the October 2025 reopening notices no longer describe the situation."
+   },
+   {
+    "field": "place.travelFit.1",
+    "was": "crater lakes of the Nevado de Toluca",
+    "now": "views of the Nevado de Toluca",
+    "why": "Searches found 2026 reports that the crater stayed shut, and Wikipedia says closed indefinitely; the October 2025 reopening notices no longer describe the situation."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "and the high crater of the Nevado de Toluca.",
+    "now": "and the sight of the Nevado de Toluca above the city; its crater was still reported closed to visitors in mid-2026, so check its status.",
+    "why": "Searches found 2026 reports that the crater stayed shut, and Wikipedia says closed indefinitely; the October 2025 reopening notices no longer describe the situation."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The same enclosed valley that gives Toluca its cold, clear dawns can hold its smoke. The state issues particle-pollution alerts in winter, often around Christmas bonfires and fireworks.",
+    "now": "Toluca is one of the more polluted cities in Mexico, because of its industrial corridor and road transport, and the state declared a particle-pollution alert at Christmas 2025.",
+    "why": "“Often” and the bonfire cause had no support."
+   },
+   {
+    "field": "history.why",
+    "was": "When an inversion forms, the basin also holds its smoke.",
+    "now": "Factories and traffic add polluted air to the same enclosed basin.",
+    "why": "No source opened measured inversions trapping smoke here."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "The Lerma barely slopes here, so it drains slowly, and new housing keeps spreading onto its floodplain.",
+    "now": "Around Lerma the dikes are insufficient, especially when rubbish clogs the drains, and new housing keeps spreading onto the floodplain.",
+    "why": "No source for the river’s slope; the Lerma article names the dikes and clogged drains."
+   },
+   {
+    "field": "history.history.0",
+    "was": "to the Purépecha farther west.",
+    "now": "to the Purépecha on the valley’s western edge.",
+    "why": "The valley article places the defeat there."
+   },
+   {
+    "field": "history.history.2",
+    "was": "Toluca became capital of the State of Mexico in 1830 and took",
+    "now": "Toluca was named capital of the State of Mexico in 1830, though the seat of government moved away for periods afterwards, and took",
+    "why": "The branches of government moved to Mexico City in 1836 and Lerma held the capital before 1868."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "and a 2014 study supported that view; others argue for the Andes.",
+    "now": "and a 2014 study supported that view. Larger genome studies published since 2016 point to the Andes instead, so the question is open.",
+    "why": "The text understated the newer evidence for an Andean origin."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.population",
+    "was": "136,167 municipality (2005)",
+    "now": "203,872 municipality (2020)",
+    "why": "The 2005 figure was long out of date; the 2020 census figure is on the Spanish Wikipedia article."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.population",
+    "was": "66,740 municipality (2005)",
+    "now": "88,734 town (2020)",
+    "why": "The 2005 municipal figure was out of date; the 2020 census figure for the town is on the Spanish Wikipedia article."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"volcanic-upland\", \"frost-hollow\", \"basin-inversion\"]",
+    "now": "[\"volcanic-upland\", \"frost-hollow\"]",
+    "why": "No opened source measures temperature inversions here and the text makes no inversion claim, so basin-inversion is removed."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"elevation-lapse-rate\", \"cold-air-drainage\", \"inversion\"]",
+    "now": "[\"elevation-lapse-rate\", \"cold-air-drainage\"]",
+    "why": "The inversion driver has no source here; cold-air drainage is kept as the labelled reading of the station comparison."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b",
+    "now": "9b equiv.",
+    "why": "Same labelled estimate as in growability."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm.note",
+    "claim": "and an undated press report describes a hailstorm that overflowed two canals and affected about 50 homes in the city.",
+    "why": "Undated snippet that could not be placed in time; replaced with a dated SMN extreme."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "Shortage reaches households: in January 2024 eight neighbourhoods in the north of Toluca were reported without enough drinking water. In 2026 the state university said lower deliveries from the Cutzamala system had pushed the city to draw more from its wells.",
+    "why": "The university statement could not be found again; replaced with an attributed 2026 event."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The park closed for fire again in April 2025",
+    "why": "Not confirmed in a repeat search."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "A Phase I alert was also declared at Christmas 2023",
+    "why": "A health claim resting on a snippet that a repeat search did not return."
+   }
+  ]
  }
 }

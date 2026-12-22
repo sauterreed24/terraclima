@@ -10,9 +10,9 @@
   "name": "Valle de Bravo & Lake Avandaro",
   "lat": 19.195,
   "lon": -100.132,
-  "elevationM": 1850,
-  "reliefContext": "High volcanic lake basin west of Mexico City, ringed by pine-oak slopes and wet-season cloud build-up.",
-  "biome": "Pine-oak highland, lake shore, and subtropical ravines",
+  "elevationM": 1820,
+  "reliefContext": "Valle de Bravo stands at about 1,820 m on a small plateau at the foot of several hills, on the shore of the reservoir known as Lake Avándaro. The municipality lies about 90% in the Eje Neovolcánico, central Mexico’s volcanic belt, on basalt hills and mesas between 1,200 m and 3,100 m, and drains to the Balsas river basin.",
+  "biome": "Pine, oak and mixed forest over about 64% of the municipality, with rainfed fields, pasture and a reservoir shore",
   "koppen": "Cwb",
   "archetypes": [
    "eternal-spring-highland",
@@ -25,9 +25,9 @@
    "lake-effect",
    "orographic-lift"
   ],
-  "summaryShort": "A lake-and-pine highland escape with warm dry-season light, wet-season storms, and a much more specific climate than generic Mexico City weekend weather.",
-  "summaryImmersive": "Valle de Bravo wraps a high lake with forested slopes, village streets, and a weekend culture that exists because the climate is so usable. Afternoons are warm but rarely punishing at this elevation; nights cool down enough to make stone houses and terraces comfortable. The wet season is dramatic, with storms building on the surrounding rim and feeding a green pine-oak landscape. It is beautiful, but not carefree: slope stability, holiday congestion, watershed pressure, and wildfire at the dry-season edge all belong in a live-here read.",
-  "whyDistinct": "Elevation keeps heat in check, the lake damps daily extremes close to shore, and volcanic relief organizes wet-season convection. The result is a highland lake climate that feels more sheltered and water-shaped than drier plateau towns nearby.",
+  "summaryShort": "A nearly frost-free highland town on a reservoir west of Mexico City, with warm dry winters, four months of heavy rain, and water that a distant capital also drinks.",
+  "summaryImmersive": "From June to September the clouds build over the pine ridges and about 650 mm of rain falls on Valle de Bravo, nearly four-fifths of the year’s supply. The other eight months are mostly bright and dry, and the longest dry spell averages about 87 days. At about 1,820 m the heat is limited: May, the warmest month, averages about 29 °C by day and 12 °C by night, while January nights stay near 7 °C and frost is rare. The lake below the town is a reservoir finished in 1947. It feeds the Cutzamala System, which pumps water to Mexico City, and in April 2024 it was down to about 26% of capacity before later rains refilled it. Tourism is the main employer. About a third of the town’s dwellings were counted as temporary-use homes in 2020, and fire reached the forest at the edge of Avándaro in May 2024.",
+  "whyDistinct": "Height and water both leave a mark here. The town sits about 850 m lower than Toluca, 51 km to the east-northeast, so its summer afternoons run about 4 °C warmer and its winter nights about 5 °C warmer, with almost no frost. The reservoir’s influence is local: on days when both stations reported between 1969 and 1976, the one at the dam had afternoons about 2.3 °C cooler and nights about 3.3 °C warmer than the one in town. Rain grows toward the ridges: Amanalco, 13 km to the east-northeast and about 500 m higher, collected about a third more than the dam in 1961–1990 records.",
   "climate": {
    "tempHighC": [
     21.5,
@@ -101,12 +101,12 @@
    ],
    "annualPrecipMm": 1045,
    "frostFreeDays": 340,
-   "hardinessZone": "10a equiv.",
+   "hardinessZone": "10b equiv.",
    "diurnalSummerC": 11,
    "diurnalWinterC": 15
   },
   "soil": {
-   "texture": "Volcanic loam and andisol pockets on slopes and lake terraces",
+   "texture": "Volcanic Andosols over about half the municipality, with clay-rich Luvisols and Vertisols",
    "drainage": "good",
    "phRange": [
     5.8,
@@ -117,76 +117,94 @@
     7
    ],
    "waterHolding": "moderate",
-   "notes": "Slope, drainage, and watershed rules matter more than broad soil labels."
+   "notes": "INEGI maps Andosol on about 53% of the municipality, Luvisol on 16% and Vertisol on 10%, and says the town itself grew over Luvisol and Andosol. It classes about 81% of the land as unsuited to farming. The pH, organic-matter and drainage values are an editor’s estimate, so test the soil of any plot and look at how water leaves it."
   },
   "growability": {
    "score": 78,
    "growsWell": [
-    "Avocado on warmer slopes",
     "Maize",
     "Beans",
-    "Temperate fruit in cooler pockets",
-    "Ornamentals"
+    "Peas and broad beans",
+    "Potatoes",
+    "Tomatoes and onions",
+    "Avocado on drained, frost-free slopes"
    ],
    "tricky": [
-    "Lowland tropical crops",
-    "Water-hungry lawns on slopes"
+    "Lowland tropical crops that need warm nights: no night averages above 20 °C",
+    "Lawns and thirsty beds through a dry spell that averages about 87 days",
+    "Steep plots, where summer rain strips bare soil"
    ],
-   "orchard": "Lake-adjacent gardens can be extremely productive if drainage and water access are sane."
+   "orchard": "The frost record would allow avocado and other tender fruit: the grid counts under one frost night a year, and its coldest night of an average year is about 3.6 °C. The limits are slope, and stored water for the dry months from November to April.",
+   "hardinessZone": "10b equiv.",
+   "homeGarden": "Heat accumulates steadily, about 3,050 growing degree days a year (base 10 °C), so maize, beans, tomatoes and onions can be timed to the June rains. Beds planted from November to April need irrigation; check the legal source of a property’s water before planning a garden around it."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In early May 2024 several forest fires burned at once around the town, at Monte Alto, Cualtenco and the Velo de Novia area of Avándaro; a state forest official’s preliminary figures, quoted in La Razón, were about 140 ha at Cualtenco and a similar area at Monte Alto. Forest covers about 64% of the municipality, and the dry spell before the rains averages about 87 days."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The station at the dam recorded 78 mm on 3 February 2010 and 68 mm the next day. Private dams add to the hazard: press reports, undated in the results seen, blamed the failure of an unauthorised one for a flood that rose about 6 m near the El Molino river and covered fields and properties."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "The reservoir fell to about 26% of capacity in April 2024, when the water commission Conagua stopped drawing from it, and Mexico News Daily has since reported central Mexico’s reservoirs above 95% full for a second year. The grid’s 1996–2025 rainfall is about 11% below its 1991–2020 mean, and Mexico City depends on the same water."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "May afternoons average about 29 °C and fewer than one day a year passes 35 °C in the grid record. The highest reading at the dam station was 36 °C, on 31 May 1980."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 3.6 °C in the grid record, and the dam station’s lowest quality-checked reading in 1969–2012 was 2 °C, on 6 December 1970."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "No air-quality record for the town was found. The level is inferred from fire: in May 2024 forest burned at Monte Alto, Cualtenco and Velo de Novia, by the resort village of Avándaro, at the end of a dry season that averages an 87-day rainless spell."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Rain comes in bursts: the wettest five days of an average year bring about 76 mm, and the dam station averaged about three days a year with 30 mm or more. Its wettest day, 78 mm on 3 February 2010, fell in the dry season."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 6 February 2010, after days of heavy rain, a mudslide near Temascaltepec on the road to Valle de Bravo killed at least 11 people. INEGI describes the town as spreading over hills, and mountain ranges and other high ground cover about half the municipality."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 1,820 m, with no sea exposure; the shoreline that moves here is the reservoir’s."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 65,
-    "summerHighDeltaC": 4,
-    "note": "vs Toluca up on the high plateau — the lake basin sits about 800 m lower, so afternoons run warmer while the wooded slopes hold summer cloud."
+    "radiusKm": 51,
+    "summerHighDeltaC": 3.6,
+    "note": "vs Toluca, 51 km east-northeast on the high plateau: Valle de Bravo is about 850 m lower, and its June–August afternoons average about 26 °C against about 22 °C there."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Toluca, Mexico",
-    "note": "Higher, cooler, more urban, and more frost-prone."
+    "placeId": "toluca-mx",
+    "label": "Toluca",
+    "note": "51 km east-northeast at about 2,670 m: winter nights average about 2 °C against 7 °C here, and the grid counts about 18 frost nights a year against fewer than one. Annual rain is almost the same, about 824 mm."
    },
    {
-    "label": "Temascaltepec slopes",
-    "note": "Warmer and more subtropical downslope from the lake basin."
+    "label": "Amanalco",
+    "note": "13 km east-northeast at about 2,330 m, in the hills above the lake: its station averaged about 1,180 mm of rain and January nights near 3 °C in 1961–1990, against about 870 mm and 9 °C at the dam."
+   },
+   {
+    "label": "Colorines",
+    "note": "9 km west-southwest and about 210 m lower, beside its own reservoir. In the 1961–1990 station records its January nights averaged about 11 °C, a little milder than at the Valle de Bravo dam."
    }
   ],
   "scores": {
@@ -198,165 +216,886 @@
    "tradeoff": 36
   },
   "liveSignals": {
-   "costPressure": 68,
-   "accessFriction": 38,
-   "note": "Excellent climate with weekend-home economics: housing pressure, traffic surges, slope diligence, and lake access can dominate the lived experience.",
+   "costPressure": 72,
+   "accessFriction": 45,
+   "note": "Weekend demand shapes housing: the 2020 census counted 3,834 temporary-use dwellings among the town’s 11,288, about 34%, against about 4% across the State of Mexico. The cost score is an editor’s estimate within Mexico, raised for that reason. The drive from Mexico City takes about two hours, and since 2012 a four-lane motorway has linked the town to the Mexico City–Toluca motorway. An undated press report, seen as a search result, names a hospital in the town run by ISSEMyM, which serves state employees and their families; no hospital open to everyone was confirmed, so check what care you could use before moving. Toluca, the state capital 51 km away, has the nearest airport, about an hour or more by the editor’s estimate.",
    "sources": [
     {
-     "label": "INEGI - Valle de Bravo municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "INEGI — 2020 census, results by locality, State of Mexico (dwellings and population)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_15_cpv2020_csv.zip"
     },
     {
-     "label": "Municipio de Valle de Bravo - local government",
-     "url": "https://valledebravo.gob.mx/"
+     "label": "Wikipedia — Valle de Bravo (drive time, tourism)",
+     "url": "https://en.wikipedia.org/wiki/Valle_de_Bravo"
+    },
+    {
+     "label": "Wikipedia — Toluca (airport)",
+     "url": "https://en.wikipedia.org/wiki/Toluca"
     }
    ]
   },
   "relocationFit": [
-   "lake-town remote workers",
-   "Mexico City weekenders going permanent",
-   "highland gardeners"
+   "remote workers who want a lake town",
+   "Mexico City weekenders moving full time",
+   "gardeners who want very little frost"
   ],
   "travelFit": [
-   "Lake Avandaro sailing",
-   "paragliding",
-   "pine-forest hikes",
-   "waterfall walks"
+   "sailing on Lake Avándaro",
+   "paragliding and hang gliding",
+   "monarch butterfly season",
+   "waterfall and forest walks"
   ],
-  "whoWouldLove": "People who want a Mexican highland lake town with terraces, forest, and outdoor life nearly every month.",
-  "whoMightNot": "People seeking quiet low-growth isolation, dry air all summer, or low-complexity slope and water due diligence.",
-  "confidence": "high",
+  "whoWouldLove": "People who want warm dry winters, nearly frost-free gardens, sailing and pine forest close to town, and who can plan around a lake that rises and falls with the rains and the capital’s demand.",
+  "whoMightNot": "Anyone who needs a large hospital or an airport in town, quiet weekends, or a lake level they can count on, and anyone uneasy about wildfire and steep, rain-soaked slopes.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Valle de Bravo",
     "role": "town",
-    "population": "~25,000",
-    "note": "The primary lakeside anchor, with the strongest service base and weekend pressure."
+    "population": "24,167 (2020)",
+    "note": "Municipal seat on the lake shore, a Pueblo Mágico since 2005, with the plaza, the parish church and the municipal dock."
    },
    {
-    "name": "Avandaro",
+    "name": "Avándaro",
     "role": "resort",
-    "note": "Forested/lakeside neighborhoods where slope, shade, and access vary block by block."
+    "note": "Wooded resort village just south of town, home of the golf club, the Velo de la Novia waterfall and the 1971 rock festival’s name."
    },
    {
     "name": "Colorines",
     "role": "town",
-    "note": "Lower, warmer hydroelectric-settlement context on the basin edge."
+    "population": "5,408 (2020)",
+    "note": "At about 1,610 m, 9 km west-southwest, next to one of the smaller dams in the same hydroelectric chain."
+   },
+   {
+    "name": "Santa María Pipioltepec",
+    "role": "village",
+    "population": "2,648 (2020)",
+    "note": "About 6 km northeast of town at about 2,050 m, about 230 m higher than the town."
+   },
+   {
+    "name": "San Mateo Acatitlán",
+    "role": "village",
+    "population": "1,181 (2020)",
+    "note": "About 4 km east of town at about 2,000 m, on the upland side of the valley."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Lake Avandaro",
+    "label": "Sail or take a boat on Lake Avándaro",
     "kind": "water",
     "season": "year-round",
-    "note": "The lake makes the microclimate visible and governs much of the town's identity."
+    "note": "Excursion boats leave from the municipal dock, and more than 40 nautical clubs have been counted on the shore. Water levels vary greatly between dry and wet years, so check them first."
    },
    {
-    "label": "Velo de Novia waterfall area",
+    "label": "Walk to the Velo de la Novia waterfall",
     "kind": "trail",
-    "season": "wet season",
-    "note": "A direct read on wet-season forest and runoff."
+    "season": "summer to autumn",
+    "note": "A creek drops 35 m through forest just outside Avándaro. The rains feed it from June; the surrounding area was among those burned in May 2024."
    },
    {
-    "label": "Paragliding launch slopes",
+    "label": "Watch or fly at El Peñón",
     "kind": "vista",
-    "season": "dry season",
-    "note": "Thermals and basin airflow become experiential, not abstract."
+    "season": "winter to spring",
+    "note": "The launch about half an hour from town hosts a hang-gliding competition each February; Valle de Bravo was the venue of the 2009 Paragliding World Championship."
    },
    {
-    "label": "Historic town center",
+    "label": "See the monarchs at Piedra Herrada",
+    "kind": "nature",
+    "season": "winter",
+    "note": "A sanctuary by the Los Saucos highway, east of town, where butterflies winter in oyamel firs high on the mountain; the climb can be made with a guide, on foot or on horseback."
+   },
+   {
+    "label": "Sit in the Jardín Central",
     "kind": "culture",
     "season": "year-round",
-    "note": "The settlement anchor keeps the profile from becoming just a scenic lake card."
+    "note": "The main garden lies beside the parish of San Francisco de Asís, whose present nave was begun in the 1950s and finished in 1994; the baptismal font survives from the 17th century."
+   },
+   {
+    "label": "Visit the Joaquín Arcadio Pagaza Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Paintings, sculpture, a library and belongings of the poet and bishop it is named for, who was born here in 1839 and translated Virgil and Horace."
    }
   ]
  },
  "experience": {
-  "feel": "Valle de Bravo feels like Mexico City's weekend climate made permanent — a pine-ringed lake at 1850 m where afternoons stay in the low-to-mid 20s, stone terraces catch warm dry-season light, and wet-season storms build against the volcanic rim before washing the air clean each evening.",
+  "feel": "Warm days and cool nights nearly all year. Afternoons average from about 24 °C in December to 29 °C in May, nights from about 7 °C to 13 °C, and the air turns from dry in April, with humidity near 50%, to wet and green by late June.",
   "seasons": {
-   "winter": "Dry and luminous — afternoons near 24°C, nights near 7°C, and the lake reflecting clear highland sun while Mexico City shivers in inversion fog above.",
-   "spring": "Warming toward the rains — afternoons climbing through the mid-20s, the lake greening, and weekend traffic building as capital-city escapees arrive for the dry-season window.",
-   "summer": "Monsoon drama — afternoon storms off the surrounding rim, humidity climbing, and the lake basin at its most lush and water-shaped.",
-   "autumn": "The sweet dry return — rains tapering in October, paragliders over the lake, and terrace evenings cool enough for fireplaces without ever needing heat during the day."
+   "winter": "Afternoons near 25 °C and nights near 7 °C, a daily swing of about 17 °C, under mostly dry skies: December to February brings about 20 mm of rain in all. Monarchs hang in the firs above the valley, and flying season gets going.",
+   "spring": "The hot, dry end of the year. Afternoons average about 29 °C, April brings only about 15 mm of rain, and the forest is at its most flammable, as the fires of May 2024 showed, until storms return late in May.",
+   "summer": "Rain takes over: about 493 mm falls from June to August. Clouds hold afternoons near 26 °C and nights near 13 °C, the slopes turn green, and streams run down to the lake.",
+   "autumn": "September is still wet, with about 158 mm, then October falls to about 69 mm and November to about 18 mm. Afternoons stay near 25 °C, and after strong rains the lake can be close to full."
   },
-  "travelerFit": "Visitors come for Lake Avandaro sailing, paragliding, pine-forest hikes, and a highland lake town an easy drive from Mexico City.",
-  "residentFit": "It rewards lake-town remote workers and capital-city weekenders going permanent who want terraces, forest, and outdoor life nearly every month — if they accept slope diligence and weekend congestion.",
-  "texture": "One of Mexico's most usable highland lake climates — the main things to weigh are weekend-home housing pressure, watershed stress, and wildfire at the dry-season edge."
+  "travelerFit": "Visitors come, about two hours’ drive from Mexico City, for sailing, paragliding, forest walks and the monarch sanctuary at Piedra Herrada; New Year and Semana Santa crowds call for booking well ahead.",
+  "residentFit": "It suits people who can work around tourism’s calendar, want a mild climate with very little frost, and will check water supply, slope and fire exposure lot by lot before they buy or build.",
+  "texture": "The lake that draws people here was built for power and now supplies a city 108 km away. A full shoreline in one year can be bare ground in another, and the forest that frames the view burns in dry springs and slides in heavy rain."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN/CONAGUA climate data bank",
-    "kind": "smn",
-    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "No station correction applied for this point; confidence rated moderate.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "INEGI digital map relief and hydrography",
+    "label": "NOAA NCEI GHCN-Daily — Presa Valle de Bravo (CFE), MXN00015130",
+    "kind": "noaa",
+    "note": "Daily records 1969–2012 with gaps; monthly means computed for this profile from months with at least 25 days.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015130.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Valle de Bravo town station, MXN00015165",
+    "kind": "noaa",
+    "note": "Daily records 1961–1976; compared with the dam station on shared days, 1969–1976.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015165.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Amanalco de Becerra, MXN00015005",
+    "kind": "noaa",
+    "note": "1961–1990 rainfall about 1,180 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015005.csv"
+   },
+   {
+    "label": "NOAA NCEI GHCN-Daily — Presa Colorines (CFE), MXN00015046",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015046.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Valle de Bravo",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Relief, climate types, geology, soils, land use and hydrography.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf"
    },
    {
-    "label": "CONANP protected-area and watershed context",
+    "label": "INEGI — 2020 census, results by locality (ITER), State of Mexico",
+    "kind": "inegi",
+    "note": "Population, altitude, coordinates and temporary-use dwellings by locality.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_15_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Valle de Bravo",
     "kind": "other",
-    "url": "https://www.gob.mx/conanp"
+    "url": "https://en.wikipedia.org/wiki/Valle_de_Bravo"
+   },
+   {
+    "label": "Wikipedia — Festival Rock y Ruedas de Avándaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Av%C3%A1ndaro"
+   },
+   {
+    "label": "Wikipedia — Moisés Solana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mois%C3%A9s_Solana"
+   },
+   {
+    "label": "Wikipedia — Wills Wing (Valle de Bravo factory)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wills_Wing"
+   },
+   {
+    "label": "Wikipedia — Joaquín Arcadio Pagaza",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Arcadio_Pagaza"
+   },
+   {
+    "label": "Wikipedia — Water management in Greater Mexico City (Cutzamala System)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Water_management_in_Greater_Mexico_City"
+   },
+   {
+    "label": "Wikipedia — Monarch Butterfly Biosphere Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve"
+   },
+   {
+    "label": "Wikipedia — Angangueo (February 2010 rain and landslides)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Angangueo"
+   },
+   {
+    "label": "Wikipedia — Toluca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toluca"
+   },
+   {
+    "label": "El Universal — Conagua stops extraction from the Valle de Bravo dam at 26% of capacity, April 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/edomex/conagua-cancela-extracciones-de-agua-en-presa-de-valle-de-bravo-esta-al-26-de-su-capacidad/"
+   },
+   {
+    "label": "Expansión Política — What is known about the fires in Valle de Bravo, 7 May 2024 (search result)",
+    "kind": "other",
+    "url": "https://politica.expansion.mx/mexico/2024/05/07/lo-que-se-sabe-de-los-incendios-en-valle-de-bravo"
+   },
+   {
+    "label": "La Razón — Valle de Bravo fires, preliminary burned areas, May 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.razon.com.mx/estados/incendios-valle-bravo-causados-576105"
+   },
+   {
+    "label": "Uno TV — Supply centre for fire crews in Valle de Bravo, May 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/estado-de-mexico/instalan-centro-de-acopio-para-brigadistas-en-valle-de-bravo/"
+   },
+   {
+    "label": "Mexico News Daily — Illegal dam blamed for flooding in Valle de Bravo (search result; date not shown)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/news/illegal-dam-blamed-for-flooding-in-valle-del-bravo-mexico-state"
+   },
+   {
+    "label": "Mexico News Daily — Central Mexico’s reservoirs above 95% for a second year; illegal water bodies (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/?p=797653"
+   },
+   {
+    "label": "Reuters via El Economista — Mudslide kills 11 people in Mexico, February 2010 (search result)",
+    "kind": "other",
+    "url": "https://www.eleconomista.es/global/noticias/1891459/02/10/Mudslide-kills-11-people-in-rainsodden-Mexico.html"
+   },
+   {
+    "label": "Posta — Valle de Bravo resumes tourism and water activities as the dam nears 90%, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/edomex/valle-de-bravo-reactiva-actividades-turisticas-y-acuaticas-tras-llenado-de-presa-casi-al-90/vl2107321"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Valle de Bravo (2012 motorway, reservoir)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Valle_de_Bravo"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Sistema Cutzamala (reservoirs, lift)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Sistema_Cutzamala"
+   },
+   {
+    "label": "Diario Puntual — ISSEMyM care, with a hospital in Valle de Bravo (search result; undated)",
+    "kind": "other",
+    "url": "https://diario-puntual.com.mx/atiende-issemym-a-mas-de-1-millon-de-mexiquenses/"
+   },
+   {
+    "label": "Wikimedia Commons — File:PanVBravoSpires2.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:PanVBravoSpires2.JPG"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA normals and INEGI highland/lake context; neighborhood slope, water access, and holiday traffic are local checks.",
+  "confidenceNotes": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, rated moderate, so overall confidence is moderate. The grid runs hotter by day than the dam station (June–August about 26 °C against 23 °C in the station’s eight to ten usable years from 1991–2020) and cooler by night (13 °C against 15 °C); the old town station lies closer. Grid rain, about 830 mm, sits about 9% below the dam’s 914 mm, while INEGI maps 1,100–1,300 mm across the higher municipality. The two stations differ in site as well as distance from water, so the lake effect is an inference. Köppen Cwb is computed from the grid: May averages about 20.9 °C, roughly 1 °C under the Cwa limit. Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 5.7 °C. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
   "climateChange": {
-   "outlook2050": "Warmer dry seasons, more intense rain bursts, and more pressure on lake and forest management.",
-   "outlook2100": "Watershed health becomes the main determinant of climate resilience.",
+   "outlook2050": "No downscaled projection for Valle de Bravo is used here. The grid already shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, and rain about 11% lower. If that continues, forests would dry out sooner before the rains, and the reservoir would have less margin in a bad year.",
+   "outlook2100": "Scientists cited for the nearby monarch reserve are concerned that its oyamel fir habitat could shrink or disappear by the end of the century, mainly because of climate change. In the reserve the fir grows between about 2,400 m and 3,600 m, and the butterflies cluster on it through the winter.",
    "keyShifts": [
     {
-     "variable": "Dry-season heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record."
     },
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "About 11% lower in 1996–2025 than in 1991–2020 in the grid; a recent observed shift, not a forecast."
     },
     {
-     "variable": "Watershed stress",
-     "direction": "up"
+     "variable": "Oyamel fir and monarch habitat",
+     "direction": "down",
+     "note": "Researchers warn of shrinkage or loss in the nearby reserve by 2100."
     }
    ],
-   "resilienceNote": "Elevation protects human comfort; land-use pressure and watershed health set the ceiling."
+   "resilienceNote": "Heat is a small worry at about 1,820 m. Water is the larger one: the same reservoir serves the town’s tourism and Mexico City’s taps, and in April 2024 it was down to about a quarter of capacity before wetter seasons refilled it."
   },
   "deepSections": [
    {
-    "id": "valle-bravo-lake-basin",
-    "title": "Lake comfort with slope complications",
+    "id": "two-stations-one-lake",
+    "title": "What the lake does to the air",
     "paragraphs": [
-     "The lake softens local extremes and makes the town feel cooler and more humid than nearby dry highland stretches, especially at night and during the shoulder seasons. That moderation is the heart of the climate appeal.",
-     "But the same basin is steep and developed. Drainage, landslide exposure, road access, and water rules can vary sharply between neighborhoods, so the choice of neighborhood matters."
+     "Two old weather stations show how local the lake’s influence is. One stood in town from 1961 to 1976; the other, at the dam, reported from 1969 to 2012. On the days when both have readings, the dam’s afternoons averaged about 2.3 °C cooler and its nights about 3.3 °C warmer. That makes the daily swing about 5.7 °C narrower at the dam.",
+     "Water warms and cools slowly, so a site beside it should show this pattern. The two stations may also have differed in slope, shade and exposure, which means the whole gap cannot be credited to the lake. The practical reading is that a house by the shore and one in a hollow up the hill can have quite different January nights.",
+     "Height does the rest. Toluca, about 850 m higher, averages winter nights of about 2 °C against about 7 °C here, and about 18 frost nights a year against fewer than one. The dam station never recorded a freeze between 1969 and 2012; the town station touched 0 °C on a few mornings in the 1960s."
     ]
    },
    {
-    "id": "valle-bravo-wet-dry-rhythm",
-    "title": "Dry-season ease, wet-season drama",
+    "id": "rain-on-the-ridges",
+    "title": "Four wet months, eight dry ones",
     "paragraphs": [
-     "Dry season brings the postcard version: bright afternoons, cool nights, outdoor dining, and lake light. Wet season brings the ecological engine, when storms build on the rim and keep pine-oak slopes green.",
-     "For living there, both seasons matter. The rain feeds beauty and water supply, but it also tests roads, slopes, roofs, and drainage in ways a climate chart can hide."
+     "June, July, August and September each bring between 158 and 172 mm in the grid record, together nearly four-fifths of an annual total of about 830 mm. December averages about 3 mm. The change is quick: May has about 49 mm and June about 158 mm, and cloud then trims afternoons from about 29 °C to about 26 °C by July.",
+     "The ground rises toward Amanalco, and so does the rain. In 1961–1990 records the Amanalco station averaged about 1,180 mm a year against about 870 mm at the dam, 13 km or so away and lower down. INEGI maps 1,100–1,300 mm for the municipality, whose land reaches 3,100 m, so the lakeside town is on the drier side of its own catchment.",
+     "Dry-season storms are the exception to plan for. On 3 and 4 February 2010 the dam station recorded 78 mm and 68 mm, more than three times the grid’s average for the five months from December to April together. The same spell brought deadly slides near Temascaltepec and, about 50 km to the north-northwest, in Angangueo."
+    ]
+   },
+   {
+    "id": "whose-water",
+    "title": "A lake with two owners",
+    "paragraphs": [
+     "The lake began as a power project. The federal electricity commission planned the scheme in 1937, and built from 1938 to 1947; its reservoir filled the valley floor below the town. The Cutzamala System, assembled between the late 1970s and the late 1990s, then turned several reservoirs in this basin into drinking water for Greater Mexico City, lifting it more than 1,000 m.",
+     "In dry years that arrangement becomes visible. In April 2024 the water commission stopped extraction from the Valle de Bravo dam at about 26% of capacity. Rain later turned that around: Mexico News Daily reported central Mexico’s reservoirs above 95% full for a second year in a row. News reports recalled the boat landing being used as a car park while the water was down, no small matter in a town where tourism supplies about 60% of jobs.",
+     "Upstream, landowners keep water too. Satellite counts cited by Mexico News Daily found illegally built ponds and lakes in the Valle de Bravo–Amanalco area rising from about 400 to 600 between 2017 and 2024. A buyer should ask where a property’s water comes from, and whether any pond on it has a permit."
     ]
    }
   ]
  },
  "history": {
-  "why": "At about 1850 m, pine-oak slopes already cut lowland heat. The mid-century reservoir then added a local water body that damps daily swing near shore and feeds wet-season humidity. Volcanic rim geometry organizes afternoon convection. Colorines and lower outlets run warmer; Toluca’s higher basin is frostier. Weekend traffic is not climate, but slope aspect, fog on the dam, and storm cells on the rim are. The lake is engineered; the highland comfort is not.",
+  "why": "Valle de Bravo sits at about 1,820 m near the southern edge of central Mexico’s volcanic belt, high enough to cap May afternoons near 29 °C and low enough to escape the frosts of the Toluca plateau, 51 km away and about 850 m higher. From June to September moist air rises over ridges that reach 3,100 m, and about 650 mm of rain falls. The basalt hills catch it, and since 1947 a dam has held it. The reservoir in turn narrows the swing between day and night close to its shore: the old station at the dam had milder nights and cooler afternoons than the one in town. The highland climate is natural; the lake that softens it was built.",
   "history": [
-   "In September 1971 an estimated 200,000 young Mexicans converged on the woods near Avándaro, outside Valle de Bravo, for what was supposed to be a motor race with a music festival on the side. The Festival Rock y Ruedas de Avándaro became the Mexican Woodstock: two days of rock bands, rain, mud, long hair and freedom, which was broadcast live on the radio until the station cut off the feed. Conservative politicians and newspapers were scandalised, and the government, fearful of youth rebellion after the student massacre of 1968, effectively banned large rock concerts for years afterwards. Avándaro became a legend, a symbol of a generation of Mexican youth.",
-   "The valley was home to the Mazahua and Matlatzinca peoples, who farmed maize and beans on the slopes and in the river valley, and the Aztecs conquered the region in the 1470s. Around 1530 Franciscan friars founded a settlement here, and it grew into a quiet colonial town of adobe houses with red-tiled roofs, cobblestone streets and white churches, surrounded by pine forests and farmland. For centuries it lived on farming and timber.",
-   "In the 1940s the federal electricity commission built dams in the valley to generate power, flooding the farmland below the town and creating a large reservoir. The lake transformed Valle de Bravo: wealthy families from Mexico City built weekend houses on its shores, and it became a centre for sailing, water sports and paragliding. Today the reservoir is also part of the Cutzamala System, which supplies much of Mexico City's drinking water, and in recent droughts it has fallen to alarmingly low levels. Valle de Bravo was named a Pueblo Mágico, a magic town, in 2005."
+   "Matlatzinca people settled this valley, at places that are now Santa María Ahuacatlán, La Peña and Otumba, and remains at La Peña are described as Mazahua and Matlatzinca. The Mexica ruler Axayácatl conquered the region between 1474 and 1479. Around 1530 the Franciscan friar Gregorio Jiménez de la Cuenca founded a congregation called El Pino, and a Franciscan convent followed between 1607 and 1615.",
+   "In colonial times the town was named for its valley: San Francisco del Valle de Temascaltepec, from the Nahuatl for “hill of steam baths”. People shortened it to El Valle to avoid confusion with the mining town of Temascaltepec. It became a town in 1842 and a city in 1878, and “de Bravo” honours Nicolás Bravo, who fought at Chapultepec in the Mexican–American War. Zapatista forces raided it during the Revolution.",
+   "In 1937 the federal electricity commission began planning a hydroelectric scheme here, and by 1947 a dam had flooded the valley below the town. The new lake brought hotels, golf and sailing clubs and country houses. Motor racing followed in the 1960s, until the driver Moisés Solana was killed on a hill climb from Valle de Bravo on 27 July 1969 and the Avándaro circuit was suspended.",
+   "On 11 and 12 September 1971 a planned motor race with rock bands turned into the Festival Rock y Ruedas de Avándaro. Estimates of the crowd run from 100,000 to 500,000; the race was cancelled and the music went out live on national radio, through rain and mud. The government of Luis Echeverría then cracked down on the youth movement known as La Onda, keeping some songs off the air. The town became a Pueblo Mágico in 2005."
   ],
-  "deepTitle": "Lake and monarchs",
+  "deepTitle": "Lake, rock, monarchs",
   "deep": [
-   "Each winter, millions of monarch butterflies migrate thousands of kilometres from Canada and the United States to the oyamel fir forests in the mountains of central Mexico, including the Piedra Herrada sanctuary near Valle de Bravo. They cluster in huge masses on the trees, turning the branches orange, and fly up in clouds when the sun warms them. The forests are protected, but logging and climate change threaten their habitat.",
-   "The rock outcrop called La Peña, rising above Valle de Bravo, offers a sweeping view over the town and the lake. Nearby hills, especially El Peñón, are among the best places in the world for paragliding and hang gliding, thanks to reliable thermals and winds, and the town has hosted international competitions.",
-   "The Cutzamala System pumps water from a series of reservoirs, including Valle de Bravo, up more than 1,000 m over the mountains to Mexico City. It is one of the largest water supply systems in the world. During the drought of 2023 and 2024, the reservoir at Valle de Bravo fell to less than a third of its capacity, exposing its muddy banks and raising fears for Mexico City's water supply.",
-   "Valle de Bravo's historic centre preserves its colonial character, with adobe houses, red-tiled roofs, wooden balconies and a market where Mazahua women sell crafts and food. The town's Day of the Dead and its festival of lights draw visitors, and its restaurants and galleries cater to the weekenders from Mexico City who make up much of its economy."
+   "Monarch butterflies that breed in the eastern United States and Canada winter in oyamel firs on a few mountains of central Mexico, and the Piedra Herrada sanctuary east of Valle de Bravo is one of the colonies open to visitors. Numbers swing widely: colonies across central Mexico covered 0.90 ha in the winter of 2023–2024 and 1.79 ha the next. Logging and a warming climate are the long-term worries for the firs.",
+   "The hills around the town made it a centre of free flight. It was chosen for the 2009 Paragliding World Championship, which drew about 150 competitors from more than 40 countries, and a hang-gliding contest is held each February at El Peñón, about half an hour away. The hang-glider maker Wills Wing has its main factory in the area.",
+   "The Cutzamala System is one of the world’s larger drinking-water schemes by the volume it moves and the height it lifts it. It draws on seven reservoirs and raises the water about 1,100 m at its highest point. When supply had to be reduced in January 2009, water was cut to 5.5 million people in and around Mexico City for three days, a reminder of how far the state of these highland dams is felt.",
+   "Rock and forest shape the municipality. INEGI maps basalt under about 58% of it and dates about 63% of the ground to the Quaternary, with older metamorphic rock and small volcanoes such as Cerro Gordo among the hills. Forest covers about 64%. The town has been spreading over ground that INEGI says was forest and farmland, which is why slope and fire now matter at the edge of the streets.",
+   "The poet Joaquín Arcadio Pagaza was born in Valle de Bravo on 6 January 1839, became a priest and served as bishop of Veracruz from 1895 until his death in 1918. He published three collections of his own verse and was known for his versions of Virgil and Horace. A museum in the town carries his name and keeps some of his belongings."
   ]
  },
  "hero": {
   "file": "PanVBravoSpires2.JPG",
-  "alt": "Valle de Bravo's red-roofed town climbing the hills above its lake, State of Mexico"
+  "alt": "Panorama of Valle de Bravo from the lake, with a sailboat in the foreground"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June–September rain about 650 mm, near four-fifths of 830 mm; dry spell about 87 days; May 29 °C / 12 °C; January nights near 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June 158, July 163.4, August 171.9, September 158; annual precipMm 829.6; longestDrySpellDays 87.3; May highC 29.4, lowC 12.4; January lowC 7.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal means: winter 25/7 °C and 20 mm, spring 29 °C, summer 26/13 °C and 493 mm, autumn 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 24.7, meanLowC 7.4, precipMm 20.1; spring meanHighC 28.7; summer meanHighC 26, meanLowC 13.1, precipMm 493.3; autumn meanHighC 24.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Fewer than one day a year passes 35 °C; under one frost night; coldest night 3.6 °C; wettest five days 76 mm; 3,050 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.7; frostDays 0.3; coldestNightOfAnAverageYearC 3.6; wettest5DayMm 76.1; growingDegreeDaysBase10C 3052",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "1996–2025 against 1991–2020: summer afternoons 0.4 °C warmer, rain 11% lower",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4; annualPrecipDeltaPct -11.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Toluca: winter nights about 2 °C, about 18 frost nights, about 824 mm, summer afternoons about 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "toluca-mx winter meanLowC 2.2; frostDays 18.5; annual precipMm 824.2; summer meanHighC 22.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Dam station: 78 mm on 3 February 2010 and 68 mm the next day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015130.csv",
+    "quote": "DATE 2010-02-03 PRCP 780; DATE 2010-02-04 PRCP 678 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Dam station high of 36 °C on 31 May 1980 and low of 2 °C on 6 December 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015130.csv",
+    "quote": "DATE 1980-05-31 TMAX 361; DATE 1970-12-06 TMIN 22 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "The town station touched 0 °C on a few mornings in the 1960s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015165.csv",
+    "quote": "TMIN 0 on 1965-03-03, 1967-12-12 and 1967-12-13",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Amanalco station about 1,180 mm and January nights near 3 °C in 1961–1990; dam about 870 mm and 9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015005.csv",
+    "quote": "Sum of monthly PRCP means 1961–1990 is 1,176 mm; January TMIN mean 2.8 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "claim": "Colorines dam station January nights about 11 °C in 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015046.csv",
+    "quote": "January TMIN mean 10.6 °C from 27 Januaries, 1961–1990",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Andosol 53%, Luvisol 16%, Vertisol 10%; 81% unsuited to farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf",
+    "quote": "Andosol (52.84%), Luvisol (15.55%), Vertisol (10.45%); No apta para la agricultura (81.15%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Forest over about 64% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf",
+    "quote": "Bosque (64.23%) y pastizal (6.19%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "About 90% in the Eje Neovolcánico, 1,200 m to 3,100 m, draining to the Balsas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf",
+    "quote": "Eje Neovolcánico (89.95%) y Sierra Madre del Sur (10.05%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "claim": "INEGI maps 1,100–1,300 mm for the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf",
+    "quote": "12 – 22°C 1 100 – 1 300 mm Templado subhúmedo con lluvias en verano",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Urban growth over former forest and farmland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/15/15110.pdf",
+    "quote": "están creciendo sobre terrenos previamente ocupados por bosques y agricultura",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,834 temporary-use dwellings of 11,288 (34%); State of Mexico 222,800 of 5,403,492 (4%)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_15_cpv2020_csv.zip",
+    "quote": "Valle de Bravo: POBTOT 24167, VIVTOT 11288, VIVPAR_UT 3834; Total de la Entidad: VIVTOT 5403492, VIVPAR_UT 222800",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Colorines 5,408 people at 1,611 m; Pipioltepec 2,648 at 2,046 m; Acatitlán 1,181 at 2,001 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_15_cpv2020_csv.zip",
+    "quote": "Colorines 5408, ALTITUD 1611; Santa María Pipioltepec 2648, 2046; San Mateo Acatitlán 1181, 2001",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Axayácatl conquered the region 1474–1479; congregation El Pino about 1530; convent 1607–1615",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "Between 1474 and 1479, the Aztec tlatoani Axayacatl conquered the region",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Town in 1842, city in 1878",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "The village gained town status in 1842 and city status in 1878",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "claim": "Scheme planned in 1937 and built 1938–1947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "Construction began in 1938 and ended in 1947",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "Tourism supplies about 60% of jobs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "60% of the municipality's jobs are generated through tourism",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Maize, beans, potatoes, peas, broad beans, tomatoes and onions are grown locally",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "growing crops like corn, beans, potatoes, peas, fava biena, tomatoes onions",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "claim": "The waterfall drops 35 m just outside Avándaro",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "where the San Juan creek drops 35 meters",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "claim": "Present nave begun in the 1950s and finished in 1994",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "this project was not completed until 1994",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "2009 Paragliding World Championship, about 150 competitors from more than 40 countries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Bravo",
+    "quote": "attracted approximately 150 competitors from more than 40 countries",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Wills Wing builds its gliders at Valle de Bravo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wills_Wing",
+    "quote": "more than 500 new gliders had been manufactured at the Valle de Bravo facility",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Solana killed on 27 July 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mois%C3%A9s_Solana",
+    "quote": "On 27 July 1969, Solana was killed in the Hillclimb Valle de Bravo-Bosencheve",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Crowd estimates from 100,000 to 500,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Av%C3%A1ndaro",
+    "quote": "100,000 to 500,000 concertgoers",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Songs kept off the air after the festival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Av%C3%A1ndaro",
+    "quote": "and other songs which commemorated the event, were banned from radio air play",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "January 2009 cut to 5.5 million people for three days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Water_management_in_Greater_Mexico_City",
+    "quote": "cutting water to 5.5 million people for three days",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Monarch colonies 1.79 ha in 2024–2025 and 0.90 ha the winter before",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve",
+    "quote": "almost doubling the 0.90 hectares",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Oyamel habitat may shrink or disappear by the end of the century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve",
+    "quote": "will shrink or disappear by the end of the 21st century",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "claim": "February 2010 slides in Angangueo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Angangueo",
+    "quote": "On 5 February 2010, heavy rains and hail caused flooding and mudslides in the region",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Withdrawals stopped in April 2024 with the reservoir at 26%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eluniversal.com.mx/edomex/conagua-cancela-extracciones-de-agua-en-presa-de-valle-de-bravo-esta-al-26-de-su-capacidad/",
+    "quote": "conagua cancela extracciones de agua en presa de valle de bravo esta al 26 de su capacidad",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 140 ha at Cualtenco and a similar area at Monte Alto, preliminary",
+    "verdict": "supported",
+    "sourceUrl": "https://www.razon.com.mx/estados/incendios-valle-bravo-causados-576105",
+    "quote": "Tenemos una superficie de afectación aproximadamente de 140 hectáreas en Cualtenco; en Monte Alto también la cifra es algo similar de 142 hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slide near Temascaltepec killed at least 11",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eleconomista.es/global/noticias/1891459/02/10/Mudslide-kills-11-people-in-rainsodden-Mexico.html",
+    "quote": "Rescue workers at the scene said on Saturday they had dug out 11 bodies",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "claim": "Illegal ponds rose from about 400 to 600 between 2017 and 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://mexiconewsdaily.com/?p=797653",
+    "quote": "the number of illegally constructed bodies of water increased from 400 to 600 between 2017 and 2024",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "nights about 3.2 °C warmer",
+    "now": "nights about 3.3 °C warmer",
+    "why": "Recomputed from the NCEI daily files leaving out values that failed NCEI quality checks: 1,630 shared days for nights, 1,626 for afternoons."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "nights about 3.2 °C warmer",
+    "now": "nights about 3.3 °C warmer",
+    "why": "Recomputed from the NCEI daily files leaving out values that failed NCEI quality checks: 1,630 shared days for nights, 1,626 for afternoons."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "about 5.5 °C narrower",
+    "now": "about 5.7 °C narrower",
+    "why": "Recomputed from the NCEI daily files leaving out values that failed NCEI quality checks: 1,630 shared days for nights, 1,626 for afternoons."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "lies almost wholly in the Eje Neovolcánico, central Mexico’s volcanic belt, on basalt",
+    "now": "lies about 90% in the Eje Neovolcánico, central Mexico’s volcanic belt, on basalt",
+    "why": "INEGI gives 89.95%; the rest is Sierra Madre del Sur."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The lake below the red roofs",
+    "now": "The lake below the town",
+    "why": "No opened source describes the roofs."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "down to about 26% of capacity before filling again in 2025",
+    "now": "down to about 26% of capacity before later rains refilled it",
+    "why": "One new search did not repeat the 99% level or its date; the 26% low and a Mexico News Daily report of regional reservoirs above 95% for a second year were found again."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "then recovered to about 99% by November 2025.",
+    "now": "and Mexico News Daily has since reported central Mexico’s reservoirs above 95% full for a second year.",
+    "why": "One new search did not repeat the 99% level or its date; the 26% low and a Mexico News Daily report of regional reservoirs above 95% for a second year were found again."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "after strong rains, as in 2025, the lake is close to full",
+    "now": "after strong rains the lake can be close to full",
+    "why": "One new search did not repeat the 99% level or its date; the 26% low and a Mexico News Daily report of regional reservoirs above 95% for a second year were found again."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "and in 2024–2025 it went from about a quarter full to nearly full in some nineteen months",
+    "now": "and in April 2024 it was down to about a quarter of capacity before wetter seasons refilled it",
+    "why": "One new search did not repeat the 99% level or its date; the 26% low and a Mexico News Daily report of regional reservoirs above 95% for a second year were found again."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "After the strong rains of 2025 it reached about 99% by November.",
+    "now": "Rain later turned that around: Mexico News Daily reported central Mexico’s reservoirs above 95% full for a second year in a row.",
+    "why": "One new search did not repeat the 99% level or its date; the 26% low and a Mexico News Daily report of regional reservoirs above 95% for a second year were found again."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "news reports put the burned area at more than 200 ha.",
+    "now": "a state forest official’s preliminary figures, quoted in La Razón, were about 140 ha at Cualtenco and a similar area at Monte Alto.",
+    "why": "A search returned La Razón quoting the state forest agency’s preliminary figures, about 140 ha at Cualtenco and 142 ha at Monte Alto; “more than 200 ha” understated them."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In a September flood reported by Mexico News Daily, the El Molino river rose about 6 m over fields and properties, and an unauthorised private dam was blamed. Off-season storms matter too: the station at the dam recorded 78 mm on 3 February 2010 and 68 mm the next day.",
+    "now": "The station at the dam recorded 78 mm on 3 February 2010 and 68 mm the next day. Private dams add to the hazard: Mexico News Daily blamed an unauthorised one for a 3 September flood, year not confirmed here, when water rose about 6 m near the El Molino river and covered fields and properties.",
+    "why": "Reordered to lead with the dated measurement, added the day found in the search result and said plainly that the year is unconfirmed."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In early February 2010",
+    "now": "On 6 February 2010",
+    "why": "The search result dates the slide to Saturday 6 February 2010."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "lowest reading in 1969–2012 was 2 °C",
+    "now": "lowest quality-checked reading in 1969–2012 was 2 °C",
+    "why": "The file also holds a lower 2011 value that NCEI flagged as failing a quality check."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10a equiv.",
+    "now": "10b equiv.",
+    "why": "The grid’s average coldest night, 3.6 °C, falls in the 10b band (1.7 to 4.4 °C), not 10a."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a equiv.",
+    "now": "10b equiv.",
+    "why": "The grid’s average coldest night, 3.6 °C, falls in the 10b band (1.7 to 4.4 °C), not 10a."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 10a is an estimate on the 10a/10b boundary. Reservoir levels, fire area, the hospital and the September flood rest on search results, and the flood’s year was not confirmed.",
+    "now": "Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 5.7 °C. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the September flood rest on search results, and the flood’s year was not confirmed. No hospital was confirmed.",
+    "why": "Follows the hardiness change; adds station values and the site uncertainty; drops the unconfirmed hospital."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "about 50 km to the north, in Angangueo",
+    "now": "about 50 km to the north-northwest, in Angangueo",
+    "why": "Recomputed bearing is 341 degrees."
+   },
+   {
+    "field": "history.history.1",
+    "was": "For most of its life the town was named for its valley: San Francisco",
+    "now": "In colonial times the town was named for its valley: San Francisco",
+    "why": "The source ties the name to the convent of 1607–1615, not to most of the town’s life."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "basalt under about 58% of it, mostly from the Quaternary, with",
+    "now": "basalt under about 58% of it and dates about 63% of the ground to the Quaternary, with",
+    "why": "INEGI gives the Quaternary share for all rock and sediment, not for the basalt alone."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Valle de Bravo's red-roofed town climbing the hills above its lake, State of Mexico",
+    "now": "Panorama of Valle de Bravo from the lake, with a sailboat in the foreground",
+    "why": "Matches the photographer’s description on Commons."
+   },
+   {
+    "field": "place.liveSignals.accessFriction",
+    "was": "40",
+    "now": "45",
+    "why": "No hospital in town could be confirmed and the nearest airport is about an hour or more away, which fits the 45–55 band for a county-seat town."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Mexico News Daily blamed an unauthorised one for a 3 September flood, year not confirmed here, when water rose about 6 m near the El Molino river and covered fields and properties.",
+    "now": "press reports, undated in the results seen, blamed the failure of an unauthorised one for a flood that rose about 6 m near the El Molino river and covered fields and properties.",
+    "why": "The year could not be found in two rounds of searching, so the day should not stand alone."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the private ponds and the September flood rest on search results, and the flood’s year was not confirmed. No hospital was confirmed.",
+    "now": "the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
+    "why": "Follows the flood and hospital corrections."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "No hospital in the town was confirmed for this profile, so check what care is available before moving.",
+    "now": "An undated press report, seen as a search result, names a hospital in the town run by ISSEMyM, which serves state employees and their families; no hospital open to everyone was confirmed, so check what care you could use before moving.",
+    "why": "A search found the ISSEMyM hospital; the earlier text said none was confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The drive from Mexico City takes about two hours, longer on busy weekends.",
+    "now": "The drive from Mexico City takes about two hours, and since 2012 a four-lane motorway has linked the town to the Mexico City–Toluca motorway.",
+    "why": "No opened source supports the weekend delay; Spanish Wikipedia documents the motorway."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "A frost-free highland town",
+    "now": "A nearly frost-free highland town",
+    "why": "The town station touched 0 °C on three mornings in the 1960s, and the grid counts 0.3 frost nights a year, so “frost-free” overstated it."
+   },
+   {
+    "field": "place.relocationFit",
+    "was": "frost-free highland gardeners",
+    "now": "gardeners who want very little frost",
+    "why": "The town station touched 0 °C on three mornings in the 1960s, and the grid counts 0.3 frost nights a year, so “frost-free” overstated it."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "frost-free gardens",
+    "now": "nearly frost-free gardens",
+    "why": "The town station touched 0 °C on three mornings in the 1960s, and the grid counts 0.3 frost nights a year, so “frost-free” overstated it."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a mild frost-free climate",
+    "now": "a mild climate with very little frost",
+    "why": "The town station touched 0 °C on three mornings in the 1960s, and the grid counts 0.3 frost nights a year, so “frost-free” overstated it."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Visitors come for sailing, paragliding, forest walks and the monarch sanctuary at Piedra Herrada, about two hours’ drive from Mexico City; New Year",
+    "now": "Visitors come, about two hours’ drive from Mexico City, for sailing, paragliding, forest walks and the monarch sanctuary at Piedra Herrada; New Year",
+    "why": "The two-hour drive in the source is to the town, not to the sanctuary."
+   },
+   {
+    "field": "profile.deepSections.2",
+    "was": "lifting it more than 1,000 m along a 127 km aqueduct",
+    "now": "lifting it more than 1,000 m",
+    "why": "Sources disagree on the length: English Wikipedia gives 127 km of aqueduct, Spanish Wikipedia 218 km of pipe aqueduct."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "It draws on seven reservoirs, and its aqueduct includes 21 km of tunnels.",
+    "now": "It draws on seven reservoirs and raises the water about 1,100 m at its highest point.",
+    "why": "Tunnel lengths conflict (21 km against 43.9 km); both articles agree on seven reservoirs and a lift of about 1,100 m."
+   },
+   {
+    "field": "history.deep.4",
+    "was": "was ordained in 1864 and served",
+    "now": "became a priest and served",
+    "why": "English Wikipedia gives 1864 and Spanish Wikipedia 1862 for the ordination."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "No air-quality record or series of smoke events was found that shows a trend."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A state general hospital is listed in the San Antonio neighbourhood; the nearest airport is at Toluca, about an hour or more away by the editor’s estimate.",
+    "why": "A health fact that rested on a 2007 accounts listing seen only in search results; a new search did not confirm the hospital."
+   },
+   {
+    "field": "place.settlementsWithinZone.0.note",
+    "claim": "with the plaza, the municipal dock and the general hospital",
+    "why": "A health fact that rested on a 2007 accounts listing seen only in search results; a new search did not confirm the hospital."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.note",
+    "claim": ", higher and closer to the forest",
+    "why": "No source for its distance to the forest; altitudes are in the census file."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "The fir belt has little higher ground to move to, and with it would go the valley’s winter butterflies.",
+    "why": "No source for the lack of higher ground or for losing the butterflies outright; the page gives the fir’s altitude range."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Wikipedia — Matlatzinca people",
+    "why": "The page does not mention Valle de Bravo; the settlement history comes from the Valle de Bravo article."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "El Universal, November 2025, Valle de Bravo dam at about 99%",
+    "why": "Level and date could not be found again."
+   }
+  ]
  }
 }

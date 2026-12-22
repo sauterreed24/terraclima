@@ -10,19 +10,22 @@
   "name": "Xilitla (Huasteca Cloud Forest)",
   "lat": 21.3858,
   "lon": -98.9919,
-  "elevationM": 600,
-  "reliefContext": "Windward Sierra Madre Oriental; reliably cloud-fed.",
-  "biome": "Montane cloud forest",
-  "koppen": "Cfa",
+  "elevationM": 676,
+  "reliefContext": "Xilitla stands at an elevation of about 676 m on the steep eastern slope of the Sierra Gorda, part of the Sierra Madre Oriental. INEGI places the whole municipality in the Huastec karst and counts more than 99% of it as high, rugged sierra, from about 60 m near the lowland rivers to about 2,600 m. La Silleta, a thumb-shaped peak, rises about 10 km west of town.",
+  "biome": "Tropical evergreen forest mixed with coffee, citrus and pasture around the town; cooler, wetter mountain forest higher up the slope",
+  "koppen": "Aw",
   "archetypes": [
+   "limestone-karst",
    "cloud-forest"
   ],
   "drivers": [
-   "orographic-lift"
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "karst-infiltration"
   ],
-  "summaryShort": "Cloud-forest refuge in the Huasteca Potosina — windward Gulf moisture keeps slopes eternally green and wet.",
-  "summaryImmersive": "Xilitla sits at about 600 m on the slope of the Sierra Madre Oriental that faces the Gulf of Mexico, in the Huasteca region of San Luis Potosí. Moist air from the Gulf rises against the mountains and keeps the hillsides wet and densely forested. About 1520 mm of rain falls in a year, and September alone brings about 330 mm. It is warm and humid: afternoons average about 26°C in winter and 32°C in summer. In winter, cold fronts from the north bring days of mist and drizzle. The English poet Edward James built Las Pozas here, a garden of concrete towers and stairways among the waterfalls. Floods and landslides are the main hazards.",
-  "whyDistinct": "Gulf moisture + windward slope = reliable cloud forest.",
+  "summaryShort": "A steep limestone town in the Huasteca Potosina where Gulf air climbs the Sierra Madre Oriental and drops about 2.5 m of rain in an average year.",
+  "summaryImmersive": "Xilitla hangs on a limestone slope at about 676 m, where air from the Gulf of Mexico first has to climb the Sierra Madre Oriental. The town’s weather station averaged 2,552 mm of rain a year in 1991–2020, about three-quarters of it from June to October, with rain on about 137 days. September alone averaged about 515 mm. It is warm more than cool: station afternoons average about 32 °C in May and June and about 23 °C in January. Just outside town, the English poet Edward James spent 35 years building Las Pozas, a garden of concrete stairways and columns among waterfalls and pools. Most people in the municipality live in more than 200 smaller villages, many of them Nahua and Tének, where coffee and citrus are the main crops. The same rain loosens the slopes: rockfall, blocked roads and flooded lowland rivers are part of living here.",
+  "whyDistinct": "Moist Gulf air rises against the eastern side of the Sierra Madre Oriental, cools and rains out before it can cross. The contrast is measured: Xilitla’s station averaged 2,552 mm of rain a year in 1991–2020, while Ayutla in Querétaro, about 62 km west behind the ridges and only about 115 m higher, averaged about 654 mm, and Ciudad Valles, down on the plain to the north, about 1,208 mm. Height also takes the edge off the lowland heat, with May afternoons about 4 °C cooler than in Ciudad Valles. The limestone does the rest. Part of the municipality drains underground, through caves and springs, so a very wet place can still have villages short of water in the dry months. Much of the slope around the town is tropical forest; true cloud forest belongs to cooler ground higher up.",
   "climate": {
    "tempHighC": [
     21.6,
@@ -68,65 +71,81 @@
    ],
    "annualPrecipMm": 2176,
    "frostFreeDays": 365,
-   "hardinessZone": "12a equiv."
+   "hardinessZone": "11a equiv."
   },
   "soil": {
-   "texture": "Leached forest loam on karst limestone",
-   "drainage": "moderate",
+   "texture": "Shallow, stony Leptosols over limestone on most slopes, with clay-enriched Luvisols where the soil is deeper",
+   "drainage": "good",
    "phRange": [
-    5,
-    6
+    6,
+    7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "low",
+   "notes": "INEGI maps Leptosols as the dominant soil on about 78% of the municipality and Luvisols on about 21%, over rock that is about 88% limestone. Leptosols are very shallow or very stony and hold little water, so they suit trees better than tilled fields. No published pH was found for local soils: the 6.0–7.5 range is an editor’s estimate for soils on limestone, and a soil test should settle any plot."
   },
   "growability": {
    "score": 68,
    "growsWell": [
     "Coffee",
     "Citrus",
-    "Sugarcane",
-    "Tropical fruit"
+    "Bananas",
+    "Orchids and tropical ornamentals"
    ],
    "tricky": [
-    "Cool-season crops"
-   ]
+    "Apples, pears and other fruit that needs a cold winter: January nights average about 13 °C at the town’s station",
+    "Vegetables that rot in soaked ground from June to October",
+    "Tilled crops on steep, thin limestone soil",
+    "Tender seedlings through the dry months of winter and spring"
+   ],
+   "orchard": "Coffee and citrus are the municipality’s main crops, and James built his garden among coffee and banana plantations. Winters are too mild for fruit that needs chill, yet rare freezes do reach the trees: the station read about −3 °C on 26 December 1983 and again on 9 January 2010.",
+   "homeGarden": "In the 1 km climate record frost is close to absent, and the coldest night of an average year is about 5 °C, so tropical plants can stay outdoors. By US zone limits that would be roughly 11a, an estimate only. The limits are thin soil, slope and rain: raised or terraced beds, ground cover, and stored water for the drier months of winter and spring.",
+   "hardinessZone": "11a equiv."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A federal fire-management document using CONAFOR data for 2005–2011 lists only about 3.5 ha burned in Xilitla, against about 36 ha in Aquismón and 81.5 ha in Huehuetlán. The drier months before the June rains are when fire is likeliest."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town stands on a slope, but the lowland rivers below it flood. In October 2025 heavy rain hit 13 municipalities of the Huasteca Potosina, damaging about 2,200 houses, and local press listed Xilitla among them. The town’s station measured 317 mm on 8 October 2025; its record is about 420 mm in one day, on 23 September 1978."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Wet on average, uneven in practice. The station recorded about 1,547 mm in 2023, with only about 94 mm in September, a month that averages about 515 mm. La Jornada reported in 2017 that many communities run short of water in each dry season."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The town’s station passed 35 °C on about 13 days a year in 1991–2009 and reached 44 °C on 16 April 1998. A 1 km climate record that runs warmer gives about 27 days, and humid nights near 21 °C bring little relief in summer."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Freezes are rare but real. The station fell to about −3 °C on 26 December 1983 and on 9 January 2010, and to about −2 °C on 23 December 1989; the coldest night of an average year is about 5 °C."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No smoke record for the town was found. The level is inferred from small local fires and a wet season that begins in June; haze from fires elsewhere is possible in spring."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Gulf hurricanes bring rain more than wind. The station recorded about 330 mm on 20 September 1993, the day Hurricane Gert came ashore near Tuxpan, and about 320 mm on 22 August 2007, when Hurricane Dean landed near Tecolutla."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "INEGI classes more than 99% of the municipality as high, rugged sierra. Landslides blocked at least 13 highways in the state in October 2025, and Uno TV reported in early October 2026 that crews were watching the La Y–Xilitla–El Retén road for falling rock."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is inland at an elevation of about 676 m; Tampico’s airport, near the Gulf coast, is about 154 km northeast. Hurricanes arrive as rain, not as storm surge."
    }
   },
   "scores": {
@@ -138,105 +157,816 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "cloud-forest dwellers"
+   "coffee and citrus growers",
+   "artists and small guesthouse owners",
+   "people used to humid heat"
   ],
   "travelFit": [
    "Las Pozas",
-   "cascades"
+   "waterfalls and rivers",
+   "caves and bird flights",
+   "Leonora Carrington museum",
+   "Huastec music and food"
   ],
-  "whoWouldLove": "Cloud-forest dreamers.",
-  "whoMightNot": "Those wanting sunshine.",
+  "whoWouldLove": "People who like green, wet, warm country and small-town life: growers of coffee or citrus, artists drawn by James and Carrington, cavers and birdwatchers, and anyone happy to plan around rain on about 137 days a year.",
+  "whoMightNot": "Anyone who needs a large hospital or a scheduled airport close by, dislikes humid heat and steep streets, or cannot be cut off for a day when a slope comes down on the road.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
+   "costPressure": 36,
    "accessFriction": 62,
    "sources": [
     {
-     "label": "INEGI — Xilitla municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Xilitla (transport, economy, geography)",
+     "url": "https://en.wikipedia.org/wiki/Xilitla"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "INEGI — Censo de Población y Vivienda 2020, localities of San Luis Potosí (ITER)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip"
+    },
+    {
+     "label": "Wikipedia — Tamuín National Airport (no scheduled passenger service)",
+     "url": "https://en.wikipedia.org/wiki/Tamu%C3%ADn_National_Airport"
+    },
+    {
+     "label": "IMSS — directory of medical units, Xilitla (search result)",
+     "url": "https://www.imss.gob.mx/directorio?page=441"
     }
-   ]
-  }
+   ],
+   "note": "A town of 6,644 people (2020) at the end of a winding climb. By road Ciudad Valles, the larger city, is about 100 km north and Tamazunchale about 50 km south, with regular buses to both. The IMSS directory lists a clinic in the town centre; no full hospital was confirmed here, so ask about emergency care before moving. Tamuín airport has no scheduled flights, and Tampico’s is the nearest that does. The cost figure is an editor’s estimate within Mexico: this is a rural municipality, though visitor demand may lift prices near Las Pozas."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Ciudad Valles",
+    "note": "About 66 km north on the plain, at about 87 m. Its station averaged about 1,208 mm of rain a year in 1991–2020, under half of Xilitla’s, and May afternoons near 36 °C against about 32 °C."
+   },
+   {
+    "label": "Ayutla, Querétaro",
+    "note": "About 62 km west, behind the ridges at about 791 m. In 1991–2020 its station averaged about 654 mm of rain a year, roughly a quarter of Xilitla’s, with May afternoons near 36 °C: the dry side of the same mountains."
+   },
+   {
+    "label": "Tamapatz",
+    "note": "About 28 km north-northwest in the mountains of Aquismón, at about 1,071 m. It is slightly wetter, about 2,704 mm a year in 1991–2020, and milder, with May afternoons near 29 °C and January nights near 11 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Xilitla",
+    "role": "hub",
+    "population": "6,644 (2020)",
+    "note": "Municipal seat at about 676 m, a Pueblo Mágico since 2011, with the Augustinian convent and the Leonora Carrington museum; the municipality counted 49,741 people."
+   },
+   {
+    "name": "Zapuyo",
+    "role": "village",
+    "population": "1,284 (2020)",
+    "note": "About 8 km east-southeast at about 466 m; nearly everyone here lives in an Indigenous household by the 2020 census count."
+   },
+   {
+    "name": "Ahuacatlán de Jesús",
+    "role": "village",
+    "population": "1,154 (2020)",
+    "note": "About 10 km southwest and higher on the slope, at about 1,159 m, on ground some 480 m above the town."
+   },
+   {
+    "name": "Iztacapa",
+    "role": "village",
+    "population": "1,007 (2020)",
+    "note": "About 5 km east-southeast at about 707 m, close to the town’s own height; most residents speak an Indigenous language."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk through Las Pozas",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Edward James’s garden of concrete sculptures, stairways and pools, about 1.5 km north-northwest of the town centre and covering more than 32 ha. Paths climb steps and ramps, so expect them to be slippery after rain; check current visiting arrangements before you go."
+   },
+   {
+    "label": "See the Museo Leonora Carrington",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A museum of the Surrealist artist’s sculptures, opened in Xilitla on 19 October 2018. James’s own collection included works by her."
+   },
+   {
+    "label": "Visit the Augustinian convent",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The sixteenth-century church and former convent of San Agustín, built to serve as a fortress as well as a place of worship; it was attacked and burned in 1569 and 1587."
+   },
+   {
+    "label": "Watch the birds at Parakeet Cave",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A short walk from town, a cave where a large flock of green parrots leaves at dawn and returns at dusk."
+   },
+   {
+    "label": "Travel to the Cave of Swallows",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The Sótano de las Golondrinas, a limestone shaft in Aquismón about 26 km north-northwest in a straight line, longer by mountain road. White-collared swifts and green parakeets spiral out each morning and dive back in the evening."
+   },
+   {
+    "label": "Taste zacahuil",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "The Huasteca’s giant tamale, about a metre long here, wrapped in banana leaves with pork on one side and chicken on the other."
+   },
+   {
+    "label": "Go to the August coffee fair",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Xilitla celebrates its main crop in August, one of the rainiest months, so pack for downpours and check the dates locally."
+   }
+  ]
  },
  "experience": {
-  "feel": "Xilitla feels like a hillside the Gulf never stops watering. Moist air from the Gulf of Mexico runs into the Sierra Madre Oriental here and wrings out about 1,500 mm of rain, mostly June to October, so the Huasteca slopes drip with ferns, orchids and coffee; summer afternoons still reach the low 30s, while winter nortes bring mist, drizzle and nights near 12°C.",
+  "feel": "Warm, wet and close. The town’s weather station averaged 2,552 mm of rain a year in 1991–2020, with May and June afternoons near 32 °C and January nights near 13 °C. The climate chart shown for Xilitla is drawn from a 1 km grid that runs warmer and much drier than that gauge, about 1,520 mm, so trust the station for rain.",
   "seasons": {
-   "winter": "Nortes bring days of mist and fine drizzle to a season of mild afternoons near 26°C and cool nights near 12°C, and the coffee harvest is under way.",
-   "spring": "The hottest and haziest months, with afternoons near 32°C. The rivers of the Huasteca run their clearest turquoise before the rains.",
-   "summer": "Heavy rain on most afternoons and nights, about 630 mm over the season. It is hot and close, near 33°C by day, and the forest drips.",
-   "autumn": "September is by far the wettest month. Rivers run brown and high, afternoons average 29°C, and the rain eases only in November."
+   "winter": "Mild and the driest part of the year, but not dry: station afternoons average about 24 °C and nights about 14 °C (1991–2020), with about 169 mm of rain from December to February. Rare cold outbreaks can bring a freeze, as in January 2010.",
+   "spring": "Heat builds before the rains. Station afternoons climb from about 28 °C in March to about 32 °C in May, with occasional readings above 40 °C, while rain rises from about 70 mm in March to about 171 mm in May.",
+   "summer": "Hot, humid and very wet. Station afternoons average about 31 °C and nights about 21 °C, and about 1,100 mm falls from June to August, with rain on about half the days.",
+   "autumn": "September is the wettest month, about 515 mm, and October still brings about 320 mm before November drops to about 101 mm. Afternoons ease from about 30 °C to about 26 °C, and floods and landslides have struck the region in these months."
   },
-  "travelerFit": "Visitors come for Las Pozas, Edward James's surrealist concrete garden in the forest, and for the waterfalls, rivers and caves of the Huasteca Potosina.",
-  "residentFit": "A small hill town of Nahua and Tének communities, coffee growers and guesthouses. It suits people comfortable with humidity, steep streets and a long road to any city.",
-  "texture": "Landslides and road closures follow heavy rain on these slopes, and rivers rise quickly. Mold and damp are part of living in a cloud forest."
+  "travelerFit": "Visitors come for Las Pozas, James’s concrete garden in the forest, and for the wider Huasteca Potosina: the turquoise rivers, the 105 m Tamul waterfall and the morning flight of birds from the Cave of Swallows. Reaching any of them means winding mountain roads.",
+  "residentFit": "A small hill town where nearly four in ten people in the municipality speak an Indigenous language, mainly Nahuatl or Tének. It suits people at ease with humidity, steep streets, a farm and visitor economy, and a drive of about 100 km to Ciudad Valles for larger services.",
+  "texture": "The rain that makes the slopes green also moves them. Landslides and rockfall close roads, and rivers below the town flood. Yet the limestone lets water sink away, so some villages still run short in the dry season."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Xilitla station",
+    "label": "SMN/CONAGUA — Normales climatológicas 1991–2020, station 24105 Xilitla",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "note": "Elevation 676 m; annual rain 2,552 mm; 136.6 rain days; daily extremes with dates.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24105.txt"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN/CONAGUA — Monthly statistics by year, station 24105 Xilitla, 1964–2025",
+    "kind": "smn",
+    "note": "2023: 1,546.92 mm in the year and 94.41 mm in September; 2013: 3,798.3 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/slp/mes24105.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily MXN00024105, Xilitla, daily records 1964–2010",
+    "kind": "noaa",
+    "note": "Daily rain of 419.9 mm on 23 September 1978; −3.3 °C on 26 December 1983 and 9 January 2010; about 13 days a year above 35 °C in 1991–2009.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00024105.csv"
+   },
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "About 1,517 mm a year at the grid cell; far drier than the station from 2011 onward.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales 1991–2020, station 24012 Ciudad Valles",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24012.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales 1991–2020, station 22002 Ayutla, Querétaro",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qro/nor9120_22002.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales 1991–2020, station 24082 Tamapatz",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24082.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales 1991–2020, station 24167 Matlapa",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24167.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales 1981–2010, station 22007 Jalpan (DGE), Querétaro",
+    "kind": "smn",
+    "note": "Annual rain 863.9 mm; elevation 760 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/qro/nor8110_22007.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Xilitla",
+    "kind": "inegi",
+    "note": "Relief, rock, soils, climate, land cover, drainage and historic monuments.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24054.pdf"
+   },
+   {
+    "label": "INEGI — Censo de Población y Vivienda 2020, localities of San Luis Potosí (ITER)",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Xilitla (history, geography, economy, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xilitla"
+   },
+   {
+    "label": "Wikipedia — Las Pozas (construction, ownership)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Las_Pozas"
+   },
+   {
+    "label": "Wikipedia — Edward James (life, collection)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edward_James"
+   },
+   {
+    "label": "Wikipedia — Cave of Swallows (dimensions, birds, geology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cave_of_Swallows"
+   },
+   {
+    "label": "Wikipedia — La Huasteca (culture, languages, crops)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Huasteca"
+   },
+   {
+    "label": "Wikipedia — Huastec people (Tének history and language)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huastec_people"
+   },
+   {
+    "label": "Wikipedia — Sierra Gorda (orographic rain, missions, biosphere reserve)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Gorda"
+   },
+   {
+    "label": "Wikipedia — Veracruz moist forests (ecoregion, climate, flora)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_moist_forests"
+   },
+   {
+    "label": "Wikipedia — Cloud forest (cloud base and climate change)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloud_forest"
+   },
+   {
+    "label": "Wikipedia — Leptosol (shallow soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leptosol"
+   },
+   {
+    "label": "Wikipedia — Luvisol (clay-enriched soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Luvisol"
+   },
+   {
+    "label": "Wikipedia — Pueblo Mágico (Xilitla named in 2011)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblo_M%C3%A1gico"
+   },
+   {
+    "label": "Wikipedia — Hurricane Gert (landfall and Huasteca rain, 1993)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Gert"
+   },
+   {
+    "label": "Wikipedia — Hurricane Dean (landfall and rain at Requetemu, 2007)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Dean"
+   },
+   {
+    "label": "Wikipedia — October 2025 Mexico floods and landslides (San Luis Potosí damage)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/October_2025_Mexico_floods_and_landslides"
+   },
+   {
+    "label": "Wikipedia — Ciudad Valles (population, Tamul waterfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Valles"
+   },
+   {
+    "label": "Wikipedia — Tamuín National Airport (no scheduled service)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tamu%C3%ADn_National_Airport"
+   },
+   {
+    "label": "Wikipedia — Tampico International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tampico_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Leonora Carrington (museum)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leonora_Carrington"
+   },
+   {
+    "label": "Uno TV — Evacúan a familias de la Huasteca potosina, October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/san-luis-potosi/evacuan-a-familias-de-la-huasteca-potosina-por-inundaciones-y-desbordamiento-de-rios/"
+   },
+   {
+    "label": "Tus Buenas Noticias — Municipios afectados por lluvias en San Luis Potosí, October 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.tusbuenasnoticias.com/noticias/mexico/2025/10/16/51919-cuales-son-los-municipios-afectados-por-lluvias-en-san-luis-potosi"
+   },
+   {
+    "label": "La Jornada — En peligro, área vecina a Sierra Gorda, 24 July 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2017/07/24/sociedad/034n3soc"
+   },
+   {
+    "label": "Government of Mexico — Fire management, Xilitla priority conservation region (search result)",
+    "kind": "other",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/249021/Fuego_RPC_Xilitla.pdf"
+   },
+   {
+    "label": "IMSS — directory of medical units, Xilitla (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=441"
+   },
+   {
+    "label": "Wikimedia Commons — File:Las Pozas, Xilitla (7159081639).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Las_Pozas,_Xilitla_(7159081639).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The displayed climate record and the town’s gauge disagree on rain, and the text follows the gauge. The SMN station in Xilitla averaged 2,552 mm a year in 1991–2020 and about 2,320 mm in the ten complete years of record between 2011 and 2025. The Daymet 1 km record matches the gauge within 2% over their 20 shared years, yet its 1996–2025 mean is only about 1,517 mm, so the grid must turn much drier after 2010; NOAA’s copy of the station ends in December 2010, the likely reason. The grid also runs warmer, by about 1.7 °C on winter and spring afternoons. The Köppen code Aw is computed from the grid and sits on two boundaries: January’s mean is about 18.2 °C, just above the tropical limit, and with the station’s rain the code would be Am, while Wikipedia describes a humid subtropical climate bordering monsoon. The heat-day count uses 1991–2009 daily readings. INEGI’s figures cover the municipality, not the town, and the presence of cloud forest higher up is inferred from regional descriptions of middle elevations. Soil pH, hardiness equivalent, cost figure, risk levels and scores are editorial. Items marked as search results were not opened.",
   "climateChange": {
-   "outlook2050": "Warming; cloud base rises.",
-   "outlook2100": "Cloud-forest stress.",
+   "outlook2050": "No projection made for Xilitla itself is used here. In general, warming lifts the height at which cloud forms, so forest that depends on cloud is squeezed towards the summits. For the town the practical question is heat: spring already brings readings above 40 °C in some years.",
+   "outlook2100": "Later in the century the pressure falls hardest on the mountain forest above the town, which has only a limited height of slope left to climb. Cloud forest research also expects hurricanes that intensify quickly to become more frequent, a concern where storm rain already triggers slides.",
    "keyShifts": [
     {
-     "variable": "Cloud base",
-     "direction": "up"
+     "variable": "Height of the cloud base",
+     "direction": "up",
+     "note": "Warmer air condenses higher, shrinking the belt that suits cloud forest."
+    },
+    {
+     "variable": "Rapidly intensifying hurricanes",
+     "direction": "up",
+     "note": "Projected to become more frequent; Gert in 1993 and Dean in 2007 each coincided with a day of more than 300 mm here."
+    },
+    {
+     "variable": "Year-to-year rainfall",
+     "direction": "mixed",
+     "note": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023, with no clear one-way trend read here."
     }
    ],
-   "resilienceNote": "Cloud ecosystems vulnerable."
-  }
- },
- "history": {
-  "why": "Windward Sierra Madre Oriental at 600 m still intercepts Gulf moisture hard enough to drip. Cloud forest, waterfalls, and 1500 mm-class rainfall follow. Afternoons can be warm-humid, nights mild; this is not a cool highland at 2,000 m. Orographic lift is the whole trick: the same latitude’s interior is far drier. Landslide and flood risk ride with the green. Las Pozas is a garden in that machine, not the machine itself.",
-  "immersive": "Gulf air hits the Huasteca escarpment and turns into noise: water on leaves, water in gullies, water on the convent’s old stone. Xilitla’s streets stay slick when the interior plateau is dust. At 600 m the heat never fully leaves—summer afternoons in the low 30s °C are real—but cloud and shade cut the burn, and nights hold in the teens. Orchids, ferns, and coffee tell the same story as the ruined Augustinian fortress: this slope is wet enough to rot wood and grow almost anything. When a norte or a stalled tropical wave sits on the range, the forest drips for days. Sun is a break, not a default. Bring mold strategy along with the walking shoes.",
-  "feel": "Xilitla feels like a dream lost in the jungle. Perched on the steep, green slopes of the Sierra Madre Oriental, where moist air from the Gulf of Mexico rises and condenses into clouds, the town is surrounded by cloud forest, coffee plantations and waterfalls. The air is warm and humid all year, mist drifts through the trees in the mornings, and heavy rains fall from late spring to autumn. Hidden in the forest nearby is one of the strangest creations in the world: a surrealist garden of concrete towers and staircases leading nowhere.",
-  "seasons": {
-   "winter": "Mild and misty — afternoons near 26°C on clear days, nights around 12°C, and periods of fog and drizzle brought by cold northern winds. The forest stays green, and the coffee harvest is under way on the slopes around town.",
-   "spring": "Warm and gradually wetter — afternoons rising from about 29°C in March to 33°C by May, with the first heavy rains arriving in late spring. Orchids and bromeliads bloom in the forest, and the rivers are clear and blue.",
-   "summer": "Hot, humid and very wet — afternoons near 33°C, nights around 20°C, and heavy rain most afternoons, sometimes with tropical storms from the Gulf. The waterfalls roar, the jungle is at its lushest, and the paths through Las Pozas are slick with moss.",
-   "autumn": "Wet then clearing — September and October bring some of the heaviest rains of the year, with the risk of floods and landslides, before the weather cools and dries in November. The coffee berries ripen red on the bushes."
+   "resilienceNote": "The slope still gathers more rain than the country on either side, which is an advantage in a warming region. In the editor’s reading the weak points are access and storage: limestone drains fast, few roads lead out, and one storm can close them."
   },
-  "travelerFit": "Visitors come for Las Pozas, Edward James's surreal concrete garden in the jungle, along with the turquoise rivers, waterfalls and swallow-filled pit caves of the Huasteca Potosina.",
-  "residentFit": "It suits artists, coffee growers and nature lovers who want a small town in the cloud forest, and who accept heavy rains, muggy summers and a long, winding road to the nearest city.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ciudad Valles (≈90 km N, in the lowlands)",
-    "note": "Down on the coastal plain, Ciudad Valles is hotter and drier, without the mist of the cloud forest."
+    "id": "why-the-slope-is-wet",
+    "title": "Why this slope is so wet",
+    "paragraphs": [
+     "Winds from the Gulf of Mexico cross the coastal plain and meet the Sierra Madre Oriental. Forced uphill, the air cools and gives up its moisture as cloud and rain, mostly on the eastern side. In the Sierra Gorda the wettest ground is the north-eastern edge, where the range runs into the Huasteca, and that is where Xilitla sits.",
+     "SMN stations trace the effect. For 1991–2020 Ciudad Valles, at about 87 m on the plain, averaged about 1,208 mm a year; Matlapa’s station, at about 442 m on the lower slope, about 1,941 mm; Xilitla, at about 676 m, 2,552 mm; and Tamapatz, at about 1,071 m, about 2,704 mm. Beyond the ridges, Ayutla in Querétaro averaged only about 654 mm.",
+     "The wet season is long. June to October brings about 1,940 mm at the Xilitla station, with rain on about 17 days in September. Even March averages about 70 mm. Averages hide wide swings, though: the gauge collected about 3,798 mm in 2013 and about 1,547 mm in 2023, less than half as much."
+    ]
    },
    {
-    "label": "Jalpan de Serra (≈50 km SW, in the Sierra Gorda)",
-    "note": "In a valley on the drier side of the mountains, Jalpan's climate is warmer and less rainy, with dry scrub on the hills."
+    "id": "limestone-water-and-soil",
+    "title": "Limestone, hidden water and thin soil",
+    "paragraphs": [
+     "About 88% of the municipality is limestone, almost all of it Cretaceous. Rain dissolves the rock along cracks and opens caves and springs. INEGI assigns about a fifth of Xilitla to an underground-drainage unit within the Tamuín basin; the rest feeds the Axtla, in the Moctezuma basin. Both belong to the Pánuco river region. The Tancuilín and Huichihuayán are its year-round rivers.",
+     "That plumbing explains an odd pairing: heavy rain and dry-season shortage. Thin Leptosols, dominant on about 78% of the land, store little, so water runs off or sinks away soon after a storm. In 2017 La Jornada reported that supply problems affect many of Xilitla’s communities each dry season, and that logging could weaken recharge.",
+     "Land cover is a patchwork. INEGI’s 2010 summary gives about 36% tropical forest, 31% other woodland, 27% farmland and 6% pasture. Trees suit this ground better than ploughing does, since roots hold soil that would otherwise wash off. Coffee and citrus, both tree or shrub crops, are the main harvests."
+    ]
+   },
+   {
+    "id": "storms-roads-and-slides",
+    "title": "Storm days, slides and the road out",
+    "paragraphs": [
+     "A few days decide how a rainy season is remembered. Xilitla’s station logged about 420 mm on 23 September 1978, about 330 mm on 20 September 1993 as Hurricane Gert came ashore near Tuxpan, and about 320 mm on 22 August 2007 as Hurricane Dean landed near Tecolutla. In Gert, nearby Aquismón recorded about 798 mm for the whole storm.",
+     "In October 2025 moisture from the remains of Hurricane Priscilla and Tropical Storm Raymond met a tropical wave over eastern Mexico. Xilitla’s station measured 317 mm on 8 October. In San Luis Potosí about 2,200 houses were damaged across 13 Huasteca municipalities, at least 13 highways were obstructed by slides and four towns were cut off. A year later, Uno TV reported crews watching the Xilitla road for falling rock.",
+     "Roads are the weak link. One highway descends about 10 km north-east to the junction with Highway 85, which leads to Ciudad Valles and Tamazunchale; the other twists south-west through the mountains towards Jalpan and Querétaro. Anyone living here should expect closures in the wet months and keep food, water and medicine for a few days."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Xilitla exists as it does because a mountain wall stands in the path of Gulf air. At about 676 m on the eastern slope of the Sierra Madre Oriental, the town’s station averaged 2,552 mm of rain a year in 1991–2020, about four times what falls at Ayutla behind the ridges. The slope is not high enough to be cool: May afternoons average about 32 °C. Beneath the forest lies limestone, which swallows water into caves and lets it out as springs, leaving thin soils and steep ground. That combination feeds coffee and citrus, filled the pools that drew Edward James, and brings the slides that close the roads.",
+  "immersive": "Water sets the pace in Xilitla. From June to October the gauge in town collects about three-quarters of the year’s 2,552 mm (1991–2020), and springs and streams feed the pools and waterfalls outside town. The heat never fully leaves at this height; summer nights average about 21 °C. The sixteenth-century convent was built to serve as a fortress as well as a church, and at Las Pozas concrete columns shaped like plants stand among real ones. By March the rain has thinned to a few days a week, the air is hot, and people in some hill villages are watching their springs.",
+  "feel": "Steep, green and humid, with limestone under everything. Streets climb and drop, and from June to August rain falls on about half the days. Outside the town the land breaks into small villages, coffee and citrus groves, pasture and forest, linked by narrow, winding roads.",
+  "seasons": {
+   "winter": "The gentlest season for heat. Station afternoons average about 24 °C and nights about 14 °C (1991–2020), with rain on about nine days a month in January and February. Cold outbreaks are short, though the gauge fell below freezing in 1983, 1989 and 2010.",
+   "spring": "Hotter each month, from March afternoons near 28 °C to about 32 °C in May. Rain is on the way but uneven, and dry-season water shortages bite hardest in outlying villages. The station’s record of 44 °C came in April 1998.",
+   "summer": "The rains take over. June to August brings about 1,100 mm at the station, with afternoons near 31 °C, nights near 21 °C and rain on about half the days. Waterfalls run full, and paths and roads turn slick.",
+   "autumn": "The wettest and riskiest stretch, then relief. September averages about 515 mm and October about 320 mm, and slides or floods are most likely now. By November the average falls to about 101 mm and afternoons to about 26 °C. Xantolo, the Huasteca’s festival for the dead, closes October."
+  },
+  "travelerFit": "Most visitors come for Las Pozas, then use the town as a base for the Huasteca Potosina’s rivers, waterfalls and pit caves. Allow time for mountain roads, and carry rain gear from June to October.",
+  "residentFit": "It suits growers, artists and people running small visitor businesses who want a warm, green town and accept muggy summers, occasional road closures and a long drive to a city.",
+  "contrasts": [
+   {
+    "label": "Ciudad Valles (about 66 km north, on the plain)",
+    "note": "Its station averaged about 1,208 mm of rain a year in 1991–2020, under half of Xilitla’s, and May afternoons near 36 °C, about 4 °C hotter."
+   },
+   {
+    "label": "Jalpan de Serra (about 53 km west-southwest, in the Sierra Gorda)",
+    "note": "In a valley at about 760 m on the drier side of the mountains, one of its SMN stations averaged about 864 mm of rain a year in 1981–2010, about a third of Xilitla’s 1991–2020 figure."
    }
   ],
   "history": [
-   "In the 1940s an eccentric British millionaire named Edward James, who had been a patron of the surrealist painters Salvador Dalí and René Magritte, came to Mexico looking for orchids and found Xilitla, a small town in the cloud forest of the Huasteca. He bought a coffee plantation in a valley full of waterfalls and pools, and for nearly forty years, until his death in 1984, he spent much of his fortune building a surreal garden in the jungle. With local workers, he built concrete sculptures shaped like giant flowers, columns, arches, staircases that spiral into the sky and lead nowhere, and buildings with no walls. He called it Las Pozas, the pools, and he lived in a house in the town, surrounded by parrots, snakes and other animals.",
-   "The Teenek, or Huastec, people lived in the mountains and valleys of the Huasteca for centuries before the Aztecs reached the region, and Nahua peoples later settled in the area; the name Xilitla comes from Nahuatl. After the Spanish conquest, Augustinian friars arrived in 1537, and in the mid-sixteenth century they built a fortified convent in Xilitla, one of the oldest colonial buildings in the state of San Luis Potosí. The mountainous region remained remote, and its Teenek and Nahua communities kept much of their culture and language.",
-   "Through the nineteenth and twentieth centuries, coffee and citrus became the region's main crops, grown on the steep slopes around the town. After Edward James's death, Las Pozas fell into disrepair, until a foundation bought it in 2007 and began restoring it. In 2012 the Mexican government declared it an artistic monument, and it has become one of the most visited sites in the Huasteca. Today Xilitla is a Pueblo Mágico, a base for exploring the region's waterfalls, rivers and caves."
+   "Xilitla lies in the Huasteca, named for the Huastec people, who call themselves Tének and speak a language of the Maya family. Aztec armies defeated the Tének around 1450 and took tribute, while leaving them substantial self-government; Nahuatl speakers are now the region’s largest Indigenous group. Spanish forces under Nuño de Guzmán seized the area around Xilitla and Jalpan in 1527. The rugged ground slowed outsiders afterwards, which helped local languages and farming customs last. In the 2020 census 18,227 people in the municipality spoke an Indigenous language.",
+   "Augustinian friars were working around Xilitla from 1537. Their convent dates from the 1550s (sources give 1553 for the start of work and 1557 for construction) and doubled as a fortress, since the Chichimeca War was under way and Pame groups to the north-west resisted Spanish rule. Native attackers burned it in 1569 and again in 1587, and the Augustinians largely left. A Dominican attempt in the seventeenth century also failed. Franciscans linked with Junípero Serra set up a lasting mission presence in the region in the middle of the eighteenth century.",
+   "Coffee and citrus became the main crops, and Xilitla stayed a farming municipality of scattered villages. Its wider fame began with a visitor: the English poet Edward James came to know the town in November 1945, and from 1949 until 1984 he built the concrete garden of Las Pozas in the forest outside it. The garden opened to the public in 1994, and visitors followed. Xilitla was named a Pueblo Mágico in 2011, and a museum of Leonora Carrington’s sculpture opened in October 2018. The municipality counted 49,741 people in 2020."
   ],
-  "deepTitle": "Surrealist jungle",
+  "deepTitle": "Limestone and concrete",
   "deep": [
-   "Edward James was born in 1907 into one of the richest families in Britain, and rumoured to be an illegitimate grandson of King Edward VII. He funded the surrealist movement in the 1930s, buying works by Dalí and Magritte, who painted him in a famous portrait showing the back of his head reflected in a mirror. He sold much of his art collection to pay for Las Pozas.",
-   "Las Pozas covers about 30 hectares of forest, with more than thirty sculptures and structures built of reinforced concrete, many of them shaped like flowers, bamboo and other plants. Water from waterfalls flows through the garden into a series of natural pools. The concrete structures, overgrown with moss and vines, seem to blend into the forest.",
-   "The Sótano de las Golondrinas, the Cave of Swallows, about 40 km from Xilitla, is one of the deepest open-air pit caves in the world, a vertical shaft about 370 m deep. Every morning, thousands of white-collared swifts and green parakeets spiral out of the pit in a huge flock, and every evening they dive back in, a spectacle that draws visitors from around the world.",
-   "The Huasteca Potosina, the region around Xilitla, is famous for its turquoise rivers and waterfalls, such as Tamul, which plunges more than 100 m into a canyon, and the pools of Micos and Minas Viejas. The water's colour comes from limestone dissolved from the surrounding mountains."
+   "Edward James was born in West Dean, Sussex, in 1907 and inherited a fortune young. He supported Salvador Dalí for the whole of 1938, and in 1937 René Magritte painted him from behind, facing a mirror that shows only the back of his head. To pay for Las Pozas, which cost more than five million US dollars, he sold Surrealist works at auction. He died in Sanremo, Italy, in December 1984.",
+   "James did not build alone. Plutarco Gastélum, whom he had hired as a guide in Cuernavaca, oversaw construction while James was abroad. José Aguilar, a skilled Mexican carpenter, turned sketches into wooden moulds for the concrete, and more than 100 workers are estimated to have been employed over the years. Many forms copy plants; the Staircase to Heaven climbs about 20 m around columns modelled on an orchid flower. Work stopped at James’s death, and a foundation set up in 2007 now looks after the site.",
+   "North of Xilitla, in Aquismón, the Cave of Swallows drops 333 m from the low side of its mouth and about 370 m from the high side, through limestone of Middle Cretaceous age. Tének people had long known it when cavers were first shown it in December 1966. Despite the name, swallows are rare: the flocks are mostly white-collared swifts and green parakeets, which spiral out at dawn and drop back in at dusk.",
+   "Huastec culture is heard as much as seen. The huapango, or son huasteco, is played by a trio of violin, small jarana and larger huapanguera, with improvised violin lines and singing that breaks into falsetto. INEGI lists violin and guitar making among Xilitla’s crafts. At the end of October families build arched altars for Xantolo, which honours the dead and also marks the harvest."
   ]
  },
  "hero": {
   "file": "Las Pozas, Xilitla (7159081639).jpg",
-  "alt": "Las Pozas pools and cloud-forest vegetation at Xilitla"
+  "alt": "Las Pozas, Edward James’s sculpture garden near Xilitla, photographed on 6 June 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station averaged 2,552 mm a year in 1991–2020; September about 515 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24105.txt",
+    "quote": "NORMAL 61.8 61.3 70 101.5 171.4 313.1 376.9 414.4 514.5 320.2 100.9 46 2552",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Rain on about 137 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24105.txt",
+    "quote": "NORMAL 9.3 8.7 8.2 8.4 9.5 14.1 16.2 16.2 17.1 11.8 9.2 7.9 136.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May and June afternoons about 32 °C, January about 23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24105.txt",
+    "quote": "NORMAL 23.2 24.7 27.5 30.2 31.7 31.8 30.9 31.3 29.9 28.5 25.6 23.7 28.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation about 676 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xilitla",
+    "quote": "The town of Xilitla has an elevation of 676 metres",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ciudad Valles averaged about 1,208 mm at about 87 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24012.txt",
+    "quote": "NORMAL 23.6 17.4 32.1 40.4 95.7 184.7 235.4 158.6 243.6 113.9 41.4 21.5 1208.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ayutla averaged about 654 mm at about 791 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qro/nor9120_22002.txt",
+    "quote": "NORMAL 9.4 12.1 16.3 24 43.6 88.4 99.6 77.8 188.4 72.4 17.6 4.2 653.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tamapatz averaged about 2,704 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24082.txt",
+    "quote": "NORMAL 76.7 73.7 90.3 114.4 158.1 343.9 382.6 330.4 560.5 381.1 125.3 66.7 2703.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Matlapa averaged about 1,941 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24167.txt",
+    "quote": "NORMAL 56.4 52.8 64.9 95.1 143.3 217.5 255.1 241.7 428.3 258.8 86.5 40.6 1941",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts",
+    "claim": "Jalpan averaged about 864 mm in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/qro/nor8110_22007.txt",
+    "quote": "NORMAL 14 11.8 11.8 29.5 42.5 136.2 185.4 143.5 181.1 77.5 23 7.6 863.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2023 total about 1,547 mm with about 94 mm in September",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/slp/mes24105.txt",
+    "quote": "2023 64.6 40.3 135.31 347.83 120.71 26.01 183.11 110.41 94.41 223.82 86.5 113.91 1546.92",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "About 3,798 mm in 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/slp/mes24105.txt",
+    "quote": "2013 37 54.2 22.8 38 311.5 218.5 603.5 602.3 1067.8 310.2 450.5 82 3798.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 420 mm fell on 23 September 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00024105.csv",
+    "quote": "\"MXN00024105\",\"1978-09-23\",\"21.3833\",\"-98.9833\",\"675.7\",\"XILITLA, MX\",\" 4199\",\",,m\",\"  217\",\",,m\",\"  200\",\",,m\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About −3 °C on 26 December 1983 and 9 January 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00024105.csv",
+    "quote": "\"MXN00024105\",\"1983-12-26\",\"21.3833\",\"-98.9833\",\"675.7\",\"XILITLA, MX\",\"    0\",\",,m\",\"  117\",\",,m\",\"  -33\",\",,m\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 27 days a year above 35 °C in the 1 km record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 27; coldestNightOfAnAverageYearC 5.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosols on about 78%, Luvisols on about 21%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24054.pdf",
+    "quote": "Leptosol (78.25%) y Luvisol (21.26%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "More than 99% high rugged sierra, in the Huastec karst",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24054.pdf",
+    "quote": "Sierra alta escarpada (99.40%) y Sierra baja (0.60%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 36% tropical forest, 31% other woodland, 6% pasture",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24054.pdf",
+    "quote": "Selva (35.58%), bosque (31.13%) y pastizal (5.83%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Municipality 49,741 people; 18,227 speak an Indigenous language",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip",
+    "quote": "Total del Municipio POBTOT 49741, P3YM_HLI 18227",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Augustinian work from 1537, convent from 1553",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xilitla",
+    "quote": "Augustine missionary activity in the Xilitla area began in 1537 and in 1553 construction began",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Guzmán took the area around Jalpan and Xilitla in 1527",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Gorda",
+    "quote": "Nuño de Guzmán conquering the Oxitipa dominion, which encompassed Jalpan, Xilitla, Tancoyol and Tilaco in 1527",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Aztec armies defeated the Tének around 1450",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Huastec_people",
+    "quote": "Around 1450, Aztec armies defeated the Tének under the leadership of Moctezuma I",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Las Pozas opened to the public in 1994",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Las_Pozas",
+    "quote": "in 1994 the land was opened to the public",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "More than 100 workers employed over the years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Las_Pozas",
+    "quote": "it is estimated he employed over 100 local workers",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Cave of Swallows drops 333 m and about 370 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cave_of_Swallows",
+    "quote": "drop from the lowest side of the opening",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane Gert came ashore near Tuxpan on 20 September 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Gert",
+    "quote": "Gert made its final landfall at peak intensity on the coast of Mexico, just north of Tuxpan, Veracruz",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane Dean landed near Tecolutla on 22 August 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dean",
+    "quote": "second and final landfall at 1630 UTC August 22 near Tecolutla, Veracruz",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "13 municipalities affected and about 2,200 houses damaged in October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/October_2025_Mexico_floods_and_landslides",
+    "quote": "were affected, with an estimated 2,200 houses damaged",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Tamuín airport has no scheduled flights; Tampico’s is the nearest that does",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tamu%C3%ADn_National_Airport",
+    "quote": "Currently, the airport does not have scheduled passenger public services",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Many communities short of water each dry season (La Jornada, 2017)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.jornada.com.mx/2017/07/24/sociedad/034n3soc",
+    "quote": "en cada temporada de estiaje se tienen problemas de abasto de agua para numerosas comunidades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Crews watched the La Y–Xilitla–El Retén road, October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.unotv.com/estados/san-luis-potosi/evacuan-a-familias-de-la-huasteca-potosina-por-inundaciones-y-desbordamiento-de-rios/",
+    "quote": "la ruta La Y–Xilitla–El Retén por el desprendimiento constante de rocas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note / profile.deepSections[2]",
+    "claim": "317 mm on 8 October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24105.txt",
+    "quote": "2025-10-08 317 NULO 24 20",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections[1]",
+    "was": "INEGI assigns about a fifth of Xilitla to underground drainage rather than to a surface river basin; the rest feeds the Axtla, a branch of the Moctezuma system that ends in the Pánuco.",
+    "now": "INEGI assigns about a fifth of Xilitla to an underground-drainage unit within the Tamuín basin; the rest feeds the Axtla, in the Moctezuma basin. Both belong to the Pánuco river region.",
+    "why": "INEGI table: basins are R. Moctezuma (78.51%) and R. Tamuín (21.49%); the underground part does belong to a named basin."
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "was": "About 29 km north-northwest in the mountains",
+    "now": "About 28 km north-northwest in the mountains",
+    "why": "Great-circle distance to station 24082 recomputed as 28.3 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with hourly buses to both",
+    "now": "with regular buses to both",
+    "why": "The hourly frequency rests on a Wikipedia sentence marked \"citation needed\"."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "and in early October 2026 crews were watching the La Y–Xilitla–El Retén road for falling rock",
+    "now": "and Uno TV reported in early October 2026 that crews were watching the La Y–Xilitla–El Retén road for falling rock",
+    "why": "Known only from a search result, so the text now names the outlet."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "A year later, crews were again watching the Xilitla road for falling rock.",
+    "now": "A year later, Uno TV reported crews watching the Xilitla road for falling rock.",
+    "why": "Known only from a search result, so the text names the outlet; \"again\" had no source."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "lists only about 3.5 ha burned in Xilitla, far less than in neighbouring Huehuetlán and Aquismón",
+    "now": "appears to list only about 3.5 ha burned in Xilitla, against about 36 ha in Aquismón and 81.5 ha in Huehuetlán",
+    "why": "The three figures from the same table are more useful than \"far less\". The table was seen only as a search extract, so the match of figures to municipalities is hedged."
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "was": "The atlas’s warmer 1 km record gives",
+    "now": "A 1 km climate record that runs warmer gives",
+    "why": "Wording about the product moved out of the text."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Daymet 1 km record matches it before 2011 but then falls to about 650 mm a year, which pulls its 1996–2025 mean down to about 1,517 mm;",
+    "now": "The Daymet 1 km record matches the gauge within 2% over their 20 shared years, yet its 1996–2025 mean is only about 1,517 mm, so the grid must turn much drier after 2010;",
+    "why": "The 650 mm figure is not on the data sheet; the 2% match, the 20 shared years and the 1,517 mm mean are."
+   },
+   {
+    "field": "history.feel",
+    "was": "coffee and orange groves",
+    "now": "coffee and citrus groves",
+    "why": "Sources name citrus, not oranges in particular."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Oranges and other citrus",
+    "now": "Citrus",
+    "why": "The source names citrus as a main crop but not oranges."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Jalpan rainfall had no citation",
+    "now": "SMN station 22007 normal, 1981–2010, added",
+    "why": "The 864 mm figure is confirmed there."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The town’s station has recorded about 420 mm in one day, on 23 September 1978.",
+    "now": "The town’s station measured 317 mm on 8 October 2025; its record is about 420 mm in one day, on 23 September 1978.",
+    "why": "The weather service’s daily file has 317.0 mm on 8 October 2025, the heaviest day of that flood; only the 1978 record was given."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "met a tropical wave over eastern Mexico.",
+    "now": "met a tropical wave over eastern Mexico. Xilitla’s station measured 317 mm on 8 October.",
+    "why": "The weather service’s daily file has 317.0 mm on 8 October 2025, the heaviest day of that flood; only the 1978 record was given."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "By road Ciudad Valles, the nearest city, is about 100 km north",
+    "now": "By road Ciudad Valles, the larger city, is about 100 km north",
+    "why": "Tamazunchale, about 50 km away, is a city and is nearer than Ciudad Valles."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a drive of about 100 km to the nearest city",
+    "now": "a drive of about 100 km to Ciudad Valles for larger services",
+    "why": "Tamazunchale, about 50 km away, is a city and is nearer than Ciudad Valles."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "this is a rural municipality in one of the country’s poorer regions, though visitor demand",
+    "now": "this is a rural municipality, though visitor demand",
+    "why": "The comparison of regions had no citation in the profile and is not needed."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "12a equiv.",
+    "now": "11a equiv.",
+    "why": "The coldest night of an average year is about 5.4 °C in the grid and about 6 °C at the station, both inside 11a (4.4 to 7.2 °C); the text already said 11a."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(absent)",
+    "now": "11a equiv.",
+    "why": "Added so that it matches the climate field."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "appears to list only about 3.5 ha",
+    "now": "lists only about 3.5 ha",
+    "why": "A repeated search returned the same three figures with the same municipalities."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "small local fires, apparently about 3.5 ha burned in the municipality in 2005–2011, and",
+    "now": "small local fires and",
+    "why": "Repeated the wildfire note with an extra hedge."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.feel",
+    "claim": "Clear wet-season mornings end in downpours; clouds build to the west.",
+    "why": "No source for the daily timing; replaced with the station’s rain-day count."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Damp gets into houses.",
+    "why": "No source; an inference stated as fact."
+   },
+   {
+    "field": "history.residentFit",
+    "claim": "Damp houses.",
+    "why": "No source."
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "Mould.",
+    "why": "No source."
+   }
+  ]
  }
 }

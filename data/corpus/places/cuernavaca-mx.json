@@ -11,9 +11,9 @@
   "lat": 18.9186,
   "lon": -99.2345,
   "elevationM": 1510,
-  "reliefContext": "South-facing slope of the Trans-Mexican Volcanic Belt, below the ice-capped Popocatépetl and Iztaccíhuatl.",
-  "biome": "Subtropical thornscrub transitioning upslope to pine-oak",
-  "koppen": "Cwa",
+  "reliefContext": "Cuernavaca lies at 1,510 m on the southern slope of the Sierra Chichinautzin, a field of more than 220 small volcanic vents between Morelos and the Basin of Mexico. The ground falls from pine and oak forest near 2,800 m, about 16 km to the north-northwest above Huitzilac, to about 1,283 m at Temixco, about 7 km south, and deep ravines cut through the city on the way down.",
+  "biome": "Pine and oak forest on the northern heights, grassland and tropical dry forest lower down, with a garden city between them",
+  "koppen": "Aw",
   "archetypes": [
    "eternal-spring-highland",
    "mild-winter-foothills",
@@ -21,11 +21,11 @@
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "aspect-slope"
+   "orographic-lift"
   ],
-  "summaryShort": "The archetype of Mexican eternal-spring towns — the 'City of Eternal Spring', a name traditionally credited to Humboldt.",
-  "summaryImmersive": "Cuernavaca sits at about 1500 m on the south-facing slope of Mexico's volcanic belt, below the high country around Mexico City. Aztec rulers and Spanish viceroys came here for the climate. Afternoons are warm in every month, from about 27°C in winter to 31°C in May, and nights range from about 11°C to 16°C. Winter and spring are dry and bright. The rains begin in June and run through September, usually as storms that build in the afternoon and clear by night, and they bring most of the year's 970 mm or so. Bougainvillea and jacaranda grow in every garden. Weekend traffic from the capital is the usual complaint.",
-  "whyDistinct": "South-facing volcanic slope at 1500 m provides warmer daytime temperatures than higher basins like Mexico City, while altitude still moderates extremes.",
+  "summaryShort": "A garden city halfway down a volcanic slope south of Mexico City, warm by day all year, with nearly all its rain between June and September.",
+  "summaryImmersive": "Warm air climbs through Cuernavaca in the morning, and cooler air slides back down from the mountains late in the day. The city sits at 1,510 m on the southern slope of the Sierra Chichinautzin, between pine forest above and sugar-cane country below. Afternoons average about 26 to 31 °C in every month and nights about 10 to 16 °C. Winter is dry and bright; the hottest weeks come in April and May, before the rains. Then June to September brings about four-fifths of the year’s rain: about 972 mm in the grid record used here, though the city’s own station measures about 1,404 mm. The slope that makes the gardens also makes the hazards. Ravines run through the city, wet hillsides have slipped onto houses, smoke from forest fires drifts in before the rains, and power cuts at the city’s wells have left whole neighbourhoods without water.",
+  "whyDistinct": "A short slope does most of the work. Weather-service normals for 1991–2020 put average afternoons near 31 °C at Temixco (1,283 m), 28 °C in Cuernavaca (1,510 m) and 19 °C at Huitzilac (2,801 m), all within about 25 km. Rain rises with the ground as well, from about 1,065 mm to 1,404 mm to 1,648 mm a year. Cuernavaca sits in the middle: high enough that nights cool off, low enough that frost does not appear in the station’s daily record, which starts in 1955. How far the south-facing aspect adds warmth beyond height alone has not been measured here.",
   "climate": {
    "tempHighC": [
     25.8,
@@ -100,85 +100,106 @@
    "annualPrecipMm": 1017,
    "frostFreeDays": 365,
    "gdd10": 4600,
-   "hardinessZone": "12a equiv.",
+   "hardinessZone": "11a equivalent (estimate)",
    "chillHours": 30,
    "diurnalSummerC": 10,
    "diurnalWinterC": 13
   },
   "soil": {
-   "texture": "Andisol on volcanic ash; deep fertile soils",
+   "texture": "Phaeozems, Andosols on volcanic material and clay-enriched Luvisols",
    "drainage": "good",
    "phRange": [
     6,
     7.2
    ],
-   "organicMatterPct": [
-    3,
-    6
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium maps about 25% of the municipality as Phaeozem, 19% as Andosol and 18% as Luvisol; most of the rest is built over. The rock beneath is mainly sandstone and conglomerate, with basalt and andesite. No published pH was found: the 6–7.2 range and the drainage rating are an editor’s estimate, so test your own plot."
   },
   "growability": {
    "score": 86,
+   "hardinessZone": "11a equivalent (estimate)",
    "growsWell": [
-    "Citrus",
-    "Mango",
-    "Avocado",
-    "Coffee (slopes)",
-    "Sugarcane (lower)",
-    "Subtropical ornamentals"
+    "Bougainvillea and other tender ornamentals",
+    "Roses and cut flowers",
+    "Bananas, mamey and cherimoya",
+    "Guava",
+    "Citrus, mango and avocado, where they can be watered",
+    "Maize, beans and squash sown with the rains",
+    "Sugar cane on the lower, warmer ground to the south"
    ],
    "tricky": [
-    "Cool-climate apples (no chill)",
-    "Cold-season brassicas"
-   ]
+    "Apples and other fruit that need a cold winter: January afternoons average about 26 °C",
+    "Cool-season greens in April and May, when afternoons average about 31 °C",
+    "Anything left unwatered between November and April"
+   ],
+   "orchard": "Frost is not the limit. The station’s lowest reading since 1955 is 3 °C, so tender fruit can stand outdoors all year; bananas, mameys and cherimoyas are widely grown in Morelos, and guava grows in the city’s Chapultepec park. Water in the dry half of the year is what an orchard needs.",
+   "homeGarden": "The record gives 365 frost-free days and about 3,970 growing degree days (base 10 °C), so something can grow in every month. Only about 43 mm falls from November to April, though, and piped water has failed in some neighbourhoods, so a cistern and mulch matter more than frost cover."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The danger is on the forested slopes above the city, before the rains. A fire in Huitzilac in April 2024 was first put at 862 ha by the state environment ministry and later at 1,086 ha, and a group of five fires around Tepoztlán had burned almost 1,800 ha by the time it was controlled on 17 April 2025, according to press reports."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Ravines carry storm water straight through the city. El Financiero reported at least 45 homes affected by heavy rain in August 2025, in neighbourhoods that included Antonio Barona and Lomas de Cortés, and streams form in several of the ravines every rainy season."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Dry months are normal here; short years add to them. The station measured about 928 mm in 2023, its driest complete year since 1979. Supply also fails for other reasons: power to the city’s wells has been cut more than once over the water utility’s unpaid bills, according to press reports, including one from July 2016."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record averages about 2 days a year above 35 °C and the city’s station about 6 in 1996–2025. In 2024 the station logged 53 between March and June, 23 of them in May, and reached 39.5 °C on 10 May. No night in the grid average stays above 20 °C, but 20 did at the station that year."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 6.7 °C in the grid record. The station’s lowest reading since 1955 is 3 °C, last reached on 23 November 2002."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In April 2025 smoke from the Tepoztlán fire settled over the metropolitan area, and the state urged people to avoid outdoor activity, according to press reports. In April 2024 a dense layer from fires near Huitzilac covered the north and centre of the city."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Storms are frequent rather than exceptional: the station logs rain on about 115 days a year (1991–2020). Its wettest day in recent decades brought 121 mm, on 16 October 2019, and five other days since 1991 have passed 100 mm, the latest on 31 August 2021."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In mid-September 2022, after days of rain, a hillside fell on homes in the Los Pilares neighbourhood and killed three people. The mayor then warned that more than 100 homes stood in risk zones, and a state report noted that families were reluctant to leave."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at 1,510 m, about 239 km north-northeast of the Pacific at Acapulco; there is no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Mexico City (2250 m)",
-    "note": "Cooler, cloudier, grittier air quality."
+    "label": "Mexico City (2,240 m)",
+    "note": "The centre is about 58 km north, over the mountains and about 730 m higher, with a cooler subtropical highland climate. It is the usual source of Cuernavaca’s weekend visitors, and its main airport serves this city too."
    },
    {
-    "label": "Taxco (1800 m, west)",
-    "note": "Similar character but steeper-terrain."
+    "placeId": "taxco-mx",
+    "label": "Taxco, Guerrero",
+    "note": "About 56 km southwest, a silver town at an elevation of about 1,780 m. The grid gives it nearly the same year as Cuernavaca, with May afternoons near 31 °C and about 980 mm of rain, but no station has confirmed that figure there."
+   },
+   {
+    "placeId": "toluca-mx",
+    "label": "Toluca",
+    "note": "About 61 km northwest and more than 1,100 m higher: winter nights near 2 °C against about 11 °C here, about 286 frost-free days against 365, and summer afternoons near 22 °C. Its figures are a grid estimate."
+   },
+   {
+    "label": "Huitzilac",
+    "note": "The village lies about 13 km north-northwest at 2,561 m, and its weather station sits higher, at 2,801 m. There, afternoons average about 9 °C cooler than Cuernavaca’s, nights fall to about 2 °C in January, and about 1,648 mm of rain falls a year (1991–2020 normals)."
    }
   ],
   "scores": {
@@ -190,121 +211,884 @@
    "tradeoff": 42
   },
   "liveSignals": {
-   "costPressure": 36,
-   "accessFriction": 22,
-   "note": "Mexico-City weekend hub keeps housing tighter than other Mexico highland towns; Morelos has ranked higher on Mexican-government safety advisories than Oaxaca or Querétaro.",
+   "costPressure": 42,
+   "accessFriction": 20,
+   "note": "Cuernavaca is a state capital with general and social-security hospitals in the city and Mexico City about 90 minutes away on Highway 95D. Its own airport, about 10 km south-southwest, has no scheduled passenger flights, so travellers use Mexico City’s, about 60 km north. Second homes bought by people from the capital have pushed up property prices, and Morelos is among the more expensive states to live in, which is the reason for the editor’s cost estimate. Piped water is not dependable in every neighbourhood. Reports in 2026 put Morelos at Level 3, “Reconsider travel”, in the US State Department’s advisory; read the current text before deciding.",
    "sources": [
     {
-     "label": "INEGI — Cuernavaca city profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Cuernavaca (roads, hospitals, second homes)",
+     "url": "https://en.wikipedia.org/wiki/Cuernavaca"
     },
     {
-     "label": "INECC — Morelos climate vulnerability assessment",
-     "url": "https://www.gob.mx/inecc"
+     "label": "Wikipedia — Cuernavaca Airport (no scheduled service)",
+     "url": "https://en.wikipedia.org/wiki/Cuernavaca_Airport"
+    },
+    {
+     "label": "Wikipedia — Morelos (housing demand, cost of living, water)",
+     "url": "https://en.wikipedia.org/wiki/Morelos"
+    },
+    {
+     "label": "El Universal — Power cut to city wells deepens water crisis (search result)",
+     "url": "https://www.eluniversal.com.mx/estados/cfe-corta-luz-en-pozos-de-agua-y-agudiza-crisis-de-abastecimiento-en-cuernavaca/"
+    },
+    {
+     "label": "US State Department — Mexico travel advisory (search result)",
+     "url": "https://travel.state.gov/en/international-travel/travel-advisories/mexico.html"
     }
    ]
   },
   "relocationFit": [
    "retirees",
-   "families"
+   "families",
+   "second-home owners from Mexico City"
   ],
   "travelFit": [
-   "year-round"
+   "gardens and murals",
+   "archaeology",
+   "dry-season city breaks"
   ],
-  "whoWouldLove": "Those wanting year-round bougainvillea.",
-  "whoMightNot": "Cool-climate seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want warm afternoons all year, cool nights for sleeping, a garden that never freezes, and a real city with hospitals and universities about 90 minutes from Mexico City.",
+  "whoMightNot": "Anyone who dislikes heat in April and May, who needs scheduled flights nearby or water that always runs, or who would rather not weigh ravines, spring smoke and a raised travel advisory.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Cuernavaca",
+    "role": "hub",
+    "population": "341,029 (2020)",
+    "note": "State capital of Morelos, with the government offices, the state university and the main hospitals; the metropolitan area counted 1,028,589 people in 2020."
+   },
+   {
+    "name": "Jiutepec",
+    "role": "town",
+    "population": "215,357 (2020, municipality)",
+    "note": "About 8 km east-southeast and now joined to the city; its CIVAC industrial park, set up in the 1960s, holds more than 100 firms, including a Nissan plant."
+   },
+   {
+    "name": "Temixco",
+    "role": "town",
+    "note": "About 7 km south at about 1,283 m, where average afternoons run about 3 °C warmer; the airport lies in the same municipality."
+   },
+   {
+    "name": "Emiliano Zapata",
+    "role": "town",
+    "population": "64,084 (2020)",
+    "note": "About 11 km south-southeast, grown around a colonial sugar estate and renamed for the revolutionary leader; its Tres de Mayo district is known for ceramics."
+   },
+   {
+    "name": "Huitzilac",
+    "role": "village",
+    "population": "5,347 (2020)",
+    "note": "About 13 km north-northwest at about 2,561 m, in the pine country of the Chichinautzin corridor and once a stagecoach stop on the road to Mexico City."
+   },
+   {
+    "name": "Tepoztlán",
+    "role": "town",
+    "population": "14,130 (2010)",
+    "note": "About 16 km east-northeast beneath the cliffs of the Tepozteco, with a weekend market and land that is held communally rather than sold freehold."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Rivera murals in the Palace of Cortés",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Diego Rivera finished his History of Morelos, Conquest and Revolution here in 1930. The building was badly damaged in the 2017 earthquake and reopened in March 2023 as the Regional Museum of the Peoples of Morelos."
+   },
+   {
+    "label": "Walk the Borda Garden",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Terraces, fountains and a small lake completed in 1783 by Manuel de la Borda, who planted the grounds for his interest in botany; Maximilian and Carlota spent the summer of 1865 here."
+   },
+   {
+    "label": "Visit the cathedral compound",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Begun by Franciscans in the 1520s and part of a World Heritage group of monasteries near Popocatépetl. Restoration uncovered wall paintings of missionaries crucified in Japan."
+   },
+   {
+    "label": "Climb the platform at Teopanzolco",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A Tlahuica and Aztec ceremonial centre about 2 km northeast of the centre, with a double temple; repairs after the 2017 earthquake revealed an older shrine inside. Check locally which parts are open."
+   },
+   {
+    "label": "Go down to the San Antón waterfall",
+    "kind": "water",
+    "season": "summer",
+    "note": "A thin fall of about 36 m over basalt walls in a ravine on the west side of the city, reached by stairs and platforms from the park above."
+   },
+   {
+    "label": "Follow the springs in Chapultepec Ecological Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "An 11-hectare strip southeast of the centre, where a spring feeds a clear stream under ahuehuete and fig trees, some more than 250 years old."
+   },
+   {
+    "label": "Tour the ruins of Xochicalco",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A hilltop city about 14 km south-southwest that peaked between 700 and 900 CE, with carved feathered serpents, ball courts and an observatory cave; it is a World Heritage Site."
+   },
+   {
+    "label": "Hike around the Zempoala lakes",
+    "kind": "trail",
+    "season": "winter",
+    "note": "Seven small lakes, some of them seasonal, at about 2,900 m in fir, pine and oak forest, about 18 km north-northwest; a national park since 1936 and far cooler than the city."
+   }
+  ]
  },
  "experience": {
-  "feel": "Cuernavaca feels like eternal spring made official — bougainvillea spilling off every wall at 1500 m, afternoons in the mid-to-high 20s year-round, and the volcanic belt's south-facing bench catching warmth that Mexico City, higher and grayer, never quite matches.",
+  "feel": "Warm sun, cool shade and a big drop at night. Afternoons average about 26 to 31 °C all year, but nights slip to about 10 °C in January and about 16 °C in May and June, and from June to September the station logs rain on about two days in three.",
   "seasons": {
-   "winter": "Dry, bright, and warm — afternoons near 26°C, nights near 12°C, and the jacarandas starting to purple while the rest of North America shivers.",
-   "spring": "The hottest stretch before the rains — afternoons pushing toward 30°C, dust in the air, and water anxiety building until June convection arrives.",
-   "summer": "Monsoon season — afternoon storms rolling off Popocatépetl and Iztaccíhuatl, rain washing the air clean by evening, and humidity climbing into the 80% range without ever feeling tropical.",
-   "autumn": "The sweet return to dry clarity — rains tapering in October, bougainvillea and citrus back in full sun, and evenings cool enough for open-air dining every night."
+   "winter": "Dry and bright, with afternoons near 27 °C and nights near 11 °C. Only about 13 mm of rain falls from December to February, and the frost-free nights suit the bougainvillea seen all over the city.",
+   "spring": "The hot season. Jacarandas flower in the city as the heat builds. Afternoons average about 30 °C in March and 31 °C in April and May, and smoke from forest fires can settle over the city until the first storms, which bring about 51 mm in May.",
+   "summer": "Rain on most days, falling hardest from June to September, with about 190 to 210 mm in each month on the grid and more at the city’s station. Afternoons ease to about 28 °C, ravine streams fill, and wet slopes need watching.",
+   "autumn": "September is still a month of heavy rain, about 206 mm; October drops to about 68 mm and November to about 11 mm. Afternoons hold near 27 °C and nights slip from about 15 °C to 12 °C as the dry season sets in."
   },
-  "travelerFit": "Visitors come for year-round outdoor life, colonial architecture, volcano views, and a climate that drew Aztec emperors and Spanish viceroys for centuries.",
-  "residentFit": "It rewards retirees and families who want lush subtropical gardens, mild nights, and Mexico-City weekend proximity — if they accept urban water stress and regional security context.",
-  "texture": "The archetype of Mexican eternal-spring living — the main things to weigh are water supply tightening with growth, hillside development risk, and Morelos security advisories relative to other highland towns."
+  "travelerFit": "Visitors come for the Borda Garden, Rivera’s murals in the Palace of Cortés, the cathedral, and ruins such as Teopanzolco and Xochicalco. November to February is the easiest season, dry and not yet hot.",
+  "residentFit": "It suits retirees, families and second-home owners who want warm days with cool nights and who will check a house for water storage, ravine edges and the drive to Mexico City before buying.",
+  "texture": "The mild climate has drawn wealth for centuries, and some homes stand in landslide-risk zones. The comfort is real, and so are the water cuts, unstable slopes, spring smoke and the US travel warning for Morelos."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Cuernavaca station",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Compared with GHCN-Daily MXN00017004 (Cuernavaca DGE, 0.2 km, 22 overlapping years); no correction applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 17004 Cuernavaca (DGE)",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "note": "At 1,510 m: annual mean high 27.9 °C, low 15.1 °C, rain 1,403.6 mm, about 115 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17004.txt"
    },
    {
-    "label": "WorldClim",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 17004",
+    "kind": "smn",
+    "note": "Annual mean high 26.4 °C, low 14.9 °C, rain 1,213 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/mor/nor6190_17004.txt"
    },
    {
-    "label": "INEGI digital map — Morelos topography and land context",
+    "label": "SMN–CONAGUA — Daily record since 1955, station 17004",
+    "kind": "smn",
+    "note": "Source of the dated extremes, hot-day counts and yearly rain totals.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 17014 Temixco",
+    "kind": "smn",
+    "note": "At 1,283 m: annual mean high 31.3 °C, rain 1,064.5 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17014.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 17047 Huitzilac",
+    "kind": "smn",
+    "note": "At 2,801 m: annual mean high 18.8 °C, rain 1,647.5 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17047.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Cuernavaca",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Relief, rock, soils, climate types and streams of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/17/17007.pdf"
+   },
+   {
+    "label": "Wikipedia — Cuernavaca (climate, history, landmarks, growth)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuernavaca"
+   },
+   {
+    "label": "Wikipedia — Morelos (state: crops, water, housing)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelos"
+   },
+   {
+    "label": "Wikipedia — Sierra Chichinautzin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Chichinautzin"
+   },
+   {
+    "label": "Wikipedia — Palace of Cortés, Cuernavaca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palace_of_Cort%C3%A9s,_Cuernavaca"
+   },
+   {
+    "label": "Wikipedia — Cuernavaca Cathedral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuernavaca_Cathedral"
+   },
+   {
+    "label": "Wikipedia — Teopanzolco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teopanzolco"
+   },
+   {
+    "label": "Wikipedia — José de la Borda (Borda Garden)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda"
+   },
+   {
+    "label": "Wikipedia — Xochicalco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xochicalco"
+   },
+   {
+    "label": "Wikipedia — Lagunas de Zempoala National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lagunas_de_Zempoala_National_Park"
+   },
+   {
+    "label": "Wikipedia — Huitzilac",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huitzilac"
+   },
+   {
+    "label": "Wikipedia — Tepoztlán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tepoztl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Jiutepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jiutepec"
+   },
+   {
+    "label": "Wikipedia — Temixco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Temixco"
+   },
+   {
+    "label": "Wikipedia — Emiliano Zapata, Morelos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emiliano_Zapata,_Morelos"
+   },
+   {
+    "label": "Wikipedia — Cuernavaca Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuernavaca_Airport"
+   },
+   {
+    "label": "Wikipedia — Popocatépetl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl"
+   },
+   {
+    "label": "Wikipedia — 2017 Puebla earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2017_Puebla_earthquake"
+   },
+   {
+    "label": "Wikipedia — Plan of Ayala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plan_of_Ayala"
+   },
+   {
+    "label": "Wikipedia — Emiliano Zapata",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emiliano_Zapata"
+   },
+   {
+    "label": "Wikipedia — Under the Volcano",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Under_the_Volcano"
+   },
+   {
+    "label": "Wikipedia — Malcolm Lowry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Malcolm_Lowry"
+   },
+   {
+    "label": "Wikipedia — Mexico City",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexico_City"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "El Financiero — Rain in Morelos brings floods and fallen trees, 23 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elfinanciero.com.mx/estados/2025/08/23/lluvias-golpean-morelos-provocan-inundaciones-arboles-caidos-y-un-concierto-cancelado/"
+   },
+   {
+    "label": "Uno TV — Cuernavaca landslide leaves three dead, September 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/morelos/derrumbe-en-cuernavaca-deja-tres-muertos-finaliza-busqueda-de-atrapados/"
+   },
+   {
+    "label": "Morelos Health Services — State risk report, 18 April 2024 (search result: Huitzilac fire and smoke)",
+    "kind": "other",
+    "url": "https://www.ssm.gob.mx/portal/vigilancia/informacion/boletin_UIES/Abril/INFORME_RIESGOS_ESTATALES__Morelos_[18-04-24].pdf"
+   },
+   {
+    "label": "El Imparcial — Tepoztlán fire affects air quality in Cuernavaca, 12 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/mexico/2025/04/12/incendio-en-tepoztlan-se-intensifica-y-afecta-calidad-del-aire-en-cuernavaca/"
+   },
+   {
+    "label": "El Universal — Tepoztlán forest fires controlled, almost 1,800 ha burned, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/estados/fotos-controlan-al-100-incendios-forestales-en-tepoztlan-van-casi-mil-800-hectareas-consumidas/"
+   },
+   {
+    "label": "Eje Central — Mayor of Cuernavaca warns of more landslides, 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.ejecentral.com.mx/alcalde-de-cuernavaca-alerta-sobre-probabilidad-de-mas-derrumbes"
+   },
+   {
+    "label": "Animal — Huitzilac residents demand action on fires, 862 ha affected, April 2024 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/estados/habitantes-huitzilac-morelos-incendios-hectareas-afectadas"
+   },
+   {
+    "label": "El Universal — Power cut to city wells deepens water crisis (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/estados/cfe-corta-luz-en-pozos-de-agua-y-agudiza-crisis-de-abastecimiento-en-cuernavaca/"
+   },
+   {
+    "label": "US State Department — Mexico travel advisory (search result)",
+    "kind": "other",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/mexico.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Jardín borda arcos azules.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_borda_arcos_azules.jpg"
+   },
+   {
+    "label": "El Universal — Power supply to the Cuernavaca water utility cut, 26 July 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/articulo/estados/2016/07/26/cortan-suministro-de-energia-al-sapac-en-cuernavaca/"
+   },
+   {
+    "label": "Tus Buenas Noticias — Cuernavaca in spring: jacarandas (search result)",
+    "kind": "other",
+    "url": "https://www.tusbuenasnoticias.com/actualidad/general/asi-se-ve-cuernavaca-en-primavera/31255"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA, INEGI lake-basin context, and strong lived settlement anchors; lake health, drainage, and neighborhood water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures agree closely with the city’s station; rain does not. The grid gives about 972 mm a year, while SMN station 17004, about 0.2 km away, has a 1991–2020 normal of about 1,404 mm and averages about 1,414 mm over 1996–2025. The copy of the station record used to check the grid stops in May 2013, so the grid’s later years were never compared with it; the cause of the gap has not been tested. Trust the station for how wet the city is. Nights are also about 2 °C milder at the station in winter. The climate works out as tropical savanna (Aw), but only just: the coolest month averages about 18.2 °C in the grid, a fraction above the line for a dry-winter subtropical type. The hardiness zone is inferred from the coldest night of an average year, about 6.7 °C in the grid and 7.6 °C at the station, which straddles 11a and 11b. Soil pH and drainage, cost and access scores are an editor’s estimates. Distances are straight lines from the city centre. Flood, fire, smoke, landslide, water-supply and travel-advisory details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer, drier, increased fire risk on surrounding slopes.",
-   "outlook2100": "Heat stress rises; water supply increasingly tight.",
+   "outlook2050": "No downscaled projection for Cuernavaca is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The city’s station already shows a rise: its mean afternoon high was 26.4 °C in the 1961–1990 normals and is 27.9 °C in those for 1991–2020, though a growing city around the instrument may explain part of it.",
+   "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest changes in summer, the season Cuernavaca depends on. The range is wide and none of it is specific to this slope.",
    "keyShifts": [
     {
-     "variable": "Urban heat island",
-     "direction": "up"
+     "variable": "Afternoon heat",
+     "direction": "up",
+     "note": "The station’s mean high rose 1.5 °C between the 1961–1990 and 1991–2020 normals; it averaged 28.9 °C in 2016–2025."
     },
     {
-     "variable": "Water stress",
-     "direction": "up"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "The station logged 53 in 2024, against an average of about 6 a year in 1996–2025."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The station’s normal rose from about 1,213 mm to 1,404 mm, while national projections lean drier; 2023 gave only about 928 mm and 2025 about 1,709 mm."
+    },
+    {
+     "variable": "Intensity of summer rain",
+     "direction": "mixed",
+     "note": "National models differ widely but point to more variable and more intense rain, which matters in a city of ravines."
     }
    ],
-   "resilienceNote": "Elevation helps; urban growth stresses water."
+   "resilienceNote": "Height still cools the nights, which is the city’s best defence against heat. Water and slopes are the weak points: wells must carry a growing metropolitan area through about six nearly dry months, and heavier storms would test ravine edges that are already built on. That last judgement is the editor’s."
   },
   "deepSections": [
    {
     "id": "cuernavaca-slope-bench",
-    "title": "The south-facing volcanic bench",
+    "title": "One slope, three climates",
     "paragraphs": [
-     "Cuernavaca is warmer than higher central-Mexican basins because it sits lower and leans south toward tropical lowlands. Elevation still trims heat enough to keep nights comfortable, but the daytime character is lush and subtropical rather than cool highland.",
-     "That slope position is why the city can host bougainvillea, citrus, palms, and year-round outdoor life while Mexico City, above it, keeps a cooler and more inversion-prone profile."
+     "Drive north from Temixco through Cuernavaca to Huitzilac and the climate changes under you. In the weather service’s 1991–2020 normals the average afternoon falls from 31.3 °C at 1,283 m to 27.9 °C at 1,510 m and 18.8 °C at 2,801 m. The municipality itself runs from about 1,100 m to 3,000 m, so the city’s northern neighbourhoods are cooler than its centre.",
+     "The slope also moves air. Warm air rises from the valley in the morning, and in the late afternoon cooler air drains down from the heights. Ravines help to regulate the city’s climate, and the deep, leafy ones such as Amanalco give shade in the middle of town. No station here measures how much cooler a ravine or a northern suburb is than the centre, so visit a house at both ends of the day."
     ]
    },
    {
     "id": "cuernavaca-rain-season",
-    "title": "Rain-season cleaning and dry-season stress",
+    "title": "A wet summer and a long dry wait",
     "paragraphs": [
-     "The wet season arrives as afternoon storms built over volcanic slopes. Rain often cleans smoke and dust from the air by evening, then the dry season returns with strong sun and increasing water stress.",
-     "For residents, the comfort pattern depends on that alternation: bright dry winters, fragrant wet-season evenings, and late-dry-season heat before the rains settle in."
+     "Rain is the city’s real calendar. At the station June to September brings about 1,145 mm of the 1,404 mm normal, with rain on about 19 to 22 days in each of those months, while November to April together bring only about 70 mm. The longest dry spell of an average year lasts about 91 days in the grid record. By April the gardens depend on watering.",
+     "How wet the summer is depends on whose figure you read. The grid behind this profile’s charts gives about 972 mm a year, about 30% less than the station beside the city centre. The higher figure fits its surroundings: Huitzilac, up the slope, has a normal of about 1,648 mm and Temixco, below, about 1,065 mm. Plan roofs, drains and retaining walls for the station’s number.",
+     "Single days can be heavy. The wettest day in recent decades brought 121 mm, on 16 October 2019. Five other days since 1991 also passed 100 mm: one in 2004, two in 2013, one in June 2019 and one in August 2021. In the wettest month on the 1991–2020 record, September 1998, about 607 mm fell."
     ]
    },
    {
     "id": "cuernavaca-urban-water",
-    "title": "Urban growth is the climate constraint",
+    "title": "Ravines, water and a city that kept growing",
     "paragraphs": [
-     "Cuernavaca's mild weather has drawn people for centuries, from Aztec rulers and Hernán Cortés to weekenders from Mexico City. The growth that followed strains the water supply, has built over ravines and hillsides, and makes the center hotter.",
-     "The city still earns its name as the city of eternal spring. For a particular house, check the shade, the airflow, the water supply and the slope it stands on."
+     "The population of the urban area rose from 85,620 in 1960 to 368,166 in 1980, and the metropolitan area passed one million by 2020. People leaving Mexico City’s pollution and crime, and the 1985 earthquake, fed the growth, and many others keep weekend houses. INEGI describes the city as climbing hills cut by ravines, over what had been forest, grassland and farmland.",
+     "That is where the risk sits. In September 2022 a rain-soaked hillside killed three people in Los Pilares, and ravine floods have entered homes in several neighbourhoods. The same growth strains supply: power cuts to the city’s wells over unpaid bills have left whole neighbourhoods dry.",
+     "The ground can also shake. The magnitude 7.1 earthquake of 19 September 2017 killed four people in Cuernavaca and at least 74 in Morelos, and damaged the cathedral and the Palace of Cortés, which reopened only in 2023. Popocatépetl, about 65 km east, has been active since the 1990s and sent out ash in May 2023. Ask for a structural survey as well as a water bill."
     ]
    }
   ]
  },
  "history": {
-  "why": "South-facing volcanic benches at about 1510 m sit below Popocatépetl and Iztaccíhuatl yet above the true tierra caliente of Morelos. That elevation trims Mexico City’s chill while the slope aspect adds winter sun the higher basin does not get. Afternoons run warmer than the capital; nights still drop into the teens °C. Summer convection off the volcanoes rinses the air most evenings. The eternal-spring reputation is a slope-and-lapse-rate fact later turned into a slogan.",
+  "why": "Cuernavaca stands at 1,510 m on the southern slope of the Sierra Chichinautzin, with pine forest above it and sugar-cane country below. Height takes the edge off a tropical latitude: afternoons average about 26 to 31 °C and nights about 10 to 16 °C. Frost does not appear in the station’s daily record, which begins in 1955. As the ground rises northward the rain rises with it, and most of it falls between June and September. Springs rise within the city, and streams run in its ravines during the rains. The gardens, the royal retreats and the name City of Eternal Spring all grew from that position on the slope.",
   "history": [
-   "On the Day of the Dead in 1938, a former British consul named Geoffrey Firmin drinks himself to destruction in a Mexican town called Quauhnahuac, under the shadow of two volcanoes. He is the hero of Malcolm Lowry's novel Under the Volcano, published in 1947 and now considered one of the great novels of the twentieth century. Quauhnahuac was Cuernavaca, where Lowry himself had lived, drinking heavily, in the late 1930s. Lowry was only one of many foreigners drawn to the city's mild climate, flowers and gardens; Cuernavaca, just south of Mexico City but some 700 m lower, has been a retreat for the powerful and the restless for five hundred years.",
-   "The Tlahuica people built a town here called Cuauhnáhuac, near the trees, in the fertile valleys on the southern slopes of the volcanoes, and the Aztecs later conquered it and collected tribute of cotton and other goods. After the Spanish conquest, Hernán Cortés claimed the region as his own estate and built a fortified palace in Cuernavaca in the 1520s, on top of a Tlahuica temple; he planted sugar cane, and the valley became a land of sugar plantations worked by enslaved Africans and Indigenous labourers. In the eighteenth century a silver magnate, José de la Borda, built lavish gardens in the town, and in 1803 the German scientist Alexander von Humboldt called it the city of eternal spring.",
-   "In the 1860s Emperor Maximilian, installed on the throne of Mexico by France, made Cuernavaca his favourite retreat, staying in the Borda gardens and building a country house. Fifty years later, in 1911, the peasant leader Emiliano Zapata issued his Plan de Ayala in the state of Morelos, demanding that the land of the haciendas be returned to the villages, and his armies fought for years in the mountains around Cuernavaca. In the twentieth century, wealthy residents of Mexico City and foreigners built weekend homes in the city, and it became famous for its language schools, gardens and swimming pools."
+   "The Tlahuica, a Nahua people, had their main settlement here and called it Cuauhnāhuac, “near the trees”. Their ceremonial centre at Teopanzolco may date from about 1150 to 1200. The Aztecs conquered the region in the fifteenth century and drew cotton, amate paper and flowers from it as tribute. Spanish troops burned the city in April 1521, on their way to Tenochtitlan, and turned its name into Cuernavaca.",
+   "Hernán Cortés returned in 1523 and set up one of Mexico’s first sugar plantations at Tlaltenango, now part of the city. In 1526 he had a fortified house built over the Tlahuica tribute centre, and sugar went on to shape Morelos for nearly four centuries. Franciscans founded the monastery that became the cathedral. In the 1700s the mining magnate José de la Borda probably bought land across the street from it, and his son Manuel turned the grounds of the family house into a garden, completed in 1783.",
+   "Maximilian, the emperor installed by France, made the Borda Garden his summer home in 1865. After his fall Morelos became a state in 1869, with Cuernavaca as its capital. The railway arrived in December 1897. In the Revolution the villages rose under Emiliano Zapata, who issued his Plan of Ayala in November 1911 to win back land from the sugar estates; his army took Cuernavaca in August 1914 and lost it in May 1916.",
+   "The twentieth century brought weekenders and exiles. The toll road from Mexico City opened in 1952, the city’s Spanish-language schools drew foreign students, and after the 1985 earthquake many families from the capital settled for good. The city counted 341,029 people in 2020. The earthquake of 19 September 2017 killed four people here and damaged or destroyed about 180 homes, along with the cathedral and the Palace of Cortés."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Volcanoes and murals",
   "deep": [
-   "The Palace of Cortés is one of the oldest surviving colonial buildings in the Americas. It now houses a museum of the history of Morelos, and its balcony is decorated with murals painted by Diego Rivera in 1929 and 1930, depicting the conquest, the sugar plantations and Zapata's revolution. The murals were commissioned by Dwight Morrow, the American ambassador to Mexico, as a gift to the people of Cuernavaca.",
-   "Emiliano Zapata, born in the village of Anenecuilco in Morelos in 1879, became one of the most famous leaders of the Mexican Revolution. His slogan, land and liberty, inspired peasants across Mexico. He was ambushed and killed in 1919 at the hacienda of Chinameca, but his ideas shaped Mexico's land reform, which broke up many of the great estates into communal farms called ejidos.",
-   "The Jardín Borda, built by the silver magnate José de la Borda and his son in the late eighteenth century, was a Baroque garden of fountains, terraces and an artificial lake. Maximilian and his wife Carlota stayed there often, and legend says Maximilian met a local woman, called La India Bonita, in the gardens. The garden is now a public park and cultural centre.",
-   "Cuernavaca's mild climate, with warm days and cool nights all year, comes from its position at about 1,500 m on the southern slopes of the Trans-Mexican Volcanic Belt, sheltered from cold northern air but high enough to avoid the heat of the lowlands. Its gardens grow bougainvillea, jacaranda and tropical fruit trees, and its many swimming pools and weekend houses make it a favourite escape for residents of Mexico City."
+   "On the Day of the Dead in November 1938 an alcoholic British consul, Geoffrey Firmin, spends his last day in a Mexican city called Quauhnahuac, under two volcanoes. The city is Cuernavaca, where the writer Malcolm Lowry had arrived on 2 November 1936. His novel Under the Volcano came out in 1947 and had fallen out of print when he died ten years later; in 1998 the Modern Library ranked it eleventh among the century’s English-language novels.",
+   "The Palace of Cortés has been a residence, a workshop, a barracks, a jail and a seat of government. José María Morelos, the independence leader for whom the state is named, was held there in November 1815. In 1929 the American ambassador Dwight Morrow, who kept a weekend house in the city, commissioned Diego Rivera to paint its upper gallery with the history of Morelos from the conquest to Zapata.",
+   "Emiliano Zapata was born in 1879 in Anenecuilco, about 31 km east-southeast of Cuernavaca, a village that spent generations defending its land titles against nearby estates. His Plan of Ayala became the basic text of his movement and influenced land reform in the 1920s and 1930s. On 10 April 1919 he was lured to a meeting at the hacienda of Chinameca and shot dead.",
+   "The name City of Eternal Spring is credited to Alexander von Humboldt, but his own words are broader. In his book on ancient American monuments he wrote of a region near Cuernavaca that its inhabitants called tierra templada, the temperate land, because it was the reign of perpetual spring. The phrase described a belt of country at middling height, and in his telling the people who lived there had it first."
   ]
  },
  "hero": {
   "file": "Jardín borda arcos azules.jpg",
-  "alt": "Blue arches and garden courtyard at the Jardín Borda in Cuernavaca"
+  "alt": "Blue arches and a garden courtyard at the Jardín Borda museum in Cuernavaca"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "City at 1,510 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17004.txt",
+    "quote": "NOMBRE : CUERNAVACA (DGE) … ALTITUD : 1510 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons 26 to 31 °C, nights 10 to 16 °C, about 972 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 30.9; coldestMonthLowC 10.2; annual precipMm 971.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "365 frost-free days, about 3,970 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 3973; coldestNightOfAnAverageYearC 6.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Aw, narrowly: coolest month mean about 18.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "December highC 25.8, lowC 10.5; January highC 26.3, lowC 10.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station normal 1991–2020: high 27.9 °C, rain about 1,404 mm, about 115 rain days",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17004.txt",
+    "quote": "NORMAL 9.9 7.9 8.6 14.5 76.5 278.8 263.3 308.1 294.9 112.5 21.6 7 1403.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Temixco at 1,283 m: high 31.3 °C, about 1,065 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17014.txt",
+    "quote": "NORMAL 7.7 5.5 7.2 13.9 69.2 225.8 185.4 217.2 235.6 74.7 17.3 5 1064.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts",
+    "claim": "Huitzilac at 2,801 m: high 18.8 °C, about 1,648 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mor/nor9120_17047.txt",
+    "quote": "NORMAL 19 16.3 22.1 31 89.1 295.6 332.7 367.5 310.8 120.1 34.3 9 1647.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1961–1990 station high 26.4 °C, rain 1,213 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/mor/nor6190_17004.txt",
+    "quote": "NORMAL 25 26.1 28.3 29.6 29.3 26.4 25.7 25.5 24.8 25.5 25.4 24.8 26.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "39.5 °C on 10 May 2024; 53 days above 35 °C that year (counted from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+    "quote": "2024-05-10 0 NULO 39.5 22",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Lowest reading since 1955 is 3 °C, last on 23 November 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+    "quote": "2002-11-23 0 5.01 23 3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Wettest recent day 121 mm on 16 October 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+    "quote": "2019-10-16 121 2.35 30 16.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "More than 220 volcanic vents in the Sierra Chichinautzin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Chichinautzin",
+    "quote": "The volcanic field contains more than 220 Pleistocene-to-Holocene monogenetic vents.",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Phaeozem 25%, Andosol 19%, Luvisol 18%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/17/17007.pdf",
+    "quote": "Phaeozem (24.79%), Andosol (18.99%), Luvisol (18.07%) y Vertisol (0.04%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Municipality between about 1,100 and 3,000 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/17/17007.pdf",
+    "quote": "altitud entre 1 100 y 3 000 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive / deepSections[0]",
+    "claim": "Warm air rises in the morning, cooler air drains later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca",
+    "quote": "in the late afternoon, cooler air flows down from the higher elevations",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Streams form in the ravines each rainy season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca",
+    "quote": "During the rainy season, rivers are formed in the ravines",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "2017 earthquake killed four and damaged or destroyed about 180 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca",
+    "quote": "killed four people and damaged or destroyed 180 homes, 11 churches",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "At least 74 deaths in Morelos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2017_Puebla_earthquake",
+    "quote": "At least 74 people were killed in the state of Morelos",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Palace reopened in March 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palace_of_Cort%C3%A9s,_Cuernavaca",
+    "quote": "it remained closed for restoration work until March 30, 2023",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Borda Garden completed in 1783 by Manuel de la Borda",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda",
+    "quote": "an artificial lake and were completed in 1783",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "San Antón waterfall about 36 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca",
+    "quote": "The waterfall is 36 metres (118 feet) high",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Zempoala park at about 2,900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lagunas_de_Zempoala_National_Park",
+    "quote": "lies at an elevation of about 2,900 meters",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No scheduled flights at Cuernavaca Airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca_Airport",
+    "quote": "the airport does not operate scheduled passenger public services",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Second homes push up property prices",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelos",
+    "quote": "Many of these visitors have bought second homes here, which has driven property prices up.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Lowry arrived on 2 November 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_Lowry",
+    "quote": "arriving in the city of Cuernavaca on 2 November 1936",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Humboldt’s perpetual spring refers to the tierra templada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuernavaca",
+    "quote": "because it is the reign of perpetual spring",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico 1.1–3.0 °C warmer by 2060 and 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Three killed in the September 2022 landslide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.unotv.com/estados/morelos/derrumbe-en-cuernavaca-deja-tres-muertos-finaliza-busqueda-de-atrapados/",
+    "quote": "Derrumbe en Cuernavaca deja tres muertos; finaliza búsqueda de atrapados",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Tepoztlán fires controlled with almost 1,800 ha burned",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eluniversal.com.mx/estados/fotos-controlan-al-100-incendios-forestales-en-tepoztlan-van-casi-mil-800-hectareas-consumidas/",
+    "quote": "controlan al 100 incendios forestales en tepoztlan van casi mil 800 hectareas consumidas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Days of 100 mm or more since 1991 other than 16 October 2019: 7 September 2004, 10 June and 19 October 2013, 23 June 2019, 31 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mor/dia17004.txt",
+    "quote": "2021-08-31 101.6 5.36 23 17",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "smoke from forest fires drifts in before the rains, and some neighbourhoods get piped water only by rota",
+    "now": "smoke from forest fires drifts in before the rains, and power cuts at the city’s wells have left whole neighbourhoods without water",
+    "why": "Neither an opened page nor a repeated search confirmed supply by rota; the well power cuts are repeated in several reports."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "piped water is rationed in places",
+    "now": "piped water has failed in some neighbourhoods",
+    "why": "Neither an opened page nor a repeated search confirmed rationing; outages are reported."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned a preliminary 862 ha, according to the state, and one above Tepoztlán in spring 2025 was reported at more than 950 ha",
+    "now": "was first put at 862 ha by the state environment ministry and later at 1,086 ha, and a group of five fires around Tepoztlán had burned almost 1,800 ha by the time it was controlled on 17 April 2025, according to press reports",
+    "why": "Both figures were early counts; later reports give higher totals."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In August 2025 heavy rain affected at least 45 homes in several neighbourhoods, among them Antonio Barona and Lomas de Cortés",
+    "now": "El Financiero reported at least 45 homes affected by heavy rain in August 2025, in neighbourhoods that included Antonio Barona and Lomas de Cortés, and streams form in several of the ravines every rainy season",
+    "why": "Attributed to its source; the seasonal ravine streams come from an opened page."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "power cuts to city wells over unpaid bills left about 20,000 families in 12 neighbourhoods short of water",
+    "now": "El Universal reported about 20,000 families in 12 neighbourhoods short of water after power to city wells was cut over unpaid bills",
+    "why": "Attributed; the report could be found again but not opened."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "logged 53, most of them in May, and",
+    "now": "logged 53 between March and June, 23 of them in May, and",
+    "why": "Daily record: 13 in March, 9 in April, 23 in May, 8 in June, so May was not most of them."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "and the state reported a severe drop in air quality and advised people to avoid outdoor activity",
+    "now": "and the state urged people to avoid outdoor activity, according to press reports",
+    "why": "The advice was found again; the wording about a severe drop belongs to a report on the 2024 fire."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The 2024 Huitzilac fire also sent heavy smoke over the city.",
+    "now": "In April 2024 a dense layer from fires near Huitzilac covered the north and centre of the city.",
+    "why": "Made specific from the repeated search."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In September 2024 a cemetery wall collapsed onto houses near the same area, and the city has urged families to leave homes on unstable ravine edges.",
+    "now": "The mayor then warned that more than 100 homes stood in risk zones, and a state report noted that families were reluctant to leave.",
+    "why": "Neither an opened page nor a repeated search confirmed the September 2024 cemetery wall collapse; the 2022 warning was repeated in search."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1,773 m",
+    "now": "about 1,780 m",
+    "why": "The published elevation is 1,778 m."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The US State Department listed Morelos at Level 3, “Reconsider travel”, in its May 2026 advisory.",
+    "now": "Reports in 2026 put Morelos at Level 3, “Reconsider travel”, in the US State Department’s advisory; read the current text before deciding.",
+    "why": "The Level 3 listing was found again in 2026 reports, but the May 2026 text itself could not be opened."
+   },
+   {
+    "field": "profile.citations / place.liveSignals.sources",
+    "was": "The Rio Times — Morelos travel safety guide 2026",
+    "now": "US State Department — Mexico travel advisory (search result)",
+    "why": "Primary source in place of a secondary one."
+   },
+   {
+    "field": "experience.feel",
+    "was": ", and in the rainy months the day often ends in a storm",
+    "now": ", and from June to September the station logs rain on about two days in three",
+    "why": "No source gave the time of day of the storms; the rain-day count is measured."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": ", and jacarandas flower as the season turns towards spring",
+    "now": ", and the frost-free nights suit the bougainvillea seen all over the city",
+    "why": "The only source for jacaranda was about Mexico City; the city article names bougainvillea."
+   },
+   {
+    "field": "experience.texture",
+    "was": "houses now stand right up to some ravine edges",
+    "now": "some homes stand in landslide-risk zones",
+    "why": "Matches what the mayor’s 2022 warning supports."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "wells and springs must carry",
+    "now": "wells must carry",
+    "why": "No opened page says springs supply the public network."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "By April the gardens live on wells and springs.",
+    "now": "By April the gardens depend on watering.",
+    "why": "No source for gardens living on springs."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "The storms that matter are short and heavy. The wettest day",
+    "now": "Single days can be heavy. The wettest day",
+    "why": "The daily record does not show how long storms last."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "springs and wells feed the city, some districts receive water by rota or tanker, and power cuts to wells over unpaid bills have left whole neighbourhoods dry.",
+    "now": "power cuts to the city’s wells over unpaid bills have left whole neighbourhoods dry, and in one outage the state sent water by tanker.",
+    "why": "Neither an opened page nor a repeated search confirmed standing supply by rota; the tanker deliveries belong to one outage."
+   },
+   {
+    "field": "history.why",
+    "was": "Springs and ravines spread that water through the city in the dry months.",
+    "now": "Springs rise within the city, and streams run in its ravines during the rains.",
+    "why": "The source says the ravine streams form in the rainy season, not the dry one."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "bought a house beside it",
+    "now": "bought land across the street from it",
+    "why": "The source says he probably bought the land, across the street from the monastery."
+   },
+   {
+    "field": "hero.alt",
+    "was": ", photographed in September 2018",
+    "now": "",
+    "why": "The file’s camera data says February 2016; September 2018 is the upload date."
+   },
+   {
+    "field": "place.drivers",
+    "was": "elevation-lapse-rate, orographic-lift, aspect-slope",
+    "now": "elevation-lapse-rate, orographic-lift",
+    "why": "The profile itself says the effect of the south-facing aspect has not been measured."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Two days in 2013, 10 June and 19 October, also passed 100 mm.",
+    "now": "Five other days since 1991 also passed 100 mm: one in 2004, two in 2013, one in June 2019 and one in August 2021.",
+    "why": "Audit fix: the old wording read as a full list and left out three days."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and it also passed 100 mm on 10 June and 19 October 2013.",
+    "now": "and five other days since 1991 have passed 100 mm, the latest on 31 August 2021.",
+    "why": "Audit fix: same incomplete list."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Supply also fails for other reasons: El Universal reported about 20,000 families in 12 neighbourhoods short of water after power to city wells was cut over unpaid bills.",
+    "now": "Supply also fails for other reasons: power to the city’s wells has been cut more than once over the water utility’s unpaid bills, according to press reports, including one from July 2016.",
+    "why": "The figure of 20,000 families in 12 neighbourhoods was undated and a repeated search did not find it; the repeated cuts, one of them dated, were found."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "power cuts to the city’s wells over unpaid bills have left whole neighbourhoods dry, and in one outage the state sent water by tanker.",
+    "now": "power cuts to the city’s wells over unpaid bills have left whole neighbourhoods dry.",
+    "why": "The tanker deliveries rested on one undated search result."
+   },
+   {
+    "field": "history.history.3",
+    "was": "The toll road from Mexico City opened in 1952, language schools followed, and after the 1985 earthquake",
+    "now": "The toll road from Mexico City opened in 1952, the city’s Spanish-language schools drew foreign students, and after the 1985 earthquake",
+    "why": "The source names the schools but does not say they came after the road."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 30 °C in March and 31 °C in April and May,",
+    "now": "Jacarandas flower in the city as the heat builds. Afternoons average about 30 °C in March and 31 °C in April and May,",
+    "why": "Restored: a report on spring in Cuernavaca itself names its jacarandas, which flower from February to April."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "11a equiv.",
+    "now": "11a equivalent (estimate)",
+    "why": "Same wording in both hardiness fields."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": ", and in June 2019 an overflowing ravine affected 45 homes in Santa Martha",
+    "why": "A second event with the same count of 45 homes could not be found again; the repeated reports tie 45 homes to August 2025."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "In September 2024 a cemetery wall collapsed onto houses near the same area",
+    "why": "Search snippet that could not be found again, on a safety matter."
+   },
+   {
+    "field": "place.summaryImmersive / profile.deepSections[2]",
+    "claim": "Some neighbourhoods get piped water only by rota",
+    "why": "Water-supply fact from a snippet that could not be found again."
+   }
+  ]
  }
 }

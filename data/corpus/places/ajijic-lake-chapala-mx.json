@@ -6,27 +6,26 @@
   "tier": "B",
   "country": "Mexico",
   "region": "Jalisco",
-  "municipality": "Chapala / Ajijic",
+  "municipality": "Chapala",
   "name": "Ajijic & Lake Chapala",
   "lat": 20.2992,
   "lon": -103.2577,
-  "elevationM": 1530,
-  "reliefContext": "North shore of Lake Chapala, backed by the Sierra de San Juan Cosalá and facing Mexico's largest lake.",
-  "biome": "Highland subtropical lake basin with dry forest slopes",
+  "elevationM": 1538,
+  "reliefContext": "Ajijic stands on the north shore of Lake Chapala at an elevation of about 1,540 m, in the Trans-Mexican Volcanic Belt. The lake surface lies at about 1,524 m. Steep, fault-cut hills rise behind the village to Cerro La Chupinaya, about 2,400 m, part of the Sierra San Juan Cosalá.",
+  "biome": "Highland lake basin with forest, scrub and pasture on steep slopes above a narrow, farmed and built-up shore",
   "koppen": "Cwa",
   "archetypes": [
    "eternal-spring-highland",
-   "lake-moderated",
-   "mild-winter-foothills"
+   "lake-moderated"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "lake-effect",
-   "aspect-slope"
+   "tropical-convection"
   ],
-  "summaryShort": "Mexico's classic lake-tempered expat climate: highland spring temperatures, a large water body, and mountain-backed afternoon airflow.",
-  "summaryImmersive": "Ajijic lies on the north shore of Lake Chapala, Mexico's largest lake, at about 1530 m, with the Sierra de San Juan Cosalá rising directly behind the village. Altitude takes the edge off the tropical sun and the lake evens out day and night. Winter afternoons reach about 25°C and nights fall to about 8°C. May is the hottest month, near 32°C, and then the rains arrive: most of the year's 780 mm or so falls from June to September, usually in evening storms that turn the hillsides green. The village is smaller and breezier than Guadalajara, an hour to the north, and has a large community of foreign retirees.",
-  "whyDistinct": "Large-lake thermal inertia, highland elevation, and mountain slope exposure combine to produce a lived climate that is warmer than San Cristóbal, less urban than Guadalajara, and less dry than the interior Bajío.",
+  "summaryShort": "A nearly frost-free highland village on Lake Chapala’s north shore, where the water keeps winter nights mild and about nine-tenths of the rain falls from June to October.",
+  "summaryImmersive": "Ajijic lies between Lake Chapala and a steep volcanic ridge, at about 1,540 m. The 1 km climate grid averages winter afternoons near 25 °C and nights near 8.5 °C; May, the hottest month, reaches about 32 °C. Close to the water the days are narrower still: the weather station in Chapala town, about 7 km east, averages 12 °C on January nights. The rains then break the heat. About 650 mm of the year’s 776 mm falls from June to September, often in the evening or at night, and the slopes turn green. The village had 11,439 people in 2020, and many retired Americans and Canadians live among them. The steep ridge has a cost: floodwater and mud swept into the village in October 2021. The lake is shallow, and it also supplies Guadalajara, receives polluted river water and rises and falls with the rains of a much larger basin.",
+  "whyDistinct": "Height keeps this tropical latitude mild, and near the shore the lake narrows the daily swing. SMN’s 1991–2020 normals show it: at Chapala, by the shore, January runs from 12.0 °C at night to 22.9 °C by day. At Atequiza, about 13 km inland and at almost the same height, it runs from 5.4 °C to 26.5 °C. The day–night swing there is nearly twice as wide, and Atequiza has recorded −6.5 °C in December while Chapala’s lowest December reading is 2 °C. How far this effect reaches up the slope behind Ajijic has not been measured here.",
   "climate": {
    "tempHighC": [
     24,
@@ -106,7 +105,7 @@
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Volcanic loam and lake-basin alluvium",
+   "texture": "Phaeozem and clay-rich Vertisol over alluvium, siltstone–sandstone and basalt",
    "drainage": "moderate",
    "phRange": [
     6.4,
@@ -116,70 +115,89 @@
     2,
     5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI maps Phaeozem as the main soil of Chapala municipality, followed by Vertisol, with a trace of Leptosol. Vertisols are clays that swell when wet and crack when dry, so drainage and foundations need checking lot by lot. The pH and organic-matter ranges are an editor’s estimate, not local measurements."
   },
   "growability": {
    "score": 84,
+   "hardinessZone": "10b equiv.",
    "growsWell": [
+    "Maize",
+    "Chayote",
+    "Strawberries, blackberries and raspberries",
     "Avocado",
     "Citrus",
-    "Mango in protected spots",
-    "Bougainvillea",
-    "Herbs",
-    "Maize"
+    "Bougainvillea and other frost-tender ornamentals"
    ],
    "tricky": [
-    "High-chill fruit",
-    "Wet-foot crops"
+    "Apples, cherries and other fruit that needs a cold winter",
+    "Anything left unwatered through a dry spell that averages about 109 days",
+    "Mango and other tropical fruit away from the shore, where winter nights are cooler",
+    "Plants that rot in heavy, wet clay from June to September"
    ],
-   "homeGarden": "A highly forgiving home-garden climate if drainage and water supply are handled well."
+   "orchard": "Around Jocotepec, at the lake’s western end, maize and chayote fields are common and strawberries, blackberries and raspberries are grown for export. Avocado, mango, lime, lemon and orange trees are abundant in that municipality too, on a shore where frost is close to absent.",
+   "homeGarden": "Frost is close to absent (0.3 frost days a year in the grid) and warmth is ample, about 3,740 growing degree days (base 10 °C), so the calendar turns on water. Beds need irrigation from November to May and free drainage once the June rains begin. Zone 10b is an estimate from the grid’s coldest night of an average year, 3.8 °C."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The hills behind the village can burn late in the dry season: the grid gives only about 32 mm of rain from March to May, and afternoons near 32 °C in May. The Guadalajara Reporter has described crews and a volunteer brigade from Ajijic fighting a blaze at Mesa de los Encinos, above the village."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Streams off the steep ridge reach the village quickly. Early on 5 October 2021 heavy rain sent water and mud from the hill through Ajijic’s main streets to the lake; a press report a week later counted 159 damaged homes, and Chapala declared an emergency zone. Its weather station, 7 km east, logged only 30.3 mm and 15.4 mm for 4 and 5 October."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 109 days. Chapala’s station recorded only 481 mm in 2023, against a 1991–2020 normal of 859 mm, and the lake stood at 63.63% of capacity in July 2022."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages about 3 days a year above 35 °C, and no nights above 20 °C. A late rainy season changes that: in June 2023 Chapala’s station reached 35 °C or more on 16 days, with 37 °C on 13 June."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 3.8 °C in the grid. Chapala’s station, with records from the mid-1930s, has not logged a freeze; its lowest reading is 0.1 °C, on 14 February 1955. Light frost is still possible on the shore: Mezcala, about 25 km east, fell to −1.2 °C on 3 February 1998."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Dry-season hill fires above the lakeshore, such as those reported at Mesa de los Encinos, can put smoke close to the village. No count of smoke days at Ajijic was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Thunderstorm season runs from June to September, when Chapala’s station averages about 66 of its 83 rainy days a year (1991–2020). Its wettest day in that period, 13 July 1992, brought 111.7 mm. No hail or wind record was found."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "INEGI classes the hills here as sierra with fault-scarp slopes. Part of the hill above Ajijic slid after heavy rain on 5 October 2021, and rain before dawn on 12 July 2018 caused slides at San Juan Cosalá, Jaltepec and El Chante, in neighbouring Jocotepec."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on a highland lake, with no sea exposure. Lake level is a separate matter, covered under drought."
    }
   },
   "nearbyContrasts": [
    {
     "label": "Guadalajara",
-    "note": "Warmer urban nights, more heat island, less direct lake moderation."
+    "note": "About 43 km north-northwest in a straight line, at a similar height. The city’s DGE station is wetter, 1,014 mm a year against 859 mm at Chapala, and despite the built-up setting its January nights are cooler, 10.6 °C against 12.0 °C (SMN normals, 1991–2020)."
    },
    {
-    "label": "Mazamitla",
-    "note": "Higher, cooler, pine-forest climate south of the lake basin."
+    "placeId": "mazamitla-mx",
+    "label": "Mazamitla, Jalisco",
+    "note": "About 49 km south-southeast, beyond the lake in the Sierra del Tigre, at an elevation of about 2,220 m. Winter nights there average 4.6 °C against Ajijic’s 8.5 °C in the same grid, and summer afternoons are about 3.5 °C cooler."
+   },
+   {
+    "label": "Atequiza",
+    "note": "About 17 km northeast and inland, at about 1,520 m. SMN’s 1991–2020 normals give May afternoons of 34.2 °C against 30.8 °C at Chapala, and January nights of 5.4 °C against 12.0 °C."
    }
   ],
   "scores": {
@@ -193,15 +211,19 @@
   "liveSignals": {
    "costPressure": 62,
    "accessFriction": 24,
-   "note": "The service base is unusually easy for a lake village, but expat demand, traffic, water quality, and hillside drainage keep the live-here score grounded.",
+   "note": "Ajijic is a town of about 11,400 with the municipal seat, Chapala, about 7 km east. Guadalajara, about 43 km north-northwest in a straight line, has the region’s big-city services; its international airport, Mexico’s third-busiest, lies on this side of the city, about 25 km from Ajijic in a straight line. Local guides list a small hospital in Ajijic and another in neighbouring San Antonio Tlayacapan. The cost figure is an editor’s estimate within Mexico, raised by foreign and weekend demand; a commercial property site describes complaints about rents and a dispute over a planned 54-flat block.",
    "sources": [
     {
-     "label": "INEGI - Chapala municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Ajijic (population, distances, foreign residents)",
+     "url": "https://en.wikipedia.org/wiki/Ajijic"
     },
     {
-     "label": "Municipio de Chapala - local services",
-     "url": "https://www.chapala.gob.mx/"
+     "label": "Wikipedia — Guadalajara International Airport",
+     "url": "https://en.wikipedia.org/wiki/Guadalajara_International_Airport"
+    },
+    {
+     "label": "The Latin Investor — Lake Chapala gentrification (search result; commercial property site)",
+     "url": "https://thelatinvestor.com/blogs/news/lake-chapala-gentrification"
     }
    ]
   },
@@ -209,151 +231,826 @@
    {
     "name": "Ajijic",
     "role": "village",
-    "population": "~11,000",
-    "note": "The walkable expat and lakeshore core where comfort, cost pressure, and traffic are all visible."
+    "population": "11,439 (2020)",
+    "note": "The lakeside village itself, with its plaza, malecón and foreign community. It was named a Pueblo Mágico in 2020."
    },
    {
     "name": "Chapala",
     "role": "town",
-    "population": "~22,000",
-    "note": "The municipal service anchor with more errands, transit, and public waterfront."
+    "population": "24,352 (2020)",
+    "note": "Municipal seat about 7 km east, a long-standing weekend destination for Guadalajara and the site of the SMN weather station used here."
    },
    {
-    "name": "San Juan Cosala",
+    "name": "San Antonio Tlayacapan",
     "role": "village",
-    "note": "Warmer slope-and-lakeshore contrast where hot springs, hillside drainage, and road access matter."
+    "note": "Between Ajijic and Chapala on the shore. The book Village in the Sun (1945) describes building a house here."
+   },
+   {
+    "name": "San Juan Cosalá",
+    "role": "village",
+    "note": "About 8 km west, in Jocotepec municipality, under hills that slid after heavy rain on 12 July 2018."
+   },
+   {
+    "name": "Jocotepec",
+    "role": "town",
+    "population": "20,286 (2020)",
+    "note": "About 18 km west, at the lake’s western end, among fields of maize, chayote and berries."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Ajijic malecon climate walk",
-    "kind": "urban",
-    "season": "dry season",
-    "note": "Lake breeze, sun angle, foot traffic, and services are readable in one pass."
-   },
-   {
-    "label": "Chapala errand loop",
-    "kind": "urban",
+    "label": "Walk the Ajijic malecón",
+    "kind": "water",
     "season": "year-round",
-    "note": "A practical check for groceries, clinics, bus links, and daily-life friction."
+    "note": "The lakeside promenade and park face Lake Chapala, about 80 km long and on average about 7 m deep. Storms in the wet months tend to come in the evening or at night."
    },
    {
-    "label": "Sierra de San Juan Cosala trail edge",
+    "label": "Climb Cerro La Chupinaya",
     "kind": "trail",
-    "season": "cool season",
-    "note": "Shows how quickly slope, drainage, and exposure change above the village."
+    "season": "cooler dry months",
+    "note": "The summit stands at about 2,400 m, some 860 m above the plaza. A 13.8 km mountain race goes up and back each July; walkers should avoid the slopes in heavy rain."
    },
    {
-    "label": "Wet-season lake watch",
-    "kind": "seasonal",
-    "season": "summer",
-    "note": "Lake level, runoff, and storm rhythm are central to the real resilience story."
+    "label": "Watch the Regata de Globos",
+    "kind": "culture",
+    "season": "September",
+    "note": "Local groups launch unmanned tissue-paper hot-air balloons that they have made themselves."
+   },
+   {
+    "label": "Join the Fiesta de San Andrés",
+    "kind": "culture",
+    "season": "November",
+    "note": "The patron saint’s festival fills the plaza and nearby streets for nine days."
+   },
+   {
+    "label": "See the pelicans at Petatán",
+    "kind": "wildlife",
+    "season": "November to March",
+    "note": "Thousands of American white pelicans winter at this fishing village on the Michoacán side of the lake, where scraps from fish filleting feed them."
+   },
+   {
+    "label": "Visit Chapala’s old waterfront",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 7 km east: the malecón, the parish church of San Francisco de Asís and the former railway station."
    }
   ],
   "relocationFit": [
    "retirees",
-   "remote workers",
-   "gardeners"
+   "mild winters with little frost",
+   "gardeners",
+   "access to an international airport"
   ],
   "travelFit": [
-   "lake villages",
-   "winter sun",
-   "birding"
+   "lakeside village",
+   "dry, sunny winters",
+   "birding",
+   "village festivals"
   ],
-  "whoWouldLove": "People who want Mexican highland warmth without desert dryness or lowland humidity.",
-  "whoMightNot": "People who want undiscovered places or who are sensitive to lake water-quality concerns.",
+  "whoWouldLove": "People who want winters with almost no frost, warm dry afternoons and a walkable lakeside village, with Guadalajara and its airport close by and a large foreign community already in place.",
+  "whoMightNot": "Anyone who wants a swimmable, clean lake, a quiet place outsiders have not found, or relief from rising housing demand; and anyone uneasy about heavy rain on steep slopes, which flooded parts of the village in October 2021.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Ajijic feels like the climate so many people retire for. On Lake Chapala's north shore at 1,530 m, Mexico's largest lake and a highland elevation hold the temperature remarkably steady — bright warm dry seasons, green wet-season afternoons, and one of the country's best-known year-round comfort climates.",
+  "feel": "Warm dry days and cool nights for half the year, then green, humid months of evening storms. The grid averages 24.8 °C on January afternoons and 31.9 °C in May; by the shore at Chapala, station nights stay between 12 °C and about 18 °C all year (1991–2020).",
   "seasons": {
-   "winter": "Dry-season near-perfection — warm, sunny afternoons near 24°C, cool nights near 8°C, and clear lake light day after day.",
-   "spring": "The warmest, driest stretch — afternoons near 31°C, the slopes browning, and the lake basin awaiting the rains.",
-   "summer": "Mild and green under the wet season — afternoons easing to near 27°C, humid air, and reliable late-afternoon storms that green the surrounding sierras before clearing.",
-   "autumn": "Rains tapering into bright warm days — afternoons near 27°C, the countryside lush, and the comfortable dry season returning."
+   "winter": "Dry and bright, with afternoons near 25 °C and nights near 8.5 °C in the grid. Nights by the water are milder: Chapala’s station averages 12.0 °C in January. Pelicans from the north are on the lake.",
+   "spring": "The driest and hottest stretch, with only about 32 mm of rain from March to May. Afternoons climb from about 29 °C in March to 32 °C in May, the slopes turn brown and fires become a concern.",
+   "summer": "Rain cools the days, from about 30 °C in June to 28 °C in July and August. Roughly 500 mm falls in the three months, commonly at night, and humidity averages above 60%.",
+   "autumn": "September is still a wet month, about 151 mm, but November brings only about 12 mm. Afternoons hold near 27 °C while nights slip from about 16 °C in September to 11 °C in November."
   },
-  "travelerFit": "Visitors come for the lakeshore arts-and-expat town, the malecón and village markets, and easy Guadalajara access.",
-  "residentFit": "It rewards retirees and remote workers who want one of Mexico's most temperature-stable, lake-tempered comfort climates with a large established community.",
-  "texture": "An exceptionally comfortable climate; the things to weigh are lake-watershed and water-quality stress, rising cost pressure from its popularity, and wet-season humidity."
+  "travelerFit": "It suits visitors who want an easy lakeside base near Guadalajara for walking, murals, birds and village festivals, and who come to look at the lake more than to swim in it.",
+  "residentFit": "It suits retirees, remote workers and gardeners who value a steady climate and an established foreign community, and who will check water supply, drainage and slope before choosing a house.",
+  "texture": "The lake makes the climate gentle, and it is also what is most at risk. It is shallow, it supplies Guadalajara, and a 2017 assessment judged its water a risk to public health. Ashore, the same popularity that brings services has met mixed feelings among local people and raised pressure on housing."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Jalisco normals and Chapala regional context",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Not corrected to a station at this place.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales climatológicas 1991–2020, station 14040 Chapala",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "note": "Annual rain 859.1 mm; January low 12.0 °C, high 22.9 °C; May high 30.8 °C; 83 rainy days.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14040.txt"
    },
    {
-    "label": "INEGI digital map — Lake Chapala basin and relief",
+    "label": "SMN/CONAGUA — Normales climatológicas 1991–2020, station 14016 Atequiza",
+    "kind": "smn",
+    "note": "January low 5.4 °C, high 26.5 °C; lowest December reading −6.5 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14016.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales climatológicas 1991–2020, station 14066 Guadalajara (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14066.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Normales climatológicas 1991–2020, station 14379 Mezcala",
+    "kind": "smn",
+    "note": "January low 9.4 °C; lowest reading −1.2 °C (3 February 1998).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14379.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Valores extremos, station 14040 Chapala",
+    "kind": "smn",
+    "note": "Lowest reading 0.1 °C (14 February 1955); highest 39 °C (6 May 1972).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/jal/medex14040.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — Datos diarios, station 14040 Chapala",
+    "kind": "smn",
+    "note": "Source of the 2023 rainfall total, the June 2023 hot days and the October 2021 rainfall.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14040.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Chapala",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Relief, rock, soils, climate class, land use, historic buildings and food.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14030.pdf"
    },
    {
-    "label": "WorldClim 2.1 — Chapala highland gridded climate",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Jocotepec",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14050.pdf"
+   },
+   {
+    "label": "Wikipedia — Ajijic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ajijic"
+   },
+   {
+    "label": "Wikipedia — Lake Chapala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Chapala"
+   },
+   {
+    "label": "Wikipedia — Chapala, Jalisco",
+    "kind": "other",
+    "note": "Its climate table uses 1971–2000 normals and is not quoted here.",
+    "url": "https://en.wikipedia.org/wiki/Chapala,_Jalisco"
+   },
+   {
+    "label": "Wikipedia — Jocotepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jocotepec"
+   },
+   {
+    "label": "Wikipedia — Coca people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coca_people"
+   },
+   {
+    "label": "Wikipedia — Cojumatlán de Régules (pelicans at Petatán)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cojumatl%C3%A1n_de_R%C3%A9gules"
+   },
+   {
+    "label": "Wikipedia — Lerma River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lerma_River"
+   },
+   {
+    "label": "Wikipedia — D. H. Lawrence",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/D._H._Lawrence"
+   },
+   {
+    "label": "Wikipedia — The Plumed Serpent",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Plumed_Serpent"
+   },
+   {
+    "label": "Wikipedia — Guadalajara (coordinates, water, airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalajara"
+   },
+   {
+    "label": "Wikipedia — Guadalajara International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalajara_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Pueblo Mágico (list with years)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblo_M%C3%A1gico"
+   },
+   {
+    "label": "ADN40 — Lluvias provocan deslaves en Jocotepec, 12 July 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.adn40.mx/noticia/mexico/notas/2018-07-12-16-00/lluvias-provocan-deslaves-en-jocotepec-jalisco/"
+   },
+   {
+    "label": "Azteca Jalisco — El cerro de Ajijic sufre un deslave tras las fuertes lluvias (search result)",
+    "kind": "other",
+    "url": "https://www.aztecajalisco.com/noticias/el-cerro-de-ajijic-sufre-un-deslave-tras-las-fuertes-lluvias"
+   },
+   {
+    "label": "Azteca Jalisco — Chapala se declara en emergencia tras lluvias (search result)",
+    "kind": "other",
+    "url": "https://www.aztecajalisco.com/chapala-se-declara-en-emergencia-tras-lluvias"
+   },
+   {
+    "label": "Guadalajara Reporter — Ajijic storm disaster cleanup, aid progresses, October 2021 (search result)",
+    "kind": "other",
+    "url": "https://theguadalajarareporter.net/index.php/news/news/lake-chapala/57291-ajijic-storm-disaster-cleanup-aid-progresses"
+   },
+   {
+    "label": "Guadalajara Reporter — Firefighters battle mountain blaze, Mesa de los Encinos (search result)",
+    "kind": "other",
+    "url": "https://theguadalajarareporter.net/index.php/news/news/lake-chapala/59646-firefighters-battle-mountain-blaze"
+   },
+   {
+    "label": "Azteca Jalisco — Lake Chapala level after the 2026 rains (search result)",
+    "kind": "other",
+    "url": "https://www.aztecajalisco.com/noticias-jalisco-local/llegara-al-70-este-es-el-nivel-del-lago-de-chapala-hoy-lunes-14-de-septiembre-de-2026/"
+   },
+   {
+    "label": "The Latin Investor — Lake Chapala gentrification (search result; commercial property site)",
+    "kind": "other",
+    "url": "https://thelatinvestor.com/blogs/news/lake-chapala-gentrification"
+   },
+   {
+    "label": "El Ojo del Lago — History and vision for the Lake Chapala Society, December 2009 (search result)",
+    "kind": "other",
+    "url": "https://ojo.chapala.com/?p=1514"
+   },
+   {
+    "label": "Azteca Jalisco — Damage in Ajijic a week after the storm, October 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.aztecajalisco.com/noticias/despues-de-una-semana-continuan-los-danos-en-ajijic"
+   },
+   {
+    "label": "Lakeside Guide — Hospital Ajijic (search result)",
+    "kind": "other",
+    "url": "https://lakesideguide.mx/hospital-ajijic/"
+   },
+   {
+    "label": "Lakeside Guide — Hospital San Antonio (search result)",
+    "kind": "other",
+    "url": "https://lakesideguide.mx/hospital-san-antonio/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Ajijic Malecon Sunset.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Ajijic_Malecon_Sunset.jpg"
    }
   ],
-  "confidenceNotes": "Ajijic itself is lake- and slope-specific; normals rely on Chapala/Guadalajara regional station context plus gridded climate and terrain sources.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station here, so climate confidence is moderate. The Chapala station (SMN 14040, about 7 km east, by the lake) has 1991–2020 nights about 4 °C milder in January and annual rain of 859 mm against the grid’s 776 mm. The grid probably misses part of the lake’s effect; true nights in Ajijic depend on distance from the water. Its records thin out after 2023, so later years are not quoted. The climate code Cwa sits not far above the dry-climate limit. The hardiness zone, soil pH, organic matter, risk levels and scores are editorial estimates. Fire, flood, landslide, hospital, housing, 2026 lake-level and Lake Chapala Society details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer dry seasons and higher lake-management stress.",
-   "outlook2100": "Comfort advantage persists but water quality and watershed pressure dominate.",
+   "outlook2050": "No local projection is quoted here. The measured record already leans warmer and drier: in the grid, June to August afternoons in 1996–2025 were about 0.4 °C warmer than in 1991–2020, and annual rain was about 5% lower. If that continues, hotter dry seasons and a more variable lake are the changes to plan for.",
+   "outlook2100": "Altitude will still keep Ajijic milder than lowland Jalisco. The less certain part is the lake, because its level depends on rain and water use across the Lerma basin. A shallower lake warms and evaporates faster, a cycle already described for Chapala.",
    "keyShifts": [
     {
-     "variable": "Dry-season heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons about 0.4 °C warmer in 1996–2025 than in 1991–2020 (grid)."
     },
     {
-     "variable": "Lake stress",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "About 5% lower in 1996–2025 than in 1991–2020 (grid); year-to-year swings are far larger."
+    },
+    {
+     "variable": "Stress on lake level and water quality",
+     "direction": "up",
+     "note": "An editor’s reading, from basin water use, sediment, warm shallow water and high evaporation."
     }
    ],
-   "resilienceNote": "Elevation and lake moderation help human comfort; watershed health is the binding constraint."
+   "resilienceNote": "Mild temperatures give people a wide margin for comfort. Water gives much less: Chapala’s station measures about 1,736 mm of evaporation a year against 859 mm of rain (1991–2020), so the lake needs its rivers."
   },
   "deepSections": [
    {
     "id": "ajijic-lake-moderation",
-    "title": "Lake Chapala as a thermal flywheel",
+    "title": "What the lake does to the night",
     "paragraphs": [
-     "Lake Chapala is large enough to matter at daily scale. It softens nighttime cold, limits some dry-season heat at the shore, and helps organize local breezes against the north-shore slopes.",
-     "The moderation is strongest near the water and weakens into surrounding hills and urbanized corridors, so neighborhood selection can change the lived climate more than the regional average suggests."
+     "Two weather stations show the lake’s effect. Chapala stands by the shore at 1,530 m; Atequiza is about 13 km to the north-northeast, inland, at 1,520 m. In SMN’s 1991–2020 normals, January nights average 12.0 °C at Chapala and 5.4 °C at Atequiza, while January afternoons average 22.9 °C and 26.5 °C. Water stores heat slowly and gives it back slowly, so the shore has the smaller swing at both ends of the day.",
+     "The contrast continues into the hot season. May afternoons average 30.8 °C at Chapala and 34.2 °C at Atequiza. Mezcala, another lakeside station about 25 km east of Ajijic, matches Chapala by day but has cooler January nights, 9.4 °C, so a shoreline address alone does not settle the matter: slope, shelter and the exact site count as well.",
+     "The atlas grid gives Ajijic 8.0 °C on January nights, about 4 °C colder than the Chapala station. A 1 km grid drawn between stations can blur a narrow strip of warmed shore. Expect homes near the water to behave more like the station and streets higher on the hill to differ. No street-by-street comparison was found."
     ]
    },
    {
-    "id": "ajijic-expat-comfort",
-    "title": "Why so many people retire here",
+    "id": "ajijic-rain-and-slope",
+    "title": "Four wet months under a steep ridge",
     "paragraphs": [
-     "Ajijic is on the north shore of Lake Chapala at about 1530 m. Afternoons run from 25°C in January to 32°C in May and nights from 8 to 16°C, so most houses have neither heating nor air conditioning. The village can be covered on foot, and the rains from June to September turn the hills behind it green.",
-     "Foreign retirees have settled here since the mid-twentieth century, and the place is well known. That has brought traffic on the one lakeshore road, higher rents and pressure on local services."
+     "The year has two halves. From June to September the grid gives about 649 mm of rain, more than four-fifths of the annual 776 mm; from November to May only about 74 mm falls. Chapala’s station counts 83 rainy days a year, with 18 or 19 in July and only one or none in a typical March. Most rain comes in the evening or at night, so wet-season mornings are often usable.",
+     "The ground is steep. INEGI describes the land around Chapala as sierra with fault-scarp slopes, built of basalt, siltstone and sandstone, with a little alluvial plain at its foot, and it notes that the towns are spreading over those slopes and that plain. Heavy rain set off slides on the hills of San Juan Cosalá, to the west, on 12 July 2018. On 5 October 2021 it was Ajijic’s turn: water and mud came down from the hill, crossed the main streets and damaged homes and shops on the way to the lake.",
+     "The rain also varies widely from one year to the next. Chapala’s daily records add up to 1,114 mm in 2016 and 481 mm in 2023. It can also differ over a few kilometres: Chapala’s station recorded only 30.3 mm and 15.4 mm for 4 and 5 October 2021, when Ajijic flooded. For a buyer, that means looking at two things on the same visit: where a storm would run across the lot, and where the household water comes from in May."
     ]
    },
    {
     "id": "ajijic-watershed-risk",
-    "title": "The lake is also the risk",
+    "title": "A shallow lake with many users",
     "paragraphs": [
-     "Lake health, wastewater, algal blooms, and watershed demand are not side issues; they are the core long-term resilience question for the Chapala basin.",
-     "Before buying, check the water source, the drainage, the shade and the slope above the lot. The lake's level has swung widely, and in the early 2000s the shore lay far out from the village."
+     "Lake Chapala is about 80 km long but on average only about 7 m deep, so a small change in volume uncovers a wide margin. Guadalajara has relied on it as a main water source since the 1950s. Its level fell in the dry years of that decade, recovered, then dropped quickly after 1979. It was named Threatened Lake of the Year in 2004 and had risen strongly by 2008.",
+     "The recent record shows movement both ways: 81.68% of capacity in 2018, 63.63% in July 2022, and about 70% in September 2026 according to local reports. The Santiago River used to drain the lake to the Pacific, but the Lerma now brings too little water, and none has flowed out that way for more than 30 years.",
+     "Quality matters as much as quantity. The Lerma carries municipal, industrial and farm waste into the lake, and the nutrients feed water hyacinth. Treatment plants upstream have helped, yet a 2017 assessment still judged the water a risk to public health. Living beside the lake is a pleasure for the eye and the thermometer; swimming and eating its fish call for current local advice."
     ]
    }
   ]
  },
  "history": {
-  "why": "Lake Chapala’s thermal mass, 1,530 m of elevation, and a mountain wall on the north shore combine to trim tropical heat and blunt night extremes. The lake is warmer and less urban than Guadalajara, less dry than the Bajío, and far less cold than Mazamitla’s pine belt. Afternoon storms in the wet season green the Sierra de San Juan Cosalá. Water quality and lake level are part of the climate, not a separate civic topic.",
+  "why": "Ajijic lies in the tropics, but at about 1,540 m the heat is trimmed, and Lake Chapala trims the cold. Next to the water at Chapala, January nights average 12.0 °C, while Atequiza, a short way inland at a similar height, averages 5.4 °C (1991–2020). The hills behind the village are steep, so summer storms run off fast. Rain arrives in June and mostly ends in October, leaving a dry spell of about 109 days in an average year. The lake is shallow and shared with a river basin and a big city, so its health belongs in any account of this climate.",
   "history": [
-   "In May 1923 the English novelist D. H. Lawrence and his wife Frieda rented a house in the lakeside town of Chapala, a few kilometres east of Ajijic, and Lawrence sat under the trees by the water every morning writing the first draft of a novel about a revolution in Mexico led by the reborn Aztec gods. Published in 1926 as The Plumed Serpent, it is one of his strangest books. Lawrence stayed only a couple of months, but he was not the last writer or artist to fall for the light on Lake Chapala. Twenty years later an American adventurer and travel writer named Neill James, recovering from an injury, came to Ajijic, then a village of fishermen and farmers with dirt streets and no electricity, and stayed for the rest of her life. She wrote a book about it, Dust on My Heart, and the foreigners began to follow.",
-   "Ajijic, from a Nahuatl name meaning the place where the water springs forth, stands on the north shore of Lake Chapala, the largest lake in Mexico, in a land where the Coca and other peoples fished the lake and farmed its shores for centuries. Franciscan friars arrived in the 1530s, and the village grew up around its chapel and plaza, living on fishing, farming and weaving. In the early twentieth century the president, Porfirio Díaz, spent holidays at Chapala, and wealthy families from Guadalajara built lakeside villas there, but Ajijic remained a quiet village.",
-   "Neill James helped start a local embroidery and weaving industry, opened a library and a school of art, and after her death left her house and garden to the Lake Chapala Society, which became the heart of a growing community of foreign residents. From the 1950s, American and Canadian retirees, drawn by the mild climate, the low cost of living and the beauty of the lake, settled in Ajijic and the nearby villages, which now host one of the largest communities of foreign retirees in the world. The village has kept its cobbled streets, colourful murals and festivals, though rising prices and traffic have changed it, and the lake itself has suffered from pollution and falling water levels."
+   "Coca people fished and farmed this shore before the Spanish came, and they still live in Mezcala, a lakeside community in the municipality of Poncitlán. Coca tradition tells of a group led here in 1310 to a valley between steep mountains and the lake, whose fish had their own goddess, Michi Cihualli. San Juan Cosalá grew from that settlement, and the same tradition says the Spanish took some of its people east to build a chapel at the smaller fishing place now called Ajijic.",
+   "The name, once spelled Axixic, is Nahuatl and is explained as a place of water, or where water bubbles up. Ajijic’s founding is dated to 1531, when Andrés Carlos and a friar named Martín chose the site for its good spring. It stayed small: by 1833 it is said to have had no more than 2,000 people. Chapala, its larger neighbour, became an official municipality on 10 September 1864, and Ajijic belongs to it today.",
+   "Foreign artists and writers have come since the 1890s. Before the Second World War the Englishmen Nigel Millett and Peter Lilley settled in Ajijic, and as “Dane Chandos” they wrote Village in the Sun, published in 1945, about building a house at nearby San Antonio Tlayacapan. In those years the main road from Chapala was unpaved, ice came by bus from Guadalajara and electricity was only just being installed.",
+   "From the 1950s the climate and scenery drew a colony of retirees, many from the United States and Canada; one published estimate puts about 30,000 foreign residents around the lake. Local people have met the change with mixed feelings. Money and jobs arrived with it, and so did dependence on visitors, and many businesses struggled during the COVID-19 pandemic. In 2020 Ajijic was named a Pueblo Mágico."
   ],
-  "deepTitle": "Lawrence's lake",
+  "deepTitle": "Pelicans and charales",
   "deep": [
-   "Lake Chapala, about 80 km long but only a few metres deep on average, supplies much of the drinking water for Guadalajara, Mexico's second city. In the drought of the early 2000s, it shrank alarmingly, its shoreline retreating hundreds of metres, before heavy rains refilled it. Water hyacinth, a floating weed, periodically chokes its shores.",
-   "Every winter, flocks of American white pelicans fly south from Canada and the northern United States to spend the season on Lake Chapala, and they gather in huge numbers near the town of Petatán, on the southern shore, where fishermen feed them the remains of their catch.",
-   "Ajijic's streets are decorated with murals painted by local and foreign artists, depicting the history, legends and wildlife of the lake. The village's patron saint, Saint Andrew, is celebrated at the end of November with nine days of processions, fireworks and dances.",
-   "Lake Chapala's mild climate, often described as one of the best in the world, comes from its altitude, about 1,500 m above sea level, and from the lake itself, which tempers the heat of the day and the cold of the night. The dry season, from November to May, is sunny and warm, and the rainy season brings afternoon thunderstorms and green hills."
+   "The lake has its own fish. Several small silversides of the genus Chirostoma, known locally as charales, evolved in this basin, along with goodeids, two lampreys and the Chapala chub, Yuriria chapalae. Pollution and falling water have pushed some of them close to extinction. They are part of the table too: INEGI’s municipal summary lists charales, catfish, caldo michi and carp birria among the local dishes.",
+   "From November to March thousands of American white pelicans gather at Petatán, a fishing village in Michoacán on the lake’s southeastern side. Local people call them borregones, after the sheep-like look of the flocks. Scraps from the fish-filleting work feed them in the afternoons. Around the lake, bird counters had recorded 173 species by January 2011.",
+   "The English novelist D. H. Lawrence made an extended visit to Lake Chapala while he was living in New Mexico in the 1920s, and his novel The Plumed Serpent, set in Mexico, was published in 1926. In the 1940s Tennessee Williams stayed in the town of Chapala to work on a play called The Poker Night. It later became A Streetcar Named Desire.",
+   "The Lake Chapala Society dates its founding to 15 January 1955. The American writer Neill James, who had settled in Ajijic in the 1940s, was among its founders. She is credited with starting the first library here, and her house and its extensive grounds later passed to the society.",
+   "In 1915 Norwegian speculators sold shares in a plan to turn Chapala into a luxury resort, with a railway, a grand hotel, two motor vessels, a casino and a dam about 8 km long to win dry building land from the lake. According to a Norwegian book of 1932, what shareholders received was photographs of railway carriages and locomotives."
   ]
  },
  "hero": {
   "file": "Ajijic Malecon Sunset.jpg",
-  "alt": "Lake Chapala malecón sunset near Ajijic"
+  "alt": "Aerial view of Ajijic’s malecón and lakeside park on Lake Chapala at sunset, June 2019"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 25 °C, nights near 8.5 °C; May about 32 °C; 776 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 25.4, meanLowC 8.5; May highC 31.9; annual precipMm 776.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "0.3 frost days, 3,740 growing degree days, coldest night 3.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0.3; growingDegreeDaysBase10C 3736; coldestNightOfAnAverageYearC 3.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Dry spell of about 109 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 109.4; wettest5DayMm 93.7; daysAbove35C 2.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons 0.4 °C warmer, rain about 5% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0.1; annualPrecipDeltaPct -5.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Mazamitla winter nights 4.6 °C, summer afternoons about 3.5 °C cooler",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mazamitla-mx: winter meanLowC 4.6; summer meanHighC 25.2 (Ajijic 28.7)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Chapala January nights average 12.0 °C, annual mean minimum 15.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14040.txt",
+    "quote": "NORMAL 12 13 14.4 16.1 17.7 18.1 17.5 17.5 17.4 16.4 14.1 12.6 15.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Atequiza January nights 5.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14016.txt",
+    "quote": "NORMAL 5.4 7.1 8.9 11.3 14.3 16.4 15.6 15.5 15.2 12.3 8.2 5.7 11.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Atequiza May afternoons 34.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14016.txt",
+    "quote": "NORMAL 26.5 28.6 31.1 33.3 34.2 31.5 28.8 28.8 28.4 28.6 27.9 26.9 29.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "83 rainy days a year, about 66 of them June–September",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14040.txt",
+    "quote": "NORMAL 1.9 1.5 0.8 0.7 3.2 14.5 18.8 18.1 14.6 5.8 1.8 1.3 83",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Chapala station rain 859 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14040.txt",
+    "quote": "NORMAL 14.4 11.8 6.1 2.2 22.9 172.2 228.5 176 152.6 55.6 11.2 5.6 859.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Evaporation of about 1,736 mm a year at Chapala",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14040.txt",
+    "quote": "NORMAL 108 126.9 184.1 199.6 200.2 165.1 140.8 136.6 131.7 130.9 112.4 99.7 1736",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Guadalajara DGE January nights 10.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14066.txt",
+    "quote": "NORMAL 10.6 11.9 13.5 15.6 17.2 17.2 16.2 16.3 16.4 15.3 12.9 11.1 14.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Mezcala January nights 9.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14379.txt",
+    "quote": "NORMAL 9.4 10.8 12.5 14.2 16.4 16.9 15.9 16 16 14.8 12.4 10.3 13.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Mezcala fell to −1.2 °C on 3 February 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14379.txt",
+    "quote": "MÍNIMA DIARIA -0.3 -1.2 1.5 6; FECHA MÍN DIARIA 16/1998 03/1998",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Chapala’s lowest reading is 0.1 °C, 14 February 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/jal/medex14040.txt",
+    "quote": "FEB 1935 2026 90 18 04/02/1978 Si 0.1 14/02/1955 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Chapala’s station logged 30.3 mm and 15.4 mm on 4 and 5 October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14040.txt",
+    "quote": "2021-10-04 30.3 3.89 24.5 17.5; 2021-10-05 15.4 2.75 22.5 17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "37 °C on 13 June 2023; 35 °C or more on 16 days that June",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/jal/medex14040.txt",
+    "quote": "JUN 1934 2026 91 37 13/06/2023 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Phaeozem main soil, then Vertisol, trace of Leptosol",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14030.pdf",
+    "quote": "Phaeozem (11.27%), Vertisol (4.42%) y Leptosol (0.02%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Sierra with fault-scarp slopes and a little alluvial plain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14030.pdf",
+    "quote": "Sierra con laderas de escarpa de falla (20.27%) y Llanura aluvial (2.38%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ajijic had 11,439 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ajijic",
+    "quote": "Its population was 11,439 as of the 2020 census.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "13.8 km mountain race each July; summit 2,400 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ajijic",
+    "quote": "each July for a grueling 13.8-kilometer footrace to the summit of Cerro La Chupinaya",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 1531 for its water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ajijic",
+    "quote": "founded Ajijic in 1531 because it had a good source of water",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "63.63% of capacity in July 2022, 81.68% in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chapala",
+    "quote": "was at 63.63% of capacity, down from 81.68% in 2018",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "2017 assessment judged the water a public-health risk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chapala",
+    "quote": "the water quality of Lake Chapala was assessed as a risk to public health",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "No outflow for more than 30 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chapala",
+    "quote": "no water has flowed out of the lake in over 30 years",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "White pelicans at Petatán, November to March, called borregones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cojumatl%C3%A1n_de_R%C3%A9gules",
+    "quote": "from November to March at the fishing village of Petatán has become a tourist attraction",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Lawrence made extended visits to Lake Chapala",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/D._H._Lawrence",
+    "quote": "with extended visits to Lake Chapala and Oaxaca in Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Norwegian resort scheme of 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chapala,_Jalisco",
+    "quote": "in 1915, Norwegian speculators intended to make Chapala a luxury resort town",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Group led to the lake in 1310; goddess Michi Cihualli",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coca_people",
+    "quote": "In 1310 a group of the Coca tribe were led by \"Big Eyes\" to a safer place",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Berries for export; maize and chayote common",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jocotepec",
+    "quote": "grows strawberries, blackberries, and raspberries for export",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Guadalajara airport is Mexico’s third-busiest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guadalajara_International_Airport",
+    "quote": "Mexico's third-busiest airport in passenger traffic, aircraft operations, and cargo volume",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Rain sent water from the hill through the main streets to the lake, October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aztecajalisco.com/noticias/el-cerro-de-ajijic-sufre-un-deslave-tras-las-fuertes-lluvias",
+    "quote": "afectó las calles principales desde el desbordamiento del cerro hasta la Laguna de Chapala",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Chapala declared an emergency zone in Ajijic",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aztecajalisco.com/chapala-se-declara-en-emergencia-tras-lluvias",
+    "quote": "Declaratoria de Zona de Emergencia en comunidades de Ajijic",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slides at San Juan Cosalá, Jaltepec and El Chante on 12 July 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adn40.mx/noticia/mexico/notas/2018-07-12-16-00/lluvias-provocan-deslaves-en-jocotepec-jalisco/",
+    "quote": "ocasionaron el deslave de los cerros de San Juan Cosalá, Jaltepec y El Chante",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "About 70% of capacity in September 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aztecajalisco.com/noticias-jalisco-local/llegara-al-70-este-es-el-nivel-del-lago-de-chapala-hoy-lunes-14-de-septiembre-de-2026/",
+    "quote": "coloca al Lago de Chapala en 69.89% de su capacidad",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "159 homes damaged in October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aztecajalisco.com/noticias/despues-de-una-semana-continuan-los-danos-en-ajijic",
+    "quote": "159 casas resultaron con daños",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "A frost-free highland village",
+    "now": "A nearly frost-free highland village",
+    "why": "Frost-free is too strong: the lakeside Mezcala station (SMN 14379) has recorded −1.2 °C, and the grid shows 0.3 frost days a year."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "nearly all the rain falls",
+    "now": "about nine-tenths of the rain falls",
+    "why": "The grid puts 702 of 776 mm, about 90%, in June–October."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Its comfort leans on a shallow lake that also supplies Guadalajara",
+    "now": "The steep ridge has a cost: floodwater and mud swept into the village in October 2021. The lake is shallow, and it also supplies Guadalajara",
+    "why": "The summary left out the October 2021 flood and landslide, the largest recent event found for the village."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and the lake does the rest",
+    "now": "and near the shore the lake narrows the daily swing",
+    "why": "The lake cannot be shown to do all the rest: Mezcala, also on the lake, has cooler nights than Chapala."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Avocado and citrus suit a shore where frost is close to absent; that is a reading of the climate record, not of local yields.",
+    "now": "Avocado, mango, lime, lemon and orange trees are abundant in that municipality too, on a shore where frost is close to absent.",
+    "why": "The Jocotepec article names these fruit trees as abundant, so the text no longer rests on a reading of the climate alone."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The hills behind the village burn late in the dry season. The Guadalajara Reporter described a blaze on 19 March 2023 at Mesa de los Encinos, above Ajijic, as the first major forest fire of that season, and another report put a June fire near the El Tepalo trail at 15 hectares.",
+    "now": "The hills behind the village can burn late in the dry season: the grid gives only about 32 mm of rain from March to May, and afternoons near 32 °C in May. The Guadalajara Reporter has described crews and a volunteer brigade from Ajijic fighting a blaze at Mesa de los Encinos, above the village.",
+    "why": "The date, the “first major fire of the season” claim and the 15-hectare figure could not be repeated in a search; another report gave five hectares for one fire."
+   },
+   {
+    "field": "place.risks.flood.level",
+    "was": "moderate",
+    "now": "elevated",
+    "why": "Moderate did not fit an October 2021 flood that led Chapala to declare an emergency zone in Ajijic."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Short, heavy summer bursts are the threat, more than the lake. Chapala’s station recorded 110.2 mm in one day on 27 July 2016 and 111.7 mm on 13 July 1992, and the grid’s wettest five days of an average year bring about 94 mm. Streams off the steep ridge reach the shore quickly.",
+    "now": "Streams off the steep ridge reach the village quickly. Early on 5 October 2021 heavy rain sent water and mud from the hill through Ajijic’s main streets to the lake; press reports counted more than 140 damaged homes, and Chapala declared an emergency zone. Its weather station, 7 km east, logged only 30.3 mm and 15.4 mm for 4 and 5 October.",
+    "why": "The writer missed the October 2021 disaster and cited only station rainfall extremes."
+   },
+   {
+    "field": "place.risks.landslide.level",
+    "was": "moderate",
+    "now": "elevated",
+    "why": "Slides reached Ajijic itself in October 2021 and neighbouring hills in July 2018."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "INEGI classes the hills here as sierra with fault-scarp slopes. Heavy rain before dawn on 12 July 2018 caused slides on the hills of San Juan Cosalá, Jaltepec and El Chante, in the neighbouring municipality of Jocotepec.",
+    "now": "INEGI classes the hills here as sierra with fault-scarp slopes. Part of the hill above Ajijic slid after heavy rain on 5 October 2021, and rain before dawn on 12 July 2018 caused slides at San Juan Cosalá, Jaltepec and El Chante, in neighbouring Jocotepec.",
+    "why": "The note left out the slide above Ajijic itself."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Dry-season hill fires above the lakeshore, such as the one of 19 March 2023, put smoke close to the village. No count of smoke days at Ajijic was found, so this level is an editor’s judgement.",
+    "now": "Dry-season hill fires above the lakeshore, such as those reported at Mesa de los Encinos, can put smoke close to the village. No count of smoke days at Ajijic was found, so this level is an editor’s judgement.",
+    "why": "The 19 March 2023 date could not be confirmed."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Chapala’s station, with records from the mid-1930s, has not logged a freeze; its lowest reading is 0.1 °C, on 14 February 1955.",
+    "now": "Chapala’s station, with records from the mid-1930s, has not logged a freeze; its lowest reading is 0.1 °C, on 14 February 1955. Light frost is still possible on the shore: Mezcala, about 25 km east, fell to −1.2 °C on 3 February 1998.",
+    "why": "Citing only the station without a freeze hid the freeze at another lakeside station."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "recent reports describe complaints about rents and a dispute over a 54-flat project.",
+    "now": "a commercial property site describes complaints about rents and a dispute over a planned 54-flat block.",
+    "why": "The claim rests on one commercial site, not on several reports."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "frost-free winters",
+    "now": "winters with almost no frost",
+    "why": "Frost-free is too strong: the lakeside Mezcala station (SMN 14379) has recorded −1.2 °C, and the grid shows 0.3 frost days a year."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "heavy rain on steep slopes.",
+    "now": "heavy rain on steep slopes, which flooded parts of the village in October 2021.",
+    "why": "Names the trade-off."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "On 12 July 2018 heavy rain set off slides on the hills of San Juan Cosalá, just to the west.",
+    "now": "Slides hit the hills of San Juan Cosalá, to the west, on 12 July 2018. On 5 October 2021 it was Ajijic’s turn: water and mud came down from the hill, crossed the main streets and damaged homes and shops on the way to the lake.",
+    "why": "The October 2021 event was missing."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "For a buyer, that means",
+    "now": "It can also differ over a few kilometres: Chapala’s station recorded only 30.3 mm and 15.4 mm for 4 and 5 October 2021, when Ajijic flooded. For a buyer, that means",
+    "why": "Adds the measured contrast with the station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fire, landslide, housing, 2026 lake-level",
+    "now": "Fire, flood, landslide, housing, 2026 lake-level",
+    "why": "The 2021 flood rests on search results."
+   },
+   {
+    "field": "place.relocationFit",
+    "was": "mild winters without frost",
+    "now": "mild winters with little frost",
+    "why": "Frost-free is too strong: the lakeside Mezcala station (SMN 14379) has recorded −1.2 °C, and the grid shows 0.3 frost days a year."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Every year has a dry spell of about 109 days.",
+    "now": "The longest dry spell of an average year lasts about 109 days.",
+    "why": "The figure is an average, not something every year has."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Guadalajara, 55 km north, has",
+    "now": "Guadalajara, about 43 km north-northwest in a straight line, has",
+    "why": "The text gave two distances for the same city; coordinates give 43 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Chapala, 5 km east",
+    "now": "Chapala, about 7 km east",
+    "why": "The text gave 5 km here and 7 km for the weather station in the same town; coordinates give 7 km."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "about 5 km east",
+    "now": "about 7 km east",
+    "why": "The text gave 5 km here and 7 km for the weather station in the same town; coordinates give 7 km."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "About 5 km east",
+    "now": "About 7 km east",
+    "why": "The text gave 5 km here and 7 km for the weather station in the same town; coordinates give 7 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "No hospital inside the village was confirmed.",
+    "now": "Local guides list a small hospital in Ajijic and another in neighbouring San Antonio Tlayacapan.",
+    "why": "A search found both hospitals, so the old sentence was out of date."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "press reports counted more than 140 damaged homes",
+    "now": "a press report a week later counted 159 damaged homes",
+    "why": "The figure of about 140 covered three municipalities; a later report gives 159 damaged homes, 61 of them total losses."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "landslide, housing,",
+    "now": "landslide, hospital, housing,",
+    "why": "The hospital sentence rests on a search result."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "mild-winter-foothills",
+    "now": "(removed)",
+    "why": "The place is a lakeshore village in a highland basin; the text and record support the other two tags, not this one."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "First major forest fire of the season, 19 March 2023",
+    "why": "The date and the ranking did not appear when the search was repeated."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A June fire near the El Tepalo trail burned 15 hectares",
+    "why": "Not found; the repeated search gave five hectares for one fire. The citation was removed too."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Fire of 19 March 2023 put smoke close to the village",
+    "why": "The date was not confirmed and no source described smoke in the village."
+   }
+  ]
  }
 }

@@ -11,19 +11,21 @@
   "lat": 19.9158,
   "lon": -103.0244,
   "elevationM": 2220,
-  "reliefContext": "Sierra del Tigre highland pine-oak.",
-  "biome": "Pine-oak",
+  "reliefContext": "Mazamitla stands at about 2,220 m in the Sierra del Tigre of south-eastern Jalisco, south of Lake Chapala. INEGI gives the municipality a range from about 1,500 m to 2,700 m, with forested hills above the town and lower valleys to the north, east and southwest.",
+  "biome": "Pine-oak forest",
   "koppen": "Cwb",
   "archetypes": [
    "eternal-spring-highland",
    "volcanic-upland"
   ],
   "drivers": [
-   "elevation-lapse-rate"
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "orographic-lift"
   ],
-  "summaryShort": "Jalisco's 'little Switzerland' — a pine-forest mountain refuge with cool mild weather year-round.",
-  "summaryImmersive": "Mazamitla sits at 2220 m in the pine and oak forest of the Sierra del Tigre, south of Lake Chapala. It is cool for Mexico in every season. Winter afternoons reach about 23°C, and nights fall to about 5°C and sometimes to freezing. May is the warmest month, near 29°C. Then the rains arrive, and July and August alone bring about 400 mm of the year's 900 mm, with cool, cloudy afternoons. Houses have fireplaces and people use them. The town fills at weekends with visitors from Guadalajara, about two hours away, who come for wooden cabins and cold nights.",
-  "whyDistinct": "Elevation-driven cool climate on a subtropical latitude.",
+  "summaryShort": "A Jalisco pine-forest town at about 2,220 m, where May afternoons near 29 °C give way to summer rain and winter nights drop close to freezing.",
+  "summaryImmersive": "Mazamitla sits at about 2,220 m in the pine and oak forest of the Sierra del Tigre, south of Lake Chapala. Winter afternoons are mild, near 23 °C, but nights average below 5 °C and a few each year reach freezing. The air dries through spring until May, the warmest month, with afternoons near 29 °C. Then the rains arrive. About 734 mm of the year’s 897 mm falls from June to September, and the town’s own rain gauge catches more than that. The town is given as 124 km from Guadalajara, which lies to the north and sends many of its visitors. The same forest that shades them holds damp in the wet months and burns in the dry ones, so a cabin here asks for more upkeep than its postcard suggests.",
+  "whyDistinct": "Height and position work together here. At about 2,220 m the town stands some 670 m above the lakeside at Tizapán el Alto, 27 km to the north, so its afternoons and nights are cooler. It is also wetter: the national weather service’s 1991–2020 normals give 1,069 mm at the Mazamitla station and 699 mm at Tizapán. Summer storms building over the high ground are the likely reason. That extra rain feeds a pine and oak forest, while the long gap from late autumn to May keeps the forest dry enough to burn.",
   "climate": {
    "tempHighC": [
     18.4,
@@ -97,64 +99,82 @@
    ],
    "annualPrecipMm": 1060,
    "frostFreeDays": 300,
-   "hardinessZone": "9b equiv."
+   "hardinessZone": "10a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Andisol",
-   "drainage": "good",
+   "texture": "Volcanic Andosol for the most part, with clay-richer Luvisol; shallow, stony Leptosol on some steep ground",
+   "drainage": "moderate",
    "phRange": [
     5.6,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 compendium maps Andosol, a light soil formed from volcanic material, on about 54% of the municipality and Luvisol on about 36%, with some Leptosol and Phaeozem; the town itself grew over Andosol and Luvisol. The state’s 2026 profile gives a different split, led by Luvisol (search result). Luvisols carry a clay-richer layer below the surface, so check how fast a lot drains after rain. No measured pH was found: the 5.6–6.5 range is an editor’s estimate."
   },
   "growability": {
    "score": 70,
    "growsWell": [
-    "Apples",
-    "Pears",
-    "Stone fruit"
+    "Maize",
+    "Oats and barley",
+    "Potatoes",
+    "Beans and broad beans",
+    "Tomatoes in the frost-free months",
+    "Tejocote (Mexican hawthorn)"
    ],
    "tricky": [
-    "Tropical crops"
-   ]
+    "Tropical fruit, because a few nights a year reach freezing",
+    "Anything unirrigated through a dry spell that averages about 111 days",
+    "Apples, pears and stone fruit, whose winter chill is not measured here"
+   ],
+   "orchard": "Tejocote, the Mexican hawthorn used in hot fruit punch, is a tree of Mexico’s mountains, and neighbouring La Manzanilla de La Paz is said to take its name from its hawthorns. Winter nights are cool but afternoons near 23 °C, so check the chill needs of any apple, pear or peach before planting.",
+   "homeGarden": "Maize, beans, broad beans, potatoes and tomatoes are all listed among the municipality’s crops. June to September rain does the watering; from November to May a garden needs stored or piped water. Frost is rare, about 3.5 nights a year in the grid record and fewer at the town’s station, but cover tender plants in December and January.",
+   "hardinessZone": "10a equivalent (estimate)"
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "About 50 firefighters worked on a forest fire that began on 12 May 2025 on Cerro El Canelo, between Mazamitla and Tamazula, and a preliminary count put a fire that began on 7 May 2026 at El Fresnal, Mazamitla, at about 33 ha (search results). The longest dry spell averages about 111 days, and spring brings only about 41 mm of rain."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town’s station measured 120 mm in one day on 1 July 2010 and 113.5 mm on 21 June 2018. No dated flood in the town was found, so the level rests on those cloudbursts and on the streams that run through the municipality. Ask where water crosses a lot."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Every year has a long dry season, with a dry spell averaging about 111 days. Rain varies widely: the station caught 606 mm in 2005 and 1,842 mm in 2021. The records disagree on direction: the grid’s 1996–2025 total runs about 6% below 1991–2020, but every year from 2013 to 2021 was wetter than normal at the station."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "May afternoons average 28.8 °C and only about 1 day a year passes 35 °C in the grid record. The station’s highest reading, 39 °C, dates from 19 April 1978, and nights stay below 20 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "About 3.5 nights a year reach freezing, and the coldest night of an average year is about 0 °C. The town’s station logged fewer: 14 such nights in its broken record since 1964, the last in January 1983, with a low of −3 °C on 31 December 1975 and 1 January 1976. Unheated cabins still feel cold."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke follows the spring fire season. The May 2025 fire on Cerro El Canelo burned on the boundary with Tamazula, not in the town (search result). No air-quality record for the town was found, so this level is an editorial judgment based on nearby forest and fires."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Summer brings frequent storms, with rain on about 18 days in July at the station (1991–2020). As Hurricane Patricia came ashore in Jalisco on 23 October 2015, the station recorded 90 mm that day and 190 mm over three days."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The municipality spans about 1,200 m of relief, and heavy bursts such as the 120 mm of 1 July 2010 fall on slopes already wet from the season. No dated slide in the town was found; inspect cuts, drains and access roads on any hillside lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Mazamitla is inland in the mountains at about 2,220 m, so storm surge and coastal erosion do not reach it. Pacific hurricanes matter here only as rain."
    }
   },
   "scores": {
@@ -167,168 +187,804 @@
   },
   "liveSignals": {
    "costPressure": 46,
-   "accessFriction": 50,
-   "note": "Cool forest comfort is strong, but it is a small tourism/cabin market with limited services, weekend traffic, road exposure, and forest-fire homework.",
+   "accessFriction": 52,
+   "note": "The town had 8,142 people in 2020 and the municipality 14,043. Care comes from the state health ministry, the IMSS and ISSSTE systems and private doctors; for a larger city, look to Ciudad Guzmán, about 52 km southwest in a straight line, or Guadalajara, about 91 km north-northwest in a straight line and given as 124 km. Guadalajara’s international airport is about 74 km away in a straight line, and buses use the Guadalajara–Tuxcueca–Mazamitla road. The cost figure is an editor’s estimate within Mexico, raised by weekend-cabin demand; no local price series was found.",
    "sources": [
     {
-     "label": "INEGI - Mazamitla municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Mazamitla (population, health services, roads and buses)",
+     "url": "https://en.wikipedia.org/wiki/Mazamitla"
     },
     {
-     "label": "Gobierno de Jalisco - municipal services context",
-     "url": "https://www.jalisco.gob.mx/"
+     "label": "Wikipedia — Ciudad Guzmán (population and location)",
+     "url": "https://en.wikipedia.org/wiki/Ciudad_Guzm%C3%A1n"
+    },
+    {
+     "label": "IIEG Jalisco — Mazamitla municipal profile, 2026 (search result)",
+     "url": "https://iieg.jalisco.gob.mx/acervo/portal/cuadernillos/2026/59_mazamitla_cuadernillo_municipal_2026.pdf"
     }
    ]
   },
   "relocationFit": [
-   "cool mountain retreat"
+   "cool mountain retreat",
+   "small-town living",
+   "forest setting"
   ],
   "travelFit": [
-   "cabin tourism"
+   "cabin weekends",
+   "pine-forest hiking",
+   "waterfall walks",
+   "Pueblo Mágico town centre"
   ],
-  "whoWouldLove": "Pine-forest travelers.",
-  "whoMightNot": "Heat-seekers.",
+  "whoWouldLove": "People who want pine forest, cool nights and green, stormy summers in a small Mexican town, and who do not mind lighting a fire in winter or sharing the plaza with weekend visitors.",
+  "whoMightNot": "Anyone who needs a large hospital or airport close at hand, dislikes months of afternoon rain and damp, or does not want to manage the fire risk of a cabin among pines.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Mazamitla",
     "role": "town",
-    "population": "~14,000",
-    "note": "The cabin-town anchor for the Sierra del Tigre climate."
+    "population": "8,142 (2020)",
+    "note": "The municipal seat and cabin-tourism centre; the municipality had 14,043 people in 2020."
    },
    {
-    "name": "La Estacada",
-    "role": "village",
-    "note": "A smaller forest-edge reference point for slope, road, and shade exposure."
-   },
-   {
-    "name": "Valle de Juarez",
+    "name": "La Manzanilla de La Paz",
     "role": "town",
-    "note": "Nearby lower valley contrast with warmer and more agricultural conditions."
+    "population": "4,099 in the municipality (2020)",
+    "note": "About 16 km northwest at about 2,070 m, a farming municipality with much less forest."
+   },
+   {
+    "name": "Concepción de Buenos Aires",
+    "role": "town",
+    "population": "5,113 (2020)",
+    "note": "To the west-northwest, about 25 km away, at about 2,100 m; the weather station named for it, catalogued at 1,639 m, has a 1991–2020 normal of 1,045 mm of rain, close to Mazamitla’s."
+   },
+   {
+    "name": "Valle de Juárez",
+    "role": "town",
+    "population": "4,418 (2020)",
+    "note": "The next municipality to the east. A weather station there, at about 1,960 m, is warmer and drier than Mazamitla’s in the 1971–2000 normals."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Sierra del Tigre forest roads",
+    "label": "Walk to Cascada El Salto",
+    "kind": "water",
+    "season": "rainy season",
+    "note": "The waterfall lies in the forest about 3.5 km southwest of the plaza in a straight line, inside the Los Cazos cabin development (search result), so check how access works. The stream depends on summer rain, so it is fuller in the wet months."
+   },
+   {
+    "label": "Hike the Sierra del Tigre",
     "kind": "trail",
     "season": "dry season",
-    "note": "The cool pine climate is easiest to feel on shaded ridges."
+    "note": "Pine and oak forest covers the hills around town, and the state promotes hiking and mountain biking here. Go with care in the spring fire months."
    },
    {
-    "label": "Cascada El Salto",
-    "kind": "water",
-    "season": "wet season",
-    "note": "A compact read on summer rainfall and canyon drainage."
-   },
-   {
-    "label": "Cabin belt scouting",
-    "kind": "nature",
+    "label": "Look out from Mirador Las Peñitas",
+    "kind": "vista",
     "season": "year-round",
-    "note": "The practical live-here question is which forest pocket has sun, road access, and drainage."
+    "note": "A viewpoint and forest on the municipality’s own list of sights; clear winter days suit it better than stormy summer afternoons."
    },
    {
-    "label": "Town center weekend market",
+    "label": "See the Parroquia de San Cristóbal",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The parish church on the main plaza is known for a design with Chinese influence. The town’s patron-saint fiesta falls in the second week of July."
+   },
+   {
+    "label": "Festival de las Flores",
+    "kind": "seasonal",
+    "season": "October weekends",
+    "note": "A flower festival held on October weekends, as the rains ease from about 173 mm in September to about 71 mm in October."
+   },
+   {
+    "label": "Try the local sweets and dairy",
     "kind": "food-drink",
-    "season": "weekends",
-    "note": "Shows the resort pressure and services behind the climate appeal."
+    "season": "year-round",
+    "note": "Cajeta, canned foods and dairy products are made in the municipality and suit its cool evenings."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "tapalpa-mx",
+    "label": "Tapalpa, Jalisco",
+    "note": "About 77 km west in the Sierra de Tapalpa, at an elevation of about 2,020 m: a similar pine-highland climate, with May afternoons also near 29 °C and slightly less rain, about 841 mm a year in the same grid record."
+   },
+   {
+    "placeId": "ajijic-lake-chapala-mx",
+    "label": "Ajijic and Lake Chapala, Jalisco",
+    "note": "About 49 km north-northwest and roughly 680 m lower. May afternoons there average about 32 °C and January nights 8 °C, against 29 °C and 4 °C in Mazamitla; about 776 mm of rain a year."
+   },
+   {
+    "label": "Tamazula de Gordiano, Jalisco",
+    "note": "About 35 km southwest, in a valley far below the sierra: INEGI puts the town at about 1,117 m, though the sugar-mill weather station is catalogued at 1,450 m. Its 1991–2020 May afternoons average 33.1 °C, and the surrounding valley grows sugar cane."
    }
   ]
  },
  "experience": {
-  "feel": "Mazamitla feels like Jalisco's little Switzerland — 2220 m in the Sierra del Tigre where pine scent, cool evenings, and mist after storms make sweater weather normal even when the lowlands swelter.",
+  "feel": "Mild sun by day, a jacket after dark. Even in May, when afternoons average about 29 °C, nights fall to about 11 °C, and from June to September the rain comes often enough to keep the pines dripping and the air near 66% humidity by August.",
   "seasons": {
-   "winter": "Cool and dry — afternoons near 23°C, nights near 4°C and sometimes approaching freezing, cabin fireplaces lit, and forest quiet between weekend visitors.",
-   "spring": "Dry and bright — afternoons climbing through the low 20s, the last comfortable window before monsoon humidity arrives.",
-   "summer": "Wet and green — afternoon storms, humidity often above 80%, Cascada El Salto running full, and afternoons that rarely exceed 22°C even at peak sun.",
-   "autumn": "Crisp return to dry clarity — rains tapering in October, cabin-belt scouting season, and terrace evenings that confirm why the resort nickname stuck."
+   "winter": "Dry and bright, with afternoons near 23 °C and nights near 4.6 °C. A few nights reach freezing, so a fireplace is useful rather than decorative. Only about 35 mm of rain falls from December to February.",
+   "spring": "The warmest and driest stretch. Afternoons average about 28 °C and nights about 9 °C, humidity sits near 22%, and only about 41 mm of rain falls in three months. The forest floor dries and fire becomes the main worry.",
+   "summer": "Wet and green. June, July and August bring about 561 mm of rain, afternoons ease to about 25 °C and nights hold near 12 °C. July is the wettest month, at about 217 mm, and wood and walls dry slowly.",
+   "autumn": "September is still rainy, about 173 mm, then October drops to about 71 mm and November to about 16 mm. Afternoons stay near 24 °C while November nights fall below 7 °C."
   },
-  "travelerFit": "Visitors come for Sierra del Tigre forest roads, cabin tourism, Cascada El Salto, and cool mountain air an easy drive from hot Jalisco valleys.",
-  "residentFit": "It rewards cool mountain retreat seekers who want outdoor life without lowland heat — if they accept limited services, weekend traffic, and forest-fire homework on cabin lots.",
-  "texture": "Improbable cool comfort at a subtropical latitude — the main things to weigh are cabin drainage after rain, defensible space on forest-edge lots, and tourism-driven weekend congestion."
+  "travelerFit": "Visitors come from Guadalajara and nearby cities for cabins, forest walks, the El Salto waterfall and a cool plaza with an unusual parish church; the forest is greenest in the rains and the walking driest in winter.",
+  "residentFit": "It suits people who want a small mountain town with basic clinics, schools and shops, and who accept a long drive for specialist care, busy weekends, and yearly work on drains, roofs and fire clearance.",
+  "texture": "The forest is both the attraction and the chore. Shade keeps a cabin cool and slow to dry, summer cloudbursts test drains and dirt roads, and by May the needles underfoot are fuel. Choose a lot by its sun, slope and access before its view."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN/CONAGUA climate data bank — Jalisco highland stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Monthly temperature, rain, humidity, frost and dry-spell figures for the Mazamitla cell, at about 2,204 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Mazamitla (station 14099)",
     "kind": "smn",
-    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    "note": "Station at 2,240 m: 1,069.1 mm a year; wettest day 120 mm on 1 July 2010; 90 mm on 23 October 2015. No temperature normal is published for this period.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14099.txt"
    },
    {
-    "label": "INEGI digital map — Sierra del Tigre relief",
-    "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "label": "SMN/CONAGUA — climate normals 1971–2000, Mazamitla (station 14099)",
+    "kind": "smn",
+    "note": "Older temperature normals: May high 27.3 °C, January low 5.9 °C, annual mean 16 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/jal/nor7100_14099.txt"
    },
    {
-    "label": "CONAFOR forest and fire context",
+    "label": "SMN/CONAGUA — extreme values, Mazamitla (station 14099)",
+    "kind": "smn",
+    "note": "Record high 39 °C on 19 April 1978; record low −3 °C on 31 December 1975 and 1 January 1976.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/jal/medex14099.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, Mazamitla (station 14099)",
+    "kind": "smn",
+    "note": "Daily rain for 22–24 October 2015: 68, 90 and 32 mm. Fourteen nights at or below 0 °C, the last on 23 January 1983; no temperatures from late 1999 to mid-2013.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14099.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — monthly statistics, Mazamitla (station 14099)",
+    "kind": "smn",
+    "note": "Yearly rain totals: 606 mm in 2005, 1,842.4 mm in 2021, and 2013–2021 all above the 1,069 mm normal.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/jal/mes14099.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Tizapán el Alto (station 14189)",
+    "kind": "smn",
+    "note": "Near Lake Chapala at 1,550 m: 699.4 mm a year, May high 31.6 °C, January low 9.2 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14189.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Ingenio Tamazula (station 14141)",
+    "kind": "smn",
+    "note": "Southwest of the sierra; catalogued at 1,450 m, though the town is at about 1,117 m: May high 33.1 °C, 1,079.9 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14141.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1971–2000, Valle de Juárez (station 14160)",
+    "kind": "smn",
+    "note": "At 1,960 m: annual mean 17.9 °C and 767.2 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/jal/nor7100_14160.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Presa El Volantín (station 14391)",
+    "kind": "smn",
+    "note": "At 1,890 m: 700.3 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14391.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Concepción de Buenos Aires (station 14029)",
+    "kind": "smn",
+    "note": "1,045.4 mm a year; the catalogue puts the station at 1,639 m, well below the town.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14029.txt"
+   },
+   {
+    "label": "Wikipedia — Mazamitla",
     "kind": "other",
-    "url": "https://www.gob.mx/conafor"
+    "note": "History, relief, soils, land use, crops, services, sights and fiestas.",
+    "url": "https://en.wikipedia.org/wiki/Mazamitla"
+   },
+   {
+    "label": "Wikipedia — Alcorn’s pocket gopher",
+    "kind": "other",
+    "note": "Endemic to the Sierra del Tigre; described in 1957 from a specimen collected near Mazamitla in 1950.",
+    "url": "https://en.wikipedia.org/wiki/Alcorn%27s_pocket_gopher"
+   },
+   {
+    "label": "Wikipedia — Hurricane Patricia",
+    "kind": "other",
+    "note": "Landfall near Cuixmala, Jalisco, on 23 October 2015.",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Patricia"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "note": "National projections for temperature and rain; not downscaled to Mazamitla.",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Azteca Jalisco — fire on Cerro El Canelo, Mazamitla, 13 May 2025 (search result)",
+    "kind": "other",
+    "note": "Known from a search result, not opened.",
+    "url": "https://www.aztecajalisco.com/local/sigue-el-combate-al-incendio-forestal-en-el-cerro-el-canelo-en-mazamitla-jalisco-hoy-13-mayo-2025"
+   },
+   {
+    "label": "Publimetro — forest fires in Jalisco, 12 May 2026 (search result)",
+    "kind": "other",
+    "note": "Known from a search result, not opened: El Fresnal, Mazamitla, fire begun on 7 May 2026, 32.65 ha on a preliminary count.",
+    "url": "https://www.publimetro.com.mx/jalisco/2026/05/12/incendios-forestales-en-jalisco-mayo-suma-casi-siete-mil-300-ha-afectadas-al-ultimo-corte/"
+   },
+   {
+    "label": "University of Guadalajara (CUCEA) — Mazamitla study (search result)",
+    "kind": "academic",
+    "note": "Known from a search result, not opened: disorderly growth of tourist lodging, above all cabins, named as a main problem of the destination.",
+    "url": "https://sitioanterior.cucea.udg.mx/include/publicaciones/coorinv/pdf/Mazamitla-ebook.pdf"
+   },
+   {
+    "label": "Azteca Jalisco — the parish church of Mazamitla (search result)",
+    "kind": "other",
+    "note": "Known from a search result, not opened: eclectic design with Chinese influence, credited to Father José Santana García in the mid-20th century.",
+    "url": "https://www.aztecajalisco.com/turismo/como-se-llama-la-parroquia-mazamitla"
+   },
+   {
+    "label": "Wikipedia — Ciudad Guzmán",
+    "kind": "other",
+    "note": "Earthquake of 19 September 1985 and the city’s size and position.",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Guzm%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Cristóbal de Olid",
+    "kind": "other",
+    "note": "The 1522 campaign in Jalisco and the differing accounts of his death.",
+    "url": "https://en.wikipedia.org/wiki/Crist%C3%B3bal_de_Olid"
+   },
+   {
+    "label": "IIEG Jalisco — Mazamitla municipal profile, 2026 (search result)",
+    "kind": "inegi",
+    "note": "Known from a search result: town at 2,253 m; Luvisol about 47%, Cambisol about 24%, a split that differs from INEGI’s.",
+    "url": "https://iieg.jalisco.gob.mx/acervo/portal/cuadernillos/2026/59_mazamitla_cuadernillo_municipal_2026.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Cascada El Salto, geotagged photograph",
+    "kind": "other",
+    "note": "Coordinates used for the distance and direction from the plaza.",
+    "url": "https://commons.wikimedia.org/wiki/File:Cascada_El_Salto_en_Mazamitla,_Jalisco,_M%C3%A9xico.jpg"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Mazamitla",
+    "kind": "inegi",
+    "note": "Soils (Andosol about 54%, Luvisol about 36%), relief, rock and land use; altitude 1,500–2,700 m.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14059.pdf"
+   },
+   {
+    "label": "INEGI — 2020 census, results by locality, Jalisco",
+    "kind": "inegi",
+    "note": "Population, coordinates and altitude of Mazamitla and its neighbours.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Sierra del Tigre context; shade, access, and forest-fire exposure vary sharply between cabin pockets.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with moderate confidence. The town’s SMN station, at 2,240 m, is wetter (1,069 mm for 1991–2020 against the grid’s 897 mm) and milder at both ends: its 1971–2000 normals give a May high of 27.3 °C and a January low of 5.9 °C, against 28.8 °C and 4.1 °C in the grid. No 1991–2020 temperature normal is published for it, and its record has gaps. It also logged far less frost than the grid, 14 nights at or below 0 °C since 1964, against about 3.5 a year. The recent rain trends point in opposite directions. Fire events and the church’s history rest on search results. Two official sources disagree on the main soil; the text follows the INEGI compendium, which could be opened. The hardiness zone is an estimate from a coldest night of about 0 °C; the US map it imitates does not cover Mexico. No local air-quality, chill-hour, flood or landslide record was found; the soil pH range, risk levels, cost figure and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer.",
-   "outlook2100": "Warmer.",
+   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. In the grid record for Mazamitla, June–August afternoons in 1996–2025 ran about 0.7 °C warmer than in 1991–2020. No projection made for the town itself is used here.",
+   "outlook2100": "National projections give 1.3–4.8 °C of warming by 2090, with rain down by 3% to 15% but falling in more variable and intense bursts. In the editor’s reading, a pine forest with a long dry season is exposed on both counts: to fire when rain fails and to run-off when it bursts.",
    "keyShifts": [
     {
-     "variable": "Temperature",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons ran about 0.7 °C warmer in 1996–2025 than in 1991–2020 in the grid record."
+    },
+    {
+     "variable": "Annual rain",
+     "direction": "down",
+     "note": "The grid’s 1996–2025 total is about 6% below 1991–2020; national projections also point down, by 3% to 15% by 2090. The town’s station shows no such drop: 2013–2021 were all wetter than its normal."
+    },
+    {
+     "variable": "Intensity of rain and drought",
+     "direction": "up",
+     "note": "Models project more variable and more intense precipitation for Mexico, with floods and droughts both affected."
     }
    ],
-   "resilienceNote": "Elevation protects."
+   "resilienceNote": "Height gives real protection from heat: about 1 day a year passes 35 °C. It does not protect against a dry forest or a cloudburst, so in the editor’s reading water storage, drainage and cleared ground around buildings matter more here than cooling."
   },
   "deepSections": [
    {
     "id": "mazamitla-sierra-tigre-cool",
-    "title": "Sierra del Tigre coolness at a subtropical latitude",
+    "title": "Why the sierra is cooler and wetter than the lake",
     "paragraphs": [
-     "Mazamitla stands at about 2220 m in the Sierra del Tigre, south of Lake Chapala. The road up from the lake climbs roughly 700 m into pine and oak forest. Evenings call for a sweater in every month, and winter mornings are near 4°C.",
-     "Height keeps the afternoons mild. The warmest month, May, averages 29°C, and by July, with the rains under way, afternoons are down to 24 to 25°C. About 730 mm falls from June to September, mostly in afternoon storms, and mist hangs in the pines afterwards."
+     "Lake Chapala lies at about 1,524 m; Mazamitla stands at about 2,220 m, in the hills to its south. The difference shows in the thermometer. At Tizapán el Alto, 27 km north, the 1991–2020 normals give May afternoons of 31.6 °C and January nights of 9.2 °C. Mazamitla’s grid record gives 28.8 °C and 4.1 °C.",
+     "Rain follows the same climb. The 1991–2020 normals give 699 mm a year at Tizapán, about 700 mm at El Volantín dam at 1,890 m, and 1,069 mm at Mazamitla. Summer air rising over the sierra is the likely cause. South and west of the crest it stays wet: the Tamazula sugar-mill station, far lower down, records about 1,080 mm.",
+     "The two records for the town do not agree. The 1 km grid gives 897 mm a year, while the station gives 1,069 mm, about 19% more; a grid interpolated between stations can smooth out a wet hill town, and the periods differ. The station’s older temperature normals (1971–2000) also show cooler afternoons, 21.3 °C in July against the grid’s 24.4 °C."
     ]
    },
    {
     "id": "mazamitla-forest-cabin-tradeoffs",
-    "title": "Cabins in the pines: damp, fire and weekend traffic",
+    "title": "Cabins in the pines: damp, fire and cloudbursts",
     "paragraphs": [
-     "The forest shade that keeps a cabin cool also keeps it damp. Lots under dense pines dry slowly in the rainy season, and mold and soft ground are common. March to May is dry, the pine litter is ready to burn, and fires in the sierra are a yearly risk.",
-     "Most visitors come from Guadalajara, about two hours away. The town is crowded on weekends and holidays and quiet midweek. Check the access after heavy rain, whether the lot gets morning sun, and how far the trees stand from the walls."
+     "The year swings from fuel to flood water. The longest dry spell averages about 111 days, and March and April together bring about 13 mm. In May 2025 crews fought a fire on Cerro El Canelo, between Mazamitla and Tamazula, and in May 2026 a preliminary count put another, at El Fresnal, at about 33 ha.",
+     "Then June brings about 159 mm. Single days can be extreme: the station measured 120 mm on 1 July 2010 and 113.5 mm on 21 June 2018. A lot under dense pines dries slowly after such rain. Ask to see drains, culverts and the access road in the wet season, and how far the trees stand from the walls.",
+     "Winter can surprise too. In January 1992 the station recorded 429 mm, against a January normal of about 33 mm, and three days in early February 2010 brought 190 mm. A buyer who visits only in a dry, sunny January may never see what the ground does in a wet one."
+    ]
+   },
+   {
+    "id": "mazamitla-forest-and-land",
+    "title": "A working forest and its rare gopher",
+    "paragraphs": [
+     "Forest is the largest land use here. Of about 177 km² classified in an older municipal description, about 105 km² was forest, and nearly two-thirds of the land was held communally or publicly rather than privately. Pine and oak are still logged. Anyone buying a lot should confirm which kind of tenure it falls under.",
+     "The hills have an animal of their own. Alcorn’s pocket gopher lives only in the pine and oak forest of the Sierra del Tigre and was described in 1957 from a specimen taken near Mazamitla in 1950. Surveys in 2009 found it plentiful on forested hillsides near the town and absent from the fields. It is still listed as critically endangered, and clearing forest is among its main threats."
     ]
    }
   ]
  },
  "history": {
-  "why": "At 2,220 m on a subtropical latitude, Mazamitla is a lapse-rate town: summer afternoons stay in the mid-20s °C while winter nights can approach freezing. The Sierra del Tigre pine-oak canopy shades ridges that would otherwise feel like southern Jalisco’s hotter valleys. Rainfall near 900 mm arrives mainly in summer, feeding waterfalls and also saturating cabin roads. Coolness here is not a Swiss import; it is elevation doing ordinary thermodynamic work above the Lake Chapala basin.",
-  "immersive": "Pine shade on the Sierra del Tigre ridges is the first climate fact in Mazamitla, not a slogan. At 2,220 m, summer afternoons rarely push past the mid-20s °C, and winter nights can near freezing under clear highland air. The Cwb pattern is a wet-summer, dry-winter highland: about 900 mm of rain, concentrated when afternoon storms build over the forest. Cabin belts sit in pockets where sun, drainage, and road access disagree within a few hundred metres. Valle de Juárez, not far below, is warmer and more agricultural, which is the contrast that makes the pine belt feel like a refuge rather than a postcard. Fire weather in the late dry season and saturated slopes in the wet months are the practical limits.",
+  "why": "Mazamitla’s climate begins with height. At about 2,220 m, on the latitude of central Mexico, May afternoons average 28.8 °C where the sugar-mill station at Tamazula, well below it to the southwest, averages 33.1 °C. Thin, dry winter air lets heat escape after sunset, so the winter day–night swing is about 18.5 °C and January nights average 4.1 °C. From June, moist air and strong sun build storms over the sierra, and the four months to September deliver about 82% of the year’s rain. The pine and oak forest lives between those two states, soaked by September and dry again by spring.",
+  "immersive": "Start with the forest, because the climate explains it. Pines and oaks cover the Sierra del Tigre around the town, watered by about 897 mm of rain a year in the grid record, most of it from June to September. In those months storms are frequent and afternoons settle near 25 °C. By January the sky has cleared, the afternoons are near 23 °C and the nights near 4 °C, with a few freezing each year. By May the ground is dry, the afternoons reach about 29 °C, and everyone is waiting for rain. A short drive changes the terms: at Valle de Juárez, about 260 m lower, the older normals run about 2 °C warmer and noticeably drier. Fire in late spring and saturated slopes in summer are the practical limits on living among the trees.",
   "seasons": {
-   "winter": "Cool, dry and clear — afternoons near 23°C in the sun, but nights dropping to about 4°C, sometimes to freezing, so cabin fireplaces are lit every evening and the pine forest smells of woodsmoke. Skies are blue nearly every day.",
-   "spring": "Dry, bright and the warmest season — afternoons reaching about 28°C by April and May, the forest floor crunchy with pine needles and the risk of wildfires high. The nights stay cool, and visitors come up from Guadalajara to escape the lowland heat.",
-   "summer": "Wet, green and misty — afternoons near 25°C, nights around 12°C, and heavy rain most afternoons, with mist curling through the pines afterwards. The waterfall of El Salto runs full, wild mushrooms sprout in the forest, and the mountain roads turn muddy.",
-   "autumn": "Fresh and golden — afternoons near 24°C, the rains easing through October, and crisp, clear days and chilly nights by November, when the forest is still green and the weekenders return to their cabins."
+   "winter": "Cool, dry and clear. Afternoons reach about 23 °C in the sun, then nights drop to about 4.6 °C, and a few reach freezing. Rain is scarce, about 35 mm in three months, though January 1992 brought 429 mm to the station.",
+   "spring": "Dry and warm, with afternoons near 28 °C in April and 29 °C in May. Pine needles dry on the forest floor and fire risk peaks. Nights stay cool, about 11 °C even in May.",
+   "summer": "Wet and green. Afternoons sit near 25 °C and nights near 12 °C, and rain falls on about 18 days in July at the station. Streams rise, El Salto fills, and unpaved roads need care.",
+   "autumn": "The rain fades from about 173 mm in September to about 16 mm in November. Afternoons hold near 24 °C, nights turn crisp, and the forest is still green when the October flower festival is held."
   },
   "contrasts": [
    {
-    "label": "Lake Chapala shore (≈30 km N, ≈700 m lower)",
-    "note": "Down by Mexico's largest lake, the climate is several degrees warmer, with mild winters and no frost."
+    "label": "Tizapán el Alto, near Lake Chapala (≈27 km N, ≈670 m lower)",
+    "note": "The 1991–2020 normals give May afternoons of 31.6 °C, January nights of 9.2 °C and about 699 mm of rain a year: warmer and clearly drier."
    },
    {
-    "label": "Tamazula de Gordiano (≈35 km SW, ≈1,100 m lower)",
-    "note": "In the hot valley below the sierra, sugar cane grows in a tropical climate, with hot, humid summers far removed from Mazamitla's pine-scented chill."
+    "label": "Ingenio Tamazula (≈35 km SW, lower valley)",
+    "note": "Below the sierra, a sugar-mill station averages 33.1 °C on May afternoons and 18.5 °C on June nights, in a valley planted with cane."
    }
   ],
   "history": [
-   "In 1522 a Spanish captain named Cristóbal de Olid, one of Hernán Cortés's most trusted lieutenants, led an expedition west from the newly conquered Aztec capital into the mountains of what is now southern Jalisco, where Nahua lords paid tribute to the town of Tzapotlán. The highland villages fell under Spanish control, and in 1537 a royal decree named this one San Cristóbal Mazamitla. Olid did not live to see it: in 1524 Cortés sent him to conquer Honduras, where Olid declared himself independent, and his former comrades captured him and cut off his head. The sierra he had marched through stayed quiet, forested and remote for the next four hundred years.",
-   "The name Mazamitla comes from Nahuatl and is usually translated as the place of deer and arrows, recalling its hunters. The Nahua people lived here from at least the twelfth century, on a frontier between their own lordships and the expanding Purépecha empire, which fought for control of the salt flats of the Sayula basin to the west. In the colonial era, the people of the sierra lived in adobe houses with steep roofs of wooden shingles, called tejamanil, cut from the forest, and lived by farming, logging and raising cattle.",
-   "For much of the twentieth century, Mazamitla was a small farming and timber town, reached by rough roads. As highways improved and Guadalajara boomed, its residents discovered the cool pine forests of the Sierra del Tigre, and the town became a weekend escape, with log cabins, restaurants and horseback rides. Its steep roofs, wooden balconies and pine-covered hills earned it the nickname the Switzerland of Mexico, and it was named a Pueblo Mágico in 2005. The growth has brought problems too: forest cleared for cabins, traffic jams on weekends and strains on the town's water."
+   "Mazamitla’s name is Nahuatl, built from the words for deer, arrow and place, and it is read in several ways: where deer are hunted with arrows, or where the arrows for hunting them are made. Its founding is dated to 1165, and the town marks its founding at the end of March. It belonged to the lordship of Tzapotlán and paid tribute to Tamazollan, today’s Tamazula. In 1481 the Purépecha invaded, seeking the salt beds of the Sayula lagoon, and they were driven out only when the Salitre War ended in 1510.",
+   "In early 1522 Cristóbal de Olid and Juan Rodríguez Villafuerte took the place for Spain, on an expedition that Hernán Cortés had sent to explore the west. The people of Tzapotlán were then assigned to Cortés himself, with Antón Salcedo as encomendero. Olid did not last long: sent on to conquer Honduras, he declared himself independent of Cortés, was defeated and died there in 1524. Accounts differ on whether he was beheaded or killed by his own soldiers.",
+   "The independence war reached these slopes in 1812, when insurgents under Francisco Echeverría fought at the hill of Zapatero; badly wounded, he died in Mazamitla. During the French intervention, soldiers burned the town’s archives. Under the state’s old canton system it answered first to Sayula, from 1825, and then to Ciudad Guzmán, from 1878, and on 19 April 1894 the state congress formally declared it a town.",
+   "Cabins and visitors came to shape the later town. The municipality grew from 8,765 people in 1980 to 14,043 in 2020, and Mazamitla joined Mexico’s Pueblos Mágicos programme in 2005. Services now employ more people than farming, though maize, oats, potatoes and cattle remain, and so does logging of pine and oak. A University of Guadalajara study names the disorderly growth of lodging, cabins above all, among Mazamitla’s main problems as a destination."
   ],
-  "deepTitle": "Mexico's Switzerland",
+  "deepTitle": "Deer, arrows, pines",
   "deep": [
-   "The parish church of San Cristóbal, on Mazamitla's main square, is one of the most unusual in Mexico, with towers topped by curving, tiered roofs that give it the look of a Chinese pagoda. Its white walls and dark roofs match the rest of the town, where the town has worked to keep its houses in the traditional style.",
-   "The waterfall of El Salto, a short walk from town through the forest of the Arroyo Encantado, plunges into a pool surrounded by ferns and pines. It is at its most spectacular in the rainy season, when the stream swells with runoff from the summer storms, and almost disappears by the end of the dry season.",
-   "Mazamitla's cool climate comes from its height, about 2,200 m above sea level, in the Sierra del Tigre, a range that rises steeply from the hot valleys of southern Jalisco. The pine and oak forests catch the summer rains, and the dry winter brings cold nights with occasional frost.",
-   "The town is known for its fruit preserves and sweets, made with fruits from the surrounding orchards, and for ponche, a hot fruit punch sold on cold evenings. Its cheese, cured meats and pan de leña, bread baked in wood-fired ovens, are sold in the markets around the plaza."
+   "The parish church of San Cristóbal on the main plaza does not follow the colonial pattern; writers describe an eclectic design with Chinese influence. Travel guides say it was built in the middle of the 20th century on the initiative of the parish priest, José Santana García. That would make it far younger than the town around it, though no parish or heritage record was opened to confirm the date.",
+   "Earthquakes are part of life in this corner of Jalisco. In Ciudad Guzmán, about 52 km southwest, the earthquake of 19 September 1985 killed more than 50 people, injured about 1,000 and brought down the cathedral’s towers. Anyone buying an older adobe house or a hillside cabin in Mazamitla should have the structure checked with that in mind.",
+   "The El Salto waterfall lies in the forest about 3.5 km southwest of the plaza, on one of several streams that drain the municipality. Its flow follows the rain: about 217 mm falls in July and about 6 mm in March, so the same path leads to a very different waterfall in different months.",
+   "The fiesta calendar runs through the year. The founding is celebrated at the end of March, San Cristóbal in the second week of July, independence on 15 and 16 September, the flower festival on October weekends, and the Virgin of Guadalupe from 4 to 12 December. The July fiesta falls in the wettest month of the year."
   ]
  },
  "hero": {
   "file": "Parroquia de San Cristóbal, Mazamitla.jpg",
-  "alt": "The pagoda-roofed Parroquia de San Cristóbal above Mazamitla's tiled rooftops and pines, Jalisco"
+  "alt": "The parish church of San Cristóbal in Mazamitla, Jalisco, photographed on 1 July 2024"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May afternoons near 29 °C, about 897 mm a year with about 734 mm from June to September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 28.8; annual precipMm 897.1; June–September precipMm 158.5, 217, 185.3, 173.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 23 °C and 4.6 °C with 35 mm; spring 41 mm; summer 561 mm; autumn months 173, 71 and 16 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 23.1, meanLowC 4.6, precipMm 34.8; spring precipMm 40.6; summer precipMm 560.8; September–November 173.4, 71.3, 16.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 3.5 frost nights a year; coldest night of an average year about 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 3.5; coldestNightOfAnAverageYearC 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The longest dry spell averages about 111 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 111.3; spring precipMm 40.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "June–August afternoons about 0.7 °C warmer and rain about 6% lower in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.7, annualPrecipDeltaPct -6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cwb: warmest-month mean about 19.7 °C, dry winter half-year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 28.8, lowC 10.6; March precipMm 5.9; July precipMm 217",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The station’s 1991–2020 normal is 1,069 mm, with 120 mm on 1 July 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14099.txt",
+    "quote": "NORMAL 33.2 24.4 12.8 2 42.5 173.1 237.2 203.9 184.5 116.5 27.7 11.3 1069.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "1971–2000 normals: May high 27.3 °C, January low 5.9 °C, July high 21.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/jal/nor7100_14099.txt",
+    "quote": "NORMAL 20 21.7 24.4 26.5 27.3 24.2 21.3 21.4 21.2 21.6 21.2 20.1 22.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "The station’s highest reading is 39 °C, on 19 April 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/jal/nor7100_14099.txt",
+    "quote": "MÁXIMA DIARIA 28 30 34 39 36; FECHA MÁX DIARIA 14/1995 02/1978 30/1982 19/1978",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Fourteen station nights at or below 0 °C, the last in January 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14099.txt",
+    "quote": "1983-01-23 0 3.6 20.5 -2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "68, 90 and 32 mm fell on 22, 23 and 24 October 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14099.txt",
+    "quote": "2015-10-23 90 NULO 19 12",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "606 mm in 2005 and 1,842 mm in 2021 at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/jal/mes14099.txt",
+    "quote": "2021 0 0 0 0 138.3 415.9 453.9 360.6 284.7 152.9 24.4 11.7 1842.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January 1992 brought 429 mm to the station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/jal/mes14099.txt",
+    "quote": "1992 429 20 0 5 85 60 262 302 127 181.2 66 35 1572.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[0]",
+    "claim": "Tizapán el Alto: May high 31.6 °C, January low 9.2 °C, 699 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14189.txt",
+    "quote": "NORMAL 11.9 9.3 7.4 7.3 21.8 165.1 151.5 130.9 124.6 52.3 11 6.3 699.4",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Ingenio Tamazula: May high 33.1 °C, June low 18.5 °C, about 1,080 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14141.txt",
+    "quote": "NORMAL 28.1 29.6 31.2 32.5 33.1 31.1 29.5 29.4 29.2 29.8 29.5 28.4 30.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "El Volantín dam, at 1,890 m, about 700 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14391.txt",
+    "quote": "NORMAL 7.2 14.7 8.9 3.5 29.4 126.1 153.2 138.8 133.9 59.7 17.2 7.7 700.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Valle de Juárez station at 1,960 m: annual mean 17.9 °C and 767 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/jal/nor7100_14160.txt",
+    "quote": "NORMAL 17.1 8.7 5.8 8.3 54.6 161.1 165.8 128.3 112.5 67.4 23.9 13.7 767.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "8,142 people in the town and 14,043 in the municipality in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "population_total = 14043; population_blank1_title = Town; population_blank1 = 8142",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The town belonged to Tzapotlán and paid tribute to Tamazollan (Tamazula)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "Mazamitla paid tribute to the main city of its province, Tamazollan, also known as Tamazula",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Olid and Rodríguez Villafuerte took the place in early 1522",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "together with Juan Rodríguez Villafuerte in early 1522",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Accounts of Olid’s death differ",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crist%C3%B3bal_de_Olid",
+    "quote": "Accounts of how Olid died vary",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Echeverría was badly wounded in 1812 and died in Mazamitla",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "Echeverria was seriously injured, dying in Mazamitla",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Declared a town on 19 April 1894",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "On April 19, 1894 the place was declared a town by decree of the state congress",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Joined the Pueblos Mágicos programme in 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pueblos_M%C3%A1gicos",
+    "quote": "18 || Mazamitla || Jalisco || 2005",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 105 of 177 km² was forest; nearly two-thirds communally or publicly owned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazamitla",
+    "quote": "an area of 6432 hectares is private and the other 11286 is communally or publicly owned",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The gopher was plentiful on forested hillsides near the town in 2009 and absent from fields",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alcorn%27s_pocket_gopher",
+    "quote": "abundant in the forested hillsides near Mazamitla, but absent from agricultural fields altogether",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The 1985 earthquake killed more than 50 and injured about 1,000 in Ciudad Guzmán",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ciudad_Guzm%C3%A1n",
+    "quote": "it left more than 50 people dead and about 1,000 injured",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane Patricia came ashore in Jalisco on 23 October 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Patricia",
+    "quote": "Late on October 23, dramatic weakening ensued and Patricia made landfall near Cuixmala, Jalisco",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090; rain down 3% to 15%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "La Manzanilla’s name comes from its hawthorn trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Manzanilla_de_La_Paz",
+    "quote": "the name comes from the abundance of hawthorn trees called manzanilla",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "El Salto lies about 3.5 km southwest of the plaza",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascada_El_Salto_en_Mazamitla,_Jalisco,_M%C3%A9xico.jpg",
+    "quote": "El Salto waterfall in Mazamitla, Jalisco, Mexico; Location 19.893479, -103.044582",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The El Fresnal fire began on 7 May 2026 and covered about 33 ha on a preliminary count",
+    "verdict": "supported",
+    "sourceUrl": "https://www.publimetro.com.mx/jalisco/2026/05/12/incendios-forestales-en-jalisco-mayo-suma-casi-siete-mil-300-ha-afectadas-al-ultimo-corte/",
+    "quote": "De manera preliminar, suma 32.65 hectáreas afectadas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Andosol about 54% and Luvisol about 36% of the municipality; range 1,500–2,700 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14059.pdf",
+    "quote": "Andosol (53.97%), Luvisol (36.14%), Leptosol (6.85%) y Phaeozem (1.68%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Concepción de Buenos Aires: 5,113 people at about 2,121 m, about 25 km west-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+    "quote": "Concepción de Buenos Aires, POBTOT 5113, 19.9786, -103.2572, ALTITUD 2121",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deep[2], place.thingsToDo[0]",
+    "was": "El Salto about 3 km southwest of the plaza",
+    "now": "about 3.5 km southwest in a straight line, inside the Los Cazos development",
+    "why": "Computed from a geotagged photograph; travel pages give anything from 2 to 6 km."
+   },
+   {
+    "field": "place.risks.drought",
+    "was": "Wettest year given as 1,496 mm in 2015; trend worsening",
+    "now": "1,842 mm in 2021; trend mixed",
+    "why": "The monthly file has a complete, wetter 2021, and 2013–2021 were all above the station normal while the grid shows a 6% drop."
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "was": "Only the grid’s 3.5 frost nights a year",
+    "now": "Adds that the station logged 14 nights at or below 0 °C since 1964, the last in January 1983",
+    "why": "The daily file shows far less frost than the grid."
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "was": "Ajijic roughly 690 m lower",
+    "now": "roughly 680 m lower",
+    "why": "2,220 m less 1,538 m is 682 m."
+   },
+   {
+    "field": "experience.feel",
+    "was": "humidity near 65% by August",
+    "now": "near 66%",
+    "why": "The data sheet gives 65.7%."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Guadalajara 124 km north, beside straight-line distances",
+    "now": "about 91 km north-northwest in a straight line and given as 124 km",
+    "why": "The two kinds of distance were mixed in one sentence."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In Mazamitla’s own record",
+    "now": "In the grid record for Mazamitla",
+    "why": "The figure is from the modelled grid; the station shows something different."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "Crews fought a fire in May 2025; El Fresnal in May 2026",
+    "now": "Start dates of 12 May 2025 and 7 May 2026 and about 50 firefighters",
+    "why": "The repeated search gave the dates."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "irregular growth of lodging among the municipality’s main problems",
+    "now": "disorderly growth among its main problems as a destination",
+    "why": "Closer to what the study’s snippet says."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "About 14 km west-southwest at about 2,100 m",
+    "now": "To the west-northwest, about 25 km away, at about 2,100 m",
+    "why": "Recomputed from INEGI 2020 census coordinates and altitude. check-bearings.py reads the Wikipedia coordinates, which are wrong for this town, so it cannot confirm this distance."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "About 17 km northwest at about 2,013 m",
+    "now": "About 16 km northwest at about 2,070 m",
+    "why": "Recomputed from INEGI 2020 census coordinates and altitude."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "The sugar-mill station there stands at about 1,450 m, about 35 km southwest.",
+    "now": "About 35 km southwest, in a valley far below the sierra: INEGI puts the town at about 1,117 m, though the sugar-mill weather station is catalogued at 1,450 m.",
+    "why": "SMN catalogues the station at 1,450 m, but its point lies about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m, so the drop was understated."
+   },
+   {
+    "field": "history.why",
+    "was": "about 770 m lower, averages",
+    "now": "well below it to the southwest, averages",
+    "why": "SMN catalogues the station at 1,450 m, but its point lies about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m, so the drop was understated."
+   },
+   {
+    "field": "history.contrasts.1.label",
+    "was": "(≈35 km SW, ≈770 m lower)",
+    "now": "(≈35 km SW, lower valley)",
+    "why": "SMN catalogues the station at 1,450 m, but its point lies about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m, so the drop was understated."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "the Tamazula sugar-mill station, at only 1,450 m, records",
+    "now": "the Tamazula sugar-mill station, far lower down, records",
+    "why": "SMN catalogues the station at 1,450 m, but its point lies about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m, so the drop was understated."
+   },
+   {
+    "field": "profile.citations.7.note",
+    "was": "At 1,450 m southwest of the sierra",
+    "now": "Southwest of the sierra; catalogued at 1,450 m, though the town is at about 1,117 m",
+    "why": "SMN catalogues the station at 1,450 m, but its point lies about 1.5 km from the town of Tamazula, which INEGI puts at 1,117 m, so the drop was understated."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Mostly Luvisol, with Cambisol; shallow, stony Leptosol-type ground on steeper hills",
+    "now": "Volcanic Andosol for the most part, with clay-richer Luvisol; shallow, stony Leptosol on some steep ground",
+    "why": "INEGI’s municipal compendium, opened, gives Andosol 54% and Luvisol 36%; the old shares came from a search snippet of another profile and left out the main soil."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The state statistics institute’s 2026 municipal profile gives Luvisol as about 47% of the municipality and Cambisol about 24% (search result); older descriptions also list haplic Phaeozem and Lithosol. Luvisols carry a clay-richer layer below the surface, so check how fast a lot drains after rain. No measured pH was found: the 5.6–6.5 range is an editor’s estimate.",
+    "now": "INEGI’s 2010 compendium maps Andosol, a light soil formed from volcanic material, on about 54% of the municipality and Luvisol on about 36%, with some Leptosol and Phaeozem; the town itself grew over Andosol and Luvisol. The state’s 2026 profile gives a different split, led by Luvisol (search result). Luvisols carry a clay-richer layer below the surface, so check how fast a lot drains after rain. No measured pH was found: the 5.6–6.5 range is an editor’s estimate.",
+    "why": "INEGI’s municipal compendium, opened, gives Andosol 54% and Luvisol 36%; the old shares came from a search snippet of another profile and left out the main soil."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "The municipality runs from about 1,434 m to 2,841 m",
+    "now": "INEGI gives the municipality a range from about 1,500 m to 2,700 m",
+    "why": "INEGI’s compendium, opened, gives 1,500 to 2,700 m; the old range rested on a search snippet."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "about 1,400 m of relief",
+    "now": "about 1,200 m of relief",
+    "why": "INEGI’s compendium, opened, gives 1,500 to 2,700 m; the old range rested on a search snippet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fire events, soil shares, the municipal elevation range and the church’s history rest on search results.",
+    "now": "Fire events and the church’s history rest on search results. Two official sources disagree on the main soil; the text follows the INEGI compendium, which could be opened. The hardiness zone is an estimate from a coldest night of about 0 °C; the US map it imitates does not cover Mexico.",
+    "why": "Follows the soil, relief and hardiness changes."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equiv.",
+    "now": "10a equivalent (estimate)",
+    "why": "The record’s coldest night of an average year is 0 °C, which falls in 10a (−1.1 to 1.7 °C), not 9b; growability had no zone."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(absent)",
+    "now": "10a equivalent (estimate)",
+    "why": "The record’s coldest night of an average year is 0 °C, which falls in 10a (−1.1 to 1.7 °C), not 9b; growability had no zone."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[0]",
+    "claim": "An earthquake destroyed the earlier church in 1941 and it was rebuilt in 1970",
+    "why": "A repeated search found no source for either date."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Guadalajara residents fill the cabins at weekends",
+    "why": "The source says only that the town is a popular resort for them."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "National projections point to drier springs",
+    "why": "The source does not single out spring; replaced by a labelled editor’s reading."
+   }
+  ]
  }
 }

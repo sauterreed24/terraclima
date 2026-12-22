@@ -11,12 +11,11 @@
   "lat": 18.8498,
   "lon": -97.1036,
   "elevationM": 1230,
-  "reliefContext": "Windward mountain city below Pico de Orizaba, where Gulf moisture climbs into the Sierra Madre Oriental.",
-  "biome": "Montane cloud forest and coffee-citrus transition",
-  "koppen": "Cfb/Cwb transition",
+  "reliefContext": "Orizaba sits at about 1,230 m on a valley floor where the Río Orizaba joins the Río Blanco, at the foot of the climb from the Gulf lowlands to the Mexican Plateau. The municipality rises from about 1,000 m to 2,100 m. Pico de Orizaba, at 5,636 m, stands about 27 km northwest, and the Sierra de Zongolica rises to the south.",
+  "biome": "Humid mountain forest and coffee country around a built-up valley floor",
+  "koppen": "Cwa",
   "archetypes": [
    "cloud-forest",
-   "volcanic-upland",
    "eternal-spring-highland"
   ],
   "drivers": [
@@ -24,9 +23,9 @@
    "elevation-lapse-rate",
    "tropical-convection"
   ],
-  "summaryShort": "A humid highland Veracruz city where Gulf air, volcanic relief, and cloud-forest edges make a green eternal-spring variant.",
-  "summaryImmersive": "Orizaba lies at about 1230 m in a valley on the wet eastern side of the Mexican highlands, below Pico de Orizaba, the country's highest mountain. Moist air from the Gulf of Mexico rises against the sierra here, so cloud and drizzle are common and the hills are green all year. Temperatures are mild: afternoons run from about 25°C in winter to 30°C in May, and nights from about 10°C to 15°C. About 1410 mm of rain falls in a year, most of it from June to September. In winter, cold fronts from the north bring days of mist and light rain. Floods and landslides after heavy rain are the main hazards.",
-  "whyDistinct": "Windward slope lift below Pico de Orizaba creates a humid highland climate with cloud-forest character and strong rainfall gradients over short distances.",
+  "summaryShort": "A brewing and textile city in a rain-soaked valley below Mexico’s highest mountain, where Gulf air climbs, afternoons stay warm, and frost is rare.",
+  "summaryImmersive": "From June to September it rains on about seven days in ten at Orizaba’s weather observatory. Moist air from the Gulf of Mexico rises against the mountains here and drops its water on a valley floor at about 1,230 m. The gridded record shown in this profile gives about 1,413 mm a year, but the observatory itself has measured much more: about 2,090 mm on average in 20 complete years between 1951 and 1972. Temperatures move little. Afternoons run from about 24 °C in January to 29.5 °C in May, nights from about 10 °C to 16 °C, and frost is rare. The city grew on this setting, with textile mills, a brewery founded in 1894 and the railway to the plateau. The same rain brings floods along the rivers and landslides on the mountain highway to Puebla.",
+  "whyDistinct": "Orizaba sits just where Gulf air is forced to climb. As the air rises it cools, and its moisture falls as rain on the slopes and valleys facing the sea. A short distance changes everything: the observatory averaged about 2,090 mm a year in 20 complete years from 1951 to 1972, while Maltrata, about 19 km farther west and nearly 500 m higher, had a 1961–1990 normal of only 751 mm. Farther on lies the dry side of the volcano. Height does the rest, keeping the city milder than the lowlands but low enough that frost seldom reaches it.",
   "climate": {
    "tempHighC": [
     21,
@@ -75,64 +74,81 @@
    "hardinessZone": "10b equiv."
   },
   "soil": {
-   "texture": "Volcanic and alluvial loam on humid mountain slopes",
+   "texture": "Mainly thin Leptosols, with some Regosol and Vertisol; old and recent river deposits on the valley floor",
    "drainage": "moderate",
    "phRange": [
     5.5,
-    6.8
+    7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium lists Leptosol as the main soil outside the built-up area, followed by Regosol and Vertisol. The rock mapped there is mostly Cretaceous limestone, with some shale and river deposits. The city itself covers about 69% of the municipality, and INEGI rates 96% of the land unfit for farming. No published pH was found: the 5.5–7.5 range is an editor’s estimate, so test your own plot."
   },
   "growability": {
    "score": 78,
+   "hardinessZone": "10b equivalent (estimate)",
    "growsWell": [
-    "Coffee",
-    "Citrus",
-    "Avocado",
-    "Banana in lower pockets",
-    "Ornamentals"
+    "Coffee on the surrounding slopes",
+    "Maize",
+    "Sugarcane",
+    "Avocados",
+    "Bananas and plantains",
+    "Oranges and limes",
+    "Chayote",
+    "Orchids"
    ],
    "tricky": [
-    "Dryland crops",
-    "High-chill fruit"
-   ]
+    "Fruit that needs a long cold winter",
+    "Plants that rot in wet ground from June to September",
+    "Large plots: most land outside the city is steep and thin-soiled"
+   ],
+   "orchard": "Coffee, maize and sugarcane are the main crops of neighbouring Ixhuatlancillo and Río Blanco. In Ixtaczoquitlán, just east and about 200 m lower, avocados, bananas, oranges, limes, mamey and black sapote are all listed as growing. Fruit that needs winter chill is a poor match, since January afternoons average about 24 °C.",
+   "homeGarden": "The record shows about 365 frost-free days and roughly 3,675 growing degree days (base 10 °C), so something can grow in every month. From June to September drainage matters more than watering: raised beds and airy spacing help. From December to April the rain thins out and young plants may need a hand. An observatory low of −1 °C in January 1987 shows that frost is possible."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "The wet valley floor seldom burns, but the volcano’s slopes do in the dry months. A fire in 2022 covered about 65 ha in La Perla and Mariano Escobedo, north of the city, and in early 2023 about 250 ha burned on the mountain."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In early September 2011 several rivers and streams, the Chiquito and Carbonera among them, overflowed, and homes were damaged in Orizaba, Nogales and Río Blanco. In June 2003 the swollen Río Chiquito broke fuel pipelines at Balastrera, in Nogales, and the explosion killed at least five people. Low streets by the Río Orizaba flood after heavy rain; Avenida Poniente 18 is the best-known case."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "The driest complete year in the observatory’s 1951–1972 record still brought about 1,630 mm. Dry spells come before the rains: January to May 2024 gave only about 118 mm, less than half the 1951–1972 average for those months. Veracruz and Puebla both draw fresh water from the volcano, whose ice is shrinking."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The gridded record averages about one day a year above 35 °C; the observatory averaged about five in six complete years between 2019 and 2025, and reached 38.8 °C on 8 May 2024. Nights usually cool to about 15 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 4 °C. The observatory’s lowest reading is −1 °C, on 28 January 1987, and frost comes in only a few years."
    },
    "smoke": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "No long smoke record was found for the city. Fires on the volcano in the dry months are the likeliest source: the director of its national park counted 16 of them, over 515 ha, in 2022."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The observatory measured 142.7 mm in one day on 31 May 2025 and 154 mm on 18 August 1951, its highest. During the storm Ernesto in August 2012, a tree fell on a pick-up in neighbouring Río Blanco and killed three members of a family."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 26 October 2024 a hillside collapsed onto the Puebla–Orizaba highway in the Cumbres de Maltrata, west of the city; the highway operator, Capufe, counted six vehicles buried, and traffic toward Puebla was restored only around 1 February 2025, on a provisional road. Steep ground above the valley floor deserves the same caution."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 1,230 m, with the port of Veracruz about 107 km away to the east-northeast; no coastal exposure."
    }
   },
   "scores": {
@@ -146,107 +162,916 @@
   "liveSignals": {
    "costPressure": 26,
    "accessFriction": 30,
-   "note": "Highland Veracruz town with low cost-of-living; Veracruz international airport ~2 h away.",
+   "note": "Orizaba is the centre of a metropolitan area of 462,221 people (2020), with a regional hospital of the social-security institute IMSS in the city and a state hospital in Río Blanco. The nearest large airport is Veracruz, about 102 km away in a straight line, with 1,872,697 passengers in 2025 and flights within Mexico and to the United States. The toll highway to Puebla climbs the Cumbres de Maltrata, where a landslide in late October 2024 disrupted it for about three months. The cost figure is an editor’s estimate: a 2012 Mercer study ranked the city among the cheapest of 42 in Mexico, and its population slipped between 2015 and 2020.",
    "sources": [
     {
-     "label": "INEGI — Orizaba urban profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Orizaba (population, metropolitan area, 2012 cost study)",
+     "url": "https://en.wikipedia.org/wiki/Orizaba"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Veracruz International Airport (2025 passengers, area served)",
+     "url": "https://en.wikipedia.org/wiki/Veracruz_International_Airport"
+    },
+    {
+     "label": "Universidad Veracruzana — Teaching hospitals: IMSS Orizaba and Río Blanco (search result)",
+     "url": "https://www.uv.mx/espmed/programas-academicos/ubicacion-de-los-programas-academicos/"
+    },
+    {
+     "label": "Mexico Daily Post — Landslide closes the Puebla–Orizaba highway, 28 October 2024 (search result)",
+     "url": "https://mexicodailypost.news/2024/10/28/emergency-in-puebla-orizaba-massive-landslide-closes-highway-32-km-of-traffic-stopped"
     }
    ]
   },
   "relocationFit": [
-   "cloud-forest lovers",
-   "coffee people"
+   "mild winters without snow",
+   "industrial city with regional services",
+   "rain-loving gardeners",
+   "coffee country"
   ],
   "travelFit": [
    "Pico de Orizaba views",
-   "green highland walks"
+   "cable car and river walk",
+   "iron architecture and industrial history",
+   "green mountain walks"
   ],
-  "whoWouldLove": "People who want green mountains, mild temperatures, and Veracruz culture without lowland heat.",
-  "whoMightNot": "People seeking dry air and constant sun.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who like green hills, warm afternoons, cool nights and a proper working city, and who do not mind clouds or months of rain. Gardeners get a year almost free of frost.",
+  "whoMightNot": "Anyone who wants dry air and steady sun, hates damp walls and mould, or needs an airport close by. Buyers drawn to a riverside or hillside house should think hard about floods and slides.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Maltrata, Veracruz",
+    "note": "About 19 km west-southwest and nearly 500 m higher, on the way up to the plateau. Its 1961–1990 station normal is 751 mm of rain, little more than a third of what Orizaba’s observatory averaged in 1951–1972, and January nights average 6.8 °C."
+   },
+   {
+    "placeId": "puebla-mx",
+    "label": "Puebla",
+    "note": "About 118 km west on the plateau, at about 2,140 m. It gets about 814 mm a year in its gridded record against Orizaba’s 1,413 mm, and January nights average about 6 °C rather than 10 °C."
+   },
+   {
+    "placeId": "xalapa-mx",
+    "label": "Xalapa",
+    "note": "About 80 km north-northeast, another wet city on slopes that face the Gulf, at an elevation of about 1,427 m. The gridded records put it close to Orizaba, with about 1,377 mm a year and January nights near 9 °C."
+   },
+   {
+    "label": "Fortín de las Flores",
+    "note": "About 12 km east-northeast and about 200 m lower. Its 1961–1990 normals show January nights of 12.6 °C and 1,918 mm of rain a year: warmer nights, and almost as wet."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Orizaba",
+    "role": "hub",
+    "population": "120,500 (2020)",
+    "note": "The seat of a small, almost wholly urban municipality and of a twelve-municipality metropolitan area; named a Pueblo Mágico in 2015."
+   },
+   {
+    "name": "Río Blanco",
+    "role": "town",
+    "population": "41,785 (2020, municipality)",
+    "note": "About 5 km west-southwest. Its great textile mill, inaugurated in 1892, was at the centre of the strike of January 1907."
+   },
+   {
+    "name": "Ixtaczoquitlán",
+    "role": "town",
+    "population": "26,187 (2020)",
+    "note": "About 4 km east and about 1,009 m high, some 200 m lower than Orizaba. Morelos’s insurgents fought the royalists at Escamela here in 1812."
+   },
+   {
+    "name": "Nogales",
+    "role": "town",
+    "population": "21,261 (2020)",
+    "note": "About 8 km west-southwest at about 1,280 m, with one of the earliest sugar mills in the Americas in its past."
+   },
+   {
+    "name": "Fortín de las Flores",
+    "role": "town",
+    "population": "21,391 (2020)",
+    "note": "About 12 km east-northeast, on the edge of the deep Metlac ravine."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the cable car up Cerro del Borrego",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The line climbs to an eco-park on the hill west of the centre, where a lookout stands about 312 m above the city. Mornings give the best chance of seeing the volcano; a footpath also goes up."
+   },
+   {
+    "label": "Walk beside the Río Orizaba",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A riverside path follows the river through the city, under a series of old bridges such as the Puente La Beneficencia of 1838. Animal enclosures line part of it."
+   },
+   {
+    "label": "See the Palacio de Hierro",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The former city hall is an Art Nouveau building of iron and steel, made in Belgium, shipped in pieces and opened in 1894."
+   },
+   {
+    "label": "Visit the botanical garden and its orchid house",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "BIORI, the Jardín Botánico de Orizaba, mixes plants with outdoor art and gives a whole building to orchids."
+   },
+   {
+    "label": "Explore Cañón del Río Blanco National Park",
+    "kind": "nature",
+    "season": "dry season",
+    "note": "The park, decreed in 1938, covers 488 km² of the upper Río Blanco, with a canyon, waterfalls, pine and oak forest and humid mountain forest."
+   },
+   {
+    "label": "Look into the Metlac ravine at Fortín",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The Barranca de Metlac is the best-known sight of Fortín de las Flores, about 12 km east-northeast, and lies on the edge of the national park."
+   },
+   {
+    "label": "Climb Pico de Orizaba with an experienced party",
+    "kind": "nature",
+    "season": "October to March",
+    "note": "The usual route goes up the far, northern side of the mountain from a hut at 4,250 m, by way of the Jamapa Glacier, whose ice has retreated sharply, so older route descriptions may no longer hold. It is a high-altitude snow and ice climb, not a day walk from the city."
+   }
+  ]
  },
  "experience": {
-  "feel": "Orizaba feels like a green, dripping valley at the foot of Mexico's highest volcano. Gulf air piles against the Sierra Madre Oriental here, so summer brings torrential afternoon rain, winter nortes bring the fine drizzle locals call chipi-chipi, and at 1,230 m the air stays soft and mild — afternoons in the mid-to-high 20s, nights around 10–15°C — beneath the snowy cone of Citlaltépetl.",
+  "feel": "Warm by day, cool at night, and damp for much of the year. Afternoons average between about 24 °C and 30 °C, nights between about 10 °C and 16 °C, and average humidity runs from about 67% in April to 84% in January. In summer the clouds build over the green hills and rain falls on about seven days in ten. On a clear morning the white cone of Pico de Orizaba stands over the valley.",
   "seasons": {
-   "winter": "The driest season, though nortes still bring days of mist and drizzle. Afternoons average 25°C, nights cool to 10°C, and the volcano is most often visible at dawn.",
-   "spring": "The warmest months, with afternoons near 29°C and hazy skies before the rains break in late May.",
-   "summer": "It rains nearly every afternoon, about 740 mm over three months. Temperatures stay moderate, about 28°C by day and 15°C at night.",
-   "autumn": "The rain peaks in September. By November the storms are spent, afternoons average 25°C and the hills are deep green."
+   "winter": "The dry side of the year, though not truly dry: the observatory still sees rain on about one day in five. Afternoons average about 25 °C and nights about 10 °C. Cold winds called nortes blow along the Gulf coast, and nearby Ixtaczoquitlán reports frequent night fog in December and January.",
+   "spring": "The warmest season. Afternoons average about 29 °C in April and May, and the observatory reached 38.8 °C on 8 May 2024. Rain stays light until May, then builds quickly.",
+   "summer": "The rains take over. The gridded record gives about 741 mm from June to August, and the city’s observatory has measured much more. Afternoons ease to about 28 °C, nights hold near 15 °C, and single days can bring over 100 mm.",
+   "autumn": "September is the wettest month in the gridded record, about 267 mm, and the season for floods and slides runs on into October. By November the rain drops to about 46 mm, afternoons average about 25 °C, and the hills are still green."
   },
-  "travelerFit": "Visitors come for the river walk, the cable car up Cerro del Borrego, the iron Palacio de Hierro, and views of Pico de Orizaba.",
-  "residentFit": "A mid-sized industrial and brewing city with a mild, wet climate. It suits people who prefer green hills and cloud to sun.",
-  "texture": "Heavy rain on steep slopes means flash floods and landslides, and tropical storms from the Gulf add to them. Dampness is a permanent feature."
+  "travelerFit": "Visitors come for the cable car up Cerro del Borrego, the walk along the Río Orizaba, the iron palace on the main square and, with luck, a clear morning view of the volcano. Dress for rain between June and October.",
+  "residentFit": "It suits people who want a mid-sized industrial city with hospitals, universities and shops, mild temperatures and a green setting. They will live with damp, heavy summer rain and a highway to Puebla that slides can close.",
+  "texture": "The rain that keeps the valley green also sets its limits. Rivers rise fast, slopes give way, and houses need good roofs, drains and ventilation. The city lies in earthquake country too: the shock of 28 August 1973 brought down a twelve-storey apartment building here."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Orizaba and Veracruz highland normals",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid only, with no station correction; drier, and warmer by day, than the city’s observatory."
    },
    {
-    "label": "INEGI digital map — Pico de Orizaba relief context",
+    "label": "SMN–CONAGUA — Daily record, station 30120 Orizaba (Obs)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30120.txt",
+    "note": "At 1,237 m, 1951–2026 with gaps. Source of the complete-year rain averages, rain days, days above 35 °C and dated extremes."
+   },
+   {
+    "label": "SMN–CONAGUA — Monthly record, station 30120 Orizaba (Obs)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/ver/mes30120.txt",
+    "note": "Yearly totals; 2,811.6 mm in 2025 is the highest."
+   },
+   {
+    "label": "SMN–CONAGUA — Extreme values, station 30120 Orizaba (Obs)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30120.txt",
+    "note": "Lowest reading −1 °C on 28 January 1987."
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 30212 Maltrata",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30212.txt",
+    "note": "At 1,720 m: 751 mm a year; January mean low 6.8 °C."
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 30061 Fortín de las Flores",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30061.txt",
+    "note": "At 1,020 m: 1,918.4 mm a year; January mean low 12.6 °C."
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1981–2010, station 30115 Naranjal",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/ver/nor8110_30115.txt",
+    "note": "At 697 m: mean high 28.0 °C, 31.2 °C in May; 2,462.6 mm a year."
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Orizaba",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30118.pdf",
+    "note": "Climate, rock, soils, rivers, land use and monuments; maps 1,500–2,000 mm of rain a year."
+   },
+   {
+    "label": "Wikipedia — Orizaba (history, sights, economy, 1981–2000 climate box)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orizaba"
+   },
+   {
+    "label": "Wikipedia — Pico de Orizaba (height, glaciers, climate, eruptions, routes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pico_de_Orizaba"
+   },
+   {
+    "label": "Wikipedia — Orizaba River (course, bridges, flooding)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orizaba_River"
+   },
+   {
+    "label": "Wikipedia — Blanco River (Veracruz)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blanco_River_(Veracruz)"
+   },
+   {
+    "label": "Wikipedia — Cañón del Río Blanco National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_del_R%C3%ADo_Blanco_National_Park"
+   },
+   {
+    "label": "Wikipedia — Oaxacan montane forests (cloud forest)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oaxacan_montane_forests"
+   },
+   {
+    "label": "Wikipedia — Río Blanco strike",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/R%C3%ADo_Blanco_strike"
+   },
+   {
+    "label": "Wikipedia — Río Blanco, Veracruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/R%C3%ADo_Blanco,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Nogales, Veracruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nogales,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Ixtaczoquitlán (crops, weather, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ixtaczoquitl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Ixhuatlancillo (crops)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ixhuatlancillo"
+   },
+   {
+    "label": "Wikipedia — Fortín de las Flores",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort%C3%ADn_de_las_Flores"
+   },
+   {
+    "label": "Wikipedia — Córdoba, Veracruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Cuauhtémoc Moctezuma Brewery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Moctezuma_Brewery"
+   },
+   {
+    "label": "Wikipedia — Mexican Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Railway"
+   },
+   {
+    "label": "Wikipedia — 1973 Veracruz earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1973_Veracruz_earthquake"
+   },
+   {
+    "label": "Wikipedia — Battle of Cerro del Borrego",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cerro_del_Borrego"
+   },
+   {
+    "label": "Wikipedia — Second French intervention in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Maximilian I of Mexico (the council of November 1866)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maximilian_I_of_Mexico"
+   },
+   {
+    "label": "Wikipedia — José María Morelos (capture of Orizaba, 1812)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos"
+   },
+   {
+    "label": "Wikipedia — La Malinche (marriage at Orizaba)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Malinche"
+   },
+   {
+    "label": "Wikipedia — Francisco Gabilondo Soler",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Gabilondo_Soler"
+   },
+   {
+    "label": "Wikipedia — Orizaba Nahuatl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orizaba_Nahuatl"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ernesto (2012) (deaths in Río Blanco)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ernesto_(2012)"
+   },
+   {
+    "label": "Wikipedia — Norte (wind)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norte_(wind)"
+   },
+   {
+    "label": "Wikipedia — Veracruz International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "La Jornada — State damage count after the Veracruz floods, 5 September 2011 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2011/09/05/estados/032n2est"
+   },
+   {
+    "label": "La Jornada — River flooding in Veracruz, 6 September 2011 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2011/09/06/estados/032n2est"
+   },
+   {
+    "label": "La Jornada — Pipeline explosion at Balastrera, Nogales, 8 June 2003 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2003/06/08/044n1soc.php?printver=1",
+    "note": "Reports of the death toll differ."
+   },
+   {
+    "label": "El Siglo de Torreón — Balastrera explosion, June 2003 (search result)",
+    "kind": "other",
+    "url": "https://www.elsiglodetorreon.com.mx/galerias/foto/12999",
+    "note": "The Río Chiquito’s flood carried rocks and trees that broke the pipelines."
+   },
+   {
+    "label": "Mexico Daily Post — Landslide closes the Puebla–Orizaba highway, 28 October 2024 (search result)",
+    "kind": "other",
+    "url": "https://mexicodailypost.news/2024/10/28/emergency-in-puebla-orizaba-massive-landslide-closes-highway-32-km-of-traffic-stopped"
+   },
+   {
+    "label": "N+ — Puebla–Orizaba highway closed on the fourth day, 29 October 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/estados/autopista-puebla-orizaba-cerrada-hoy-29-de-octubre-2024-declaran-emergencia-derrumbe/"
+   },
+   {
+    "label": "ADN40 — Vehicles buried by the Orizaba–Puebla highway slide, 4 November 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.adn40.mx/mexico/2024-11-04/capufe-6-vehiculos-sepultados-deslave-autopista-orizaba-puebla"
+   },
+   {
+    "label": "Por Esto — Fire on the slopes of Pico de Orizaba, 1 April 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/mexico/2022/4/1/se-registra-incendio-en-las-faldas-del-pico-de-orizaba-afecta-65-hectareas.html"
+   },
+   {
+    "label": "Mongabay Latam — Forest fires on Pico de Orizaba, February 2023 (park fire count for 2022) (search result)",
+    "kind": "other",
+    "url": "https://es.mongabay.com/2023/02/incendios-forestales-afectan-pico-de-orizaba-mexico/"
+   },
+   {
+    "label": "Grupo Animal — 250 ha burned on Pico de Orizaba, 2023 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/sociedad/pico-de-orizaba-temporada-incendios-forestales-mexico"
+   },
+   {
+    "label": "Universidad Veracruzana — News on the loss of the Jamapa glacier (search result)",
+    "kind": "other",
+    "url": "https://www.uv.mx/prensa/tag/jamapa/",
+    "note": "Reports differ on whether the ice tongue has already gone."
+   },
+   {
+    "label": "Universidad Veracruzana — Teaching hospitals: IMSS Orizaba and Río Blanco (search result)",
+    "kind": "other",
+    "url": "https://www.uv.mx/espmed/programas-academicos/ubicacion-de-los-programas-academicos/"
+   },
+   {
+    "label": "Wikimedia Commons — File:En las faldas del Pico de Orizaba.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:En_las_faldas_del_Pico_de_Orizaba.jpg"
+   },
+   {
+    "label": "El Ciudadano — Provisional road at km 231 of the Puebla–Orizaba highway, February 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elciudadano.com/?p=1087117"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Cervecería Cuauhtémoc Moctezuma",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Cervecer%C3%ADa_Cuauht%C3%A9moc_Moctezuma"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Francisco Gabilondo Soler",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Francisco_Gabilondo_Soler"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Orizaba (parks and monuments)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Orizaba"
+   },
+   {
+    "label": "México Desconocido — Atalaya de Cristal, Orizaba lookout (search result)",
+    "kind": "other",
+    "url": "https://escapadas.mexicodesconocido.com.mx/atalaya-de-cristal-orizaba/"
    }
   ],
-  "confidenceNotes": "Tier C entry — windward mountain gradients are strong; use the numbers as conservative regional guidance rather than parcel-grade normals.",
+  "confidenceNotes": "The climate figures shown are Daymet 1 km grid means for 1996–2025 with no station correction, so confidence is limited. The city’s own observatory (SMN station 30120, 1,237 m) disagrees, above all on rain: 20 complete years from 1951 to 1972 average about 2,090 mm, and six complete years between 2019 and 2025 about 2,450 mm, against 1,413 mm on the grid. INEGI maps 1,500–2,000 mm for the municipality, and Fortín’s 1961–1990 normal is 1,918 mm, so the grid is probably too dry here; the cause has not been tested. The observatory’s daily file has gaps and no 1991–2020 normal is published for it. Three rainy-season months in those 20 years (September 1969, September and October 1972) are entered as exactly 0 mm, probably missing data, so the 2,090 mm average may be low. Yearly totals near 250–370 mm for much of 1982–2003 look like a unit error and were left out, as was an isolated 39.7 °C on 12 June 2024 that does not fit the days around it. By day the grid runs about 1.6 to 2.7 °C warmer than the observatory’s long-term monthly means. The Köppen code, humid subtropical with a dry winter (Cwa), comes from the grid, where May averages about 22.4 °C; the boundary is 22 °C, and Wikipedia gives subtropical highland (Cwb). The hardiness zone is an estimate from a coldest night near 4.4 °C, on the line between 10b and 11a. The soil pH range and cost figure are editor’s estimates. Distances are straight lines. The observatory’s cooler May mean would fall on the Cwb side. Fire, flood, landslide, hospital and recent glacier details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Cloud-base and rainfall timing shifts affect coffee and slope stability.",
-   "outlook2100": "Cloud-forest bands move upslope while heavy-rain risk increases.",
+   "outlook2050": "No downscaled projection for Orizaba is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. Coffee, grown on the slopes around the city, is sensitive to heat, drought and heavy rain, and regional studies cited for Mexico warn that some areas could stop being suitable for it.",
+   "outlook2100": "Mexico as a whole is estimated to be about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain overall but more intense downpours. For Orizaba the open questions are the mountain’s ice, which is shrinking, and how hard the rain falls. Neither has a local forecast here, so treat any precise claim with care.",
    "keyShifts": [
     {
-     "variable": "Cloud base",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the gridded record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Glaciers on Pico de Orizaba",
+     "direction": "down",
+     "note": "Researchers at the Universidad Veracruzana report rapid loss of the northern glacier and link it to climate change. The Jamapa river basin, on the mountain’s other side, is the one they expect to lose water supply."
+    },
+    {
+     "variable": "Days of very heavy rain",
+     "direction": "up",
+     "note": "The observatory logged 11 days above 100 mm in 1951–1972 and 10 in the shorter span 2019–2025. The file has gaps, so this is a hint, not a proven trend."
     }
    ],
-   "resilienceNote": "Moisture buffers heat but increases landslide and infrastructure diligence."
-  }
+   "resilienceNote": "Rain is plentiful, and height softens the heat. In the editor’s reading the weak points are drainage, slopes and the mountain road: more intense rain would press on all three. A house well above the rivers and away from cut slopes avoids much of that."
+  },
+  "deepSections": [
+   {
+    "id": "where-gulf-air-climbs",
+    "title": "Where Gulf air climbs",
+    "paragraphs": [
+     "Pico de Orizaba and the ranges beside it form a wall between the Gulf coastal plain and the Mexican Plateau. Trade winds carry moisture in from the Gulf, and as the air is pushed uphill it cools and its water condenses. The mountain’s eastern face is often wrapped in fog and low cloud, while its western side lies in a rain shadow with about 550 mm a year.",
+     "The city’s stations trace that change on the ground. Fortín, about 12 km east-northeast and lower, has a 1961–1990 normal of 1,918 mm. Orizaba’s observatory averaged about 2,090 mm in 20 complete years from 1951 to 1972. Maltrata, about 19 km west-southwest and nearly 500 m higher, drops to 751 mm. In roughly 30 km of map distance the country turns from wet hills to the edge of the dry plateau."
+    ]
+   },
+   {
+    "id": "how-much-rain",
+    "title": "How much rain really falls",
+    "paragraphs": [
+     "Two sources give two answers. The 1 km grid behind this profile’s charts puts the city at about 1,413 mm a year. The observatory’s own gauge says more: 1,869 mm in 2019, the lowest of six recent complete years, and about 2,812 mm in 2025, the highest total in its file. INEGI’s map of the municipality, 1,500 to 2,000 mm, also sits above the grid. Plan roofs and drains for the wetter figure. The grid also runs warm by day: its January afternoons average about 24 °C, against about 22 °C in the observatory’s long record.",
+     "Both agree on the calendar. The rain builds in May, stays heavy until September and fades through October and November. In the observatory’s complete years about seven days in ten between June and September bring at least 1 mm. Winter rain is lighter, on about one day in five from December to February, and the longest dry spell of an average year on the grid lasts about 45 days."
+    ]
+   },
+   {
+    "id": "rivers-slopes-and-faults",
+    "title": "Rivers, slopes and shaking ground",
+    "paragraphs": [
+     "Most homes stand well above the Río Orizaba, which rises at the foot of the volcano, runs partly underground and joins the Río Blanco at the southern edge of the city. Low streets are another matter. In September 2011 several rivers in the area overflowed and damaged homes in Orizaba and Río Blanco, and in June 2003 a flood in neighbouring Nogales broke fuel pipelines and set off a deadly explosion.",
+     "The road to the plateau is the other weak point. In late October 2024 a slope failed on the Cumbres de Maltrata, burying vehicles and disrupting the toll highway for about three months. Earthquakes can strike too. On 28 August 1973, at 3:50 in the morning and in the middle of the rainy season, a shock of magnitude 7.1 hit Orizaba and its neighbours, and a twelve-storey apartment building in the city collapsed."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Windward of the Sierra Madre Oriental and below Pico de Orizaba (Citlaltépetl), Gulf air is lifted into cloud and heavy rain. At 1,230 m the city is cooler than Veracruz port and far wetter than Puebla’s basin, with about 1,410 mm a year. Coffee and citrus mark the transition band. Flooding on the Río Blanco is the cost of that orographic gift. A few tens of kilometres change the entire vegetation.",
-  "immersive": "Cloud sliding off Citlaltépetl is Orizaba’s ordinary sky. At 1,230 m on the wet side of Mexico’s highest peak, afternoons stay mild — highs near 29 °C are a hot day — and nights near 10 °C want a wall. Rain, about 1,410 mm, is not a brief thunderstorm hobby; it is a season that soaks streets and feeds the Río Blanco. Coffee on the slopes and citrus in warmer pockets are the agricultural translation of that cloud forest edge. Compared with Puebla’s dry light, this is a green, humid highland. Compared with the port of Veracruz, it is a relief. Flood marks on walls are part of the architecture.",
-  "feel": "Orizaba feels like a green, rain-washed valley at the foot of a giant. The city lies in a fertile valley on the mountain slopes between the Gulf coast and the central plateau, surrounded by steep, forested hills, and to the north, on clear days, rises the snow-capped cone of the Pico de Orizaba, the highest mountain in Mexico. Rivers and springs run through the town, the air is soft and humid, and fine drizzle or heavy downpours fall much of the year. At about 1,230 m, the climate is mild, never very hot or cold, but rarely dry.",
+  "why": "Orizaba stands where air from the Gulf of Mexico is forced up against the mountains. Rising air cools, its moisture condenses, and rain falls heavily on the slopes that face the sea. The gridded record gives about 1,413 mm a year, and the city’s observatory has measured considerably more. About 19 km farther west, Maltrata gets little more than a third of the observatory’s total, because the air has already lost much of its water. At about 1,230 m the city is also cooler than the lowlands, so afternoons average between about 24 °C and 30 °C all year and frost is rare. The price of all this rain is flooding along the rivers and slides on the steep ground.",
+  "immersive": "Cloud is part of daily life here. Air from the Gulf climbs toward Citlaltépetl, the volcano 27 km to the northwest, and in summer rain falls on about seven days in ten. In the gridded record September alone brings about 267 mm. By January the pattern has loosened: afternoons near 24 °C, nights near 10 °C, some nights of fog, and now and then a clear dawn with snow on the mountain. Coffee and sugarcane grow in the neighbouring municipalities, and orchids fill a house of their own in the botanical garden. Below the green slopes lies a working city of brewing, paper and cement, with rivers that everyone watches when the rain does not stop.",
+  "feel": "Orizaba is a green, damp valley city under a giant. Hills close in around it, a river runs through its middle beneath old bridges, and to the northwest, on clear mornings, the white cone of Pico de Orizaba appears. At about 1,230 m the days are warm and the nights cool, and the air is seldom dry.",
   "seasons": {
-   "winter": "Mild, grey and drizzly — afternoons near 25°C on sunny days, nights around 10°C, and spells of chipi-chipi, the fine misty drizzle carried by the cold northern winds called nortes. On clear mornings the volcano gleams white over the city.",
-   "spring": "Warm and gradually wetter — afternoons climbing to about 30°C by May, the warmest of the year, with the first heavy thunderstorms arriving in late spring. The valley is lush and flowering.",
-   "summer": "Warm and very wet — afternoons near 28°C, nights around 15°C, and torrential rain most afternoons, sometimes from tropical storms sweeping in from the Gulf. The rivers rise, the forests drip, and the waterfalls on the hills roar.",
-   "autumn": "Wet then misty — September and October bring heavy rains and the risk of floods and landslides, before the nortes return in November with cooler, drizzly weather."
+   "winter": "Mild days near 25 °C and nights near 10 °C, with less rain than the rest of the year. Fog at night can drip from trees and roofs, a sound known in nearby Ixtaczoquitlán as chipi-chipi. The volcano shows best early in the morning.",
+   "spring": "Warm and brighter, with afternoons near 29 °C in April and May. Showers are few until May, when the monthly total more than doubles to about 83 mm in the gridded record and the first heavy storms arrive.",
+   "summer": "Rain on most days, with afternoons near 28 °C and nights near 15 °C. Rivers run high, cloud sits on the hills, and tropical systems from the Gulf can add a day or two of much heavier rain.",
+   "autumn": "September is as wet as midsummer, and October still brings about 139 mm in the gridded record. Then the rain fades, November nights cool to about 12 °C, and views of the mountain become more frequent."
   },
   "contrasts": [
    {
-    "label": "Córdoba (≈20 km E, ≈400 m lower)",
-    "note": "Down the slope in the coffee and sugar country, Córdoba is warmer and steamier, with hotter summer afternoons."
+    "label": "Córdoba (≈18 km ENE, ≈370 m lower)",
+    "note": "Lower, warmer sugar and coffee country. At Naranjal, a station south of Córdoba at 697 m, afternoons average 28.0 °C over the year and 31.2 °C in May (1981–2010 normals)."
    },
    {
-    "label": "Pico de Orizaba summit (≈25 km N, ≈4,400 m higher)",
-    "note": "The highest mountain in Mexico, at more than 5,600 m, is capped with glaciers and snow, and its summit is freezing all year."
+    "label": "Pico de Orizaba summit (≈27 km NW, ≈4,400 m higher)",
+    "note": "Mexico’s highest mountain, 5,636 m, still carries ice on its northern side, though it is shrinking fast. Above about 4,300 m the climate is alpine tundra, with snowstorms possible in any season."
    }
   ],
   "history": [
-   "In January 1907 the workers of the great textile mill at Río Blanco, just outside Orizaba, owned by French businessmen, were locked out by their employers after a wave of strikes across the country's mills. On 7 January, angry and hungry, they gathered outside the mill, and when the company store refused them credit, they looted and burned it. The government of Porfirio Díaz sent in troops, who opened fire on the crowds and hunted down strikers in the streets and hills, killing dozens, perhaps hundreds, of workers. The massacre of Río Blanco became a symbol of the injustice of the Díaz regime, and when the Revolution came three years later, the workers' demands helped shape the labour rights written into the constitution of 1917.",
-   "The Nahua town of Ahuilizapan, the place of pleasant waters, stood in this valley beneath the volcano the Aztecs called Citlaltépetl, the mountain of the star, and paid tribute to the Aztec empire. After the Spanish conquest, Orizaba became an important stop on the road between the port of Veracruz and Mexico City, where travellers paused to recover from the heat and fevers of the coast, and in the eighteenth century the Spanish crown made the region one of the few places in New Spain where tobacco could legally be grown. The tobacco factory, mule trains and sugar mills made the town prosperous.",
-   "In 1873 the new railway from Veracruz to Mexico City opened through Orizaba, and the rivers powered textile mills, making it one of the first industrial towns in Mexico. In 1896 the Moctezuma brewery was founded here, and the following year its German brewmaster created a beer called Dos Equis to celebrate the new century. In 1973 an earthquake damaged much of the region. Today Orizaba is a tidy, busy city, with a cable car that climbs to the summit of the Cerro del Borrego for views over the valley and the volcano."
+   "The city’s name is usually traced to the Nahuatl Āhuilizāpan, “place of pleasing waters”. Aztec power reached this part of Veracruz around 1450, under Moctezuma Ilhuicamina. After the conquest it was at Orizaba that Malintzin, Cortés’s interpreter, married Juan Jaramillo. Under Spanish rule the valley lay on the main road between the port of Veracruz and Mexico City, and nearby Nogales had one of the earliest sugar mills in the Americas. Orizaba became a villa in 1774 and a city in 1830. Nahuatl is still spoken in Ixhuatlancillo, to the north, and across the Sierra de Zongolica to the south.",
+   "Because it guarded the road, armies kept coming. José María Morelos took Orizaba in October 1812, with 10,000 men against 600 defenders. In 1862 the French used it as a base and fell back on it after their defeat at Puebla, and in mid-June they surprised a Mexican division by night on the Cerro del Borrego, the hill above the city. In November 1866 Emperor Maximilian met his ministers here and decided, by a narrow vote, not to abdicate. From 1874 to 1878 Orizaba was the capital of the state of Veracruz.",
+   "Industry changed the valley. Lucas Alamán founded the Cocolapan textile factory in 1836, the railway between Mexico City and Veracruz was opened on 1 January 1873, and the mill at Río Blanco was inaugurated in 1892. On 7 January 1907 workers locked out of that mill rioted and burned the company store. Soldiers killed 18 people that day. Federal troops arrived on the 8th, six strike leaders were executed the morning after, and cautious estimates put the dead at 50 to 70. The strike is remembered as a prelude to the Revolution of 1910. Brewing, paper, cement and steel are among its industries today, and 123,182 people lived in the municipality in 2020."
   ],
-  "deepTitle": "Star mountain",
+  "deepTitle": "Volcano, iron, beer",
   "deep": [
-   "The Pico de Orizaba, or Citlaltépetl, rises to more than 5,600 m, the highest mountain in Mexico and the third highest in North America, after Denali and Mount Logan. It is a dormant volcano, its glaciers shrinking fast, and it is climbed by mountaineers from around the world. It last erupted in the mid-nineteenth century.",
-   "The Palacio de Hierro, the Iron Palace, on Orizaba's main square, is a building of iron and steel prefabricated in Belgium and shipped to Mexico in pieces in the 1890s. It is often attributed to the workshop of Gustave Eiffel, the designer of the Eiffel Tower, and it now houses museums, including one devoted to beer.",
-   "On the night of 13 to 14 June 1862, a few weeks after the Mexican victory at Puebla, French troops climbed the Cerro del Borrego, the hill overlooking Orizaba, and surprised a Mexican force camped on its summit, routing it. The battle helped the French hold Orizaba as their base until they returned to take Puebla the following year.",
-   "Orizaba's rainy climate comes from its position on the slopes facing the Gulf of Mexico. Moist air from the sea rises up the mountains, cooling and condensing into clouds and rain, which fall on the valley for much of the year, while the high plateau beyond the mountains, in the rain shadow of the Pico de Orizaba, is dry and cold."
+   "The mountain has more than one name. Citlaltépetl, “star mountain”, is the Nahuatl name found in books, but Nahuatl speakers around Orizaba call it Istaktepetl, “white mountain”. At 5,636 m it is Mexico’s highest peak and the third highest in North America, after Denali and Mount Logan. It last erupted in 1846 and is considered dormant, not extinct. Nine glaciers have been named on it, the largest on the northern side, facing away from the city, but that ice has been retreating fast.",
+   "The Palacio de Hierro on the main square came by ship. INEGI’s record names its maker as the Société Anonyme des Forges d’Aiseau in Belgium, which sent the iron and steel structure across the Atlantic in pieces; it opened as the city hall during the independence celebrations of 1894. The design is commonly credited to Gustave Eiffel. The bill fell hard on Manuel Carrillo Tablas, who lent the city the money and, by one account, died on the last night of 1899 without being repaid.",
+   "Beer came to the railway town in the 1890s. Guillermo Haase and Enrique Mantey founded a brewery near the station in 1894, and in 1896 it became the Moctezuma brewery, named after the Aztec ruler. One of its lagers was called Siglo XX, to greet the twentieth century, and the Roman numeral XX on the bottle gave it the name it still sells under: Dos Equis. The company joined its northern rival Cuauhtémoc in 1985 and now belongs to Heineken, which still brews in Orizaba.",
+   "A cricket was born here too. Francisco Gabilondo Soler, who wrote and sang children’s songs as Cri-Cri, El Grillito Cantor, was born in Orizaba on 6 October 1907. He studied astronomy at the national observatory until the money ran out, tried boxing and bullfighting, and then found his voice on Radio XEW. A monument to him stands in the Alameda, the old park in the centre."
   ]
  },
  "hero": {
   "file": "En las faldas del Pico de Orizaba.jpg",
-  "alt": "Pico de Orizaba's slopes above the highland approaches to Orizaba"
+  "alt": "Sheep near the Pico de Orizaba, photographed on 20 February 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,413 mm a year; afternoons 24 to 29.5 °C, nights 10 to 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1413.3; highC January 24.1, May 29.5; lowC January 9.6, June 15.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 365 frost-free days, 3,675 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 3675; coldestNightOfAnAverageYearC 4.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "June to August about 741 mm; September 267 mm; November 46 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer precipMm 740.8; September 267.3; November 45.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cwa: warmest month mean about 22.4 °C, dry winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 29.5, lowC 15.3; driest month precipMm 20.8 against 267.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "20 complete years in 1951–1972 average about 2,090 mm (computed 2,087.6)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30120.txt",
+    "quote": "ESTACIÓN : 30120 NOMBRE : ORIZABA (OBS)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "142.7 mm on 31 May 2025; 154 mm on 18 August 1951",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30120.txt",
+    "quote": "AUG 1951 2026 47 154 18/08/1951",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Lowest reading −1 °C on 28 January 1987",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30120.txt",
+    "quote": "JAN 1951 2026 51 24.8 14/01/1952 No -1 28/01/1987",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "38.8 °C on 8 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30120.txt",
+    "quote": "MAY 1951 2026 47 38.8 08/05/2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Maltrata normal 751 mm, January nights 6.8 °C, 1,720 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30212.txt",
+    "quote": "144.1 131.1 131.2 140.5 54.8 24.2 11.9 751",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Fortín normal 1,918 mm, January nights 12.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30061.txt",
+    "quote": "325 332.5 329.5 325.2 157.5 71.5 62.2 1918.4",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[0]",
+    "claim": "Naranjal: 28.0 °C mean high, 31.2 °C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/ver/nor8110_30115.txt",
+    "quote": "24 25.3 27.6 30.1 31.2 30.4 29.5 29.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol, then Regosol and Vertisol",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30118.pdf",
+    "quote": "Leptosol (23.32%), Regosol (3.77%) y Vertisol (2.97%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "96% of the land unfit for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30118.pdf",
+    "quote": "No apta para la agricultura (96.08%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Palacio de Hierro made in Belgium by the Forges d’Aiseau",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30118.pdf",
+    "quote": "construido en Bélgica, por la Societé Anonyme des Forges D’Aiseau",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Pueblo Mágico since 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orizaba",
+    "quote": "In 2015, Orizaba earned the designation of Pueblo Mágico",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Metropolitan area of 462,221 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orizaba",
+    "quote": "The metro area recorded a population of 462,221 inhabitants",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Veracruz airport: 1,872,697 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veracruz_International_Airport",
+    "quote": "in 2025, this number increased to 1,872,697 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Avenida Poniente 18 floods after heavy rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orizaba_River",
+    "quote": "flooding that affects the lower-lying urban areas",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Ernesto: tree fell on a pick-up in Río Blanco, killing three of a family",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ernesto_(2012)",
+    "quote": "Three members of a family were killed when a tree fell on their pick-up truck",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "1973 earthquake brought down a twelve-storey building",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1973_Veracruz_earthquake",
+    "quote": "In Orizaba, a twelve-story apartment building collapsed.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Eighteen killed on 7 January 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/R%C3%ADo_Blanco_strike",
+    "quote": "soldiers from nearby Oriziba had killed 18",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Morelos took Orizaba, 10,000 against 600",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos",
+    "quote": "The city was defended by 600 Spanish soldiers.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Maximilian’s council voted narrowly against abdication",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maximilian_I_of_Mexico",
+    "quote": "They narrowly voted against abdication",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Local Nahuatl name Istaktepetl; 1846 eruption",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pico_de_Orizaba",
+    "quote": "who instead call it Istaktepetl",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Park covers 488 km², decreed in 1938",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_del_R%C3%ADo_Blanco_National_Park",
+    "quote": "was decreed a national park in 1938",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "National warming 1.1–3.0 °C by 2060, 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Six vehicles buried by the October 2024 slide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adn40.mx/mexico/2024-11-04/capufe-6-vehiculos-sepultados-deslave-autopista-orizaba-puebla",
+    "quote": "CAPUFE confirmó que fueron 6 los autos sepultados",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Haase and Mantey founded the brewery in 1894",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Cervecer%C3%ADa_Cuauht%C3%A9moc_Moctezuma",
+    "quote": "Enrique Mantey y Guillermo Haase fundan la Cervecería Guillermo Haase y Cía.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "A monument to Gabilondo Soler stands in the Alameda",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Orizaba",
+    "quote": "Dentro de la alameda se encuentran los monumentos al General Ignacio de la Llave y a Francisco Gabilondo Soler",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "The lookout stands about 312 m above the city",
+    "verdict": "supported",
+    "sourceUrl": "https://escapadas.mexicodesconocido.com.mx/atalaya-de-cristal-orizaba/",
+    "quote": "312 metros de altura sobre el nivel de la ciudad",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.flood.note",
+    "was": "several rivers, the Blanco among them, overflowed and damaged homes in Orizaba and neighbouring Río Blanco",
+    "now": "several rivers and streams, the Chiquito and Carbonera among them, overflowed, and homes were damaged in Orizaba, Nogales and Río Blanco",
+    "why": "La Jornada’s reports of 5 and 6 September 2011 name the Chiquito, Carbonera, Metlac and others, not the Blanco."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Residents near the volcano worry about rivers fed from its forests and shrinking ice.",
+    "now": "Veracruz and Puebla both draw fresh water from the volcano, whose ice is shrinking.",
+    "why": "The residents’ worry could not be found in a source again; the Pico de Orizaba article states the water dependence."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 117 km west on the plateau, in an elevation band near 2,140 m.",
+    "now": "About 118 km west on the plateau, at about 2,140 m.",
+    "why": "Great-circle distance recomputed from both profiles’ coordinates: 117.9 km."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 78 km north-northeast",
+    "now": "About 80 km north-northeast",
+    "why": "Great-circle distance recomputed: 79.8 km."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "a little lower and milder.",
+    "now": "some 200 m lower than Orizaba.",
+    "why": "“Milder” had no source."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 8 km southwest",
+    "now": "About 8 km west-southwest",
+    "why": "Computed bearing from Orizaba is 241°."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "The usual route crosses the Jamapa Glacier on the far, northern side of the mountain, from a hut at 4,250 m.",
+    "now": "The usual route goes up the far, northern side of the mountain from a hut at 4,250 m, by way of the Jamapa Glacier, whose ice has retreated sharply, so older route descriptions may no longer hold.",
+    "why": "The Universidad Veracruzana and other reports describe rapid loss of the Jamapa ice; a climber could act on the old wording."
+   },
+   {
+    "field": "experience.feel",
+    "was": "humidity stays near 75%",
+    "now": "average humidity runs from about 67% in April to 84% in January",
+    "why": "The sheet’s monthly humidity spans 66.8 to 83.5%."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "By day the grid runs up to about 2 °C warmer than the observatory.",
+    "now": "By day the grid runs about 1.6 to 2.7 °C warmer than the observatory’s long-term monthly means.",
+    "why": "Compared month by month with the SMN extreme-values file; the largest gap is February, 25.6 against 22.9 °C."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Outlook gave warming only",
+    "now": "Adds the national rainfall projection: 3 to 15% less by 2090, more intense rain",
+    "why": "The cited page also projects less total rain, which the profile left out."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Universidad Veracruzana links the loss of several of the mountain’s glaciers to climate change and expects effects on water supply.",
+    "now": "Researchers at the Universidad Veracruzana report rapid loss of the northern glacier and link it to climate change. The Jamapa river basin, on the mountain’s other side, is the one they expect to lose water supply.",
+    "why": "Reworded to what the repeated search supports; the river named is the Jamapa, not one that serves Orizaba."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "still carries glaciers on its northern side",
+    "now": "still carries ice on its northern side, though it is shrinking fast",
+    "why": "Recent reports describe rapid glacier loss."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Soldiers killed 18 people that day; the next morning brought executions, and cautious estimates put the dead at 50 to 70. The strike became one of the symbols that fed the Revolution of 1910.",
+    "now": "Soldiers killed 18 people that day. Federal troops arrived on the 8th, six strike leaders were executed the morning after, and cautious estimates put the dead at 50 to 70. The strike is remembered as a prelude to the Revolution of 1910.",
+    "why": "The article puts the troops’ arrival on the 8th and the executions on the morning after that."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "at Orizaba in the 1890s",
+    "now": "at Orizaba in 1896",
+    "why": "Made consistent with the summary; the Orizaba article gives 1896. Superseded: see the later entry for 1894."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and the road was still shut on 29 October.",
+    "now": "and traffic toward Puebla was restored only around 1 February 2025, on a provisional road.",
+    "why": "The disruption lasted about three months, not days."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "closed it for days.",
+    "now": "disrupted it for about three months.",
+    "why": "Same event; the old wording understated it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "closing the toll highway for days.",
+    "now": "disrupting the toll highway for about three months.",
+    "why": "Same event; the old wording understated it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "no 1991–2020 normal is published for it.",
+    "now": "no 1991–2020 normal is published for it. Three rainy-season months in those 20 years (September 1969, September and October 1972) are entered as exactly 0 mm, probably missing data, so the 2,090 mm average may be low.",
+    "why": "Months of zero rain in the wet season are not credible at this station."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a brewery founded in 1896",
+    "now": "a brewery founded in 1894",
+    "why": "The brewery began in 1894 and became Cervecería Moctezuma in 1896."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Beer arrived with a German. Wilhelm Hasse founded the Moctezuma brewery at Orizaba in 1896 and named it after the Aztec ruler.",
+    "now": "Beer came to the railway town in the 1890s. Guillermo Haase and Enrique Mantey founded a brewery near the station in 1894, and in 1896 it became the Moctezuma brewery, named after the Aztec ruler.",
+    "why": "The fuller Spanish article gives two founders and 1894; 1896 is when the company took the Moctezuma name."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "tried boxing and bullfighting, worked as a linotypist, and then found his voice on Radio XEW. A statue of the singing cricket stands in front of his birthplace.",
+    "now": "tried boxing and bullfighting, and then found his voice on Radio XEW. A monument to him stands in the Alameda, the old park in the centre.",
+    "why": "The Spanish article says he trained in linotype but never practised it, and no opened page confirms a statue at the birthplace; the Alameda monument is documented."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "stands 312 m above the valley floor",
+    "now": "stands about 312 m above the city",
+    "why": "Figure confirmed by search for the glass lookout, given there as height above the city."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "cloud-forest, volcanic-upland, eternal-spring-highland",
+    "now": "cloud-forest, eternal-spring-highland",
+    "why": "INEGI maps mainly limestone and thin Leptosols here, not lava or ash soils."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "In March 2024 a fire on the Puebla side of the volcano sent enough smoke across the Puebla–Orizaba highway to close it.",
+    "why": "A repeated search confirmed the March 2024 fire but nothing about smoke on, or closure of, the highway."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Another slide blocked the Puebla-bound side in June 2024.",
+    "why": "The June 2024 date of a second slide could not be confirmed."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "The line opened in 2013",
+    "why": "The opening year rested on a search snippet that was not repeated."
+   }
+  ]
  }
 }

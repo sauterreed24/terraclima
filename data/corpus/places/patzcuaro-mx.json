@@ -11,21 +11,20 @@
   "lat": 19.5133,
   "lon": -101.6097,
   "elevationM": 2140,
-  "reliefContext": "Highland lake basin at 2140 m surrounded by volcanic peaks of the Meseta Tarasca.",
-  "biome": "Pine-oak on volcanic substrate",
+  "reliefContext": "Pátzcuaro stands at 2,140 m on the southern side of a closed volcanic basin, about 100 m above the surface of its lake (2,035 m). Steep volcanic slopes ring the basin, and land within the municipality runs from about 2,100 m to 3,300 m. No river carries water from the basin to the sea.",
+  "biome": "Pine-oak forest of the Trans-Mexican Volcanic Belt on the slopes, cattail and reed marsh on the lake edge, and rain-fed fields between",
   "koppen": "Cwb",
   "archetypes": [
    "eternal-spring-highland",
-   "lake-moderated",
    "volcanic-upland"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "lake-effect"
+   "monsoon-lift"
   ],
-  "summaryShort": "A sacred lake at 2140 m, surrounded by volcanoes and Purépecha villages — mild year-round highland climate.",
-  "summaryImmersive": "Pátzcuaro's climate is shaped by altitude and by the great lake at its center. Daytime highs hover in the low-to-mid 20s year-round; nights cool into the single digits in winter, low teens in summer. The wet season brings afternoon storms that build on the volcanic rim and roll across the lake. The Meseta Tarasca — the Purépecha highlands — remains one of the most culturally vibrant and climatically mild regions in Mexico.",
-  "whyDistinct": "Highland volcanic plateau + large lake moderation + orographic rainfall enhancement from surrounding peaks.",
+  "summaryShort": "A cool-night highland town above a shrinking lake in Purépecha country, with warm dry springs, heavy June-to-September rain and one of Mexico’s best-known Day of the Dead vigils.",
+  "summaryImmersive": "By April the hills around Pátzcuaro are dry, the afternoons reach about 28 °C, and it may be three months since a good rain. Then the summer rains arrive: June to September brings about 675 mm of the year’s 806 mm. The town of adobe walls and tiled roofs sits at 2,140 m, high enough that nights stay near 5 °C in winter and 12 °C in summer. Below it lies Lake Pátzcuaro, in a basin with no outlet, ringed by Purépecha towns and holding the island of Janitzio, where families keep vigil in the cemetery at the start of November. The weather is easy to like. The lake is the harder story: silt, diverted water, sewage and drought have shrunk it, and the state’s environment ministry put the loss at 42% of its area over about 30 years.",
+  "whyDistinct": "Altitude does most of the work. At 2,140 m Pátzcuaro is about 220 m higher than Morelia, its June-to-August afternoons average about 3 °C cooler, and the gridded record gives it about a quarter more rain. The basin has no outlet, so whatever the summer rains wash off the slopes stays: water, but also silt, chemicals and sewage. The lake averages only about 5 m deep. No measurement of its effect on the town’s climate was found, and a day–night swing of about 19 °C in winter suggests that the effect is small.",
   "climate": {
    "tempHighC": [
     21.2,
@@ -102,7 +101,7 @@
    "hardinessZone": "10a equiv."
   },
   "soil": {
-   "texture": "Andisol (volcanic ash)",
+   "texture": "Volcanic-ash Andosols on nearly half the municipality, with clay-enriched Luvisols and thin Leptosols",
    "drainage": "good",
    "phRange": [
     6,
@@ -112,68 +111,84 @@
     3,
     6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium lists Andosol on 45.98% of the municipality, Luvisol on 24.10% and Leptosol on 17.43%, over mostly basaltic rock. The lake is silting up as cleared slopes erode, so ground cover matters. No local soil tests were found: the pH, organic matter, drainage and water-holding values are an editor’s estimates."
   },
   "growability": {
    "score": 80,
+   "hardinessZone": "10a equiv.",
    "growsWell": [
-    "Avocado",
-    "Stone fruit",
-    "Corn",
+    "Maize",
     "Beans",
     "Wheat",
-    "Apples"
+    "Lentils",
+    "Tomatoes",
+    "Garden herbs such as mint, basil and chamomile"
    ],
    "tricky": [
-    "Tropical-lowland crops"
-   ]
+    "Avocado and other frost-tender trees on low ground, where the town station recorded frost in most winters",
+    "Anything unirrigated from November to April, when only about 41 mm of rain falls",
+    "Fruit that needs a long winter chill, because winter afternoons average about 24 °C"
+   ],
+   "orchard": "Michoacán grows most of Mexico’s avocados, and orchards have spread into the Pátzcuaro basin, where the state governor accused some owners in 2024 of taking lake water to irrigate. Avocado accounted for about a fifth of the deforestation in the state from 2001 to 2017. Frost on low ground is the local limit.",
+   "homeGarden": "Rain-fed maize, beans and squash fit the calendar: rain builds from about 37 mm in May to 163 mm in June and fades in October. Courtyards here are known for begonias, which bloom best from July to September. Cover tender plants from December to February. The hardiness zone is an estimate."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In May 2026 crews fought a forest fire on the Cerro del Estribo Grande, one of the hills in the municipality. Forest covers about 46% of the municipality, and April, the month before the rains build, averages only about 5.5 mm."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 3 August 2026 a cloudburst with hail made the Guani and the Libramiento stream overflow, flooding homes and shops, sweeping cars away and bringing down some riverside houses. The mayor said the town had not seen rain so intense and lasting in more than 15 years. Check lots beside the town’s streams."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In April 2024 the state’s environment ministry said Lake Pátzcuaro had lost 42% of its area over about 30 years, and people could walk across parts of its dry bed. The longest dry spell of an average year lasts about 104 days, and mean rainfall in the 1996–2025 grid is about 10% below the 1991–2020 mean."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "At 2,140 m heat is rare: the grid averages 0.4 days a year above 35 °C. The town station’s highest reading in its 1973–2012 temperature record is 38.9 °C, on 7 and 8 June 2005."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Frost is regular but light. The town station had a median of about 7 nights a year at or below freezing in 1981–2010, and its lowest reading is −6.7 °C, on 21 January 1988. The 1 km grid is milder, with about 2 such nights."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes with the fire season, late in the dry months. Milenio reported 14 active forest fires in Michoacán while the Estribo Grande was burning in Pátzcuaro. No local record of smoke days was found, so this level is an editor’s estimate."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Thunderstorms are a summer routine: the town station counted rain on about 21 to 24 days in each of July, August and September in 1981–2010. The storm of 3 August 2026 added hail, strong gusts and damage to electrical installations."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The basin’s volcanic slopes are very steep, and the August 2026 cloudburst left mud and rubble to clear, and some houses beside the Guani fell after earlier rain had softened the ground. No dated landslide in the town was found, so this level is an editor’s reading of the terrain: look above and below any hillside lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland basin at 2,140 m with no outlet to the sea; there is no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Morelia (1920 m)",
-    "note": "Warmer in the afternoon; busier regional capital."
+    "placeId": "morelia-mx",
+    "label": "Morelia, Michoacán",
+    "note": "The state capital, about 48 km east-northeast at an elevation of about 1,920 m: June-to-August afternoons average about 29 °C against 26 °C here, and about 651 mm of rain falls in a year against 806 mm. It has the state university and, further out, the airport."
    },
    {
-    "label": "Uruapan (1630 m)",
-    "note": "Warmer, lower; avocado capital."
+    "label": "Uruapan, Michoacán",
+    "note": "About 49 km west-southwest and some 500 m lower, at about 1,620 m on the western edge of the Purépecha highlands. Its climate is classed as humid subtropical, with very wet summers, and the city had 299,523 people in 2020."
    }
   ],
   "scores": {
@@ -186,166 +201,797 @@
   },
   "liveSignals": {
    "costPressure": 30,
-   "accessFriction": 34,
-   "note": "A real regional town with groceries, clinics, schools, and Morelia backup; lake health, older housing, and tourist-season pressure are the practical checks.",
+   "accessFriction": 45,
+   "note": "A market town of 60,811 people (2020); Morelia, the state capital, is about 48 km east-northeast, and its international airport is about 72 km away in a straight line. The social-security institute IMSS lists a medical unit in the town, UMFH 20, for the people it insures (search result); no other hospital was confirmed, so check what care you could use before moving. No comparable housing-cost data was found: the cost figure is an editor’s estimate, below Mexico’s big resort markets but with visitor demand in the protected centre.",
    "sources": [
     {
-     "label": "INEGI - Patzcuaro municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Pátzcuaro (2020 population, municipality, economy)",
+     "url": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro"
     },
     {
-     "label": "Municipio de Patzcuaro - local services",
-     "url": "https://www.patzcuaro.gob.mx/"
+     "label": "INEGI — Compendio de información geográfica municipal 2010, Pátzcuaro",
+     "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16066.pdf"
+    },
+    {
+     "label": "Wikipedia — Morelia International Airport",
+     "url": "https://en.wikipedia.org/wiki/Morelia_International_Airport"
     }
    ]
   },
   "relocationFit": [
-   "cultural immersion",
-   "highland dreamers"
+   "cool nights at altitude",
+   "craft and market town",
+   "Purépecha cultural region",
+   "rain-fed gardening"
   ],
   "travelFit": [
-   "Día de Muertos",
-   "lake villages"
+   "Night of the Dead vigils",
+   "lake islands and shore towns",
+   "craft villages",
+   "yácata pyramids"
   ],
-  "whoWouldLove": "Those drawn to Purépecha culture and highland water.",
-  "whoMightNot": "Heat-seekers.",
-  "confidence": "high",
+  "whoWouldLove": "People who want warm afternoons and cool nights at 2,140 m, a walkable historic town with working craft markets, and a place in the everyday life of a living Purépecha region.",
+  "whoMightNot": "Anyone who struggles with altitude, wants a clean swimming lake, or needs an airport or confirmed specialist medical care close by; also anyone who dislikes four months of near-daily afternoon rain or the crowds at the start of November.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
-    "name": "Patzcuaro",
-    "role": "town",
-    "population": "~60,000",
-    "note": "The main highland-lake service anchor and cultural center."
-   },
-   {
-    "name": "Tzintzuntzan",
-    "role": "village",
-    "note": "Lake-edge Purépecha heritage settlement with a slightly warmer, lower feel."
+    "name": "Pátzcuaro",
+    "role": "hub",
+    "population": "60,811 (2020)",
+    "note": "Market centre of the lake region and municipal seat, with cobbled streets, tiled roofs and two main plazas; one of the federal Pueblos Mágicos."
    },
    {
     "name": "Janitzio",
     "role": "village",
-    "note": "Island settlement that makes the lake-climate relationship impossible to miss."
+    "population": "2,352 (2020)",
+    "note": "Island town about 8 km north-northwest, reached only by boat, in roughly 25 minutes from the Pátzcuaro pier; a 40 m statue of José María Morelos stands on its summit."
+   },
+   {
+    "name": "Tzintzuntzan",
+    "role": "town",
+    "population": "3,830 (2020)",
+    "note": "Former Purépecha capital about 13 km north-northeast on the lake’s northeast shore, at 2,050 m, with five yácatas and a 16th-century Franciscan complex."
+   },
+   {
+    "name": "Quiroga",
+    "role": "town",
+    "population": "15,249 (2020)",
+    "note": "Market town about 19 km north-northeast near the lake, known for its crafts and its carnitas; renamed for Vasco de Quiroga in 1852."
+   },
+   {
+    "name": "Erongarícuaro",
+    "role": "town",
+    "population": "2,721 (2020)",
+    "note": "Town of adobe houses and tiled roofs about 14 km northwest, on the western side of the lake; its Purépecha name means “place of waiting”."
+   },
+   {
+    "name": "Santa Clara del Cobre",
+    "role": "town",
+    "population": "16,748 (2020)",
+    "note": "Coppersmithing town about 12 km south-southwest at 2,200 m; hammered copper is still its main craft."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Lake Patzcuaro villages",
+    "label": "Take a boat to Janitzio",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Boats leave the Pátzcuaro pier for the island, where a staircase climbs inside the 40 m Morelos statue past murals of his life to a view over the lake."
+   },
+   {
+    "label": "Join the Night of the Dead respectfully",
+    "kind": "seasonal",
+    "season": "1–2 November",
+    "note": "Families keep candlelit vigils in the cemeteries around the lake. These are family rites as well as a famous event, so follow local guidance on access and photographs."
+   },
+   {
+    "label": "See the yácatas of Tzintzuntzan",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Five rounded pyramids stand in a row on a huge platform above the lake, about 13 km north-northeast; much of the Franciscan complex below was built with their stone."
+   },
+   {
+    "label": "Read the O’Gorman mural in the library",
     "kind": "culture",
     "season": "year-round",
-    "note": "The best way to read the lived basin rather than just the town."
+    "note": "Juan O’Gorman’s huge painted history of Michoacán is in the Gertrudis Bocanegra Library, a former Augustinian church beside the smaller plaza."
    },
    {
-    "label": "Day of the Dead lake traditions",
-    "kind": "seasonal",
-    "season": "late October and early November",
-    "note": "A cultural anchor tied to the lake landscape."
+    "label": "Walk the Casa de los Once Patios",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Built in 1742 for Dominican nuns, the complex now holds craft workshops and shops, including makers of shawls and lacquered pieces."
    },
    {
-    "label": "Volcanic highland markets",
+    "label": "Visit the coppersmiths of Santa Clara del Cobre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The copper museum shows hammered pieces from pre-Hispanic times to recent competition winners, about 12 km south-southwest of Pátzcuaro."
+   },
+   {
+    "label": "Shop the Friday market",
     "kind": "food-drink",
     "season": "year-round",
-    "note": "Orchard, maize, and craft economies show the productive highland climate."
-   },
-   {
-    "label": "Estribo Grande viewpoint",
-    "kind": "vista",
-    "season": "dry season",
-    "note": "A quick view of the lake basin and surrounding volcanic rim."
+    "note": "Friday is market day around Plaza Gertrudis Bocanegra, with stalls from the surrounding villages; look for corn uchepos, corundas and sopa tarasca."
    }
   ]
  },
  "experience": {
-  "feel": "Pátzcuaro feels like a cool, sacred highland that barely changes. At 2,140 m around its great lake, daytime highs sit in the low-to-mid 20s essentially all year, the Purépecha villages ringing the water, and the volcanic rim catching the afternoon storms of the wet season.",
+  "feel": "Warm sun, cool shade and nights that call for a jacket. At 2,140 m the afternoons run from about 23 °C in December to 29 °C in May, while nights fall to about 5 °C in January and stay near 12 °C in July. From June to September, expect rain on most days.",
   "seasons": {
-   "winter": "Dry-season bright and crisp — afternoons near 24°C, mornings dropping into the single digits, and clear highland light over the lake.",
-   "spring": "The warmest, driest stretch — afternoons near 26°C, dusty and bright, the lake basin waiting for the rains to break the heat.",
-   "summer": "Mild and green under the wet season — afternoons in the low 20s, storms building on the volcanic rim and rolling across the lake, then clearing by evening.",
-   "autumn": "Rains tapering into golden light — mild afternoons near 25°C, the countryside lush, and Day of the Dead drawing the lake villages together."
+   "winter": "Dry and bright, with afternoons near 24 °C and nights near 5 °C. The day–night swing is about 19 °C, and light frost whitens low ground on some mornings. Only about 18 mm of rain falls from December to February.",
+   "spring": "The warmest season, with afternoons near 28 °C and nights near 9 °C. March and April are the end of a long dry stretch and the time to watch for fire and smoke; May brings the first useful rain, about 37 mm.",
+   "summer": "The rains take over: about 524 mm falls from June to August, much of it from thunderstorms. Afternoons settle near 26 °C and nights near 12 °C, and the hills turn green.",
+   "autumn": "September is still wet, at about 151 mm; October drops to about 53 mm and November to about 10 mm. Afternoons stay near 25 °C, nights average about 9 °C, and the lake towns prepare for the Night of the Dead."
   },
-  "travelerFit": "Visitors come for the lake and Purépecha villages, the famous Day of the Dead vigils on Janitzio, and the cool highland pace.",
-  "residentFit": "It rewards culture-seekers and quiet-living highlanders who want mild, lake-tempered weather and a deeply rooted Indigenous landscape.",
-  "texture": "An easy, mild highland climate; the things to weigh are lake-watershed health, altitude, and the services of a small highland region rather than the weather."
+  "travelerFit": "Come for the lake islands, the yácatas, the craft towns and the market, and for the Night of the Dead at the start of November if you can plan far ahead. Winter is the driest season; bring layers, because sunny afternoons turn into cold nights.",
+  "residentFit": "It suits people who want a mid-sized market town with mild days, cool nights and rain-fed gardens, and who can travel to Morelia for its state offices, university and flights. Look closely at a house’s drainage and water supply, and find out which local clinic or hospital would take you.",
+  "texture": "The comfort of the air and the health of the lake have come apart. Days are mild in every month, but the water below town is shallow, silted and polluted, and a 2024 drought exposed parts of its bed. Tourism, farming and fishing all lean on the same basin, and repairs have been promised for decades."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Pátzcuaro station",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at 2,164 m; no station correction applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Normal climatológica 1981–2010, station 16087 Pátzcuaro",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "note": "Station at 2,140 m: January low 3.1 °C, April high 30.1 °C, 995.5 mm of rain a year. The 1991–2020 file was not available.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/mich/nor8110_16087.txt"
    },
    {
-    "label": "INECC — Mexico climate vulnerability context",
-    "kind": "inecc",
-    "url": "https://www.gob.mx/inecc"
+    "label": "NOAA NCEI — GHCN-Daily MXN00016087, Pátzcuaro, 1969–2012",
+    "kind": "noaa",
+    "note": "Daily extremes and frost-night counts; temperatures start in 1973 and the record has long gaps in the 1990s.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016087.csv"
    },
    {
-    "label": "INEGI digital map — Michoacán lake basin and relief",
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Pátzcuaro",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Soils, relief, land use, streams and climate class of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16066.pdf"
+   },
+   {
+    "label": "Wikipedia — Pátzcuaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro"
+   },
+   {
+    "label": "Wikipedia — Lake Pátzcuaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro"
+   },
+   {
+    "label": "Wikipedia — Janitzio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Janitzio"
+   },
+   {
+    "label": "Wikipedia — Tzintzuntzan, Michoacán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tzintzuntzan,_Michoac%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Tzintzuntzan (Mesoamerican site)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+   },
+   {
+    "label": "Wikipedia — Purépecha Empire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pur%C3%A9pecha_Empire"
+   },
+   {
+    "label": "Wikipedia — Tangáxuan II",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tang%C3%A1xuan_II"
+   },
+   {
+    "label": "Wikipedia — Vasco de Quiroga",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vasco_de_Quiroga"
+   },
+   {
+    "label": "Wikipedia — Gertrudis Bocanegra",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gertrudis_Bocanegra"
+   },
+   {
+    "label": "Wikipedia — Purépecha language",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pur%C3%A9pecha_language"
+   },
+   {
+    "label": "Wikipedia — Santa Clara del Cobre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Clara_del_Cobre"
+   },
+   {
+    "label": "Wikipedia — Ambystoma dumerilii (achoque)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ambystoma_dumerilii"
+   },
+   {
+    "label": "Wikipedia — Michoacán–Guanajuato volcanic field",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michoac%C3%A1n%E2%80%93Guanajuato_volcanic_field"
+   },
+   {
+    "label": "Wikipedia — Avocado production in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Avocado_production_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Juan O’Gorman",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juan_O%27Gorman"
+   },
+   {
+    "label": "Wikipedia — Quiroga, Michoacán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quiroga,_Michoac%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Erongarícuaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Erongar%C3%ADcuaro"
+   },
+   {
+    "label": "Wikipedia — Morelia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia"
+   },
+   {
+    "label": "Wikipedia — Morelia International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Uruapan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Uruapan"
+   },
+   {
+    "label": "Animal Político — Lago de Pátzcuaro pierde 42% de su superficie, April 2024 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/estados/lago-patzcuaro-sequia-pierde-superficie-robo-agua"
+   },
+   {
+    "label": "Meteored — El Lago de Pátzcuaro se puede cruzar caminando, April 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.meteored.mx/noticias/actualidad/un-severo-periodo-de-sequia-extrema-se-registra-en-el-lago-de-patzcuaro-lugar-que-ya-es-posible-cruzar-caminando.html"
+   },
+   {
+    "label": "N+ — Tromba cae sobre Pátzcuaro y se desborda arroyo, August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/michoacan/clima/lluvias-en-michoacan-hoy-tromba-cae-sobre-patzcuaro-y-se-desborda-el-arroyo-del-libramiento/"
+   },
+   {
+    "label": "Excélsior — Tromba azota Pátzcuaro, August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.excelsior.com.mx/nacional/tromba-historica-azota-patzcuaro-deja-casas-derrumbadas-autos-arrastrados-e-inundaciones"
+   },
+   {
+    "label": "Quadratín — Incendio forestal de Pátzcuaro, May 2026 (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/continuan-labores-para-sofocar-incendio-forestal-de-patzcuaro/"
+   },
+   {
+    "label": "Milenio — Aumentan los incendios forestales activos en Michoacán (search result)",
+    "kind": "other",
+    "url": "https://www.milenio.com/estados/aumentan-los-incendios-forestales-activos-en-michoacan"
+   },
+   {
+    "label": "INEGI — 2020 census, results by locality, Michoacán",
+    "kind": "inegi",
+    "note": "Population of Tzintzuntzan, Santa Clara del Cobre and Erongarícuaro.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_16_cpv2020_csv.zip"
+   },
+   {
+    "label": "IMSS — directory of facilities, UMFH 20 Pátzcuaro (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=157"
+   },
+   {
+    "label": "Wikimedia Commons — File:Sunset Pátzcuaro.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunset_P%C3%A1tzcuaro.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA, INEGI lake-basin context, and strong lived settlement anchors; lake health, drainage, and neighborhood water access still need local checks.",
+  "confidenceNotes": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, rated moderate. SMN station 16087 in the town gives a larger 1981–2010 normal, 995.5 mm of rain a year against 806 mm in the grid. Part of the gap is doubtful data: its daily file shows more than 2,300 mm in both 2000 and 2001, while its other near-complete years from 1969 to 2010 average about 883 mm. INEGI’s 1,100–1,300 mm covers the whole municipality, including far higher ground. The station is also colder at night, so frost figures quote it. The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a. Köppen Cwb is computed from the grid. The lake losses come from different sources and periods and should not be added together. The 2024 and 2026 events rest on search results rather than opened pages; soil values, scores and several risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Warming and some drying of the dry season.",
-   "outlook2100": "Lake level under pressure.",
+   "outlook2050": "National projections put Mexico’s warming at 1.1–3.0 °C by 2060, with more variable and more intense rain. No downscaled projection for Pátzcuaro is used here. For the lake, warmer water and longer dry periods would add to losses that silt and diversion already cause.",
+   "outlook2100": "By 2090 the national projections reach 1.3–4.8 °C of warming, with rainfall lower by 3% to 15% across the country as a whole. Altitude should keep afternoons tolerable, but a shallow lake with no outlet has little margin for less rain and more evaporation.",
    "keyShifts": [
     {
-     "variable": "Lake level",
-     "direction": "mixed"
+     "variable": "Lake area and depth",
+     "direction": "down",
+     "note": "About 40 km² and 2.6 m lost over roughly 50 years as water was diverted to farms and towns."
     },
     {
-     "variable": "Summer intensity",
-     "direction": "up"
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "June–August afternoons in the 1996–2025 grid ran about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "The 1996–2025 grid mean is about 10% below the 1991–2020 mean; a longer station record would be needed to confirm a trend."
+    },
+    {
+     "variable": "Rainfall intensity",
+     "direction": "up",
+     "note": "National projections expect more variable and intense rain; the August 2026 flood shows the local exposure."
     }
    ],
-   "resilienceNote": "Lake is vulnerable; elevation protects humans."
+   "resilienceNote": "Altitude protects people here better than it protects the water. Homes rarely need relief from heat, but the lake, wells and rain-fed fields all depend on one closed basin. In the editor’s reading, forest cover, sewage treatment and control of irrigation will matter as much as the temperature."
   },
   "deepSections": [
    {
     "id": "patzcuaro-lake-basin",
-    "title": "High lake basin moderation",
+    "title": "A lake with no way out",
     "paragraphs": [
-     "Pátzcuaro's lake does not create a coastal climate, but it does soften local extremes and adds moisture to a high volcanic basin. Nights remain cool, afternoons stay mild, and wet-season storms often organize around the surrounding rim.",
-     "The lake also makes the climate legible to visitors: villages, reeds, fisheries, and fields all sit inside the same basin-scale moisture system."
+     "Lake Pátzcuaro lies in an endorheic basin, one that does not drain to the sea. A watershed of 929 km² feeds it, its surface stands at about 2,035 m, and its average depth is only about 5 m. At times in the past it was joined to lakes Cuitzeo and Zirahuén in one system that drained to the Lerma River; today each is closed.",
+     "A closed lake keeps what reaches it. Logging and farming in the watershed send down silt that settles at about 1 cm a year, and over about 50 years the diversion of water for farms and towns has taken some 40 km² of its area and 2.6 m of its depth. Until 2007 Pátzcuaro was the one lake town with a sewage treatment plant; smaller communities discharged straight into the water.",
+     "Drought makes the losses visible. In April 2024 the state’s environment ministry put the reduction in area at 42% over about 30 years, and the governor accused avocado growers of taking water illegally. Reed marshes still ring much of the shore, a Ramsar wetland since 2005 that holds close to 200 kinds of birds."
     ]
    },
    {
-    "id": "patzcuaro-volcanic-soils",
-    "title": "Volcanic soils and highland crops",
+    "id": "patzcuaro-two-seasons",
+    "title": "Two seasons, set by rain",
     "paragraphs": [
-     "The Meseta Tarasca's volcanic soils support maize, beans, fruit trees, and avocado districts nearby. The climate is cool enough for temperate crops yet mild enough to avoid harsh winter shutdown.",
-     "That mix makes Pátzcuaro more agriculturally flexible than drier high-desert towns, while still avoiding the heat of lower Michoacán."
+     "Temperature moves little through the year; rain moves a great deal. Afternoons range from about 23 °C in December to 29 °C in May, a spread of about 6 °C. Rain goes from about 2 mm in December to 189 mm in July, and June to October delivers roughly nine-tenths of the yearly total. The longest dry spell of an average year lasts about 104 days.",
+     "The warmest weeks come before the rains, not in midsummer. May averages about 29 °C by day; by July cloud and rain have brought that down to about 26 °C. Nights work the other way: they are mildest in June, at about 12 °C, and coldest in January, at about 4.5 °C in the grid and 3.1 °C at the town station (1981–2010).",
+     "Frost depends on where you stand. The town station had a median of about 7 nights a year at or below freezing in 1981–2010, most of them from December to February, but one year, 2002, logged 79. The 1 km grid shows about 2. Cold air is likely to settle on low, open ground on still nights, though that has not been mapped here."
     ]
    },
    {
-    "id": "patzcuaro-lake-risk",
-    "title": "Lake health is climate resilience",
+    "id": "patzcuaro-volcanic-ground",
+    "title": "Volcanic ground, fields and forest",
     "paragraphs": [
-     "The long-term risk is tied to water quality, lake level, and watershed management. Warming and land-use pressure can reduce the lake's buffering role even if air temperatures remain comfortable for people.",
-     "The lake has shrunk and silted up over recent decades, and the comfort of the basin depends on how its watershed is managed."
+     "The town belongs to the Michoacán–Guanajuato volcanic field, an area of about 200 by 250 km with some 1,400 vents, most of them cinder cones. Its latest eruption built Parícutin, which opened in a farmer’s cornfield in 1943 and stayed active until 1952, about 67 km west of Pátzcuaro. A new eruption in the field would be expected at a new site, not at an old cone.",
+     "Ash and basalt gave the municipality its soils: Andosols cover nearly half of it, according to INEGI, with Luvisols and thin Leptosols on much of the rest. Farmland took up about 39% of the municipality in INEGI’s 2010 compendium and forest about 46%. The main crops are maize, wheat, beans, lentils and tomatoes, and pine, oak and cedar grow on the slopes.",
+     "What happens on the slopes decides what happens in the lake. More than 100 km² of forest in the watershed has been lost to logging, fire, fuelwood and clearance, and bare ground loses soil in the first heavy rains. That links a hillside orchard, a flooded street and a silted fishing ground more closely than a map of separate risks suggests."
     ]
    }
   ]
  },
  "history": {
-  "why": "A highland lake at about 2140 m sits inside the volcanic Meseta Tarasca, so lapse-rate coolness and water-body moderation work together. Daytime highs stay in the low-to-mid 20s °C; winter nights can fall to single digits. Afternoon wet-season storms nucleate on the rim and cross the water, then nights clear. Nearby Morelia is lower and more urban-warm; Uruapan drops further into avocado heat. The lake is the climate machine, not only the view.",
-  "immersive": "Pátzcuaro's climate is shaped by altitude and by the great lake at its center. At about 2140 m, daytime highs hover in the low-to-mid 20s °C year-round; nights cool into the single digits in winter, low teens in summer. The wet season brings afternoon storms that build on the volcanic rim and roll across the water, then nights clear enough for a sweater on the plaza. The Meseta Tarasca — the Purépecha highlands — remains one of the most culturally continuous and climatically mild regions in Mexico. The lake's falling level is the quieter climate story: less water means less moderation, and the shoreline towns feel that before any plaza does.",
+  "why": "Pátzcuaro lies in the tropics at about 19.5° N, but its height of 2,140 m takes the heat out of the latitude. June-to-August afternoons average about 26 °C, about 3 °C cooler than in lower Morelia, and nights fall to about 5 °C in winter. The year turns on rain: about 806 mm in the gridded record, some nine-tenths of it from June to October, after a dry season whose longest dry spell averages about 104 days. Below the town is a shallow lake with no outlet, so the basin stores both its rain and its mistakes.",
+  "immersive": "Walk downhill from the plazas and the lake keeps receding. Pátzcuaro was built on the slopes above it, and silt, diverted water and drought have since pulled the shore back. The climate of the town is gentle: bright winter days near 24 °C with cold nights, a warm dry spring, then months of afternoon storms. It is the basin that carries the strain. The Purépecha made it the heart of an empire, a bishop who took More’s Utopia as his model tried to remake it, and its towns still sell copper, pottery and shawls in Pátzcuaro’s markets. How much of the lake can be kept is, in the editor’s reading, the question that matters most here.",
   "history": [
-   "In the 1530s a Spanish judge and lawyer named Vasco de Quiroga, who had read Thomas More's Utopia, came to the shores of Lake Pátzcuaro and tried to put More's ideal society into practice. The region had been devastated by the conquest, and Quiroga, who became the first bishop of Michoacán, gathered the scattered Purépecha people into communities called hospital-towns, where they shared work and property, cared for the sick and elderly, and learned skills. He gave each village around the lake a craft of its own: copper working in Santa Clara del Cobre, guitar making in Paracho, lacquerware in Uruapan, pottery and weaving elsewhere. Nearly five hundred years later, many of these villages still practise the crafts he assigned them, and the Purépecha still call him Tata Vasco, Father Vasco.",
-   "The lake basin was the heart of the Purépecha, or Tarascan, empire, one of the most powerful states in ancient Mexico. Its capital, Tzintzuntzan, the place of hummingbirds, stood on the eastern shore of the lake, and its rulers built great stepped platforms called yácatas. In the 1470s the Purépecha defeated an invading Aztec army, one of the worst defeats the Aztecs ever suffered, and their empire was never conquered by the Aztecs. But it fell quickly to the Spanish, and in 1530 the conquistador Nuño de Guzmán, notorious for his cruelty, had the last Purépecha king, Tangáxuan II, tortured and executed.",
-   "Pátzcuaro grew into a colonial town of whitewashed adobe houses with red-tiled roofs, built around two large plazas, and it kept much of that character. In 1817, during the war of independence, a local woman named Gertrudis Bocanegra, who had supported the rebels, was executed by firing squad in the main plaza. Today the town and the villages around the lake are famous for their crafts, their food and, above all, their Day of the Dead celebrations, when thousands of people gather on the island of Janitzio and along the shores to watch families keep candlelit vigils in the cemeteries through the night."
+   "The Purépecha chronicle known as the Relación de Michoacán, written down in 1539–1541, tells how two leaders, Páracume and Vápeani, arrived with their people and began their temples by placing four large rocks close together; the founding of Pátzcuaro is usually put in the 1320s. Under Tariácuri the lake towns became the core of a kingdom, divided among Pátzcuaro, Ihuatzio and Tzintzuntzan. Tzintzuntzan won out, and Pátzcuaro became a ceremonial centre and a retreat for the nobility.",
+   "By 1450 the Purépecha Empire covered an estimated 75,000 km² of western Mexico, and its smiths made tools of copper and bronze. In the 1470s an Aztec army under Axayácatl pushed towards the heartland and was defeated. Spanish troops under Cristóbal de Olid came in 1522, and the last ruler, Tangáxuan II, submitted without a battle. In February 1530 Nuño de Guzmán had him tortured and executed, and most of Pátzcuaro’s people fled to the mountains.",
+   "Vasco de Quiroga, a lawyer and judge, came to Michoacán in 1533 to answer the unrest and later became its first bishop. He moved the see from Tzintzuntzan to Pátzcuaro, drew people back into large towns, and organized work, teaching and care on lines taken from Thomas More’s Utopia, with a trade for each community. Purépecha people called him Tata Vasco, Father Vasco. He died in 1565 and is buried in the basilica. About ten years later the capital began moving to Valladolid, now Morelia.",
+   "Pátzcuaro stayed the market town of the lake. In October 1817, during the war of independence, royalists shot Gertrudis Bocanegra there; she had carried messages for the insurgents and refused under torture to name others. In the 1930s President Lázaro Cárdenas, a Michoacán native, promoted the town as a cultural and tourist centre and backed the preservation of its adobe and tile. It is now a Pueblo Mágico with 60,811 people (2020), and craft and visitors carry much of its trade."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Nets, copper, achoque",
   "deep": [
-   "The Day of the Dead on Lake Pátzcuaro is one of the most famous in Mexico. On the night of 1 November, Purépecha families carry flowers, candles and food to the cemeteries and keep watch over the graves of their loved ones until dawn. The cemetery on the island of Janitzio, lit by thousands of candles, draws crowds of visitors, and the lake's fishermen paddle canoes holding their distinctive butterfly-shaped nets.",
-   "The fishermen of Lake Pátzcuaro once used large, delicate nets shaped like butterfly wings to catch the lake's famous white fish, pescado blanco. Pollution, overfishing and the introduction of other species have made the fish scarce, and the nets are now used mostly for demonstrations for tourists. The lake itself has shrunk and become polluted, and efforts are underway to restore it.",
-   "The Purépecha defeat of the Aztecs, in about 1478, came when the Aztec emperor Axayácatl invaded with a large army and was crushed near the Purépecha border. The two empires remained enemies until the Spanish conquest, and the Purépecha refused to help the Aztecs against Cortés. The Purépecha language, unrelated to any other language in Mexico, is still spoken by more than 100,000 people.",
-   "The Gertrudis Bocanegra Library in Pátzcuaro, housed in a former church, contains a huge mural painted by Juan O'Gorman in the early 1940s, depicting the history of the Purépecha and the region from ancient times to the Mexican Revolution. Bocanegra herself is a national heroine, and a statue of her stands in the plaza named after her."
+   "Around the lake the Day of the Dead is more often called the Night of the Dead. Families clean and repair the graves beforehand and build arches of cempasúchil, the Mexican marigold. A wake for children comes first, on 1 November; the vigil for adults runs through that night into 2 November, with food, flowers, prayers and candles in the cemeteries. On Janitzio, processions of candlelit boats cross to the island church and graveyard.",
+   "Janitzio’s fishermen became famous for nets shaped like butterfly wings, lowered from canoes to catch pescado blanco, a silverside native to the lake. Pollution has ended the fishery that once drew visitors to Pátzcuaro, and the nets now come out mainly on special occasions. Carp, tilapia, largemouth bass and grass carp were released into the lake between the 1930s and the 1970s, adding predators and competitors for native animals.",
+   "The achoque is a salamander that lives in Lake Pátzcuaro and nowhere else, and it keeps its feathery gills for life. It is critically endangered; one 2018 estimate put fewer than 100 in the wild. Dominican sisters in Pátzcuaro, who have used it in a cough syrup for about 150 years, keep a breeding colony in partnership with Chester Zoo and the state university.",
+   "Copper was worked at Santa Clara del Cobre long before the Spanish came. In 1540 a large forge was built there, not because the ore was close but because smelting took three times as much charcoal as ore and the forests supplied it. The trade nearly died before local artisans organized a copper fair in 1946. The nearest mines have since run out, and the smiths now hammer recycled wire and cable.",
+   "The Purépecha language has no proven relative anywhere: linguists class it as an isolate. The 2020 census counted 142,469 speakers. The Purépecha call it Pʼurhépecha; the older Spanish name, Tarascan, is seen by some as pejorative. Place names keep it in daily use around the lake, from Tzintzuntzan, “place of the hummingbirds”, to Janitzio, usually explained as “corn silk”."
   ]
  },
  "hero": {
   "file": "Sunset Pátzcuaro.jpg",
-  "alt": "Sunset over Lake Pátzcuaro and the island town of Janitzio, Michoacán"
+  "alt": "Sunset at Lake Pátzcuaro, Michoacán, photographed on 2 November 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 806 mm a year, about 675 mm of it from June to September; April afternoons about 28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 805.5; monthly precipMm June 162.8, July 188.6, August 172.1, September 151.4; April highC 28.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 24 and 5 °C, spring 28 and 9 °C, summer 26 and 12 °C, autumn 25 and 9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 24, 5; spring 28.3, 8.8; summer 26.2, 11.8; autumn 25.1, 9.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 104 days; 1996–2025 rain about 10% below 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 104.4; annualPrecipDeltaPct -10.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "0.4 days a year above 35 °C; about 1.6 nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.4; frostDays 1.6; coldestNightOfAnAverageYearC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station maximum 38.9 °C on 7 and 8 June 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016087.csv",
+    "quote": "2005-06-07 TMAX 38.9; 2005-06-08 TMAX 38.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station minimum −6.7 °C on 21 January 1988; median about 7 frost nights a year, 79 in 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016087.csv",
+    "quote": "1988-01-21 TMIN -6.7; nights at or below zero in 2002: 79",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station normal 1981–2010 of 995.5 mm a year and January low of 3.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/mich/nor8110_16087.txt",
+    "quote": "NORMAL 35.5 6.1 7.7 6.7 52.4 177.7 212.8 205.7 183.2 76.4 22.9 8.4 995.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Rain on about 21 to 24 days in each of July, August and September",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/mich/nor8110_16087.txt",
+    "quote": "NORMAL 3.5 1 1 1.7 6.8 18 22.7 23.5 20.6 11.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Andosol 45.98%, Luvisol 24.10%, Leptosol 17.43% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16066.pdf",
+    "quote": "Andosol (45.98%), Luvisol (24.10%), Leptosol (17.43%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Farmland about 39% and forest about 46% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16066.pdf",
+    "quote": "Agricultura (38.82%) y Zona urbana (3.95%) Bosque (46.30%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Closed basin with a 929 km² watershed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro",
+    "quote": "A watershed area of 929 square kilometres drains into the lake",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Lake lost about 40 km² and 2.6 m of depth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro",
+    "quote": "has reduced the size of the lake by 40 square kilometers, and 2.6 meters in depth",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "More than 100 km² of watershed forest lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro",
+    "quote": "Over 10,000 hectares of forest have been lost to logging, fires, fuelwood gathering",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Until 2007 only Pátzcuaro had sewage treatment",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro",
+    "quote": "Until 2007, only Pátzcuaro had a water treatment facility",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Casa de los Once Patios built in 1742 for Dominican nuns",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro",
+    "quote": "was constructed in 1742 for Dominican nuns",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Begonias bloom best from July to September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro",
+    "quote": "the begonia, which blooms best between July and September",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Pátzcuaro became a ceremonial centre and retreat for the nobility",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro",
+    "quote": "leaving Pátzcuaro as the ceremonial center, and a retreat for the nobility",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Janitzio is reached only by boat, in about 25 minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Janitzio",
+    "quote": "The boats take approximately 25 minutes to reach the island",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Tzintzuntzan means place of the hummingbirds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tzintzuntzan,_Michoac%C3%A1n",
+    "quote": "meaning \"place of the hummingbirds\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tangáxuan II executed in February 1530 by Nuño de Guzmán",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tang%C3%A1xuan_II",
+    "quote": "was executed by burning by Nuño Beltrán de Guzmán on February 14, 1530",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Quiroga moved the see from Tzintzuntzan to Pátzcuaro",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_de_Quiroga",
+    "quote": "he transferred the seat of the bishopric from Tzintzuntzán to Pátzcuaro",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Fewer than 100 wild achoques in a 2018 estimate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ambystoma_dumerilii",
+    "quote": "there may be fewer than 100 individuals left in the wild",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Smelting at Santa Clara needed three times as much charcoal as ore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Clara_del_Cobre",
+    "quote": "the process required three times the charcoal as ore",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Avocado caused about a fifth of Michoacán deforestation from 2001 to 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Avocado_production_in_Mexico",
+    "quote": "avocado production was responsible for about one-fifth of all deforestation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Warming of 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090 in Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Volcanic field with about 1,400 vents, mostly cinder cones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michoac%C3%A1n%E2%80%93Guanajuato_volcanic_field",
+    "quote": "It contains 1400 vents, mostly cinder cones",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Uruapan is at 1,620 m on the western edge of the highlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Uruapan",
+    "quote": "located at the western edge of the Purépecha highlands of the state at 1,620 meters",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lake lost 42% of its area over about 30 years, April 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://grupoanimal.mx/estados/lago-patzcuaro-sequia-pierde-superficie-robo-agua",
+    "quote": "Lago de Pátzcuaro pierde 42% de su superficie por el robo de agua",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Cloudburst of August 2026, rain not seen in more than 15 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/michoacan/clima/lluvias-en-michoacan-hoy-tromba-cae-sobre-patzcuaro-y-se-desborda-el-arroyo-del-libramiento/",
+    "quote": "Lluvia No Vista en Más de 15 Años Cae sobre Pátzcuaro",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Forest fire on the Cerro del Estribo Grande, May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://mexico.quadratin.com.mx/continuan-labores-para-sofocar-incendio-forestal-de-patzcuaro/",
+    "quote": "incendio forestal registrado en el Cerro del Estribo Grande del municipio de Pátzcuaro",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.extremeCold; profile.deepSections",
+    "was": "a median of about 8 nights",
+    "now": "a median of about 7 nights",
+    "why": "Recounted from the GHCN-Daily file: the median is 7 for years with at least 300 nights of data."
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "was": "highest reading in its 1969–2012 record",
+    "now": "highest reading in its 1973–2012 temperature record",
+    "why": "The file has rain from 1969 but temperatures only from 1973."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on a boundary: the station’s average yearly minimum points to 10a, the grid’s to 10b.",
+    "now": "The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a.",
+    "why": "Zone 10a runs from about −1.1 to 1.7 °C, so the grid value is 10a, not 10b, and the station is at the 9b edge."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "silt, fertilizer and sewage",
+    "now": "silt, chemicals and sewage",
+    "why": "The opened source names chemical pollution, not fertilizer."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "It is often credited with softening the town’s climate, but no measurement of that was found here, and a day–night swing of about 19 °C in winter suggests that its effect on the town is small.",
+    "now": "No measurement of its effect on the town’s climate was found, and a day–night swing of about 19 °C in winter suggests that the effect is small.",
+    "why": "No source supports the claim that the lake is often credited with this."
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "was": "and the city has more than 350,000 people",
+    "now": "and the city had 299,523 people in 2020",
+    "why": "356,786 is the municipality; the city figure is 299,523."
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "was": "It has the universities, the larger hospitals and, further out, the airport.",
+    "now": "It has the state university and, further out, the airport.",
+    "why": "No opened page supports the hospital comparison."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A town of 60,811 people (2020) with a general hospital, markets and schools; Morelia, about 48 km east-northeast, has the wider choice of hospitals and work, and its international airport is about 72 km away in a straight line.",
+    "now": "A market town of 60,811 people (2020); Morelia, the state capital, is about 48 km east-northeast, and its international airport is about 72 km away in a straight line. Current hospital services in the town could not be confirmed from an opened page, so check them before moving; the access figure allows for that.",
+    "why": "The hospital rested on one 2021 search result, and a reader could act on it."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "or needs a big hospital or an airport close by",
+    "now": "or needs an airport or confirmed specialist medical care close by",
+    "why": "Hospital provision was not confirmed."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "and who can use Morelia for wider hospital care, specialist shopping and flights. Look closely at a house’s drainage and water supply.",
+    "now": "and who can travel to Morelia for its state offices, university and flights. Look closely at a house’s drainage and water supply, and find out what the local hospital offers.",
+    "why": "The claim about Morelia’s hospital care had no opened source."
+   },
+   {
+    "field": "profile.deepSections",
+    "was": "silt that settles at about 1 cm a year, and over about 50 years silt and diverted water have taken some 40 km² of its area and 2.6 m of its depth",
+    "now": "silt that settles at about 1 cm a year, and over about 50 years the diversion of water for farms and towns has taken some 40 km² of its area and 2.6 m of its depth",
+    "why": "The source ties the 40 km² and 2.6 m to water diversion."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "was": "lost over roughly 50 years to silt and diverted water",
+    "now": "lost over roughly 50 years as water was diverted to farms and towns",
+    "why": "The source ties these losses to water diversion."
+   },
+   {
+    "field": "profile.deepSections",
+    "was": "opened in a Purépecha farmer’s cornfield in 1943",
+    "now": "opened in a farmer’s cornfield in 1943",
+    "why": "The opened page does not give the farmer’s ethnicity."
+   },
+   {
+    "field": "history.immersive",
+    "was": "a bishop with a copy of More’s Utopia tried",
+    "now": "a bishop who took More’s Utopia as his model tried",
+    "why": "The source says only that he probably read another bishop’s copy."
+   },
+   {
+    "field": "history.history",
+    "was": "tells how two leaders, Páracume and Vápeani, reached a place marked by four large rocks and raised their temples there",
+    "now": "tells how two leaders, Páracume and Vápeani, arrived with their people and began their temples by placing four large rocks close together",
+    "why": "The source says that they placed the rocks, not that the rocks marked the site."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "carried mud and rubble into homes and shops. No dated landslide in the town was found, so",
+    "now": "left mud and rubble to clear, and some houses beside the Guani fell after earlier rain had softened the ground. No dated landslide in the town was found, so",
+    "why": "Repeated search: reports give softened ground beside the stream as the cause of the collapses."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "The mayor called it the strongest rain in more than 15 years.",
+    "now": "The mayor said the town had not seen rain so intense and lasting in more than 15 years.",
+    "why": "Closer to what the reports attribute to the mayor."
+   },
+   {
+    "field": "place.liveSignals.accessFriction",
+    "was": "38",
+    "now": "45",
+    "why": "With no hospital confirmed in town, the brief’s 45–55 band for a town about an hour from regional services fits; the lower end reflects the town’s size."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In April 2024 the governor put Lake Pátzcuaro at about 52% of its storage capacity, and people could walk across parts of its dry bed.",
+    "now": "In April 2024 the state’s environment ministry said Lake Pátzcuaro had lost 42% of its area over about 30 years, and people could walk across parts of its dry bed.",
+    "why": "The 52% figure came only from a search result, and one outlet applied it to the aquifer, not the lake."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Current hospital services in the town could not be confirmed from an opened page, so check them before moving; the access figure allows for that.",
+    "now": "The social-security institute IMSS lists a medical unit in the town, UMFH 20, for the people it insures (search result); no other hospital was confirmed, so check what care you could use before moving.",
+    "why": "The IMSS directory, seen in a search result, lists the unit on Calzada Las Américas."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "find out what the local hospital offers",
+    "now": "find out which local clinic or hospital would take you",
+    "why": "The town’s general-hospital services were not confirmed; only an IMSS unit for insured patients was."
+   },
+   {
+    "field": "place.settlementsWithinZone (Tzintzuntzan population)",
+    "was": "3,252 (2005)",
+    "now": "3,830 (2020)",
+    "why": "The 2020 census file by locality gives the current figure; the old one was from 2005 or missing."
+   },
+   {
+    "field": "place.settlementsWithinZone (Erongarícuaro population)",
+    "was": "(none)",
+    "now": "2,721 (2020)",
+    "why": "The 2020 census file by locality gives the current figure; the old one was from 2005 or missing."
+   },
+   {
+    "field": "place.settlementsWithinZone (Santa Clara del Cobre population)",
+    "was": "13,069 (2005)",
+    "now": "16,748 (2020)",
+    "why": "The 2020 census file by locality gives the current figure; the old one was from 2005 or missing."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town has a general hospital, markets and schools; Morelia has the wider choice of hospitals",
+    "why": "Only a 2021 search result supported the hospital; its citation was removed too."
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The lake is often credited with softening the town’s climate",
+    "why": "No source found."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Local identity leans on the lake basin",
+    "why": "Opinion with no source."
+   }
+  ]
  }
 }

@@ -11,23 +11,22 @@
   "lat": 24.0277,
   "lon": -104.6532,
   "elevationM": 1880,
-  "reliefContext": "High interior basin east of the Sierra Madre Occidental, with dry plateau air and summer monsoon influence.",
-  "biome": "Highland semiarid grassland and pine-oak transition",
-  "koppen": "BSk/Cwb transition",
+  "reliefContext": "The city stands at about 1,880 m on the floor of the Valle del Guadiana, an alluvial plain at the foot of the Sierra Madre Occidental. The iron hill Cerro de Mercado rises on the northern side of the city and the Cerro de los Remedios overlooks the centre from the west. Towards the west-southwest the land climbs to pine plateaus above 2,500 m around Navíos and El Salto.",
+  "biome": "Semi-arid valley grassland and scrub, giving way to oak and pine forest in the Sierra Madre Occidental",
+  "koppen": "BSk",
   "archetypes": [
    "monsoon-edge",
-   "high-desert-escape",
-   "basin-inversion"
+   "high-desert-escape"
   ],
   "drivers": [
    "monsoon-lift",
+   "rain-shadow",
    "elevation-lapse-rate",
-   "continentality",
-   "inversion"
+   "cold-air-drainage"
   ],
-  "summaryShort": "A dry highland capital where Sierra Madre monsoon storms interrupt bright, cool-night plateau weather.",
-  "summaryImmersive": "Durango lies at 1880 m in a broad valley east of the Sierra Madre Occidental. This is the dry northern highland, not tropical Mexico. Winter days are sunny and warm, near 22°C, but nights fall to about 3°C and light frost is common. Spring is dry and dusty, and May is the hottest month, with afternoons near 31°C. The rains come in July and August, when storms build over the sierra and drift across the valley in the afternoon; they bring about half of the year's 440 mm. Nights are more than 15°C cooler than the afternoons in most months. Drought is the main risk.",
-  "whyDistinct": "Interior elevation and monsoon-edge exposure create a highland dry climate with stronger summer thunderstorm seasonality than the Bajío.",
+  "summaryShort": "A dry highland capital at 1,880 m, where the rain arrives in four months and nearly doubles on the pine plateau 80 km to the west-southwest.",
+  "summaryImmersive": "From November to May, Durango waits for rain: the climate grid shows only about 50 mm of rain in those seven months. May and June afternoons average about 31 °C. Then clouds build over the Sierra Madre Occidental, July and August each bring more than 100 mm, and the afternoons ease to about 28 °C. Winter is mild by day, near 22 °C, and sharp before dawn, near 3 °C, with about 17 frost nights a year in the grid. The mountains to the west are another climate: El Salto, in the pines, receives about 1,033 mm and has freezing average nights from November to April. The city has long relied on wells, a plant treating reservoir water joined them in 2025, and in 2023 a gauge about 11 km southwest caught less than half its normal rain.",
+  "whyDistinct": "Durango sits on the dry side of a wet range. In the 1991–2020 station normals, three gauges within 20 km of the city average about 560 to 580 mm a year, Navíos Viejos, 45 km west-southwest at 2,581 m, 834 mm, and El Salto, about 80 km away at 2,538 m, 1,033 mm. The valley floor is uneven too: January nights average 0.5 °C at Peña del Águila, about 20 km north, and 4.0 °C at Santiago Bayacora, about 15 km south-southeast, although the two stand at nearly the same height. Cold air settling on low ground is a likely reason, inferred here rather than measured.",
   "climate": {
    "tempHighC": [
     20,
@@ -76,64 +75,79 @@
    "hardinessZone": "9b equiv."
   },
   "soil": {
-   "texture": "Alluvial clay loam and volcanic-influenced upland soils",
+   "texture": "Valley Kastanozems and Calcisols with Phaeozems and Cambisols; thin, stony Leptosols on volcanic ground",
    "drainage": "moderate",
    "phRange": [
     6.8,
     8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 compendium says the city has spread over Kastanozem, Calcisol, Leptosol, Cambisol and Phaeozem, on an alluvial plain and volcanic mesas. Across the whole municipality Leptosol (35.2%) and Luvisol (30.3%) dominate, mostly a picture of the sierra. Calcisols hold lime and Leptosols are shallow. The pH range is an editor’s estimate, so test your plot."
   },
   "growability": {
    "score": 66,
+   "hardinessZone": "9b equivalent (estimate)",
    "growsWell": [
     "Beans",
     "Maize",
-    "Apples in nearby highlands",
-    "Agave",
-    "Drought-tolerant gardens"
+    "Chili peppers",
+    "Apples (Canatlán and Nuevo Ideal)",
+    "Peaches, apricots and quince (Nombre de Dios)",
+    "Nopal and agave"
    ],
    "tricky": [
-    "Tropical fruit",
-    "Humid-climate crops"
-   ]
+    "Citrus, avocado and other tender fruit: Peña del Águila fell to −12 °C in December 1997",
+    "Anything without irrigation from November to May",
+    "Early sowing on the northern valley floor, where frost is far more frequent"
+   ],
+   "orchard": "The orchard towns are close by. Canatlán, about 56 km north-northwest, and Nuevo Ideal grow apples and pears, while Nombre de Dios, about 47 km east-southeast, is known for peaches, apricots and quince. In the city, choose sloping ground over a low spot and count on irrigation through spring.",
+   "homeGarden": "The grid shows about 304 frost-free days and 2,837 growing degree days (base 10 °C), ample for maize, beans and chilies. June to September brings about 82% of the rain; the rest of the year needs stored water. The 9b rating comes from the grid’s coldest night of an average year, −3.3 °C, and is an estimate. At Peña del Águila that night averages about −5 °C, nearer 9a."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Forest covers 59.4% of the municipality, mostly in the sierra. Local press counted 10 active forest fires in the state’s sierra on 16 April 2025, and Conafor 120 fires in the state from January to 3 April that year. In town the exposure is mainly grass and scrub at the edges, driest before the June rains."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 29–30 September 2016 storm flooding killed five people and led to an emergency declaration for the municipality of Durango, press reports say. The El Pueblito gauge, about 11 km southwest, measured 75 mm on 29 September. On 27 July 2020 it caught 96 mm and Santiago Bayacora 116.5 mm. Check streams and low streets before choosing a house."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In 2023 El Pueblito measured 253 mm against a 1991–2020 normal of 557.5 mm, and Santiago Bayacora 212 mm against 566.8 mm. The city has relied mostly on groundwater. Local press reports that a plant treating Guadalupe Victoria reservoir water opened in March 2025, but a reservoir also depends on the rains."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages about five days a year above 35 °C and almost no nights above 20 °C. In the May 2024 heat wave Santiago Bayacora reached 40 °C on the 23rd, while El Pueblito reached 37 °C the same day."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "On 13 December 1997 the thermometers fell to −17 °C at El Pueblito, −12 °C at Peña del Águila and −11 °C at Santiago Bayacora. The grid gives about 17 frost nights in an ordinary year; the old city station fell to −12 °C in January 1951."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Local press reported a red, or risky, air-quality level in the city on 16 April 2025, with fires burning around it. An orange level in March was linked to controlled and grassland burns. No long smoke record was found, so the level rests on these events."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Afternoon storms, sometimes with hail, are part of summer: Peña del Águila has rain on about 17 to 19 days in both July and August. The old city station measured 108.5 mm on 15 September 1994, its largest daily total."
    },
    "landslide": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "stable",
+    "note": "Most of the city is on an alluvial plain, and no dated landslide in town was found. The steep exposure is on the way west: in 2015 the Pánuco tunnel on the Mazatlán highway was closed because it was in danger of collapsing."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland city at 1,880 m. Mazatlán, on the Pacific, is about 199 km west-southwest across the Sierra Madre Occidental, so there is no coastal exposure."
    }
   },
   "scores": {
@@ -145,109 +159,913 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "dry-climate seekers",
-   "regional professionals"
+   "state-capital jobs, universities and public services",
+   "dry highland climate with cool nights",
+   "regional professionals tied to forestry, farming or mining"
   ],
   "travelFit": [
    "Sierra Madre road trips",
-   "historic center"
+   "western film sets",
+   "colonial centre and museums",
+   "archaeology at La Ferrería"
   ],
-  "whoWouldLove": "People who like highland sun, cool nights, and monsoon-season drama without lowland humidity.",
-  "whoMightNot": "People who want lush wet greenery year-round.",
+  "whoWouldLove": "People who like dry sun, cool nights and a summer of afternoon thunder, and who want a full-service state capital with pine forest in the mountains to the west.",
+  "whoMightNot": "Anyone who needs green surroundings all year, warm winter nights or the sea close by, and anyone uneasy about a water supply still being rebuilt, spring smoke or streets that can flood in September.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 34,
+   "accessFriction": 20,
+   "note": "A state capital with 616,068 people in the city (2020), several universities and large public hospitals, among them Hospital General 450. The airport, 17 km northeast, handled 569,657 passengers in 2025, with service to Mexico City, Monterrey, Dallas/Fort Worth and Chicago. The toll highway cut the drive to Mazatlán from about 6 hours to 2.5. The cost score is an editor’s estimate within Mexico, for a mid-sized interior capital; no rent series was found.",
    "sources": [
     {
-     "label": "INEGI — Victoria de Durango municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Durango International Airport (destinations, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Durango_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Durango (city) (population, universities, transport)",
+     "url": "https://en.wikipedia.org/wiki/Durango_(city)"
+    },
+    {
+     "label": "Wikipedia — Baluarte Bridge (travel time to Mazatlán)",
+     "url": "https://en.wikipedia.org/wiki/Baluarte_Bridge"
+    },
+    {
+     "label": "POSTA — the largest hospitals in Durango city (search result)",
+     "url": "https://www.posta.com.mx/durango/la-ruta-urbana-que-te-lleva-a-los-hospitales-mas-grandes-de-durango/vl2080408"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Victoria de Durango",
+    "role": "hub",
+    "population": "616,068 (city, 2020)",
+    "note": "State capital on the valley floor, with the cathedral, universities, main hospitals and airport of the region. Its historic centre belongs to the Camino Real de Tierra Adentro World Heritage listing."
+   },
+   {
+    "name": "La Ferrería",
+    "role": "village",
+    "population": "2,021 (2010)",
+    "note": "About 7 km south of the centre near the Tunal river. It has a restored iron-working hacienda, and a pre-Hispanic hilltop site stands close by."
+   },
+   {
+    "name": "Canatlán",
+    "role": "town",
+    "population": "11,495 (2010)",
+    "note": "Apple country about 56 km north-northwest, at about 2,000 m. Its station averages 1.1 °C on January nights and 568 mm of rain a year (1991–2020)."
+   },
+   {
+    "name": "Nombre de Dios",
+    "role": "town",
+    "population": "5,302 (2015)",
+    "note": "About 47 km east-southeast, founded by Francisco de Ibarra in November 1562, months before Durango. It is a Pueblo Mágico with peach, apricot and quince orchards."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the cathedral and the Plaza de Armas",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The present building was begun around 1695 and formally finished in 1844. The square in front has a pink sandstone kiosk that sells work by students of the arts and crafts school."
+   },
+   {
+    "label": "Ride the cable car to the Cerro de los Remedios",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Built in 2010, it climbs from the centre to the hill on its western side, where a church of 1640 looks over the valley."
+   },
+   {
+    "label": "Walk the hilltop site of La Ferrería",
+    "kind": "historic",
+    "season": "dry season",
+    "note": "Pyramidal structures and circular ritual spaces above the Tunal, about 7 km south of the city, occupied several times between AD 875 and 1450."
+   },
+   {
+    "label": "Visit a western film set",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Old sets around the city, such as Chupaderos and Villas del Oeste, were turned into attractions after the great years of the western."
+   },
+   {
+    "label": "Drive the Espinazo del Diablo",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "The old Highway 40 winds along the “Devil’s Backbone” on the Pacific side of the range, from pine forest to patches of cloud forest. It is narrow and tortuous, with frequent fog and ice in the cold season, so allow a full day."
+   },
+   {
+    "label": "Spend an evening at the Teatro Ricardo Castro or the Teatro Victoria",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Victoria opened in 1800 as a miner’s private theatre and was a cinema from 1926 to 1978. The Ricardo Castro, opened in 1925, is named after a composer born in the city."
+   },
+   {
+    "label": "Come for the July fair",
+    "kind": "seasonal",
+    "season": "July",
+    "note": "The Durango National Fair runs around 8 July, the date of the founding in 1563, with horse riders, music and farm shows. It falls in the rainy season."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "El Salto",
+    "note": "About 77 km west-southwest and 700 m higher, a timber town on a pine plateau. June afternoons average 25.1 °C against about 31 °C in the city, January nights −4.7 °C, and rain 1,033 mm (1991–2020)."
+   },
+   {
+    "placeId": "mazatlan-mx",
+    "label": "Mazatlán",
+    "note": "About 199 km west-southwest, at sea level across the range. Its corrected grid averages about 14 °C on January nights and has no frost, and about 190 nights a year stay above 20 °C, against almost none in Durango."
+   },
+   {
+    "placeId": "zacatecas-mx",
+    "label": "Zacatecas",
+    "note": "About 253 km east-southeast and 560 m higher. May afternoons average about 27 °C against 31 °C here, with a similar 411 mm of rain in the grid."
+   }
+  ]
  },
  "experience": {
-  "feel": "Durango feels like a high, sunlit plateau that spends half the year waiting for the Sierra Madre's storms. At about 1,880 m, winter days are clear and near 21°C with frosty dawns, May and June are the hottest and dustiest months, around 31°C, and then the monsoon arrives in July, with afternoon thunderstorms turning the grasslands green.",
+  "feel": "Dry, bright and wide open. The afternoon warmth leaves quickly after sunset: the gap between day and night is about 19 °C in winter and about 15 °C even in summer, so a jacket has a use in most months.",
   "seasons": {
-   "winter": "Clear and dry, with warm afternoons near 22°C and frost-edged dawns near 3°C. The gap between day and night is the thing to dress for.",
-   "spring": "The dry season at its driest, with almost no rain from March to May. Afternoons average 29°C, the grassland is brown, and dust hangs in the wind.",
-   "summer": "The monsoon comes off the Sierra Madre in late June or July and delivers about 270 mm in three months. Cloud holds afternoons near 29°C and nights near 14°C.",
-   "autumn": "The storms thin out through September and stop in October. What follows is green hills, clear air and afternoons near 26°C."
+   "winter": "Afternoons average about 22 °C and nights about 3 °C, with frost on some clear mornings. Only about 23 mm of rain falls in three months.",
+   "spring": "The driest stretch, with about 17 mm of rain. Afternoons rise from 26 °C in March to 31 °C in May, and nights stay near 9 °C.",
+   "summer": "June is still hot, near 31 °C. Storms then take over, July and August settle between 28 and 29 °C, and the season brings about 270 mm of the grid’s 435 mm.",
+   "autumn": "September is wet, with about 88 mm, and can flood. October falls to about 26 mm, afternoons hold near 26 °C, and November nights drop below 6 °C."
   },
-  "travelerFit": "Visitors come for the historic center and cathedral, the old western film sets nearby, and the mountain highway to Mazatlán across the Sierra Madre.",
-  "residentFit": "A regional capital with universities, hospitals and a dry highland climate. It fits professionals and families more than seasonal visitors.",
-  "texture": "Drought is the main risk, since the city depends on a short monsoon and a stressed aquifer. Winter nights are colder than newcomers to Mexico expect."
+  "travelerFit": "A base for two or three days of colonial streets, museums and film sets, with the Sierra Madre and the Mazatlán highway to the west. Dry-season visits need layers; summer visits need free mornings and a flexible afternoon.",
+  "residentFit": "It suits people tied to state government, universities, health care or the timber and farm trade, and families who want a complete city without lowland heat. Ask street by street which source feeds the tap, how water is stored and how the street drains.",
+  "texture": "The trade-off is water in both directions. Wells and, since 2025, a reservoir plant serve a valley with a four-month rainy season, while one bad storm in September 2016 flooded parts of the capital and killed five people. The sierra’s forests give the city work and weekends, and in dry springs also smoke."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Durango normals",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only for this place: no station correction has been applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim 2.1 — Durango highland gridded climate",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Normales climatológicas 1991–2020, station 10023 El Pueblito, 1,900 m",
+    "kind": "smn",
+    "note": "May mean high 28.4 °C, January mean low 1.1 °C, 557.5 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10023.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 10054 Peña del Águila, 1,890 m",
+    "kind": "smn",
+    "note": "May mean high 30.6 °C, January mean low 0.5 °C, 584.0 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10054.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 10076 Santiago Bayacora, 1,900 m",
+    "kind": "smn",
+    "note": "May mean high 32.0 °C, January mean low 4.0 °C, 566.8 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10076.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 10048 Navíos Viejos, 2,581 m",
+    "kind": "smn",
+    "note": "834.1 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10048.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 10093 El Salto (DGE), 2,538 m",
+    "kind": "smn",
+    "note": "June mean high 25.1 °C, January mean low −4.7 °C, 1,033 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10093.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 10090 Canatlán (DGE), 2,000 m",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10090.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 10092 Durango (DGE), 1941–2000",
+    "kind": "smn",
+    "note": "City station, now suspended; its file ends in December 2000.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10092.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 10023 El Pueblito",
+    "kind": "smn",
+    "note": "Annual totals are sums of the daily values.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10023.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 10054 Peña del Águila",
+    "kind": "smn",
+    "note": "Frost nights and annual minima counted from the daily values.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10054.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 10076 Santiago Bayacora",
+    "kind": "smn",
+    "note": "Frost nights and annual totals counted from the daily values.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10076.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Durango",
+    "kind": "inegi",
+    "note": "Relief, geology, soils, water bodies, vegetation and land use.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/10/10005.pdf"
+   },
+   {
+    "label": "Wikipedia — Durango (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango_(city)"
+   },
+   {
+    "label": "Wikipedia — Durango (state)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango"
+   },
+   {
+    "label": "Wikipedia — Durango Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango_Municipality"
+   },
+   {
+    "label": "Wikipedia — Durango International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Durango_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Cathedral Basilica of Durango",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Durango"
+   },
+   {
+    "label": "Wikipedia — Francisco de Ibarra",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francisco_de_Ibarra"
+   },
+   {
+    "label": "Wikipedia — Tepehuán Revolt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tepehu%C3%A1n_Revolt"
+   },
+   {
+    "label": "Wikipedia — Pancho Villa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pancho_Villa"
+   },
+   {
+    "label": "Wikipedia — La Ferrería",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Ferrer%C3%ADa"
+   },
+   {
+    "label": "Wikipedia — Centruroides suffusus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Centruroides_suffusus"
+   },
+   {
+    "label": "Wikipedia — Baluarte Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baluarte_Bridge"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 40D",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40D"
+   },
+   {
+    "label": "Wikipedia — Espinazo del Diablo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Espinazo_del_Diablo"
+   },
+   {
+    "label": "Wikipedia — El Salto, Durango",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Salto,_Durango"
+   },
+   {
+    "label": "Wikipedia — Nombre de Dios, Durango",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nombre_de_Dios,_Durango"
+   },
+   {
+    "label": "Wikipedia — Canatlán Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canatl%C3%A1n_Municipality"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "POSTA — treatment plant starts work, 25 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/planta-potabilizadora-de-durango-empieza-a-funcionar-este-25-de-marzo-de-2025/vl2016356"
+   },
+   {
+    "label": "Milenio — Tunal II dam planned for 2028 (search result)",
+    "kind": "other",
+    "url": "https://amp.milenio.com/estados/sheinbaum-presa-el-tunal-ii-de-durango-lista-en-2028"
+   },
+   {
+    "label": "POSTA — 10 active forest fires in the sierra, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/activos-10-incendios-forestales-en-la-sierra-de-durango/vl2026463"
+   },
+   {
+    "label": "POSTA — Durango’s forest-fire count to 3 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/durango-en-el-top-nacional-de-incendios-forestales/vl2021247"
+   },
+   {
+    "label": "Quadratín — five deaths and emergency declaration, September 2016 (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/confirman-5-muertos-lluvias-durango-evaluan-danos/"
+   },
+   {
+    "label": "El Universal — flooding in Durango, 30 September 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/galeria/estados/2016/09/30/lluvias-causan-inundaciones-en-durango-aplican-plan-dn3"
+   },
+   {
+    "label": "POSTA — pollution in the urban area, 16 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/golpea-contaminacion-a-zona-urbana-de-durango-este-16-de-abril-de-2025/vl2026297"
+   },
+   {
+    "label": "POSTA — orange air-quality level in the capital, March 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/incendios-controlados-incrementan-mala-calidad-del-aire-en-durango/vl2014673"
+   },
+   {
+    "label": "UNAM, Lecturas históricas — Ginés Vázquez de Mercado’s expedition (search result)",
+    "kind": "other",
+    "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/lecturas/T4/LHMT4_068.pdf"
+   },
+   {
+    "label": "POSTA — Cerro de Mercado and its mine (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/durango/es-una-mina-y-es-probablemente-el-cerro-mas-famoso-de-durango-sabes-cual-es/vl2043077"
+   },
+   {
+    "label": "Revista Bloch, UANL — Fundidora Monterrey and the Cerro de Mercado blockades (search result)",
+    "kind": "other",
+    "url": "https://revistabloch.uanl.mx/index.php/b/article/download/134/135/943"
+   },
+   {
+    "label": "Wikimedia Commons — File:Catedral basílica de Durango.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Catedral_bas%C3%ADlica_de_Durango.jpg"
+   },
+   {
+    "label": "Wikipedia — White Feather (film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Feather_(film)"
+   },
+   {
+    "label": "Wikipedia — Chisum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chisum"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Cerro de Mercado",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Cerro_de_Mercado"
+   },
+   {
+    "label": "Crónica — Construction of the Tunal II dam advances, 6 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.cronica.com.mx/nacional/2026/10/06/avanza-construccion-de-la-presa-el-tunal-ii-para-garantizar-abasto-de-agua-en-durango/"
    }
   ],
-  "confidenceNotes": "Tier C entry — city station context is useful, but Sierra-side gradients around Durango are stronger than one urban normal can show.",
+  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, uncorrected, with low validation confidence. The grid’s 435 mm of rain is 22 to 26% below the three nearest valley stations used here (557.5 to 584 mm, 1991–2020); station spacing, different periods and a recent run of dry years may all play a part, so treat 435 mm as the low end. The old city station (SMN 10092) stops in 2000. Frost counts at El Pueblito jump widely between years and are not quoted. The code is BSk, with a grid annual mean of about 17.7 °C, just under the 18 °C line for BSh; El Pueblito’s cooler, wetter normals sit near the edge of a temperate climate. Hardiness, soil pH, risk levels and scores are editorial estimates. Flood deaths, fires, smoke, the water plant and well quality, hospitals and the mine’s later history rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Higher dry-season heat and more variable monsoon timing.",
-   "outlook2100": "Water storage and forest-fire pressure become central.",
+   "outlook2050": "No downscaled projection for Durango is used here. For Mexico as a whole, warming of 1.1 to 3.0 °C is expected by 2060, with more variable and more intense rain. Here that points to hotter Mays, higher water demand and a less predictable start to the storm season.",
+   "outlook2100": "National projections put warming at 1.3 to 4.8 °C by 2090 and annual rainfall 3 to 15% lower, with wide regional differences. For the city that would mean more pressure on its wells and reservoirs, and drier forest in the sierra before the rains.",
    "keyShifts": [
     {
-     "variable": "Dry-season heat",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "The 1996–2025 grid mean is about 6% below 1991–2020. The two periods overlap heavily, so this is a hint, not a trend line."
     },
     {
-     "variable": "Monsoon timing",
-     "direction": "mixed"
+     "variable": "Winter night lows",
+     "direction": "up",
+     "note": "January nights in 1996–2025 ran about 0.3 °C warmer than in 1991–2020 in the grid."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 in the grid."
     }
    ],
-   "resilienceNote": "Elevation is a buffer, but water volatility is material."
-  }
- },
- "history": {
-  "why": "Interior elevation near 1,880 m east of the Sierra Madre Occidental keeps nights crisp and winters capable of near-freezing mornings, while summer storms build off the sierra in a true monsoon-edge pattern. Rainfall near 435 mm is less than the Bajío’s wetter pockets and far less than the Gulf slope. Basin inversions stain winter dawns. Mazatlán, a few hours west and down, is humid Pacific; this is highland dry Mexico, not a tropical capital that happens to be inland.",
-  "immersive": "Durango’s plateau light is hard and clean, the kind that makes distant sierra look closer than it is. At 1,880 m, summer afternoons can reach the low 30s °C before a monsoon cell dumps on one barrio and misses the next. Winter nights near 2 °C are ordinary; frost is not a surprise. About 435 mm of rain falls in a few stormy months, leaving a long bright dust season. The Guadiana valley ponds cold air on still mornings. Pine-oak starts west toward the Tepehuán highlands; the city itself is grassland-and-scrub elevation. Drought is the slow hazard. Thunder is the summer one.",
-  "feel": "Durango feels like the set of a Hollywood western, which is exactly what it has often been. The capital of the state of the same name sits on a high, dry plateau on the eastern side of the Sierra Madre Occidental, surrounded by plains of grass, mesquite and cactus under a vast blue sky, and its stately colonial centre, built on silver and iron, is anchored by a great Baroque cathedral. At about 1,880 m, the air is thin and dry; winters bring sunny days and frosty nights, spring is windy and dusty, and summer is the season of thunderstorms.",
-  "seasons": {
-   "winter": "Sunny, dry and cold at night — afternoons near 22°C, but nights dropping to about 3°C and often below freezing, with frost on the fields. Snow falls occasionally, especially in the Sierra Madre to the west, which can whiten the peaks.",
-   "spring": "Warm, dry and windy — afternoons climbing to about 31°C by May and June, the warmest time of year, with dust storms blowing across the plains and almost no rain. The countryside is parched and brown.",
-   "summer": "The monsoon season — afternoons near 29°C, nights around 14°C, and thunderstorms building over the sierra most afternoons from July, bringing most of the year's rain. The plains turn green, and the air is fresh after the storms.",
-   "autumn": "Mild and clear — afternoons near 26°C, the rains ending in September and October, and crisp, cool nights returning by November, when the first frosts arrive."
+   "resilienceNote": "Height keeps summer nights cool, near 14 °C, and that is a real buffer. Water is the weak point: supply from wells and dams, a rainy season of four months, and single years, such as 2023, that deliver less than half the normal rain."
   },
-  "travelerFit": "Visitors come for the Hollywood western sets on the plains, the cathedral and colonial centre, the pine forests of the Sierra Madre and the spectacular highway and Baluarte Bridge to Mazatlán.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mazatlán (≈180 km SW, ≈1,880 m lower)",
-    "note": "Over the Sierra Madre on the Pacific coast, Mazatlán is hot and humid, with tropical warmth all year."
+    "id": "rain-ladder",
+    "title": "A ladder of rain into the sierra",
+    "paragraphs": [
+     "Drive west-southwest from Durango and the rain rises with the road. In the 1991–2020 normals El Pueblito, at the edge of the valley, averages 557.5 mm a year. Navíos Viejos, 45 km from the city at 2,581 m, averages 834 mm, and El Salto, about 80 km out at 2,538 m, reaches 1,033 mm. Grassland and scrub give way to oak and then pine.",
+     "The summer pattern is the North American monsoon, which is centred over the Sierra Madre Occidental. Daytime heating over the mountains builds storms by late afternoon, and most fade at night. El Salto has rain on 23 days in July; Santiago Bayacora, on the valley floor, has it on 15. The storms start over high ground, so the valley floor sees fewer of them.",
+     "Storms are uneven even at short range. On 27 July 2020 Santiago Bayacora, south-southeast of the city, measured 116.5 mm, El Pueblito 96.3 mm and Peña del Águila, to the north, 41.7 mm. The monthly average hides this: a wet July for one district can be an ordinary one for the next, and drains have to cope with the worst afternoon."
+    ]
    },
    {
-    "label": "El Salto (≈80 km W, ≈700 m higher)",
-    "note": "Up in the pine forests of the Sierra Madre, the logging town of El Salto is much colder, with hard frosts and occasional heavy snow."
+    "id": "cold-valley-floor",
+    "title": "Two winters on one valley floor",
+    "paragraphs": [
+     "Peña del Águila and Santiago Bayacora stand at 1,890 and 1,900 m, one about 20 km north of the city and the other about 15 km south-southeast. By day in January they are much alike, at 21.0 and 21.4 °C. By dawn they are not: the mean low is 0.5 °C at the first and 4.0 °C at the second (1991–2020).",
+     "The difference adds up over a season. In the 21 years between 1991 and 2020 when both stations have nearly complete records, Peña del Águila averages about 41 nights a year at or below freezing and Santiago Bayacora about 7. The grid cell for the city falls between them, with about 17.",
+     "Clear, dry winter nights let the ground lose heat, and the chilled air drains towards lower, flatter land. That is the probable cause, but no one at these stations measured it for this profile, and siting and instruments may add to the gap. The practical point stands: ask about frost at the plot itself before planting anything tender."
+    ]
+   },
+   {
+    "id": "water-both-ways",
+    "title": "Too little water, then too much",
+    "paragraphs": [
+     "Most of Durango’s water has come from underground aquifers, but that is changing. According to local press reports, the first stage of the Guadalupe Victoria treatment plant began work on 25 March 2025, cleaning reservoir water to replace wells whose fluoride and arsenic exceed the national standard. A second stage waits for a new dam, Tunal II, which was under construction in October 2026. How much of the city the plant serves was not confirmed, so ask about the exact address.",
+     "Dry years come hard. El Pueblito measured 300 mm in 2019 and 253 mm in 2023, against a normal of 557.5 mm; in 2008 the same gauge caught 814 mm. The new plant depends on stored river water, so dry years matter to it as well. The municipality’s dams, among them Guadalupe Victoria, Peña del Águila and Santiago Bayacora, stand on rivers that also serve the farm valleys.",
+     "The opposite risk arrives late in the season, on ground already wet. In the storms of 29–30 September 2016 five people died, and El Universal reported that the northwest and east of the capital were hit hardest. The daily rain was not a record at either nearby gauge: 75 mm at El Pueblito and 50 mm at Peña del Águila on the 29th, after 58 mm at Peña three days earlier."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Iron and silver explain why the Spanish stopped here, and a mountain range shapes the weather. Durango lies at 1,880 m on the inland side of the Sierra Madre Occidental, which catches far more rain than the valley at its foot. The grid gives the city about 435 mm of rain a year, and nearby gauges 557 to 584 mm, against 1,033 mm at El Salto in the mountains. About 82% of the city’s rain falls from June to September, when afternoon storms form over the sierra. The other months are dry, sunny and quick to cool, with a day-to-night swing of about 19 °C in winter.",
+  "immersive": "In May the plain is the colour of straw, and the light is so clear that the sierra looks closer than it is. By mid-afternoon it is about 31 °C; by dawn it was 12 °C. Then, some time in June or July, the clouds over the mountains stop breaking up in the evening and begin to reach the city. One district gets a downpour while another watches it. The grass turns green within weeks. By November the sky has emptied again, the average night is below 6 °C, and frost is on its way.",
+  "feel": "A flat, sunlit city with mountains along one side and plain on the other. Its colonial centre is compact, built around the cathedral and the Plaza de Armas, and a hill of iron ore still stands at its northern edge.",
+  "seasons": {
+   "winter": "Sunny and dry, near 22 °C by day and 3 °C at night. Frost is ordinary but not nightly. Snowstorms are an occasional matter for El Salto, up in the pines.",
+   "spring": "The long wait for rain. March and April together bring about 6 mm, humidity falls below 30% in April, and nights are still cool, near 9 °C.",
+   "summer": "Heat first, then storms. June afternoons average about 31 °C, August about 28 °C, and nights hold near 14 °C all season.",
+   "autumn": "September still brings heavy rain, as in the floods of 2016. After mid-October the days are clear, near 24 to 26 °C, and the nights cool week by week."
+  },
+  "travelerFit": "Visitors come for the cathedral and theatres of the centre, the western film sets, the ruins at La Ferrería and the mountain highway to Mazatlán with its Baluarte Bridge.",
+  "contrasts": [
+   {
+    "label": "Mazatlán (≈199 km WSW, ≈1,870 m lower)",
+    "note": "Over the range on the Pacific. August afternoons average about 34 °C and nights about 25 °C, against 28 and 14 °C here, and frost is absent from the grid."
+   },
+   {
+    "label": "El Salto (≈77 km WSW, ≈700 m higher)",
+    "note": "A timber town in pine forest, with January nights averaging −4.7 °C, more than twice the city’s grid rainfall and the occasional snowstorm."
    }
   ],
   "history": [
-   "In 1954 a Hollywood film crew arrived in Durango to shoot a western called White Feather, drawn by the landscapes of the region: vast plains, rocky canyons, pine-covered mountains and crumbling haciendas, under a sky almost always clear. Others followed, and over the next few decades more than a hundred films were made around the city. John Wayne came to make several of his late westerns, including The Sons of Katie Elder and Chisum, and liked it so much that he bought land here. Hollywood built entire western towns on the plains, some of which still stand, and visitors can watch staged gunfights on their dusty streets. Durango still calls itself the land of cinema.",
-   "The Tepehuán and other peoples lived in the valleys and mountains before the Spanish arrived. In 1552 a Spanish captain named Ginés Vázquez de Mercado led an expedition north in search of a legendary mountain of silver. He found a mountain, but it was made of iron, and he died soon after of wounds received in a fight with Indigenous warriors. On 8 July 1563 a young Basque captain, Francisco de Ibarra, founded a town near the mountain and named it Durango, after his home town in the Basque Country, and it became the capital of the vast province of Nueva Vizcaya, which stretched across much of northern Mexico. In 1616 the Tepehuán rose in one of the largest Indigenous revolts in the colonial north, burning missions and killing settlers.",
-   "Silver mines in the surrounding mountains made Durango rich in the colonial era, and its cathedral, palaces and churches were built with their wealth. In 1878 a boy named Doroteo Arango was born on a hacienda in the state of Durango; as Pancho Villa, he became the most famous general of the Mexican Revolution. In the twentieth century, Durango lived on mining, logging and cattle, and since 2013 a spectacular highway across the Sierra Madre has linked it to Mazatlán and the Pacific coast in a few hours."
+   "People farmed this valley long before the city existed. At La Ferrería, about 7 km south near the Tunal river, a community that grew maize, beans and squash and also hunted used a hilltop site several times between about AD 875 and 1450. Zacatecos and Tepehuanes lived in the region when the Spanish came, and Southern Tepehuan communities, whose people call themselves O’dam, still live in the south of the state. Their name for the city is Korian.",
+   "In 1552 Ginés Vázquez de Mercado marched north and reached a hill that was thought to hold silver. It was iron, and he died of wounds soon after a night attack near Sombrerete. On 8 July 1563 Francisco de Ibarra founded the town near that hill, close to the Franciscan mission of Analco, and named it after Durango in the Basque Country. It became the capital of Nueva Vizcaya, a province made up mostly of today’s Durango and Chihuahua.",
+   "On 16 November 1616 the Tepehuanes rose against Spanish rule, after epidemics that may have cut the region’s population by more than 80%. By 1620 more than 200 Spaniards and perhaps 4,000 Tepehuanes were dead, and the governor called the province destroyed and almost empty of Spaniards. The capital later moved to Parral, and Durango was nearly abandoned. It grew again from 1680, regained its role in 1738, and mining in the sierra paid for the palaces of the 18th century.",
+   "The city was renamed Victoria de Durango in 1826, after Guadalupe Victoria, Mexico’s first president, who was born in the state. During the Revolution insurgents took it on 18 June 1913 and burned businesses, and the war brought an economic depression that lasted for decades. People came in from drought-hit farms in the 1960s and 1970s and the city spread quickly. Its historic centre joined the World Heritage list in 2010 as part of the Camino Real de Tierra Adentro."
   ],
-  "deepTitle": "The land of cinema",
+  "deepTitle": "Iron, film, scorpions",
   "deep": [
-   "Durango is famous across Mexico for its scorpions, called alacranes, which thrive in its dry climate. Some species are highly venomous, and the city's football team, souvenir shops and even its nickname, the city of scorpions, celebrate them. Visitors can buy key rings and paperweights with real scorpions set in resin.",
-   "The Cerro de Mercado, the mountain that Ginés Vázquez de Mercado mistook for silver, is a huge deposit of iron ore, and it was mined for centuries. It rises on the northern edge of the city, and its iron fed Mexico's first steel mills in the twentieth century.",
-   "The Baluarte Bridge, on the highway between Durango and Mazatlán, was the world's highest cable-stayed bridge when it opened in 2012, its deck more than 400 m above the river at the bottom of the gorge. The road crosses the Sierra Madre through dozens of tunnels and bridges, replacing an old, winding road known as the Devil's Backbone.",
-   "Pancho Villa, born Doroteo Arango, became an outlaw as a young man, according to legend after he shot a landowner who had assaulted his sister. As a general in the Mexican Revolution, he commanded the Division of the North, the most powerful army of the revolution. He was assassinated in Parral, Chihuahua, in 1923."
+   "In 1954 20th Century Fox shot White Feather here, the first Hollywood feature made in the state. The open land looked like the American West, and the steady light suited the cameras. John Wayne made seven films in Durango, among them The Sons of Katie Elder and Chisum, and bought a ranch called La Joya. The boom faded with the western in the 1980s, but the state still calls itself La Tierra del Cine.",
+   "Cerro de Mercado, on the north side of the city, has been mined for iron since 1828. After Independence English investors built an ironworks at what is now La Ferrería, and its need for charcoal stripped forests nearby. In the 20th century the hill was a main source of ore for the Fundidora steelworks in Monterrey, and in 1966 and 1970 student blockades cut off the mine.",
+   "Centruroides suffusus, the Durango scorpion, is the most common and most venomous scorpion species in the city. Antivenom has made deaths very rare. Since the 1980s traders have sold real scorpions set in clear plastic as souvenirs, and the football team is called the Alacranes. Saint George was named patron of the city partly to protect people from the stings.",
+   "The Baluarte Bridge, about 126 km west-southwest of the city, carries the Mazatlán highway 403 m above the riverbed on a central span of 520 m. It was inaugurated in January 2012 and opened to traffic in late 2013. The Durango–Mazatlán road has more than 60 tunnels and 115 bridges, and it made a slow day over the Espinazo del Diablo into a drive of about 2.5 hours.",
+   "Francisco “Pancho” Villa was born Doroteo Arango on 5 June 1878 in the municipality of San Juan del Río, north of the capital. In his memoirs he said he became an outlaw at 16 or 17 after shooting a hacienda owner in the foot to defend his sister. He led the División del Norte in the Revolution and was assassinated in Parral, Chihuahua, on 20 July 1923. A museum in the government palace carries his name."
   ]
  },
  "hero": {
   "file": "Catedral basílica de Durango.jpg",
-  "alt": "The cathedral of Victoria de Durango in the historic centre"
+  "alt": "The cathedral basilica of Durango, Mexico, seen in daylight in June 2026"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 50 mm from November to May; May and June near 31 °C; January nights near 2 °C; about 17 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 10.7, 4.5, 11.5, 6.6, 4, 2.1, 10.9; May highC 31.3; frostDays 17.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "304 frost-free days, 2,837 growing degree days, coldest night −3.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 304; growingDegreeDaysBase10C 2837; coldestNightOfAnAverageYearC -3.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.why",
+    "claim": "About 435 mm a year, 82% from June to September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 434.5; June to September 57.1, 107.5, 105.4, 87.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About five days above 35 °C and almost no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 4.7; nightsAbove20C 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Rain down about 6%, January nights up 0.3 °C, summer afternoons up 0.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.3; annualPrecipDeltaPct -6.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "El Pueblito averages 557.5 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10023.txt",
+    "quote": "NORMAL 17.2 11.1 5.4 1.9 6.9 76.3 122.1 127.2 122.5 39.2 18.5 9.2 557.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Peña del Águila January nights average 0.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10054.txt",
+    "quote": "TEMPERATURA MÍNIMA NORMAL 0.5 3.4 5 8 11.1 14.2 14 14.1 13.2 9.5 4.6 0.9 8.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Santiago Bayacora January nights average 4.0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10076.txt",
+    "quote": "TEMPERATURA MÍNIMA NORMAL 4 5.2 6.8 9.5 12.4 15.2 14.8 14.5 13.7 10.6 7.1 4.8 9.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Navíos Viejos, 2,581 m, 834 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10048.txt",
+    "quote": "ALTITUD : 2581 msnm; NORMAL 37.5 28 17.2 6.9 18.7 104.3 182.2 165.5 155.7 57.3 34.4 26.4 834.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "El Salto: June highs 25.1 °C, January nights −4.7 °C, 1,033 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10093.txt",
+    "quote": "NORMAL 43 20.5 14.2 7.2 26.7 157.3 251.7 208.1 162.9 66.8 44.7 29.9 1033",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Canatlán station: 568 mm a year at 2,000 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10090.txt",
+    "quote": "ALTITUD : 2000 msnm; NORMAL 12.6 6 8.7 3.9 13.2 78.5 132.1 123 126.5 40.8 16.7 6.2 568.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "96.3 mm on 27 July 2020 and 75.2 mm on 29 September 2016 at El Pueblito",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/dgo/nor9120_10023.txt",
+    "quote": "MÁXIMA DIARIA 96.3 82.8 75.2; FECHA 27/2020 08/1998 29/2016",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−17 °C at El Pueblito on 13 December 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10023.txt",
+    "quote": "1997-12-13: PRECIP 3, TMAX 1, TMIN -17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Santiago Bayacora reached 40 °C on 23 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10076.txt",
+    "quote": "2024-05-23: PRECIP 0, TMAX 40, TMIN 15",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "108.5 mm on 15 September 1994 at the old city station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/dgo/dia10092.txt",
+    "quote": "1994-09-15: PRECIP 108.5, TMAX 30, TMIN 13",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "616,068 people in the city (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_(city)",
+    "quote": "It has a population of 616,068 as of the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport 17 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_International_Airport",
+    "quote": "The airport is situated 17 kilometres (11 mi) northeast of the city center",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded on 8 July 1563 by Francisco de Ibarra",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_(city)",
+    "quote": "Durango was founded on 8 July 1563, by the Spanish explorer Francisco de Ibarra",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "More than 200 Spaniards and perhaps 4,000 Tepehuanes died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tepehu%C3%A1n_Revolt",
+    "quote": "more than 200 Spaniards, 10 missionaries",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Insurgents took the city on 18 June 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango_(city)",
+    "quote": "On 18 June 1913, insurgents took the city and burned businesses",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "White Feather, 1954, the first Hollywood film shot in Durango",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Feather_(film)",
+    "quote": "It was the first Hollywood movie shot in Durango",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The most common and most venomous scorpion in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Centruroides_suffusus",
+    "quote": "the most predominant and venomous species of scorpions in the city of Durango",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Baluarte Bridge: 403 m above the riverbed, 520 m span, open since late 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baluarte_Bridge",
+    "quote": "inaugurated in January 2012 and opened to traffic in late 2013",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Villa’s memoirs say he became an outlaw at 16 or 17",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pancho_Villa",
+    "quote": "claimed to have been forced into banditry aged 16 or 17",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "La Ferrería occupied several times between AD 875 and 1450",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Ferrer%C3%ADa",
+    "quote": "the site was occupied several times between 875 and 1450 CE",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Pánuco tunnel closed in 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40D",
+    "quote": "In 2015, CAPUFE closed the Pánuco Tunnel at kilometer 185, stating that it was in danger of collapsing",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples and pears in Canatlán and Nuevo Ideal; quince, apricots and peaches in Nombre de Dios",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Durango",
+    "quote": "Fruits such as apples and pears are grown in Canatlán, Nuevo Ideal and Guatimapé",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol 35.2% and Luvisol 30.3% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/10/10005.pdf",
+    "quote": "Leptosol (35.2%), Luvisol (30.3%), Vertisol (9.3%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Forest covers 59.4% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/10/10005.pdf",
+    "quote": "Bosque (59.4%), pastizal (19.6%), matorral",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Warming of 1.3–4.8 °C and 3–15% less rain by 2090 for Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Precipitation is expected to decrease by −3% to −15% by 2090 for the country as a whole",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Five deaths and an emergency declaration, 29–30 September 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://mexico.quadratin.com.mx/confirman-5-muertos-lluvias-durango-evaluan-danos/",
+    "quote": "Declaratoria de Emergencia Extraordinaria para el municipio de Durango",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Treatment plant working since 25 March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.posta.com.mx/durango/planta-potabilizadora-de-durango-empieza-a-funcionar-este-25-de-marzo-de-2025/vl2016356",
+    "quote": "inició operaciones este 25 de marzo",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cerro de Mercado has been mined since 1828",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Cerro_de_Mercado",
+    "quote": "el cual ha sido explotado desde 1828",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The highway has more than 60 tunnels and 115 bridges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40D",
+    "quote": "with 68 tunnels and 115 bridges",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Tunal II dam under construction in October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cronica.com.mx/nacional/2026/10/06/avanza-construccion-de-la-presa-el-tunal-ii-para-garantizar-abasto-de-agua-en-durango/",
+    "quote": "avanza construccion de la presa el tunal ii para garantizar abasto de agua en durango",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "The city’s public supply has come from wells, and in 2023",
+    "now": "The city has long relied on wells, a plant treating reservoir water joined them in 2025, and in 2023",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "City supply came entirely from underground sources, including 91 deep wells in 2018.",
+    "now": "The city has relied mostly on groundwater. Local press reports that a plant treating Guadalupe Victoria reservoir water opened in March 2025, but a reservoir also depends on the rains.",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply. The 2018 well count came from a search result that could not be repeated."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "uneasy about well-dependent water, spring smoke",
+    "now": "uneasy about a water supply still being rebuilt, spring smoke",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "Ask about water storage and drainage street by street.",
+    "now": "Ask street by street which source feeds the tap, how water is stored and how the street drains.",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The city has relied on wells in a valley with a four-month rainy season, and one bad storm in September 2016 flooded large parts of the capital.",
+    "now": "Wells and, since 2025, a reservoir plant serve a valley with a four-month rainy season, while one bad storm in September 2016 flooded parts of the capital and killed five people.",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply. “Large parts” was also more than the sources show."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "more pressure on its wells and",
+    "now": "more pressure on its wells and reservoirs, and",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "supply from wells, a rainy season",
+    "now": "supply from wells and dams, a rainy season",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0-1",
+    "was": "Durango drinks from below ground. A federal project document, seen as a search result, describes the city’s public supply as entirely groundwater, drawn in 2018 from 91 deep wells and a pumping system. The reservoirs in the municipality, among them Guadalupe Victoria, Peña del Águila and Santiago Bayacora, lie on rivers that also water the farm valleys. / Dry years come hard. El Pueblito measured 300 mm in 2019 and 253 mm in 2023, against a normal of 557.5 mm; in 2008 the same gauge caught 814 mm. In 2024 the federal and state governments announced a drinking-water treatment plant for the city, according to a search result; how far that work has come was not checked.",
+    "now": "Most of Durango’s water has come from underground aquifers, but that is changing. According to local press reports, the first stage of the Guadalupe Victoria treatment plant began work on 25 March 2025, cleaning reservoir water to replace wells whose fluoride and arsenic exceed the national standard. A second stage waits for a new dam, Tunal II. How much of the city the plant serves was not confirmed, so ask about the exact address. / Dry years come hard. El Pueblito measured 300 mm in 2019 and 253 mm in 2023, against a normal of 557.5 mm; in 2008 the same gauge caught 814 mm. The new plant depends on stored river water, so dry years matter to it as well. The municipality’s dams, among them Guadalupe Victoria, Peña del Águila and Santiago Bayacora, stand on rivers that also serve the farm valleys.",
+    "why": "Outdated: local press (two repeated searches) reports the first stage of the Guadalupe Victoria drinking-water plant working since 25 March 2025, so wells are no longer the whole supply. The old text also missed the reported fluoride and arsenic in some wells."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The city’s own SMN station stops in 2000.",
+    "now": "The old city station (SMN 10092) stops in 2000.",
+    "why": "Wikipedia cites a separate city observatory with later records, so “the city’s own station” was too broad."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Flood deaths, smoke, wells, hospitals",
+    "now": "Flood deaths, fires, smoke, the water plant and well quality, hospitals",
+    "why": "Matches the claims that now rest on search results."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Conafor reported a fire of about 2,700 ha near Santa Bárbara, some 40 km from the city, in a search result that does not show the year. In town the exposure is mainly grass and scrub at the edges, driest before the June rains.",
+    "now": "Local press counted 10 active forest fires in the state’s sierra on 16 April 2025, and Conafor 120 fires in the state from January to 3 April that year. In town the exposure is mainly grass and scrub at the edges, driest before the June rains.",
+    "why": "The Santa Bárbara fire could not be dated in two searches; replaced with dated reports."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "with smoke from forest fires in the sierra. An orange level had been reported in March.",
+    "now": "with fires burning around it. An orange level in March was linked to controlled and grassland burns.",
+    "why": "The repeated search shows fires around the city in April, and burns rather than sierra fires in March."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "the municipality, press reports say.",
+    "now": "the municipality of Durango, press reports say.",
+    "why": "Names the municipality the declaration covered."
+   },
+   {
+    "field": "history.why",
+    "was": "a mountain range explains the weather.",
+    "now": "a mountain range shapes the weather.",
+    "why": "Overstated."
+   },
+   {
+    "field": "history.why",
+    "was": "which takes much of the Pacific moisture before it reaches the valley.",
+    "now": "which catches far more rain than the valley at its foot.",
+    "why": "No opened source states the moisture blocking; the gauges show the rainfall contrast."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "The range also blocks much of the Pacific moisture before it reaches the valley.",
+    "now": "The storms start over high ground, so the valley floor sees fewer of them.",
+    "why": "No opened source states the moisture blocking; the rain-day counts and the monsoon article support this wording."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "403 m above the valley floor",
+    "now": "403 m above the riverbed",
+    "why": "The article gives 403 m to the Baluarte riverbed and a 390 m clearance."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "It is slow and tortuous, so allow a full day.",
+    "now": "It is narrow and tortuous, with frequent fog and ice in the cold season, so allow a full day.",
+    "why": "The source names fog and seasonal ice, a safety point the text left out."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August settle near 28 °C",
+    "now": "July and August settle between 28 and 29 °C",
+    "why": "The sheet gives 28.6 and 28.1 °C."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "and burned businesses, and the damage left decades of depression.",
+    "now": "and burned businesses, and the war brought an economic depression that lasted for decades.",
+    "why": "The source blames the war, not the burning of businesses."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Cerro de Mercado rises about 175 m above the valley on the north side of the city.",
+    "now": "Cerro de Mercado, on the north side of the city, has been mined for iron since 1828.",
+    "why": "The height could not be confirmed; sources differ."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "has 68 tunnels and 115 bridges",
+    "now": "has more than 60 tunnels and 115 bridges",
+    "why": "One article gives 68 tunnels, another 61; both give 115 bridges."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "A second stage waits for a new dam, Tunal II.",
+    "now": "A second stage waits for a new dam, Tunal II, which was under construction in October 2026.",
+    "why": "Updated: the national press reported building work under way on 6 October 2026."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A 2,700 ha fire near Santa Bárbara, some 40 km from the city",
+    "why": "The year could not be established in two searches."
+   },
+   {
+    "field": "place.risks.drought.note / profile.deepSections[2]",
+    "claim": "Public supply entirely groundwater, drawn in 2018 from 91 deep wells",
+    "why": "Seen only in a snippet that could not be repeated, and out of date since the 2025 plant."
+   }
+  ]
  }
 }

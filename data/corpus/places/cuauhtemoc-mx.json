@@ -11,8 +11,8 @@
   "lat": 28.405,
   "lon": -106.8667,
   "elevationM": 2060,
-  "reliefContext": "Central Chihuahua high-desert plateau; the Mennonite agricultural heartland.",
-  "biome": "Chihuahuan high desert / irrigated orchard",
+  "reliefContext": "Cuauhtémoc stands at 2,060 m on an alluvial plain broken by low hills, in the ranges-and-plains country of the Sierra Madre Occidental. Within its municipality the land runs between 1,800 m and 2,900 m. Most of that area drains inward to Laguna Bustillos, a lake basin with no outlet to the sea, and the city of Chihuahua lies about 81 km to the east-northeast and about 645 m lower.",
+  "biome": "High semi-arid grassland and farmland, with irrigated apple orchards on the plain and forest on the surrounding ranges",
   "koppen": "BSk",
   "archetypes": [
    "high-desert-escape",
@@ -20,11 +20,12 @@
   ],
   "drivers": [
    "continentality",
-   "elevation-lapse-rate"
+   "elevation-lapse-rate",
+   "monsoon-lift"
   ],
-  "summaryShort": "The unexpected apple capital of Mexico — Mennonite-run orchards at 2060 m on the dry Chihuahuan plateau.",
-  "summaryImmersive": "Cuauhtémoc sits at 2060 m on the high plateau of central Chihuahua. Mennonite farmers who came from Canada in the 1920s settled the country around it, and it is now Mexico's main apple-growing district. The climate suits the trees. Winter is cold enough for them to rest, with nights around freezing and occasional snow, and summer is sunny, with afternoons near 30°C and cool nights. About 500 mm of rain falls in a year, more than half of it in July and August, and spring is very dry. Orchards rely on wells, and a falling water table and drought are the main long-term risks.",
-  "whyDistinct": "Unusually cold (by Mexican standards) and dry high-plateau climate supports temperate-fruit agriculture unavailable elsewhere in the country.",
+  "summaryShort": "An orchard and dairy city at 2,060 m in Chihuahua, where Mennonite colonies, frosty winter nights and deep wells built Mexico’s main apple district.",
+  "summaryImmersive": "On winter mornings frost can lie on the plain around Cuauhtémoc, and by afternoon the sun has the air near 19 °C. That daily swing comes from height: the city stands at 2,060 m in west-central Chihuahua, far from any sea. Winter cold rests the apple trees, and summer days near 30 °C ripen the fruit. Spring brings almost no rain. Then the monsoon arrives, and July to September delivers about 71% of a yearly total near 497 mm. Mennonite farmers from Canada settled the valley from 1922, and their colonies still stretch north of the city, alongside mestizo and Rarámuri neighbours. The orchards live on deep wells, hail and late frost can spoil a crop, and in June 2024 drought killed fish by the thousand in nearby Laguna Bustillos. Water is the question to ask first.",
+  "whyDistinct": "Height does most of the work here. At 2,060 m the plain is about 645 m above the city of Chihuahua, whose June afternoons average about 34.8 °C (1991–2020) against about 31.4 °C in the grid record for Cuauhtémoc. Dry air and distance from the sea let nights cool quickly, so winter brings regular frost, the chill that apple trees need before they will flower well. The wetter Sierra Tarahumara rises to the southwest, but the plain itself gets only about 497 mm a year, too little and too seasonal for commercial orchards without wells. The apple country rests on cold, sun and groundwater together.",
   "climate": {
    "tempHighC": [
     15.4,
@@ -70,67 +71,83 @@
    ],
    "annualPrecipMm": 492,
    "frostFreeDays": 180,
-   "hardinessZone": "8a equiv.",
+   "hardinessZone": "8a equivalent (estimate)",
    "chillHours": 900
   },
   "soil": {
-   "texture": "Silty loam over caliche",
-   "drainage": "good",
+   "texture": "Mixed plain and hill soils: Luvisol and Phaeozem on farmland, clay-rich Vertisol in places, thin Leptosol on slopes",
+   "drainage": "moderate",
    "phRange": [
     7,
     7.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s municipal compendium lists Leptosol on 24.8% of the municipality, Luvisol on 20.4%, Phaeozem on 18.3%, Regosol on 10.7% and Vertisol on 10.5%, over conglomerate, rhyolite and basalt. The city itself is spreading over Phaeozem, Luvisol and Leptosol. The pH range and drainage class are an editor’s estimate; test the soil on any plot, because clay hollows and stony slopes behave very differently."
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "8a equiv.",
+   "hardinessZone": "8a equivalent (estimate)",
    "growsWell": [
-    "Apples",
-    "Pears",
-    "Dairy pasture",
-    "Wheat"
+    "Apples, mainly Golden Delicious and Red Delicious, with irrigation",
+    "Oats",
+    "Maize",
+    "Beans",
+    "Pasture and fodder for dairy cattle"
    ],
    "tricky": [
-    "Tropical crops"
-   ]
+    "Early-blooming fruit, since the town station’s median last frost fell on 22 April (1971–2000)",
+    "Unnetted fruit in the summer hail season",
+    "Anything unirrigated between November and May",
+    "Citrus and other frost-tender trees"
+   ],
+   "orchard": "Apples are the signature crop. The Cuauhtémoc company Grupo La Norteñita planted its first apple trees in 1968 and grows mostly Golden Delicious, with Red Delicious second. Frost is a major risk, and growers run warm well water beneath the trees to soften it; hail nets are the other common defence.",
+   "homeGarden": "Treat mid-May to early October as the safe season. At the old town station the median last spring frost fell on 22 April and the first autumn frost on 20 October (1971–2000), but in 8 of the 25 years checked frost returned in May, as late as the 18th. Expect to water through a very dry April and May, shelter seedlings from hail, and choose quick varieties of tomato or squash. The 8a hardiness zone is an estimate from the grid’s coldest night, near −9.7 °C, and not an official Mexican rating."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Forest covers 34.2% and grassland 17.1% of the municipality (INEGI), and the grass is very dry before the July rains. State bulletins counted about 320 wildfires across Chihuahua by July 2026, over nearly 16,000 ha; those are state figures, not a count for the city."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The San Antonio arroyo runs through the city and rises within minutes in summer storms: a man was swept away and killed there on 19 July 2026, according to news reports. In 1993 Laguna Bustillos overflowed into parts of Colonia Anáhuac, on its southwest shore. The town station’s wettest days are usually below 80 mm; its log has one far larger figure, 153.8 mm on 26 August 1996, which may be an error."
    },
    "drought": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "An average year has a dry spell of about 115 days, and the orchards depend on wells. The national drought monitor put the municipality in exceptional drought, its worst class, from mid-May to mid-June 2024, again in November and December 2024, and once more in late April and mid-May 2025."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid gives about 11 days a year above 35 °C, and only about 13 nights a year stay above 20 °C. The town station did reach 42 °C on 29 June 1994, so short hot spells happen; a 46 °C reading on 19 May 1996 stands well above the days around it and looks doubtful."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The town station fell to −16 °C on 30 December 1975 and averaged about 102 frost nights a year in 1971–2000. Bachíniva, about 56 km northwest, recorded −22 °C on 4 February 2011. January nights there averaged −1.8 °C in both 1991–2020 and 1996–2025, so no easing of the cold is claimed."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "State farm officials name unauthorised crop burning as a main cause of wildfires in the windy spring season, and fires in the sierra can add smoke. No measured smoke-day series for the city was found, so this level is an editor’s judgement."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Hail is the storm that costs money: an undated news report put the damage from one spell of storms at about 3,000 ha of apple orchards around the city. In December 2025 the state handed out hail nets to more than 200 apple growers in five municipalities, Cuauhtémoc among them. Snow falls on only a day or two a year."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The city sits on an alluvial plain with low hills, so slope failure is a minor concern in town. INEGI maps high sierra on 10.8% of the municipality, where road cuts and steep lots deserve a closer look after heavy rain."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Landlocked at 2,060 m behind the Sierra Madre Occidental, the city has no coast, tides or storm surge to plan for."
    }
   },
   "scores": {
@@ -143,107 +160,936 @@
   },
   "liveSignals": {
    "costPressure": 30,
-   "accessFriction": 36,
-   "note": "Cuauhtemoc is a genuine northwest-Chihuahua service and agro-industrial hub rather than just a scenic orchard pocket; the live-here checks are water stress, winter road weather, and northern-Chihuahua security context.",
+   "accessFriction": 30,
+   "note": "With 135,586 people in 2020, Cuauhtémoc is the third-largest city in the state and the trading centre for the farm country and the colonies. A four-lane highway completed in 1986 leads to the city of Chihuahua, 103 km by road, which has an international airport and the widest choice of hospitals. The city has its own social-security (IMSS) general hospital, No. 16 (search result); check that you would be covered there. The cost figure is an editor’s estimate for a mid-sized inland Mexican city without a resort market, not a survey. Security also matters: the remains of 15 people were found in clandestine graves on ranches in the municipality in December 2016, so take current local advice.",
    "sources": [
     {
-     "label": "Gobierno del Estado de Chihuahua - Cuauhtemoc municipal profile",
-     "url": "https://www.chihuahua.gob.mx/info/cuauhtemoc"
+     "label": "Wikipedia — Ciudad Cuauhtémoc, Chihuahua (highways, railway, trade)",
+     "url": "https://en.wikipedia.org/wiki/Ciudad_Cuauht%C3%A9moc,_Chihuahua"
     },
     {
-     "label": "INEGI - Cuauhtemoc municipal census context",
-     "url": "https://www.inegi.org.mx/app/cpv/2020/resultadosrapidos/default.html"
+     "label": "Wikipedia — Chihuahua (state) (2020 city populations)",
+     "url": "https://en.wikipedia.org/wiki/Chihuahua_(state)"
     },
     {
-     "label": "Hospital Angeles Cuauhtemoc - regional hospital services",
-     "url": "https://angelescuauhtemoc.com/"
+     "label": "Wikipedia — Cuauhtémoc Municipality, Chihuahua (census series, localities, 2016 graves)",
+     "url": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua"
+    },
+    {
+     "label": "SMN/CONAGUA — drought monitor by municipality (updated twice a month)",
+     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Monitor%20de%20Sequia%20en%20Mexico/MunicipiosSequia.xlsx"
     }
    ]
   },
   "relocationFit": [
-   "orchard farmers"
+   "commercial fruit growers",
+   "dairy and farm-trade families",
+   "people who like dry, sunny winters with frost"
   ],
   "travelFit": [
-   "Mennonite cheese tourism"
+   "Mennonite museum and farm cheese",
+   "Chepe railway stop",
+   "Laguna Bustillos after good rains",
+   "road trips into the Sierra Tarahumara"
   ],
-  "whoWouldLove": "Dryland-fruit-country romantics.",
-  "whoMightNot": "Anyone wanting a Mexican coast.",
-  "confidence": "moderate"
+  "whoWouldLove": "Growers and farm-trade families who want a working city with real winters, sunny afternoons and cool nights, and travellers curious about how three cultures share one valley.",
+  "whoMightNot": "Anyone who needs a green spring, a secure long-term water supply without questions, a scheduled airport in town, or a warm-winter garden with citrus.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Chihuahua city",
+    "note": "About 81 km east-northeast and about 645 m lower, at 1,415 m. June afternoons average about 34.8 °C and July nights about 20.1 °C, and only about 370 mm of rain falls in a year (1991–2020). Its climate is classed as hot semi-arid, where Cuauhtémoc’s is cold semi-arid."
+   },
+   {
+    "placeId": "creel-mx",
+    "label": "Creel (Copper Canyon highlands)",
+    "note": "About 105 km southwest in the pine country of the Sierra Tarahumara, and nearly 300 m higher. The grid gives it about 707 mm of rain a year against 497 mm, and July afternoons near 27.1 °C against 29.9 °C."
+   },
+   {
+    "label": "Cumbres de Majalca National Park",
+    "note": "About 58 km northeast, where eroded volcanic rock rises to 2,600 m under pine and oak forest. It is one of the few areas of Mexico with American black bears, a sharp change from the open farmed plain."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Cuauhtémoc",
+    "role": "hub",
+    "population": "135,586 (2020)",
+    "note": "Municipal seat, railway stop and trading centre for the valley; the settlement was called San Antonio de los Arenales before it took the name of the last Aztec ruler."
+   },
+   {
+    "name": "Manitoba Colony",
+    "role": "village",
+    "population": "about 17,000 (2006)",
+    "note": "The oldest and largest Mennonite colony in Mexico, founded in 1922 as 47 villages, mostly north of the city."
+   },
+   {
+    "name": "Colonia Anáhuac",
+    "role": "town",
+    "population": "10,196 (2020)",
+    "note": "The municipality’s second urban centre, about 15 km northeast on the shore of Laguna Bustillos. A pulp company set up here in 1953 and brought much of its growth."
+   },
+   {
+    "name": "Colonia Obregón (Rubio)",
+    "role": "village",
+    "population": "2,241 (2010)",
+    "note": "One of the larger rural communities among the municipality’s farms."
+   },
+   {
+    "name": "La Quemada",
+    "role": "village",
+    "population": "1,272 (2010)",
+    "note": "A rural community whose Capilla de Dolores is on INEGI’s list of the municipality’s historic monuments."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit the Museo y Centro Cultural Menonita",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A Mennonite museum and cultural centre in Cuauhtémoc, a natural first stop before driving out to the colonies north of the city; confirm that it is open before you go."
+   },
+   {
+    "label": "Taste queso menonita at its source",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "The mild white melting cheese sold elsewhere as queso Chihuahua was first produced by the Mennonite communities of northern Mexico."
+   },
+   {
+    "label": "Ride the Chepe toward the Copper Canyon",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The regional train between Chihuahua and Los Mochis stops at Cuauhtémoc. The whole line runs about 673 km, with 37 bridges and 86 tunnels; check the operator’s current timetable."
+   },
+   {
+    "label": "Look for birds and open water at Laguna Bustillos",
+    "kind": "nature",
+    "season": "autumn",
+    "note": "The lake at the bottom of the closed basin swells and shrinks with the rains. It fell so low in June 2024 that fish died by the thousand, so ask about water level and quality first."
+   },
+   {
+    "label": "See the old hacienda chapels",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "INEGI lists the former Hacienda de Bustillos, the Capilla de la Sagrada Familia at Bustillos and the Templo de San Antonio de Padua in the city among the municipality’s historic monuments."
+   },
+   {
+    "label": "Drive to Cusihuiriachi",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "This former silver-mining town about 19 km south had 1,755 people in 1900 and 63 in 2010, and is still the seat of its municipality."
+   },
+   {
+    "label": "Go to the Festival de las Tres Culturas",
+    "kind": "seasonal",
+    "season": "check this year’s dates",
+    "note": "Held since 1994, the arts festival brings together the municipality’s Rarámuri, Mennonite and mestizo cultures."
+   }
+  ]
  },
  "experience": {
-  "feel": "Cuauhtémoc feels like an orchard town borrowed from a colder country. At about 2,060 m on the Chihuahua plateau, the dry air sheds heat fast: winter days are sunny near 19°C but nights hover around freezing, giving the apples their chill, spring is windy and dusty, and the July–September monsoon brings most of the year's 500 mm in storms whose hail threatens the netted orchards.",
+  "feel": "Cuauhtémoc is bright, dry and quick to cool. In the grid record July afternoons average about 30 °C and nights about 15 °C, and in winter the sun lifts the air by about 19 °C between dawn and mid-afternoon. For most of the year the ground is dusty; then the summer storms come and the plain turns green.",
   "seasons": {
-   "winter": "Sunny afternoons near 20°C drop to about 1°C by dawn, and cold fronts occasionally bring snow to the plateau. The orchards need exactly this chill.",
-   "spring": "Dry and windy, with afternoons near 27°C. Apple blossom arrives in April, and one late frost can take much of the crop.",
-   "summer": "Storms build on most afternoons from July, delivering about 320 mm over the season. Days reach about 30°C, nights 15°C, and hail nets go up over the orchards.",
-   "autumn": "Harvest runs from August into October. The rains end, the air dries out again, and afternoons average 26°C with nights near 9°C."
+   "winter": "Sunny afternoons average about 19.5 °C in the grid and dawns about 0.7 °C, though the weather stations of the district ran colder, with January nights near −2 °C. Snow falls on only a day or two in a usual year, and the bare orchards collect their chill.",
+   "spring": "Afternoons climb from about 24 °C in March to 30 °C in May while only about 14 mm of rain falls in three months. Fields lie dry and dusty, and growers watch the thermometer, because frost could still strike the blossom in late April at the old town station.",
+   "summer": "June is the hottest month, with afternoons near 31.4 °C. From July thunderstorms build through the afternoon, June to August brings about 322 mm of rain, and nights stay near 15 °C. Hail nets hang over the orchards that can afford them.",
+   "autumn": "September still brings about 86 mm of rain, then the sky clears. Afternoons slip from about 28 °C in September to 22.5 °C in November, nights fall from about 13 °C to 4 °C, and the apple harvest draws seasonal pickers, many of them Rarámuri."
   },
-  "travelerFit": "Visitors come for the Mennonite colonies north of town, their cheese and their museum, and as a stop on the way to the Copper Canyon country.",
-  "residentFit": "The town works for people in farming, fruit packing and the trades that serve them. It is a working agricultural city, not a resort.",
-  "texture": "Water is the long-term problem: the orchards depend on an aquifer that is being drawn down faster than it refills. Hail and late frost are the yearly gambles."
+  "travelerFit": "Travellers stop for the Mennonite museum and cheese, the Chepe railway, and the change of country between the desert basins to the east and the Sierra Tarahumara to the southwest.",
+  "residentFit": "It suits people whose living comes from orchards, dairying, farm machinery or trade, and who value a full-sized market city with the state capital 103 km away on a four-lane road.",
+  "texture": "The trade-off is water. The orchards live on wells in a plain that was in exceptional drought in 2024 and 2025, and access to water has caused tension among farmers in the state. Add hail, late frost and a security situation that needs current local advice, and there is a good deal to weigh against the winter sunshine."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Cuauhtémoc station",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only; not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "INIFAP orchard data",
-    "kind": "inecc",
-    "url": "https://www.gob.mx/inecc"
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 8004 Bachíniva",
+    "kind": "smn",
+    "note": "Operating station at 2,017 m, about 56 km northwest: about 401 mm a year, January 15.9 °C by day and −1.8 °C by night.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chih/nor9120_08004.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1971–2000, station 8026 Cuauhtémoc",
+    "kind": "smn",
+    "note": "Suspended town station: about 499 mm a year, January 16.2 °C by day and −2.5 °C by night.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/chih/nor7100_08026.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record 1942–2003, station 8026 Cuauhtémoc",
+    "kind": "smn",
+    "note": "Extremes read directly; frost nights and median frost dates calculated here from 25 near-complete years in 1971–2000.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08026.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — drought monitor by municipality, 2003–2026, row 08017 Cuauhtémoc",
+    "kind": "smn",
+    "note": "Classes run from D0 (abnormally dry) to D4 (exceptional drought).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Monitor%20de%20Sequia%20en%20Mexico/MunicipiosSequia.xlsx"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Cuauhtémoc, Chihuahua",
+    "kind": "inegi",
+    "note": "Relief, soils, drainage basins, land use and historic monuments.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08017.pdf"
+   },
+   {
+    "label": "Wikipedia — Ciudad Cuauhtémoc, Chihuahua",
+    "kind": "other",
+    "note": "Its climate box uses 1951–2010 normals and older snow-day counts.",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Cuauht%C3%A9moc,_Chihuahua"
+   },
+   {
+    "label": "Wikipedia — Cuauhtémoc Municipality, Chihuahua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua"
+   },
+   {
+    "label": "Wikipedia — Mennonites in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Old Colony Mennonites",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Colony_Mennonites"
+   },
+   {
+    "label": "Wikipedia — Manitoba Colony, Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manitoba_Colony,_Mexico"
+   },
+   {
+    "label": "Wikipedia — Grupo La Norteñita",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grupo_La_Norte%C3%B1ita"
+   },
+   {
+    "label": "Wikipedia — Chihuahua cheese",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahua_cheese"
+   },
+   {
+    "label": "Wikipedia — Chilling requirement",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chilling_requirement"
+   },
+   {
+    "label": "Wikipedia — Menno Simons",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Menno_Simons"
+   },
+   {
+    "label": "Wikipedia — Rarámuri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rar%C3%A1muri"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Ferrocarril Chihuahua al Pacífico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ferrocarril_Chihuahua_al_Pac%C3%ADfico"
+   },
+   {
+    "label": "Wikipedia — Cusihuiriachi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cusihuiriachi"
+   },
+   {
+    "label": "Wikipedia — Santa Isabel massacre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Isabel_massacre"
+   },
+   {
+    "label": "Wikipedia — Chihuahua City (elevation, 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahua_City"
+   },
+   {
+    "label": "Wikipedia — Chihuahua International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahua_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Creel, Chihuahua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creel,_Chihuahua"
+   },
+   {
+    "label": "Wikipedia — Cumbres de Majalca National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cumbres_de_Majalca_National_Park"
+   },
+   {
+    "label": "Wikipedia — Chihuahua (state)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahua_(state)"
+   },
+   {
+    "label": "Expansión Política — drought and fish deaths, 8 June 2024 (search result)",
+    "kind": "other",
+    "url": "https://politica.expansion.mx/estados/2024/06/08/sequia-provoca-muerte-peces-chihuahua"
+   },
+   {
+    "label": "N+ — man killed in the San Antonio arroyo, Cuauhtémoc, 19 July (search result)",
+    "kind": "other",
+    "note": "The result gives “Sunday 19 July”, which fits 2026.",
+    "url": "https://www.nmas.com.mx/chihuahua/seguridad/accidentes/muere-hombre-tras-ser-arrastrado-por-la-corriente-de-un-arroyo-en-cuauhtemoc-chihuahua/"
+   },
+   {
+    "label": "Norte Digital — storms and hail damage 3,000 ha of apples in Cuauhtémoc (search result)",
+    "kind": "other",
+    "url": "https://nortedigital.mx/tormentas-y-granizo-danaron-3-mil-hectareas-de-manzana-en-cuauhtemoc"
+   },
+   {
+    "label": "Government of Chihuahua — hail nets for more than 200 apple growers, December 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-12/Entrega%20Desarrollo%20Rural%20mallas%20antigranizo%20a%20m%C3%A1s%20de%20200%20productores%20manzaneros.pdf"
+   },
+   {
+    "label": "Government of Chihuahua — state grows 85% of Mexico’s apples, August 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-08/Es%20Chihuahua%20l%C3%ADder%20productor%20de%20manzana%20con%20el%2085%25%20del%20total%20nacional.pdf"
+   },
+   {
+    "label": "Government of Chihuahua — 2026 wildfire season review, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-06/Analiza%20Comit%C3%A9%20Estatal%20de%20Manejo%20del%20Fuego%20avances%20y%20resultados%20de%20la%20temporada%20de%20incendios%20forestales%202026.pdf",
+    "note": "Gives nearly 16,000 ha burned."
+   },
+   {
+    "label": "Government of Chihuahua — wildfire count, July 2026 (search result)",
+    "kind": "other",
+    "note": "Gives 320 wildfires in the state so far in 2026.",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-07/Conmemoran%20autoridades%20D%C3%ADa%20Nacional%20del%20Combatiente%20de%20Incendios%20Forestales.pdf"
+   },
+   {
+    "label": "Government of Chihuahua — warning on farm burning, April 2026 (search result)",
+    "kind": "other",
+    "url": "https://cacech.chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-04/Llama%20SDR%20a%20evitar%20quemas%20agr%C3%ADcolas%20sin%20autorizaci%C3%B3n%20para%20prevenir%20incendios%20forestales.pdf",
+    "note": "Names unauthorised farm burning as a main cause of wildfires in the windy season."
+   },
+   {
+    "label": "El Universal — apple crop in doubt for lack of cold in Chihuahua (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/estados/produccion-de-manzana-en-vilo-por-falta-de-frio-en-chihuahua/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cuauhtémoc landscape 3.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuauht%C3%A9moc_landscape_3.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:MuseoyCentroCulturalMenonitaAC.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:MuseoyCentroCulturalMenonitaAC.jpg"
+   },
+   {
+    "label": "Spanish Wikipedia — Anáhuac (Chihuahua)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/An%C3%A1huac_(Chihuahua)",
+    "note": "Springs, pulp company, 1993 flood, 2020 population."
+   },
+   {
+    "label": "Spanish Wikipedia — Cuauhtémoc (Chihuahua)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Cuauht%C3%A9moc_(Chihuahua)",
+    "note": "City nickname and 2020 population."
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 8004 Bachíniva",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08004.txt",
+    "note": "January and summer means for 1991–2020 and 1996–2025 calculated here."
+   },
+   {
+    "label": "IMSS — facility directory, Hospital General de Zona No. 16, Cuauhtémoc (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=261"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with no station correction, and confidence in them is low. The grid is warmer than both nearby weather stations: its January means of 18.8 °C by day and 0.2 °C by night compare with 16.2 °C and −2.5 °C at the closed Cuauhtémoc station (1971–2000), and 15.9 °C and −1.8 °C at Bachíniva, about 56 km northwest (1991–2020). It also shows about 66 frost nights a year where the town station averaged about 102. Real winter nights are therefore probably colder than the charts suggest. Rainfall agrees well with the town station, about 497 mm against 499 mm, but Bachíniva is drier at about 401 mm. SMN lists the town station at 1,935 m, while the published town elevation is 2,060 m. The BSk climate class holds in both the grid and the station data. The hardiness zone, soil pH, risk levels and scores are editorial. The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used. News, hospital, hail, fire-season and flood-death details marked as search results were not read in full.",
   "climateChange": {
-   "outlook2050": "Chill hours declining; heat stress rising.",
-   "outlook2100": "Apple viability pressure.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. No projection was made for this plain, but for apple growers the direction matters: milder winters mean less chill, and hotter dry springs mean more demand on wells before the July rains.",
+   "outlook2100": "National projections run from about 1.3 to 4.8 °C of warming by 2090, with rainfall down by 3 to 15% for the country overall. At the upper end, varieties that need long chill would be hard to keep productive here, though that conclusion is the editor’s and not a published local forecast.",
    "keyShifts": [
     {
-     "variable": "Chill hours",
-     "direction": "down"
+     "variable": "Winter chill for apples",
+     "direction": "mixed",
+     "note": "January nights at the Bachíniva station averaged −1.8 °C in both 1991–2020 and 1996–2025. The grid shows them about 1.2 °C warmer in the later period, which the station does not support. Growers have reported at least one winter with too little cold (search result)."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June to August afternoons in the grid ran about 0.5 °C warmer in 1996–2025 than in 1991–2020, and the Bachíniva station’s daily log shows a similar rise."
+    },
+    {
+     "variable": "Groundwater around Laguna Bustillos",
+     "direction": "down",
+     "note": "Springs were once common around Colonia Anáhuac, but overuse later exhausted them, according to Spanish Wikipedia. Check the current official figure for the Cuauhtémoc aquifer."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The grid shows about 2.8% more rain than in 1991–2020, while national projections lean drier."
     }
    ],
-   "resilienceNote": "Water-supply is long-term pressure."
-  }
- },
- "history": {
-  "why": "Central Chihuahua’s plateau at about 2060 m is high, dry, and continental: strong sun, cold winters that can snow, and summers hot by day but cool at night. Chill hours and dry air suit apples once irrigation exists. Rain is modest, near 500 mm, so orchards are a groundwater and well story. The Sierra Tarahumara to the west is a different, more dissected climate. This is temperate-fruit weather in a Mexican latitude because elevation and winter cold say so.",
-  "immersive": "Winter mornings on the plateau can steam at the mouth; frost lies on fence wire and the Sierra Tarahumara is a white-toothed wall to the west. Summer afternoons reach the 30s °C, then the dry air dumps the heat after dark so orchard rows go quiet and cold. Wind is a constant companion on the flats. When rain comes it is often a monsoon burst, not a long drizzle, and the fields answer in a week of green. Apple harvest smells like a northern crop in a Chihuahuan light. Dust, well talk, and a hard freeze risk are the texture. This is not a colonial patio climate. It is a high desert that learned to farm like a cold country.",
-  "feel": "Cuauhtémoc feels like the Canadian prairie dropped onto a Mexican plateau. At about 2,060 m on the high plains of central Chihuahua, under an enormous sky, the city is surrounded by flat, rectangular fields of oats and maize, neat rows of apple trees, grain silos and farmhouses with tidy gardens, where farmers in denim overalls and straw hats speak Low German. The air is dry and the sun fierce, but the altitude brings cold: winter nights freeze hard, and even in summer, when afternoon thunderstorms roll across the plains, the evenings are cool.",
-  "seasons": {
-   "winter": "Sunny, dry and cold at night — afternoons near 19°C, but nights falling to around freezing and well below it during cold snaps, with frost white on the fields and an occasional snowfall. The apple orchards are bare, the trees banking the winter chill they need to fruit.",
-   "spring": "Warm, bone-dry and windy — afternoons climbing from about 24°C in March to 30°C by May, almost no rain at all, and dust blowing across the fields. Late frosts threaten the apple blossom, and farmers watch the skies anxiously.",
-   "summer": "The monsoon season — afternoons near 30°C, nights cooling to about 15°C, and thunderstorms rolling in most afternoons from July, bringing nearly two-thirds of the year's rain. Hail is the great enemy of the orchards, which are covered with black netting, and the plains turn green.",
-   "autumn": "Harvest time — afternoons near 26°C, nights cooling fast, the rains fading in September, and the apple harvest in full swing, with trucks loaded with fruit heading south. By November the first frosts return."
+   "resilienceNote": "Height gives this plain a cooler starting point than the desert to the east, but it does not add water. Growers can answer hail with nets, frost with under-tree irrigation and warm winters with lower-chill varieties. All of those still rest on the aquifer, so its management is the real measure of how well the orchards will last."
   },
-  "travelerFit": "Visitors come for the Mennonite colonies — their cheese, bakeries and museum — the apple orchards, and the road west into the Sierra Tarahumara and the Copper Canyon on the Chepe railway.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Chihuahua City (≈85 km E, ≈600 m lower)",
-    "note": "Down in the state capital, summers are noticeably hotter and the land is true desert, too dry for the orchards that thrive on the plateau."
+    "id": "cold-nights-on-a-high-plain",
+    "title": "Cold nights on a high plain",
+    "paragraphs": [
+     "Dry air warms and cools quickly, and at 2,060 m there is less of it overhead to hold the day’s heat. In the grid record a winter afternoon is about 18.8 °C warmer than the dawn before it, and a summer afternoon about 15.5 °C warmer. That is why the same place can feel mild at lunch and freeze before sunrise.",
+     "Two weather stations in the district ran colder than the grid. The Cuauhtémoc station, now closed, averaged −2.5 °C on January nights in 1971–2000 and about 102 frost nights a year; its lowest reading was −16 °C, on 30 January 1949 and again on 30 December 1975. Bachíniva, still operating, averaged −1.8 °C in January for 1991–2020.",
+     "For an apple tree this cold is useful. Buds need a spell of chill before they can open evenly in spring, and apples need more of it than other common fruit trees. The danger comes afterwards: once the blossom is out, one clear, still night can damage it, and half of the station’s last frosts in 1971–2000 came on or after 22 April."
+    ]
    },
    {
-    "label": "Creel (≈105 km SW, ≈300 m higher)",
-    "note": "Up in the pine forests of the Sierra Tarahumara, Creel is colder and wetter, with regular winter snow and the canyons of the Barranca del Cobre beyond."
+    "id": "a-closed-basin-and-its-wells",
+    "title": "A closed basin and its wells",
+    "paragraphs": [
+     "Rain that falls around Cuauhtémoc mostly never reaches an ocean. INEGI places 91.9% of the municipality in the closed basins of northern Mexico, and 70.1% in the sub-basin of Laguna Bustillos. Streams such as the Napavechi and La Vieja run only part of the year, so the lake rises after a good monsoon and shrinks through the dry months.",
+     "The rain itself is seasonal. The grid gives about 137 mm in July and 131 mm in August, but less than 9 mm in any month from November to May. Irrigated orchards therefore depend on deep wells, which one account credits with carrying the district’s apple growers through 14 years of drought.",
+     "That rescue has a cost. Around Colonia Anáhuac, beside the lake, springs were once so common that a pulp company settled there in 1953; overuse later exhausted them. There has also been tension in the state between Mennonite and other farmers over access to water. In June 2024, with the municipality in the drought monitor’s worst class, Laguna Bustillos fell so low that fish died by the thousand along its shore."
+    ]
+   },
+   {
+    "id": "hail-frost-and-the-apple-year",
+    "title": "Hail, frost and the apple year",
+    "paragraphs": [
+     "The state government says Chihuahua grows about 85% of Mexico’s apples, and Cuauhtémoc is nicknamed the apple city. Grupo La Norteñita, based in the city, set out its first trees in 1968 and opened a cooling and packing plant in 1983. Red and Golden Delicious dominate its orchards, and thousands of people find work at the peak of harvest.",
+     "Frost and hail decide how good a year is. One published summary puts the share of the state’s apples sent for processing at 25 to 30%, varying with the damage from both. Growers run well water beneath the trees on frosty nights and stretch nets over the rows before the storms, and the state government has handed out nets to growers.",
+     "Hail belongs to the same weather that brings the rain. The North American monsoon draws moist air over the Sierra Madre Occidental, and daytime heat builds it into late-afternoon thunderstorms. The town station’s log shows how hard single storms can fall: 77.9 mm on 5 September 1990 and 68.2 mm on 29 July 1991."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Cuauhtémoc is cold for its latitude because it is high and far from the sea. At 2,060 m on the plains beside the Sierra Madre Occidental, thin dry air heats fast under the sun and loses that heat after dark. Winter nights freeze often enough to give apple trees their rest, and summer nights stay near 15 °C. Rain comes mainly with the monsoon: about 354 mm of the yearly 497 mm falls from July to September. June and October add smaller amounts and the other months are nearly dry, so the orchards are a story of wells as much as weather.",
   "history": [
-   "In March 1922 the first of a series of chartered trains pulled into a lonely station on the high plains of Chihuahua called San Antonio de los Arenales. Out climbed hundreds of Mennonite farmers from the Canadian prairies, the men in dark clothes and beards, the women in long dresses and headscarves, followed by their horses, cows, ploughs and wagons. They belonged to the Old Colony church, descendants of Dutch and German Anabaptists who had wandered from the Netherlands to Prussia, Russia and Canada in search of a place where they could live by their own rules. When Manitoba and Saskatchewan made English public schooling compulsory, they sent delegates south, and President Álvaro Obregón, eager to settle farmers on the land, promised them their own schools, freedom from military service and the right to run their own communities. Several thousand made the journey that decade.",
-   "The land they bought had belonged to the Zuloaga family's vast Hacienda Bustillos, in a basin where mestizo ranchers and tenant farmers had worked for generations, and the Rarámuri people of the Sierra Tarahumara to the west had long passed through. The first years were brutal: crops planted by a Canadian calendar failed in the dry spring, and the newcomers had to learn to sow with the summer rains. They built villages called campos, each with a number, laid out along a single street like the villages of their ancestors in Russia, and in 1927 the growing town beside them became the municipality of Cuauhtémoc, named after the last Aztec emperor.",
-   "The Mennonites prospered, becoming famous for their cheese and growing oats, beans and maize, and in the second half of the twentieth century, with deep wells and irrigation, they and their mestizo neighbours planted the orchards that made Chihuahua Mexico's leading apple-growing state. Cuauhtémoc grew into a busy commercial city, with a strip of Mennonite shops, dealerships and factories along the road to the colonies. Today the community is divided between the traditional, who still drive horse-drawn buggies and refuse rubber tyres, and the modern, who drive pickups. The wells have drained the aquifer, and conflicts over water with neighbouring farmers have flared into protests."
+   "Before the 1920s this was San Antonio de los Arenales, a railway stop with a few shops, in country where Rarámuri and mestizo families lived. The line linked the state capital with the silver mines of Cusihuiriachi, and the station became a shipping point for cattle, crops and ore. The Zuloaga family, whose estate the railway crossed, laid out the first 16 blocks for ranchers, tenant farmers and sharecroppers who needed somewhere to go.",
+   "In Canada, Manitoba and Saskatchewan had begun to require attendance at public schools, and conservative Mennonites looked for a country that would leave them alone. They negotiated privileges with President Álvaro Obregón, and on 1 March 1922 the first train left Plum Coulee, Manitoba. By 1925 about 3,200 people from Manitoba and 1,200 from the Swift Current area had come to roughly 930 km² of the Bustillos valley. They laid out street villages like those they had left, some with names already used in Canada and Russia.",
+   "The station town grew on their trade. It became the seat of a new municipality named for Cuauhtémoc, the last Aztec ruler, which had 17,543 people at the 1930 census, and it was declared a city on 9 January 1948. Apples changed the scale of farming in the second half of the century, and a four-lane highway to the state capital was finished in 1986. The municipality counted 180,638 people in 2020.",
+   "The colonies have changed too. About 50,000 Mennonites were living near the city by 2015, some in conservative churches and others in more open ones that use cars and marry outside the community. Drought, disputes over water, poverty and drug-related violence have pushed many to leave: an estimated 30,000 Mennonites moved from Mexico to Canada between 2012 and 2017."
   ],
-  "deepTitle": "Mennonite orchards",
+  "deepTitle": "Apples, wells, cheese",
   "deep": [
-   "The Mennonites take their name from Menno Simons, a sixteenth-century Dutch priest who joined the Anabaptists, Protestants who believed in adult baptism and refused to bear arms. Persecuted across Europe, they moved again and again, and the Old Colony Mennonites of Chihuahua still speak Plautdietsch, a Low German dialect from the Vistula delta, read the Bible in High German and learn Spanish as a third language.",
-   "Queso menonita, a mild, creamy cheese first made by the Mennonite dairies around Cuauhtémoc, is now sold across Mexico, and is so popular that the name has come to mean a style of cheese. The colonies' cheese factories, bakeries and farm shops are a draw for visitors, and the Mennonite Museum on the road to the campos shows how the first settlers lived.",
-   "Hail is such a threat to the apple orchards of the Chihuahua plateau that growers cover them with black anti-hail netting, and some have used hail cannons, machines that fire booming blasts of air into the clouds in the hope of breaking up the hailstones. Neighbouring farmers have accused the cannons of driving away the rain, and some towns have tried to ban them, though scientists find no evidence that they work either way.",
-   "Cuauhtémoc lies on the Chihuahua al Pacífico railway, the Chepe, one of the most spectacular train journeys in the world, which climbs from the plateau into the Sierra Tarahumara and winds through the Copper Canyon on its way to the Pacific coast. The canyons, deeper in places than the Grand Canyon, are home to the Rarámuri, famous for their long-distance running."
+   "Mennonites take their name from Menno Simons, a Catholic priest from Friesland who left the Church in 1536 and became an Anabaptist leader. The families who came here descend from Dutch and Prussian communities of the Vistula delta who moved to the Russian Empire, then to Canada after 1873. Plautdietsch, their Low German, is still spoken in the colonies along with Spanish, and Cuauhtémoc has a name in it: Cuauhtemoc-Staut.",
+   "Queso menonita is a soft white cheese made for melting, close to a mild cheddar or Monterey Jack. Mennonite communities of northern Mexico produced it first; elsewhere in the country it is called queso Chihuahua, and non-Mennonite dairies now make it as well. INEGI’s profile of the municipality lists Mennonite cheese, cream, butter and sausages among the local foods, next to tesgüino and sweets made from apples.",
+   "Cusihuiriachi, about 19 km south, was the silver-mining town at the other end of the old rail line. On 10 January 1916 men aligned with Pancho Villa stopped a train at Santa Isabel and killed about 16 American employees of a smelting company who were on their way to reopen its mines there. The attack helped bring the US expedition that chased Villa without success. After the silver mines closed, Cusihuiriachi shrank from 1,755 people in 1900 to 63 in 2010.",
+   "The railway through Cuauhtémoc is now the Chepe, begun as part of an American plan to link Kansas City with the Pacific. The mountain section was slow and costly, and the full line opened only in 1961. It crosses the Sierra Madre Occidental on 37 bridges and through 86 tunnels, reaching about 2,400 m near Divisadero above the Copper Canyon, in the homeland of the Rarámuri, whose long-distance running is known worldwide."
   ]
  },
  "hero": {
   "file": "Cuauhtémoc landscape 3.jpg",
   "alt": "Cuauhtémoc on the Chihuahua highland with mesa country on the horizon"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 497 mm a year; June high 31.4 °C, winter afternoons near 19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 497.1; warmestMonthHighC 31.4; winter meanHighC 19.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 115 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 114.7; spring precipMm 14.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 11 days above 35 °C and 13 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 10.8; nightsAbove20C 12.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Creel grid record: 707 mm a year, July high 27.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "creel-mx annual precipMm 707.3; July highC 27.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Municipality between 1,800 and 2,900 m; alluvial plain with low hills; 70.1% in the Laguna Bustillos sub-basin",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08017.pdf",
+    "quote": "altitud entre 1 800 y 2 900 m … Llanura aluvial con lomerío (54.5%) … L. Bustillos (70.1%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol, Luvisol, Phaeozem, Regosol and Vertisol shares",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08017.pdf",
+    "quote": "Leptosol (24.8%), Luvisol (20.4%), Phaeozem (18.3%), Regosol (10.7%), Vertisol (10.5%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Forest 34.2%, grassland 17.1% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08017.pdf",
+    "quote": "Bosque (34.2%) y pastizal (17.1%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Historic chapels and former hacienda",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08017.pdf",
+    "quote": "Capilla de la Sagrada Familia, en la localidad de Bustillos",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "City at 2,060 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ciudad_Cuauht%C3%A9moc,_Chihuahua",
+    "quote": "| coordinates = {{coord|28|24|18|N|106|52|00|W … | elevation_m = 2,060",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Four-lane highway of 1986; 103 km from the state capital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ciudad_Cuauht%C3%A9moc,_Chihuahua",
+    "quote": "A four-lane highway, completed in 1986, connected the city with the city of Chihuahua",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "City population 135,586, third in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chihuahua_(state)",
+    "quote": "city_3 =Ciudad Cuauhtémoc, Chihuahua … pop_3 = 135,586",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Remains of 15 people found on ranches in December 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua",
+    "quote": "containing the remains of 15 people were discovered on ranches in December 2016",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "2010 populations of Rubio and La Quemada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua",
+    "quote": "Colonia Anáhuac (9,952), classified as urban, and Colonia Obregón (Rubio) (2,241), and La Quemada (1,272)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Manitoba Colony: 47 villages, 17,000 people in 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manitoba_Colony,_Mexico",
+    "quote": "consisted originally of 47 villages. It is the largest and oldest Mennonite colony in Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Chihuahua city at 1,415 m; June high 34.8 °C, July low 20.1 °C, 370 mm (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chihuahua_City",
+    "quote": "elevation_m = 1415 … Jun high C = 34.8 … Jul low C = 20.1 … year precipitation mm = 370.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Majalca: volcanic rock to 2,600 m, black bears",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumbres_de_Majalca_National_Park",
+    "quote": "one of the few areas in Mexico that are inhabited by black bear",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Town station −16 °C on 30 December 1975; about 102 frost nights a year in 1971–2000",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08026.txt",
+    "quote": "1975-12-30 0 NULO 10 -16",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last frost 22 April; frost in May in 8 of 25 near-complete years, latest 18 May (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08026.txt",
+    "quote": "REGISTRO DIARIO HISTÓRICO … 8026 … CUAUHTEMOC",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "The log lists 153.8 mm on 26 August 1996 (flagged as doubtful)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08026.txt",
+    "quote": "1996-08-26 153.8 NULO 24 13.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Bachíniva −22 °C on 4 February 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chih/nor9120_08004.txt",
+    "quote": "MÍNIMA DIARIA -13 -22 -10 … FECHA MÍN DIARIA 08/1997 04/2011",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Town station 1971–2000: January 16.2 °C by day, −2.5 °C by night, 499 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/chih/nor7100_08026.txt",
+    "quote": "NORMAL 12.2 8.1 5.2 5.5 11.8 43.8 128.6 126.3 100.8 32.7 12.6 10.9 498.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Exceptional drought May–June 2024, November–December 2024, April–May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Monitor%20de%20Sequia%20en%20Mexico/MunicipiosSequia.xlsx",
+    "quote": "08017 Cuauhtémoc Chihuahua … 2024-05-15 D4, 2024-05-31 D4, 2024-06-15 D4",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "First trees 1968; mostly Golden Delicious; warm well water against frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grupo_La_Norte%C3%B1ita",
+    "quote": "under-tree irrigation with warm water from the wells has helped mitigate frost risk",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Wells carried the region through 14 years of drought; 25–30% of apples processed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grupo_La_Norte%C3%B1ita",
+    "quote": "Deep wells for irrigation saved the region during 14 years of drought",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "First train left Plum Coulee on 1 March 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+    "quote": "The first train left Plum Coulee, Manitoba, on March 1, 1922",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "About 3,200 people from Manitoba and 1,200 from Swift Current by 1925",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+    "quote": "some 3,200 members of the Reinlaender Gemeinde in Manitoba and 1,200 from the Swift Current area",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Zuloaga family laid out the first 16 blocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ciudad_Cuauht%C3%A9moc,_Chihuahua",
+    "quote": "The first 16 blocks laid out by the Zuloaga family were given to the ranchers",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Municipal population 17,543 in 1930 and 180,638 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Municipality,_Chihuahua",
+    "quote": "| 1930 | 17,543 … | 2020 | 180,638",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "About 30,000 Mennonites left Mexico for Canada in 2012–2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+    "quote": "it is estimated that at least 30,000 Mexican Mennonites emigrated to Canada",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Train attack of 10 January 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Isabel_massacre",
+    "quote": "took place on January 10, 1916, at Santa Isabel, Chihuahua, Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Cusihuiriachi fell from 1,755 people in 1900 to 63 in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cusihuiriachi",
+    "quote": "from 1,755 in 1900 to 75 in 2005. By the 2010 census, it was down to 63",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Chepe: 37 bridges, 86 tunnels, about 2,400 m near Divisadero, finished 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ferrocarril_Chihuahua_al_Pac%C3%ADfico",
+    "quote": "The route includes 37 bridges and 86 tunnels",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "National warming of 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Death in the San Antonio arroyo, 19 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/chihuahua/seguridad/accidentes/muere-hombre-tras-ser-arrastrado-por-la-corriente-de-un-arroyo-en-cuauhtemoc-chihuahua/",
+    "quote": "muere hombre tras ser arrastrado por la corriente de un arroyo en cuauhtemoc",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hail damage to about 3,000 ha of apples",
+    "verdict": "supported",
+    "sourceUrl": "https://nortedigital.mx/tormentas-y-granizo-danaron-3-mil-hectareas-de-manzana-en-cuauhtemoc",
+    "quote": "tormentas y granizo danaron 3 mil hectareas de manzana en cuauhtemoc",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Laguna Bustillos flooded parts of Anáhuac in 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/An%C3%A1huac_(Chihuahua)",
+    "quote": "en 1993 sufrió la inundación de algunas de sus zonas habitadas por el desbordamiento de la Laguna de Bustillos",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "Springs around Anáhuac exhausted by overuse",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/An%C3%A1huac_(Chihuahua)",
+    "quote": "con el tiempo y con la sobreexplotación dicha riqueza fue agotada",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Bachíniva January lows unchanged between 1991–2020 and 1996–2025 (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08004.txt",
+    "quote": "NOMBRE : BACHINIVA … SITUACIÓN : OPERANDO",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Safe season from late April",
+    "now": "Safe season from mid-May to early October",
+    "why": "A median last frost of 22 April means frost follows it in half of years; the daily record has May frost in 8 of 25 years."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "2016 aquifer study and fish deaths",
+    "now": "Drought-monitor classes for the municipality, 2024 and 2025",
+    "why": "A water fact resting on a search snippet was replaced with the official municipal series, which was opened."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Ingenierías (UANL) article cited for the Cuauhtémoc aquifer",
+    "now": "Tecnociencia Chihuahua 2016 review of eight aquifers",
+    "why": "The search result describes the UANL paper as being about the Casas Grandes aquifer."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "312 wildfires, mostly grassland and brush",
+    "now": "About 320 wildfires by July 2026, nearly 16,000 ha",
+    "why": "The count of 312 could not be repeated; a state bulletin of July 2026 gives 320."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Warmed since the 1991–2020 average",
+    "now": "Warmer in 1996–2025 than in 1991–2020",
+    "why": "The sheet compares two overlapping averaging periods."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Hail nets for apple growers, municipality unstated",
+    "now": "Growers in five municipalities, Cuauhtémoc among them",
+    "why": "The state bulletin covers five municipalities."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "15 bodies",
+    "now": "The remains of 15 people",
+    "why": "Matches the wording of the source."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "January nights in the grid averaged about 1.2 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": "January nights there averaged −1.8 °C in both 1991–2020 and 1996–2025, so no easing of the cold is claimed.",
+    "why": "The Bachíniva daily log gives January lows of −1.8 °C in both periods, so the grid warming looks like a change in the stations behind the grid."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The nearest operating station shows no winter warming between the two periods."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "Station and grid disagree."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "January nights in the grid averaged about 1.2 °C warmer in 1996–2025 than in 1991–2020, and growers have already reported a winter with too little cold.",
+    "now": "January nights at the Bachíniva station averaged −1.8 °C in both 1991–2020 and 1996–2025. The grid shows them about 1.2 °C warmer in the later period, which the station does not support. Growers have reported at least one winter with too li",
+    "why": "The Bachíniva daily log gives January lows of −1.8 °C in both periods, so the grid warming looks like a change in the stations behind the grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "than in 1991–2020.",
+    "now": "than in 1991–2020, and the Bachíniva station’s daily log shows a similar rise.",
+    "why": "Checked against the Bachíniva log: 27.5 °C to 28.0 °C."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The town station once logged 153.8 mm in a day, on 26 August 1996.",
+    "now": "In 1993 Laguna Bustillos overflowed into parts of Colonia Anáhuac, on its southwest shore. The town station’s wettest days are usually below 80 mm; its log has one far larger figure, 153.8 mm on 26 August 1996, which may be an error.",
+    "why": "The next-highest day in the log is 77.9 mm, the days either side are dry, and Bachíniva had 5.5 mm that day."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "The town station once caught 153.8 mm in a single day, on 26 August 1996, close to a third of a normal year’s total.",
+    "now": "The town station’s log shows how hard single storms can fall: 77.9 mm on 5 September 1990 and 68.2 mm on 29 July 1991.",
+    "why": "The 153.8 mm reading looks doubtful, so it no longer carries the paragraph."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "news reports put damage from separate storms at about 1,500 ha and about 3,000 ha of apple orchards around the city.",
+    "now": "an undated news report put the damage from one spell of storms at about 3,000 ha of apple orchards around the city.",
+    "why": "The two undated reports may describe the same storm, so only one figure is kept."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.variable",
+    "was": "Groundwater in central Chihuahua",
+    "now": "Groundwater around Laguna Bustillos",
+    "why": "Local source replaces a statewide snippet."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "A 2016 review by Chihuahua’s state university found deficits growing in most of eight aquifers in the centre of the state; check",
+    "now": "Springs were once common around Colonia Anáhuac, but overuse later exhausted them, according to Spanish Wikipedia. Check",
+    "why": "The 2016 review was seen only in a search result and did not name this aquifer."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "A 2016 review by Chihuahua’s state university found deficits growing in most of the eight aquifers it studied in the centre of the state, and there has been tension",
+    "now": "Around Colonia Anáhuac, beside the lake, springs were once so common that a pulp company settled there in 1953; overuse later exhausted them. There has also been tension",
+    "why": "Same reason; the Spanish article on Anáhuac was opened."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.population",
+    "was": "9,952 (2010)",
+    "now": "10,196 (2020)",
+    "why": "The 2020 census figure replaces 2010."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "joined to the city by highway and known for a large pulp mill.",
+    "now": "about 15 km northeast on the shore of Laguna Bustillos. A pulp company set up here in 1953 and brought much of its growth.",
+    "why": "The source says a mill is there, not that the town is known for it; history opened in the Spanish article."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "and Cuauhtémoc is its best-known apple centre.",
+    "now": "and Cuauhtémoc is nicknamed the apple city.",
+    "why": "No source ranks it as best known; the nickname is sourced."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Check hospital and emergency cover in the city itself before you commit.",
+    "now": "The city has its own social-security (IMSS) general hospital, No. 16 (search result); check that you would be covered there.",
+    "why": "A hospital directory and a rights-commission report both list the hospital."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "News, aquifer, hail, fire-season and flood-death details marked",
+    "now": "The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used. News, hospital, hail, fire-season and flood-death details marked",
+    "why": "The Bachíniva daily log gives January lows of −1.8 °C in both periods, so the grid warming looks like a change in the stations behind the grid."
+   },
+   {
+    "field": "place.drivers",
+    "was": "continentality, elevation-lapse-rate",
+    "now": "monsoon-lift added",
+    "why": "About 71% of the rain falls in July to September, and the text explains the monsoon storms."
+   },
+   {
+    "field": "place.climate.hardinessZone, place.growability.hardinessZone",
+    "was": "8a equiv.",
+    "now": "8a equivalent (estimate)",
+    "why": "Labelled as an estimate; −9.7 °C falls in 8a."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The arroyo overflowed in 2008",
+    "why": "Rested on a search result that was not found again."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Stubble burning is most frequent in Cuauhtémoc, Guerrero and Namiquipa",
+    "why": "A repeat search did not show those municipalities, and smoke is a health matter."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Pumping far above recharge in 2014 with falling well levels",
+    "why": "Snippet-only water figure that could not be opened."
+   },
+   {
+    "field": "profile.deepSections",
+    "claim": "State nets were for smaller orchards",
+    "why": "No source gives orchard size as a condition."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Hail cannon article",
+    "why": "Nothing in the text uses it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts, profile.deepSections",
+    "claim": "2016 university review of eight aquifers",
+    "why": "Search-result only and not about this aquifer."
+   }
+  ]
  }
 }
