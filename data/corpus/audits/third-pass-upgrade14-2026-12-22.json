@@ -1,0 +1,1829 @@
+[
+ {
+  "place": "international-falls-mn",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "Rainy Lake rose about 1.5 m in May 2022 and passed its 1950 record on 3 June; the airport's 2022 total (about 900 mm) beat 1941",
+  "verdict": "correct",
+  "evidence": "NWS Duluth June 2022 newsletter: 'rose around 5 feet through the month of May', breaking the 'all time high water level set in 1950 on June 3, 2022'. The NWS 2022 climate summary gives 35.45 inches against the old record of 34.45 inches in 1941. GHCN-Daily sums to 901 mm.",
+  "sourceUrl": "https://www.weather.gov/media/dlh/Outreach/WRNAmbassadorNews/June%202022%20WRN%20Ambassadors%20Newsletter.pdf",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "101 days in a row below freezing in the winter of 1978–79",
+  "verdict": "correct",
+  "evidence": "Recomputed from GHCN-Daily USW00014918: a 101-day run of TMAX below 0 °C ended on 26 February 1979, the longest since 1948.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "Every night from 29 December 2013 to 2 January 2014 was colder than −35 °C, 'which the Weather Service called the longest such run since records began there'",
+  "verdict": "framing",
+  "evidence": "The five nights are right (−37.1, −38.2, −36.0, −39.3, −41.6 °C), but the NWS record is for daily lows of −33 °F (about −36 °C) or colder. No source states a record for the −35 °C threshold the text uses.",
+  "sourceUrl": "https://www.weather.gov/dlh/2014jan",
+  "fix": "Replace 'every night at the airport was colder than −35 °C, which the Weather Service called the longest such run since records began there' with 'every night at the airport fell to about −36 °C or lower, which the Weather Service called the longest such run since records began there'"
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "place.risks.extremeCold.note",
+  "claim": "−30 °C or lower in 29 of 30 winters from 1996 to 2025, about 13 nights a winter; −40 °C or lower in 10",
+  "verdict": "correct",
+  "evidence": "Recomputed by July–June winters labelled by ending year. Only 2001–02 had no such night, the mean is 12.6 nights a winter, and 10 winters reached −40 °C.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014918.csv",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "history.deep[3]",
+  "claim": "Icebox trademark: 1986 payment, 1996 lapse, registered to International Falls on 29 January 2008; two weeks later −40 °C at the airport",
+  "verdict": "correct",
+  "evidence": "Wikipedia gives the 1986 payment, the 1996 lapse and the 29 January 2008 registration. GHCN-Daily shows TMIN −40.0 °C on 11 February 2008, 13 days later.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/International_Falls,_Minnesota",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "history.deep[1]",
+  "claim": "George Davis found gold in summer 1893; Rainy Lake City was incorporated 17 March 1894; rush over by 1898, town gone by 1901",
+  "verdict": "correct",
+  "evidence": "'In the summer of 1893 George Davis ... discovered gold'; 'Rainy Lake City was incorporated on March 17, 1894'; the low production ended the rush 'by 1898'; the town 'was gone by 1901'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Voyageurs_National_Park",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "place.nearbyContrasts / settlementsWithinZone",
+  "claim": "Embarrass 138 km and Tower 122 km southeast; Littlefork 25 km and Big Falls 54 km south-southwest; Duluth 224 km south-southeast",
+  "verdict": "correct",
+  "evidence": "Great-circle recomputation gives 138.1 km SE, 122.1 km SE, 25.2 km SSW, 54.2 km SSW and 224.3 km SSE.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embarrass,_Minnesota",
+  "fix": ""
+ },
+ {
+  "place": "international-falls-mn",
+  "field": "history.history[1]",
+  "claim": "The water behind Backus's dam 'covered the rapids that gave the town its name'",
+  "verdict": "unverifiable",
+  "evidence": "Wikipedia supports a dam begun in 1905 at Koochiching Falls. No opened page says the pool covered rapids. The International Falls article ties the 1903 name to the river's role as a border, and Koochiching to 'place of inlets'. A search summary said only that the original falls are no longer visible, and that the name honours both the falls and the border.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Edward_Wellington_Backus",
+  "fix": "Replace 'From 1905 the industrialist Edward Backus built a dam at the falls to power paper mills, and the water behind it covered the rapids that gave the town its name.' with 'From 1905 the industrialist Edward Backus built a hydroelectric dam at Koochiching Falls, between the two towns, to power paper mills.'"
+ },
+ {
+  "place": "duluth-mn",
+  "field": "history.deep[2]",
+  "claim": "After the Panic of 1893 Rockefeller took control; 'The Merritts sued him and lost.'",
+  "verdict": "wrong",
+  "evidence": "The article's summary line says 'sued, and lost', but its detailed account differs. A federal jury found for Alfred Merritt in June 1895 and awarded $940,000. The appeals court overturned the verdict in November 1896, and the parties then settled out of court for $525,000 paid to the Merritts.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merritt_brothers",
+  "fix": "Replace 'The Merritts sued him and lost.' with 'Alfred Merritt sued him and won before a jury in 1895, but an appeals court overturned the verdict the next year, and the two sides settled out of court.' Also correct the verification claim for history.deep[2]."
+ },
+ {
+  "place": "duluth-mn",
+  "field": "history.deep[0]",
+  "claim": "Canal dug 1870–1871; lore dates the breakthrough to 30 April 1871; the injunction came on 13 July, about two months too late",
+  "verdict": "correct",
+  "evidence": "'obtaining an injunction on July 13, 1871. They were too late. The canal was completed two months earlier, with local lore holding that on April 30, 1871...'",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Duluth_Ship_Canal",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "place.risks.coastal.note / deepSections[2].paragraphs[1]",
+  "claim": "21 October 2019 gale: 119 km/h on the Blatnik Bridge, possible record harbour level, Park Point limited to emergency vehicles",
+  "verdict": "correct",
+  "evidence": "NWS: 74 mph on the Blatnik Bridge; the gauge 'may have broken an all-time record at 604.75''; Park Point access 'limited to all but emergency vehicles for a period of time'.",
+  "sourceUrl": "https://www.weather.gov/dlh/oct2119_highwind",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "place.risks.flood.note",
+  "claim": "184 mm at the airport on 19–20 June 2012, two neighbourhoods evacuated; the 20 September 1972 flood killed two",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily 105.2 + 79.0 mm = 184.2 mm. NWS names Fond du Lac and West Spirit Mountain as evacuated, and says of the September 1972 storm 'There were two fatalities with this storm'.",
+  "sourceUrl": "https://www.weather.gov/dlh/june2012_duluth_flood",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "The Superior station logged 37.2 °C in mid-July 2026",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily USC00478349, 14 July 2026: TMAX 37.2 °C.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00478349.csv",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "place.risks.wildfire.note",
+  "claim": "Camp House Fire, May 2025, about 57 km north-northeast near Brimson: about 4,900 ha and 144 structures",
+  "verdict": "correct",
+  "evidence": "Wikipedia: 12,071 acres (4,885 ha), 144 structures destroyed, started 11 May 2025. Recomputed distance to Brimson is 57.1 km NNE.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Camp_House_Fire",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "About 356 cm of snow in winter 2022–23 and about 99 cm in the next, an El Niño winter with a brown Christmas",
+  "verdict": "correct",
+  "evidence": "July–June sums of daily SNOW are 356.2 cm and 99.0 cm. The NWS 2023 review describes the El Niño and a 'Brown Christmas ... nearly everywhere around the Northland'.",
+  "sourceUrl": "https://www.weather.gov/dlh/2023-top-ten",
+  "fix": ""
+ },
+ {
+  "place": "duluth-mn",
+  "field": "history.deep[3]",
+  "claim": "1920 lynchings: three convicted of rioting, April 1921 law, 2003 memorial, 2020 posthumous pardon of Max Mason",
+  "verdict": "correct",
+  "evidence": "The Wikipedia article confirms each point: rioting convictions only, the April 1921 law, the 10 October 2003 dedication, and Mason's pardon as the state's first posthumous one.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Duluth_lynchings",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "history.deep[4] / place.risks.flood.note",
+  "claim": "3 August 1915: 147 mm in 13 hours, blocked culvert at 26th Street, pool four blocks long, 36 dead, 225 houses; tube finished 1923, about 3.7 km",
+  "verdict": "correct",
+  "evidence": "Wikipedia: '5.77 inches (147 mm) of rain in 13 hours'; the culvert under 26th Street was obstructed, 'producing a reservoir extending for four city blocks'; 225 houses, 36 fatalities; tube 12,280 ft long, completed in 1923.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mill_Creek_(Lake_Erie)",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "history.deep[3]",
+  "claim": "Gauge War: December 1853, mayor and special constables cut the bridges, Harborcreek tore up rails, 11 km walk, through trains from 1 February 1854, trouble until 1856",
+  "verdict": "correct",
+  "evidence": "The article matches every element, including the 7-mile (11 km) gap and disruptions that 'continued irregularly into 1856'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "history.deep[2]",
+  "claim": "Wayne died 15 December 1796; his son had the body boiled in 1809; remains found again in 1878; two graves",
+  "verdict": "correct",
+  "evidence": "'disinterred the body in 1809 and had the corpse boiled'; 'rediscovered in 1878, giving Wayne two known grave sites'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Anthony_Wayne",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "place.risks.storm.note / deepSections[0].paragraphs[1]",
+  "claim": "28 November–4 December 2024: about 125 cm at the airport, Girard 162 cm, near North East 152 cm, Corry 61 cm; 57 cm on 29 November",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily sums to 125.5 cm with 57.4 cm on 29 November. NWS Cleveland lists Girard 63.8 in, 2 ESE North East 59.7 in and Corry 24.2 in.",
+  "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Presque Isle cut off from the mainland several times since 1819, longest 1832–1864; 58 breakwaters by 1992",
+  "verdict": "correct",
+  "evidence": "'cut off from the mainland several times since 1819—the longest stretch was from 1832 to 1864'; 'In 1992, a series of 58 breakwaters were also constructed'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presque_Isle_State_Park",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "history.history[0]",
+  "claim": "June 1763: about 250 Ottawa, Ojibwe, Wyandot and Seneca fighters captured the British fort",
+  "verdict": "correct",
+  "evidence": "'On June 19, 1763, the fort was surrounded by about 250 Ottawas, Ojibwas, Wyandots, and Senecas'; the garrison surrendered after two days.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Presque_Isle",
+  "fix": ""
+ },
+ {
+  "place": "erie-pa",
+  "field": "place.risks.extremeCold.note / extremeHeat.note",
+  "claim": "−27.8 °C on 19 January 1994, −27.7 °C on 16 February 2015, 37.8 °C on 25 June 1988, 15 days at 32.2 °C or more in 2018",
+  "verdict": "correct",
+  "evidence": "All four recomputed from the airport's GHCN-Daily file.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014860.csv",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "history.history[0]",
+  "claim": "On 6 June 1838 more than 1,500 Cherokee were sent west by boat from Ross's Landing, one of three large internment camps",
+  "verdict": "correct",
+  "evidence": "'On June 6, 1838, over 1500 Cherokee departed from Ross's Landing in steamboats and barges'. The Chattanooga article says 'one of three large internment camps'. The Cherokee removal article credits 800 people to one party that left that day, so sources differ on the number.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ross%27s_Landing",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "history.deep[1]",
+  "claim": "Ed Johnson lynched 19 March 1906 on the day the Supreme Court had agreed to hear his appeal; Blount lynched 1893; the court's only criminal trial",
+  "verdict": "correct",
+  "evidence": "Justice Harlan agreed that the court would hear the appeal and the stay was ordered on 19 March, the day of the lynching. United States v. Shipp is called 'the only criminal trial ever held by the United States Supreme Court'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lynching_of_Ed_Johnson",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "place.risks.storm.note / deepSections[2].paragraphs[1]",
+  "claim": "12 April 2020 EF3: Fort Oglethorpe to Ooltewah, shortly after 11 p.m., two direct deaths, 18 injuries, about 225 million dollars",
+  "verdict": "correct",
+  "evidence": "Formed 11:15 p.m. EDT, 2 fatalities, 18 injuries, damage of at least $225 million, and a path from Fort Oglethorpe through East Brainerd into Ooltewah.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_April_12%E2%80%9313,_2020",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "place.risks.drought.note / wildfire.note",
+  "claim": "Less than 4 mm at the airport from 1 October to 27 November 2016; 904 mm for the year",
+  "verdict": "correct",
+  "evidence": "Recomputed from GHCN-Daily USW00013882: 3.6 mm and 904 mm.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013882.csv",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "1867 crest about 18 m; highest regulated stage about 11 m in 1973, would have been about 16 m; Chickamauga Dam gates closed 15 January 1940",
+  "verdict": "correct",
+  "evidence": "58 ft in 1867; nearly 37 ft in 1973 against 52.4 ft unregulated. The dam was 'completed and its gates closed on January 15, 1940'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "place.whyDistinct",
+  "claim": "July afternoons 28.8 °C against 32.5 °C; October and November average lows within about 0.5 °C at the two stations",
+  "verdict": "correct",
+  "evidence": "1991–2020 normals: July highs 28.8 and 32.5 °C; October lows 10.3 and 10.8 °C; November lows 4.3 and 4.6 °C.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00405431.csv",
+  "fix": ""
+ },
+ {
+  "place": "chattanooga-tn",
+  "field": "history.deep[3]",
+  "claim": "Chattanooga Choo Choo recorded May 1941, number one in December, gold record February 1942; Rock City opened 1932, Byers painted over 900 barns in 19 states",
+  "verdict": "correct",
+  "evidence": "Recorded 7 May 1941, number one on 7 December 1941, gold disc on 10 February 1942 for 1,200,000 sales. The Rock City article gives May 1932, Byers hired in 1935, over 900 barns, 19 states.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chattanooga_Choo_Choo",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "place.risks.flood.note / deepSections[2].paragraphs[1]",
+  "claim": "12 July 2022: radar put about 221 mm over the Porters Gap area within several hours after a wet week; Greenbrier roads washed out",
+  "verdict": "correct",
+  "evidence": "NPS: 'an estimated 8.72 inches of rain within several hours', about 5 inches in the previous week, 'significant road washouts along the Porters Creek Road', footlogs washed out on Ramsey Cascades Trail.",
+  "sourceUrl": "https://www.nps.gov/grsm/learn/news/greenbrier-roads-trails-and-picnic-area-temporarily-closed-due-to-flooding.htm",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "place.risks.landslide.note / deepSections[2].paragraphs[2]",
+  "claim": "1 August 2025 washout south of the Alum Cave trailhead after 50 mm in two hours, 38 m of road undermined, reopened 12 September",
+  "verdict": "correct",
+  "evidence": "NPS: 'approximately two inches of rain over a two-hour period' swelled Walker Camp Prong, 'undermining a 125-foot-long section'; full reopening on 12 September.",
+  "sourceUrl": "https://www.nps.gov/grsm/learn/news/newfound-gap-road-to-reopen-ahead-of-schedule-following-major-repairs.htm",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "place.risks.wildfire.note / deepSections[1].paragraphs[1]",
+  "claim": "28 November 2016: gusts up to 140 km/h, fire first reported 23 November, 14 dead, about 14,000 evacuated, more than 2,400 structures",
+  "verdict": "correct",
+  "evidence": "The wildfire article gives gusts up to 87 mph and the 23 November report. The Gatlinburg article gives 14,000 evacuated, more than 2,400 structures and fourteen deaths.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2016_Great_Smoky_Mountains_wildfires",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "history.deep[3]",
+  "claim": "Tennessee and North Carolina voted 1.5 and 2 million dollars, citizens gave about 1 million, Rockefeller 5 million in March 1928",
+  "verdict": "correct",
+  "evidence": "'North Carolina provided $2 million ... Tennessee provided $1.5 million'; private citizens about $1 million; Rockefeller $5 million in March 1928.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "history.history[1]",
+  "claim": "William Ogle died 1803; widow Martha came over Indian Gap around 1806; post office in Gatlin's store 1856; Gatlin forced out 1859",
+  "verdict": "correct",
+  "evidence": "The Gatlinburg article gives all four dates and events, and says the cabin still stands near the heart of town.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "history.deep[0]",
+  "claim": "Settlement school classes began 20 February 1912 with 13 children; county took over in 1943; the 2016 fire took two Arrowmont dormitories",
+  "verdict": "correct",
+  "evidence": "'classes began February 20, 1912, in an abandoned schoolhouse'; first-year enrolment 13; the county took control in 1943; 'Arrowmont lost two dormitories and a maintenance shed'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arrowmont_School_of_Arts_and_Crafts",
+  "fix": ""
+ },
+ {
+  "place": "gatlinburg-tn",
+  "field": "place.nearbyContrasts[0] / whyDistinct",
+  "claim": "Le Conte about 9 km southeast, 19 °C July afternoons against 28 °C, 2,146 against 1,478 mm, 195 against 20 cm of snow",
+  "verdict": "correct",
+  "evidence": "Normals: 18.7 and 28.3 °C; 2,145 and 1,478 mm; 195.1 and 19.6 cm. Recomputed distance is 9.4 km SE.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00406328.csv",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "place.risks.coastal.note / deepSections[2].paragraphs[2]",
+  "claim": "32 houses collapsed since 2020, 11 at Rodanthe by the end of 2024 and most of the rest at Buxton; latest listed 2 June 2026",
+  "verdict": "correct",
+  "evidence": "The NPS list runs to (32) on 2 June 2026. Entries 1–11 are all Rodanthe, up to November 2024. The rest are Buxton except number 21.",
+  "sourceUrl": "https://www.nps.gov/caha/learn/news/threatened-oceanfront-structures.htm",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Isabel storm tides about 1.8–2.4 m, piers destroyed or damaged at Nags Head, 30–40 houses off their pilings, about 350 million dollars in Dare County",
+  "verdict": "correct",
+  "evidence": "NWS: 'STORM TIDES OF 6 TO 8 FEET', piers destroyed or heavily damaged in Nags Head, about 30 to 40 homes off their pilings. The $350 million Dare County figure is in the Wikipedia article on Isabel's effects in North Carolina.",
+  "sourceUrl": "https://www.weather.gov/mhx/Sep182003EventReview",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "A historic cottage on Soundside Road was destroyed in Hurricane Irene in August 2011",
+  "verdict": "correct",
+  "evidence": "Search result only, page not opened: the Markham-Albertson-Stinson Cottage, 4300 W. Soundside Rd, on the National Register, was destroyed by Irene in 2011. One result labels it a rebuilt structure. I did not find a citation for this sentence in the file.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Markham-Albertson-Stinson_Cottage",
+  "fix": "Text needs no change; add a citation: 'Wikipedia — Markham-Albertson-Stinson Cottage' with this URL."
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "history.deep[0]",
+  "claim": "USS Huron aground off Nags Head just after 1 a.m. on 24 November 1877; 98 died, 34 saved, five from a salvage tug drowned",
+  "verdict": "correct",
+  "evidence": "The article confirms the time, date, 98 lost and 34 saved, and a footnote records the five-man salvage tug crew.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/USS_Huron_(1875)",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "profile.deepSections[0].paragraphs[0]",
+  "claim": "Roanoke Inlet closed in 1811; Oregon Inlet opened by a hurricane in 1846 and has moved more than 3 km south",
+  "verdict": "correct",
+  "evidence": "The Bodie Island article gives the 1811 closure and the join near Nags Head. The Oregon Inlet article says it 'has moved south over two miles (3.2 km) since 1846'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Inlet",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "Cape Hatteras mean wind about 14.5 km/h in 1996–2025, April about 16.5, August near 13",
+  "verdict": "correct",
+  "evidence": "Recomputed from daily AWND: mean 14.5 km/h, April 16.5 (highest), August 12.7 (lowest).",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00093729.csv",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "history.deep[3]",
+  "claim": "Cape Hatteras Lighthouse moved about 880 m in 1999; it stood about 460 m from the water when finished in 1870",
+  "verdict": "correct",
+  "evidence": "NPS: 'relocated 2,900 feet'; 'When completed in 1870, the Cape Hatteras lighthouse was located a safe 1,500 feet from the ocean'.",
+  "sourceUrl": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+  "fix": ""
+ },
+ {
+  "place": "nags-head-nc",
+  "field": "place.risks.extremeCold.note / flood.note / history.seasons",
+  "claim": "Manteo airport: −18.9 °C on 21 January 1985, 107 and 59 mm on 8–9 October 2016, 18 cm of snow on 23 January 2003, 152 mm on 11 July 2025",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily USW00013766 shows −18.9 °C; 106.9 and 59.2 mm; 178 mm of snow; 152.1 mm.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013766.csv",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "place.settlementsWithinZone[3].note",
+  "claim": "Essex Junction is about 6 km east-northeast of Burlington",
+  "verdict": "wrong",
+  "evidence": "The distance comes from the coordinate on the town's Wikipedia page (44.4931, -73.1447), which falls well west of the town centre. The Amtrak station in Essex Junction is at 44.4926, -73.1102 on its own page. From the profile's point (44.4759, -73.2121) that is 8.3 km, bearing 77 degrees.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Essex_Junction_station",
+  "fix": "Replace 'About 6 km east-northeast, where IBM opened a plant in 1958' with 'About 8 km east-northeast, where IBM opened a plant in 1958'."
+ },
+ {
+  "place": "burlington-vt",
+  "field": "profile.deepSections[0].paragraphs[0]; climateChange.keyShifts[0]",
+  "claim": "Lake closed in 49 of 50 winters 1850-1899, 9 of 30 in 1996-2025, and on 13 February 2026 after six open winters",
+  "verdict": "correct",
+  "evidence": "Counted from the NWS list: only 1850 is 'Not Closed' in 1850-1899. In 1996-2025 it closed in 1996, 2001, 2003, 2004, 2005, 2007, 2014, 2015 and 2019 (nine). 2020-2025 are all open, then '2026 Feb 13'.",
+  "sourceUrl": "https://www.weather.gov/btv/lakeclose",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "place.risks.coastal.note",
+  "claim": "Lake Champlain peaked about 31.5 m on 6 May 2011, more than 0.4 m above the previous record, and stayed above flood stage 67 days",
+  "verdict": "correct",
+  "evidence": "NWS: 'above flood stage for 67 days straight, reaching a peak stage of 103.27 feet on 6 May 2011'; previous record 101.86 ft, a margin of 1.41 ft (0.43 m).",
+  "sourceUrl": "https://www.weather.gov/media/btv/events/Top5_2011.pdf",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "place.risks.flood.note",
+  "claim": "July 2023 Winooski crest at Essex Junction was the third highest recorded",
+  "verdict": "correct",
+  "evidence": "NWS: the Winooski at Waterbury and Essex Junction 'also recorded their second and third highest crests, respectively'.",
+  "sourceUrl": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "2-3 January 2010 storm: 84 cm at the airport against 18 cm in Plattsburgh about 32 km away",
+  "verdict": "correct",
+  "evidence": "NWS: Plattsburgh 'only 7.0 inches of snow, while Burlington, Vermont, just 20 miles received 33.1 inches'.",
+  "sourceUrl": "https://www.weather.gov/media/btv/events/02Jan2010/ChamplainPowder.pdf",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "place.risks.storm.note",
+  "claim": "23 December 2022 gust of 114 km/h was the airport's second-highest on record",
+  "verdict": "correct",
+  "evidence": "NWS: a 71 mph gust, 'the 2nd highest gust ever recorded', after 72 mph on 26 November 1950.",
+  "sourceUrl": "https://www.weather.gov/btv/December-23-25th-Multi-Hazard-Storm",
+  "fix": ""
+ },
+ {
+  "place": "burlington-vt",
+  "field": "history.history[1]; history.deep[0]",
+  "claim": "British shelling on 2 August 1813 lasted about ten minutes and hurt nobody; Macdonough commanded the American troops who answered",
+  "verdict": "correct",
+  "evidence": "The Burlington article: 'The cannonade lasted about 10 minutes and caused no casualties. The American troops involved were commanded by Naval Lieutenant Thomas Macdonough'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Burlington,_Vermont",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "history.history[0]",
+  "claim": "1947 fire: at least 400 left by boat, about 2,000 people drove out in 700 cars, 67 estates, 170 permanent homes and five hotels destroyed",
+  "verdict": "correct",
+  "evidence": "The NPS page gives each figure: 'At least 400 people left by sea'; 'a caravan of 700 cars carrying 2,000 people'; 67 seasonal estates, 170 permanent homes and five large historic hotels.",
+  "sourceUrl": "https://www.nps.gov/acad/learn/historyculture/fireof1947.htm",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "place.risks.drought.note",
+  "claim": "On 17 September 2026 NWS put coastal Hancock County from Mount Desert Island to Castine in extreme drought because of groundwater",
+  "verdict": "correct",
+  "evidence": "NWS Caribou: 'D3 (Extreme Drought): Coastal Hancock County mainly MDI to Castine' and 'Groundwater continues to worsen introducing Extreme Drought for Hancock County'.",
+  "sourceUrl": "https://www.weather.gov/media/car/DGT/DGT_CAR_09172026.pdf",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "place.risks.coastal.note",
+  "claim": "10 January 2024: water and debris on Route 3 northwest of town and a lane closed at the Trenton crossing",
+  "verdict": "correct",
+  "evidence": "NWS storm reports: '3 NW Bar Harbor ... Route 3 has water and debris on the road'; '1 SSE Trenton ... at least partially underwater with a lane closure'.",
+  "sourceUrl": "https://www.weather.gov/car/CoastalFloodingSummary",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "place.risks.extremeCold.note",
+  "claim": "Park station fell to -29.4 °C on 20 January 1994; an earlier Bar Harbor station recorded -31.7 °C on 7 January 1916",
+  "verdict": "correct",
+  "evidence": "Lowest TMIN in the daily files: USC00170100 -29.4 °C on 1994-01-20; USC00170371 -31.7 °C on 1916-01-07.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00170371.csv",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Acadia recorded 4,079,318 visits in 2025, its highest total; more than 222,000 cruise passengers in 2018",
+  "verdict": "correct",
+  "evidence": "The Acadia article: 'an all-time high of 4,079,318 recreation visits in 2025'. The Bar Harbor article: 'more than 222,000 passengers in 2018'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Acadia_National_Park",
+  "fix": ""
+ },
+ {
+  "place": "bar-harbor-me",
+  "field": "history.deep[3]",
+  "claim": "Jackson Laboratory stands on land given by Dorr; the 1947 fire destroyed most of it; donated funds and mice let it restart in 1948",
+  "verdict": "correct",
+  "evidence": "The article states land 'donated by George Dorr', that the 1947 fire 'destroyed most of the laboratory, and its mice', and that worldwide donations let it resume in 1948.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Laboratory",
+  "fix": ""
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "history.deep[0]",
+  "claim": "That'll Be the Day topped the American and British charts in September 1957",
+  "verdict": "wrong",
+  "evidence": "The article's lead runs the two together, but its dated passage says the song topped the US 'Best Sellers in Stores' chart on 23 September and 'was number one on the UK Singles Chart for three weeks in November'. The same passage dates the release of Peggy Sue to three days before 23 September.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_Holly",
+  "fix": "Replace 'That’ll Be the Day topped the American and British charts in September 1957, and Peggy Sue followed.' with 'That’ll Be the Day topped an American sales chart in September 1957 and the British chart in November, and Peggy Sue was a hit as well.'"
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "place.risks.drought.note",
+  "claim": "2011 was the driest year with 149 mm; the previous record, from 1917, was about 222 mm",
+  "verdict": "correct",
+  "evidence": "NWS: 5.86 inches, against 'the previous record of 8.73 inches (1917)'. The airport daily file sums to 149 mm.",
+  "sourceUrl": "https://www.weather.gov/lub/events-2011-20111231-summary",
+  "fix": ""
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "place.summaryImmersive",
+  "claim": "On 17 February 2026 visibility was 1.6 km or less for about four hours",
+  "verdict": "correct",
+  "evidence": "NWS: visibility dipped to 1 mile 'shortly before 2 pm and remained at or below 1 mile until just before 6 pm'.",
+  "sourceUrl": "https://www.weather.gov/lub/events-2026-20260217-wind",
+  "fix": ""
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "profile.deepSections[0].paragraphs[1]; history.deep[3]",
+  "claim": "1970: second tornado touched down at 9:35 pm and took about half an hour to cross the city; Fujita found 25 of 26 deaths lay in the paths of small vortices",
+  "verdict": "correct",
+  "evidence": "The article gives the 9:35 pm touchdown, the next half-hour of track, and '25 of the 26 fatalities occurred in the paths of these smaller vortices'. The NWS timeline agrees on 9:35 pm.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lubbock_tornado",
+  "fix": ""
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "history.history[0]",
+  "claim": "At Palo Duro Canyon in 1874 Mackenzie's troops slaughtered between 1,500 and 2,000 horses",
+  "verdict": "correct",
+  "evidence": "The article: 'Mackenzie was able to capture 1,500–2,000 ponies, which he slaughtered'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Palo_Duro_Canyon",
+  "fix": ""
+ },
+ {
+  "place": "lubbock-tx",
+  "field": "place.risks.extremeHeat.note; climateChange.keyShifts[0]",
+  "claim": "48 days at 37.8 °C or more in 2011 and 46 in 2023; about 10 a year in 1991-2005 and 22 in 2011-2025",
+  "verdict": "correct",
+  "evidence": "Recounted from the daily file: 48, 46, 10.2 and 21.8. The record of 45.6 °C on 1994-06-27 also matches.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023042.csv",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "place.risks.storm.note",
+  "claim": "An EF3 tornado on 7 February 2017 significantly damaged or destroyed at least 638 homes",
+  "verdict": "correct",
+  "evidence": "The article: 'significantly damaged or destroyed at least 638 homes and 40 businesses along its' path.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_February_7,_2017",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "place.risks.flood.note",
+  "claim": "On 5 August 2017 streets flooded while 16 of 148 drainage pumps were out of service",
+  "verdict": "correct",
+  "evidence": "The article: '16 of New Orleans' 148 drainage pumps and 3 of 5 turbines' were out. Francine's 186 mm on 2024-09-11 also matches the airport daily file (186.2 mm).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Drainage_in_New_Orleans",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "place.risks.coastal.note",
+  "claim": "The land sinks about 25 mm every three years, and Louisiana loses about 65 km² a year",
+  "verdict": "correct",
+  "evidence": "EPA: 'the land sinks about one inch every three years' and 'losing about 25 square miles of land per year in recent decades'.",
+  "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-la.pdf",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "history.deep[0]",
+  "claim": "The main assault lasted a little over thirty minutes, American losses were 71, and the treaty was signed fifteen days earlier but not yet in force",
+  "verdict": "correct",
+  "evidence": "The article supports all three: 'slightly more than 30 minutes', '71 casualties', and '15 days after the signing of the Treaty of Ghent', which had not taken effect.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "place.risks.extremeHeat.note",
+  "claim": "Record 40.6 °C on 27 August 2023; 58 days at 35 °C or more that year against an average of about 17",
+  "verdict": "correct",
+  "evidence": "Recounted from the airport daily file: 40.6 °C on 2023-08-27, 58 days in 2023, 16.9 a year in 1991-2020. The NWS page confirms 105 °F as the all-time record since 1946.",
+  "sourceUrl": "https://www.weather.gov/lix/2023summerheat",
+  "fix": ""
+ },
+ {
+  "place": "new-orleans-la",
+  "field": "place.thingsToDo[4].note",
+  "claim": "Barataria visitor center and most trails closed 2 February 2026 for work expected to take two years",
+  "verdict": "correct",
+  "evidence": "NPS: 'Beginning on February 2, 2026, the Visitor Center and most trails in the Preserve will be closed ... Work is expected to take two years.'",
+  "sourceUrl": "https://www.nps.gov/jela/planyourvisit/barataria-preserve.htm",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "place.risks.flood.note",
+  "claim": "About 596 mm of rain fell in Ojai in eight days in January 1969",
+  "verdict": "correct",
+  "evidence": "The Ojai article gives 23.46 inches from 19 to 26 January. The station's daily file sums to 594 mm for the same days, which agrees within rounding.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "On 13 December 2017 the fire's flanks met on the western shore of Lake Casitas, encircling the valley",
+  "verdict": "correct",
+  "evidence": "The article: the flanks 'merged on the western shore of Lake Casitas, completely encircling the lake and the Ojai area'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "profile.deepSections[2].paragraphs[2]",
+  "claim": "16 June 1917: a fire from Matilija Canyon burned 60 buildings, and the station reached 48.3 °C the same day, still its record",
+  "verdict": "correct",
+  "evidence": "The Ojai article gives 16 June, 60 buildings and the Foothills Hotel. The highest TMAX in USC00046399 is 48.3 °C on 1917-06-16.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "profile.deepSections[1].paragraphs[0]",
+  "claim": "139 mm in the 2020-21 water year and 1,212 mm in 2022-23; about two years in three fall short of the mean",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 138.6 mm and 1,212.2 mm. Of 98 near-complete water years, 63% were below their mean of 521 mm, close enough to two in three.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "history.deep[2]",
+  "claim": "Lost Horizon's Shangri-La set stood beside Hollywood Way, where daytime traffic forced night filming; the Ojai Valley was one of several exterior locations",
+  "verdict": "correct",
+  "evidence": "The film article states both, listing Palm Springs, the Ojai Valley, the Mojave Desert and the Sierra Nevada among the locations.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Horizon_(1937_film)",
+  "fix": ""
+ },
+ {
+  "place": "ojai-ca",
+  "field": "place.nearbyContrasts[2].note",
+  "claim": "Upper Ojai lies some 240 m higher than Ojai",
+  "verdict": "correct",
+  "evidence": "The article: 'at an elevation of 800 ft above Ojai' (244 m).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Ojai,_California",
+  "fix": ""
+ },
+ {
+  "place": "hilo-hi",
+  "field": "profile.climateChange.resilienceNote",
+  "claim": "The airport had more than 4,000 mm of rain in 2026 by 20 December",
+  "verdict": "unverifiable",
+  "evidence": "The cited daily file (last modified 15 December 2026) ends on 11 December and sums to 3,985.6 mm. The rest of December is not in it, so neither the 4,000 mm figure nor the 20 December date can be traced to that source. The total may well be true by now.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00021504.csv",
+  "fix": "Replace 'and more than 4,000 mm in 2026 by 20 December' with 'and about 3,986 mm in 2026 by 11 December'."
+ },
+ {
+  "place": "hilo-hi",
+  "field": "profile.deepSections[0].paragraphs[1]",
+  "claim": "The extremes sit in the October-April half of the year: 3 mm in January 1998 and 411 mm in one day on 2 November 2000",
+  "verdict": "framing",
+  "evidence": "Both figures match the daily file (3.4 mm; 410.7 mm). But the airport's wettest three-day spell, 809 mm, fell on 22-24 August 2018, as the profile itself says in deepSections[2]. Read as a blanket statement, 'the extremes sit in this half' contradicts that. What the record supports is that the four wettest single days (February 1979, November 2000, March 1980, November 1990) fell between November and March.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00021504.csv",
+  "fix": "Replace 'The extremes sit in this half of the year: the airport measured 3 mm in the whole of January 1998, and 411 mm in one day on 2 November 2000.' with 'The airport’s four wettest single days all fell in this half of the year, among them 411 mm on 2 November 2000, yet it measured only 3 mm in the whole of January 1998.'"
+ },
+ {
+  "place": "hilo-hi",
+  "field": "place.risks.storm.note",
+  "claim": "Lala's eyewall passed near South Point on 15 August 2026, the first direct hurricane impact on the island since 1871; 173 mm at Hilo airport that day",
+  "verdict": "correct",
+  "evidence": "The NWS report has the eyewall 'passing near South Point, Hawaii around 4 pm HST on Saturday, Aug 15th'. The Hurricane Lala article gives 1871. The daily file shows 173.2 mm.",
+  "sourceUrl": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026CP01_Lala_Summary.pdf",
+  "fix": ""
+ },
+ {
+  "place": "hilo-hi",
+  "field": "place.risks.flood.note",
+  "claim": "Lane brought the airport 809 mm in three days, 22-24 August 2018, and 100 people were rescued in the Reeds Island subdivision",
+  "verdict": "correct",
+  "evidence": "Daily file: 210.6 + 217.4 + 381.0 = 809 mm, the highest three-day sum in the record. The article: '100 people required rescue in the Reeds Island subdivision'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lane_(2018)",
+  "fix": ""
+ },
+ {
+  "place": "hilo-hi",
+  "field": "history.deep[0]",
+  "claim": "The 1946 quake was about 3,800 km north; waves arrived 4.9 hours later; 96 died, 163 were hurt, 488 buildings were demolished; the warning system was running in 1948",
+  "verdict": "correct",
+  "evidence": "The earthquake article gives 4.9 hours, 96, 163 and 488. The great-circle distance from an approximate epicentre off Unimak is about 3,810 km. The warning-center article says the facility 'became operational in 1948'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1946_Aleutian_Islands_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "hilo-hi",
+  "field": "history.deep[3]",
+  "claim": "In July 2019, 33 protesters, all elders, were arrested in one day on the Mauna Kea access road",
+  "verdict": "correct",
+  "evidence": "The article: 'On July 17, 33 protestors were arrested, all of whom were kūpuna, or elders'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope_protests",
+  "fix": ""
+ },
+ {
+  "place": "hilo-hi",
+  "field": "place.risks.drought.note",
+  "claim": "2025 total of about 1,493 mm, about 49% of normal, the lowest calendar year since 1949, with seven days missing",
+  "verdict": "correct",
+  "evidence": "The daily file sums to 1,493.2 mm over 358 days; the next lowest year is 1,608 mm (2010). The 1991-2020 normal is 120.39 inches (3,058 mm), so 48.8%.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00021504.csv",
+  "fix": ""
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "place.risks.storm.note",
+  "claim": "Celia made landfall near Aransas Pass on 3 August 1970 with sustained winds of 225 km/h at the Corpus Christi airport",
+  "verdict": "wrong",
+  "evidence": "The NWS page gives sustained winds of 140 mph (225 km/h) as the storm's intensity at landfall near Aransas Pass. Its station table lists 125 mph (201 km/h) sustained and 161 mph (259 km/h) gust for NWS Corpus Christi. The one-third of houses badly damaged or destroyed agrees with Wikipedia, Hurricane Celia.",
+  "sourceUrl": "https://www.weather.gov/crp/hurricanecelia",
+  "fix": "Celia made landfall near Aransas Pass on 3 August 1970 with sustained winds of about 225 km/h; the Weather Service office in Corpus Christi measured about 201 km/h, with gusts near 259 km/h, and about a third of the city’s houses were badly damaged or destroyed. Harvey struck about 48 km to the northeast on 25 August 2017."
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "profile.deepSections.1.paragraphs.1",
+  "claim": "Celia in 1970 was a wind disaster, with sustained winds of 225 km/h at the airport",
+  "verdict": "wrong",
+  "evidence": "Same error as in risks.storm.note: 225 km/h is the landfall intensity; the NWS Corpus Christi reading in the page's table is 125 mph (201 km/h) sustained, gust 161 mph (259 km/h). The streaks of damage beside untouched homes are supported. The fix replaces that one sentence only.",
+  "sourceUrl": "https://www.weather.gov/crp/hurricanecelia",
+  "fix": "Celia in 1970 was a wind disaster, with sustained winds of about 201 km/h and gusts near 259 km/h at the city’s Weather Service office, and streaks of ruin beside houses hardly touched."
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "profile.deepSections.1.paragraphs.0",
+  "claim": "It stood about 3.5 m deep downtown (1919 surge)",
+  "verdict": "wrong",
+  "evidence": "The Weather Bureau account on the NWS page says the highest water in the business district was about 11.5 feet (3.5 m) above mean sea level. That is a height above the sea, not a depth on the ground; the page reports at least five feet of depth in Chaparral Street at 1:45 PM. The 4.9 m surge, Category 3 landfall to the south, toll of 284 and 600 to 1,000 estimate are all supported. The fix replaces that one sentence only.",
+  "sourceUrl": "https://www.weather.gov/crp/hurricane1919",
+  "fix": "In the business district the water reached about 3.5 m above mean sea level, and people on North Beach were swept into Nueces Bay."
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "history.history.2",
+  "claim": "The deep-water port opened on the 1919 storm's seventh anniversary in 1926",
+  "verdict": "correct",
+  "evidence": "NWS: 'On the seventh anniversary of the hurricane, the deep water port at Corpus Christi was opened in 1926.' The Wikipedia city article gives 15 September 1926, one day after the 14 September anniversary, so 'in September 1926' would be safer, but the wording follows the NWS source.",
+  "sourceUrl": "https://www.weather.gov/crp/hurricane1919",
+  "fix": ""
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "history.history.1",
+  "claim": "Kinney and Aubrey opened a trading post in 1839, selling supplies to a Mexican revolutionary army camped about 40 km to the west",
+  "verdict": "correct",
+  "evidence": "The Corpus Christi history article says the 1839 trading post was to sell supplies to a Mexican revolutionary army camped about 25 miles (40 km) west.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Corpus_Christi,_Texas",
+  "fix": ""
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "history.deep.1",
+  "claim": "Robert Simpson was six when the 1919 hurricane struck; he survived and a family member drowned",
+  "verdict": "correct",
+  "evidence": "The biography states this. The NWS Celia page separately confirms he was National Hurricane Center director and surveyed the 1970 damage from aircraft.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Simpson_(meteorologist)",
+  "fix": ""
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "history.deep.3",
+  "claim": "King Ranch's Santa Gertrudis cattle were recognized as a breed in 1940",
+  "verdict": "correct",
+  "evidence": "The King Ranch article gives 1940 for recognition of the breed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/King_Ranch",
+  "fix": ""
+ },
+ {
+  "place": "corpus-christi-tx",
+  "field": "profile.deepSections.2.paragraphs.0",
+  "claim": "Lake Corpus Christi lies behind a dam of 1958, and a pipeline of about 163 km comes from Lake Texana",
+  "verdict": "correct",
+  "evidence": "The pipeline length is given as 101 miles (163 km). The lake article is inconsistent about the dam: 1958 in the lead, completed April 1959 in the history section. 'A dam of the late 1950s' would cover both, but no change is required.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Corpus_Christi",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "profile.deepSections.0.paragraphs.2",
+  "claim": "In 1925 the serum relay crossed Norton Sound on shifting ice that broke up a few hours after Seppala's team had passed",
+  "verdict": "correct",
+  "evidence": "The Seppala article says that only a few hours after they had crossed it, the ice broke up altogether and drifted out to sea.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Seppala",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "profile.deepSections.1.paragraphs.1",
+  "claim": "The November 1974 storm was called the most severe in 113 years of record keeping; in November 2011 the sea rose about 2.7 m above normal",
+  "verdict": "correct",
+  "evidence": "The article uses the 113-year wording for 1974 and gives 8.73 ft (2.66 m) for 2011.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/November_2011_Bering_Sea_cyclone",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "place.risks.coastal.note",
+  "claim": "Breaking waves washed over the seawall in 2011",
+  "verdict": "correct",
+  "evidence": "The article says the surge did not overtop the seawall, but water from breaking waves washed over and inundated a sewer and water treatment plant. The file's wording, 'breaking waves', keeps that distinction.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/November_2011_Bering_Sea_cyclone",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "place.risks.storm.note",
+  "claim": "Airport gusts of about 113 km/h on 28 December 2021 and about 106 km/h on 9 November 2011",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily for Nome airport gives 112.7 km/h and 106.2 km/h on those dates.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "place.settlementsWithinZone.3.note",
+  "claim": "Golovin is about 114 km east; Merbok's remnant broke its 1913 flood record in 2022",
+  "verdict": "correct",
+  "evidence": "The computed great-circle distance is 114 km, and the Merbok article states that the 1913 record at Golovin was broken.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Typhoon_Merbok_(2022)",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "history.deep.0",
+  "claim": "McKenzie secured Arthur Noyes's appointment as judge in 1900 and Noyes put him in charge of seized mines; The Spoilers (1906) was filmed five times",
+  "verdict": "correct",
+  "evidence": "The Noyes, McKenzie and novel articles support the appointment, the receivership, the 1906 date and five film versions.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_McKenzie_(politician)",
+  "fix": ""
+ },
+ {
+  "place": "nome-ak",
+  "field": "history.history.0",
+  "claim": "King Island lies about 136 km west-northwest of Nome",
+  "verdict": "correct",
+  "evidence": "The great-circle distance from the article's coordinates is 136.7 km, bearing west-northwest.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/King_Island_(Alaska)",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "profile.deepSections.0.paragraphs.0",
+  "claim": "In 1937 the Ohio stood above 15 m from 21 January to 15 February, crested at 18.5 m on 2 February and displaced about 27,000 people",
+  "verdict": "correct",
+  "evidence": "The article gives above 50 ft from 21 January to 15 February, a crest of 60.8 ft (18.5 m) on 2 February, and 27,000 displaced.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Paducah,_Kentucky",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "profile.deepSections.0.paragraphs.1",
+  "claim": "In April 2025 the Ohio crested here at about 14.8 m (preliminary), listed as moderate flooding",
+  "verdict": "correct",
+  "evidence": "NWS Paducah lists a preliminary crest of 48.50 ft (14.78 m) on 16 April 2025 for the Ohio at Paducah under the heading Moderate Flooding.",
+  "sourceUrl": "https://www.weather.gov/pah/April2025Flooding",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "profile.deepSections.1.paragraphs.0",
+  "claim": "Remnants of Elena dropped 190 mm at the airport on 5 September 1985, and floodwater entered 40 homes",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily gives 190.2 mm on that date. The Hurricane Elena article says over 8 inches fell at Paducah in total and floodwaters infiltrated 40 homes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Elena",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "profile.deepSections.2.paragraphs.1",
+  "claim": "An EF-2 on 14 March 2019 ran from near Cunningham to the west side of Paducah, damaging at least a dozen homes",
+  "verdict": "correct",
+  "evidence": "The NWS survey gives EF-2, starting near Cunningham, with at least a dozen homes with major structural damage and roof damage to a mall on the west side of Paducah.",
+  "sourceUrl": "https://www.weather.gov/pah/mar142019supercells",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "place.risks.extremeCold.note",
+  "claim": "In December 2022 the wind chill was near −29 °C, the lowest since February 1996",
+  "verdict": "correct",
+  "evidence": "NWS Paducah: a −21 °F (−29 °C) wind chill at Paducah, the coldest since 3 February 1996. The −19.9 °C low and the −26.1 °C low of 20 January 1985 match GHCN-Daily.",
+  "sourceUrl": "https://www.weather.gov/pah/2022Dec22WinterStorm",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "history.history.1",
+  "claim": "On 25 March 1864 Forrest's cavalry raided the town but failed to take Fort Anderson; 30 Jewish families were earlier ordered out and Kaskel protested to Lincoln",
+  "verdict": "correct",
+  "evidence": "The battle article supports the raid, its failure to take the fort and the role of Black artillerymen. The Paducah article supports the 30 families, Kaskel and the revoked order.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Paducah",
+  "fix": ""
+ },
+ {
+  "place": "paducah-ky",
+  "field": "profile.deepSections.0.paragraphs.2",
+  "claim": "Kentucky Dam is about 30 km east-southeast of the city and in service since 1944",
+  "verdict": "correct",
+  "evidence": "The great-circle distance is 30.4 km, bearing east-southeast; the article gives 30 August 1944.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kentucky_Dam",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "profile.deepSections.2.paragraphs.0",
+  "claim": "On 6 April 1952 the Missouri crested at about 8.5 m, flooding nearly everything south of the railway and destroying 200 homes",
+  "verdict": "correct",
+  "evidence": "The article gives a crest of 27.9 ft (8.5 m), 200 homes destroyed and nearly everything south of the railroad under water.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Bismarck,_North_Dakota",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "profile.climateChange.resilienceNote",
+  "claim": "In 2011 Garrison Dam had to release more than twice its previous record",
+  "verdict": "correct",
+  "evidence": "The article gives a previous record release of 65,000 cubic feet per second against more than 140,000 in 2011.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Garrison_Dam",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "history.deep.2",
+  "claim": "Lake Sakakawea cost the Mandan, Hidatsa and Arikara 94% of their agricultural land, and about 1,700 people were relocated",
+  "verdict": "correct",
+  "evidence": "The Garrison Dam article gives both figures.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Garrison_Dam",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "history.deep.1",
+  "claim": "The Far West carried the wounded and the news about 1,140 km to Bismarck in 54 hours",
+  "verdict": "correct",
+  "evidence": "The article gives 710 miles (1,140 km) in 54 hours under Grant Marsh.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Far_West_(steamship)",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "profile.deepSections.3.paragraphs.1",
+  "claim": "On 14 September 2025 at least 20 tornadoes touched down across the centre of the state while heavy rain closed roads in Bismarck",
+  "verdict": "correct",
+  "evidence": "The NWS event page reports 20 tornadoes, 3 to 4 inches of rain in two to three hours and road closures. The 20 June 2025 derecho page gives 80 to 100 mph gusts, matching 130–160 km/h.",
+  "sourceUrl": "https://www.weather.gov/bis/SevereWx09142025",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "history.deep.0",
+  "claim": "Double Ditch was founded shortly before 1500 and may have held about two thousand people",
+  "verdict": "correct",
+  "evidence": "The article gives a founding just before 1500 and about 2,000 people. The computed distance is 17 km north-northwest of the city.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Double_Ditch",
+  "fix": ""
+ },
+ {
+  "place": "bismarck-nd",
+  "field": "place.risks.wildfire.note",
+  "claim": "On 5 October 2024 gusts reached about 103 km/h at Bismarck airport",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily WSF5 for the airport is 29.1 m/s (104.8 km/h), about 2 km/h above the file's rounded figure. This is within reporting differences; no change needed. The Double Ditch fire figure was not checked.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024011.csv",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "place.risks.storm.note",
+  "claim": "The derecho of 29 June 2012 cut power to about 672,000 customers in West Virginia and damaged all but two of its 55 counties",
+  "verdict": "framing",
+  "evidence": "The 672,000 figure is supported. For the counties the source says all but two 'sustained some damage or loss of power', so some may have had outages only. The fix replaces that one sentence only.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho",
+  "fix": "The derecho of 29 June 2012 cut power to about 672,000 customers in West Virginia, and all but two of its 55 counties had some damage or loss of power."
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "place.whyDistinct",
+  "claim": "The lower river lock is colder at night: its lows average about 1.5 °C below the airport's, with about 113 freezing nights against 102",
+  "verdict": "correct",
+  "evidence": "The 1991–2020 monthly normals average about 5.2 °C at the lock and 6.6 °C at the airport, a gap of about 1.5 °C. Freezing nights are 113.4 and 101.9.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00466212.csv",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "place.risks.landslide.note",
+  "claim": "On 10 February 2020 boulders struck a university transit car and a road vehicle, sending three people to hospital",
+  "verdict": "correct",
+  "evidence": "The article reports two student passengers and the driver of the road vehicle taken to hospital.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Morgantown_Personal_Rapid_Transit",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "profile.deepSections.2.paragraphs.1",
+  "claim": "The November 1985 floods set Cheat River records at five of six gauging stations and destroyed 110 of 132 houses in Albright, about 31 km east-southeast",
+  "verdict": "correct",
+  "evidence": "The article gives both counts; the computed distance is 31 km east-southeast.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1985_Election_Day_floods",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "profile.deepSections.2.paragraphs.0",
+  "claim": "On 15 June 2025 Patteson Drive flooded again and the airport's two-day total was about 54 mm",
+  "verdict": "correct",
+  "evidence": "The NWS Pittsburgh event page reports flooding on Patteson Drive and in Westover and Granville, and 2.14 inches (54 mm) over two days at the airport.",
+  "sourceUrl": "https://www.weather.gov/pbz/June14-152025FlashFloodEvent",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "history.deep.2",
+  "claim": "Fostoria bought the Morgantown Guild in 1965, but the line was profitable for only about two years",
+  "verdict": "correct",
+  "evidence": "The article gives the 1965 purchase, says the segment was profitable for only two years, and ties the purchase to Jacqueline Kennedy's White House glassware.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fostoria_Glass_Company",
+  "fix": ""
+ },
+ {
+  "place": "morgantown-wv",
+  "field": "history.history.0",
+  "claim": "In October 1767 the Mason–Dixon survey stopped at Dunkard Creek, where its Iroquois guides refused to go on",
+  "verdict": "correct",
+  "evidence": "The article gives October 1767, Dunkard Creek near Mount Morris, and the guides' refusal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "place.nearbyContrasts.1.note",
+  "claim": "Brookings is about 77 km south",
+  "verdict": "wrong",
+  "evidence": "The great-circle distance between the atlas's own points (42.7457, −124.497 and 42.0526, −124.284 in brookings-or.json) is 79.0 km. This is a minor slip. The 42.2 °C on 8 July 2008 is supported by the Brookings article (108 °F).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brookings,_Oregon",
+  "fix": "About 79 km south, near the California line. Summer averages are similar, but the setting lets warm downslope winds reach the shore: Brookings hit 42.2 °C on 8 July 2008, a kind of heat Port Orford’s station has not recorded."
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "place.risks.storm.note",
+  "claim": "In the 12 October 1962 storm a damaged anemometer at Cape Blanco registered gusts above 233 km/h, and gusts there passed 160 km/h on 3 December 2007",
+  "verdict": "correct",
+  "evidence": "The 1962 article reports an anemometer that had lost a cup reading over 145 mph (233 km/h). The 2007 gale article gives gusts over 100 mph at Cape Blanco.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Columbus_Day_storm_of_1962",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "place.risks.coastal.note",
+  "claim": "The Cascadia earthquake of 26 January 1700 sent a tsunami about 9 m high over an estuary at what is now New River, north of Floras Lake",
+  "verdict": "correct",
+  "evidence": "The New River article gives a 30 ft (9 m) tsunami in 1700 at that estuary.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/New_River_(Oregon)",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "history.deep.1",
+  "claim": "Cape Blanco Light was first lit on 20 December 1870, with bricks made on site from materials on Patrick Hughes's ranch",
+  "verdict": "correct",
+  "evidence": "The article gives the date and the on-site brickmaking.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Blanco_Light",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "history.deep.3",
+  "claim": "John Evans's 1856 meteorite sample matches the Imilac meteorite of Chile and was probably picked up in Panama",
+  "verdict": "correct",
+  "evidence": "The article supports the 1856 claim, the Imilac match and the Panama explanation.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Port_Orford_meteorite_hoax",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "history.history.2",
+  "claim": "The town had 100 people in 1870 and 1,171 in 1960, near its present size",
+  "verdict": "correct",
+  "evidence": "The census table gives 100 and 1,171, against 1,146 in 2020.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Port_Orford,_Oregon",
+  "fix": ""
+ },
+ {
+  "place": "port-orford-cape-blanco-or",
+  "field": "place.reliefContext",
+  "claim": "Cape Blanco lies about 11 km north-northwest and Humbug Mountain some 9 km south-southeast",
+  "verdict": "correct",
+  "evidence": "Computed great-circle distances from the profile point are about 11.5 km north-northwest and about 9 km south-southeast. Cape Blanco as the westernmost point of mainland Oregon is supported.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Blanco_(Oregon)",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "history.deep[2]",
+  "claim": "20 Sept 1993: magnitude 5.9 and 6.0 earthquakes a little over two hours apart, centred west of the city; motorist crushed on U.S. 97, second death by heart attack, courthouse damaged, 10 million dollars, 300+ aftershocks over five months, fault capable of M7.3",
+  "verdict": "correct",
+  "evidence": "Article gives 8:28 p.m. and 10:45 p.m., epicentres WNW of the city, both deaths, courthouse damage, $10 million, 'at least 300 more tremors' over five months, and magnitude 7.3.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1993_Klamath_Falls_earthquakes",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "place.risks.wildfire.note",
+  "claim": "Bootleg Fire started 6 July 2021 near Beatty, burned 167,445 ha, destroyed 408 buildings incl. 161 houses; third-largest in Oregon since 1900",
+  "verdict": "correct",
+  "evidence": "413,765 acres = 167,445 ha; 408 buildings including 161 houses; 'third-largest fire in the history of Oregon since 1900'. The lightning cause was not checked separately.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bootleg_Fire",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "place.risks.flood.note",
+  "claim": "A dam on the Link River has regulated the lake level since 1917; airport's wettest day 66 mm on 22 December 1964",
+  "verdict": "correct",
+  "evidence": "Wikipedia: 'Since 1917, the water level in the lake has been regulated by ... Link River Dam' (timber crib dam, replaced by concrete in 1921). GHCN-Daily USW00094236: 66.3 mm on 1964-12-22 is the highest unflagged daily value.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Klamath_Lake",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "EPA listed the area as failing the fine-particle standard in November 2009, the plan relied on curbing wood burning, and it was redesignated on 4 December 2026",
+  "verdict": "correct",
+  "evidence": "EPA release dated December 4, 2026: 'today ... redesignated the area of Klamath Falls to attainment'. Plan page: designated nonattainment November 13, 2009; strategy 'focused primarily on control of residential wood combustion'.",
+  "sourceUrl": "https://www.epa.gov/newsreleases/epa-redesignates-klamath-falls-attainment-national-ambient-air-quality-standards",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "history.history[2]",
+  "claim": "In 2002 at least 33,000 salmon died in the lower river; a later federal estimate put the loss above 65,000",
+  "verdict": "correct",
+  "evidence": "'Un-Dam the Klamath' says more than 65,000 adult Chinook died, that initial estimates were about 34,000 and that subsequent analysis raised the figure; the fish-kill article cites the USFWS 'at least 33,000'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Un-Dam_the_Klamath",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "history.deep[1]",
+  "claim": "Downtown geothermal system built 1981, delayed by well owners until 1984 after an aquifer study, closed 1986 for pipe failures, rebuilt by 1991",
+  "verdict": "correct",
+  "evidence": "The city article's geothermal heating section gives the same sequence and dates.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon",
+  "fix": ""
+ },
+ {
+  "place": "klamath-falls-upper-klamath-basin-or",
+  "field": "place.risks.smoke.note",
+  "claim": "DEQ counted 33 smoke days (USG or worse) in 2000-2012 and 153 in 2013-2025",
+  "verdict": "correct",
+  "evidence": "Search snippet only (not opened): '153 days with AQI values that were USG or worse from 2013 to 2025, compared with 33 days between 2000-2012'. The 'only one such day in 2025' part was only fragmentarily supported by the snippets.",
+  "sourceUrl": "https://www.bendsource.com/business/businessnews/oregon-deq-releases-2025-wildfire-smoke-trends-report/",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "profile.deepSections[1].paragraphs[1]",
+  "claim": "About 11,000 people left Los Alamos on the afternoon of 10 May 2000; White Rock cleared soon after midnight; residents returned 18 May; damage about 1 billion US dollars; temporary housing on North Mesa",
+  "verdict": "correct",
+  "evidence": "Timeline: 11,000 evacuated at 1:01 PM on 10 May; White Rock evacuated 'shortly after midnight' on 11 May; return on 18 May; GAO estimate $1 billion; trailers on North Mesa for hundreds of residents.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_Grande_Fire",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "profile.deepSections[1].paragraphs[2]",
+  "claim": "Las Conchas Fire began 26 June 2011 when an aspen hit a power line just west of Bandelier and covered about 17,800 ha in 13 hours; evacuation 27 June to 3 July",
+  "verdict": "correct",
+  "evidence": "NPS: began 'June 26, 2011 just west of the park. In its first 13 hours it burned over 44,000 acres' (17,800 ha). Wikipedia gives the aspen, the 27 June order and the 3 July lifting.",
+  "sourceUrl": "https://www.nps.gov/band/learn/nature/lasconchas.htm",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "history.history[1]",
+  "claim": "The school was paid some thirty times as much per piece of land as the least-paid Hispanic homesteaders",
+  "verdict": "correct",
+  "evidence": "$225 per acre for the school against 'as little as seven dollars per acre': a ratio of about 32.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Acquiring_land_for_Los_Alamos_Laboratory",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "history.deep[0]",
+  "claim": "Bathtub Row houses; autumn 1945 water demand exceeded supply; on 19 December pipes laid above ground froze and tanker trucks brought water",
+  "verdict": "correct",
+  "evidence": "Project Y article: consumption exceeded supply in autumn 1945; 'On 19 December, pipes that had been laid above ground to save time in 1943 froze, cutting off the supply completely'; 15 tanker trucks.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Project_Y",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "history.deep[2]",
+  "claim": "First White Rock put up in 1949 for construction workers, closed and cleared by end of 1957; second begun in 1962",
+  "verdict": "correct",
+  "evidence": "Article: built from early 1949 with prefabs and dormitories, closed 30 September 1957 with remaining structures disposed of by year's end; second White Rock begun in 1962.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/White_Rock,_New_Mexico",
+  "fix": ""
+ },
+ {
+  "place": "los-alamos-pajarito-plateau-nm",
+  "field": "profile.deepSections[2]",
+  "claim": "15-16 January 1987 about 109 cm of snow in two days, about 1 m deep; 21 August 2011 about 48 mm; September 2013 about 179 mm in six days",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily: 55.9 + 53.3 cm with 101.6 cm depth on 16 Jan 1987; 48.0 mm on 2011-08-21; 179.1 mm over 10-15 Sept 2013.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "place.risks.flood.note",
+  "claim": "June 2010: Middle Fork peaked at about 2.3 m, about 0.3 m above flood stage, flooding homes in South Lander; Little Wind River passed its 1963 record",
+  "verdict": "correct",
+  "evidence": "NWS Riverton: peak 7.5 ft against a flood stage of 6.5 ft; Little Wind River 11.91 ft against the previous 10.85 ft of June 17, 1963; captions show residential flooding in South Lander.",
+  "sourceUrl": "https://www.weather.gov/riw/2010WindRiverBasinFlooding",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "place.risks.wildfire.note",
+  "claim": "Weiser Knoll Fire started beside Highway 28 southeast of Lander on 9 August 2026, burned nearly 6,500 ha, evacuation order for the Twin Creek drainage",
+  "verdict": "correct",
+  "evidence": "BLM: started Aug. 9 'adjacent to Wyoming Highway 28, approximately 10 miles southeast of Lander', 'nearly 16,000 acres' (6,475 ha). A second BLM page has the Twin Creek evacuation order.",
+  "sourceUrl": "https://www.blm.gov/announcement/public-asked-help-weiser-knoll-fire-investigation",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "place.risks.storm.note",
+  "claim": "148 km/h gust on 17 December 2025; 24 days that year with gusts above 80 km/h; about 131 cm of snow 21-23 April 1999; about 48 cm on 23 November 2023",
+  "verdict": "correct",
+  "evidence": "NWS summary: 92 mph on December 17 and 24 days with peak wind above 50 mph. GHCN-Daily: 14.0 + 72.6 + 44.7 cm in April 1999; 47.8 cm on 2023-11-23.",
+  "sourceUrl": "https://www.weather.gov/riw/Lander2025_AnnualSummary",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "history.deep[1]",
+  "claim": "Butch Cassidy arrested at Lander in 1894, served eighteen months of two years at Laramie, pardoned January 1896 by Governor Richards; Montpelier robbery 13 August 1896 with three others",
+  "verdict": "correct",
+  "evidence": "Article matches: arrested at Lander, eighteen months of a two-year sentence, January 1896 pardon, robbery with Lay, Logan and Bob Meeks.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Butch_Cassidy",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "River returns about 400 m down-canyon; dye tests show over two hours; more water comes out than went in",
+  "verdict": "correct",
+  "evidence": "'dye tests have shown that the water takes over 2 hours to make its 1/4-mile underground journey. Additionally, more water flows from the Rise than enters the cavern'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sinks_Canyon_State_Park",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "history.history[2]",
+  "claim": "Railway arrived 1 October 1906, was meant for the Pacific, line abandoned 1972; U.S. Steel mine near Atlantic City 1962-1983",
+  "verdict": "correct",
+  "evidence": "Lander article gives October 1, 1906, the intended line to Coos Bay or Eureka, the slogan, abandonment in 1972, and the mine opening in 1962 and ceasing by 1983.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lander,_Wyoming",
+  "fix": ""
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "place.summaryImmersive; history.immersive; profile.deepSections[0].paragraphs[2]",
+  "claim": "Snow lies on the ground for about 129 days a year",
+  "verdict": "framing",
+  "evidence": "129 is the Daymet modelled snowpack count. The Lander airport 1991-2020 normals give 98.8 days a year with 2.5 cm or more (ANN-SNWD-AVGNDS-GE001WI). That is a gap of about 30%, stated three times with no caveat, while the brief requires grid/station gaps above 15% to be explained. The Norfolk and Los Alamos files already do this.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024021.csv",
+  "fix": "In summaryImmersive and history.immersive replace 'and snow lies on the ground for about 129 days a year.' with 'and the airport has at least 2.5 cm of snow on the ground on about 99 days a year.' In deepSections[0].paragraphs[2] replace 'Snow lies on the ground for about 129 days in an average year,' with 'The airport has at least 2.5 cm of snow on the ground on about 99 days in an average year (1991–2020); the grid counts about 129 because it includes any modelled snow. Either way,'"
+ },
+ {
+  "place": "lander-sinks-canyon-wy",
+  "field": "history.immersive",
+  "claim": "history.immersive carries the profile's opening narrative",
+  "verdict": "framing",
+  "evidence": "The string is byte-identical to place.summaryImmersive, so a reader may meet the same paragraph twice. The finished example medford-or.json has no history.immersive field.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sinks_Canyon_State_Park",
+  "fix": "Delete the history.immersive key (it duplicates place.summaryImmersive word for word)."
+ },
+ {
+  "place": "mentone-al",
+  "field": "history.deep[2]",
+  "claim": "M4.6 earthquake at 3:59 on 29 April 2003, epicentre about 10 km south-southwest of Mentone, 9 m sinkhole northwest of Fort Payne, felt to southern Indiana",
+  "verdict": "correct",
+  "evidence": "Article gives time, magnitude, 29 ft sinkhole, damage area and Indiana. Epicentre 34.494, -85.629 computes to 10.1 km SSW of the town point.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2003_Alabama_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "25 killed by the EF5 on 27 April 2011, 31 in DeKalb County; a second EF4 crossed the north of the county and was photographed from Mentone north of Pisgah",
+  "verdict": "correct",
+  "evidence": "DeKalb County article: 31 deaths, 25 from the Rainsville tornado. Super Outbreak article: image 'EF4 intensity north of Pisgah, Alabama, seen from Mentone', track through Jackson and DeKalb counties. The Rainsville article itself says 35 killed, noting NCEI's count of 25.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2011_Super_Outbreak",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "history.history[1]-[2]",
+  "claim": "Caldwell built the hotel 1884-1887 by two springs, named after Menton; 27-room annex 1915; closed 1950, reopened 2001, burned 1 March 2014",
+  "verdict": "correct",
+  "evidence": "All dates, the 27 rooms, the springs' names and the electrical fire match.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mentone_Springs_Hotel",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "history.history[0]",
+  "claim": "1,103 people led by John Benge left on 3 October 1838; Fort Payne built near Willstown to hold Cherokee people",
+  "verdict": "correct",
+  "evidence": "'Benge departed with 1,103 Cherokee on October 3, 1838'; fort built about 1835 to intern Cherokee people.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Willstown_(Cherokee_town)",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "place.risks.flood.note / place.risks.drought.note",
+  "claim": "Valley Head had about 205 mm on 17 September 2004 and 183 mm on 21 September 2009; about 32 mm in September-October 2016 against 213 mm normal",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily USC00018469: 204.7 mm, 183.1 mm and 32.3 mm. Normals 119 + 94 = 213 mm.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00018469.csv",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "place.thingsToDo[3].note",
+  "claim": "River fed almost entirely by rain, usually runnable November to April, can run dry in severe drought; expert-only below the falls",
+  "verdict": "correct",
+  "evidence": "NPS: 'almost completely rain-fed river, with November through April being the typical portion of the year when rainfall makes the river navigable ... even dry in severe drought years'; below the falls 'for highly skilled kayakers only'.",
+  "sourceUrl": "https://www.nps.gov/liri/planyourvisit/things2do.htm",
+  "fix": ""
+ },
+ {
+  "place": "mentone-al",
+  "field": "history.deep[1]",
+  "claim": "Howard elected 1894, last Populist in Congress from Alabama, became a fascist after meeting Mussolini, co-edited The Awakener in 1934, died in Los Angeles December 1937",
+  "verdict": "correct",
+  "evidence": "All points match the article; death date 28 December 1937.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Milford_W._Howard",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "history.deep[0]",
+  "claim": "On 4 June 1914 Sibelius conducted the premiere of The Oceanides in the Music Shed with players from three orchestras, then sank into a chair, overcome",
+  "verdict": "correct",
+  "evidence": "Article confirms date, venue, national colours on the podium, New York Philharmonic, Metropolitan Opera and Boston Symphony players, and Stoeckel's account.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Oceanides",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "place.risks.flood.note",
+  "claim": "9-10 July 2023 storms washed out part of Route 272 and led to an emergency declaration; station 168 mm; 271 mm on 19 August 1955 is the record",
+  "verdict": "correct",
+  "evidence": "Wikipedia confirms the washout and declaration. GHCN-Daily USC00065445: 168.4 mm on 2023-07-10 and 271.0 mm on 1955-08-19, the file maximum.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/July_2023_Northeastern_United_States_floods",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "history.history[1]",
+  "claim": "1,803 people in 1860; railway to the New York border December 1871; steepest east-west grades; passenger trains ended 1927",
+  "verdict": "correct",
+  "evidence": "Census table: 1860 = 1803. Railway article: line completed December 21, 1871; 'steepest grades of the various east-west routes'; passenger service on this stretch ended in 1927. The 1938 Tariffville-East Canaan abandonment was not seen in the extract read.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Central_New_England_Railway",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "profile.deepSections[2].paragraphs[2]",
+  "claim": "Diane came within a week of Connie; Mad River up to 3 m deep through Winsted, buildings on one side of Main Street cleared; state's largest flood on record",
+  "verdict": "correct",
+  "evidence": "Winsted article: both storms within one week, up to 10 ft deep, all buildings on that side removed. Diane article: largest flood on record in the state's history.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winsted,_Connecticut",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "history.deep[2]",
+  "claim": "Dennis called the estate Tamarac, had Taylor build the bungalow in 1908, hosted Carnegie, Taft and Damrosch, and gave it to the state in 1935",
+  "verdict": "correct",
+  "evidence": "Article states each point ('Dennis gifted his estate to the state in 1935'). The same article gives his dates as 1850-1934, so the gift may have been a bequest; the text follows the source as written.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dennis_Hill_State_Park",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "place.whyDistinct",
+  "claim": "Valley station matches Norfolk's January low of -9.9 °C and its median last freeze (11 May) is eight days later than Norfolk's",
+  "verdict": "correct",
+  "evidence": "1991-2020 normals: January low -9.9 °C at both; last freeze 05/11 at Falls Village and 05/03 at Norfolk 2 SW. The stations compute to 12.3 km apart and 241 m different in elevation.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00062658.csv",
+  "fix": ""
+ },
+ {
+  "place": "norfolk-ct",
+  "field": "history.deep[1]",
+  "claim": "Haystack tower designed by Rossiter, built 1929 of dark granite quarried on site, given in memory of Carl Stoeckel, eight openings under a conical roof",
+  "verdict": "correct",
+  "evidence": "Article confirms architect, date, material, dedication and the eight openings.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Mountain_Tower",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "place.risks.coastal.note",
+  "claim": "Lewes gauge: 2.83 m on 23 January 2016, 2.80 m on 6 March 1962, 2.65 m in Sandy; street flooding begins near 1.95 m",
+  "verdict": "correct",
+  "evidence": "NWS table: 9.3 ft, 9.2 ft, 8.7 ft; at 6.4 ft flooding begins along Bay Avenue, Cedar Street, Pilottown Road and Savannah Road; major flooding at 8.0 ft.",
+  "sourceUrl": "https://www.weather.gov/media/phi/sussex.pdf",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "history.deep[1]",
+  "claim": "Braak capsized off Cape Henlopen in May 1798, drowning the captain, 35 crew and 12 Spanish prisoners; pilot Andrew Allen survived; hull raised 1986; helped bring about the 1987 Act",
+  "verdict": "correct",
+  "evidence": "All details match the article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/HMS_Braak_(1795)",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "history.history[1]",
+  "claim": "Plockhoy brought 41 settlers in 1663, sacked 1664; Maryland colonists burned a later village in 1673; Penn renamed town and county in 1682; county seat until 1791",
+  "verdict": "correct",
+  "evidence": "Plockhoy article: 1663, 41 settlers, sacked in the 1664 conquest. Lewes article: attacked and burned late December 1673; renamed by Penn; county seat until 1791, then Georgetown.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "place.risks.storm.note",
+  "claim": "Late August 2011 tornado linked to Irene damaged about 50 homes in Lewes and destroyed one",
+  "verdict": "correct",
+  "evidence": "'with a tornado in Lewes causing damage to about 50 homes and destroying one' (August 27-28, 2011).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Delaware_hurricanes",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "history.deep[0]",
+  "claim": "Breakwater begun 1828, first of its kind in the Western Hemisphere, too small; gap closed 1898; second, outer breakwater finished 1901",
+  "verdict": "correct",
+  "evidence": "Article gives work begun 1828, first of its kind in the hemisphere, up to 200 ships in storms, closure completed 1898, and the later project completed in 1901.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/National_Harbor_of_Refuge_and_Delaware_Breakwater_Harbor_Historic_District",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "history.deep[3]",
+  "claim": "Lighthouse built 1767-1769, storm damage 1920, abandoned 1924, fell 13 April 1926; sea mine found after Hurricane Hermine in 2016",
+  "verdict": "correct",
+  "evidence": "Cape Henlopen article lists construction 1767-9 and collapse on April 13, 1926; the state park article gives the 1920 storm damage and 1924 abandonment; the Fort Miles article gives the mine after Hermine.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Henlopen",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "profile.climateChange.resilienceNote",
+  "claim": "In December 2025 the board agreed to have Sussex County treat the town's wastewater because the plant is at risk of inundation by 2050",
+  "verdict": "correct",
+  "evidence": "Search snippets only (not opened): the Board approved an agreement on Dec. 10, 2025; the plan was prompted by predictions that sea-level rise will inundate the plant by 2050.",
+  "sourceUrl": "https://www.capegazette.com/node/299239",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "profile.climateChange.resilienceNote",
+  "claim": "The Cape Gazette reports that the town moved its wells inland after salt water became a problem in 1955",
+  "verdict": "unverifiable",
+  "evidence": "One search returned nothing on the 1955 wells, and capegazette.com is not on the list of hosts that can be fetched directly. The text attributes the claim and the citation is labelled '(search result)', so no change is needed on this evidence.",
+  "sourceUrl": "https://www.capegazette.com/node/175684",
+  "fix": ""
+ },
+ {
+  "place": "lewes-de",
+  "field": "place.risks.drought.note",
+  "claim": "Only about 0.3 mm in October 2024 and nothing from 3 October to 9 November",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily USC00075320: 0.3 mm on 2024-10-02, next measurable rain 8.1 mm on 2024-11-10. The 'driest October in its record' ranking was not recomputed.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00075320.csv",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "place.risks.flood.note / deepSections[1].paragraphs[0]",
+  "claim": "The Clayton gauge read 324 mm on 17 September 2004 (Ivan), nine days after 203 mm from Frances; September 2004 totalled about 660 mm; 324 mm is the highest daily total in the record from 1893; Helene brought about 299 mm on 26–27 September 2024.",
+  "verdict": "correct",
+  "evidence": "Recomputed from the daily file: 203.2 mm on 2004-09-08, 323.9 mm on 2004-09-17 (highest unflagged value), September 2004 total 662.4 mm, 110.0 + 188.7 = 298.7 mm on 26–27 Sept 2024. File starts 1893-10-01.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00091982.csv",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "place.risks.storm.note / deepSections[1].paragraphs[2]",
+  "claim": "On 27 April 2011 a tornado crossed Lake Burton at EF3 strength, destroyed large homes, damaged roofs and lifted near Mountain City; it was the county's first recorded tornado of that strength.",
+  "verdict": "correct",
+  "evidence": "Page: crossed Lake Burton 'strengthening to EF3 intensity', several large lake homes 'completely destroyed', lifted on the north side of Mountain City, 'the first F3/EF3 tornado in the county's recorded history'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tornadoes_in_the_2011_Super_Outbreak",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "place.risks.wildfire.note",
+  "claim": "The Rock Mountain Fire, reported as human-caused, began on 9 November 2016 near Tallulah River Road and grew to about 10,000 ha.",
+  "verdict": "correct",
+  "evidence": "Search snippets only: AJC gives the 9 November start near Tallulah River Road and an official saying it was deliberately set; the final progression map gives 24,725 acres (about 10,006 ha). Wikipedia's 4,250 ha is an earlier, smaller figure.",
+  "sourceUrl": "https://ftp.wildfire.gov/public/incident_specific_data/southern/Georgia/2016RockMountain/GIS/PRODUCTS/20161205/progression_FINAL_archE_port_RockMtn_GACHF160079.pdf",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "history.history[1]",
+  "claim": "Trains reached Tallulah Falls in 1882; seventeen hotels and boarding houses at one time; line extended to Clayton in 1904 and Franklin in 1907; last train 25 March 1961.",
+  "verdict": "correct",
+  "evidence": "The railway article gives 1882, 'seventeen hotels and boarding...', Franklin in June 1907 and the final run on 25 March 1961; the Clayton article gives completion to Clayton in 1904 (tagged citation needed), consistent with the state line being reached early in 1904.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tallulah_Falls_Railway",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "history.deep[2]",
+  "claim": "On 18 July 1970 Karl Wallenda, 65, crossed Tallulah Gorge before an estimated 30,000 people with two headstands; second man to do it after Professor Bachman in 1883; one tower lies on its side for safety.",
+  "verdict": "correct",
+  "evidence": "Tallulah Gorge article: 'second man to walk across the gorge', Bachman 1883 as a publicity stunt for a local hotel, northern tower toppled for safety. Wallenda article: 30,000 people, two headstands, quarter-mile gap.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tallulah_Gorge",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "history.history[0]",
+  "claim": "Stikayi stood on Stekoa Creek, probably southeast of present Clayton; Chicherohe on Warwoman Creek was destroyed in the Revolutionary War; Bartram passed in May 1775; county created 21 December 1819.",
+  "verdict": "correct",
+  "evidence": "All four statements are in the Rabun County article in the same terms.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rabun_County,_Georgia",
+  "fix": ""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "profile.deepSections[2].paragraphs[1]",
+  "claim": "Snow lies on the ground on about 11 days a year in Clayton and about 37 in Highlands.",
+  "verdict": "wrong",
+  "evidence": "These are unattributed grid values that the stations contradict. The 1991–2020 normals give 1.2 days a year with 2.5 cm or more on the ground at Clayton and 7.4 at Highlands; the 1996–2025 daily files give about 2 and 6. Eleven days of cover also sits badly with the profile's own 6 cm of snow a year.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00091982.csv",
+  "fix": "Replace \"snow lies on the ground on about 11 days a year in Clayton and about 37 in Highlands.\" with \"the Clayton station has about one day a year with 2.5 cm or more of snow on the ground, and the Highlands station about seven (1991–2020 normals).\""
+ },
+ {
+  "place": "clayton-ga",
+  "field": "place.nearbyContrasts[0].note",
+  "claim": "At Highlands snow lies on the ground on about 37 days against 11.",
+  "verdict": "wrong",
+  "evidence": "Same grid artefact. The Highlands station (1,173.5 m) normals give 7.4 days a year with 2.5 cm or more on the ground; Clayton's give 1.2.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00314055.csv",
+  "fix": "Replace \"and snow lies on the ground on about 37 days against 11.\" with \"and the station there has about seven days a year with 2.5 cm or more of snow on the ground, against about one at Clayton's (1991–2020 normals).\""
+ },
+ {
+  "place": "galena-il",
+  "field": "place.risks.flood.note / deepSections[1].paragraphs[1]",
+  "claim": "The Galena observer measured 341.6 mm in the 24 hours to 7 a.m. on 28 July 2011, the largest daily total in a record beginning 1895; Dubuque's airport broke its own 24-hour record in the same storm.",
+  "verdict": "correct",
+  "evidence": "NWS lists Galena 13.45 in for the 24 hours ending 7 am on 7/28 and a new Dubuque 24-hour record of 10.62 in (previous 8.96). The daily file's highest total is 341.6 mm on 2011-07-28; the file starts 1895-08-01.",
+  "sourceUrl": "https://www.weather.gov/dvn/072711_dubuqueflashflood",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "profile.deepSections[1].paragraphs[2] / place.risks.storm.note",
+  "claim": "On 17 April 2026 Davis Creek rose about 1.8 m above normal and ran across the road near Fourth Street, while an EF1 tornado began just east of The Galena Territory and tracked about 6 km.",
+  "verdict": "correct",
+  "evidence": "NWS report at 3:45 PM: Davis Creek 'out of its banks near 4th and Blackjack Road. 6 feet higher than normal. water running across the road.' EF1 'begun just east of the Galena Territories', 3.7 mile path. Hail of 1.50 in was reported near Galena.",
+  "sourceUrl": "https://www.weather.gov/dvn/summary_041726",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "place.liveSignals.note",
+  "claim": "Dubuque's airport lost its last scheduled flights in January 2026, when the city ended the Chicago service; travellers use Cedar Rapids, Madison or the Quad Cities.",
+  "verdict": "correct",
+  "evidence": "The City Council voted on 15 December 2025 to end the Denver Air agreement effective 15 January 2026, leaving no scheduled service; the same three alternative airports are named.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dubuque_Regional_Airport",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "The Bautsch mine in Rice Township worked lead and zinc from 1946 to 1975; waste eroded toward homes, woods and Smallpox Creek; listed on the NPL in 2012; soil removal proposed in 2019.",
+  "verdict": "correct",
+  "evidence": "The EPA 2019 release gives 1946–1975, tailings moving toward residential properties, wooded areas and Smallpox Creek, and NPL listing in 2012. The EPA release of 14 March 2012 places the mine in Rice Township.",
+  "sourceUrl": "https://www.epa.gov/newsreleases/epa-begins-public-comment-period-proposed-soil-cleanup-plan-bautsch-gray-mine",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "history.deep[2]",
+  "claim": "Ely S. Parker came to Galena supervising government projects, befriended Grant, wrote out the Appomattox documents, became the first Native American Commissioner of Indian Affairs in 1869 and resigned in 1871 although a House committee had cleared him of significant wrongdoing.",
+  "verdict": "correct",
+  "evidence": "Each point is in the article, including 'cleared of any significant wrongdoing by the House Committee on Appropriations' and resignation in 1871.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ely_S._Parker",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "history.history[1] and [2]",
+  "claim": "Fires in the 1850s led the city to ban new wooden buildings; preservation ordinance in 1965; historic district listed in 1969; the county produced about 80 percent of US lead by 1845.",
+  "verdict": "correct",
+  "evidence": "The Historic District article states the 1850s fires, the ban on new wooden construction, the 1965 ordinance and the 1969 listing. The Galena article gives 80 percent of US lead for Jo Daviess County by 1845.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Galena_Historic_District",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "history.deep[3]",
+  "claim": "The river has officially been the Fever River in Wisconsin since 1992; 'Riviere au Feve' meant river of the bean; a town meeting is said to have chosen Galena over Jackson, Harrison and Jo Daviess.",
+  "verdict": "correct",
+  "evidence": "The Fever River article says it has been officially named 'Fever River' in Wisconsin since 14 May 1992 (Act 284). The bean etymology and the rejected names appear in the Galena River and Galena articles.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fever_River",
+  "fix": ""
+ },
+ {
+  "place": "galena-il",
+  "field": "reliefContext, nearbyContrasts, settlementsWithinZone, thingsToDo",
+  "claim": "Distances: Charles Mound 18 km ENE, Dubuque 26 km WNW, Elizabeth 19 km SE, Apple River Fort 21 km ESE, Hanover 22 km SE, Viroqua 132 km NNW, Stockton 36 km E, Apple River Canyon 31 km E.",
+  "verdict": "correct",
+  "evidence": "Recomputed great-circle from published coordinates: 18.4 km/058°, 25.9/291°, 19.3/125°, 20.7/122°, 22.2/144°, 132.2/344°, 36.1/101°, 31.1/084°. All match.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Mound",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "place.risks.storm.note",
+  "claim": "On 31 October 2014 a gale gusted to about 108 km/h just off Michigan City and raised waves of about 6.6 m at a mid-lake buoy; about 39 cm of snow fell at Indiana Dunes on 2 February 2011.",
+  "verdict": "correct",
+  "evidence": "NWS Chicago: 67 mph 3 WNW Michigan City at 11 AM, and 21.7 ft at the south buoy. The daily file shows 391 mm of snow on 2011-02-02.",
+  "sourceUrl": "https://www.weather.gov/lot/2014oct31",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "place.risks.wildfire.note",
+  "claim": "The fall 2026 burn plan listed about 134 ha at Derby Ditch, next to Beverly Shores, mainly for habitat, and 31 ha around Dunewood Campground to cut the summer wildfire threat.",
+  "verdict": "correct",
+  "evidence": "NPS: about 331 acres 'for natural resources restoration adjacent to Beverly Shores in the Derby Ditch prescribed fire'; 77 acres around Dunewood Campground, which 'reduces the threat of wildfires during the summer'.",
+  "sourceUrl": "https://www.nps.gov/indu/learn/news/four-prescribed-fires-fall-2026.htm",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "history.deep[0]",
+  "claim": "Four of the World's Fair houses crossed the lake by barge; the Cypress Log Cabin was taken apart and came by truck; the Rostone cladding failed by the 1950s; the House of Tomorrow awaits restoration.",
+  "verdict": "correct",
+  "evidence": "The Rostone, corrugated steel, flamingo pink and restoration details are on the opened Wikipedia page. The barge and truck split is from a search snippet of the NPS district page: four by barge in 1935, the cabin 'dismantled at the fair and moved by truck'.",
+  "sourceUrl": "https://www.nps.gov/places/century-of-progress-district.htm",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "history.history[1]",
+  "claim": "The Bartlett Company bought about 1,500 ha in 1927; Robert Bartlett took over in 1933, named the place for his daughter Beverly, and added roads, a school, a golf course and a hotel; incorporated 1947.",
+  "verdict": "correct",
+  "evidence": "The article gives 3,600 acres (1,500 ha) in 1927, Robert's 1933 purchase, naming after his daughter Beverly, the same four additions, and incorporation in 1947.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Lake Michigan reached its record level in October 1986, fell to a record low in January 2013, then rose more than 1.8 m to new monthly highs in 2020.",
+  "verdict": "correct",
+  "evidence": "The article gives the October 1986 highest level, the January 2013 all-time low, a rise of 'more than 6 feet (1.8 meters)', and monthly high records broken for several months in a row in 2020.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Michigan",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "profile.deepSections[3].paragraphs[1]",
+  "claim": "The South Shore Line gained a second track here in October 2023, but the station is still a flag stop, used by an average of 47 passengers a weekday in 2019.",
+  "verdict": "correct",
+  "evidence": "The station article lists it as a flag stop with 47 average weekday riders in 2019, and says the rebuilt platforms with the second track reopened in October. The South Shore Line article gives service between Dune Park and Carroll Avenue resuming on 25 October 2023.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores_station",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "history.deep[3]",
+  "claim": "The Hoosier Slide stood about 61 m tall, was mined from 1890 for iron-rich sand used in Ball jars and Hemingray insulators, and was gone by 1920.",
+  "verdict": "correct",
+  "evidence": "The article states 200 feet (61 m), mining from 1890, pale blue glass for Ball and Hemingray, and complete disappearance by 1920.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hoosier_Slide",
+  "fix": ""
+ },
+ {
+  "place": "beverly-shores-in",
+  "field": "place.risks.coastal.note / deepSections[2].paragraphs[0]",
+  "claim": "In December 2019 the Park Service and the town placed sand-filled barriers after storm waves removed the dunes protecting the Lake View parking area and part of Lake Front Drive.",
+  "verdict": "unverifiable",
+  "evidence": "The cited NPS page returned a 504 timeout on every attempt during this audit, and one web search found no mention of the event. Nothing contradicts the claim. Reopen the page when nps.gov responds.",
+  "sourceUrl": "https://www.nps.gov/indu/learn/news/npsworklakefrontdrive.htm",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "place.risks.flood.note",
+  "claim": "The Youghiogheny at Oakland peaked in November 1985 just below its 1941 record.",
+  "verdict": "correct",
+  "evidence": "The article says the river's peak at Oakland was 'just below the record set in 1941'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1985_Election_Day_floods",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "place.risks.storm.note",
+  "claim": "Sandy left about 61 cm on the ground at the station by 31 October 2012 and cut power to about 80% of the county; January 2016 brought about 93 cm in two days; hail about 5 cm across fell between McHenry and Bittinger on 7 August 2023; an F3 tornado killed one in Loch Lynn Heights on 19 May 1967.",
+  "verdict": "correct",
+  "evidence": "Daily file: snow depth 610 mm on 2012-10-31; 419 + 508 = 927 mm on 23–24 January 2016. The Sandy article gives eighty percent of the county without power. Storm Data gives two-inch hail between McHenry and Bittinger. The Loch Lynn Heights article gives the F3 tornado with one death.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "experience.texture / deepSections[0].paragraphs[2]",
+  "claim": "Snow totals were about 523 cm in 1995–96 and 93 cm in 2019–20; the twelve winters 2014–15 to 2025–26 each add up to about 84–246 cm.",
+  "verdict": "correct",
+  "evidence": "Recomputed July–June sums: 523.2 cm (1995–96), 92.7 cm (2019–20); the twelve winters range from 83.6 cm (2020–21, 4 days missing) to 246.1 cm (2025–26).",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "history.deep[0]",
+  "claim": "The Clevelands married on 2 June 1886 and honeymooned at Deer Park, where reporters intruded; Grant, Garfield, Cleveland and Harrison attended St. Matthew's; the hotel closed after the Depression began and was razed in 1944.",
+  "verdict": "correct",
+  "evidence": "Supported by the Frances Cleveland, Oakland and Deer Park Hotel articles. The published Deer Park coordinates are 6.9 km from the Oakland point.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Deer_Park_Hotel",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "history.deep[3]",
+  "claim": "Damming of Deep Creek began in 1923, the power plant started on 26 May 1925, and the state bought the lake from the Pennsylvania Electric Company in 2000.",
+  "verdict": "correct",
+  "evidence": "The article states each of these dates and the seller.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Creek_Lake",
+  "fix": ""
+ },
+ {
+  "place": "oakland-md",
+  "field": "history.deep[1]",
+  "claim": "In the summers of 1918 and 1921 Henry Ford, Thomas Edison, Harvey Firestone and the naturalist John Burroughs camped at Muddy Creek Falls.",
+  "verdict": "framing",
+  "evidence": "The Swallow Falls article lists the four men with both summers, but John Burroughs died on 29 March 1921, so he cannot have been at the 1921 camp. The text reads as if he were at both.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/John_Burroughs",
+  "fix": "Replace \"In the summers of 1918 and 1921 Henry Ford, Thomas Edison, Harvey Firestone and the naturalist John Burroughs were among the visitors to the woods north of town, camping at Muddy Creek Falls.\" with \"In the summers of 1918 and 1921 Henry Ford, Thomas Edison and Harvey Firestone were among the visitors to the woods north of town, camping at Muddy Creek Falls. The naturalist John Burroughs, who died in March 1921, is also named among the campers.\""
+ },
+ {
+  "place": "oakland-md",
+  "field": "experience.feel",
+  "claim": "Snow lies on the ground on about 119 days a year.",
+  "verdict": "wrong",
+  "evidence": "This is an unattributed grid value that the station 0.4 km away does not support. In its daily file, November–April snow-depth records are nearly complete for 2008–2025 and show 2.5 cm or more on about 42 days a year, ranging from 7 (2020) to 74 (2010). The Galena profile already rejects the grid's snow cover for the same reason.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+  "fix": "Replace \"Snow lies on the ground on about 119 days a year,\" with \"The station records 2.5 cm or more of snow on the ground on about 42 days a year (2008–2025),\""
+ },
+ {
+  "place": "oakland-md",
+  "field": "place.nearbyContrasts[0].note",
+  "claim": "Canaan Valley has snow on the ground on about 140 days against 119.",
+  "verdict": "wrong",
+  "evidence": "The Oakland figure of 119 is the same grid value; the station shows about 42 days a year with 2.5 cm or more. The Canaan Valley figure appears to come from the same grid; no Canaan station was checked here, so the comparison is best dropped.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+  "fix": "Replace \"with about 146 frost-free days against 161, about 1,529 mm of precipitation a year against 1,412 mm, and snow on the ground on about 140 days against 119.\" with \"with about 146 frost-free days against 161 and about 1,529 mm of precipitation a year against 1,412 mm.\""
+ },
+ {
+  "place": "oakland-md",
+  "field": "place.nearbyContrasts[1].note",
+  "claim": "Morgantown has snow on the ground on about half as many days.",
+  "verdict": "framing",
+  "evidence": "The ratio appears to rest on the same grid snow-cover series, which overstates cover at Oakland almost threefold against the station. No Morgantown station figure was checked here, so the ratio is unsupported and not shown to be false.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00186620.csv",
+  "fix": "Replace \"about 185 frost-free days rather than 161, and snow on the ground on about half as many days.\" with \"and about 185 frost-free days rather than 161.\""
+ }
+]

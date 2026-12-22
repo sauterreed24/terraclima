@@ -104,7 +104,9 @@ You did not write this and you do not trust it. Work from the file, not the writ
 
 ## After a batch (the owner)
 
-1. Decide the flags; record them in `data/corpus/review-flags.json`.
+1. `python3 scripts/corpus/split-batch-report.py` on the batch report, then `scripts/corpus/finish-workflow.js`: a second
+   pass applies the audit fixes, settles the flags and rechecks the 25–30 riskiest claims of each place (in round 31
+   about 1 in 20 audited claims was still wrong before this pass). Record what it leaves open in `data/corpus/review-flags.json`.
 2. `npm run corpus:build`
 3. `npx tsx scripts/research/bootstrap-research-layer.ts --add=<ids>` then
    `npx tsx scripts/research/build-citations-overlay.ts` and `npm run corpus:build` again
