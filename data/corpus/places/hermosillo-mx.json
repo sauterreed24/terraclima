@@ -24,7 +24,7 @@
    "hurricane-track"
   ],
   "summaryShort": "Sonora’s desert capital, where the average year brings about 160 days above 35 °C, a July-to-September monsoon, almost no frost, and a water supply under strain.",
-  "summaryImmersive": "In June the afternoon average in Hermosillo is close to 40 °C and the rain has been gone for months. The city lies on a desert plain about 100 km inland from the Gulf of California, and about 160 days a year pass 35 °C. In July moisture arrives with the monsoon: July to September brings about three-quarters of the year’s 309 mm of rain, in storms that can flood streets. Nights then stay near 26 °C. Winter is the comfortable half of the bargain, with afternoons near 25 °C, nights near 11 °C and hardly any frost. This is a working state capital, with hospitals, a large university, car manufacturing and an airport on its western side. The two things to weigh are heat, which killed people here in 2023 and 2025, and water: in February 2025 both reservoirs near the city were reported dry.",
+  "summaryImmersive": "In June the afternoon average in Hermosillo is close to 40 °C and the rain has been gone for months. The city lies on a desert plain about 100 km inland from the Gulf of California, and about 160 days a year pass 35 °C. In July moisture arrives with the monsoon: July to September brings about three-quarters of the year’s 370 mm of rain, in storms that can flood streets. Nights then stay near 26 °C. Winter is the comfortable half of the bargain, with afternoons near 25 °C, nights near 11 °C and hardly any frost. This is a working state capital, with hospitals, a large university, car manufacturing and an airport on its western side. The two things to weigh are heat, which killed people here in 2023 and 2025, and water: in February 2025 both reservoirs near the city were reported dry.",
   "whyDistinct": "Hermosillo is low, southerly and inland all at once. At about 200 m and 29° north it misses the hard winter nights of Tucson, about 350 km north at 728 m: January nights average about 11 °C here and 3.5 °C there. It is also far enough from the Gulf of California for afternoons to heat fully, yet the Gulf supplies much of the low-level moisture that feeds the summer storms over Sonora. The result is a desert with a real rainy season, a very hot early summer and a winter in which frost is rare.",
   "climate": {
    "tempHighC": [
@@ -297,10 +297,10 @@
  "experience": {
   "feel": "Heat sets the timetable. From June to August afternoons average about 39 °C and nights about 25 °C, so errands move to early morning and evening; from December to February the same streets have afternoons near 25 °C and nights near 11 °C.",
   "seasons": {
-   "winter": "Afternoons average about 25 °C and nights about 11 °C. About 28 mm of rain falls from December to February and frost is rare: the corrected record averages less than one frost night a year.",
-   "spring": "The dry season at its driest: about 9 mm of rain from March to May. Afternoons climb from about 30 °C in March to 36 °C in May, while humidity falls to about 26%. Desert ironwood flowers from late April or May into June.",
-   "summer": "June is the hottest month, still nearly rainless, with afternoons near 40 °C. In July the monsoon lifts rain to about 78 mm and nights to 26 °C, and by August average humidity is about 57%, so the heat grows heavier as it eases slightly.",
-   "autumn": "September is still summer: afternoons near 38 °C, nights near 25 °C and about 74 mm of rain. October afternoons average 34 °C, and November brings the change, with afternoons near 29 °C and nights near 16 °C."
+   "winter": "Afternoons average about 25 °C and nights about 11 °C. About 34 mm of rain falls from December to February and frost is rare: the corrected record averages less than one frost night a year.",
+   "spring": "The dry season at its driest: about 12 mm of rain from March to May. Afternoons climb from about 30 °C in March to 36 °C in May, while humidity falls to about 27%. Desert ironwood flowers from late April or May into June.",
+   "summer": "June is the hottest month, still nearly rainless, with afternoons near 40 °C. In July the monsoon lifts rain to about 97 mm and nights to 26 °C, and by August average humidity is about 54%, so the heat grows heavier as it eases slightly.",
+   "autumn": "September is still summer: afternoons near 38 °C, nights near 25 °C and about 82 mm of rain. October afternoons average 34 °C, and November brings the change, with afternoons near 29 °C and nights near 16 °C."
   },
   "travelerFit": "Come between November and March for the museums, the plaza, hill walks and street food, and use the city as the base for Bahía de Kino, La Pintada and the Sonora River towns. Summer visits need an indoor plan for the afternoon.",
   "residentFit": "It suits people whose work is in state government, health, the university or manufacturing and who want full city services with mild winters. Budget for cooling through about half the year and ask how water reaches a house, and how often it is interrupted, before signing.",
@@ -309,7 +309,7 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to station Hermosillo II (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to station Hermosillo II (generated climate record)",
     "kind": "daymet",
     "note": "Corrected to GHCN-Daily MXN00026139 (1.3 km, 22 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
@@ -529,7 +529,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:HMO_(26944081661).jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the SMN station Hermosillo II (1.3 km away, 22 overlapping years). It is a city station with much warmer nights than the raw grid. Rain is less settled: the grid gives about 309 mm a year, while the same station’s 1991–2020 normal is 389 mm, about 26% more, partly because that period includes the wet early 1990s and partly because isolated storms differ over short distances. The Köppen code BWh holds for both, but the station sits almost on the line with BSh. The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected grid’s 5 °C lies just inside 11a. Scores, risk levels, soil drainage and pH are editorial. Reports disagree on how much of the city’s water each source supplies. The recent water-supply, heat-death, 2021 flood and housing details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected month by month to the SMN station Hermosillo II (1.3 km away, 22 overlapping years). It is a city station with much warmer nights than the raw grid. The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh. The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected grid’s 5 °C lies just inside 11a. Scores, risk levels, soil drainage and pH are editorial. Reports disagree on how much of the city’s water each source supplies. The recent water-supply, heat-death, 2021 flood and housing details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "National projections put Mexico about 1.1–3.0 °C warmer by 2060. In a city that already averages about 160 days above 35 °C, that points to a longer season in which outdoor work and unpowered homes are dangerous. No projection made for Hermosillo itself is used here.",
    "outlook2100": "By 2090 the national range is about 1.3–4.8 °C of warming, with rainfall for the country down by about 3–15%. For Hermosillo, hotter summers and less reliable reservoir inflow would both raise the cost of water and cooling; the local size of the change is not known here.",
@@ -547,7 +547,7 @@
     {
      "variable": "Annual rain",
      "direction": "down",
-     "note": "The 1996–2025 mean is about 6.9% below the 1991–2020 mean; the earlier period includes wet years in the early 1990s, so this is not proof of a trend."
+     "note": "The 1996–2025 mean is about 5% below the 1991–2020 mean; the earlier period includes wet years in the early 1990s, so this is not proof of a trend."
     },
     {
      "variable": "Coastal groundwater",
@@ -571,8 +571,8 @@
     "id": "monsoon-and-cyclones",
     "title": "Monsoon storms and Pacific cyclones",
     "paragraphs": [
-     "The North American monsoon turns the winds around in early summer. Pulses of low-level moisture come up from the Gulf of California and the eastern Pacific, and daytime heating builds them into late-afternoon thunderstorms. In Hermosillo rain jumps from about 7 mm in June to about 78 mm in July and 84 mm in August, and average humidity rises from about 33% to 57%.",
-     "The storms are few and uneven. The city station counts about 37 days with rain in a year, about 24 of them from July to September (1991–2020). It also averages 389 mm a year against 309 mm in the grid record, a gap of about 26%. Different years and the patchiness of storms explain some of it, so one figure should not be read as exact for one street.",
+     "The North American monsoon turns the winds around in early summer. Pulses of low-level moisture come up from the Gulf of California and the eastern Pacific, and daytime heating builds them into late-afternoon thunderstorms. In Hermosillo rain jumps from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 34% in June to 54% in August.",
+     "The storms are few and uneven. The city station counts about 37 days with rain in a year, about 24 of them from July to September (1991–2020). It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
      "The extremes come from single days, some of them tied to tropical cyclones. On 23 August 1992, as Hurricane Lester approached, the station measured 142 mm; flooding west of the city destroyed whole communities and covered a large highway. The station’s wettest day of 1991–2020 was 11 November 1994, with 152.6 mm. In July 2021 a storm in the city left two people dead."
     ]
    },
@@ -588,14 +588,14 @@
   ]
  },
  "history": {
-  "why": "Hermosillo is where a river leaves the hills and meets the desert plain. The Sonora and San Miguel rivers gave farmers irrigable ground, and the open country around it linked the port of Guaymas with the north. The climate is set by low ground, 29° north and about 100 km of land between the city and the Gulf of California: June afternoons average about 40 °C, January nights about 11 °C. The summer monsoon supplies about three-quarters of the 309 mm of yearly rain, and winters are nearly free of frost. That mix allows citrus, grapes and winter crops, but only with stored or pumped water, and the city has now grown past what its own river can provide.",
+  "why": "Hermosillo is where a river leaves the hills and meets the desert plain. The Sonora and San Miguel rivers gave farmers irrigable ground, and the open country around it linked the port of Guaymas with the north. The climate is set by low ground, 29° north and about 100 km of land between the city and the Gulf of California: June afternoons average about 40 °C, January nights about 11 °C. The summer monsoon supplies about three-quarters of the 370 mm of yearly rain, and winters are nearly free of frost. That mix allows citrus, grapes and winter crops, but only with stored or pumped water, and the city has now grown past what its own river can provide.",
   "immersive": "From the lookout on Cerro de la Campana the city spreads flat in every direction until the desert takes over, with jagged hills beyond. Mesquite, palo verde and desert ironwood fill the ground between farms and suburbs. For months the sky gives nothing: the average year has a dry spell of about 130 days. Then July brings afternoon cloud, sticky evenings and storms that turn streets into channels. By December the plazas are easy places again, with afternoons near 25 °C.",
   "feel": "Hermosillo is a large, practical desert city: state offices, a university of about 30,000 students across its campuses, car and electronics plants, and street stands selling carne asada and hot dogs. From May to October the hours around midday are for indoors. From November to March, when afternoons average about 25–30 °C, life moves back outdoors.",
   "seasons": {
-   "winter": "Afternoons near 25 °C and nights near 11 °C from December to February, with about 28 mm of rain in the whole season. This is the time for hill walks, baseball and long meals outside, with a jacket after dark.",
-   "spring": "Three dry months with about 9 mm of rain between them. March afternoons near 30 °C are pleasant; by May they average 36 °C and the desert is waiting for July.",
-   "summer": "Afternoons average about 39 °C and nights about 25 °C. June is hot and dry; July and August bring about 162 mm of rain between them, much of it in short, hard storms.",
-   "autumn": "September keeps the summer’s heat and its storms, with about 74 mm of rain. October is still hot at about 34 °C by day, and by November nights fall to about 16 °C."
+   "winter": "Afternoons near 25 °C and nights near 11 °C from December to February, with about 34 mm of rain in the whole season. This is the time for hill walks, baseball and long meals outside, with a jacket after dark.",
+   "spring": "Three dry months with about 12 mm of rain between them. March afternoons near 30 °C are pleasant; by May they average 36 °C and the desert is waiting for July.",
+   "summer": "Afternoons average about 39 °C and nights about 25 °C. June is hot and dry; July and August bring about 201 mm of rain between them, much of it in short, hard storms.",
+   "autumn": "September keeps the summer’s heat and its storms, with about 82 mm of rain. October is still hot at about 34 °C by day, and by November nights fall to about 16 °C."
   },
   "residentFit": "It suits people drawn by government, medical, university or factory work who like dry warmth and mild winters, and who accept cooling costs, summer indoors and an uncertain water supply as part of the arrangement.",
   "contrasts": [
@@ -631,18 +631,18 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 160 days above 35 °C and 309 mm of rain a year",
+    "claim": "About 160 days above 35 °C and 370 mm of rain a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 308.7; daysAbove35C 160.4; nightsAbove20C 161.4",
+    "quote": "annual precipMm 370.1; daysAbove35C 160.4; nightsAbove20C 161.4",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter 25/11 °C, summer 39/25 °C, March–May rain about 9 mm",
+    "claim": "Winter 25/11 °C, summer 39/25 °C, March–May rain about 12 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 25.5, meanLowC 11.5; summer meanHighC 39.2, meanLowC 25.5; spring precipMm 9.4",
+    "quote": "winter meanHighC 25.5, meanLowC 11.5; summer meanHighC 39.2, meanLowC 25.5; spring precipMm 11.7",
     "via": "datasheet"
    },
    {
@@ -650,15 +650,15 @@
     "claim": "Coldest night of an average year about 5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 0.8; coldestNightOfAnAverageYearC 5; longestDrySpellDays 129.9",
+    "quote": "frostDays 0.8; coldestNightOfAnAverageYearC 5; longestDrySpellDays 129.7",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons +0.3 °C, January nights +0.4 °C, rain −6.9%",
+    "claim": "Summer afternoons +0.3 °C, January nights +0.4 °C, rain −5.3%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.3; janLowDeltaC 0.4; annualPrecipDeltaPct -6.9",
+    "quote": "jjaHighDeltaC 0.3; janLowDeltaC 0.4; annualPrecipDeltaPct -5.3",
     "via": "datasheet"
    },
    {
@@ -1000,6 +1000,114 @@
     "was": "10b",
     "now": "10b equiv.",
     "why": "Same labelled estimate in both fields."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "309 mm of rain",
+    "now": "370 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "About 28 mm",
+    "now": "About 34 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 9 mm of rain",
+    "now": "about 12 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "humidity falls to about 26%",
+    "now": "humidity falls to about 27%",
+    "why": "Humidity is now corrected to the airport station."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "rain to about 78 mm",
+    "now": "rain to about 97 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "average humidity is about 57%",
+    "now": "average humidity is about 54%",
+    "why": "Humidity is now corrected to the airport station."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 74 mm of rain",
+    "now": "about 82 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to station",
+    "now": "temperature and rain corrected to station",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature corrected to the SMN station",
+    "now": "with temperature and rain corrected month by month to the SMN station",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is less settled: the grid gives about 309 mm a year, while the same station’s 1991–2020 normal is 389 mm, about 26% more, partly because that period includes the wet early 1990s and partly because isolated storms differ over short distances. The Köppen code BWh holds for both, but the station sits almost on the line with BSh.",
+    "now": "The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "about 6.9% below",
+    "now": "about 5% below",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "from about 7 mm in June to about 78 mm in July and 84 mm in August, and average humidity rises from about 33% to 57%.",
+    "now": "from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 34% in June to 54% in August.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "It also averages 389 mm a year against 309 mm in the grid record, a gap of about 26%. Different years and the patchiness of storms explain some of it, so one figure should not be read as exact for one street.",
+    "now": "It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.why",
+    "was": "309 mm",
+    "now": "370 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 28 mm",
+    "now": "about 34 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 9 mm",
+    "now": "about 12 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 162 mm",
+    "now": "about 201 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 74 mm",
+    "now": "about 82 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
    }
   ],
   "removed": [

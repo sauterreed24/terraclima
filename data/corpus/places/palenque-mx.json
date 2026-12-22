@@ -23,7 +23,7 @@
    "orographic-lift"
   ],
   "summaryShort": "Hot, wet town on the edge of the Gulf plain below the Chiapas mountains, with a Maya city in rainforest at the first hills about 7 km away.",
-  "summaryImmersive": "Palenque is a working town of 51,797 people (2020) on low ground at an elevation of about 60 m, where the Gulf plain meets the Chiapas mountains. The Maya ruins that share its name stand about 7.4 km west-southwest, a little higher, where springs run out of forested limestone hills. It is hot and humid all year: afternoons average about 30 °C in winter and 35.3 °C in May, and May nights stay near 23 °C. The climate record gives about 2,350 mm of rain a year, and the town’s own gauge averaged about 2,150 mm. September is the wettest month; March and April are among the least rainy, and hot. Farming, tourism and commerce carry the economy, and the municipality is considered highly marginalised. Heat, downpours and long roads are the price of living beside this forest.",
+  "summaryImmersive": "Palenque is a working town of 51,797 people (2020) on low ground at an elevation of about 60 m, where the Gulf plain meets the Chiapas mountains. The Maya ruins that share its name stand about 7.4 km west-southwest, a little higher, where springs run out of forested limestone hills. It is hot and humid all year: afternoons average about 30 °C in winter and 35.3 °C in May, and May nights stay near 23 °C. The climate record gives about 2,409 mm of rain a year, and the town’s own gauge averaged about 2,150 mm. September is the wettest month; March and April are among the least rainy, and hot. Farming, tourism and commerce carry the economy, and the municipality is considered highly marginalised. Heat, downpours and long roads are the price of living beside this forest.",
   "whyDistinct": "Moist Gulf air crosses a flat plain and meets its first real hills at Palenque. The lift, added to tropical afternoon storms, makes the mountain foot wetter than the plain farther out: Salto de Agua, about 38 km west, averages about 3,236 mm a year and Chacamax, about 29 km east, about 2,431 mm, against about 1,954 mm at Villahermosa (SMN normals, 1991–2020). The hills are limestone, so part of that rain comes back as springs and streams, and the Maya built aqueducts at the ruins to steer them. The climate changes over a short drive: the grid cell beside the ruins, at an average elevation of 223 m, is a little under 1 °C cooler than the town by day and by night, and has about 39 days a year above 35 °C against 71. The forest’s shade is extra, and has not been measured here.",
   "climate": {
    "tempHighC": [
@@ -206,7 +206,7 @@
    {
     "placeId": "san-cristobal-mx",
     "label": "San Cristóbal de las Casas",
-    "note": "About 111 km southwest in the Chiapas Highlands, at an elevation of about 2,200 m: the atlas record gives winter nights near 7 °C against about 19 °C here, summer afternoons near 24 °C against 34 °C, and about 880 mm of rain a year, well under half."
+    "note": "About 111 km southwest in the Chiapas Highlands, at an elevation of about 2,200 m: the atlas record gives winter nights near 6 °C against about 19 °C here, summer afternoons near 22 °C against 34 °C, and about 1,196 mm of rain a year, about half as much."
    },
    {
     "label": "Villahermosa",
@@ -295,10 +295,10 @@
  "experience": {
   "feel": "Warm, wet air, all year. Afternoons run from about 29.5 °C in January to 35.3 °C in May, nights average about 19 °C in winter and 23 °C in summer, and more than 2,000 mm of rain falls in a year. A short ride away at the ruins the forest drips and rings with howler monkeys.",
   "seasons": {
-   "winter": "The easiest months, with afternoons near 30 °C and nights near 19 °C. Fronts from the north, the nortes, can still bring long rain: the town’s gauge averaged about 355 mm from December to February, more than the 204 mm in the record, and once took 240 mm on a single January day.",
+   "winter": "The easiest months, with afternoons near 30 °C and nights near 19 °C. Fronts from the north, the nortes, can still bring long rain: the town’s gauge averaged about 355 mm from December to February, more than the 271 mm in the record, and once took 240 mm on a single January day.",
    "spring": "The hottest season and the least rainy. Afternoons average about 34 °C and reach 35.3 °C in May. March and April each bring under 70 mm by either measure, and May more than 120 mm as the rainy season nears.",
-   "summer": "Rain returns in force in June, eases in July and rises again in August. The record gives about 963 mm for the three months, but the town’s gauge averaged about 660 mm. Afternoons stay near 34 °C and nights near 23 °C, so the relief a storm brings does not last.",
-   "autumn": "The wettest season: about 968 mm from September to November in the record and about 880 mm at the town’s gauge, with September the wettest month in both. Rivers rise, paths at the ruins turn slick, and afternoons ease from about 33 °C to 31 °C."
+   "summer": "Rain returns in force in June, eases in July and rises again in August. The record gives about 846 mm for the three months, but the town’s gauge averaged about 660 mm. Afternoons stay near 34 °C and nights near 23 °C, so the relief a storm brings does not last.",
+   "autumn": "The wettest season: about 1,062 mm from September to November in the record and about 880 mm at the town’s gauge, with September the wettest month in both. Rivers rise, paths at the ruins turn slick, and afternoons ease from about 33 °C to 31 °C."
   },
   "travelerFit": "Visitors base themselves in the town and go out to the Maya ruins, the forest trails of the national park and the waterfalls of Misol-Há and Agua Azul, with longer trips to Bonampak and Yaxchilán. December to February are the kindest months.",
   "residentFit": "It suits people whose work is tied to tourism, farming or the region itself, who want town services at the edge of the rainforest and can live with heat. Incomes are low, only about 76% of the municipality’s homes had running water in 2005, specialist care means travel, and electricity for cooling matters more than heating ever will.",
@@ -307,7 +307,7 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2012 corrected to the Palenque (SMN) station (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2012 corrected month by month to the Palenque (SMN) station (generated climate record)",
     "kind": "daymet",
     "note": "Grid cell at an elevation of 67 m in the town; checked against SMN station 7085 at the same point.",
     "url": "https://daymet.ornl.gov/single-pixel/"
@@ -565,7 +565,7 @@
     "url": "https://www.elimparcial.com/mexico/2025/06/18/profepa-clausura-tres-predios-por-extraccion-ilegal-de-material-petreo-y-devastacion-de-selva-en-chiapas/"
    }
   ],
-  "confidenceNotes": "This profile’s point is the town, at about 60 m; the ruins are a visit about 7.4 km away. The climate figures are Daymet 1 km grid means for 1996–2025 from a cell at 67 m, checked against the town’s own SMN station, which reported until 2021. Temperatures stay on the grid: May afternoons average 35.3 °C in both, but the station’s nights fell about 3 °C after 2000 with no such change at Emiliano Zapata, about 35 km northeast, so those later nights are not trusted. Rain needed a correction. The grid stayed within about 10% of the town’s gauge until 2011, then lost it and fell to about half its former amount, while Chacamax, about 29 km east, stayed as wet as before. Rain from 2012 on is therefore scaled by 2.23, from 1,676 days when the gauge still reported. The result, about 2,350 mm a year, is about 9% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. The monthly split is weaker than the total: one factor cannot restore winter rain the grid missed, so June to September read too wet (June 411 mm against 286 mm at the gauge) and November to January too dry (January 76 mm against 157 mm). The town’s afternoon highs rose and its rain fell between 1961–1990 and 1991–2020, but the station changed over the same years, so its trends should not be trusted. The Köppen code Am is computed from the record, whose driest month has about 31 mm; the town and Chacamax stations both show about 61–62 mm in April, just over the 60 mm line for Af, and INEGI maps most of the municipality as hot with rain all year. The hardiness zone is an estimate from the coldest night of an average year, about 14 °C. Humidity is scaled to Villahermosa, about 114 km away. Conditions at the ruins come from their own, higher grid cell; the effect of forest shade is inferred, not measured. Soil pH, risk levels and scores are editorial, and the hospital, highway-blockade, forest-clearing and 2023 fire details rest on search results.",
+  "confidenceNotes": "This profile’s point is the town, at about 60 m; the ruins are a visit about 7.4 km away. The climate figures are Daymet 1 km grid means for 1996–2025 from a cell at 67 m, checked against the town’s own SMN station, which reported until 2021. Temperatures stay on the grid: May afternoons average 35.3 °C in both, but the station’s nights fell about 3 °C after 2000 with no such change at Emiliano Zapata, about 35 km northeast, so those later nights are not trusted. Rain needed a correction. The grid stayed within about 10% of the town’s gauge until 2011, then lost it and fell to about half its former amount, while Chacamax, about 29 km east, stayed as wet as before. Rain from 2012 on is therefore corrected month by month to the town’s gauge. The result, about 2,409 mm a year, is about 12% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. Those monthly corrections are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s multiplies the grid’s rain by about nine. The winter figures are probably still low, since January’s 112 mm compares with 159 to 201 mm at three gauges within 30 km, and July and October read wetter than the town’s gauge. For these reasons confidence is moderate. The town’s afternoon highs rose and its rain fell between 1961–1990 and 1991–2020, but the station changed over the same years, so its trends should not be trusted. The Köppen code Am is computed from the record, whose driest month has about 37 mm; the town and Chacamax stations both show about 61–62 mm in April, just over the 60 mm line for Af, and INEGI maps most of the municipality as hot with rain all year. The hardiness zone is an estimate from the coldest night of an average year, about 14 °C. Humidity is scaled to Villahermosa, about 114 km away. Conditions at the ruins come from their own, higher grid cell; the effect of forest shade is inferred, not measured. Soil pH, risk levels and scores are editorial, and the hospital, highway-blockade, forest-clearing and 2023 fire details rest on search results.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Palenque is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The town’s own station gives mixed evidence. Its mean afternoon high was about 31.5 °C in 1961–1990 and about 32.4 °C in 1991–2020, yet its mean night low fell from about 20.5 °C to 19.2 °C, which suggests that instruments or habits changed as well as the climate.",
    "outlook2100": "National estimates give about 1.3 to 4.8 °C of warming by 2090 and somewhat less rain for Mexico as a whole, with the largest changes in summer rain expected in the south. For Palenque that would mean more days too hot for outdoor work and harder dry months for the forest, though by how much is not projected here.",
@@ -653,10 +653,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Afternoons about 30 °C in winter and 35.3 °C in May; about 2,350 mm a year",
+    "claim": "Afternoons about 30 °C in winter and 35.3 °C in May; about 2,409 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 29.9; May highC 35.3; May lowC 23.1; annual precipMm 2353.8",
+    "quote": "winter meanHighC 29.9; May highC 35.3; May lowC 23.1; annual precipMm 2409.3",
     "via": "datasheet"
    },
    {
@@ -677,10 +677,10 @@
    },
    {
     "field": "experience.seasons",
-    "claim": "Record: winter 204 mm, summer 963 mm, autumn 968 mm",
+    "claim": "Record: winter 271 mm, summer 846 mm, autumn 1,062 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter precipMm 203.8; summer precipMm 962.9; autumn precipMm 968.2",
+    "quote": "winter precipMm 270.9; summer precipMm 846.2; autumn precipMm 1061.6",
     "via": "datasheet"
    },
    {
@@ -1416,6 +1416,60 @@
     "was": "with wide regional differences.",
     "now": "with wide regional differences. The change of rain in the town’s climate record cannot be read as a trend, because the grid lost its gauge there in 2012.",
     "why": "Reader could take the record’s recent shift as a climate signal."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 2,350 mm of rain",
+    "now": "about 2,409 mm of rain",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "winter nights near 7 °C against about 19 °C here, summer afternoons near 24 °C against 34 °C, and about 880 mm of rain a year, well under half.",
+    "now": "winter nights near 6 °C against about 19 °C here, summer afternoons near 22 °C against 34 °C, and about 1,196 mm of rain a year, about half as much.",
+    "why": "The San Cristóbal record is now corrected to La Cabaña station."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "more than the 204 mm in the record",
+    "now": "more than the 271 mm in the record",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 963 mm",
+    "now": "about 846 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 968 mm",
+    "now": "about 1,062 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "rain from 2012 corrected to",
+    "now": "rain from 2012 corrected month by month to",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain from 2012 on is therefore scaled by 2.23, from 1,676 days when the gauge still reported. The result, about 2,350 mm a year, is about 9% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. The monthly split is weaker than the total: one factor cannot restore winter rain the grid missed, so June to September read too wet (June 411 mm against 286 mm at the gauge) and November to January too dry (January 76 mm against 157 mm).",
+    "now": "Rain from 2012 on is therefore corrected month by month to the town’s gauge. The result, about 2,409 mm a year, is about 12% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. Those monthly ratios are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s is about nine. The winter figures are probably still low, since January’s 112 mm compares with 159 to 201 mm at three gauges within 30 km, and July and October read wetter than the town’s gauge. For these reasons confidence is moderate.",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "whose driest month has about 31 mm",
+    "now": "whose driest month has about 37 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Those monthly ratios are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s is about nine.",
+    "now": "Those monthly corrections are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s multiplies the grid’s rain by about nine.",
+    "why": "“About nine” could be read as nine gauge years; it is the size of the correction (9.06)."
    }
   ],
   "removed": [

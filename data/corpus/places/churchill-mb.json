@@ -180,7 +180,7 @@
   ],
   "whoWouldLove": "People who want wild northern country at the edge of town, work in research, health, rail, the port or guiding, and are content in a community of about 870 where winter fills roughly half the year.",
   "whoMightNot": "Anyone who needs to drive out, wants a choice of shops or medical specialists nearby, finds months of extreme wind chill hard to bear, or would resent checking for polar bears before a walk.",
-  "confidence": "high",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 58,
    "accessFriction": 75,
@@ -288,9 +288,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Churchill airport (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and precipitation corrected to Churchill airport (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years).",
+    "note": "Temperature corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years); precipitation month by month to CAN05060606 (Churchill UA, 6.2 km, 17 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -488,9 +488,15 @@
     "kind": "other",
     "note": "Churchill is zone 0b for 1991–2020 and was 0a for 1961–1990.",
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Churchill automatic station (CAN05060608)",
+    "kind": "noaa",
+    "note": "About 370 mm a year in 2009–2025, summed from the means of near-complete months.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05060608.csv"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Churchill airport (6.5 km away, 16 overlapping years); the validation is rated high. Precipitation is less certain: the grid gives about 348 mm a year and the airport’s 1991–2020 normal is about 448 mm. The two cover different years, and wind-blown snow is hard to gauge. Monthly snowfall is the older 1981–2010 normal, measured in 1981–2003, because the 1991–2020 set lacks May, July and an annual total. The warmest months average about 13 °C and only two pass 10 °C, which is close to the tundra boundary. The Köppen code is computed from the record: April’s 10 mm is under a third of October’s 36.2 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season. Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale. Smoke, fog and blizzard hours were counted from ECCC hourly reports, and day length was calculated from latitude. Soil pH, scores, cost and access figures are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Churchill airport (6.5 km away, 16 overlapping years). Precipitation has been corrected month by month to the airport’s staffed gauge (GHCN-Daily CAN05060606, 6.2 km away). The record now gives about 454 mm a year, close to the airport’s 1991–2020 normal of about 448 mm; an earlier version of this profile gave 348 mm. This level is less certain than the temperatures: the staffed gauges have few data after 2008, and the automatic gauge that followed reads about 370 mm a year. It probably misses wind-blown snow, but some of the gap could be a real change. The record’s frost-free season, about 102 days, is also longer than the 91 days in the airport’s 1991–2020 normals. Monthly snowfall is the older 1981–2010 normal, measured in 1981–2003, because the 1991–2020 set lacks May, July and an annual total. The warmest months average about 13 °C and only two pass 10 °C, which is close to the tundra boundary. The Köppen code is computed from the record: April’s 13.1 mm is under a third of October’s 50 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season. Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale. Smoke, fog and blizzard hours were counted from ECCC hourly reports, and day length was calculated from latitude. Soil pH, scores, cost and access figures are editorial.",
   "climateChange": {
    "outlook2050": "The ice-free season in western Hudson Bay has already lengthened by nearly a month since the 1980s, according to Parks Canada. For 2051–2080 it projects a yearly mean of about −1.5 °C at Wapusk National Park under moderate emissions, against −5.8 °C in 1961–1990, with most of the extra precipitation in winter.",
    "outlook2100": "Under high emissions the same models put the park’s 2051–2080 mean near 0.3 °C, with a frost-free season of about 130 days instead of 87. These are averages for the park and for 2051–2080, not a forecast for the town in 2100. A yearly mean around freezing would threaten the permafrost that holds up both the wetlands and the ground under buildings.",
@@ -534,7 +540,7 @@
     "paragraphs": [
      "Churchill is not a deep-snow town. Its last complete snowfall normal is about 201 cm a year (1981–2010), with the most in November and October, and average snow depth at the airport reaches only about 26 cm in March and April (1991–2020). Snow lies for about 218 days in the grid record, so the cover is long-lasting more than deep.",
      "Wind is what turns that snow into a hazard. It averages about 21 km/h over the year and is strongest in October. From 2019 to 2025, blowing snow appeared in about 1,100 hourly airport reports a year. In the blizzard of 7–9 March 2017, visibility stayed at 400 m or less through 47 windy hourly reports, two months before floods cut the railway.",
-     "The two precipitation records disagree. The grid gives about 348 mm a year, while the airport’s 1991–2020 normal is about 448 mm. They cover different years, and wind-driven snow is hard to catch in a gauge, so treat either total as approximate. Both agree on the pattern: July to September is the wettest part of the year, and late winter the driest."
+     "How much rain and snow falls in all depends on the gauge. Until 2008 and 2009 the airport’s two staffed gauges measured about 450 to 475 mm a year, in line with the climate record (454 mm) and the 1991–2020 normal (448 mm). The automatic gauge that took over reads about 370 mm, probably because the wind carries snow past it. Every source agrees on the pattern: July to September is the wettest part of the year, and late winter the driest."
     ]
    },
    {
@@ -588,10 +594,10 @@
    },
    {
     "field": "place.growability / place.risks.extremeCold",
-    "claim": "About 233 growing degree days; coldest night of an average year about −39 °C; about 348 mm a year",
+    "claim": "About 233 growing degree days; coldest night of an average year about −39 °C; about 454 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "growingDegreeDaysBase10C 233; coldestNightOfAnAverageYearC -39; annual precipMm 347.7",
+    "quote": "growingDegreeDaysBase10C 233; coldestNightOfAnAverageYearC -39; annual precipMm 454.2; April 13.1, October 50",
     "via": "datasheet"
    },
    {
@@ -801,6 +807,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "Manitoba | Churchill | 0a | 0b | 0 | 6",
     "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "The automatic gauge reads about 370 mm a year (2009–2025)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05060608.csv",
+    "quote": "Computed from CAN05060608 daily PRCP rows, 2009 to 2025: monthly means sum to 372 mm",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -887,6 +901,48 @@
     "was": "The 3a hardiness zone is an estimate from the coldest night of an average year (−39 °C) on the minimum-temperature scale; Canada’s own zones use other measures and may be lower.",
     "now": "Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale.",
     "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The precipitation level rests on staffed gauges that stopped in 2008–2009, and the automatic gauge since then reads about 370 mm, roughly a fifth less."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to Churchill airport",
+    "now": "temperature and precipitation corrected to Churchill airport",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years).",
+    "now": "Temperature corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years); precipitation month by month to CAN05060606 (Churchill UA, 6.2 km, 17 overlapping years).",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "; the validation is rated high. Precipitation is less certain: the grid gives about 348 mm a year and the airport’s 1991–2020 normal is about 448 mm. The two cover different years, and wind-blown snow is hard to gauge.",
+    "now": ". Precipitation has been corrected month by month to the airport’s staffed gauge (GHCN-Daily CAN05060606, 6.2 km away). The record now gives about 454 mm a year, close to the airport’s 1991–2020 normal of about 448 mm; an earlier version of this profile gave 348 mm. This level is less certain than the temperatures: the staffed gauges have few data after 2008, and the automatic gauge that followed reads about 370 mm a year. It probably misses wind-blown snow, but some of the gap could be a real change. The record’s frost-free season, about 102 days, is also longer than the 91 days in the airport’s 1991–2020 normals.",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "April’s 10 mm is under a third of October’s 36.2 mm",
+    "now": "April’s 13.1 mm is under a third of October’s 50 mm",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The two precipitation records disagree. The grid gives about 348 mm a year, while the airport’s 1991–2020 normal is about 448 mm. They cover different years, and wind-driven snow is hard to catch in a gauge, so treat either total as approximate. Both agree on the pattern: July to September is the wettest part of the year, and late winter the driest.",
+    "now": "How much rain and snow falls in all depends on the gauge. The airport’s staffed gauges point to about 450 mm a year, the level of the climate record (454 mm) and of the 1991–2020 normal (448 mm). The automatic gauge used since then reads about 370 mm, probably because the wind carries snow past it. Every source agrees on the pattern: July to September is the wettest part of the year, and late winter the driest.",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The airport’s staffed gauges point to about 450 mm a year, the level of the climate record (454 mm) and of the 1991–2020 normal (448 mm). The automatic gauge used since then reads about 370 mm, probably because the wind carries snow past it.",
+    "now": "Until 2008 and 2009 the airport’s two staffed gauges measured about 450 to 475 mm a year, in line with the climate record (454 mm) and the 1991–2020 normal (448 mm). The automatic gauge that took over reads about 370 mm, probably because the wind carries snow past it.",
+    "why": "“Since then” pointed to 2020, but the automatic gauge took over in 2008–2009; the two staffed gauges average about 446 and 473 mm from near-complete months, not one figure."
    }
   ],
   "removed": [

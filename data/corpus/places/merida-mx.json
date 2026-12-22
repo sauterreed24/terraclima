@@ -25,8 +25,8 @@
    "trade-wind"
   ],
   "summaryShort": "Yucatán’s capital, a hot limestone city with no river, where the Gulf breeze is too far off to cool spring and rain disappears underground.",
-  "summaryImmersive": "In April and May, before the rains, afternoons in Mérida average about 35 °C and may go weeks without rain. The city stands on flat limestone about 35 km from the Gulf of Mexico, close enough to share its humidity but too far inland for the milder afternoons of the beach at Progreso. No river crosses the plain; rain sinks into the rock and is pumped back up as drinking water. About 961 mm falls in a year, some 80% of it from June to October. December to February is the easy season, with afternoons near 30 °C and nights near 17 °C. The hard edges are heat and water arriving all at once: the observatory reached 40 °C on 27 days of May 2024, and in a week of June 2020 it measured about 533 mm of rain.",
-  "whyDistinct": "Two things set Mérida apart from the country around it. The first is distance from the sea: Progreso, 35 km away on the Gulf shore, has a semi-arid climate with May afternoons near 30 °C, while Mérida’s average about 35 °C and its rainfall is far higher. The second is the ground. The plain has almost no relief to lift air or carry a stream, so there is no cooler hill district and no river, and the city drinks from the same porous limestone that swallows its storm water.",
+  "summaryImmersive": "In April and May, before the rains, afternoons in Mérida average about 37 °C and may go weeks without rain. The city stands on flat limestone about 35 km from the Gulf of Mexico, close enough to share its humidity but too far inland for the milder afternoons of the beach at Progreso. No river crosses the plain; rain sinks into the rock and is pumped back up as drinking water. About 961 mm falls in a year, some 80% of it from June to October. December to February is the easy season, with afternoons near 31 °C and nights near 18.5 °C. The hard edges are heat and water arriving all at once: the observatory reached 40 °C on 27 days of May 2024, and in a week of June 2020 it measured about 533 mm of rain.",
+  "whyDistinct": "Two things set Mérida apart from the country around it. The first is distance from the sea: Progreso, 35 km away on the Gulf shore, has a semi-arid climate with May afternoons near 30 °C, while Mérida’s average about 38 °C and its rainfall is far higher. The second is the ground. The plain has almost no relief to lift air or carry a stream, so there is no cooler hill district and no river, and the city drinks from the same porous limestone that swallows its storm water.",
   "climate": {
    "tempHighC": [
     28.8,
@@ -103,7 +103,7 @@
     "Deep-rooted trees where limestone lies just under the surface"
    ],
    "orchard": "The state’s fruit town is Oxkutzcab, about 77 km south-southeast, which grows citrus, mango, papaya, avocado, mamey, sapote and saramuyo and holds an orange festival each November. Around Mérida itself the historic plantation crop was henequen, an agave grown for fibre.",
-   "homeGarden": "The record shows no frost, and about 6,056 growing degree days (base 10 °C), so tropical fruit and habanero chiles can stay in the ground all year. Water is the limit: November to April brings only about 147 mm, and thin soil dries fast. Shade and mulch matter most in April and May, when afternoons average about 35 °C."
+   "homeGarden": "The record shows no frost, and about 6,458 growing degree days (base 10 °C), so tropical fruit and habanero chiles can stay in the ground all year. Water is the limit: November to April brings only about 147 mm, and thin soil dries fast. Shade and mulch matter most in April and May, when afternoons average about 37 °C."
   },
   "risks": {
    "wildfire": {
@@ -124,12 +124,12 @@
    "extremeHeat": {
     "level": "high",
     "trend": "worsening",
-    "note": "The grid averages about 78 days a year above 35 °C, and the observatory’s own readings nearly twice that. It reached 44.2 °C on 17 May 2024, its record since 1951, in a month with 27 days at 40 °C or more."
+    "note": "The record, corrected to the city observatory, averages about 134 days a year above 35 °C. The observatory reached 44.2 °C on 17 May 2024, its record since 1951, in a month with 27 days at 40 °C or more."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "No frost appears in the record. The coldest night of an average year is about 10 °C on the grid, and the observatory’s lowest reading is 5 °C, on 14 February 2006."
+    "note": "No frost appears in the record. The coldest night of an average year is about 12 °C in the corrected record and about 8.5 °C in the observatory’s own log, whose lowest reading is 5 °C, on 14 February 2006."
    },
    "smoke": {
     "level": "moderate",
@@ -174,7 +174,7 @@
    "flamingos at Celestún"
   ],
   "whoWouldLove": "People who want warm, mostly dry winters, a large city with hospitals, universities and an international airport, Yucatecan food and living Maya culture, with ruins, cenotes and the Gulf beach all within a day trip.",
-  "whoMightNot": "Anyone who struggles with heat or cannot rely on air conditioning, since spring afternoons average about 34 °C and summer nights stay near 23 °C; and anyone who wants hills, a river or a cool season longer than about three months.",
+  "whoMightNot": "Anyone who struggles with heat or cannot rely on air conditioning, since spring afternoons average about 36 °C and summer nights stay near 24 °C; and anyone who wants hills, a river or a cool season longer than about three months.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 58,
@@ -202,12 +202,12 @@
   "nearbyContrasts": [
    {
     "label": "Progreso, Yucatán",
-    "note": "About 35 km north on the Gulf shore. Older station normals (1951–1980) give about 423 mm of rain a year and May afternoons near 30 °C, against about 961 mm and 35 °C in Mérida; many Mérida families move there for July and August."
+    "note": "About 35 km north on the Gulf shore. Older station normals (1951–1980) give about 423 mm of rain a year and May afternoons near 30 °C, against about 961 mm and 38 °C in Mérida; many Mérida families move there for July and August."
    },
    {
     "placeId": "campeche-mx",
     "label": "Campeche City",
-    "note": "About 158 km southwest, on the Gulf itself. The atlas record gives similar heat, with summer afternoons near 35 °C, but slightly milder winter nights, about 18 °C, and more rain, about 1,080 mm a year."
+    "note": "About 158 km southwest, on the Gulf itself. Summer afternoons are near 35 °C in both, but Campeche has fewer very hot days, about 96 a year above 35 °C against 134. Winter nights are alike, about 18 to 18.5 °C, and it gets more rain, about 1,080 mm a year."
    },
    {
     "label": "Valladolid, Yucatán",
@@ -286,23 +286,23 @@
   ]
  },
  "experience": {
-  "feel": "Hot, bright and flat. Afternoons average above 29 °C in every month, reach about 35 °C in April and May, and the nights of June to September stay near 23 °C. From June the heat turns wet, with humidity around 75%.",
+  "feel": "Hot, bright and flat. Afternoons average 30 °C or more in every month, reach about 37 °C in April and May, and the nights of June to September stay near 24 °C. From June the heat turns wet, with humidity between 70 and 77%.",
   "seasons": {
-   "winter": "The easiest months. Afternoons sit near 30 °C and nights near 17 °C, with only about 61 mm of rain from December to February. Now and then a norte, a northerly storm, brings wind, a burst of rain and a cooler day.",
-   "spring": "The hardest heat comes before the rain. Afternoons average about 34 °C over the season and 35.5 °C in May, and only about 17 mm falls in April. Forest outside the city stands dry, and farmers burn fields, so haze is common.",
-   "summer": "June opens the rains, with about 187 mm, the wettest month of the year. The observatory counts rain on 13 to 16 days a month. Afternoons still average about 34 °C and nights only about 23 °C, so evenings bring limited relief.",
-   "autumn": "September brings about 176 mm and the height of the hurricane season, and October is still wet at about 136 mm. By November afternoons ease to about 30 °C, nights drop to about 19 °C and the first nortes arrive."
+   "winter": "The easiest months. Afternoons sit near 31 °C and nights near 18.5 °C, with only about 61 mm of rain from December to February. Now and then a norte, a northerly storm, brings wind, a burst of rain and a cooler day.",
+   "spring": "The hardest heat comes before the rain. Afternoons average about 36 °C over the season and 37.8 °C in May, and only about 17 mm falls in April. Forest outside the city stands dry, and farmers burn fields, so haze is common.",
+   "summer": "June opens the rains, with about 187 mm, the wettest month of the year. The observatory counts rain on 13 to 16 days a month. Afternoons still average about 35 °C and nights only fall to about 24 °C, so evenings bring limited relief.",
+   "autumn": "September brings about 176 mm and the height of the hurricane season, and October is still wet at about 136 mm. By November afternoons ease to about 31 °C, nights drop to about 20 °C and the first nortes arrive."
   },
   "travelerFit": "Visitors come for the historic centre, Yucatecan food, cenotes and Maya sites, with Uxmal, Dzibilchaltún and Celestún all possible as day trips. December to February is the kindest time to walk; in April and May plan ruins for early morning.",
   "residentFit": "It suits people who want big-city services in a warm place: a large new public general hospital, several universities, an airport and a rail link. Budget for cooling, ask how a street drains before choosing a house, and expect fast-rising housing costs.",
-  "texture": "Warm nights are the hidden weight. The grid counts about 237 nights a year above 20 °C, so a house has little chance to cool by itself for eight months. In return there is no frost, and winter days suit life outdoors."
+  "texture": "Warm nights are the hidden weight. The corrected record counts about 272 nights a year above 20 °C, so a house has little chance to cool by itself for about nine months. In return there is no frost, and winter days suit life outdoors."
  },
  "profile": {
   "citations": [
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only; not yet checked against a station.",
+    "note": "Temperatures are corrected to SMN station 31044, Mérida (Obs), 6.3 km away, and humidity to the airport weather station. Rain is the grid’s own.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -550,9 +550,9 @@
     "url": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Contempor%C3%A1neo_Ateneo_de_Yucat%C3%A1n,_M%C3%A9rida,_Yucat%C3%A1n_(02).JPG"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 that have not been corrected to a station, so climate confidence is low. The nearest long record, SMN 31044 Mérida (Obs), runs hotter: its afternoons average about 37.7 °C in May against 35.5 °C on the grid, and it logs about 147 days a year at 35 °C or more against about 78 above that mark. Rain agrees within about 10%: the station averages about 1,047 mm. Those station averages were computed for this profile from SMN’s daily file, using months with at least 25 readings and years with at least 340, which leaves 21 to 23 years of the period; the published 1981–2010 normals show the same gap. The hardiness label is an estimate near a boundary: it follows the observatory’s average yearly minimum (about 8.5 °C, zone 11b), while the grid’s coldest night (10.4 °C) would just reach 12a. Soil pH, risk levels and scores are editorial. The station file has long gaps, including 1975–1980 and most of 2011–2018, and appears to log a day’s rain under the following morning, so its records are not complete. Housing, hospital, soil, fire and smoke details, and the 2026 street flooding, rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures were corrected in December 2026 to the city observatory, SMN 31044 Mérida (Obs), 6.3 km away, because the grid ran too cool: May afternoons rose from 35.5 to 37.8 °C, and days above 35 °C from about 78 to about 134 a year. The airport also reads hotter than the grid by day. Humidity is corrected to the airport weather station. Rain is not corrected: the grid’s 961 mm agrees within about 10% with the observatory, which averages about 1,047 mm. Those station averages were computed for this profile from SMN’s daily file, using months with at least 25 readings and years with at least 340, which leaves 21 to 23 years of the period. The hardiness label is an estimate near a boundary: it follows the observatory’s average yearly minimum (about 8.5 °C, zone 11b), while the corrected record’s coldest night (about 11.6 °C) would reach 12a. The observatory lies southwest of the centre, so leafy or outlying districts may differ a little. Soil pH, risk levels and scores are editorial. The station file has long gaps, including 1975–1980 and most of 2011–2018, and appears to log a day’s rain under the following morning, so its records are not complete. Housing, hospital, soil, fire and smoke details, and the 2026 street flooding, rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Mexico as a whole is expected to warm by about 1.1–3.0 °C by 2060. In a city that already averages about 35 °C on May afternoons, that points to a longer and harsher hot season and heavier use of cooling. No downscaled projection for Mérida is used here.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1–3.0 °C by 2060. In a city that already averages about 38 °C on May afternoons, that points to a longer and harsher hot season and heavier use of cooling. No downscaled projection for Mérida is used here.",
    "outlook2100": "National projections give about 1.3–4.8 °C of warming by 2090 and 3 to 15% less rain, with bigger swings between downpour and drought. Higher seas would also press on the salt water that already underlies the peninsula’s fresh groundwater, though no local figure was found.",
    "keyShifts": [
     {
@@ -583,8 +583,8 @@
     "id": "heat-inland-from-the-gulf",
     "title": "Heat, just inland from the Gulf",
     "paragraphs": [
-     "The Gulf is only about 35 km north, yet it does little for Mérida’s afternoons. At Progreso, on the shore, older normals (1951–1980) put May afternoons near 30 °C; Mérida’s average about 35 °C in the 1996–2025 grid record. The trade wind blows mainly from the east, so much of the air reaching the city has already crossed hot, flat land, and there is no high ground nearby to escape to.",
-     "The grid may understate it. At the city’s observatory, southwest of the centre, May afternoons averaged about 37.7 °C over the same years, about 2 °C above the grid, and roughly 147 days a year reached 35 °C. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+     "The Gulf is only about 35 km north, yet it does little for Mérida’s afternoons. At Progreso, on the shore, older normals (1951–1980) put May afternoons near 30 °C; Mérida’s average about 38 °C in the 1996–2025 record. The trade wind blows mainly from the east, so much of the air reaching the city has already crossed hot, flat land, and there is no high ground nearby to escape to.",
+     "That figure is tied to the city’s observatory, southwest of the centre, where roughly 147 days a year reach 35 °C. The regional climate grid on its own ran about 2 °C cooler on May afternoons and was corrected. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
      "May 2024 showed the upper end. With a heat dome over the southern Gulf and Mexico, the observatory recorded 40 °C or more on 27 of 31 days and set its record, 44.2 °C, on the 17th. Several nights that month stayed above 27 °C. The year ended with 40 days at or above that mark, the most in any year with a near-complete record since 1981."
     ]
    },
@@ -608,7 +608,7 @@
   ]
  },
  "history": {
-  "why": "Mérida is hot because nothing around it breaks the heat. The plain is flat and only about 10 m above sea level, the sea breeze coast is about 35 km away, and spring afternoons average about 34 °C before the rains begin in June. From then until October about 768 mm falls, most of the year’s 961 mm, brought by moist air from the sea, easterly waves and tropical storms. The limestone swallows that rain, so there are no rivers, only groundwater and cenotes. Distance from the coast weakens hurricane winds, but a storm that stalls can still flood the city.",
+  "why": "Mérida is hot because nothing around it breaks the heat. The plain is flat and only about 10 m above sea level, the sea breeze coast is about 35 km away, and spring afternoons average about 36 °C before the rains begin in June. From then until October about 768 mm falls, most of the year’s 961 mm, brought by moist air from the sea, easterly waves and tropical storms. The limestone swallows that rain, so there are no rivers, only groundwater and cenotes. Distance from the coast weakens hurricane winds, but a storm that stalls can still flood the city.",
   "history": [
    "The city stands on a Maya one. Its people called it Tiꞌho or Ichkanzihóo, “City of Five Hills”, after its pyramids, and in Yucatec Maya Mérida is still Joꞌ. Francisco de Montejo the Younger founded the Spanish town on 6 January 1542, and its name came from the Roman ruins at Mérida in Spain, which the pyramids recalled. Carved stones from the old buildings went into the new ones, and Maya labourers built the cathedral, completed in 1598. For centuries walls protected its Spanish and criollo residents from revolt.",
    "Those revolts came. Jacinto Canek, who led an uprising at Cisteil in 1761, was tortured and executed in Mérida’s main square on 14 December that year. In July 1847 Maya communities rose against taxes and the loss of their land in what became the Caste War, and by the spring of 1848 they held most of Yucatán except Mérida, Campeche and the southwest coast. The governor had prepared an order to evacuate the capital when the siege broke up; one account says that the fighters went home to plant their fields.",
@@ -639,18 +639,18 @@
    },
    {
     "field": "experience.seasons",
-    "claim": "Seasonal afternoons and nights: winter about 30 and 17 °C, spring about 34 °C, summer about 34 and 23 °C",
+    "claim": "Seasonal afternoons and nights: winter about 31 and 18.5 °C, spring about 36 °C, summer about 35 and 24 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 29.8, meanLowC 17.4; spring meanHighC 34.3; summer meanHighC 34.4, meanLowC 22.7",
+    "quote": "winter meanHighC 30.8, meanLowC 18.5; spring meanHighC 36.4; summer meanHighC 35.3, meanLowC 23.8",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note / experience.texture",
-    "claim": "About 78 days above 35 °C and about 237 nights above 20 °C",
+    "claim": "About 134 days above 35 °C and about 272 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 77.7; nightsAbove20C 236.7; growingDegreeDaysBase10C 6056; longestDrySpellDays 67",
+    "quote": "daysAbove35C 134.3; nightsAbove20C 271.8; growingDegreeDaysBase10C 6458; longestDrySpellDays 67",
     "via": "datasheet"
    },
    {
@@ -658,7 +658,7 @@
     "claim": "Aw: rain well above the dry-climate threshold, driest month in winter half",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 961.2; March 15.1; monthly highs 29.2–35.5, lows 16.8–22.9",
+    "quote": "annual precipMm 961.2; March 15.1; monthly highs 30.1–37.8, lows 17.9–24.1",
     "via": "datasheet"
    },
    {
@@ -1092,6 +1092,150 @@
     "was": "Campeche, Campeche",
     "now": "Campeche City",
     "why": "Names the exact place the distance is measured to."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "afternoons in Mérida average about 35 °C and may go",
+    "now": "afternoons in Mérida average about 37 °C and may go",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "with afternoons near 30 °C and nights near 17 °C. The hard edges",
+    "now": "with afternoons near 31 °C and nights near 18.5 °C. The hard edges",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "while Mérida’s average about 35 °C and its rainfall",
+    "now": "while Mérida’s average about 38 °C and its rainfall",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 6,056 growing degree days",
+    "now": "about 6,458 growing degree days",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "in April and May, when afternoons average about 35 °C",
+    "now": "in April and May, when afternoons average about 37 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 78 days a year above 35 °C, and the observatory’s own readings nearly twice that. It reached 44.2 °C",
+    "now": "The record, corrected to the city observatory, averages about 134 days a year above 35 °C. The observatory reached 44.2 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 10 °C on the grid, and the observatory’s lowest reading is 5 °C",
+    "now": "The coldest night of an average year is about 12 °C in the corrected record and about 8.5 °C in the observatory’s own log, whose lowest reading is 5 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "since spring afternoons average about 34 °C and summer nights stay near 23 °C",
+    "now": "since spring afternoons average about 36 °C and summer nights stay near 24 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 961 mm and 35 °C in Mérida",
+    "now": "against about 961 mm and 38 °C in Mérida",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The atlas record gives similar heat, with summer afternoons near 35 °C, but slightly milder winter nights, about 18 °C, and more rain, about 1,080 mm a year.",
+    "now": "Summer afternoons are near 35 °C in both, but Campeche has fewer very hot days, about 96 a year above 35 °C against 134. Winter nights are alike, about 18 to 18.5 °C, and it gets more rain, about 1,080 mm a year.",
+    "why": "Compared with the corrected record for Mérida."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons average above 29 °C in every month, reach about 35 °C in April and May, and the nights of June to September stay near 23 °C. From June the heat turns wet, with humidity around 75%.",
+    "now": "Afternoons average 30 °C or more in every month, reach about 37 °C in April and May, and the nights of June to September stay near 24 °C. From June the heat turns wet, with humidity between 70 and 77%.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons sit near 30 °C and nights near 17 °C",
+    "now": "Afternoons sit near 31 °C and nights near 18.5 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 34 °C over the season and 35.5 °C in May",
+    "now": "Afternoons average about 36 °C over the season and 37.8 °C in May",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons still average about 34 °C and nights only about 23 °C, so evenings",
+    "now": "Afternoons still average about 35 °C and nights only fall to about 24 °C, so evenings",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November afternoons ease to about 30 °C, nights drop to about 19 °C",
+    "now": "By November afternoons ease to about 31 °C, nights drop to about 20 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The grid counts about 237 nights a year above 20 °C, so a house has little chance to cool by itself for eight months.",
+    "now": "The corrected record counts about 272 nights a year above 20 °C, so a house has little chance to cool by itself for about nine months.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only; not yet checked against a station.",
+    "now": "Temperatures are corrected to SMN station 31044, Mérida (Obs), 6.3 km away, and humidity to the airport weather station. Rain is the grid’s own.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025 that have not been corrected to a station, so climate confidence is low. The nearest long record, SMN 31044 Mérida (Obs), runs hotter: its afternoons average about 37.7 °C in May against 35.5 °C on the grid, and it logs about 147 days a year at 35 °C or more against about 78 above that mark. Rain agrees within about 10%: the station averages about 1,047 mm.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures were corrected in December 2026 to the city observatory, SMN 31044 Mérida (Obs), 6.3 km away, because the grid ran too cool: May afternoons rose from 35.5 to 37.8 °C, and days above 35 °C from about 78 to about 134 a year. The airport also reads hotter than the grid by day. Humidity is corrected to the airport weather station. Rain is not corrected: the grid’s 961 mm agrees within about 10% with the observatory, which averages about 1,047 mm.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "; the published 1981–2010 normals show the same gap.",
+    "now": ".",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "while the grid’s coldest night (10.4 °C) would just reach 12a.",
+    "now": "while the corrected record’s coldest night (about 11.6 °C) would reach 12a. The observatory lies southwest of the centre, so leafy or outlying districts may differ a little.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "that already averages about 35 °C on May afternoons",
+    "now": "that already averages about 38 °C on May afternoons",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Mérida’s average about 35 °C in the 1996–2025 grid record.",
+    "now": "Mérida’s average about 38 °C in the 1996–2025 record.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The grid may understate it. At the city’s observatory, southwest of the centre, May afternoons averaged about 37.7 °C over the same years, about 2 °C above the grid, and roughly 147 days a year reached 35 °C. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+    "now": "That figure is tied to the city’s observatory, southwest of the centre, where roughly 147 days a year reach 35 °C. The regional climate grid on its own ran about 2 °C cooler on May afternoons and was corrected. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "history.why",
+    "was": "and spring afternoons average about 34 °C before the rains",
+    "now": "and spring afternoons average about 36 °C before the rains",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
    }
   ],
   "removed": [

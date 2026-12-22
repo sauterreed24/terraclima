@@ -25,7 +25,7 @@
    "cold-air-drainage"
   ],
   "summaryShort": "This silver-mining state capital sits in a ravine at 2,440 m, where May afternoons average about 27 °C and three quarters of a thin rainfall arrives in four months.",
-  "summaryImmersive": "A dry, bright winter morning in Zacatecas can start near 3 °C and reach 19 °C by mid-afternoon. The city was squeezed into a ravine below the Cerro de la Bufa because the silver was there, and at 2,440 m the thin, dry air warms and cools quickly. May is the warmest month, with afternoons near 27 °C; then the summer storms arrive and hold July and August to about 24 °C. The climate grid gives about 411 mm of rain a year, 77% of it from June to September, and a longest dry spell of about 101 days. Pink-stone churches and mansions, paid for by the mines, climb the slopes above Hidalgo Avenue, which covers the old stream bed. Water is the hard limit: the aquifers behind the taps are overdrawn, and in 2011 the station on La Bufa caught little more than half its normal rain.",
+  "summaryImmersive": "A dry, bright winter morning in Zacatecas can start near 3 °C and reach 19 °C by mid-afternoon. The city was squeezed into a ravine below the Cerro de la Bufa because the silver was there, and at 2,440 m the thin, dry air warms and cools quickly. May is the warmest month, with afternoons near 27 °C; then the summer storms arrive and hold July and August to about 24 °C. The station-corrected record gives about 493 mm of rain a year, 78% of it from June to September, and a longest dry spell of about 101 days. Pink-stone churches and mansions, paid for by the mines, climb the slopes above Hidalgo Avenue, which covers the old stream bed. Water is the hard limit: the aquifers behind the taps are overdrawn, and in 2011 the station on La Bufa caught little more than half its normal rain.",
   "whyDistinct": "Height does the cooling: May afternoons average 26.8 °C at the city’s weather station, at 2,352 m, against 31.5 °C at the Aguascalientes station, some 460 m lower. Relief then rearranges the nights. In the 1991–2020 normals the January low is 6.4 °C on La Bufa at 2,600 m, 5.6 °C in the city, 4.7 °C in Guadalupe and 3.7 °C at Fresnillo on the plain, so on an ordinary winter night the lower stations are the colder ones. That pattern fits cold air draining off the hills and settling on lower ground; it is an inference from four stations, and street-by-street differences have not been measured here.",
   "climate": {
    "tempHighC": [
@@ -96,7 +96,7 @@
    ],
    "tricky": [
     "Citrus, avocado and other tender fruit: the city station fell to −11 °C in December 1997",
-    "Anything left unwatered from November to May, when only about 70 mm falls",
+    "Anything left unwatered from November to May, when only about 80 mm falls",
     "Deep-rooted trees on thin hillside soil"
    ],
    "orchard": "Zacatecas state is a leading producer of beans, chili peppers, guavas and nopal, and also grows grapes and peaches, but much of that comes from other parts of the state. Its vineyards are mostly around Ojocaliente and Valle de la Macarena. In the city, a peach on a slope with stored water is a fairer bet than anything tender on low ground.",
@@ -266,7 +266,7 @@
    {
     "placeId": "guanajuato-mx",
     "label": "Guanajuato",
-    "note": "About 238 km southeast, another silver city built in a ravine but some 400 m lower. The grid gives winter afternoons near 23 °C, less than one frost night a year and about 528 mm of rain."
+    "note": "About 238 km southeast, another silver city built in a ravine but some 400 m lower. Its station-corrected record gives winter afternoons near 24 °C, less than one frost night a year and about 743 mm of rain, against 493 mm here."
    },
    {
     "placeId": "real-catorce-mx",
@@ -278,10 +278,10 @@
  "experience": {
   "feel": "Bright, dry and mild rather than hot. The sun is strong at 2,440 m, but step into shade or wait for dusk and the warmth goes quickly: winter days swing about 16 °C between afternoon and dawn, and summer days about 13 °C.",
   "seasons": {
-   "winter": "Afternoons average about 19 °C and nights about 4 °C, with January near 3 °C. Frost comes on some clear mornings, and only about 27 mm of rain falls in three months.",
-   "spring": "The dry peak of the year. Afternoons climb from about 23 °C in March to 27 °C in May, humidity drops to about 26% in April, and the hills stay brown until the rains.",
-   "summer": "Storms break the warmth. June still averages 26 °C, then July and August settle near 24 °C by day and 12 °C at night, and about 235 mm of rain falls, more than half the year’s total.",
-   "autumn": "September is still wet, with about 81 mm, but October drops to about 26 mm and November to about 10 mm. Afternoons average about 22 °C, and nights cool from 11 °C to under 6 °C."
+   "winter": "Afternoons average about 19 °C and nights about 4 °C, with January near 3 °C. Frost comes on some clear mornings, and only about 32 mm of rain falls in three months.",
+   "spring": "The dry peak of the year. Afternoons climb from about 23 °C in March to 27 °C in May, humidity drops to about 29% in April, and the hills stay brown until the rains.",
+   "summer": "Storms break the warmth. June still averages 26 °C, then July and August settle near 24 °C by day and 12 °C at night, and about 285 mm of rain falls, more than half the year’s total.",
+   "autumn": "September is still wet, with about 98 mm, but October drops to about 31 mm and November to about 12 mm. Afternoons average about 22 °C, and nights cool from 11 °C to under 6 °C."
   },
   "travelerFit": "Good for two or three days of architecture, museums, a mine and hilltop views, with La Quemada as a day trip. Take the first day gently at this height, and pack a warm layer in any month.",
   "residentFit": "It suits students, academics, public employees and others who want a compact capital with cool summers, with an airport and Guadalupe close by, and who can live with hills, thin air and a careful water routine.",
@@ -292,7 +292,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid-only for this place: no station correction has been applied.",
+    "note": "Rain is corrected month by month to SMN station 32086, Zacatecas (DGE), 1.3 km away, and humidity to the La Bufa weather station. Temperatures are the grid’s own.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -498,7 +498,7 @@
     "note": "Population, position and altitude of Zacatecas, Guadalupe and Vetagrande."
    }
   ],
-  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, uncorrected, with low validation confidence. Nearby SMN stations agree on afternoons but have milder January nights (4.7 to 6.4 °C against the grid’s 3.0 °C) and fewer freezing nights (about 3 to 7 a year against 10). Rainfall differs by gauge: the grid gives 411 mm, La Bufa 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020). The cold-air drainage reading is an inference from station normals. The hardiness zone, soil pH, risk levels and scores are editorial estimates. Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025. Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 32086, Zacatecas (DGE), 1.3 km away; that raised the yearly total from 411 to about 493 mm. Ten of twelve other gauges within 30 km show the same loss of rain in the grid. Humidity is corrected to the La Bufa weather station. Temperatures are not corrected: nearby SMN stations agree on average afternoons but have milder January nights (4.7 to 6.4 °C against the grid’s 3.0 °C) and fewer freezing nights (about 3 to 7 a year against 10). The grid’s afternoons also warm more after 2012 than the city station’s, so its summer trend is not used. Rainfall still differs by gauge: La Bufa averages 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020). The cold-air drainage reading is an inference from station normals. The hardiness zone, soil pH, risk levels and scores are editorial estimates. Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Zacatecas is used here. For Mexico as a whole, warming of 1.1 to 3.0 °C is expected by 2060, with rain arriving in more variable and more intense bursts. In this city that would mean warmer springs and more evaporation from a supply that is already short.",
    "outlook2100": "National projections put warming at 1.3 to 4.8 °C by 2090 and annual rainfall 3 to 15% lower, with wide regional differences. Height would still keep Zacatecas cooler than the lower plateau, but it does nothing for the aquifers.",
@@ -506,12 +506,12 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "In the grid, June–August afternoons in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
+     "note": "June–August afternoons at the city station ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, computed from its daily record. The grid shows a rise of about 0.8 °C, which the station does not support."
     },
     {
      "variable": "Annual rainfall",
-     "direction": "down",
-     "note": "The 1996–2025 grid mean is about 4% below 1991–2020; single years still range widely, from 202 mm in 2011 to 722 mm in 2015 on La Bufa."
+     "direction": "mixed",
+     "note": "The corrected 1996–2025 mean is only about 2% below 1991–2020, too little to call a trend; single years range widely, from 202 mm in 2011 to 722 mm in 2015 on La Bufa."
     },
     {
      "variable": "Winter night lows",
@@ -535,8 +535,8 @@
     "id": "zacatecas-summer-rain",
     "title": "Four months of rain, unevenly shared",
     "paragraphs": [
-     "Most of the year’s water comes with the summer monsoon, when heated ground and moist air build afternoon storms. June to September brings about 315 mm of the grid’s 411 mm. From November to May the total is only about 70 mm, and an average year includes a dry spell of about 101 days.",
-     "The storms are small enough to miss half the city. On 17 August 2017 the city station measured 78 mm, La Bufa, about 2 km away, 36 mm, and Guadalupe about 5 mm. That may be part of why the normals differ so much: 371 mm on La Bufa, 480 mm in Guadalupe and 526 mm in the city. The grid’s 411 mm is about a fifth below the city gauge.",
+     "Most of the year’s water comes with the summer monsoon, when heated ground and moist air build afternoon storms. June to September brings about 383 mm of the year’s 493 mm. From November to May the total is only about 80 mm, and an average year includes a dry spell of about 101 days.",
+     "The storms are small enough to miss half the city. On 17 August 2017 the city station measured 78 mm, La Bufa, about 2 km away, 36 mm, and Guadalupe about 5 mm. That may be part of why the normals differ so much: 371 mm on La Bufa, 480 mm in Guadalupe and 526 mm in the city. The climate record shown here is corrected to the city gauge and averages about 493 mm for 1996–2025.",
      "Years differ as much as streets do. The daily record on La Bufa adds up to 202 mm in 2011 and 722 mm in 2015. A garden, a well or a cistern sized for the average will be wrong in many years, so plan for the low end."
     ]
    },
@@ -552,7 +552,7 @@
   ]
  },
  "history": {
-  "why": "Silver chose the site and height set the climate. The mines lay in hills above a narrow ravine at 2,440 m, so the city grew where the air is thin and dry and May afternoons average only about 27 °C. Moisture comes mainly with the summer monsoon: about 411 mm a year in the climate grid, 77% of it from June to September. The rest of the year is sunny, dry and quick to cool, with winter nights near 4 °C. On most winter nights the lower ground towards Guadalupe is colder than La Bufa, the reverse of what elevation alone would suggest, though in some hard cold spells, as on 13 December 1997, the hill is the colder place.",
+  "why": "Silver chose the site and height set the climate. The mines lay in hills above a narrow ravine at 2,440 m, so the city grew where the air is thin and dry and May afternoons average only about 27 °C. Moisture comes mainly with the summer monsoon: about 493 mm a year in the station-corrected record, 78% of it from June to September. The rest of the year is sunny, dry and quick to cool, with winter nights near 4 °C. On most winter nights the lower ground towards Guadalupe is colder than La Bufa, the reverse of what elevation alone would suggest, though in some hard cold spells, as on 13 December 1997, the hill is the colder place.",
   "immersive": "Stairs are the first thing you notice, then the light. The old streets follow a ravine, so most walks go up, and at 2,440 m a flight of steps takes a little longer than it should. The cathedral’s pink stone is carved from top to bottom, but the lanes are so narrow that you see it at an angle, best in late afternoon when the sun reaches it. Around the city the hills are bare and brown for much of the year. Evenings are cool in every month: even in June, the mildest month for nights, the average low is about 12 °C.",
   "feel": "A steep stone city in a dry land. Buildings press close along the ravine floor, plazas are small, and the hills above are bare. The sun is strong at this height, and the shade cools quickly.",
   "seasons": {
@@ -596,18 +596,18 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "January 3 to 19 °C, May near 27 °C, July and August about 24 °C, 411 mm a year, dry spell of about 101 days",
+    "claim": "January 3 to 19 °C, May near 27 °C, July and August about 24 °C, 493 mm a year, dry spell of about 101 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 18.6, lowC 3; May highC 27.2; July and August highC 24.1; precipMm 411.4; longestDrySpellDays 101.5",
+    "quote": "January highC 18.6, lowC 3; May highC 27.2; July and August highC 24.1; precipMm 492.9; longestDrySpellDays 101.4",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter 27 mm, spring peak in May, summer about 235 mm, September 81 mm, October 26 mm, November 10 mm; April humidity 26%",
+    "claim": "Winter 32 mm, spring peak in May, summer about 285 mm, September 98 mm, October 31 mm, November 12 mm; April humidity 29%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter precipMm 27; summer precipMm 234.5; September 80.9, October 25.6, November 10.5; April humidityPct 26.3",
+    "quote": "winter precipMm 32.3; summer precipMm 284.7; September 98.2, October 30.6, November 12.1; April humidityPct 29.1",
     "via": "datasheet"
    },
    {
@@ -620,10 +620,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer highs 0.8 °C up, rainfall about 4% down, January lows almost unchanged",
+    "claim": "Rainfall about 2% down, January lows almost unchanged; the grid’s summer rise of 0.8 °C is not used",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.8; janLowDeltaC -0.1; annualPrecipDeltaPct -4.3",
+    "quote": "jjaHighDeltaC 0.8; janLowDeltaC -0.1; annualPrecipDeltaPct -1.9",
     "via": "datasheet"
    },
    {
@@ -631,7 +631,7 @@
     "claim": "BSk: annual mean below 18 °C and rainfall above half the dryness threshold",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 411.4; coldestMonthLowC 3; warmestMonthHighC 27.2; July precipMm 93.3",
+    "quote": "annual precipMm 492.9; coldestMonthLowC 3; warmestMonthHighC 27.2; July precipMm 103.8",
     "via": "datasheet"
    },
    {
@@ -1107,6 +1107,102 @@
     "was": "some researchers at the same university doubt that it would solve the problem",
     "now": "in 2019 researchers at the same university argued that its water would cover only a fraction of the shortfall",
     "why": "A new search tied the criticism to a February 2019 statement and gave its argument."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The climate grid gives about 411 mm of rain a year, 77% of it",
+    "now": "The station-corrected record gives about 493 mm of rain a year, 78% of it",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "when only about 70 mm falls",
+    "now": "when only about 80 mm falls",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "The grid gives winter afternoons near 23 °C, less than one frost night a year and about 528 mm of rain.",
+    "now": "Its station-corrected record gives winter afternoons near 24 °C, less than one frost night a year and about 743 mm of rain, against 493 mm here.",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "only about 27 mm of rain falls in three months",
+    "now": "only about 32 mm of rain falls in three months",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "humidity drops to about 26% in April",
+    "now": "humidity drops to about 29% in April",
+    "why": "Humidity is now corrected to the La Bufa weather station."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 235 mm of rain falls, more than half",
+    "now": "about 285 mm of rain falls, more than half",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "with about 81 mm, but October drops to about 26 mm and November to about 10 mm",
+    "now": "with about 98 mm, but October drops to about 31 mm and November to about 12 mm",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid-only for this place: no station correction has been applied.",
+    "now": "Rain is corrected month by month to SMN station 32086, Zacatecas (DGE), 1.3 km away, and humidity to the La Bufa weather station. Temperatures are the grid’s own.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, uncorrected, with low validation confidence. Nearby SMN stations agree on afternoons but",
+    "now": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025. Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 32086, Zacatecas (DGE), 1.3 km away; that raised the yearly total from 411 to about 493 mm. Ten of twelve other gauges within 30 km show the same loss of rain in the grid. Humidity is corrected to the La Bufa weather station. Temperatures are not corrected: nearby SMN stations agree on average afternoons but",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rainfall differs by gauge: the grid gives 411 mm, La Bufa 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020).",
+    "now": "The grid’s afternoons also warm more after 2012 than the city station’s, so its summer trend is not used. Rainfall still differs by gauge: La Bufa averages 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020).",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid, June–August afternoons in 1996–2025 ran about 0.8 °C warmer than in 1991–2020.",
+    "now": "June–August afternoons at the city station ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, computed from its daily record. The grid shows a rise of about 0.8 °C, which the station does not support.",
+    "why": "The grid’s afternoons turn warmer after 2012 far more than the city station’s, so the grid trend is not used."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 grid mean is about 4% below 1991–2020; single years still range widely",
+    "now": "The corrected 1996–2025 mean is only about 2% below 1991–2020, too little to call a trend; single years range widely",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "June to September brings about 315 mm of the grid’s 411 mm. From November to May the total is only about 70 mm",
+    "now": "June to September brings about 383 mm of the year’s 493 mm. From November to May the total is only about 80 mm",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The grid’s 411 mm is about a fifth below the city gauge.",
+    "now": "The climate record shown here is corrected to the city gauge and averages about 493 mm for 1996–2025.",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
+   },
+   {
+    "field": "history.why",
+    "was": "about 411 mm a year in the climate grid, 77% of it",
+    "now": "about 493 mm a year in the station-corrected record, 78% of it",
+    "why": "The rainfall record is now corrected month by month to the city’s own SMN station 32086, 1.3 km away; the old figure came from a grid that ran too dry, most of all after 2015."
    }
   ],
   "removed": [

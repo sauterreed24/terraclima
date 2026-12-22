@@ -356,7 +356,7 @@
   "seasons": {
    "winter": "Afternoons average about 3 °C and nights about −4 °C, with damp air that often reads above 80% humidity. Osoyoos West averaged about 44 cm of snowfall a year (1981–2010 normals), most of it in December and January, and snow lies on the ground on about 27 days.",
    "spring": "Afternoons climb from about 12 °C in March to 23 °C in May. Orchards bloom while frost is still possible: the station’s median last frost is 22 April. May and June are the wettest stretch of the warm season, near 39 mm a month.",
-   "summer": "July and August afternoons average 31 to 32 °C, about 14 days pass 35 °C, and nights drop to about 14 °C. July and August together bring about 28 mm of rain in the grid record, though the town’s station averaged about 56 mm (1991–2020 normals, from a record with gaps). In bad fire years smoke hangs in the valley.",
+   "summer": "July and August afternoons average 31 to 32 °C, about 14 days pass 35 °C, and nights drop to about 14 °C. Rain is scarce: the two months together brought about 35 mm at the town’s station in 1996–2025, counting the months it reported, and about 28 mm in the grid record. The station’s published normal is higher, about 56 mm, but its own daily readings do not bear that out. In bad fire years smoke hangs in the valley.",
    "autumn": "September still averages about 25 °C in the afternoon, with nights near 9 °C while the grapes are picked. October drops to about 16 °C, the first frost comes near mid-month, and by November the days are down to about 7 °C and damper."
   },
   "travelerFit": "Visitors come for warm-lake swimming, wineries between Osoyoos and Oliver, the desert trails at Nk’Mip and the Osoyoos Desert Centre, and the view from Anarchist Mountain. June and September are cooler than July and August.",
@@ -625,7 +625,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Osoyoos station (2 km away) within 0.4 °C in temperature and 8% in precipitation over 35 overlapping years. Summer rain is the weak spot: the grid gives about 16 mm for July where the station’s 1991–2020 normal is about 33 mm, a normal drawn from a gauge record with many gaps and a different span of years. Köppen BSk is close to a boundary, because 326 mm sits only a little under the dry-climate limit of about 347 mm for this temperature and seasonality. Snowfall is a 1981–2010 normal from Osoyoos West, whose data there end in 2007; no 1991–2020 snowfall normal exists here. Hardiness zone 7a is the official Canadian zone for Osoyoos (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, cost pressure and scores are editorial. Fire size aside, the 2021 evacuation details, the 2018 flood, smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Osoyoos station (2 km away) within 0.4 °C in temperature and 8% in precipitation over 35 overlapping years. July and August rain needs care. The station’s daily readings average about 35 mm for the two months together in 1996–2025, against about 29 mm on the grid in the same months, so the record was left uncorrected. The published 1991–2020 normal is higher, about 56 mm for the two months, but the daily readings give only about 39 mm for those years. The gauge record has many gaps, and the normal may rest on fewer, wetter months. Köppen BSk is close to a boundary, because 326 mm sits only a little under the dry-climate limit of about 347 mm for this temperature and seasonality. Snowfall is a 1981–2010 normal from Osoyoos West, whose data there end in 2007; no 1991–2020 snowfall normal exists here. Hardiness zone 7a is the official Canadian zone for Osoyoos (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, cost pressure and scores are editorial. Fire size aside, the 2021 evacuation details, the 2018 flood, smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Canada’s land warmed by about 1.7 °C between 1948 and 2016, and a 2015 study expects the number of days on which fires spread in Canada to rise by 35 to 400% by 2050. Here that points to longer, hotter summers with more irrigation demand. No downscaled projection for Osoyoos is used.",
    "outlook2100": "No local end-of-century projection was opened for this profile. If warming continues, the likely direction is more days above 35 °C, more pressure on lake and canal water, and a longer growing season that still carries the risk of a sudden winter freeze.",
@@ -960,6 +960,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Osoyoos | 6b | 7a | 67 | 71",
     "via": "opened"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July and August together brought about 35 mm at the station in 1996–2025, against about 29 mm on the grid in the same months (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01125852.csv",
+    "quote": "PRCP monthly means 1996–2025, months with 25 or more daily readings: July 20.4 mm (25 years), August 14.3 mm (22 years); grid, same months, total 28.6",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1130,6 +1138,30 @@
     "was": "about 1,530 growing degree days (base 10 °C) against about 1,415 at Penticton, and",
     "now": "about 1,530 growing degree days (base 10 °C), roughly 8% more than at Penticton, and",
     "why": "The unit converter rescales only figures attached to “growing degree days”, so the second figure stayed in the metric base. 1,530 / 1,415 = 1.08."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August together bring about 28 mm of rain in the grid record, though the town’s station averaged about 56 mm (1991–2020 normals, from a record with gaps).",
+    "now": "July and August are dry: together they brought about 35 mm at the town’s station in the months it reported in 1996–2025, and about 28 mm in the grid record. The station’s published normal, about 56 mm, leans on older, wetter years.",
+    "why": "In the same months gauge and grid are close; the old text set the grid against a normal from a wetter period."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Summer rain is the weak spot: the grid gives about 16 mm for July where the station’s 1991–2020 normal is about 33 mm, a normal drawn from a gauge record with many gaps and a different span of years.",
+    "now": "July and August rain needs care. The station’s daily readings average about 35 mm for the two months together in 1996–2025, against about 29 mm on the grid in the same months, so the record was left uncorrected. The published 1991–2020 normal is higher, about 56 mm for the two months, because it leans on older, wetter years in a gauge record with many gaps.",
+    "why": "Says that the record was checked against the gauge in the same months, and why it was not corrected."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August are dry: together they brought about 35 mm at the town’s station in the months it reported in 1996–2025, and about 28 mm in the grid record. The station’s published normal, about 56 mm, leans on older, wetter years.",
+    "now": "Rain is scarce: the two months together brought about 35 mm at the town’s station in 1996–2025, counting the months it reported, and about 28 mm in the grid record. The station’s published normal is higher, about 56 mm, but its own daily readings do not bear that out.",
+    "why": "The station’s own daily readings give about 39 mm for July and August in 1991–2020 (recomputed), and only July was wetter in the 1990s, so “older, wetter years” does not explain the 56 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The published 1991–2020 normal is higher, about 56 mm for the two months, because it leans on older, wetter years in a gauge record with many gaps.",
+    "now": "The published 1991–2020 normal is higher, about 56 mm for the two months, but the daily readings give only about 39 mm for those years. The gauge record has many gaps, and the normal may rest on fewer, wetter months.",
+    "why": "The station’s own daily readings give about 39 mm for July and August in 1991–2020 (recomputed), and only July was wetter in the 1990s, so “older, wetter years” does not explain the 56 mm."
    }
   ],
   "removed": [

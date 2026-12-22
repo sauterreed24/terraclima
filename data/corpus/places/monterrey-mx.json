@@ -26,7 +26,7 @@
    "inversion"
   ],
   "summaryShort": "Mexico’s big industrial city of the northeast sits where dry scrub meets a wall of limestone, with long 36 °C summers and rain that arrives mostly in bursts.",
-  "summaryImmersive": "From most streets in Monterrey a mountain closes the view: the saddle of the Cerro de la Silla to the southeast, the ridge of Chipinque to the south. The city lies at about 540 m at their feet. Summer afternoons average about 36 °C, about 95 days a year pass 35 °C, and most summer nights stay above 20 °C. Winters are mild, with afternoons near 23 °C, until a cold front pushes south and drops the city toward freezing. The atlas grid gives about 475 mm of rain a year; the city observatory averages about 676 mm, with nearly a third of it in September. The averages hide the real pattern. The observatory measured only about 402 mm in 1999 and about 1,515 mm in 2010, a third of that from Hurricane Alex. The Santa Catarina River is a dry bed for most of the year and a flood channel in the worst storms.",
+  "summaryImmersive": "From most streets in Monterrey a mountain closes the view: the saddle of the Cerro de la Silla to the southeast, the ridge of Chipinque to the south. The city lies at about 540 m at their feet. Summer afternoons average about 36 °C, about 95 days a year pass 35 °C, and most summer nights stay above 20 °C. Winters are mild, with afternoons near 23 °C, until a cold front pushes south and drops the city toward freezing. About 710 mm of rain falls in an average year, nearly a third of it in September. The averages hide the real pattern. The observatory measured only about 402 mm in 1999 and about 1,515 mm in 2010, a third of that from Hurricane Alex. The Santa Catarina River is a dry bed for most of the year and a flood channel in the worst storms.",
   "whyDistinct": "Rain changes sharply over short distances around this city. In the 1991–2020 station normals, La Boca reservoir, about 34 km to the south-southeast at the foot of the sierra, gets about 1,079 mm a year, the city observatory about 676 mm, La Huastequita on the western edge about 412 mm, and Chupaderos del Indio, about 50 km west-northwest, about 269 mm. Moist Gulf air rises against the front of the Sierra Madre Oriental and leaves less for the valleys behind; that explanation fits the pattern but is inferred from terrain. The mountains also slow the clearing of polluted air in autumn and winter, and they put cool forest within sight of a very hot city.",
   "climate": {
    "tempHighC": [
@@ -98,11 +98,11 @@
    "tricky": [
     "Apples, cherries and other fruit that needs a cold winter",
     "Lettuce and other cool-season greens after April",
-    "Anything unwatered through a dry spell that averages about 79 days",
+    "Anything unwatered through a dry spell that averages about 76 days",
     "Tender tropical trees in a freeze such as the −4.5 °C of February 2021"
    ],
    "orchard": "Citrus is the regional orchard crop, but its home is the Citrícola region southeast of the city: Allende, General Terán, Hualahuises, Linares, Montemorelos and Rayones, which supply about 7% of Mexico’s oranges. Monterrey’s own winters are mild enough to grow citrus at garden scale, with drought and the occasional hard freeze as the main risks.",
-   "homeGarden": "The grid gives about 338 frost-free days and about 4,671 growing degree days (base 10 °C), so the calendar has two gardens: one in autumn and winter for greens, one in spring for chiles and beans. Water and heat are the limits. Only about 76 mm of rain falls from November to April in the grid record, and the observatory drops to 0 °C or below about once a year. Zone 10a is an estimate, from an observatory record whose coldest night of the year averaged about 0.8 °C in 1996–2025."
+   "homeGarden": "Most years pass with little or no frost and bring about 5,050 growing degree days (base 10 °C), so the calendar has two gardens: one in autumn and winter for greens, one in spring for chiles and beans. Water and heat are the limits. Only about 130 mm of rain falls from November to April, and the observatory drops to 0 °C or below about once a year. Zone 10a is an estimate, from an observatory record whose coldest night of the year averaged about 0.8 °C in 1996–2025."
   },
   "risks": {
    "wildfire": {
@@ -123,12 +123,12 @@
    "extremeHeat": {
     "level": "high",
     "trend": "worsening",
-    "note": "The grid averages about 95 days a year above 35 °C. At the observatory, days of 40 °C or more averaged about 13 a year in 1996–2025 but reached 54 in 2023; its record is 46 °C, on 2 May 2002."
+    "note": "An average year has about 95 days above 35 °C. At the observatory, days of 40 °C or more averaged about 13 a year in 1996–2025 but reached 54 in 2023; its record is 46 °C, on 2 May 2002."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −1.2 °C in the grid and about 0.8 °C at the warmer observatory. Hard freezes are rare but real: −4.5 °C on 15 and 16 February 2021, and −8 °C on 25 December 1983."
+    "note": "The coldest night of an average year is about 1 °C, at the observatory and in the record corrected to it. Hard freezes are rare but real: −4.5 °C on 15 and 16 February 2021, and −8 °C on 25 December 1983."
    },
    "smoke": {
     "level": "moderate",
@@ -206,12 +206,12 @@
    {
     "placeId": "saltillo-mx",
     "label": "Saltillo, Coahuila",
-    "note": "About 74 km west-southwest across the sierra, at an elevation of about 1,600 m. Summer afternoons average about 30 °C against Monterrey’s 36 °C, and only about three nights a year stay above 20 °C, against about 125."
+    "note": "About 74 km west-southwest across the sierra, at an elevation of about 1,600 m. Summer afternoons average about 30 °C against Monterrey’s 36 °C, and only about three nights a year stay above 20 °C, against about 165."
    },
    {
     "placeId": "cuatrocienegas-mx",
     "label": "Cuatro Ciénegas, Coahuila",
-    "note": "About 227 km northwest in the Chihuahuan Desert, at an elevation of about 740 m. Its summer afternoons are just as hot, near 36 °C, but the grid gives it about 224 mm of rain a year, less than half of Monterrey’s 475 mm."
+    "note": "About 227 km northwest in the Chihuahuan Desert, at an elevation of about 740 m. Its summer afternoons are almost as hot, near 35 °C, but it gets about 214 mm of rain a year, less than a third of Monterrey’s 710 mm."
    },
    {
     "label": "Laguna de Sánchez, Santiago",
@@ -308,12 +308,12 @@
   ]
  },
  "experience": {
-  "feel": "Hot, bright and enclosed. Summer afternoons average about 36 °C and the nights only fall to about 22 °C, a little warmer still at the city observatory. Mountains stand to the south, west and southeast, so much of the horizon is rock, and on still days the haze stays in front of it.",
+  "feel": "Hot, bright and enclosed. Summer afternoons average about 36 °C and the nights only fall to about 23 °C or 24 °C. Mountains stand to the south, west and southeast, so much of the horizon is rock, and on still days the haze stays in front of it.",
   "seasons": {
-   "winter": "Afternoons near 23 °C and nights near 8 °C in the grid, about 11 °C at the observatory. The mild spells break when a cold front, a norte, arrives: the observatory reached 29 °C on 5 December 2017 and only 7 °C two days later.",
-   "spring": "Afternoons climb from about 28 °C in March to 34 °C in May, and the worst heat can come before summer: the 46 °C record was set on 2 May. Only about 59 mm of rain falls in three months.",
-   "summer": "For three months afternoons average about 36 °C and nights about 22 °C. June and July bring about 64 mm of rain each, usually in a few storms, and people look to the canyons and the forest of Chipinque for relief.",
-   "autumn": "September is the wettest month, about 141 mm in the grid and 198 mm at the observatory, some of it from tropical systems off the Gulf. By November afternoons ease to about 25 °C, but the season of trapped, hazy air begins."
+   "winter": "Afternoons near 23 °C and nights near 10 °C or 11 °C. The mild spells break when a cold front, a norte, arrives: the observatory reached 29 °C on 5 December 2017 and only 7 °C two days later.",
+   "spring": "Afternoons climb from about 28 °C in March to 34 °C in May, and the worst heat can come before summer: the 46 °C record was set on 2 May. About 106 mm of rain falls in three months.",
+   "summer": "For three months afternoons average about 36 °C and nights between 23 °C and 24 °C. June and July bring roughly 85 mm of rain each, usually in a few storms, and people look to the canyons and the forest of Chipinque for relief.",
+   "autumn": "September is the wettest month, about 207 mm, some of it from tropical systems off the Gulf. By November afternoons ease to about 25 °C, but the season of trapped, hazy air begins."
   },
   "travelerFit": "Good for a few days of steelworks, museums and grilled meat, with canyon, cave and waterfall trips around the edge. October to March suits hiking best; in summer keep the outdoors for early morning or for higher ground.",
   "residentFit": "It suits people who come for industry, medicine or study and can run on a hot-climate routine: early starts, air conditioning, a water tank. The price is heat, polluted days, and a river that needs respect whenever a tropical storm heads inland.",
@@ -324,7 +324,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only, not corrected to a station.",
+    "note": "Temperature (1991–2010 and 2011–2025 separately) and rain month by month (1991–2011 and 2012–2025) corrected to SMN station 19052 Monterrey (Obs), 5.4 km away, 34 overlapping years.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -578,7 +578,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:View_of_Monterrey_(2015).jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, not corrected to a station, and that record is rated low. Rain is the clearest conflict: the grid gives about 475 mm a year and SMN’s 1991–2020 normal for the city observatory, about 5 km north-northeast, gives about 676 mm, some 42% more. INEGI’s range for the municipality, 500–1,000 mm, sides with the station. The observatory’s nights are also about 3 °C warmer in winter. Its daily file has two weak spots, neither used in the text. It gives 533 mm on 26 July 2020, when La Boca had about 221 mm and La Huastequita about 201 mm; that raises the July normal. It also shows zero rain on 30 June 2011, when both neighbours logged more than 110 mm, and lacks temperatures for half that year, so its 2011 zeros look like missing data. The climate is hot semi-arid (BSh) by either record. Hardiness 10a is an estimate, with the grid’s −1.2 °C just inside 9b and the observatory’s 0.8 °C well inside 10a. The cause of the rain gradient and the role of the built-up area in warm nights are inferred. Air-quality counts, inversion details, fire areas and the INECC projection rest on search results. Soil pH, risk levels, the access and cost values and the scores are editorial.",
+  "confidenceNotes": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the city observatory (SMN station 19052), about 5 km north-northeast of the point, and its confidence is moderate. The grid had been about a quarter too dry until 2011 and about two-fifths too dry after it, with nights about 1.5–3 °C too cold. Yearly rain rose from 475 mm to 710 mm, close to the observatory’s 1991–2020 normal of 676 mm and inside INEGI’s range for the municipality, 500–1,000 mm. The correction describes the built-up middle of the city: the western edge is far drier and its nights cooler, as La Huastequita shows. The observatory’s daily file has two weak spots. It gives 533 mm on 26 July 2020, when La Boca had about 221 mm and La Huastequita about 201 mm; that day raises July in the normal and in the corrected record, so the July figure, 88 mm, is probably at least 10 mm too high. It also shows zero rain on 30 June 2011, when both neighbours logged more than 110 mm, and lacks temperatures for half that year, so its 2011 zeros look like missing data and are not quoted in the text. The climate is hot semi-arid (BSh), but yearly rain is only about 6% under the limit of that class. Hardiness 10a is an estimate from a coldest night of about 1 °C in an average year. The cause of the rain gradient and the role of the built-up area in warm nights are inferred. Air-quality counts, inversion details, fire areas and the INECC projection rest on search results. Soil pH, risk levels, the access and cost values and the scores are editorial.",
   "climateChange": {
    "outlook2050": "Mexico’s climate institute, INECC, projects about 1.2 to 1.4 °C of extra warmth for Nuevo León by 2040 under its most moderate scenario, according to a January 2024 report in ABC Noticias. In Monterrey that would add hot days to a list that is already long, and raise demand for water in the months when the reservoirs are lowest. No downscaled projection for the city is used here.",
    "outlook2100": "The same report gives a rise of 1.6 to 5.1 °C for 2081–2100 under INECC’s most pessimistic scenario. What happens to rain is less certain, and here it matters as much as heat: the observatory’s wettest year on file since 1996 already brought nearly four times the rain of its driest complete one.",
@@ -591,12 +591,12 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons in the grid ran about 0.5 °C warmer in 1996–2025 than in 1991–2020."
+     "note": "June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020."
     },
     {
      "variable": "Yearly rain",
      "direction": "mixed",
-     "note": "The observatory measured about 402 mm in 1999, 1,515 mm in 2010, 544 mm in 2023 and 1,285 mm in 2024."
+     "note": "The 1996–2025 mean is about 9% above 1991–2020 in the corrected record, but only about 4% above it in the observatory’s own nearly complete years, and single years swing far more: the observatory measured about 402 mm in 1999, 1,515 mm in 2010, 544 mm in 2023 and 1,285 mm in 2024."
     },
     {
      "variable": "Pressure on reservoirs",
@@ -613,7 +613,7 @@
     "paragraphs": [
      "Four SMN stations tell the story in their 1991–2020 normals. La Boca, at an elevation of 460 m under the wet front of the sierra, averages about 1,079 mm of rain a year. The city observatory, at 515 m, averages about 676 mm. La Huastequita, at 720 m on the western edge of the city, gets about 412 mm, and Chupaderos del Indio, at 900 m toward Coahuila, about 269 mm. From the wettest to the driest is about 79 km.",
      "The pattern fits humid Gulf air climbing the first high ridges and arriving drier in the valleys beyond. When Hurricane Alex broke up against the range in July 2010, the lift along its eastern side kept torrential rain falling after the storm’s centre was gone. The link between terrain and the everyday gradient is an inference here, but the measured totals are not in doubt.",
-     "The atlas grid shows about 475 mm for the central point, well below the observatory. A one-kilometre estimate in a place where rainfall changes this fast is easily out by a wide margin, so for gardens, roofs and drainage the station figure is the safer guide. Both records agree on timing: about 30% of the year’s rain falls in September."
+     "The record on this page follows the observatory and gives about 710 mm a year for 1996–2025. Where rainfall changes this fast, one figure cannot stand for the whole city: a garden or roof on the western edge should be planned on much less, and one toward Santiago on more. The timing is shared: about 30% of the year’s rain falls in September."
     ]
    },
    {
@@ -630,7 +630,7 @@
     "title": "Hot nights and trapped air",
     "paragraphs": [
      "Afternoons are alike across the valley, but nights are not. The observatory, inside the continuous city, averages about 9.9 °C on January nights, while La Huastequita, about 200 m higher near the canyon mouth, averages about 5.6 °C. Height explains only part of that gap; warm walls and pavement probably add to it, though no study of the city’s heat island was consulted here.",
-     "Summer gives little rest. The observatory’s near-complete years in 1996–2025 average about 162 nights above 20 °C, against about 125 in the grid. In 2023 it logged 54 days of 40 °C or more, spread from March to September. Local reports describe thermal inversions from about October to February, when a warm layer aloft holds pollution down and the surrounding mountains block it sideways.",
+     "Summer gives little rest. The observatory’s near-complete years in 1996–2025 average about 162 nights above 20 °C. In 2023 it logged 54 days of 40 °C or more, spread from March to September. Local reports describe thermal inversions from about October to February, when a warm layer aloft holds pollution down and the surrounding mountains block it sideways.",
      "The trend in the air is mixed. Data from the state’s monitors, as reported by ABC Noticias, show average concentrations falling over two decades, yet more days above the Mexican health limit in 2023 than in 2022. Milenio counted 188 such days in 2025, more than half the year. Anyone sensitive to dirty air should look at recent station readings before choosing a district, and visit in autumn or winter, not only in the clearer months."
     ]
    }
@@ -660,26 +660,26 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Summer afternoons about 36 °C, about 95 days above 35 °C, winter afternoons near 23 °C, about 475 mm a year",
+    "claim": "Summer afternoons about 36 °C, about 95 days above 35 °C, winter afternoons near 23 °C, about 710 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 36.1; daysAbove35C 95.4; winter meanHighC 22.9; annual precipMm 474.8",
+    "quote": "summer meanHighC 36.2; daysAbove35C 95.5; winter meanHighC 23.3; annual precipMm 709.8",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "March about 28 °C to May 34 °C; spring rain 59 mm; June and July about 64 mm each; September about 141 mm; November about 25 °C",
+    "claim": "March about 28 °C to May 34 °C; spring rain 106 mm; June and July roughly 85 mm each; September about 207 mm; November about 25 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "highC Mar 28.4, May 34.2, Nov 25.1; precipMm Jun 64.6, Jul 64.3, Sep 140.9; spring 59.1",
+    "quote": "highC Mar 28.2, May 34.2, Nov 24.9; precipMm Jun 85.4, Jul 88.3, Sep 207.3; spring 106",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 338 frost-free days, 4,671 growing degree days, dry spell about 79 days, coldest night −1.2 °C",
+    "claim": "About 5,050 growing degree days, dry spell about 76 days, coldest night about 1 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 338; growingDegreeDaysBase10C 4671; longestDrySpellDays 78.6; coldestNightOfAnAverageYearC -1.2",
+    "quote": "growingDegreeDaysBase10C 5054; frostDays 1.2; longestDrySpellDays 75.8; coldestNightOfAnAverageYearC 1.4",
     "via": "datasheet"
    },
    {
@@ -692,10 +692,10 @@
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Cuatro Ciénegas: summer near 36 °C, about 224 mm of rain a year",
+    "claim": "Cuatro Ciénegas: summer near 35 °C, about 214 mm of rain a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "cuatrocienegas-mx: summer meanHighC 36.3; annual precipMm 224",
+    "quote": "cuatrocienegas-mx: summer meanHighC 35.3; annual precipMm 214.2",
     "via": "datasheet"
    },
    {
@@ -1063,6 +1063,132 @@
     "was": "La Boca, at 460 m below the wet front of the sierra,",
     "now": "La Boca, at an elevation of 460 m under the wet front of the sierra,",
     "why": "The wording could be read as 460 m lower than the front."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The atlas grid gives about 475 mm of rain a year; the city observatory averages about 676 mm, with nearly a third of it in September.",
+    "now": "About 710 mm of rain falls in an average year, nearly a third of it in September.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "about 79 days",
+    "now": "about 76 days",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The grid gives about 338 frost-free days and about 4,671 growing degree days (base 10 °C), so",
+    "now": "Most years pass with little or no frost and bring about 5,050 growing degree days (base 10 °C), so",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Only about 76 mm of rain falls from November to April in the grid record,",
+    "now": "Only about 130 mm of rain falls from November to April,",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 95 days a year above 35 °C.",
+    "now": "An average year has about 95 days above 35 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about −1.2 °C in the grid and about 0.8 °C at the warmer observatory.",
+    "now": "about 1 °C, at the observatory and in the record corrected to it.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 125.",
+    "now": "against about 165.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "Its summer afternoons are just as hot, near 36 °C, but the grid gives it about 224 mm of rain a year, less than half of Monterrey’s 475 mm.",
+    "now": "Its summer afternoons are almost as hot, near 35 °C, but it gets about 214 mm of rain a year, less than a third of Monterrey’s 710 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold. The Cuatro Ciénegas record was corrected at the same time."
+   },
+   {
+    "field": "experience.feel",
+    "was": "and the nights only fall to about 22 °C, a little warmer still at the city observatory.",
+    "now": "and the nights only fall to about 23 °C or 24 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 8 °C in the grid, about 11 °C at the observatory.",
+    "now": "nights near 10 °C or 11 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Only about 59 mm of rain falls in three months.",
+    "now": "About 106 mm of rain falls in three months.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights about 22 °C. June and July bring about 64 mm of rain each,",
+    "now": "nights between 23 °C and 24 °C. June and July bring roughly 85 mm of rain each,",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 141 mm in the grid and 198 mm at the observatory, some of it",
+    "now": "about 207 mm, some of it",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not corrected to a station.",
+    "now": "Temperature (1991–2010 and 2011–2025 separately) and rain month by month (1991–2011 and 2012–2025) corrected to SMN station 19052 Monterrey (Obs), 5.4 km away, 34 overlapping years.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km means for 1996–2025, not corrected to a station, and that record is rated low. Rain is the clearest conflict: the grid gives about 475 mm a year and SMN’s 1991–2020 normal for the city observatory, about 5 km north-northeast, gives about 676 mm, some 42% more. INEGI’s range for the municipality, 500–1,000 mm, sides with the station. The observatory’s nights are also about 3 °C warmer in winter. Its daily file has two weak spots, neither used in the text. It gives 533 mm on 26 July 2020, when La Boca had about 221 mm and La Huastequita about 201 mm; that raises the July normal. It also shows zero rain on 30 June 2011, when both neighbours logged more than 110 mm, and lacks temperatures for half that year, so its 2011 zeros look like missing data. The climate is hot semi-arid (BSh) by either record. Hardiness 10a is an estimate, with the grid’s −1.2 °C just inside 9b and the observatory’s 0.8 °C well inside 10a. The cause of the rain gradient and the role of the built-up area in warm nights are inferred. Air-quality counts, inversion details, fire areas and the INECC projection rest on search results. Soil pH, risk levels, the access and cost values and the scores are editorial.",
+    "now": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the city observatory (SMN station 19052), about 5 km north-northeast of the point, and its confidence is moderate. The grid had been about a third too dry throughout and its nights 2–3 °C too cold. Yearly rain rose from 475 mm to 710 mm, close to the observatory’s 1991–2020 normal of 676 mm and inside INEGI’s range for the municipality, 500–1,000 mm. The correction describes the built-up middle of the city: the western edge is far drier and its nights cooler, as La Huastequita shows. The observatory’s daily file has two weak spots. It gives 533 mm on 26 July 2020, when La Boca had about 221 mm and La Huastequita about 201 mm; that day raises July in the normal and in the corrected record, so the July figure, 88 mm, is probably at least 10 mm too high. It also shows zero rain on 30 June 2011, when both neighbours logged more than 110 mm, and lacks temperatures for half that year, so its 2011 zeros look like missing data and are not quoted in the text. The climate is hot semi-arid (BSh), but yearly rain is only about 6% under the limit of that class. Hardiness 10a is an estimate from a coldest night of about 1 °C in an average year. The cause of the rain gradient and the role of the built-up area in warm nights are inferred. Air-quality counts, inversion details, fire areas and the INECC projection rest on search results. Soil pH, risk levels, the access and cost values and the scores are editorial.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "in the grid ran about 0.5 °C warmer",
+    "now": "ran about 0.3 °C warmer",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The observatory measured",
+    "now": "The 1996–2025 mean is about 9% above 1991–2020 in the corrected record, but single years swing far more: the observatory measured",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The atlas grid shows about 475 mm for the central point, well below the observatory. A one-kilometre estimate in a place where rainfall changes this fast is easily out by a wide margin, so for gardens, roofs and drainage the station figure is the safer guide. Both records agree on timing: about 30% of the year’s rain falls in September.",
+    "now": "The record on this page follows the observatory and gives about 710 mm a year for 1996–2025. Where rainfall changes this fast, one figure cannot stand for the whole city: a garden or roof on the western edge should be planned on much less, and one toward Santiago on more. The timing is shared: about 30% of the year’s rain falls in September.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "average about 162 nights above 20 °C, against about 125 in the grid.",
+    "now": "average about 162 nights above 20 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow the city observatory, SMN station 19052, 5.4 km away. The grid had been about a third too dry and its nights 2–3 °C too cold."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The grid had been about a third too dry throughout and its nights 2–3 °C too cold.",
+    "now": "The grid had been about a quarter too dry until 2011 and about two-fifths too dry after it, with nights about 1.5–3 °C too cold.",
+    "why": "Gauge and grid means are 646 and 477 mm for 1991–2011, 762 and 454 mm for 2012–2025; night corrections run from 1.5 to 3.1 °C."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "above 1991–2020 in the corrected record, but single years",
+    "now": "above 1991–2020 in the corrected record, but only about 4% above it in the observatory’s own nearly complete years, and single years",
+    "why": "The 9% partly reflects the larger correction after 2011. Counted from the SMN daily file for station 19052, 2011 left out: about 694 mm and 724 mm."
    }
   ],
   "removed": [

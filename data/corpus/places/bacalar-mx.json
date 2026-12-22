@@ -26,7 +26,7 @@
    "trade-wind"
   ],
   "summaryShort": "A small town on a long freshwater lagoon in southern Quintana Roo, where white limestone makes the water blue, living microbial reefs line the shore, and hurricanes set the risk.",
-  "summaryImmersive": "Bacalar looks east over a lagoon roughly 40 km long and at most about 2 km wide. Groundwater feeds it through the limestone, and the pale bottom is much of the reason the water looks so blue. It is hot all year: afternoons average about 30 °C in January and 34 °C in August, and about 262 nights a year stay above 20 °C. From December to April only about 130 mm of rain falls; June to November brings about 950 mm of the yearly 1,166 mm, with a lull in July. The wet months are also hurricane months. In August 2007 Hurricane Dean came ashore as a Category 5 storm about 63 km east. The lagoon has its own weak point: in June 2020 floodwater turned it brown, and Ecosur researchers report a growing load of organic matter.",
+  "summaryImmersive": "Bacalar looks east over a lagoon roughly 40 km long and at most about 2 km wide. Groundwater feeds it through the limestone, and the pale bottom is much of the reason the water looks so blue. It is hot all year: afternoons average about 30 °C in January and 34 °C in August, and about 253 nights a year stay above 20 °C. From December to April only about 167 mm of rain falls; June to November brings about 1,040 mm of the yearly 1,326 mm, with a lull in July. The wet months are also hurricane months. In August 2007 Hurricane Dean came ashore as a Category 5 storm about 63 km east. The lagoon has its own weak point: in June 2020 floodwater turned it brown, and Ecosur researchers report a growing load of organic matter.",
   "whyDistinct": "Most of this limestone peninsula has almost no lakes, because rain sinks straight into the rock. Here groundwater comes back to the surface and fills a long freshwater lagoon, with cenotes opening in its bed. The water is rich in dissolved carbonate and sulphate, and microbes along the shore have built a reef-like bed of microbialites more than 10 km long, possibly the largest living freshwater ones known. The climate itself is ordinary for the lowland tropics: the warmest and coolest months differ by only about 4 °C in the afternoon. The same rock that filters the water also lets septic waste and farm runoff travel underground to the lagoon, so its colour depends on what happens on land. Whether the lagoon cools the town has not been measured.",
   "climate": {
    "tempHighC": [
@@ -102,7 +102,7 @@
     "Lime-sensitive plants on thin soil over limestone"
    ],
    "orchard": "Pineapple is the crop most tied to the municipality: a 2016 study, using 2014 figures, called Bacalar the main producer in Quintana Roo. A 2024 state support programme for producers here and in neighbouring municipalities covered pineapple, pitahaya, lime, coconut and soursop. Hurricane Dean destroyed citrus, maize and habanero crops across the peninsula in 2007.",
-   "homeGarden": "Frost does not occur in the record, so planting follows the rain. June to November is the wet season; from December to April a garden needs watering. Pots or raised beds help where rock lies just under the surface, and afternoons above 35 °C on about 54 days a year call for shade over tender greens. The hardiness zone is an estimate."
+   "homeGarden": "Frost does not occur in the record, so planting follows the rain. June to November is the wet season; from December to April a garden needs watering. Pots or raised beds help where rock lies just under the surface, and afternoons above 35 °C on about 45 days a year call for shade over tender greens. The hardiness zone is an estimate."
   },
   "risks": {
    "wildfire": {
@@ -113,27 +113,27 @@
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "In June 2020 rain linked to Tropical Storm Cristóbal sent brown runoff into the lagoon; Chetumal’s airport station logged 132 mm on 1 June and 80 mm on 5 June. On 17 June 2024 it logged 99 mm in a day. The wettest five days of an average year bring about 160 mm."
+    "note": "In June 2020 rain linked to Tropical Storm Cristóbal sent brown runoff into the lagoon; Chetumal’s airport station logged 132 mm on 1 June and 80 mm on 5 June. On 17 June 2024 it logged 99 mm in a day. The wettest five days of an average year bring about 180 mm."
    },
    "drought": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Only about 130 mm of rain falls from December to April, and the longest dry spell averages about 53 days. At the INIA Caechet station March averages only about 3 days with rain (1991–2020). The 1996–2025 record is about 6% drier than 1991–2020."
+    "note": "Only about 167 mm of rain falls from December to April, and the longest dry spell averages about 53 days. At the INIA Caechet station March averages only about 3 days with rain (1991–2020). The 1996–2025 record is about 3% drier than 1991–2020."
    },
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "About 54 days a year pass 35 °C and about 262 nights stay above 20 °C, with humidity near 75–85%. The station at INIA Caechet, about 14 km south-southwest, reached 41 °C on 12 May 1983."
+    "note": "About 45 days a year pass 35 °C and about 253 nights stay above 20 °C, with monthly humidity between about 73% and 83%. The station at INIA Caechet, about 14 km south-southwest, reached 41 °C on 12 May 1983."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "There is no frost in the record. The coldest night of an average year is about 13 °C on the grid; the INIA Caechet station read 4 °C on 16 January 1982."
+    "note": "There is no frost in the record. The coldest night of an average year is about 13 °C in the corrected record; the INIA Caechet station read 4 °C on 16 January 1982."
    },
    "smoke": {
     "level": "low",
     "trend": "stable",
-    "note": "Rated low because the risky season is short: smoke is most likely from March to May, when little rain falls, and June brings about 213 mm. This is an estimate, since the town has no known air-quality record."
+    "note": "Rated low because the risky season is short: smoke is most likely from March to May, when little rain falls, and June brings about 243 mm. This is an estimate, since the town has no known air-quality record."
    },
    "storm": {
     "level": "high",
@@ -200,11 +200,11 @@
    {
     "placeId": "merida-mx",
     "label": "Mérida, Yucatán",
-    "note": "About 284 km north-northwest, on the drier side of the peninsula. Mérida gets about 961 mm of rain a year against Bacalar’s 1,166 mm, and has about 78 days above 35 °C against 54. It is a large state capital with far more services and no lagoon."
+    "note": "About 284 km north-northwest, on the drier side of the peninsula. Mérida gets about 961 mm of rain a year against Bacalar’s 1,326 mm, and has about 134 days above 35 °C against 45. It is a large state capital with far more services and no lagoon."
    },
    {
     "label": "Chetumal",
-    "note": "The state capital, about 22 km south-southeast on a Caribbean bay, with 169,028 people in 2020. Its 1991–2020 station normals show similar afternoons but warmer nights: about 25.5 °C in June, against about 23 °C in Bacalar’s record. It has the airport and the state government, and direct exposure to storm surge."
+    "note": "The state capital, about 22 km south-southeast on a Caribbean bay, with 169,028 people in 2020. Its 1991–2020 station normals show similar afternoons but warmer nights: about 25.5 °C in June, against about 24 °C in Bacalar’s record. It has the airport and the state government, and direct exposure to storm surge."
    },
    {
     "label": "Mahahual",
@@ -291,10 +291,10 @@
  "experience": {
   "feel": "Warm water, strong light and air that stays humid. Afternoons average 30 °C in the coolest month and 34 °C in the hottest, and from May to September nights stay near 23 °C, so a fan or air conditioning matters more than a coat.",
   "seasons": {
-   "winter": "The most comfortable months: afternoons near 31 °C, nights near 19 °C and about 85 mm of rain from December to February. Now and then a norte, a burst of northerly wind, brings cloud, rain and a cooler night.",
-   "spring": "March is the driest month, with about 18 mm of rain, and May the hottest of the season at about 34 °C. Rain builds late: about 85 mm falls in May, two-thirds of the spring total.",
-   "summer": "June is the wettest month, with about 213 mm. July eases to about 122 mm before August picks up again. Afternoons stay near 34 °C and nights near 23 °C, and hurricane season is under way.",
-   "autumn": "September and October each bring about 178 mm, and storms can arrive from the Caribbean. By November rain falls to about 101 mm and nights to about 20 °C."
+   "winter": "The most comfortable months: afternoons near 31 °C, nights near 18 °C and about 110 mm of rain from December to February. Now and then a norte, a burst of northerly wind, brings cloud, rain and a cooler night.",
+   "spring": "March is the driest month, with about 22 mm of rain, and May the hottest of the season at about 34 °C. Rain builds late: about 117 mm falls in May, two-thirds of the spring total.",
+   "summer": "June is the wettest month, with about 243 mm. July eases to about 138 mm before August picks up again. Afternoons stay near 34 °C and nights near 23 °C, and hurricane season is under way.",
+   "autumn": "September and October each bring about 180 mm, and storms can arrive from the Caribbean. By November rain falls to about 118 mm and nights to about 20 °C."
   },
   "travelerFit": "Visitors come to swim, paddle and sail on the lagoon, see the microbialites, and visit the fort and the Maya sites inland. December to April has the least rain. Heavy storms can turn the water brown: a 2024 study in the journal Hydrology says the change after June 2020 lasted more than a year.",
   "residentFit": "It suits people who want a small lagoon town, can work with a modest set of local services, and are willing to use Chetumal for hospitals, flights and larger shopping. A house needs shutters, drainage and a storm plan.",
@@ -303,9 +303,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 23049 (generated climate record)",
     "kind": "daymet",
-    "note": "Checked against GHCN-Daily MXN00023049, about 14 km south-southwest, over 20 overlapping years: temperatures agree within 0.8 °C and precipitation within 4%.",
+    "note": "Rain, by month, and temperature are corrected to INIA Caechet, about 14 km south-southwest, separately for the years before and after about 2013, when the grid lost its nearby stations.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -559,9 +559,9 @@
     "url": "https://es.wikipedia.org/wiki/Bacalar"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agreed with a station about 14 km away over 20 shared years. That station’s 1991–2020 normal is wetter, 1,357 mm a year against 1,166 mm, as is Chetumal’s at 1,355.5 mm; the periods differ, and the station normal includes the extreme rain of August 2001. No current station in the town itself was found, and wind on the lagoon was not measured. Sources disagree on the lagoon’s length (from about 40 to 60 km); this profile uses roughly 40 km. The altitude is INEGI’s 11 m; the climate grid cell is at 16 m. Hardiness zone 12a is an estimate from the coldest night of an average year, about 13 °C on the grid and nearer 10 °C at the station. The soil pH, cost and access figures, risk levels and scores are editorial. Lagoon chemistry, the Ecosur report card, shoreline housing, the 2020 colour change, crop details and the 1858 capture rest partly on search results rather than opened pages. The town’s 12-bed hospital is known only from a 2023 search result. The INEGI soil and forest figures describe Othón P. Blanco before Bacalar separated from it.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid lost its nearby stations around 2013 and then ran too dry, with afternoons too hot, so rain and temperature have been corrected to the weather service station INIA Caechet, about 14 km away, which has 32 usable years. The correction raised yearly rain from 1,166 mm to 1,326 mm, close to that station’s 1991–2020 normal of 1,357 mm and Chetumal’s 1,355.5 mm. The station’s rain record after 2012 has only about ten complete years, and its readings may not match the lagoon shore exactly. No current station in the town itself was found, and wind on the lagoon was not measured. Sources disagree on the lagoon’s length (from about 40 to 60 km); this profile uses roughly 40 km. The altitude is INEGI’s 11 m; the climate grid cell is at 16 m. Hardiness zone 12a is an estimate from the coldest night of an average year, about 13 °C in the corrected record and nearer 10 °C at the station. The soil pH, cost and access figures, risk levels and scores are editorial. Lagoon chemistry, the Ecosur report card, shoreline housing, the 2020 colour change, crop details and the 1858 capture rest partly on search results rather than opened pages. The town’s 12-bed hospital is known only from a 2023 search result. The INEGI soil and forest figures describe Othón P. Blanco before Bacalar separated from it.",
   "climateChange": {
-   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. In Bacalar’s own record, June–August afternoons in 1996–2025 were already about 0.4 °C warmer than in 1991–2020. More warmth means more days above 35 °C and hotter nights. No projection for the town itself is used here.",
+   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. In Bacalar’s corrected record, June–August afternoons in 1996–2025 were about as warm as in 1991–2020, while January nights were about 0.5 °C warmer. More warmth means more days above 35 °C and hotter nights. No projection for the town itself is used here.",
    "outlook2100": "Models agree on heavier hurricane rain as air warms, and higher seas raise storm surge; they do not agree on how many storms there will be. Under the peninsula, fresh groundwater floats on salt water, so rising seas could make the lagoon’s supply saltier. That last step is an editor’s inference, not a forecast for Bacalar.",
    "keyShifts": [
     {
@@ -572,12 +572,12 @@
     {
      "variable": "Hot days and warm nights",
      "direction": "up",
-     "note": "The record already has about 54 days above 35 °C and 262 nights above 20 °C a year."
+     "note": "The record already has about 45 days above 35 °C and 253 nights above 20 °C a year."
     },
     {
      "variable": "Yearly rainfall",
      "direction": "mixed",
-     "note": "The 1996–2025 mean is about 6% below 1991–2020, but projections for southern Mexico vary widely."
+     "note": "The 1996–2025 mean is about 3% below 1991–2020, but projections for southern Mexico vary widely."
     },
     {
      "variable": "Sea level and salt water in the aquifer",
@@ -626,21 +626,21 @@
   ]
  },
  "history": {
-  "why": "Bacalar’s climate is typical of the lowland Caribbean tropics; its water is not. The land is flat limestone at about 11 m, so there are no hills to wring out rain or cool the air, and afternoons average 30–34 °C in every month. The town lies in the belt of easterly trade winds, which are strongest in winter, when rain is lowest. From June to November moist air and passing storms bring about 950 mm of the yearly 1,166 mm. Rain sinks into the rock, moves underground and returns in the lagoon. That is why the town has a clear freshwater lake, and why anything spilled on land can end up in it.",
-  "immersive": "The lagoon lies along the whole east side of the town, so the sun comes up over the water. Near the shore it is pale and shallow over white limestone; farther out it darkens where the bottom drops away. The fort, finished in 1729 after pirates had sacked the town, still stands. There is no real cold season to mark the year. The change is in the rain: a dry stretch from December to April, then heavy showers from June, a lull in July and the wettest skies again in September and October. After a big storm runoff can turn the blue water brown, as it did in June 2020.",
+  "why": "Bacalar’s climate is typical of the lowland Caribbean tropics; its water is not. The land is flat limestone at about 11 m, so there are no hills to wring out rain or cool the air, and afternoons average 30–34 °C in every month. The town lies in the belt of easterly trade winds, which are strongest in winter, when rain is lowest. From June to November moist air and passing storms bring about 1,040 mm of the yearly 1,326 mm. Rain sinks into the rock, moves underground and returns in the lagoon. That is why the town has a clear freshwater lake, and why anything spilled on land can end up in it.",
+  "immersive": "The lagoon lies along the whole east side of the town, so the sun comes up over the water. Near the shore it is pale and shallow over white limestone; farther out it darkens where the bottom drops away. The fort, finished in 1729 after pirates had sacked the town, still stands. There is no real cold season to mark the year. The change is in the rain: a dry stretch from December to April, then heavy showers from June, a lull in July and heavy rain again from August to October. After a big storm runoff can turn the blue water brown, as it did in June 2020.",
   "feel": "Hot, humid and bright, with the lagoon in view from much of the shore. January nights average about 18 °C and are the coolest of the year; from May to September they stay near 23 °C. The town is small, and its centre and fort are close to the water.",
   "seasons": {
-   "winter": "Dry and warm, with afternoons of 30–31 °C and nights of 18–19 °C. December, January and February each bring about 20–36 mm of rain, some of it with northerly storms called nortes, and the trade winds are at their strongest.",
-   "spring": "Dry until May. March and April bring about 18 mm and 27 mm of rain, afternoons climb from about 33 °C to 34 °C, and many forest trees drop leaves before the rains return.",
-   "summer": "Wet, but not evenly so. June brings about 213 mm, July about 122 mm and August about 160 mm. August afternoons average about 34 °C, and nights give little relief.",
-   "autumn": "September and October bring about 356 mm between them, in the busiest part of the hurricane season. Afternoons slip from about 34 °C in September to 31 °C in November."
+   "winter": "Dry and warm, with afternoons of 30–31 °C and nights of 18–19 °C. December, January and February each bring about 25–46 mm of rain, some of it with northerly storms called nortes, and the trade winds are at their strongest.",
+   "spring": "Dry until May. March and April bring about 22 mm and 35 mm of rain, afternoons climb from about 33 °C to 34 °C, and many forest trees drop leaves before the rains return.",
+   "summer": "Wet, but not evenly so. June brings about 243 mm, July about 138 mm and August about 185 mm. August afternoons average about 34 °C, and nights give little relief.",
+   "autumn": "September and October bring about 358 mm between them, in the busiest part of the hurricane season. Afternoons slip from about 34 °C in September to 31 °C in November."
   },
   "travelerFit": "A stop for lagoon swimming, paddling, the 1729 fort and Cenote Azul, with Chacchoben, Dzibanché and Kohunlich within a day’s drive and the Caribbean reef at Mahahual to the east.",
   "residentFit": "Best for people who like small towns and heat, have income that does not depend on the local job market, and can reach Chetumal when they need a hospital, a flight or an office.",
   "contrasts": [
    {
     "label": "Chetumal (≈22 km SSE, on Chetumal Bay)",
-    "note": "A city of 169,028 people on salt water. Its June nights average about 25.5 °C (1991–2020), about 2.5 °C warmer than Bacalar’s, and Hurricane Janet’s surge reached deep into its streets in 1955."
+    "note": "A city of 169,028 people on salt water. Its June nights average about 25.5 °C (1991–2020), about 2 °C warmer than Bacalar’s, and Hurricane Janet’s surge reached deep into its streets in 1955."
    },
    {
     "label": "Mahahual (≈72 km E, on the Caribbean)",
@@ -670,26 +670,26 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Afternoons about 30 °C in January and 34 °C in August; 1,166 mm a year; 262 nights above 20 °C",
+    "claim": "Afternoons about 30 °C in January and 34 °C in August; 1,326 mm a year; 253 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "highC January 30.3, August 34.2; annual precipMm 1165.9; nightsAbove20C 262.4",
+    "quote": "highC January 30.2, August 34.2; annual precipMm 1325.7; nightsAbove20C 253.4",
     "via": "datasheet"
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "About 130 mm from December to April and 950 mm from June to November",
+    "claim": "About 167 mm from December to April and 1,040 mm from June to November",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "precipMm Dec–Apr 29.2, 35.6, 20.2, 18, 26.6; Jun–Nov 213.4, 121.5, 159.7, 177.9, 177.9, 101.4",
+    "quote": "precipMm Dec–Apr 39.2, 45.6, 25, 22.3, 35.1; Jun–Nov 242.6, 137.9, 184.8, 175.9, 181.9, 118.1",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 54 days above 35 °C and a longest dry spell of about 53 days",
+    "claim": "About 45 days above 35 °C and a longest dry spell of about 53 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 54.1; longestDrySpellDays 52.8; wettest5DayMm 160.4",
+    "quote": "daysAbove35C 44.9; longestDrySpellDays 52.8; wettest5DayMm 179.7",
     "via": "datasheet"
    },
    {
@@ -697,15 +697,15 @@
     "claim": "No frost; coldest night of an average year about 13 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 0; coldestNightOfAnAverageYearC 13.1",
+    "quote": "frostDays 0; coldestNightOfAnAverageYearC 12.5 (1991–2020), 13.1 (1996–2025)",
     "via": "datasheet"
    },
    {
     "field": "place.risks.drought.note",
-    "claim": "The recent record is about 6% drier than 1991–2020; summer afternoons 0.4 °C warmer",
+    "claim": "The recent record is about 3% drier than 1991–2020; January nights 0.5 °C warmer",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.4; annualPrecipDeltaPct -5.8",
+    "quote": "jjaHighDeltaC -0.1; janLowDeltaC 0.5; annualPrecipDeltaPct -3",
     "via": "datasheet"
    },
    {
@@ -910,10 +910,10 @@
    },
    {
     "field": "place.nearbyContrasts.0.note",
-    "claim": "Mérida: 961 mm a year, 78 days above 35 °C",
+    "claim": "Mérida: 961 mm a year, 134 days above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "merida-mx annual precipMm 961.2; daysAbove35C 77.7",
+    "quote": "merida-mx annual precipMm 961.2; daysAbove35C 134.3",
     "via": "datasheet"
    },
    {
@@ -1135,6 +1135,174 @@
     "was": "Sunset palapa over Laguna de Bacalar's still lagoon on the Yucatán Caribbean",
     "now": "Sunrise over Laguna de Bacalar, Quintana Roo, photographed on 16 December 2025",
     "why": "Commons files the photo under sunrises, and the lagoon is not on the Caribbean coast."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 262 nights … only about 130 mm of rain falls; June to November brings about 950 mm of the yearly 1,166 mm",
+    "now": "about 253 nights … only about 167 mm of rain falls; June to November brings about 1,040 mm of the yearly 1,326 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 54 days",
+    "now": "about 45 days",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "about 160 mm",
+    "now": "about 180 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 130 mm … about 6% drier",
+    "now": "Only about 167 mm … about 3% drier",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "About 54 days a year pass 35 °C and about 262 nights stay above 20 °C, with humidity near 75–85%.",
+    "now": "About 45 days a year pass 35 °C and about 253 nights stay above 20 °C, with monthly humidity between about 73% and 83%.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "about 213 mm",
+    "now": "about 243 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "Bacalar’s 1,166 mm, and has about 78 days above 35 °C against 54.",
+    "now": "Bacalar’s 1,326 mm, and has about 134 days above 35 °C against 45.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "against about 23 °C in Bacalar’s record",
+    "now": "against about 24 °C in Bacalar’s record",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 19 °C and about 85 mm",
+    "now": "nights near 18 °C and about 110 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 18 mm of rain … about 85 mm falls in May",
+    "now": "about 22 mm of rain … about 117 mm falls in May",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 213 mm. July eases to about 122 mm",
+    "now": "about 243 mm. July eases to about 138 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "each bring about 178 mm … about 101 mm",
+    "now": "each bring about 180 mm … about 118 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 23049 (generated climate record)",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Checked against GHCN-Daily MXN00023049, about 14 km south-southwest, over 20 overlapping years: temperatures agree within 0.8 °C and precipitation within 4%.",
+    "now": "Rain, by month, and temperature are corrected to INIA Caechet, about 14 km south-southwest, separately for the years before and after about 2013, when the grid lost its nearby stations.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, which agreed with a station about 14 km away over 20 shared years. That station’s 1991–2020 normal is wetter, 1,357 mm a year against 1,166 mm, as is Chetumal’s at 1,355.5 mm; the periods differ, and the station normal includes the extreme rain of August 2001. No current station",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid lost its nearby stations around 2013 and then ran too dry, with afternoons too hot, so rain and temperature have been corrected to the weather service station INIA Caechet, about 14 km away, which has 32 usable years. Yearly rain rose from 1,166 mm to 1,326 mm, close to that station’s 1991–2020 normal of 1,357 mm and Chetumal’s 1,355.5 mm. The station’s rain record after 2012 has only about ten complete years, and its readings may not match the lagoon shore exactly. No current station",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In Bacalar’s own record, June–August afternoons in 1996–2025 were already about 0.4 °C warmer than in 1991–2020.",
+    "now": "In Bacalar’s corrected record, June–August afternoons in 1996–2025 were about as warm as in 1991–2020, while January nights were about 0.5 °C warmer.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "about 54 days above 35 °C and 262 nights",
+    "now": "about 45 days above 35 °C and 253 nights",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "about 6% below",
+    "now": "about 3% below",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.why",
+    "was": "about 950 mm of the yearly 1,166 mm",
+    "now": "about 1,040 mm of the yearly 1,326 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.immersive",
+    "was": "a lull in July and the wettest skies again in September and October",
+    "now": "a lull in July and heavy rain again from August to October",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 20–36 mm",
+    "now": "about 25–46 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 18 mm and 27 mm",
+    "now": "about 22 mm and 35 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "June brings about 213 mm, July about 122 mm and August about 160 mm",
+    "now": "June brings about 243 mm, July about 138 mm and August about 185 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 356 mm",
+    "now": "about 358 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "about 2.5 °C warmer",
+    "now": "about 2 °C warmer",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Yearly rain rose from 1,166 mm to 1,326 mm",
+    "now": "The correction raised yearly rain from 1,166 mm to 1,326 mm",
+    "why": "The sentence read as a trend; the rise comes from the station correction, not from the weather."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 13 °C on the grid and nearer 10 °C at the station",
+    "now": "about 13 °C in the corrected record and nearer 10 °C at the station",
+    "why": "The record is no longer the bare grid: its nights are corrected to the station."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 13 °C on the grid",
+    "now": "about 13 °C in the corrected record",
+    "why": "The record is no longer the bare grid: its nights are corrected to the station."
    }
   ],
   "removed": [

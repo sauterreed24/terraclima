@@ -26,7 +26,7 @@
    "hurricane-track"
   ],
   "summaryShort": "A silver town on a steep Guerrero hillside at 1,773 m, with mild nights, almost no frost, dry winters and about four-fifths of its rain in four months.",
-  "summaryImmersive": "Taxco is built on a slope so uneven that one mansion on its main square shows two storeys in front and five behind. That height, about 1,773 m, keeps it cooler than the valleys below: afternoons average about 26 °C in December and 31 °C in April and May, and nights run from about 10 °C to 16 °C. Frost almost never comes. From November to April only about 39 mm of rain falls; from June to September about 804 mm does, out of 980 mm a year, and the station in town measures more. Water then runs off steep stone streets, and slopes and mountain roads can fail. Silver built the town, first from the mines and later from the workshops that opened after 1931. The trade-offs are the climb, the wet-season roads, dry-season fires, and security: public transport stopped for about a week in January 2024.",
+  "summaryImmersive": "Taxco is built on a slope so uneven that one mansion on its main square shows two storeys in front and five behind. That height, about 1,773 m, keeps it cooler than the valleys below: afternoons average about 26 °C in December and 31 °C in April and May, and nights run from about 13 °C to 17 °C. Frost almost never comes. From November to April only about 64 mm of rain falls; from June to September about 1,023 mm does, out of 1,304 mm a year. Water then runs off steep stone streets, and slopes and mountain roads can fail. Silver built the town, first from the mines and later from the workshops that opened after 1931. The trade-offs are the climb, the wet-season roads, dry-season fires, and security: public transport stopped for about a week in January 2024.",
   "whyDistinct": "Height does most of the work, but the slope matters too. In 1991–2020 April afternoons averaged about 38 °C at the Iguala station, at about 730 m, and about 32 °C at the station in Taxco, at about 1,710 m (about 30 °C if its doubtful 2005–2011 readings are left out). January nights, though, averaged only about 1.6 °C cooler in Taxco than in Iguala, where the height alone would suggest a gap of about 6 °C. Stations at Acuitlapan and Tetipac, at similar or slightly lower heights, had colder January nights than the town. That pattern fits cold air draining off the hillside and settling lower down, which is the usual cause of a thermal belt; it is inferred from the station averages, not from a study of the town.",
   "climate": {
    "tempHighC": [
@@ -96,13 +96,13 @@
     "Frost-tender ornamentals, where they can be watered"
    ],
    "tricky": [
-    "Anything unwatered from November to April, when only about 39 mm falls",
+    "Anything unwatered from November to April, when only about 64 mm falls",
     "Apples and other fruit that need a cold winter: January afternoons average about 26 °C",
     "Deep-rooted crops on thin, stony Leptosol slopes",
     "Bare soil on steep plots in the June–September rains"
    ],
    "orchard": "Frost is so rare that tender fruit trees such as avocado should come through the winter, though that is inferred from the temperature record rather than from a local orchard. Water in the dry season and soil depth on the slope decide more than cold. Fruit that needs long winter chill is a poor match.",
-   "homeGarden": "The record shows about 365 frost-free days and roughly 3,980 growing degree days (base 10 °C), so something can grow in every month. The longest dry spell of an average year lasts about 95 days: store roof water, mulch, and terrace or plant steep ground before June."
+   "homeGarden": "The record shows about 365 frost-free days and roughly 4,260 growing degree days (base 10 °C), so something can grow in every month. The longest dry spell of an average year lasts about 94 days: store roof water, mulch, and terrace or plant steep ground before June."
   },
   "risks": {
    "wildfire": {
@@ -118,17 +118,17 @@
    "drought": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Only about 39 mm falls from November to April, and the longest dry spell averages about 95 days. The station in town measured about 780 mm in 2002, against 1,882 mm in 2017. In 2010 about 8% of homes in the city had no piped water."
+    "note": "Only about 64 mm falls from November to April, and the longest dry spell averages about 94 days. The station in town measured about 780 mm in 2002, against 1,882 mm in 2017. In 2010 about 8% of homes in the city had no piped water."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The grid averages about 1.6 days a year above 35 °C, and no night stays above 20 °C. Hot years still happen: May 2024 afternoons averaged about 34 °C at the station in town, which logged 10 days above 35 °C that year and a high of 39 °C."
+    "note": "The record averages about 1.6 days a year above 35 °C, and only five or six nights stay above 20 °C. Hot years still happen: May 2024 afternoons averaged about 34 °C at the station in town, which logged 10 days above 35 °C that year and a high of 39 °C."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 7.4 °C on the grid. The lowest reading at the station in town since 1990 is 7 °C, on 6 February 1992 and again on 22 and 23 November 2002."
+    "note": "The coldest night of an average year is about 9.5 °C in the corrected record. The lowest reading at the station in town since 1990 is 7 °C, on 6 February 1992 and again on 22 and 23 November 2002."
    },
    "smoke": {
     "level": "moderate",
@@ -195,12 +195,12 @@
   "nearbyContrasts": [
    {
     "label": "Iguala",
-    "note": "About 24 km south-southeast and about 1,040 m lower: afternoons at its station average about 38 °C in April against about 32 °C at the station in Taxco (about 30 °C without its doubtful 2005–2011 readings), and rain is similar, about 1,092 mm a year (1991–2020)."
+    "note": "About 24 km south-southeast and about 1,040 m lower: afternoons at its station average about 38 °C in April against about 32 °C at the station in Taxco (about 30 °C without its doubtful 2005–2011 readings), and it gets less rain, about 1,092 mm a year (1991–2020) against about 1,304 mm in Taxco’s climate record."
    },
    {
     "placeId": "cuernavaca-mx",
     "label": "Cuernavaca, Morelos",
-    "note": "About 56 km northeast at an elevation of about 1,510 m: the grid record there is almost the same, with May afternoons near 31 °C, January nights near 10 °C and about 972 mm of rain. The difference is the site, a large city against a small one on a steep hillside."
+    "note": "About 56 km northeast at an elevation of about 1,510 m: the climate record there is much the same, with May afternoons near 31 °C, January nights near 12 °C against 13 °C in Taxco, and about 1,413 mm of rain. The difference is the site, a large city against a small one on a steep hillside."
    },
    {
     "label": "Acuitlapan",
@@ -282,12 +282,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm by day, mild by night, and either very dry or very wet. Afternoons average about 26 °C to 31 °C all year, nights fall to about 10 °C in January and hold near 15 °C in the rains, and almost every walk is uphill or down on narrow stone streets that mostly lack pavements.",
+  "feel": "Warm by day, mild by night, and either very dry or very wet. Afternoons average about 26 °C to 31 °C all year, nights average about 13 °C in January and 15 °C to 16 °C in the rains, and almost every walk is uphill or down on narrow stone streets that mostly lack pavements.",
   "seasons": {
-   "winter": "Dry and warm, with afternoons near 27 °C and nights near 11 °C. Only about 10 mm of rain falls from December to February, and the lowest reading at the station in town since 1990 is 7 °C.",
-   "spring": "The hottest months. Afternoons average about 30 °C in March and 31 °C in April and May, and forest fires are most likely before the rains. About 67 mm falls in May as the wet season begins.",
-   "summer": "The rains bring about 612 mm from June to August. The station in town records rain on slightly more than half of these days, afternoons ease to about 28 °C, and nights hold near 15 °C.",
-   "autumn": "September is still very wet, at about 193 mm; October drops to about 69 mm and November to 13 mm. Afternoons stay near 27 °C while nights cool from about 15 °C to 12 °C."
+   "winter": "Dry and warm, with afternoons near 27 °C and nights near 14 °C. Only about 14 mm of rain falls from December to February, and the lowest reading at the station in town since 1990 is 7 °C.",
+   "spring": "The hottest months. Afternoons average about 30 °C in March and 31 °C in April and May, and forest fires are most likely before the rains. About 115 mm falls in May as the wet season begins.",
+   "summer": "The rains bring about 766 mm from June to August. The station in town records rain on slightly more than half of these days, afternoons ease to about 28 °C, and nights hold near 16 °C.",
+   "autumn": "September is still very wet, at about 258 mm; October drops to about 102 mm and November to about 21 mm. Afternoons stay near 27 °C and nights near 15 °C."
   },
   "travelerFit": "Visitors come for silver workshops, Santa Prisca, the small museums near the main square and the Cacahuamilpa caves. The dry months from November to April make walking easiest; Holy Week and the silver fair are the main events. Check current security advice before travelling in Guerrero.",
   "residentFit": "It suits people who work in silver, crafts or tourism, or who want warm winters and can live with stairs. Before choosing a house, look at the slope above and below it, how water is stored, and how you would leave if the road were blocked.",
@@ -296,9 +296,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain and nights corrected to station Taxco (DGE) (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only, not checked against a station; the cell’s mean elevation is about 1,697 m.",
+    "note": "Corrected to SMN station 12169 (0.9 km, 22 overlapping years); afternoons stay on the grid. The cell’s mean elevation is about 1,697 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -484,20 +484,20 @@
     "url": "https://commons.wikimedia.org/wiki/File:2013-12-25_Panorama_Taxco_de_Alarc%C3%B3n_anagoria.JPG"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named, and the grid has not been validated against a station here, so its confidence is low. The grid cell averages about 1,697 m, about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because the slope is so steep that one cell mixes the town with lower ground. The usual drop with height would make the town about 0.5 °C cooler than the cell. The station in town, Taxco (DGE), shows otherwise: over the same years its January nights average about 2.8 °C warmer than the grid. It is also about 17% wetter, at about 1,146 mm a year against 980 mm. Both station averages are our own, from a daily record with gaps, and its unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest a change in the site or instrument. A sheltered built-up slope and the coarse grid probably explain the differences. Köppen Aw is on a boundary: the coldest month averages about 18.1 °C on the grid, against a limit of 18 °C, so a slightly cooler lane would count as Cwa. Hardiness zone 11b is an estimate from the coldest night of an average year (7.4 °C), close to the 11a limit. The thermal belt is inferred from station averages. Soil pH, risk levels, scores and the cost and access figures are editorial. Fire, hospital, earthquake-repair and security details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its nights turned about 3 °C too cold, as they also did at Cacalotenango. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.2 °C. Afternoons are left on the grid because the stations disagree about them. Confidence is moderate. The grid cell averages about 1,697 m, about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because the slope is so steep that one cell mixes the town with lower ground. The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest a change in the site or instrument. Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (9.5 °C), close to the 12a limit. The thermal belt is inferred from station averages. Soil pH, risk levels, scores and the cost and access figures are editorial. Fire, hospital, earthquake-repair and security details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Published ranges for Mexico as a whole run from about 1.1 °C warmer to about 3.0 °C warmer by 2060, with rain arriving in more variable and more intense bursts. For Taxco that would mean hotter Aprils and Mays and harder runoff on steep ground. No downscaled projection for the town is used here.",
-   "outlook2100": "By 2090 the national range runs from about 1.3 °C warmer to about 4.8 °C warmer, with rainfall between 3% and 15% lower for the country as a whole. A town that already gets only about 4% of its rain from November to April would depend more on stored water; how much more is not known.",
+   "outlook2100": "By 2090 the national range runs from about 1.3 °C warmer to about 4.8 °C warmer, with rainfall between 3% and 15% lower for the country as a whole. A town that already gets only about 5% of its rain from November to April would depend more on stored water; how much more is not known.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "On the grid, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
+     "note": "In the climate record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
     },
     {
      "variable": "Annual rainfall",
-     "direction": "down",
-     "note": "The grid’s 1996–2025 mean is about 11% below its 1991–2020 mean; the station in town shows a much smaller drop, about 3%."
+     "direction": "mixed",
+     "note": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change. National projections lean drier."
     },
     {
      "variable": "Intensity of rain",
@@ -519,14 +519,14 @@
     "paragraphs": [
      "Going down from Taxco to Iguala means losing about 1,040 m of height, and by day the difference is plain. In 1991–2020 April afternoons averaged about 38 °C at the Iguala station and about 32 °C at the station in Taxco, or about 30 °C without its doubtful readings from 2005 to 2011. Air warms as it sinks, so the valley’s heat is what its lower height would lead you to expect.",
      "Nights are the surprise. January nights averaged about 14.6 °C in Iguala and about 13 °C in Taxco, only about 1.6 °C cooler. At Acuitlapan, about 8 km northeast and about 110 m lower than Taxco’s station, they averaged about 11.8 °C. On calm, clear nights cold air slides off slopes and settles in low ground, and a town partway up can stay above it.",
-     "This has limits as evidence. The town station has gaps, its site or thermometer may have changed, and walls and paving also hold warmth after dark. The 1 km grid puts January nights lower, near 10 °C. A house in a gully may well be colder than one on an open shoulder of the hill, but no street-by-street measurements were found for this profile."
+     "This has limits as evidence. The town station has gaps, its site or thermometer may have changed, and walls and paving also hold warmth after dark. The climate record follows this station at night, with January nights near 13 °C; the uncorrected 1 km grid put them near 10 °C. A house in a gully may well be colder than one on an open shoulder of the hill, but no street-by-street measurements were found for this profile."
     ]
    },
    {
     "id": "four-wet-months",
     "title": "Four wet months and a long dry season",
     "paragraphs": [
-     "On the grid, June to September brings about 804 mm, or about 82% of the year’s 980 mm. The station in town averaged about 1,146 mm in 1996–2025, with rain on 16 to 19 days in each of those four months. From December to February it averages only about one rainy day a month, and the longest dry spell of a typical year lasts about 95 days.",
+     "In the corrected record June to September brings about 1,023 mm, or about 78% of the year’s 1,304 mm. The station in town averaged about 1,150 mm in the months it reported in 1996–2025, with rain on 16 to 19 days in each of those four months. From December to February it averages only about one rainy day a month, and the longest dry spell of a typical year lasts about 94 days.",
      "Totals swing widely from year to year. Among years with a nearly complete record, the town’s station measured about 780 mm in 2002 and about 1,882 mm in 2017. Tropical cyclones can add a burst: about 124 mm fell on 25 and 26 September 2024 as Hurricane John soaked Guerrero, and that September’s total reached about 420 mm.",
      "On this ground the rain leaves quickly. Streets paved in stone carry it downhill, and INEGI rates about half of the municipality as unfit for farming. For a household the practical questions are where the water from the slope above goes in September, and where the household supply comes from in April."
     ]
@@ -544,12 +544,12 @@
  },
  "history": {
   "why": "Taxco sits at a tropical latitude but at about 1,773 m, and height sets its days: afternoons average about 26 °C to 31 °C, while Iguala, about 1,040 m lower, averages about 38 °C in April. The slope shapes the nights. Cold air appears to drain past the town toward lower ground, so January nights at the station in town are milder than at Acuitlapan or Tetipac. The year then splits in two. June to September brings about four-fifths of the rain, some of it from Pacific tropical cyclones, and from November to April very little falls. Limestone and thin soils let that water go quickly, either down the streets or into the rock.",
-  "immersive": "Streets in Taxco are narrow, steep and paved in dark stone with patterns picked out in white, and the roofs are red tile. In the dry months afternoons reach about 27 °C and nights drop to about 11 °C. April and May are hot. Then the rains come, and through September the station in town records rain on more than half of the days. Water finds the lanes first. The town was built here for the silver in the rock, not for easy ground, and every delivery still pays for that choice.",
+  "immersive": "Streets in Taxco are narrow, steep and paved in dark stone with patterns picked out in white, and the roofs are red tile. In the dry months afternoons reach about 27 °C and nights drop to about 14 °C. April and May are hot. Then the rains come, and through September the station in town records rain on more than half of the days. Water finds the lanes first. The town was built here for the silver in the rock, not for easy ground, and every delivery still pays for that choice.",
   "feel": "A hill town in the literal sense, where the houses are stacked above each other and the twin towers of Santa Prisca, about 40 m high, rise from a small levelled hollow. Taxis and converted Volkswagen vans that run as minibuses handle the grades. Shops selling silver line the streets around the main square, called Plaza Borda, and visitors share the narrow roadway with traffic because there are few pavements.",
   "seasons": {
-   "winter": "The easiest walking weather: dry, with afternoons near 27 °C and nights near 11 °C. The National Silver Fair runs into early December, and jumiles, the small edible stink bugs of these hills, are in season until about February.",
+   "winter": "The easiest walking weather: dry, with afternoons near 27 °C and nights near 14 °C. The National Silver Fair runs into early December, and jumiles, the small edible stink bugs of these hills, are in season until about February.",
    "spring": "Hot and dry until May, with afternoons near 31 °C. Holy Week fills the streets with processions by day and night, and dry forests around the town are at their most flammable.",
-   "summer": "Rain on slightly more than half of the days, afternoons near 28 °C and nights near 15 °C. Leafless slopes turn green, and stone steps become slippery.",
+   "summer": "Rain on slightly more than half of the days, afternoons near 28 °C and nights near 16 °C. Leafless slopes turn green, and stone steps become slippery.",
    "autumn": "September is as wet as midsummer; by November the skies have cleared. At the start of November people gather jumiles in the mountain park of Huixteco and crown a Jumil Queen."
   },
   "travelerFit": "Come for silver made in local workshops, the gold-covered altarpieces of Santa Prisca, the Spratling and viceregal art museums, the cable car to Monte Taxco, and the caves at Cacahuamilpa. Wear shoes with grip, and allow for steep walks between them.",
@@ -561,7 +561,7 @@
    },
    {
     "label": "Cuernavaca (≈56 km NE, ≈260 m lower)",
-    "note": "Nearly the same averages on the grid, in a much larger city: about 31 °C on May afternoons and about 972 mm of rain a year."
+    "note": "Much the same averages, in a much larger city: about 31 °C on May afternoons and about 1,413 mm of rain a year."
    }
   ],
   "history": [
@@ -587,34 +587,34 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Rain is about 980 mm a year, about 804 mm of it from June to September and about 39 mm from November to April",
+    "claim": "Rain is about 1,304 mm a year, about 1,023 mm of it from June to September and about 64 mm from November to April",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 979.8; June 194.8, July 206, August 210.8, September 192.8; November–April 12.9, 3.2, 1.7, 4.7, 5.6, 11.2",
+    "quote": "annual precipMm 1304.1; June 219.5, July 254.8, August 291.2, September 257.9; November–April 20.5, 5.1, 2.6, 6.4, 8.8, 20.5",
     "via": "datasheet"
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Afternoons average about 26 °C in December and 31 °C in April and May; nights run from about 10 °C to 16 °C",
+    "claim": "Afternoons average about 26 °C in December and 31 °C in April and May; nights run from about 13 °C to 17 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "highC December 25.6, April 30.8, May 30.9; lowC January 10.4, June 16",
+    "quote": "highC December 25.6, April 30.8, May 30.9; lowC January 13.2, April 16.7",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 1.6 days a year above 35 °C and no nights above 20 °C on the grid",
+    "claim": "About 1.6 days a year above 35 °C and five or six nights above 20 °C in the record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 1.6; nightsAbove20C 0; coldestNightOfAnAverageYearC 7.4",
+    "quote": "daysAbove35C 1.6; nightsAbove20C 5.5; coldestNightOfAnAverageYearC 9.5",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Season averages: winter near 27/11 °C and 10 mm; summer near 28/15 °C and 612 mm",
+    "claim": "Season averages: winter near 27/14 °C and 14 mm; summer near 28/16 °C and 766 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 26.6, meanLowC 10.9, precipMm 9.6; summer meanHighC 28.3, meanLowC 15.4, precipMm 611.6",
+    "quote": "winter meanHighC 26.6, meanLowC 14, precipMm 14.1; summer meanHighC 28.3, meanLowC 15.6, precipMm 765.5",
     "via": "datasheet"
    },
    {
@@ -956,6 +956,216 @@
     "was": "Fire, earthquake-repair and security details",
     "now": "Fire, hospital, earthquake-repair and security details",
     "why": "The hospital sentence rests on search results."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "nights run from about 10 °C to 16 °C",
+    "now": "nights run from about 13 °C to 17 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "only about 39 mm of rain falls; from June to September about 804 mm does, out of 980 mm a year, and the station in town measures more.",
+    "now": "only about 64 mm of rain falls; from June to September about 1,023 mm does, out of 1,304 mm a year.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "about 39 mm",
+    "now": "about 64 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,980 growing degree days",
+    "now": "roughly 4,260 growing degree days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 39 mm",
+    "now": "about 64 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 1.6 days a year above 35 °C, and no night stays above 20 °C.",
+    "now": "The record averages about 1.6 days a year above 35 °C, and only five or six nights stay above 20 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 7.4 °C on the grid",
+    "now": "about 9.5 °C in the corrected record",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and rain is similar, about 1,092 mm a year (1991–2020).",
+    "now": "and it gets a little less rain, about 1,092 mm a year (1991–2020).",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "the grid record there is almost the same, with May afternoons near 31 °C, January nights near 10 °C and about 972 mm of rain.",
+    "now": "the climate record there is much the same, with May afternoons near 31 °C, January nights near 12 °C against 13 °C in Taxco, and about 1,413 mm of rain.",
+    "why": "Both records are now corrected to stations in the towns."
+   },
+   {
+    "field": "experience.feel",
+    "was": "nights fall to about 10 °C in January and hold near 15 °C in the rains",
+    "now": "nights average about 13 °C in January and 15 °C to 16 °C in the rains",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 11 °C. Only about 10 mm",
+    "now": "nights near 14 °C. Only about 14 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "About 67 mm falls",
+    "now": "About 115 mm falls",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 612 mm",
+    "now": "about 766 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights hold near 15 °C",
+    "now": "nights hold near 16 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "at about 193 mm; October drops to about 69 mm and November to 13 mm. Afternoons stay near 27 °C while nights cool from about 15 °C to 12 °C.",
+    "now": "at about 258 mm; October drops to about 102 mm and November to about 21 mm. Afternoons stay near 27 °C and nights near 15 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain and nights corrected to station Taxco (DGE) (generated climate record)",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not checked against a station; the cell’s",
+    "now": "Corrected to SMN station 12169 (0.9 km, 22 overlapping years); afternoons stay on the grid. The cell’s",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "unless a station is named, and the grid has not been validated against a station here, so its confidence is low. The",
+    "now": "unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its nights turned about 3 °C too cold, as they also did at Cacalotenango. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.2 °C. Afternoons are left on the grid because the stations disagree about them. Confidence is moderate. The",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The usual drop with height would make the town about 0.5 °C cooler than the cell. The station in town, Taxco (DGE), shows otherwise: over the same years its January nights average about 2.8 °C warmer than the grid. It is also about 17% wetter, at about 1,146 mm a year against 980 mm. Both station averages are our own, from a daily record with gaps, and its",
+    "now": "The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "A sheltered built-up slope and the coarse grid probably explain the differences. Köppen Aw is on a boundary: the coldest month averages about 18.1 °C on the grid, against a limit of 18 °C, so a slightly cooler lane would count as Cwa. Hardiness zone 11b is an estimate from the coldest night of an average year (7.4 °C), close to the 11a limit.",
+    "now": "Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (9.5 °C), close to the 12a limit.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "only about 4% of its rain",
+    "now": "only about 5% of its rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "Most of the fall came from the grid’s false change after 2010; about 1% remains."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 11% below its 1991–2020 mean; the station in town shows a much smaller drop, about 3%.",
+    "now": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change. National projections lean drier.",
+    "why": "Most of the fall came from the grid’s false change after 2010; about 1% remains."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "On the grid, June",
+    "now": "In the climate record, June",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The 1 km grid puts January nights lower, near 10 °C.",
+    "now": "The climate record now follows this station at night, with January nights near 13 °C; the uncorrected 1 km grid put them near 10 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "On the grid, June to September brings about 804 mm, or about 82% of the year’s 980 mm. The station in town averaged about 1,146 mm in 1996–2025, with rain",
+    "now": "In the corrected record June to September brings about 1,023 mm, or about 78% of the year’s 1,304 mm. The station in town averaged about 1,150 mm in the months it reported in 1996–2025, with rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.immersive",
+    "was": "nights drop to about 11 °C",
+    "now": "nights drop to about 14 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights near 11 °C",
+    "now": "nights near 14 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "nights near 15 °C",
+    "now": "nights near 16 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Nearly the same averages on the grid, in a much larger city: about 31 °C on May afternoons and about 972 mm of rain a year.",
+    "now": "Much the same averages, in a much larger city: about 31 °C on May afternoons and about 1,413 mm of rain a year.",
+    "why": "Both records are now corrected to stations in the towns."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and it gets a little less rain, about 1,092 mm a year (1991–2020).",
+    "now": "and it gets less rain, about 1,092 mm a year (1991–2020) against about 1,304 mm in Taxco’s climate record.",
+    "why": "With the corrected record the gap is about 16%, more than “a little”."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The climate record now follows this station at night,",
+    "now": "The climate record follows this station at night,",
+    "why": "Says how the record is made, not how it changed."
    }
   ],
   "removed": [

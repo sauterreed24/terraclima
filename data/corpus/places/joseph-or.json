@@ -13,7 +13,7 @@
   "elevationM": 1278,
   "reliefContext": "Joseph lies at an elevation of 1,278 m on the floor of the Wallowa Valley, at the north end of moraine-dammed Wallowa Lake. Sacajawea Peak, the highest point of the Wallowa Mountains at 2,999 m, stands about 13 km south-southwest of town.",
   "biome": "Irrigated hay meadows and pasture on the valley floor; Douglas fir on the lower mountain slopes, with subalpine fir and whitebark pine on the high ridges of the Wallowas",
-  "koppen": "Dsb/Dfb",
+  "koppen": "Dsb",
   "archetypes": [
    "rain-shadow-sanctuary"
   ],
@@ -23,7 +23,7 @@
    "elevation-lapse-rate",
    "continentality"
   ],
-  "summaryShort": "A ranch and bronze-casting town at the north foot of Oregon’s Wallowa Mountains, where the valley floor gets about 430 mm of precipitation a year and the peaks far more.",
+  "summaryShort": "A ranch and bronze-casting town at the north foot of Oregon’s Wallowa Mountains, where the valley floor gets about 440 mm of precipitation a year and the peaks far more.",
   "summaryImmersive": "Joseph lies at an elevation of 1,278 m on the floor of the Wallowa Valley at the foot of the Wallowa Mountains. Wallowa Lake, held in by moraines that climb more than 270 m above the water, begins about 1.6 km south of town, and Sacajawea Peak, the range’s highest summit at 2,999 m, stands about 13 km south-southwest. The valley floor is dry for mountain country: the town station averages about 430 mm of precipitation a year (1991–2020), while the summits can get more than 2,500 mm. July afternoons reach about 29 °C and nights about 11 °C, and July is the driest month in the grid record; winter afternoons sit near 3 °C, nights near −6 °C, and snow lies on the ground on about 71 days. Ranching, a bronze-casting trade begun in 1982 and summer visitors to the lake keep the town going. Enterprise, the county seat with the hospital, is about 9 km north-northwest.",
   "whyDistinct": "Joseph sits on glacial outwash at the mouth of a glaciated valley, where the steep relief of the Wallowa Mountains meets the floor of the Wallowa Valley. Most precipitation here is orographic: air forced over the range can leave more than 2,500 mm a year near the summits, while the valleys can get as little as 250 mm and the town station averages about 430 mm. That fall-off over a few kilometres, an elevation of 1,278 m and a position more than 500 km inland give warm, dry summers, cold, snowy winters and a short frost-free season. How far the ranges to the west shelter the valley is an inference from terrain; no local study was found.",
   "climate": {
@@ -231,7 +231,7 @@
   ],
   "whoWouldLove": "People who want a small mountain town with a glacial lake, wilderness trailheads and Hells Canyon within a day’s drive, warm dry summers, snowy winters, and a ranching and arts community.",
   "whoMightNot": "Anyone who needs a large hospital, an interstate or city jobs close by; gardeners who want long hot summers; and anyone sensitive to late-summer wildfire smoke.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "lewiston-id",
@@ -338,7 +338,7 @@
   "feel": "Warm, dry summers and cold, snowy winters at an elevation of 1,278 m. July afternoons reach about 29 °C, yet nights fall to about 11 °C, and the valley floor gets only about 440 mm of precipitation a year in the grid record while the peaks just south catch several times that.",
   "seasons": {
    "winter": "Afternoons near 3 °C and nights near −6 °C, with frost on about 163 nights a year and snow on the ground on about 71 days. The town station averages about 138 cm of snowfall a year (1991–2020), and in the grid record December is the wettest month, at about 58 mm, though the station’s own 1991–2020 normals peak in May.",
-   "spring": "Slow and frosty. Afternoons climb from about 8 °C in March to 17 °C in May, while May nights average only about 3 °C; the station’s median last frost is 24 May, so tender plants are safest set out after it. May is one of the wetter months, at about 51 mm.",
+   "spring": "Slow and frosty. Afternoons climb from about 8 °C in March to 17 °C in May, while May nights average only about 3 °C; the station’s median last frost is 24 May, so tender plants are safest set out after it. May is one of the wetter months, at about 51 mm in the grid and about 66 mm in the station’s 1991–2020 normals.",
    "summer": "Afternoons near 26 °C on average and about 29 °C in July, with nights near 9–11 °C. July is the driest month in the grid, at about 10 mm (the station’s 1991–2020 July normal is about 22 mm), and the grid gives about two days a year above 35 °C. Smoke from regional wildfires is the season’s main hazard.",
    "autumn": "September afternoons still average about 23 °C, but nights cool to about 7 °C and the station’s median first frost comes on 1 October. By November afternoons are near 6 °C and nights below freezing, and precipitation builds again toward winter."
   },
@@ -548,7 +548,7 @@
     "url": "https://en.wikipedia.org/wiki/Chief_Joseph"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, with precipitation corrected to the GHCN-Daily Joseph station (USC00354329, 0.7 km away, 15 overlapping years) because the grid overstates precipitation at the foot of the Wallowas. Station normals, frost dates and records are quoted with their periods. Grid snow figures are days with snow on the ground, not snowfall; the monthly snowfall chart is the station’s 1991–2020 normal. The grid’s monthly precipitation pattern (December wettest, July driest) differs from the station’s normals (May wettest, about 22 mm in July), so month-by-month rain figures are labelled. Sunshine is not measured. The rain-shadow reading is an inference from terrain, and risk levels are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, with precipitation corrected to the GHCN-Daily Joseph station (USC00354329, 0.7 km away, 15 overlapping years) because the grid overstates precipitation at the foot of the Wallowas. On the days both measured, the raw grid gave about 33% more than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high. Station normals, frost dates and records are quoted with their periods. Grid snow figures are days with snow on the ground, not snowfall; the monthly snowfall chart is the station’s 1991–2020 normal. The grid’s monthly precipitation pattern (December wettest, July driest) differs from the station’s normals (May wettest, about 22 mm in July), so month-by-month rain figures are labelled. That difference also moves the climate class: the grid record gives Dsb (dry summer), while the station’s 1991–2020 months would give Dfb (no dry season). Sunshine is not measured. The rain-shadow reading is an inference from terrain, and risk levels are editorial.",
   "climateChange": {
    "outlook2050": "EPA says most of Oregon has warmed about 1.1 °C over the past century and that snowpack now melts a few weeks earlier, likely three to four weeks earlier by 2050. For Joseph that points to less summer streamflow for the irrigation that keeps the valley green, in a county where drought emergencies were declared in 2024 and 2026.",
    "outlook2100": "EPA expects climate change to more than double the area burned by forest fires in the Northwest in an average year by the end of the century, and warns that drier conditions may let desert and grassland spread in eastern Oregon. More hot days could cut crop yields and stress livestock, though a longer season may help some farms.",
@@ -632,7 +632,7 @@
   "alt": "Aerial view of Joseph, Oregon, photographed in July 2007"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.elevationM",
@@ -1437,6 +1437,48 @@
     "was": "[38, 26, 18, 8, 2, 0, 0, 0, 0, 4, 22, 40]",
     "now": "[27.2, 23.4, 25.7, 16.0, 2.8, 0.0, 0.0, 0.0, 0.3, 3.0, 18.5, 20.8]",
     "why": "Owner note: the text quotes the Joseph station snowfall (about 138 cm, 1991–2020), so the series is set to NCEI 1991–2020 MLY-SNOW-NORMAL for USC00354329, inches × 2.54."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the grid overstates precipitation at the foot of the Wallowas.",
+    "now": "because the grid overstates precipitation at the foot of the Wallowas. On the days both measured, the raw grid gave about 33% more than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Dsb/Dfb",
+    "now": "Dsb",
+    "why": "The field holds one code; the climate record computes to Dsb. The Dfb reading from the station normals is named in the confidence notes."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so month-by-month rain figures are labelled.",
+    "now": "so month-by-month rain figures are labelled. That difference also moves the climate class: the grid record gives Dsb, with a dry summer, while the station’s 1991–2020 months would give Dfb, without one.",
+    "why": "Station monthly normals (USC00354329) have a driest summer month of about 18 mm against a wettest cold-season month of about 36 mm, so the dry-summer test fails there."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "May is one of the wetter months, at about 51 mm.",
+    "now": "May is one of the wetter months, at about 51 mm in the grid and about 66 mm in the station’s 1991–2020 normals.",
+    "why": "The May figure is a grid value that differs from the station normal, so both are given."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "about 430 mm of precipitation a year",
+    "now": "about 440 mm of precipitation a year",
+    "why": "Unlabelled, the figure should be the climate record’s 442 mm shown beside it; 430 mm is the station normal and stays where the station is named."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid record gives Dsb, with a dry summer, while the station’s 1991–2020 months would give Dfb, without one.",
+    "now": "the grid record gives Dsb (dry summer), while the station’s 1991–2020 months would give Dfb (no dry season).",
+    "why": "Wording: “without one” was hard to follow."
    }
   ],
   "removed": [

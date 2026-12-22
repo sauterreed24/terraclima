@@ -26,8 +26,8 @@
    "orographic-lift"
   ],
   "summaryShort": "A nearly frost-free highland town on a reservoir west of Mexico City, with warm dry winters, four months of heavy rain, and water that a distant capital also drinks.",
-  "summaryImmersive": "From June to September the clouds build over the pine ridges and about 650 mm of rain falls on Valle de Bravo, nearly four-fifths of the year’s supply. The other eight months are mostly bright and dry, and the longest dry spell averages about 87 days. At about 1,820 m the heat is limited: May, the warmest month, averages about 29 °C by day and 12 °C by night, while January nights stay near 7 °C and frost is rare. The lake below the town is a reservoir finished in 1947. It feeds the Cutzamala System, which pumps water to Mexico City, and in April 2024 it was down to about 26% of capacity before later rains refilled it. Tourism is the main employer. About a third of the town’s dwellings were counted as temporary-use homes in 2020, and fire reached the forest at the edge of Avándaro in May 2024.",
-  "whyDistinct": "Height and water both leave a mark here. The town sits about 850 m lower than Toluca, 51 km to the east-northeast, so its summer afternoons run about 4 °C warmer and its winter nights about 5 °C warmer, with almost no frost. The reservoir’s influence is local: on days when both stations reported between 1969 and 1976, the one at the dam had afternoons about 2.3 °C cooler and nights about 3.3 °C warmer than the one in town. Rain grows toward the ridges: Amanalco, 13 km to the east-northeast and about 500 m higher, collected about a third more than the dam in 1961–1990 records.",
+  "summaryImmersive": "From June to September the clouds build over the pine ridges and about 780 mm of rain falls on Valle de Bravo, nearly four-fifths of the year’s supply. The other eight months are mostly bright and dry, and the longest dry spell averages about 87 days. At about 1,820 m the heat is limited: May, the warmest month, averages about 29 °C by day and 12 °C by night, while January nights stay near 7 °C and frost is rare. The lake below the town is a reservoir finished in 1947. It feeds the Cutzamala System, which pumps water to Mexico City, and in April 2024 it was down to about 26% of capacity before later rains refilled it. Tourism is the main employer. About a third of the town’s dwellings were counted as temporary-use homes in 2020, and fire reached the forest at the edge of Avándaro in May 2024.",
+  "whyDistinct": "Height and water both leave a mark here. The town sits about 850 m lower than Toluca, 51 km to the east-northeast, so its summer afternoons run about 4.5 °C warmer and its winter nights about 6 °C warmer, with almost no frost. The reservoir’s influence is local: on days when both stations reported between 1969 and 1976, the one at the dam had afternoons about 2.3 °C cooler and nights about 3.3 °C warmer than the one in town. Rain grows toward the ridges: Amanalco, 13 km to the east-northeast and about 500 m higher, collected about a third more than the dam in 1961–1990 records.",
   "climate": {
    "tempHighC": [
     21.5,
@@ -152,17 +152,17 @@
    "drought": {
     "level": "elevated",
     "trend": "mixed",
-    "note": "The reservoir fell to about 26% of capacity in April 2024, when the water commission Conagua stopped drawing from it, and Mexico News Daily has since reported central Mexico’s reservoirs above 95% full for a second year. The grid’s 1996–2025 rainfall is about 11% below its 1991–2020 mean, and Mexico City depends on the same water."
+    "note": "The reservoir fell to about 26% of capacity in April 2024, when the water commission Conagua stopped drawing from it, and Mexico News Daily has since reported central Mexico’s reservoirs above 95% full for a second year. Mexico City depends on the same water."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "May afternoons average about 29 °C and fewer than one day a year passes 35 °C in the grid record. The highest reading at the dam station was 36 °C, on 31 May 1980."
+    "note": "May afternoons average about 29 °C and fewer than one day a year passes 35 °C in the grid record. The highest readings at the dam station are about 36 °C, on 31 May 1980 and 9 May 2024."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 3.6 °C in the grid record, and the dam station’s lowest quality-checked reading in 1969–2012 was 2 °C, on 6 December 1970."
+    "note": "The coldest night of an average year is about 3.6 °C in the grid record, and the dam station has not logged a freeze since its record began in 1969. It read 2 °C on 6 December 1970 and 1 °C on 19 December 2019, though that last reading is doubtful, 10 °C below the night before."
    },
    "smoke": {
     "level": "moderate",
@@ -172,7 +172,7 @@
    "storm": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Rain comes in bursts: the wettest five days of an average year bring about 76 mm, and the dam station averaged about three days a year with 30 mm or more. Its wettest day, 78 mm on 3 February 2010, fell in the dry season."
+    "note": "Rain comes in bursts: the wettest five days of an average year bring about 97 mm, and the dam station has averaged about four days a year with 30 mm or more since 2009. Its wettest day on file brought 83 mm, on 12 June 2018, but 78 mm fell on 3 February 2010, in the dry season."
    },
    "landslide": {
     "level": "elevated",
@@ -188,15 +188,15 @@
   "localContrast": [
    {
     "radiusKm": 51,
-    "summerHighDeltaC": 3.6,
-    "note": "vs Toluca, 51 km east-northeast on the high plateau: Valle de Bravo is about 850 m lower, and its June–August afternoons average about 26 °C against about 22 °C there."
+    "summerHighDeltaC": 4.5,
+    "note": "vs Toluca, 51 km east-northeast on the high plateau: Valle de Bravo is about 850 m lower, and its June–August afternoons average about 26 °C against about 21.5 °C there."
    }
   ],
   "nearbyContrasts": [
    {
     "placeId": "toluca-mx",
     "label": "Toluca",
-    "note": "51 km east-northeast at about 2,670 m: winter nights average about 2 °C against 7 °C here, and the grid counts about 18 frost nights a year against fewer than one. Annual rain is almost the same, about 824 mm."
+    "note": "51 km east-northeast at about 2,670 m: winter nights average about 1 °C against 7 °C here, and the record counts about 31 frost nights a year against fewer than one. It is drier too, with about 824 mm of rain against 1,001 mm."
    },
    {
     "label": "Amanalco",
@@ -321,10 +321,10 @@
  "experience": {
   "feel": "Warm days and cool nights nearly all year. Afternoons average from about 24 °C in December to 29 °C in May, nights from about 7 °C to 13 °C, and the air turns from dry in April, with humidity near 50%, to wet and green by late June.",
   "seasons": {
-   "winter": "Afternoons near 25 °C and nights near 7 °C, a daily swing of about 17 °C, under mostly dry skies: December to February brings about 20 mm of rain in all. Monarchs hang in the firs above the valley, and flying season gets going.",
+   "winter": "Afternoons near 25 °C and nights near 7 °C, a daily swing of about 17 °C, under mostly dry skies: December to February brings about 22 mm of rain in all. Monarchs hang in the firs above the valley, and flying season gets going.",
    "spring": "The hot, dry end of the year. Afternoons average about 29 °C, April brings only about 15 mm of rain, and the forest is at its most flammable, as the fires of May 2024 showed, until storms return late in May.",
-   "summer": "Rain takes over: about 493 mm falls from June to August. Clouds hold afternoons near 26 °C and nights near 13 °C, the slopes turn green, and streams run down to the lake.",
-   "autumn": "September is still wet, with about 158 mm, then October falls to about 69 mm and November to about 18 mm. Afternoons stay near 25 °C, and after strong rains the lake can be close to full."
+   "summer": "Rain takes over: about 582 mm falls from June to August. Clouds hold afternoons near 26 °C and nights near 13 °C, the slopes turn green, and streams run down to the lake.",
+   "autumn": "September is as wet as any month, with about 199 mm, then October falls to about 91 mm and November to about 22 mm. Afternoons stay near 25 °C, and after strong rains the lake can be close to full."
   },
   "travelerFit": "Visitors come, about two hours’ drive from Mexico City, for sailing, paragliding, forest walks and the monarch sanctuary at Piedra Herrada; New Year and Semana Santa crowds call for booking well ahead.",
   "residentFit": "It suits people who can work around tourism’s calendar, want a mild climate with very little frost, and will check water supply, slope and fire exposure lot by lot before they buy or build.",
@@ -335,7 +335,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "No station correction applied for this point; confidence rated moderate.",
+    "note": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures are the grid’s own. Confidence rated moderate.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -477,22 +477,28 @@
     "label": "Wikimedia Commons — File:PanVBravoSpires2.JPG (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:PanVBravoSpires2.JPG"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 15130 Presa Valle del Bravo (CFE)",
+    "kind": "smn",
+    "note": "Daily readings from 1969 to 2025 with gaps, none in 2010–2013; source of the figures since 2009 and the latest extremes.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt"
    }
   ],
-  "confidenceNotes": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, rated moderate, so overall confidence is moderate. The grid runs hotter by day than the dam station (June–August about 26 °C against 23 °C in the station’s eight to ten usable years from 1991–2020) and cooler by night (13 °C against 15 °C); the old town station lies closer. Grid rain, about 830 mm, sits about 9% below the dam’s 914 mm, while INEGI maps 1,100–1,300 mm across the higher municipality. The two stations differ in site as well as distance from water, so the lake effect is an inference. Köppen Cwb is computed from the grid: May averages about 20.9 °C, roughly 1 °C under the Cwa limit. Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 5.7 °C. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Rain is corrected from 2013, month by month, to the station at the dam (SMN 15130), about 4 km away, because the grid turned falsely dry that year; before then it agreed with the town station within 5%. An earlier version of this profile gave about 830 mm a year; the corrected figure is about 1,001 mm. Temperatures are not corrected, so overall confidence is moderate. By day the record is close to the dam station, about 26 °C in June–August in both, counting the station’s years on file since 2009. By night the grid is cooler: about 13 °C against 14.5 °C in summer and 7 °C against 10 °C in winter. The corrected rain sits a little above the dam’s own average, about 937 mm in its 11 complete years since 2009, while INEGI maps 1,100–1,300 mm across the higher municipality. Humidity comes from Morelia, about 124 km away, and is a rough guide. The two stations differ in site as well as distance from water, so the lake effect is an inference. Köppen Cwb is computed from the grid: May averages about 20.9 °C, roughly 1 °C under the Cwa limit. Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 6 °C since 2009. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for Valle de Bravo is used here. The grid already shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, and rain about 11% lower. If that continues, forests would dry out sooner before the rains, and the reservoir would have less margin in a bad year.",
+   "outlook2050": "No downscaled projection for Valle de Bravo is used here. The grid shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, but it is not corrected for temperature here and turned falsely warm at Toluca, so part of that may not be real. Rain has changed little. More heat would dry the forests sooner before the rains and leave the reservoir less margin in a bad year.",
    "outlook2100": "Scientists cited for the nearby monarch reserve are concerned that its oyamel fir habitat could shrink or disappear by the end of the century, mainly because of climate change. In the reserve the fir grows between about 2,400 m and 3,600 m, and the butterflies cluster on it through the winter.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record."
+     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record, which is not corrected for temperature here; treat the rise as uncertain."
     },
     {
      "variable": "Annual rainfall",
-     "direction": "down",
-     "note": "About 11% lower in 1996–2025 than in 1991–2020 in the grid; a recent observed shift, not a forecast."
+     "direction": "mixed",
+     "note": "About 4% lower in 1996–2025 than in 1991–2020 in the corrected record, too small a gap to call a trend."
     },
     {
      "variable": "Oyamel fir and monarch habitat",
@@ -507,18 +513,18 @@
     "id": "two-stations-one-lake",
     "title": "What the lake does to the air",
     "paragraphs": [
-     "Two old weather stations show how local the lake’s influence is. One stood in town from 1961 to 1976; the other, at the dam, reported from 1969 to 2012. On the days when both have readings, the dam’s afternoons averaged about 2.3 °C cooler and its nights about 3.3 °C warmer. That makes the daily swing about 5.7 °C narrower at the dam.",
+     "Two weather stations show how local the lake’s influence is. One stood in town from 1961 to 1976; the other, at the dam, has reported since 1969, with gaps. On the days when both have readings, the dam’s afternoons averaged about 2.3 °C cooler and its nights about 3.3 °C warmer. That makes the daily swing about 5.7 °C narrower at the dam.",
      "Water warms and cools slowly, so a site beside it should show this pattern. The two stations may also have differed in slope, shade and exposure, which means the whole gap cannot be credited to the lake. The practical reading is that a house by the shore and one in a hollow up the hill can have quite different January nights.",
-     "Height does the rest. Toluca, about 850 m higher, averages winter nights of about 2 °C against about 7 °C here, and about 18 frost nights a year against fewer than one. The dam station never recorded a freeze between 1969 and 2012; the town station touched 0 °C on a few mornings in the 1960s."
+     "Height does the rest. Toluca, about 850 m higher, averages winter nights of about 1 °C against about 7 °C here, and about 31 frost nights a year against fewer than one. The dam station has not recorded a freeze since its record began in 1969; the town station touched 0 °C on a few mornings in the 1960s."
     ]
    },
    {
     "id": "rain-on-the-ridges",
     "title": "Four wet months, eight dry ones",
     "paragraphs": [
-     "June, July, August and September each bring between 158 and 172 mm in the grid record, together nearly four-fifths of an annual total of about 830 mm. December averages about 3 mm. The change is quick: May has about 49 mm and June about 158 mm, and cloud then trims afternoons from about 29 °C to about 26 °C by July.",
+     "June, July, August and September each bring between about 190 and 200 mm, together nearly four-fifths of an annual total of about 1,001 mm. December averages about 4 mm. The change is quick: May has about 59 mm and June about 191 mm, and cloud then trims afternoons from about 29 °C to about 26 °C by July.",
      "The ground rises toward Amanalco, and so does the rain. In 1961–1990 records the Amanalco station averaged about 1,180 mm a year against about 870 mm at the dam, 13 km or so away and lower down. INEGI maps 1,100–1,300 mm for the municipality, whose land reaches 3,100 m, so the lakeside town is on the drier side of its own catchment.",
-     "Dry-season storms are the exception to plan for. On 3 and 4 February 2010 the dam station recorded 78 mm and 68 mm, more than three times the grid’s average for the five months from December to April together. The same spell brought deadly slides near Temascaltepec and, about 50 km to the north-northwest, in Angangueo."
+     "Dry-season storms are the exception to plan for. On 3 and 4 February 2010 the dam station recorded 78 mm and 68 mm, about three times the average for the five months from December to April together. The same spell brought deadly slides near Temascaltepec and, about 50 km to the north-northwest, in Angangueo."
     ]
    },
    {
@@ -533,7 +539,7 @@
   ]
  },
  "history": {
-  "why": "Valle de Bravo sits at about 1,820 m near the southern edge of central Mexico’s volcanic belt, high enough to cap May afternoons near 29 °C and low enough to escape the frosts of the Toluca plateau, 51 km away and about 850 m higher. From June to September moist air rises over ridges that reach 3,100 m, and about 650 mm of rain falls. The basalt hills catch it, and since 1947 a dam has held it. The reservoir in turn narrows the swing between day and night close to its shore: the old station at the dam had milder nights and cooler afternoons than the one in town. The highland climate is natural; the lake that softens it was built.",
+  "why": "Valle de Bravo sits at about 1,820 m near the southern edge of central Mexico’s volcanic belt, high enough to cap May afternoons near 29 °C and low enough to escape the frosts of the Toluca plateau, 51 km away and about 850 m higher. From June to September moist air rises over ridges that reach 3,100 m, and about 780 mm of rain falls. The basalt hills catch it, and since 1947 a dam has held it. The reservoir in turn narrows the swing between day and night close to its shore: the station at the dam had milder nights and cooler afternoons than the one in town. The highland climate is natural; the lake that softens it was built.",
   "history": [
    "Matlatzinca people settled this valley, at places that are now Santa María Ahuacatlán, La Peña and Otumba, and remains at La Peña are described as Mazahua and Matlatzinca. The Mexica ruler Axayácatl conquered the region between 1474 and 1479. Around 1530 the Franciscan friar Gregorio Jiménez de la Cuenca founded a congregation called El Pino, and a Franciscan convent followed between 1607 and 1615.",
    "In colonial times the town was named for its valley: San Francisco del Valle de Temascaltepec, from the Nahuatl for “hill of steam baths”. People shortened it to El Valle to avoid confusion with the mining town of Temascaltepec. It became a town in 1842 and a city in 1878, and “de Bravo” honours Nicolás Bravo, who fought at Chapultepec in the Mexican–American War. Zapatista forces raided it during the Revolution.",
@@ -558,42 +564,42 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "June–September rain about 650 mm, near four-fifths of 830 mm; dry spell about 87 days; May 29 °C / 12 °C; January nights near 7 °C",
+    "claim": "June–September rain about 780 mm, near four-fifths of about 1,001 mm; dry spell about 87 days; May 29 °C / 12 °C; January nights near 7 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June 158, July 163.4, August 171.9, September 158; annual precipMm 829.6; longestDrySpellDays 87.3; May highC 29.4, lowC 12.4; January lowC 7.1",
+    "quote": "June 190.5, July 192.4, August 198.9, September 199; annual precipMm 1000.5; longestDrySpellDays 87.3; May highC 29.4, lowC 12.4; January lowC 7.1",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Seasonal means: winter 25/7 °C and 20 mm, spring 29 °C, summer 26/13 °C and 493 mm, autumn 25 °C",
+    "claim": "Seasonal means: winter 25/7 °C and 22 mm, spring 29 °C, summer 26/13 °C and 582 mm, autumn 25 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 24.7, meanLowC 7.4, precipMm 20.1; spring meanHighC 28.7; summer meanHighC 26, meanLowC 13.1, precipMm 493.3; autumn meanHighC 24.9",
+    "quote": "winter meanHighC 24.7, meanLowC 7.4, precipMm 22.1; spring meanHighC 28.7; summer meanHighC 26, meanLowC 13.1, precipMm 581.8; autumn meanHighC 24.9",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "Fewer than one day a year passes 35 °C; under one frost night; coldest night 3.6 °C; wettest five days 76 mm; 3,050 growing degree days",
+    "claim": "Fewer than one day a year passes 35 °C; under one frost night; coldest night 3.6 °C; wettest five days 97 mm; 3,050 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 0.7; frostDays 0.3; coldestNightOfAnAverageYearC 3.6; wettest5DayMm 76.1; growingDegreeDaysBase10C 3052",
+    "quote": "daysAbove35C 0.7; frostDays 0.3; coldestNightOfAnAverageYearC 3.6; wettest5DayMm 96.5; growingDegreeDaysBase10C 3052",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "1996–2025 against 1991–2020: summer afternoons 0.4 °C warmer, rain 11% lower",
+    "claim": "1996–2025 against 1991–2020: summer afternoons 0.4 °C warmer, rain about 4% lower",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4; annualPrecipDeltaPct -11.2",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4; annualPrecipDeltaPct -4.3",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts.0.note",
-    "claim": "Toluca: winter nights about 2 °C, about 18 frost nights, about 824 mm, summer afternoons about 22 °C",
+    "claim": "Toluca: winter nights about 1 °C, about 31 frost nights, about 824 mm, summer afternoons about 21.5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "toluca-mx winter meanLowC 2.2; frostDays 18.5; annual precipMm 824.2; summer meanHighC 22.4",
+    "quote": "toluca-mx winter meanLowC 1; frostDays 31; annual precipMm 824.2; summer meanHighC 21.5",
     "via": "datasheet"
    },
    {
@@ -851,6 +857,22 @@
     "sourceUrl": "https://mexiconewsdaily.com/?p=797653",
     "quote": "the number of illegally constructed bodies of water increased from 400 to 600 between 2017 and 2024",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Dam station’s wettest day on file is 83 mm, on 12 June 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt",
+    "quote": "2018-06-12 83 … 25 15",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Dam station read 1 °C on 19 December 2019, with 11 °C the night before and 10 °C the night after",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt",
+    "quote": "2019-12-19 0 … 24 1",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1063,6 +1085,192 @@
     "was": "worsening",
     "now": "mixed",
     "why": "No air-quality record or series of smoke events was found that shows a trend."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 650 mm of rain falls",
+    "now": "about 780 mm of rain falls",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "its summer afternoons run about 4 °C warmer and its winter nights about 5 °C warmer",
+    "now": "its summer afternoons run about 4.5 °C warmer and its winter nights about 6 °C warmer",
+    "why": "Toluca’s temperatures were corrected to a city station, which made them cooler."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid’s 1996–2025 rainfall is about 11% below its 1991–2020 mean, and Mexico City depends on the same water.",
+    "now": "Mexico City depends on the same water.",
+    "why": "Most of the 11% fall came from a fault in the grid after 2013, not from the weather."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "about 76 mm",
+    "now": "about 97 mm",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "place.localContrast[0].summerHighDeltaC",
+    "was": "3.6",
+    "now": "4.5",
+    "why": "Toluca’s temperatures were corrected to a city station, which made them cooler."
+   },
+   {
+    "field": "place.localContrast[0].note",
+    "was": "about 26 °C against about 22 °C there",
+    "now": "about 26 °C against about 21.5 °C there",
+    "why": "Toluca’s temperatures were corrected to a city station, which made them cooler."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "winter nights average about 2 °C against 7 °C here, and the grid counts about 18 frost nights a year against fewer than one. Annual rain is almost the same, about 824 mm.",
+    "now": "winter nights average about 1 °C against 7 °C here, and the record counts about 31 frost nights a year against fewer than one. It is drier too, with about 824 mm of rain against 1,001 mm.",
+    "why": "Toluca’s temperatures and this place’s rain were both corrected."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 20 mm of rain in all",
+    "now": "about 22 mm of rain in all",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 493 mm",
+    "now": "about 582 mm",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is still wet, with about 158 mm, then October falls to about 69 mm and November to about 18 mm.",
+    "now": "September is as wet as any month, with about 199 mm, then October falls to about 91 mm and November to about 22 mm.",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "No station correction applied for this point; confidence rated moderate.",
+    "now": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures are the grid’s own. Confidence rated moderate.",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "averages winter nights of about 2 °C against about 7 °C here, and about 18 frost nights a year",
+    "now": "averages winter nights of about 1 °C against about 7 °C here, and about 31 frost nights a year",
+    "why": "Toluca’s temperatures were corrected to a city station, which made them cooler."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "June, July, August and September each bring between 158 and 172 mm in the grid record, together nearly four-fifths of an annual total of about 830 mm. December averages about 3 mm. The change is quick: May has about 49 mm and June about 158 mm,",
+    "now": "June, July, August and September each bring between about 190 and 200 mm, together nearly four-fifths of an annual total of about 1,001 mm. December averages about 4 mm. The change is quick: May has about 59 mm and June about 191 mm,",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "more than three times the grid’s average",
+    "now": "about three times the average",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "history.why",
+    "was": "about 650 mm of rain falls",
+    "now": "about 780 mm of rain falls",
+    "why": "Grid rain fell falsely from 2013; it was corrected month by month to the dam gauge, SMN 15130, about 4 km away, so the old, drier figure no longer holds."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The grid already shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, and rain about 11% lower. If that continues, forests would dry out sooner before the rains, and the reservoir would have less margin in a bad year.",
+    "now": "The grid shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, but it is not corrected for temperature here and turned falsely warm at Toluca, so part of that may not be real. Rain has changed little. More heat would dry the forests sooner before the rains and leave the reservoir less margin in a bad year.",
+    "why": "The 11% fall came mostly from a fault in the grid after 2013; temperatures here are uncorrected and the same grid turned falsely warm at Toluca."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record.",
+    "now": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record, which is not corrected for temperature here; treat the rise as uncertain.",
+    "why": "The 11% fall came mostly from a fault in the grid after 2013; temperatures here are uncorrected and the same grid turned falsely warm at Toluca."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The 11% fall came mostly from a fault in the grid after 2013; temperatures here are uncorrected and the same grid turned falsely warm at Toluca."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 11% lower in 1996–2025 than in 1991–2020 in the grid; a recent observed shift, not a forecast.",
+    "now": "About 4% lower in 1996–2025 than in 1991–2020 in the corrected record, too small a gap to call a trend.",
+    "why": "The 11% fall came mostly from a fault in the grid after 2013; temperatures here are uncorrected and the same grid turned falsely warm at Toluca."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, rated moderate, so overall confidence is moderate.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. Rain is corrected from 2013, month by month, to the station at the dam (SMN 15130), about 4 km away, because the grid turned falsely dry that year; before then it agreed with the town station within 5%. An earlier version of this profile gave about 830 mm a year; the corrected figure is about 1,001 mm. Temperatures are not corrected, so overall confidence is moderate.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Grid rain, about 830 mm, sits about 9% below the dam’s 914 mm, while INEGI maps 1,100–1,300 mm across the higher municipality.",
+    "now": "The corrected rain sits a little above the dam’s own average, about 937 mm in its 11 complete years since 2009, while INEGI maps 1,100–1,300 mm across the higher municipality. Humidity comes from Morelia, about 124 km away, and is a rough guide.",
+    "why": "Station mean recomputed from the SMN daily file, which now runs to 2025."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The highest reading at the dam station was 36 °C, on 31 May 1980.",
+    "now": "The highest readings at the dam station are about 36 °C, on 31 May 1980 and 9 May 2024.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "and the dam station’s lowest quality-checked reading in 1969–2012 was 2 °C, on 6 December 1970.",
+    "now": "and the dam station has not logged a freeze since its record began in 1969. It read 2 °C on 6 December 1970 and 1 °C on 19 December 2019, though that last reading is doubtful, 10 °C below the night before.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and the dam station averaged about three days a year with 30 mm or more. Its wettest day, 78 mm on 3 February 2010, fell in the dry season.",
+    "now": "and the dam station has averaged about four days a year with 30 mm or more since 2009. Its wettest day on file brought 83 mm, on 12 June 2018, but 78 mm fell on 3 February 2010, in the dry season.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Two old weather stations show",
+    "now": "Two weather stations show",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "the other, at the dam, reported from 1969 to 2012.",
+    "now": "the other, at the dam, has reported since 1969, with gaps.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The dam station never recorded a freeze between 1969 and 2012;",
+    "now": "The dam station has not recorded a freeze since its record began in 1969;",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The grid runs hotter by day than the dam station (June–August about 26 °C against 23 °C in the station’s eight to ten usable years from 1991–2020) and cooler by night (13 °C against 15 °C); the old town station lies closer.",
+    "now": "By day the record is close to the dam station, about 26 °C in June–August in both, counting the station’s years on file since 2009. By night the grid is cooler: about 13 °C against 14.5 °C in summer and 7 °C against 10 °C in winter.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the dam’s about 5.7 °C.",
+    "now": "and the dam’s about 6 °C since 2009.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "history.why",
+    "was": "the old station at the dam had milder nights",
+    "now": "the station at the dam had milder nights",
+    "why": "The dam station is still operating."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Only the NCEI copy of the dam station, 1969–2012, was cited.",
+    "now": "SMN daily file for station 15130 added.",
+    "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
    }
   ],
   "removed": [

@@ -213,7 +213,7 @@
   ],
   "whoWouldLove": "People who want mild winters without deep cold, cool summers with August afternoons near 23 °C, less rain than most of western Washington, and a walkable Victorian town with a working waterfront and an arts scene.",
   "whoMightNot": "Anyone who needs Seattle’s jobs and specialist services close at hand, dislikes wind and cancelled ferries, wants hot summers for tomatoes and melons, or would rather live among younger households: the median age was 60.3 in 2020.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "sequim-wa",
@@ -329,7 +329,7 @@
    {
     "label": "Wikipedia — Climate of Seattle",
     "kind": "other",
-    "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+    "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm.",
     "url": "https://en.wikipedia.org/wiki/Climate_of_Seattle"
    },
    {
@@ -528,7 +528,7 @@
     "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation and night temperatures corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years, ending in 2009), which is drier than the raw grid and milder at night; Coupeville and Sequim agree on the rain, and Coupeville on the milder nights. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are close: the tip of the peninsula matches 9a and the rest 8b. Third-party sites are split between the two, and the record’s coldest night of an average year, about −4.9 °C, falls in 9a; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation and night temperatures corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years, ending in 2009), which is drier than the raw grid and milder at night; Coupeville and Sequim agree on the rain, and Coupeville on the milder nights. On the days both measured, the raw grid gave about 32% more rain than the station; because a correction beyond 30% lies outside this atlas’s usual limit, and the station’s own overlap is short, confidence is moderate rather than high. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are close: the tip of the peninsula matches 9a and the rest 8b. Third-party sites are split between the two, and the record’s coldest night of an average year, about −4.9 °C, falls in 9a; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "EPA reports Washington’s snowpack down about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams such as the Quilcene rivers that supply Port Townsend. A 2015 Washington Sea Grant assessment points to a reasonable chance of noticeably more flooding downtown in winter storms by 2030 as seas rise. No downscaled projection for the town is used here.",
    "outlook2100": "EPA expects the area burned by forest fires in an average Northwest year to more than double by the end of the century, which would mean more smoke, and coastal waters to keep growing more acidic, harming shellfish. In the editor’s reading the strait and the sound should go on moderating heat and cold.",
@@ -566,7 +566,7 @@
     "id": "half-of-seattles-rain",
     "title": "Half of Seattle’s rain",
     "paragraphs": [
-     "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, where a commonly cited figure is about 410 mm, and on to Port Townsend.",
+     "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, where the atlas record gives about 425 mm a year, and on to Port Townsend.",
      "The grid record, corrected to the town’s own station, gives Port Townsend about 470 mm a year, and the station’s 1991–2020 NOAA normal is about 484 mm. Seattle–Tacoma airport, only partly sheltered by the range, averages about 999 mm over the same normal period. More than two-thirds of Port Townsend’s rain falls from October to March; July and August average only about 11–13 mm each, and the longest dry spell of an average year lasts about five weeks.",
      "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the climate record gives mean relative humidity near 73–74% in July and August, and the place is not as dry as its yearly total suggests."
     ]
@@ -618,7 +618,7 @@
   "alt": "The schooner Adventuress at the Port Townsend marina, Washington State"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryShort",
@@ -902,7 +902,7 @@
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Hoh Rain Forest roughly 3,600 mm a year; Sequim about 410 mm (commonly cited figure)",
+    "claim": "Hoh Rain Forest roughly 3,600 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
     "quote": "the Hoh Rainforest on the western flank of the range averages roughly 142 inches (3,600 mm) annually",
@@ -1589,6 +1589,30 @@
     "was": "8b",
     "now": "9a",
     "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm.",
+    "now": "On the days both measured, the raw grid gave about 32% more rain than the station; because a correction beyond 30% lies outside this atlas’s usual limit, and the station’s own overlap is short, confidence is moderate rather than high. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.deepSections[half-of-seattles-rain].paragraphs[0]",
+    "was": "to Sequim, where a commonly cited figure is about 410 mm, and on",
+    "now": "to Sequim, where the atlas record gives about 425 mm a year, and on",
+    "why": "The Sequim comparison in nearbyContrasts gives the atlas record’s 425 mm; two figures for one town contradicted each other."
+   },
+   {
+    "field": "profile.citations[Climate of Seattle].note",
+    "was": ", Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+    "now": ", Hoh Rain Forest about 3,600 mm.",
+    "why": "The 410 mm figure is no longer used in the text."
    }
   ],
   "removed": [

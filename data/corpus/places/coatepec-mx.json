@@ -22,9 +22,9 @@
    "orographic-lift",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "A coffee town on Veracruz’s wet, Gulf-facing volcanic slope, where frost is almost unknown, summers are drenched, and cloud forest begins just uphill.",
-  "summaryImmersive": "In May 2024 the rain gauge at Briones, on the uphill side of the municipality, caught almost nothing. In June it caught 635 mm, the wettest month in a record that began in 1984. Coatepec lives between those two moods. The town sits at about 1,192 m on the slope that faces the Gulf of Mexico, where moist air rises, cools and drops its water. The grid record gives about 1,474 mm of rain a year, nearly half of it from June to August; weather stations farther up and along the slope collect more. Afternoons average about 24 °C in winter and 28 °C in spring and summer, and nights run from about 11 °C to 16 °C. Coffee suits that range, and it has shaped the town’s farms, trade and name. The price of all this water is paid in floods and landslides.",
-  "whyDistinct": "Coatepec occupies a middle step on a very steep climate staircase. Air from the Gulf rises over the highlands, cools and rains, so the slope is far wetter than the plateau behind the mountains, where the Perote station averages only about 577 mm a year (1991–2020). The town is low enough to escape regular frost, and high enough that nights stay near 16 °C in summer instead of the hot nights of the port of Veracruz. The lower montane forest belt of central Veracruz runs from about 1,250 m to 1,630 m, so true cloud forest starts just uphill, while the town’s own ground is mostly coffee and other farmland. Volcanic soils and a mild range of temperatures complete the conditions that arabica coffee likes.",
+  "summaryShort": "A coffee town on Veracruz’s wet, Gulf-facing volcanic slope, where frost is rare, summers are drenched, and cloud forest begins just uphill.",
+  "summaryImmersive": "In May 2024 the rain gauge at Briones, on the uphill side of the municipality, caught almost nothing. In June it caught 635 mm, the wettest month in a record that began in 1984. Coatepec lives between those two moods. The town sits at about 1,192 m on the slope that faces the Gulf of Mexico, where moist air rises, cools and drops its water. About 1,868 mm of rain falls in an average year, about 45% of it from June to August. Afternoons average about 24 °C in winter and 29 °C in spring and summer, and nights run from about 9 °C to 16 °C. Coffee suits that range, and it has shaped the town’s farms, trade and name. The price of all this water is paid in floods and landslides.",
+  "whyDistinct": "Coatepec occupies a middle step on a very steep climate staircase. Air from the Gulf rises over the highlands, cools and rains, so the slope is far wetter than the plateau behind the mountains, where the Perote station averages only about 577 mm a year (1991–2020). The town is low enough to escape regular frost, and high enough that nights stay near 15 °C in summer instead of the hot nights of the port of Veracruz. The lower montane forest belt of central Veracruz runs from about 1,250 m to 1,630 m, so true cloud forest starts just uphill, while the town’s own ground is mostly coffee and other farmland. Volcanic soils and a mild range of temperatures complete the conditions that arabica coffee likes.",
   "climate": {
    "tempHighC": [
     20.1,
@@ -98,7 +98,7 @@
    ],
    "annualPrecipMm": 1834,
    "frostFreeDays": 365,
-   "hardinessZone": "11a equiv. (estimate)"
+   "hardinessZone": "10b equiv. (estimate)"
   },
   "soil": {
    "texture": "Volcanic-ash soils (Andosols) and clay-enriched Luvisols on basalt and tuff",
@@ -112,7 +112,7 @@
   },
   "growability": {
    "score": 80,
-   "hardinessZone": "11a equiv. (estimate)",
+   "hardinessZone": "10b equiv. (estimate)",
    "growsWell": [
     "Arabica coffee under light shade",
     "Oranges and other citrus",
@@ -123,12 +123,12 @@
    ],
    "tricky": [
     "Apples and other fruit that need a cold winter: January afternoons average about 23 °C",
-    "Crops that rot or mildew easily, with about 274 mm of rain in September",
+    "Crops that rot or mildew easily, with about 368 mm of rain in September",
     "Coffee varieties that are susceptible to leaf rust",
     "Seedlings and shallow-rooted plants in a failed spring such as May 2024"
    ],
-   "orchard": "Coffee is the defining tree crop. Arabica does best with average temperatures of about 15–24 °C and light shade, and it cannot stand frost; the town’s record fits, with about one frost night in ten years. Leaf rust is the main disease to plan for. Hollows higher up the slope are riskier: Briones, at 1,349 m, has recorded −4 °C.",
-   "homeGarden": "With about 365 frost-free days and roughly 3,730 growing degree days (base 10 °C), something can grow all year. Rain sets the calendar: raised beds, mulch and good drainage help from June to October, and stored water helps from February to May. The hardiness zone is an estimate from the grid’s coldest night of an average year, about 5 °C."
+   "orchard": "Coffee is the defining tree crop. Arabica does best with average temperatures of about 15–24 °C and light shade, and it cannot stand frost; the town’s record fits, with about one frost night in five years. Leaf rust is the main disease to plan for. Hollows higher up the slope are riskier: Briones, at 1,349 m, has recorded −4 °C.",
+   "homeGarden": "With about 365 frost-free days and roughly 3,570 growing degree days (base 10 °C), something can grow all year. Rain sets the calendar: raised beds, mulch and good drainage help from June to October, and stored water helps from February to May. The hardiness zone is an estimate from the coldest night of an average year, about 4 °C."
   },
   "risks": {
    "wildfire": {
@@ -144,17 +144,17 @@
    "drought": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The grid’s longest dry spell averages about 41 days, and springs can fail: in May 2024 Briones measured 0.1 mm of rain and Pacho Viejo 0.5 mm. Briones also had no rain in May 1998 and only 5.2 mm in May 2002."
+    "note": "The longest dry spell of an average year lasts about 40 days, and springs can fail: in May 2024 Briones measured 0.1 mm of rain and Pacho Viejo 0.5 mm. Briones also had no rain in May 1998 and only 5.2 mm in May 2002."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The grid averages about 1.4 days a year above 35 °C and few nights above 20 °C. May 2024 stood out: Briones, though higher than the town, reached 35 °C or more on six days, peaking at 37.2 °C on 9 May."
+    "note": "The town averages about 2.6 days a year above 35 °C and no nights above 20 °C. May 2024 stood out: Briones, though higher than the town, reached 35 °C or more on six days, peaking at 37.2 °C on 9 May."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The grid’s coldest night of an average year is about 5 °C. Hard cold is rare but real uphill: Briones, at 1,349 m, fell to −4.3 °C on 25 December 1989 and −4 °C on 10 January 2006, cold enough to damage coffee."
+    "note": "The coldest night of an average year is about 4 °C in the climate record and 2.5 °C at the town’s station, which read −2 °C on 27 November 2014. Hard cold is rare but real uphill: Briones, at 1,349 m, fell to −4.3 °C on 25 December 1989 and −4 °C on 10 January 2006, cold enough to damage coffee."
    },
    "smoke": {
     "level": "low",
@@ -222,12 +222,12 @@
    {
     "placeId": "xalapa-mx",
     "label": "Xalapa, Veracruz",
-    "note": "About 10 km north-northeast and about 235 m higher: the state capital’s summer afternoons average about 27 °C against Coatepec’s 28 °C, its winter nights are about 1 °C cooler, and both are close to frost-free. It is the full-service city; Coatepec is the coffee town below it."
+    "note": "About 10 km north-northeast and about 235 m higher: the state capital’s summer afternoons average about 25 °C against Coatepec’s 29 °C, its winter nights are about 1 °C cooler, and both are close to frost-free. It is the full-service city; Coatepec is the coffee town below it."
    },
    {
     "placeId": "orizaba-mx",
     "label": "Orizaba, Veracruz",
-    "note": "About 69 km south-southwest on the same wet Gulf-facing side of the highlands and at nearly the same height. The two records are almost twins, with summer afternoons near 28 °C in both, but Orizaba’s longest dry spell runs a little longer, about 45 days against 41."
+    "note": "About 69 km south-southwest on the same wet Gulf-facing side of the highlands and at nearly the same height. The two are almost equally wet, with about 1,788 mm of rain a year there against 1,868 mm, but Orizaba’s summer afternoons are about 2 °C cooler, near 27 °C, and its longest dry spell runs a little longer, about 44 days against 40."
    },
    {
     "label": "Tembladeras, below Cofre de Perote",
@@ -235,7 +235,7 @@
    },
    {
     "label": "Veracruz port",
-    "note": "About 90 km east-southeast on the Gulf shore. August nights average about 24 °C there (1981–2000), against about 16 °C in Coatepec, which is the clearest measure of what the climb does."
+    "note": "About 90 km east-southeast on the Gulf shore. August nights average about 24 °C there (1981–2000), against about 14 °C in Coatepec, which is the clearest measure of what the climb does."
    }
   ],
   "settlementsWithinZone": [
@@ -322,12 +322,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm afternoons, cool nights and damp air for most of the year. Highs run from about 23 °C in January to 29 °C in May, humidity stays near 80%, and about 1,474 mm of rain falls in a year, with cloud often sitting on the slopes above town.",
+  "feel": "Warm afternoons, cool nights and damp air for most of the year. Highs run from about 23 °C in January to 30 °C in May, humidity averages near 80%, and about 1,868 mm of rain falls in a year, with cloud often sitting on the slopes above town.",
   "seasons": {
-   "winter": "Afternoons near 24 °C and nights near 11 °C, with only about 30 mm of rain in a typical month. Fog is common, and a norte can turn a mild day grey, windy and cold; clear mornings may open the view to Pico de Orizaba.",
-   "spring": "The warmest season, near 28 °C by day and 14 °C by night, peaking at about 29 °C in May. Rain is light until May brings about 104 mm, and in a bad year such as 2024 it hardly comes at all.",
-   "summer": "Afternoons near 28 °C, nights near 16 °C, and about 707 mm of rain in three months, most of all in June with about 272 mm. Rivers rise fast and steep ground stays soaked.",
-   "autumn": "September is the wettest month, about 274 mm, and tropical storms from the Gulf are still possible. By November rain falls to about 54 mm, afternoons ease to about 25 °C and nights to about 12 °C."
+   "winter": "Afternoons near 24 °C and nights near 10 °C, with only about 40 mm of rain in a typical month. Fog is common, and a norte can turn a mild day grey, windy and cold; clear mornings may open the view to Pico de Orizaba.",
+   "spring": "The warmest season, near 29 °C by day and 13 °C by night, peaking at about 30 °C in May. Rain is light until May brings about 141 mm, and in a bad year such as 2024 it hardly comes at all.",
+   "summer": "Afternoons near 29 °C, nights near 15 °C, and about 835 mm of rain in three months, most of all in June with about 327 mm. Rivers rise fast and steep ground stays soaked.",
+   "autumn": "September is the wettest month, about 368 mm, and tropical storms from the Gulf are still possible. By November rain falls to about 77 mm, afternoons ease to about 25 °C and nights to about 11 °C."
   },
   "travelerFit": "Visitors come for coffee, orchids and a compact old centre, with Xico’s waterfall and the museums of Xalapa close enough for day trips. Winter and early spring are the drier choice.",
   "residentFit": "It suits people who want a small town with a working farm economy, year-round growing weather and Xalapa’s hospitals and university about 10 km away, and who can live with damp walls and heavy summer rain.",
@@ -338,7 +338,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only, not corrected to a station; validation confidence low. Grid cell at 1,203 m.",
+    "note": "Rain and temperatures corrected to SMN station 30026, Coatepec, about 2 km from the centre; confidence moderate. Grid cell at 1,203 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -547,7 +547,7 @@
     "url": "https://es.wikipedia.org/wiki/Municipio_de_Coatepec_(Veracruz)"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, and their validation confidence is low. Rainfall is the weak point: the grid’s 1,474 mm a year is well below SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m), though above an older normal at Bella Esperanza (1,330 mm, 1961–1990, 975 m). Briones is also about 3 °C cooler by day than the grid, more than its extra height explains. The Köppen code Cfa is computed from the grid and sits near two limits: May averages only about 0.8 °C above the Cfb line, and February is barely wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a. Soil pH, risk levels and scores are editorial. Extreme rainfall is documented here by gauges; no local count of flooded homes was available on an opened page. Sources disagree on when the Spanish-era town was founded, and the 1808 coffee story is tradition. The orchid garden and the coffee museum rest on search results, not opened pages. Without a confirmed local flood report, the flood level rests on the gauges.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 30026 in Coatepec, about 2 km from the centre, and rated moderate. From 2013 the grid gave little more than half the rain that station measured; Briones and Teocelo, 6 to 8 km away, show the same fault. An earlier version of this profile gave about 1,474 mm a year; the corrected figure, about 1,868 mm, is close to the station’s 1,858 mm and lies between SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m). The station’s daily file has few usable years before 2003, so the 1990s are less certain. Its frost readings need care: it shows eleven at exactly 0 °C since 2003, mostly in runs of three that look like errors, and one of −2 °C. Briones is about 3 °C cooler by day than the town, more than its extra height explains. The Köppen code Cfa is computed from the record and sits near two limits: May averages only about 0.6 °C above the Cfb line, and December, the driest month, is only just wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a. Humidity comes from Xalapa, about 12 km away and about 140 m higher. Soil pH, risk levels and scores are editorial. Extreme rainfall is documented here by gauges; no local count of flooded homes was available on an opened page. Sources disagree on when the Spanish-era town was founded, and the 1808 coffee story is tradition. The orchid garden and the coffee museum rest on search results, not opened pages. Without a confirmed local flood report, the flood level rests on the gauges.",
   "climateChange": {
    "outlook2050": "Published projections for Mexico as a whole give warming of about 1.1–3.0 °C by 2060. Arabica is sensitive to heat, and reviews warn that quality and yields may fall and that growers may give up shade trees. No downscaled projection for Coatepec is used here.",
    "outlook2100": "Modelling for Mexico suggests that suitable ground for cloud forest will shrink sharply over about 70 years, while national rainfall may fall by about 3–15% by 2090. For Coatepec that points to a forest edge moving uphill and a longer wait for dependable rain, though neither has been measured here.",
@@ -555,12 +555,12 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
+     "note": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020, a small rise so far."
     },
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The grid’s 1996–2025 mean is about 10% below its 1991–2020 mean, yet Briones logged its wettest day and wettest month in June 2024."
+     "note": "The corrected 1996–2025 mean is only about 3% below the 1991–2020 mean, too small a gap to call a trend. Briones logged its wettest day and wettest month in June 2024."
     },
     {
      "variable": "Cloud base",
@@ -580,9 +580,9 @@
     "id": "a-slope-that-sorts-the-rain",
     "title": "A slope that sorts the rain",
     "paragraphs": [
-     "Air from the Gulf cools as it climbs toward Cofre de Perote, and what it can no longer hold falls as rain, drizzle or fog. The grid record gives Coatepec about 1,474 mm a year: about 272 mm in June, a slight easing to about 210 mm in July, then a second peak of about 274 mm in September. December to February together bring only about 90 mm.",
-     "Weather stations show how fast that changes over a few kilometres. Teocelo, about 7.5 km south at almost the same height, averages about 2,092 mm (1991–2020). Briones, about 6 km north at 1,349 m, averages about 1,768 mm. Bella Esperanza, about 10 km east and lower, at 975 m, averaged about 1,330 mm (1961–1990). The grid figure for the town falls inside that range, but it is a smoothed estimate and may be too dry.",
-     "Temperature sorts itself by height as well. Tembladeras, at 3,102 m on the flank below Cofre de Perote, averages about 15 °C by day and 4 °C by night over the year (1991–2020). At Veracruz port, August nights stay near 24 °C. Coatepec lies between the two, with summer nights near 16 °C and winter afternoons near 24 °C, warm enough for coffee and cool enough for sleep."
+     "Air from the Gulf cools as it climbs toward Cofre de Perote, and what it can no longer hold falls as rain, drizzle or fog. Coatepec gets about 1,868 mm a year: about 327 mm in June, an easing to about 244 mm in July, then the main peak of about 368 mm in September. December to February together bring only about 122 mm.",
+     "Weather stations show how fast that changes over a few kilometres. Teocelo, about 7.5 km south at almost the same height, averages about 2,092 mm (1991–2020). Briones, about 6 km north at 1,349 m, averages about 1,768 mm. Bella Esperanza, about 10 km east and lower, at 975 m, averaged about 1,330 mm (1961–1990). The town’s own station fits between them, with about 1,858 mm in its 21 complete years since 2003.",
+     "Temperature sorts itself by height as well. Tembladeras, at 3,102 m on the flank below Cofre de Perote, averages about 15 °C by day and 4 °C by night over the year (1991–2020). At Veracruz port, August nights stay near 24 °C. Coatepec lies between the two, with summer nights near 15 °C and winter afternoons near 24 °C, warm enough for coffee and cool enough for sleep."
     ]
    },
    {
@@ -606,22 +606,22 @@
   ]
  },
  "history": {
-  "why": "Coatepec sits on the slope that faces the Gulf of Mexico, at about 1,192 m, where moist air rising toward Cofre de Perote cools and sheds its water. The grid record gives about 1,474 mm of rain a year, falling mainly from June to October, with fog common in winter. Height keeps summer nights near 16 °C, while winter nights stay near 11 °C, so frost is very rare in town. That narrow, gentle range suits arabica coffee. It is also why the forest changes so quickly uphill: the lower cloud-forest belt of central Veracruz begins at about 1,250 m.",
-  "immersive": "On a clear winter morning the cone of Pico de Orizaba can stand at the end of a Coatepec street. By afternoon the cloud may be down on the hills and the cone gone. Days are warm and nights cool, about 24 °C and 11 °C in winter, about 28 °C and 16 °C in summer, and humidity near 80% keeps leaves, walls and roofs damp. In summer the rain is the main event, about 707 mm in three months, and small rivers such as the Pixquiac, Pintores, Sordo and Hueyapan carry it down to the Pescados. Coffee farms surround the town, and shade trees make some of them look like open forest. May is the hottest and most uncertain month: usually the rains are close, but in 2024 they were late.",
+  "why": "Coatepec sits on the slope that faces the Gulf of Mexico, at about 1,192 m, where moist air rising toward Cofre de Perote cools and sheds its water. About 1,868 mm of rain falls in an average year, mainly from June to October, with fog common in winter. Height keeps summer nights near 15 °C, while winter nights stay near 10 °C, so frost is rare in town. That narrow, gentle range suits arabica coffee. It is also why the forest changes so quickly uphill: the lower cloud-forest belt of central Veracruz begins at about 1,250 m.",
+  "immersive": "On a clear winter morning the cone of Pico de Orizaba can stand at the end of a Coatepec street. By afternoon the cloud may be down on the hills and the cone gone. Days are warm and nights cool, about 24 °C and 10 °C in winter, about 29 °C and 15 °C in summer, and humidity near 80% keeps leaves, walls and roofs damp. In summer the rain is the main event, about 835 mm in three months, and small rivers such as the Pixquiac, Pintores, Sordo and Hueyapan carry it down to the Pescados. Coffee farms surround the town, and shade trees make some of them look like open forest. May is the hottest and most uncertain month: usually the rains are close, but in 2024 they were late.",
   "seasons": {
-   "winter": "Mild and fairly dry, with afternoons near 24 °C and nights near 11 °C. Fog is common, and cold winds called nortes blow in from the Gulf side and bring chilly, grey spells between brighter days.",
-   "spring": "Warm and often dry, with afternoons rising from about 27 °C in March to 29 °C in May. Thunderstorms normally begin in May, which averages about 104 mm of rain.",
-   "summer": "Warm and very wet, with afternoons near 28 °C and nights near 16 °C. June averages about 272 mm of rain, July eases slightly, and small rivers can rise quickly after a cloudburst.",
-   "autumn": "September is the wettest month at about 274 mm, and the patron saint’s feast falls at its end. The rain fades through October, and November averages only about 54 mm."
+   "winter": "Mild and fairly dry, with afternoons near 24 °C and nights near 10 °C. Fog is common, and cold winds called nortes blow in from the Gulf side and bring chilly, grey spells between brighter days.",
+   "spring": "Warm and often dry, with afternoons rising from about 27 °C in March to 30 °C in May. Thunderstorms normally begin in May, which averages about 141 mm of rain.",
+   "summer": "Warm and very wet, with afternoons near 29 °C and nights near 15 °C. June averages about 327 mm of rain, July eases slightly, and small rivers can rise quickly after a cloudburst.",
+   "autumn": "September is the wettest month at about 368 mm, and the patron saint’s feast falls at its end. The rain fades through October, and November averages only about 77 mm."
   },
   "contrasts": [
    {
     "label": "Xalapa (≈10 km NNE, ≈235 m higher)",
-    "note": "The state capital up the slope is about 1 °C cooler by day and night, with a slightly lower grid rainfall and the same near-absence of frost."
+    "note": "The state capital up the slope is about 3 °C cooler by day and about 1 °C cooler at night, with slightly less rain and frost just as rare."
    },
    {
     "label": "Veracruz port (≈90 km ESE, at sea level)",
-    "note": "On the Gulf coast August nights average about 24 °C (1981–2000), against about 16 °C in Coatepec."
+    "note": "On the Gulf coast August nights average about 24 °C (1981–2000), against about 14 °C in Coatepec."
    }
   ],
   "history": [
@@ -646,34 +646,34 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 1,474 mm a year, nearly half June–August; summer nights near 16 °C",
+    "claim": "About 1,868 mm a year, about 45% of it June–August; summer nights near 15 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 1473.7; summer precipMm 707.3, meanHighC 28.2, meanLowC 15.9; winter 23.8 / 10.6",
+    "quote": "annual precipMm 1868.4; summer precipMm 834.7, meanHighC 28.8, meanLowC 14.7; winter 23.6 / 9.5",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Spring near 28 °C and 14 °C; September about 274 mm; November about 54 mm",
+    "claim": "Spring near 29 °C and 13 °C; September about 368 mm; November about 77 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "spring meanHighC 28.4, meanLowC 14.4; September precipMm 273.7; November precipMm 53.6",
+    "quote": "spring meanHighC 28.8, meanLowC 13.1; September precipMm 367.9; November precipMm 77.4",
     "via": "datasheet"
    },
    {
     "field": "place.risks",
-    "claim": "About 1.4 days above 35 °C, dry spell about 41 days, coldest night about 5 °C",
+    "claim": "About 2.6 days above 35 °C, dry spell about 40 days, coldest night about 4 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 1.4; longestDrySpellDays 40.8; coldestNightOfAnAverageYearC 5.1; frostDays 0.1",
+    "quote": "daysAbove35C 2.6; longestDrySpellDays 40.4; coldestNightOfAnAverageYearC 4.1; frostDays 0.2",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons about 0.5 °C warmer and rain about 10% lower than 1991–2020",
+    "claim": "Summer afternoons about 0.2 °C warmer and rain about 3% lower than 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.5; annualPrecipDeltaPct -10",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2; annualPrecipDeltaPct -2.7",
     "via": "datasheet"
    },
    {
@@ -681,23 +681,23 @@
     "claim": "Cfa, close to Cfb and Cwa",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "May highC 29.4, lowC 16.1 (mean 22.75); February precipMm 28.8 against September 273.7",
+    "quote": "May highC 30.2, lowC 15 (mean 22.6); December precipMm 37 against September 367.9",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Xalapa summer afternoons about 27 °C, winter nights about 1 °C cooler",
+    "claim": "Xalapa summer afternoons about 25 °C, winter nights about 1 °C cooler",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "xalapa-mx summer meanHighC 26.7; winter meanLowC 9.6 (Coatepec 10.6)",
+    "quote": "xalapa-mx summer meanHighC 25.4; winter meanLowC 8.5 (Coatepec 9.5)",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Orizaba summer afternoons near 28 °C; dry spell about 45 days",
+    "claim": "Orizaba summer afternoons near 27 °C, about 1,788 mm a year; dry spell about 44 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "orizaba-mx summer meanHighC 28; longestDrySpellDays 44.7",
+    "quote": "orizaba-mx summer meanHighC 26.6; annual precipMm 1788.2; longestDrySpellDays 44.3",
     "via": "datasheet"
    },
    {
@@ -1095,6 +1095,246 @@
     "was": "climate 11a equiv.; growability 11a equiv. (estimate)",
     "now": "11a equiv. (estimate)",
     "why": "The two fields should match and be labelled as an estimate, since Mexico has no official zone map."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "where frost is almost unknown",
+    "now": "where frost is rare",
+    "why": "The town station has logged a few readings at or below 0 °C since 2003."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The grid record gives about 1,474 mm of rain a year, nearly half of it from June to August; weather stations farther up and along the slope collect more. Afternoons average about 24 °C in winter and 28 °C in spring and summer, and nights run from about 11 °C to 16 °C.",
+    "now": "About 1,868 mm of rain falls in an average year, about 45% of it from June to August. Afternoons average about 24 °C in winter and 29 °C in spring and summer, and nights run from about 9 °C to 16 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "nights stay near 16 °C in summer",
+    "now": "nights stay near 15 °C in summer",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "11a equiv. (estimate)",
+    "now": "10b equiv. (estimate)",
+    "why": "The coldest night of an average year is about 4 °C in the corrected record and 2.5 °C at the town station; both fall in 10b."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "11a equiv. (estimate)",
+    "now": "10b equiv. (estimate)",
+    "why": "The coldest night of an average year is about 4 °C in the corrected record and 2.5 °C at the town station; both fall in 10b."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "the town’s record fits, with about one frost night in ten years.",
+    "now": "the town’s record fits, with about one frost night in five years.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,730 growing degree days",
+    "now": "roughly 3,570 growing degree days",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "is an estimate from the grid’s coldest night of an average year, about 5 °C.",
+    "now": "is an estimate from the coldest night of an average year, about 4 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid’s longest dry spell averages about 41 days",
+    "now": "The longest dry spell of an average year lasts about 40 days",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 1.4 days a year above 35 °C and few nights above 20 °C.",
+    "now": "The town averages about 2.6 days a year above 35 °C and no nights above 20 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid’s coldest night of an average year is about 5 °C. Hard cold is rare but real uphill:",
+    "now": "The coldest night of an average year is about 4 °C in the climate record and 2.5 °C at the town’s station, which read −2 °C on 27 November 2014. Hard cold is rare but real uphill:",
+    "why": "Corrected record, with the station’s own low from its daily file."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "summer afternoons average about 27 °C against Coatepec’s 28 °C",
+    "now": "summer afternoons average about 25 °C against Coatepec’s 29 °C",
+    "why": "Both records were corrected to stations: Xalapa to Briones, Coatepec to its own."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The two records are almost twins, with summer afternoons near 28 °C in both, but Orizaba’s longest dry spell runs a little longer, about 45 days against 41.",
+    "now": "The two are almost equally wet, with about 1,788 mm of rain a year there against 1,868 mm, but Orizaba’s summer afternoons are about 2 °C cooler, near 27 °C, and its longest dry spell runs a little longer, about 44 days against 40.",
+    "why": "Both records were corrected to town stations."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "against about 16 °C in Coatepec",
+    "now": "against about 14 °C in Coatepec",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.feel",
+    "was": "from about 23 °C in January to 29 °C in May, humidity stays near 80%, and about 1,474 mm of rain",
+    "now": "from about 23 °C in January to 30 °C in May, humidity averages near 80%, and about 1,868 mm of rain",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 11 °C, with only about 30 mm of rain in a typical month",
+    "now": "nights near 10 °C, with only about 40 mm of rain in a typical month",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "near 28 °C by day and 14 °C by night, peaking at about 29 °C in May. Rain is light until May brings about 104 mm",
+    "now": "near 29 °C by day and 13 °C by night, peaking at about 30 °C in May. Rain is light until May brings about 141 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 28 °C, nights near 16 °C, and about 707 mm of rain in three months, most of all in June with about 272 mm.",
+    "now": "Afternoons near 29 °C, nights near 15 °C, and about 835 mm of rain in three months, most of all in June with about 327 mm.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November rain falls to about 54 mm, afternoons ease to about 25 °C and nights to about 12 °C.",
+    "now": "By November rain falls to about 77 mm, afternoons ease to about 25 °C and nights to about 11 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not corrected to a station; validation confidence low. Grid cell at 1,203 m.",
+    "now": "Rain and temperatures corrected to SMN station 30026, Coatepec, about 2 km from the centre; confidence moderate. Grid cell at 1,203 m.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The grid record gives Coatepec about 1,474 mm a year: about 272 mm in June, a slight easing to about 210 mm in July, then a second peak of about 274 mm in September. December to February together bring only about 90 mm.",
+    "now": "Coatepec gets about 1,868 mm a year: about 327 mm in June, an easing to about 244 mm in July, then the main peak of about 368 mm in September. December to February together bring only about 122 mm.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The grid figure for the town falls inside that range, but it is a smoothed estimate and may be too dry.",
+    "now": "The town’s own station fits between them, with about 1,858 mm in its 21 complete years since 2003.",
+    "why": "The dry bias was corrected; the station mean is computed from its daily file."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "with summer nights near 16 °C",
+    "now": "with summer nights near 15 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "The grid record gives about 1,474 mm of rain a year, falling mainly from June to October",
+    "now": "About 1,868 mm of rain falls in an average year, mainly from June to October",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "Height keeps summer nights near 16 °C, while winter nights stay near 11 °C, so frost is very rare in town.",
+    "now": "Height keeps summer nights near 15 °C, while winter nights stay near 10 °C, so frost is rare in town.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 24 °C and 11 °C in winter, about 28 °C and 16 °C in summer",
+    "now": "about 24 °C and 10 °C in winter, about 29 °C and 15 °C in summer",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 707 mm in three months",
+    "now": "about 835 mm in three months",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights near 11 °C",
+    "now": "nights near 10 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "to 29 °C in May",
+    "now": "to 30 °C in May",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 104 mm",
+    "now": "about 141 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "afternoons near 28 °C and nights near 16 °C. June averages about 272 mm",
+    "now": "afternoons near 29 °C and nights near 15 °C. June averages about 327 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 54 mm",
+    "now": "about 77 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "is about 1 °C cooler by day and night, with a slightly lower grid rainfall and the same near-absence of frost.",
+    "now": "is about 3 °C cooler by day and about 1 °C cooler at night, with slightly less rain and frost just as rare.",
+    "why": "Both records were corrected to stations: Xalapa to Briones, Coatepec to its own."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "against about 16 °C in Coatepec",
+    "now": "against about 14 °C in Coatepec",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020.",
+    "now": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020, a small rise so far.",
+    "why": "The 10% fall in rain and part of the warming came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 10% below its 1991–2020 mean, yet Briones logged",
+    "now": "The corrected 1996–2025 mean is only about 3% below the 1991–2020 mean, too small a gap to call a trend. Briones logged",
+    "why": "The 10% fall in rain and part of the warming came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, and their validation confidence is low. Rainfall is the weak point: the grid’s 1,474 mm a year is well below SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m), though above an older normal at Bella Esperanza (1,330 mm, 1961–1990, 975 m). Briones is also about 3 °C cooler by day than the grid, more than its extra height explains. The Köppen code Cfa is computed from the grid and sits near two limits: May averages only about 0.8 °C above the Cfb line, and February is barely wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 30026 in Coatepec, about 2 km from the centre, and rated moderate. From 2013 the grid gave little more than half the rain that station measured; Briones and Teocelo, 6 to 8 km away, show the same fault. An earlier version of this profile gave about 1,474 mm a year; the corrected figure, about 1,868 mm, is close to the station’s 1,858 mm and lies between SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m). The station’s daily file has few usable years before 2003, so the 1990s are less certain. Its frost readings need care: it shows eleven at exactly 0 °C since 2003, mostly in runs of three that look like errors, and one of −2 °C. Briones is about 3 °C cooler by day than the town, more than its extra height explains. The Köppen code Cfa is computed from the record and sits near two limits: May averages only about 0.6 °C above the Cfb line, and December, the driest month, is only just wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a. Humidity comes from Xalapa, about 12 km away and about 140 m higher.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
    }
   ],
   "removed": [

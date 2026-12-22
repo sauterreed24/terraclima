@@ -13,7 +13,7 @@
   "elevationM": 1427,
   "reliefContext": "Xalapa spreads over low basalt hills at about 1,427 m, on the Gulf-facing slope where the Trans-Mexican Volcanic Belt meets the Sierra Madre Oriental. The extinct volcano Macuiltépetl rises to 1,522 m inside the city, and Cofre de Perote, 4,220 m high, stands about 24 km to the west-southwest.",
   "biome": "City and farmland within the lower belt of the Veracruz montane cloud forest, with fragments of sweetgum, oak and hornbeam woodland",
-  "koppen": "Cwb",
+  "koppen": "Cfb",
   "archetypes": [
    "cloud-forest",
    "eternal-spring-highland",
@@ -24,8 +24,8 @@
    "elevation-lapse-rate"
   ],
   "summaryShort": "Veracruz’s hillside capital, a university city in the cloud-forest belt, where Gulf air brings some rain on about half the days of the year.",
-  "summaryImmersive": "January in Xalapa is not very wet, but it is often damp: the city’s weather observatory averaged only 48 mm for the month, spread over about 15 days (1991–2020). Early mist is common, and afternoons average about 22 °C. The state capital climbs over old volcanic ground at about 1,427 m, on the slope that catches air coming off the Gulf of Mexico, and the grid record gives about 1,377 mm of rain a year, nearly half of it from June to August. Afternoons average between 22 °C and 28 °C all year, nights between 9 °C and 15 °C, and frost is very rare. Around that mild weather has grown a city of 443,063 people with a large public university, a symphony orchestra and a great museum of Gulf Coast cultures. Its hard problems are also about water: slopes that slide after heavy rain, and taps that run by rota when sources fall low.",
-  "whyDistinct": "Two things set Xalapa apart from the country on either side. The first is height on a windward slope: air from the Gulf rises toward Cofre de Perote, cools and drops its moisture, so the city’s observatory averaged about 1,464 mm of rain in 1991–2020, while Perote, behind the mountain at 2,392 m, averaged about 577 mm. The second is scale. The lower cloud-forest belt of central Veracruz runs from about 1,250 m to 1,630 m, and here a state capital has been built in the middle of it. At the port of Veracruz, summer nights stay near 24 °C; in Xalapa they fall to about 15 °C. That cool, damp middle ground is the city’s comfort, and paving it over is changing it.",
+  "summaryImmersive": "January in Xalapa is not very wet, but it is often damp: the city’s weather observatory averaged only 48 mm for the month, spread over about 15 days (1991–2020). Early mist is common, and afternoons average about 19 °C on the city’s edge. The state capital climbs over old volcanic ground at about 1,427 m, on the slope that catches air coming off the Gulf of Mexico, and the corrected record gives about 1,763 mm of rain a year, nearly half of it from June to August. Monthly averages run from 19 °C to 27 °C by day and from 8 °C to 15 °C by night, a little warmer in the centre, and frost is very rare. Around that mild weather has grown a city of 443,063 people with a large public university, a symphony orchestra and a great museum of Gulf Coast cultures. Its hard problems are also about water: slopes that slide after heavy rain, and taps that run by rota when sources fall low.",
+  "whyDistinct": "Two things set Xalapa apart from the country on either side. The first is height on a windward slope: air from the Gulf rises toward Cofre de Perote, cools and drops its moisture, so the city’s observatory averaged about 1,464 mm of rain in 1991–2020, while Perote, behind the mountain at 2,392 m, averaged about 577 mm. The second is scale. The lower cloud-forest belt of central Veracruz runs from about 1,250 m to 1,630 m, and here a state capital has been built in the middle of it. At the port of Veracruz, summer nights stay near 24 °C; in Xalapa they fall to about 14 °C or 15 °C. That cool, damp middle ground is the city’s comfort, and paving it over is changing it.",
   "climate": {
    "tempHighC": [
     20.1,
@@ -123,13 +123,13 @@
     "Garden flowers"
    ],
    "tricky": [
-    "Apples and other fruit that need a cold winter: January afternoons average about 22 °C",
-    "Tomatoes and other crops that rot in the wet, with about 268 mm of rain in June",
-    "Heat-loving fruit such as mango, held back by summer nights near 15 °C",
+    "Apples and other fruit that need a cold winter: January nights average about 8 °C, and frost is very rare",
+    "Tomatoes and other crops that rot in the wet, with about 339 mm of rain in June",
+    "Heat-loving fruit such as mango, held back by summer nights near 14 °C",
     "Seedlings in a failed spring such as May 2024, when gauges near the city caught almost nothing"
    ],
-   "orchard": "Coffee is the region’s tree crop, grown on small holdings and larger estates in the hills around the city. Arabica does best with average temperatures of about 15–24 °C, wants light shade and cannot stand frost, and the city’s record fits that range. Hollows nearby are riskier: the Briones station, about 4 km south-southwest of the centre, has recorded −4.3 °C.",
-   "homeGarden": "With about 365 frost-free days and roughly 3,300 growing degree days (base 10 °C), a sheltered city garden can grow all year. Rain is the thing to manage: use raised beds and good drainage from June to October, and store water for the dry months from December to May, when taps may run by rota. The hardiness zone is an estimate, not an official one."
+   "orchard": "Coffee is the region’s tree crop, grown on small holdings and larger estates in the hills around the city. Arabica does best with average temperatures of about 15–24 °C, wants light shade and cannot stand frost, and the city’s yearly average, about 18 °C, sits inside that range, although December and January average only about 14 °C. Hollows nearby are riskier: the Briones station, about 4 km south-southwest of the centre, has recorded −4.3 °C.",
+   "homeGarden": "With about 365 frost-free days and roughly 2,800 growing degree days (base 10 °C), a sheltered city garden can grow all year. Rain is the thing to manage: use raised beds and good drainage from June to October, and store water for the drier months from December to April, when taps may run by rota. The hardiness zone is an estimate, not an official one."
   },
   "risks": {
    "wildfire": {
@@ -145,17 +145,17 @@
    "drought": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The grid’s longest dry spell averages about 41 days, and supply is thinner than the rain suggests. A 2024 Mongabay report put 58% of the city’s water in the Huitzilapan basin, in the state of Puebla; press lists for April 2025 gave more than 300 neighbourhoods water on roughly 7 to 12 days."
+    "note": "The longest dry spell of an average year is about 41 days, and supply is thinner than the rain suggests. A 2024 Mongabay report put 58% of the city’s water in the Huitzilapan basin, in the state of Puebla; press lists for April 2025 gave more than 300 neighbourhoods water on roughly 7 to 12 days."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The grid averages less than one day a year above 35 °C. May 2024 was the warning: the CFE gauge, lower down to the east, reached 35 °C or more on six days, peaking at 37.9 °C on 8 May. An older city station once recorded 38.4 °C, on 7 May 1978."
+    "note": "The corrected record has almost no days above 35 °C. May 2024 was the warning: the CFE gauge, lower down to the east, reached 35 °C or more on six days, peaking at 37.9 °C on 8 May. An older city station once recorded 38.4 °C, on 7 May 1978."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 4.6 °C in the grid record. A city station that closed in 1981 fell to −2.2 °C on 17 November 1970, and the Briones station just outside reached −4 °C on 10 January 2006."
+    "note": "The coldest night of an average year is about 3.4 °C in the corrected record. A city station that closed in 1981 fell to −2.2 °C on 17 November 1970, and the Briones station just outside reached −4 °C on 10 January 2006."
    },
    "smoke": {
     "level": "low",
@@ -217,22 +217,22 @@
    "symphony concerts",
    "coffee country"
   ],
-  "whoWouldLove": "People who want a working university city with concerts, museums and hospitals, who like 25 °C afternoons and cool nights, and who do not mind carrying an umbrella for much of the year.",
+  "whoWouldLove": "People who want a working university city with concerts, museums and hospitals, who like afternoons near 25 °C and cool nights, and who do not mind carrying an umbrella for much of the year.",
   "whoMightNot": "Anyone who needs dry air, steady sun or scheduled flights close to home, and anyone unwilling to ask about a neighbourhood’s slope, drainage and water rota before signing a lease.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "coatepec-mx",
     "label": "Coatepec, Veracruz",
-    "note": "About 10 km south-southwest and about 235 m lower: a coffee town rather than a capital, about 1.5 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,474 mm a year against Xalapa’s 1,377 mm in the grid record."
+    "note": "About 10 km south-southwest and about 235 m lower: a coffee town rather than a capital, about 3 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,868 mm a year against Xalapa’s 1,763 mm. Xalapa’s temperatures come from a station on the city’s edge, so the real gap by day is probably smaller."
    },
    {
     "label": "Perote, Veracruz",
-    "note": "About 33 km west, on the dry plateau behind Cofre de Perote at 2,392 m. The station there averages about 577 mm of rain a year, and January nights average just below freezing, about −0.3 °C (SMN normals, 1991–2020). Xalapa’s January nights are about 10 °C warmer."
+    "note": "About 33 km west, on the dry plateau behind Cofre de Perote at 2,392 m. The station there averages about 577 mm of rain a year, and January nights average just below freezing, about −0.3 °C (SMN normals, 1991–2020). Xalapa’s January nights are about 8 °C warmer."
    },
    {
     "label": "Veracruz port",
-    "note": "About 90 km east-southeast on the Gulf shore. August afternoons average about 31 °C and nights about 24 °C there (1981–2000), against about 27 °C and 15 °C in Xalapa. That gap is what the climb is worth."
+    "note": "About 90 km east-southeast on the Gulf shore. August afternoons average about 31 °C and nights about 24 °C there (1981–2000), against about 26 °C and 14 °C in Xalapa. That gap is what the climb is worth."
    }
   ],
   "settlementsWithinZone": [
@@ -319,12 +319,12 @@
   ]
  },
  "experience": {
-  "feel": "Mild, green and rarely quite dry. Afternoons run from about 22 °C in January to 28 °C in May, nights from about 9 °C to 15 °C, and humidity stays near 80%. Early mist often hides the hills, and in June or September the rain can be very heavy.",
+  "feel": "Mild, green and rarely quite dry. Afternoons run from about 19 °C in January to 27 °C in May, nights from about 8 °C to 15 °C, with the centre a little warmer, and humidity averages above 70% in every month. Early mist often hides the hills, and in June or September the rain can be very heavy.",
   "seasons": {
-   "winter": "Afternoons near 23 °C and nights near 10 °C, with only about 85 mm of rain in three months. It often falls as light rain on many days, and a norte can bring a raw, grey spell. Clear mornings are the best time to see Pico de Orizaba.",
-   "spring": "The warmest season, near 27 °C by day and 14 °C by night, peaking at about 28 °C in May. Rain is light until May brings about 95 mm. Reservoirs and springs run low, and water is often shared out by neighbourhood.",
-   "summer": "Afternoons near 27 °C, nights near 15 °C, and about 665 mm of rain in three months. June is the wettest month, about 268 mm; July eases to about 190 mm before the rain builds again.",
-   "autumn": "September brings a second peak, about 259 mm, on ground that is already soaked, and Gulf storms are still possible. By November rain falls to about 48 mm, afternoons ease to about 23 °C and nights to about 11 °C."
+   "winter": "Afternoons near 20 °C and nights near 9 °C, with about 130 mm of rain in three months. It often falls as light rain on many days, and a norte can bring a raw, grey spell. Clear mornings are the best time to see Pico de Orizaba.",
+   "spring": "The warmest season, near 26 °C by day and 12 °C by night, peaking at about 27 °C in May. Rain is moderate until May brings about 137 mm. Reservoirs and springs run low, and water is often shared out by neighbourhood.",
+   "summer": "Afternoons near 25 °C, nights near 14 °C, and about 791 mm of rain in three months. June is the wettest month, about 339 mm; July eases to about 210 mm before the rain builds again.",
+   "autumn": "September brings a second peak, about 322 mm, on ground that is already soaked, and Gulf storms are still possible. By November rain falls to about 68 mm, afternoons ease to about 21 °C and nights to about 11 °C."
   },
   "travelerFit": "Visitors come for the anthropology museum, the orchestra, hillside parks and coffee, and use the city as a base for Coatepec, Xico and Naolinco. December to April is the drier choice.",
   "residentFit": "It suits people who want a real city with a university, hospitals and concerts in a mild climate, and who will choose a home by its slope, drainage and water supply as carefully as by its view.",
@@ -335,7 +335,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Checked against GHCN-Daily MXN00030452 (Briones, 5.4 km from the grid point, 20 overlapping years); no correction applied. Grid cell at 1,425 m.",
+    "note": "Temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 30452 Briones, 5.7 km away, 34 overlapping years. Grid cell at 1,425 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -595,22 +595,28 @@
     "kind": "inegi",
     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_30_cpv2020_csv.zip",
     "note": "Populations and coordinates of the localities named here."
+   },
+   {
+    "label": "NOAA NCEI — Global Hourly, station 766870 Jalapa",
+    "kind": "other",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2020/76687099999.csv",
+    "note": "About 1 km from the city point; reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night than Briones over some 7,400 shared days. Also used for humidity."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Briones station and not corrected; the validation is rated high. Rainfall needs care. The grid gives about 1,377 mm a year for 1996–2025 and about 1,506 mm for 1991–2020; the city observatory’s 1991–2020 table gives about 1,464 mm, but SMN’s normal at Briones, about 4 km south-southwest, is about 1,768 mm, well above any of them. Briones is lower than the city, so height does not explain the gap, which is unresolved. The Köppen code Cwb is computed from the grid and sits on two limits: December is only just dry enough to avoid Cfb, and May averages about 0.4 °C below the Cfa line. The observatory’s own table works out as Cfb. The hardiness zone is an estimate: the coldest night of an average year is about 4.6 °C in the 1991–2020 grid and lower at the nearby stations, which puts the city on the line between 10b and 11a; the colder one is given. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
+  "confidenceNotes": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the SMN station at Briones, 5.7 km from the city point and 78 m lower. The grid had lost about two-fifths of its rain after 2012 and turned about 3–4 °C too warm by day; the gauge at Banderilla, on the other side of the city, shows the same two faults and agrees with Briones on rain within 7%. The yearly rain rose from 1,377 mm to 1,763 mm, and the Köppen code changed from Cwb to Cfb, because the driest month is no longer dry enough for Cwb. Two things stay uncertain. First, Briones is on the outskirts: the Jalapa station, about 1 km from the city point, reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night on the same dates. Two other stations side with Briones by day, but nights in the centre are probably about 1 °C warmer than the record. Adding the full gap would bring May close to the Cfa line. Second, rain differs across the city: the observatory’s 1991–2020 table gives about 1,464 mm and the CFE gauge, lower down to the east, about 1,540 mm, both below Briones. The hardiness zone, 10b, is an estimate from a coldest night of about 3.4 °C in an average year; Briones alone averages nearer 1.8 °C, on the line with 10a. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Published projections for Mexico as a whole give warming of about 1.1–3.0 °C by 2060. Cloud forest needs frequent low cloud, and as air warms the cloud base tends to rise, so the forest belt that Xalapa sits in would move uphill. No downscaled projection for the city is used here.",
    "outlook2100": "Modelling for Mexico suggests that suitable ground for cloud forest will shrink sharply over about 70 years, while national rainfall may fall by about 3–15% by 2090. For Xalapa that points to warmer springs and less dependable water, though neither has been projected for the city itself here.",
    "keyShifts": [
     {
-     "variable": "Summer afternoon heat",
-     "direction": "up",
-     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
+     "variable": "Temperature in the record",
+     "direction": "mixed",
+     "note": "June–August afternoons and January nights in 1996–2025 are both within about 0.1 °C of their 1991–2020 means, so the record shows no clear local warming between the two periods."
     },
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The grid’s 1996–2025 mean is about 9% below its 1991–2020 mean, yet two nearby gauges had their wettest day and month on record in June 2024."
+     "note": "The 1996–2025 mean is only about 3% below the 1991–2020 mean, and two nearby gauges had their wettest day and month on record in June 2024."
     },
     {
      "variable": "Cloud base",
@@ -630,9 +636,9 @@
     "id": "rain-that-comes-in-two-sizes",
     "title": "Rain that comes in two sizes",
     "paragraphs": [
-     "In winter Xalapa’s rain is small and frequent. The city observatory averaged rain on about 15 days in January but only about 48 mm for the whole month (1991–2020), or about 3 mm on each wet day. Northerly winds off the Gulf, the nortes, bring the cold spells. The sums are low, but washing dries slowly and mould is a housekeeping matter.",
-     "In summer the drops get serious. June brings about 268 mm in the grid record, July eases to about 190 mm, and September climbs again to about 259 mm. The wettest five days of an average year bring about 152 mm. Then comes the long pause: December to February together give only about 85 mm, and the longest dry spell averages about 41 days.",
-     "Gauges close to each other disagree, as they often do on a mountain slope. Briones, about 4 km south-southwest of the centre, averages about 1,768 mm a year (1991–2020), against about 1,464 mm at the city observatory. The CFE gauge, lower down to the east, averaged about 1,540 mm in 2006–2025. Height alone does not explain it: Briones is lower than the centre and still wetter. Any single figure for “Xalapa” is a middle value."
+     "In winter Xalapa’s rain is small and frequent. The city observatory averaged rain on about 15 days in January but only about 48 mm for the whole month (1991–2020), or about 3 mm on each wet day. Northerly winds off the Gulf, the nortes, bring the cold spells. Briones, on the edge of the city, catches more, and the corrected record gives 52 mm. The sums are modest, but washing dries slowly and mould is a housekeeping matter.",
+     "In summer the drops get serious. June brings about 339 mm, July eases to about 210 mm, and September climbs again to about 322 mm. The wettest five days of an average year bring about 193 mm. Then comes the long pause: December to February together give only about 130 mm, and the longest dry spell averages about 41 days.",
+     "Gauges close to each other disagree, as they often do on a mountain slope. Briones, about 4 km south-southwest of the centre, averages about 1,768 mm a year (1991–2020), against about 1,464 mm at the city observatory. The CFE gauge, lower down to the east, averaged about 1,540 mm in 2006–2025. Height alone does not explain it: Briones is lower than the centre and still wetter. The record used here follows Briones and gives about 1,763 mm, so parts of the city are likely to be drier than that."
     ]
    },
    {
@@ -665,17 +671,17 @@
   ]
  },
  "history": {
-  "why": "Xalapa sits where the Gulf-facing slope is high enough to cool the air and still low enough to escape real cold. Moist air rises toward Cofre de Perote, 4,220 m high, and gives up its water on the way, so the city’s observatory averaged about 194 days a year with rain in 1991–2020. At about 1,427 m, afternoons stay between about 22 °C and 28 °C and frost is very rare. This is the natural range of the lower cloud forest, from about 1,250 m to 1,630 m. The same height made the town useful: it lay on the climb from the port of Veracruz to the capital, above the hot coast, and travellers and traders stopped here.",
+  "why": "Xalapa sits where the Gulf-facing slope is high enough to cool the air and still low enough to escape real cold. Moist air rises toward Cofre de Perote, 4,220 m high, and gives up its water on the way, so the city’s observatory averaged about 194 days a year with rain in 1991–2020. At about 1,427 m, afternoons average between about 19 °C and 27 °C and frost is very rare. This is the natural range of the lower cloud forest, from about 1,250 m to 1,630 m. The same height made the town useful: it lay on the climb from the port of Veracruz to the capital, above the hot coast, and travellers and traders stopped here.",
   "seasons": {
-   "winter": "Mild days near 23 °C, cool nights near 10 °C and early mist. Rain comes on many days but adds up to little, about 85 mm from December to February, and nortes bring short raw spells.",
-   "spring": "Warm and brightening, with afternoons of about 26 °C in March and 28 °C in May. Rain stays light, about 177 mm in three months, and this is when taps are most likely to be rationed.",
-   "summer": "Warm and very wet: afternoons near 27 °C, nights near 15 °C, and about 268 mm of rain in June. July is a little drier before the rain returns in strength.",
-   "autumn": "September is nearly as wet as June, about 259 mm, and Gulf storms can still arrive. October brings about 142 mm; by November the rains have faded and nights are near 11 °C."
+   "winter": "Mild days near 20 °C, cool nights near 9 °C and early mist. Rain comes on many days but adds up to a small share of the year, about 130 mm from December to February, and nortes bring short raw spells.",
+   "spring": "Warm and brightening, with afternoons of about 24 °C in March and 27 °C in May. Rain builds slowly, about 274 mm in three months and half of it in May, and this is when taps are most likely to be rationed.",
+   "summer": "Warm and very wet: afternoons near 25 °C, nights near 14 °C, and about 339 mm of rain in June. July is a little drier before the rain returns in strength.",
+   "autumn": "September is nearly as wet as June, about 322 mm, and Gulf storms can still arrive. October brings about 178 mm; by November the rains have faded and nights are near 11 °C."
   },
   "contrasts": [
    {
     "label": "Coatepec (about 10 km south-southwest, about 235 m lower)",
-    "note": "The coffee town below the capital is about 1.5 °C warmer on summer afternoons and slightly wetter in the grid record."
+    "note": "The coffee town below the capital is about 3 °C warmer on summer afternoons in the record and slightly wetter, about 1,868 mm a year against 1,763 mm."
    },
    {
     "label": "Perote (about 33 km west, about 965 m higher)",
@@ -705,26 +711,26 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 1,377 mm of rain a year; frost very rare; coldest-month low 9.2 °C",
+    "claim": "About 1,763 mm of rain a year; frost very rare; coldest-month low 8 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 1376.8; frostDays 0.2; coldestMonthLowC 9.2",
+    "quote": "annual precipMm 1762.5; frostDays 0.2; coldestMonthLowC 8",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Seasonal highs, lows and rain totals (winter 85 mm, summer 665 mm)",
+    "claim": "Seasonal highs, lows and rain totals (winter 130 mm, summer 791 mm)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter precipMm 85.4; summer meanHighC 26.7, meanLowC 14.8, precipMm 664.8",
+    "quote": "winter precipMm 130.4; summer meanHighC 25.4, meanLowC 14, precipMm 790.9",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts (Coatepec)",
-    "claim": "Coatepec about 1.5 °C warmer on summer afternoons, 1 °C warmer on winter nights, 1,474 mm a year",
+    "claim": "Coatepec about 3 °C warmer on summer afternoons, 1 °C warmer on winter nights, 1,868 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "coatepec-mx summer meanHighC 28.2; winter meanLowC 10.6; annual precipMm 1473.7",
+    "quote": "coatepec-mx summer meanHighC 28.8; winter meanLowC 9.5; annual precipMm 1868.4",
     "via": "datasheet"
    },
    {
@@ -1156,6 +1162,276 @@
     "was": "10b equiv.",
     "now": "10b equiv. (estimate)",
     "why": "Same label in both fields; Mexico has no official zone map."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Cwb",
+    "now": "Cfb",
+    "why": "Computed from the corrected record: February, the driest month, brings 38 mm, more than a tenth of June’s 339 mm, so there is no dry winter; May averages about 20 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and afternoons average about 22 °C. The state",
+    "now": "and afternoons average about 19 °C on the city’s edge. The state",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the grid record gives about 1,377 mm of rain a year, nearly half of it from June to August. Afternoons average between 22 °C and 28 °C all year, nights between 9 °C and 15 °C, and frost is very rare.",
+    "now": "the corrected record gives about 1,763 mm of rain a year, nearly half of it from June to August. Monthly averages run from 19 °C to 27 °C by day and from 8 °C to 15 °C by night, a little warmer in the centre, and frost is very rare.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "in Xalapa they fall to about 15 °C.",
+    "now": "in Xalapa they fall to about 14 °C or 15 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "January afternoons average about 22 °C",
+    "now": "January nights average about 8 °C, and frost is very rare",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "268 mm",
+    "now": "339 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "near 15 °C",
+    "now": "near 14 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and the city’s record fits that range.",
+    "now": "and the city’s yearly average, about 18 °C, sits inside that range, although December and January average only about 14 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,300 growing degree days",
+    "now": "roughly 2,800 growing degree days",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 4.6 °C in the grid record.",
+    "now": "about 3.4 °C in the corrected record.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages less than one day a year above 35 °C.",
+    "now": "The corrected record has almost no days above 35 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid’s longest dry spell averages about 41 days",
+    "now": "The longest dry spell of an average year is about 41 days",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The record’s own confidence is moderate, because the temperature station stands on the city’s outskirts."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 1.5 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,474 mm a year against Xalapa’s 1,377 mm in the grid record.",
+    "now": "about 3 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,868 mm a year against Xalapa’s 1,763 mm. Xalapa’s temperatures come from a station on the city’s edge, so the real gap by day is probably smaller.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 10 °C warmer",
+    "now": "about 8 °C warmer",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "against about 27 °C and 15 °C in Xalapa",
+    "now": "against about 26 °C and 14 °C in Xalapa",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "who like 25 °C afternoons",
+    "now": "who like afternoons near 25 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons run from about 22 °C in January to 28 °C in May, nights from about 9 °C to 15 °C, and humidity stays near 80%.",
+    "now": "Afternoons run from about 19 °C in January to 27 °C in May, nights from about 8 °C to 15 °C, with the centre a little warmer, and humidity averages above 70% in every month.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 23 °C and nights near 10 °C, with only about 85 mm of rain",
+    "now": "Afternoons near 20 °C and nights near 9 °C, with about 130 mm of rain",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "near 27 °C by day and 14 °C by night, peaking at about 28 °C in May. Rain is light until May brings about 95 mm.",
+    "now": "near 26 °C by day and 12 °C by night, peaking at about 27 °C in May. Rain is moderate until May brings about 137 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 27 °C, nights near 15 °C, and about 665 mm",
+    "now": "Afternoons near 25 °C, nights near 14 °C, and about 791 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 268 mm; July eases to about 190 mm",
+    "now": "about 339 mm; July eases to about 210 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 259 mm",
+    "now": "about 322 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "rain falls to about 48 mm, afternoons ease to about 23 °C and nights to about 11 °C",
+    "now": "rain falls to about 68 mm, afternoons ease to about 21 °C and nights to about 11 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00030452 (Briones, 5.4 km from the grid point, 20 overlapping years); no correction applied.",
+    "now": "Temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 30452 Briones, 5.7 km away, 34 overlapping years.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Briones station and not corrected; the validation is rated high. Rainfall needs care. The grid gives about 1,377 mm a year for 1996–2025 and about 1,506 mm for 1991–2020; the city observatory’s 1991–2020 table gives about 1,464 mm, but SMN’s normal at Briones, about 4 km south-southwest, is about 1,768 mm, well above any of them. Briones is lower than the city, so height does not explain the gap, which is unresolved. The Köppen code Cwb is computed from the grid and sits on two limits: December is only just dry enough to avoid Cfb, and May averages about 0.4 °C below the Cfa line. The observatory’s own table works out as Cfb. The hardiness zone is an estimate: the coldest night of an average year is about 4.6 °C in the 1991–2020 grid and lower at the nearby stations, which puts the city on the line between 10b and 11a; the colder one is given. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
+    "now": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the SMN station at Briones, 5.7 km from the city point and 78 m lower. The grid had lost about two-fifths of its rain after 2012 and turned about 3–4 °C too warm by day; the gauge at Banderilla, on the other side of the city, shows the same two faults and agrees with Briones on rain within 7%. The yearly rain rose from 1,377 mm to 1,763 mm, and the Köppen code changed from Cwb to Cfb, because the driest month is no longer dry enough for Cwb. Two things stay uncertain. First, Briones is on the outskirts: the Jalapa station, about 1 km from the city point, reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night on the same dates. Two other stations side with Briones by day, but nights in the centre are probably about 1 °C warmer than the record. Adding the full gap would bring May close to the Cfa line. Second, rain differs across the city: the observatory’s 1991–2020 table gives about 1,464 mm and the CFE gauge, lower down to the east, about 1,540 mm, both below Briones. The hardiness zone, 10b, is an estimate from a coldest night of about 3.4 °C in an average year; Briones alone averages nearer 1.8 °C, on the line with 10a. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].variable",
+    "was": "Summer afternoon heat",
+    "now": "Temperature in the record",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020.",
+    "now": "June–August afternoons and January nights in 1996–2025 are both within about 0.1 °C of their 1991–2020 means.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 9% below its 1991–2020 mean, yet two nearby gauges",
+    "now": "The 1996–2025 mean is only about 3% below the 1991–2020 mean, and two nearby gauges",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The sums are low, but",
+    "now": "Briones, on the edge of the city, catches more, and the corrected record gives 52 mm. The sums are modest, but",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 268 mm in the grid record, July eases to about 190 mm, and September climbs again to about 259 mm.",
+    "now": "about 339 mm, July eases to about 210 mm, and September climbs again to about 322 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 152 mm",
+    "now": "about 193 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "only about 85 mm",
+    "now": "only about 130 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Any single figure for “Xalapa” is a middle value.",
+    "now": "The record used here follows Briones and gives about 1,763 mm, so parts of the city are likely to be drier than that.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons stay between about 22 °C and 28 °C",
+    "now": "afternoons average between about 19 °C and 27 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Mild days near 23 °C, cool nights near 10 °C",
+    "now": "Mild days near 20 °C, cool nights near 9 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 85 mm",
+    "now": "about 130 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "adds up to little",
+    "now": "adds up to a small share of the year",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 26 °C in March and 28 °C in May. Rain stays light, about 177 mm in three months,",
+    "now": "about 24 °C in March and 27 °C in May. Rain builds slowly, about 274 mm in three months and half of it in May,",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "near 27 °C, nights near 15 °C, and about 268 mm",
+    "now": "near 25 °C, nights near 14 °C, and about 339 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 259 mm",
+    "now": "about 322 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 142 mm",
+    "now": "about 178 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 1.5 °C warmer on summer afternoons and slightly wetter in the grid record.",
+    "now": "about 3 °C warmer on summer afternoons in the record and slightly wetter, about 1,868 mm a year against 1,763 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "store water for the dry months from December to May",
+    "now": "store water for the drier months from December to April",
+    "why": "May brings about 137 mm in the corrected record, so it is no longer a dry month."
    }
   ],
   "removed": [

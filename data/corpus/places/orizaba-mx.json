@@ -23,9 +23,9 @@
    "elevation-lapse-rate",
    "tropical-convection"
   ],
-  "summaryShort": "A brewing and textile city in a rain-soaked valley below Mexico’s highest mountain, where Gulf air climbs, afternoons stay warm, and frost is rare.",
-  "summaryImmersive": "From June to September it rains on about seven days in ten at Orizaba’s weather observatory. Moist air from the Gulf of Mexico rises against the mountains here and drops its water on a valley floor at about 1,230 m. The gridded record shown in this profile gives about 1,413 mm a year, but the observatory itself has measured much more: about 2,090 mm on average in 20 complete years between 1951 and 1972. Temperatures move little. Afternoons run from about 24 °C in January to 29.5 °C in May, nights from about 10 °C to 16 °C, and frost is rare. The city grew on this setting, with textile mills, a brewery founded in 1894 and the railway to the plateau. The same rain brings floods along the rivers and landslides on the mountain highway to Puebla.",
-  "whyDistinct": "Orizaba sits just where Gulf air is forced to climb. As the air rises it cools, and its moisture falls as rain on the slopes and valleys facing the sea. A short distance changes everything: the observatory averaged about 2,090 mm a year in 20 complete years from 1951 to 1972, while Maltrata, about 19 km farther west and nearly 500 m higher, had a 1961–1990 normal of only 751 mm. Farther on lies the dry side of the volcano. Height does the rest, keeping the city milder than the lowlands but low enough that frost seldom reaches it.",
+  "summaryShort": "A brewing and textile city in a rain-soaked valley below Mexico’s highest mountain, where Gulf air climbs, afternoons stay mild to warm, and frost is rare.",
+  "summaryImmersive": "From June to September it rains on about seven days in ten at Orizaba’s weather observatory. Moist air from the Gulf of Mexico rises against the mountains here and drops its water on a valley floor at about 1,230 m. The observatory has measured about 2,400 mm of rain a year since 2019. The climate record charted here gives 1,788 mm, which is probably still too low. Temperatures move little. Afternoons run from about 22 °C in January to 28 °C in May, nights from about 11 °C to 16.5 °C, and frost is rare. The city grew on this setting, with textile mills, a brewery founded in 1894 and the railway to the plateau. The same rain brings floods along the rivers and landslides on the mountain highway to Puebla.",
+  "whyDistinct": "Orizaba sits just where Gulf air is forced to climb. As the air rises it cools, and its moisture falls as rain on the slopes and valleys facing the sea. A short distance changes everything: the observatory averaged about 2,090 mm a year in 20 complete years from 1951 to 1972 and about 2,400 mm since 2019, while Maltrata, about 19 km farther west and nearly 500 m higher, had a 1961–1990 normal of only 751 mm. Farther on lies the dry side of the volcano. Height does the rest, keeping the city milder than the lowlands but low enough that frost seldom reaches it.",
   "climate": {
    "tempHighC": [
     21,
@@ -71,7 +71,7 @@
    ],
    "annualPrecipMm": 1615,
    "frostFreeDays": 365,
-   "hardinessZone": "10b equiv."
+   "hardinessZone": "11a equiv."
   },
   "soil": {
    "texture": "Mainly thin Leptosols, with some Regosol and Vertisol; old and recent river deposits on the valley floor",
@@ -85,7 +85,7 @@
   },
   "growability": {
    "score": 78,
-   "hardinessZone": "10b equivalent (estimate)",
+   "hardinessZone": "11a equivalent (estimate)",
    "growsWell": [
     "Coffee on the surrounding slopes",
     "Maize",
@@ -101,8 +101,8 @@
     "Plants that rot in wet ground from June to September",
     "Large plots: most land outside the city is steep and thin-soiled"
    ],
-   "orchard": "Coffee, maize and sugarcane are the main crops of neighbouring Ixhuatlancillo and Río Blanco. In Ixtaczoquitlán, just east and about 200 m lower, avocados, bananas, oranges, limes, mamey and black sapote are all listed as growing. Fruit that needs winter chill is a poor match, since January afternoons average about 24 °C.",
-   "homeGarden": "The record shows about 365 frost-free days and roughly 3,675 growing degree days (base 10 °C), so something can grow in every month. From June to September drainage matters more than watering: raised beds and airy spacing help. From December to April the rain thins out and young plants may need a hand. An observatory low of −1 °C in January 1987 shows that frost is possible."
+   "orchard": "Coffee, maize and sugarcane are the main crops of neighbouring Ixhuatlancillo and Río Blanco. In Ixtaczoquitlán, just east and about 200 m lower, avocados, bananas, oranges, limes, mamey and black sapote are all listed as growing. Fruit that needs winter chill is a poor match, since January afternoons average about 22 °C.",
+   "homeGarden": "The record shows about 365 frost-free days and roughly 3,520 growing degree days (base 10 °C), so something can grow in every month. From June to September drainage matters more than watering: raised beds and airy spacing help. From December to April the rain thins out and young plants may need a hand. An observatory low of −1 °C in January 1987 shows that frost is possible, so treat the 11a rating as a guide only."
   },
   "risks": {
    "wildfire": {
@@ -123,12 +123,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The gridded record averages about one day a year above 35 °C; the observatory averaged about five in six complete years between 2019 and 2025, and reached 38.8 °C on 8 May 2024. Nights usually cool to about 15 °C."
+    "note": "The observatory counted between one and twelve days a year at 35 °C or more in six complete years between 2019 and 2025, five or six on average, and reached 38.8 °C on 8 May 2024. The 1996–2025 record used here, which smooths such peaks, shows fewer than one. Even summer nights usually cool to about 16 °C."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 4 °C. The observatory’s lowest reading is −1 °C, on 28 January 1987, and frost comes in only a few years."
+    "note": "The coldest night of an average year is about 5.6 °C. The observatory’s lowest reading is −1 °C, on 28 January 1987, and frost comes in only a few years."
    },
    "smoke": {
     "level": "low",
@@ -205,16 +205,16 @@
    {
     "placeId": "puebla-mx",
     "label": "Puebla",
-    "note": "About 118 km west on the plateau, at about 2,140 m. It gets about 814 mm a year in its gridded record against Orizaba’s 1,413 mm, and January nights average about 6 °C rather than 10 °C."
+    "note": "About 118 km west on the plateau, at about 2,140 m. It gets about 920 mm of rain a year against the 2,400 mm or so that Orizaba’s observatory has measured since 2019, and January nights average about 6 °C rather than 11 °C."
    },
    {
     "placeId": "xalapa-mx",
     "label": "Xalapa",
-    "note": "About 80 km north-northeast, another wet city on slopes that face the Gulf, at an elevation of about 1,427 m. The gridded records put it close to Orizaba, with about 1,377 mm a year and January nights near 9 °C."
+    "note": "About 80 km north-northeast, another wet city on slopes that face the Gulf, at an elevation of about 1,427 m. Its climate record gives about 1,763 mm a year, close to Orizaba’s 1,788 mm, though Orizaba’s own gauge reads higher. January nights there are cooler, near 8 °C."
    },
    {
     "label": "Fortín de las Flores",
-    "note": "About 12 km east-northeast and about 200 m lower. Its 1961–1990 normals show January nights of 12.6 °C and 1,918 mm of rain a year: warmer nights, and almost as wet."
+    "note": "About 12 km east-northeast and about 200 m lower. Its 1961–1990 normals show January nights of 12.6 °C and 1,918 mm of rain a year: warmer nights, and still very wet."
    }
   ],
   "settlementsWithinZone": [
@@ -295,12 +295,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm by day, cool at night, and damp for much of the year. Afternoons average between about 24 °C and 30 °C, nights between about 10 °C and 16 °C, and average humidity runs from about 67% in April to 84% in January. In summer the clouds build over the green hills and rain falls on about seven days in ten. On a clear morning the white cone of Pico de Orizaba stands over the valley.",
+  "feel": "Mild to warm by day, cool at night, and damp for much of the year. Afternoons average between about 22 °C and 28 °C, nights between about 11 °C and 16.5 °C, and average humidity runs from about 67% in April to 84% in autumn. In summer the clouds build over the green hills and rain falls on about seven days in ten. On a clear morning the white cone of Pico de Orizaba stands over the valley.",
   "seasons": {
-   "winter": "The dry side of the year, though not truly dry: the observatory still sees rain on about one day in five. Afternoons average about 25 °C and nights about 10 °C. Cold winds called nortes blow along the Gulf coast, and nearby Ixtaczoquitlán reports frequent night fog in December and January.",
-   "spring": "The warmest season. Afternoons average about 29 °C in April and May, and the observatory reached 38.8 °C on 8 May 2024. Rain stays light until May, then builds quickly.",
-   "summer": "The rains take over. The gridded record gives about 741 mm from June to August, and the city’s observatory has measured much more. Afternoons ease to about 28 °C, nights hold near 15 °C, and single days can bring over 100 mm.",
-   "autumn": "September is the wettest month in the gridded record, about 267 mm, and the season for floods and slides runs on into October. By November the rain drops to about 46 mm, afternoons average about 25 °C, and the hills are still green."
+   "winter": "The dry side of the year, though not truly dry: the observatory still sees rain on about one day in five. Afternoons average about 23 °C and nights about 11 °C. Cold winds called nortes blow along the Gulf coast, and nearby Ixtaczoquitlán reports frequent night fog in December and January.",
+   "spring": "The warmest season. Afternoons average about 28 °C in April and May, and the observatory reached 38.8 °C on 8 May 2024. Rain stays light until May, then builds quickly.",
+   "summer": "The rains take over. The climate record gives about 944 mm from June to August, and recent years at the city’s observatory have been wetter still. Afternoons ease to about 26.5 °C, nights hold near 16 °C, and single days can bring over 100 mm.",
+   "autumn": "September is the wettest month in the climate record, about 341 mm, and the season for floods and slides runs on into October. By November the rain drops to about 54 mm, afternoons average about 23 °C, and the hills are still green."
   },
   "travelerFit": "Visitors come for the cable car up Cerro del Borrego, the walk along the Río Orizaba, the iron palace on the main square and, with luck, a clear morning view of the volcano. Dress for rain between June and October.",
   "residentFit": "It suits people who want a mid-sized industrial city with hospitals, universities and shops, mild temperatures and a green setting. They will live with damp, heavy summer rain and a highway to Puebla that slides can close.",
@@ -309,10 +309,10 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Orizaba observatory (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Grid only, with no station correction; drier, and warmer by day, than the city’s observatory."
+    "note": "Temperature corrected to SMN 30120 (0.4 km) for all years; rain only from 2019, so the yearly figure is probably still too low."
    },
    {
     "label": "SMN–CONAGUA — Daily record, station 30120 Orizaba (Obs)",
@@ -585,7 +585,7 @@
     "url": "https://escapadas.mexicodesconocido.com.mx/atalaya-de-cristal-orizaba/"
    }
   ],
-  "confidenceNotes": "The climate figures shown are Daymet 1 km grid means for 1996–2025 with no station correction, so confidence is limited. The city’s own observatory (SMN station 30120, 1,237 m) disagrees, above all on rain: 20 complete years from 1951 to 1972 average about 2,090 mm, and six complete years between 2019 and 2025 about 2,450 mm, against 1,413 mm on the grid. INEGI maps 1,500–2,000 mm for the municipality, and Fortín’s 1961–1990 normal is 1,918 mm, so the grid is probably too dry here; the cause has not been tested. The observatory’s daily file has gaps and no 1991–2020 normal is published for it. Three rainy-season months in those 20 years (September 1969, September and October 1972) are entered as exactly 0 mm, probably missing data, so the 2,090 mm average may be low. Yearly totals near 250–370 mm for much of 1982–2003 look like a unit error and were left out, as was an isolated 39.7 °C on 12 June 2024 that does not fit the days around it. By day the grid runs about 1.6 to 2.7 °C warmer than the observatory’s long-term monthly means. The Köppen code, humid subtropical with a dry winter (Cwa), comes from the grid, where May averages about 0.4 °C above the 22 °C boundary; Wikipedia gives subtropical highland (Cwb); the boundary is 22 °C, and Wikipedia gives subtropical highland (Cwb). The hardiness zone is an estimate from a coldest night near 4.4 °C, on the line between 10b and 11a. The soil pH range and cost figure are editor’s estimates. Distances are straight lines. The observatory’s cooler May mean would fall on the Cwb side. Fire, flood, landslide, hospital and recent glacier details rest on search results rather than opened pages.",
+  "confidenceNotes": "The climate figures shown are Daymet 1 km grid means for 1996–2025, corrected in December 2026 to the city’s own observatory (SMN 30120, 0.4 km away): temperature for all years, rain only from 2019. In those years the grid caught only about a third of what the gauge measured. The correction raised the yearly rain from 1,413 mm to 1,788 mm and lowered afternoons by about 1 to 2.5 °C, depending on the month. The rain figure is probably still much too low. The observatory’s recent yearly totals average about 2,400 mm (2019–2025), from about 1,850 mm in 2022, when a month of readings is missing, to 2,812 mm in 2025; its 20 complete years from 1951 to 1972 average about 2,090 mm. The grid may still be too dry for 2013–2018, years for which the observatory’s file is empty. Because rain is corrected only at the end of the period, the record’s 9% rise in rain between 1991–2020 and 1996–2025 is an effect of the method and is not quoted as a trend. INEGI maps 1,500–2,000 mm for the municipality, and Fortín’s 1961–1990 normal is 1,918 mm. The observatory’s daily file has gaps and no 1991–2020 normal is published for it. Three rainy-season months in those 20 years (September 1969, September and October 1972) are entered as exactly 0 mm, probably missing data, so the 2,090 mm average may be low. Yearly totals near 250–370 mm for much of 1982–2003 look like a unit error and were left out, as was an isolated 39.7 °C on 12 June 2024 that does not fit the days around it. The Köppen code, humid subtropical with a dry winter (Cwa), sits on a line: May averages about 22.3 °C in the record and the boundary is 22 °C. The observatory’s May mean was about 21.7 °C in 1951–1972, on the cooler side (Cwb, subtropical highland), and about 23.6 °C in 2019–2025; Wikipedia gives Cwb. The hardiness zone is an estimate from a coldest night near 5.6 °C, which falls in 11a. The soil pH range and cost figure are editor’s estimates. Distances are straight lines. Fire, flood, landslide, hospital and recent glacier details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Orizaba is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. Coffee, grown on the slopes around the city, is sensitive to heat, drought and heavy rain, and regional studies cited for Mexico warn that some areas could stop being suitable for it.",
    "outlook2100": "Mexico as a whole is estimated to be about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain overall but more intense downpours. For Orizaba the open questions are the mountain’s ice, which is shrinking, and how hard the rain falls. Neither has a local forecast here, so treat any precise claim with care.",
@@ -593,7 +593,7 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "In the gridded record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
+     "note": "June–August afternoons at the observatory averaged about 25.9 °C in 1951–1972 and about 27.1 °C in 2019–2025. A change of instruments may explain part of that; the corrected record itself shows almost no change since 1991–2020."
     },
     {
      "variable": "Glaciers on Pico de Orizaba",
@@ -614,15 +614,15 @@
     "title": "Where Gulf air climbs",
     "paragraphs": [
      "Pico de Orizaba and the ranges beside it form a wall between the Gulf coastal plain and the Mexican Plateau. Trade winds carry moisture in from the Gulf, and as the air is pushed uphill it cools and its water condenses. The mountain’s eastern face is often wrapped in fog and low cloud, while its western side lies in a rain shadow with about 550 mm a year.",
-     "The city’s stations trace that change on the ground. Fortín, about 12 km east-northeast and lower, has a 1961–1990 normal of 1,918 mm. Orizaba’s observatory averaged about 2,090 mm in 20 complete years from 1951 to 1972. Maltrata, about 19 km west-southwest and nearly 500 m higher, drops to 751 mm. In roughly 30 km of map distance the country turns from wet hills to the edge of the dry plateau."
+     "The city’s stations trace that change on the ground. Fortín, about 12 km east-northeast and lower, has a 1961–1990 normal of 1,918 mm. Orizaba’s observatory averaged about 2,090 mm in 20 complete years from 1951 to 1972, and its recent years are wetter. Maltrata, about 19 km west-southwest and nearly 500 m higher, drops to 751 mm. In roughly 30 km of map distance the country turns from wet hills to the edge of the dry plateau."
     ]
    },
    {
     "id": "how-much-rain",
     "title": "How much rain really falls",
     "paragraphs": [
-     "Two sources give two answers. The 1 km grid behind this profile’s charts puts the city at about 1,413 mm a year. The observatory’s own gauge says more: 1,869 mm in 2019, the lowest of six recent complete years, and about 2,812 mm in 2025, the highest total in its file. INEGI’s map of the municipality, 1,500 to 2,000 mm, also sits above the grid. Plan roofs and drains for the wetter figure. The grid also runs warm by day: its January afternoons average about 24 °C, against about 22 °C in the observatory’s long record.",
-     "Both agree on the calendar. The rain builds in May, stays heavy until September and fades through October and November. In the observatory’s complete years about seven days in ten between June and September bring at least 1 mm. Winter rain is lighter, on about one day in five from December to February, and the longest dry spell of an average year on the grid lasts about 45 days."
+     "The observatory’s own gauge gives the best answer. It measured 1,869 mm in 2019, the lowest of six recent complete years, and about 2,812 mm in 2025, the highest total in its file; the average since 2019 is about 2,400 mm. The record behind this profile’s charts follows that gauge only from 2019, because its earlier file is broken or empty for long stretches. Before that the charts rest on a 1 km climate grid that reads too dry here, so their 1,788 mm a year is probably still much too low. INEGI’s map of the municipality shows 1,500 to 2,000 mm. Plan roofs and drains for the gauge’s figure.",
+     "Gauge and charts agree on the calendar. The rain builds in May, stays heavy until September and fades through October and November. In the observatory’s complete years about seven days in ten between June and September bring at least 1 mm. Winter rain is lighter, on about one day in five from December to February, and the longest dry spell of an average year in the record lasts about 44 days."
     ]
    },
    {
@@ -636,14 +636,14 @@
   ]
  },
  "history": {
-  "why": "Orizaba stands where air from the Gulf of Mexico is forced up against the mountains. Rising air cools, its moisture condenses, and rain falls heavily on the slopes that face the sea. The gridded record gives about 1,413 mm a year, and the city’s observatory has measured considerably more. About 19 km farther west, Maltrata gets little more than a third of the observatory’s total, because the air has already lost much of its water. At about 1,230 m the city is also cooler than the lowlands, so afternoons average between about 24 °C and 30 °C all year and frost is rare. The price of all this rain is flooding along the rivers and slides on the steep ground.",
-  "immersive": "Cloud is part of daily life here. Air from the Gulf climbs toward Citlaltépetl, the volcano 27 km to the northwest, and in summer rain falls on about seven days in ten. In the gridded record September alone brings about 267 mm. By January the pattern has loosened: afternoons near 24 °C, nights near 10 °C, some nights of fog, and now and then a clear dawn with snow on the mountain. Coffee and sugarcane grow in the neighbouring municipalities, and orchids fill a house of their own in the botanical garden. Below the green slopes lies a working city of brewing, paper and cement, with rivers that everyone watches when the rain does not stop.",
+  "why": "Orizaba stands where air from the Gulf of Mexico is forced up against the mountains. Rising air cools, its moisture condenses, and rain falls heavily on the slopes that face the sea. The city’s observatory has measured about 2,400 mm a year since 2019, and even the more cautious climate record used here gives about 1,788 mm. About 19 km farther west, Maltrata’s 1961–1990 normal is 751 mm, less than a third of the observatory’s recent figure, because the air has already lost much of its water. At about 1,230 m the city is also cooler than the lowlands, so afternoons average between about 22 °C and 28 °C all year and frost is rare. The price of all this rain is flooding along the rivers and slides on the steep ground.",
+  "immersive": "Cloud is part of daily life here. Air from the Gulf climbs toward Citlaltépetl, the volcano 27 km to the northwest, and in summer rain falls on about seven days in ten. In the climate record September alone brings about 341 mm. By January the pattern has loosened: afternoons near 22 °C, nights near 11 °C, some nights of fog, and now and then a clear dawn with snow on the mountain. Coffee and sugarcane grow in the neighbouring municipalities, and orchids fill a house of their own in the botanical garden. Below the green slopes lies a working city of brewing, paper and cement, with rivers that everyone watches when the rain does not stop.",
   "feel": "Orizaba is a green, damp valley city under a giant. Hills close in around it, a river runs through its middle beneath old bridges, and to the northwest, on clear mornings, the white cone of Pico de Orizaba appears. At about 1,230 m the days are warm and the nights cool, and the air is seldom dry.",
   "seasons": {
-   "winter": "Mild days near 25 °C and nights near 10 °C, with less rain than the rest of the year. Fog at night can drip from trees and roofs, a sound known in nearby Ixtaczoquitlán as chipi-chipi. The volcano shows best early in the morning.",
-   "spring": "Warm and brighter, with afternoons near 29 °C in April and May. Showers are few until May, when the monthly total more than doubles to about 83 mm in the gridded record and the first heavy storms arrive.",
-   "summer": "Rain on most days, with afternoons near 28 °C and nights near 15 °C. Rivers run high, cloud sits on the hills, and tropical systems from the Gulf can add a day or two of much heavier rain.",
-   "autumn": "September is as wet as midsummer, and October still brings about 139 mm in the gridded record. Then the rain fades, November nights cool to about 12 °C, and views of the mountain become more frequent."
+   "winter": "Mild days near 23 °C and nights near 11 °C, with less rain than the rest of the year. Fog at night can drip from trees and roofs, a sound known in nearby Ixtaczoquitlán as chipi-chipi. The volcano shows best early in the morning.",
+   "spring": "Warm and brighter, with afternoons near 28 °C in April and May. Showers are few until May, when the monthly total more than doubles to about 105 mm in the climate record and the first heavy storms arrive.",
+   "summer": "Rain on most days, with afternoons near 26.5 °C and nights near 16 °C. Rivers run high, cloud sits on the hills, and tropical systems from the Gulf can add a day or two of much heavier rain.",
+   "autumn": "September is as wet as midsummer, and October still brings about 175 mm in the climate record. Then the rain fades, November nights cool to about 12 °C, and views of the mountain become more frequent."
   },
   "contrasts": [
    {
@@ -677,34 +677,34 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 1,413 mm a year; afternoons 24 to 29.5 °C, nights 10 to 16 °C",
+    "claim": "1,788 mm a year in the record; afternoons 22 to 28 °C, nights 11 to 16.5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 1413.3; highC January 24.1, May 29.5; lowC January 9.6, June 15.7",
+    "quote": "annual precipMm 1788.2; highC January 21.7, May 28.4; lowC January 10.6, June 16.5",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 365 frost-free days, 3,675 growing degree days",
+    "claim": "About 365 frost-free days, 3,520 growing degree days, coldest night 5.6 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 3675; coldestNightOfAnAverageYearC 4.4",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 3518; coldestNightOfAnAverageYearC 5.6",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "June to August about 741 mm; September 267 mm; November 46 mm",
+    "claim": "June to August about 944 mm; September 341 mm; November 54 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer precipMm 740.8; September 267.3; November 45.8",
+    "quote": "summer precipMm 943.8; September 341.1; November 54.4",
     "via": "datasheet"
    },
    {
     "field": "place.koppen",
-    "claim": "Cwa: warmest month mean about 22.4 °C, dry winter",
+    "claim": "Cwa: warmest month mean about 22.3 °C, dry winter",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "May highC 29.5, lowC 15.3; driest month precipMm 20.8 against 267.3",
+    "quote": "May highC 28.4, lowC 16.3; driest month precipMm 26.3 against 341.1",
     "via": "datasheet"
    },
    {
@@ -1054,6 +1054,84 @@
     "was": "cloud-forest, volcanic-upland, eternal-spring-highland",
     "now": "cloud-forest, eternal-spring-highland",
     "why": "INEGI maps mainly limestone and thin Leptosols here, not lava or ash soils."
+   },
+   {
+    "field": "place.summaryImmersive / history.why / profile.deepSections[1]",
+    "was": "About 1,413 mm a year on the grid, the observatory “much more”",
+    "now": "About 2,400 mm a year at the observatory since 2019; 1,788 mm in the corrected record, probably still too low",
+    "why": "Rain is now corrected from 2019 to the city observatory (SMN 30120, 0.4 km), where the grid caught about a third of what the gauge measured. The gauge figure now comes first."
+   },
+   {
+    "field": "experience.seasons / history.seasons",
+    "was": "Summer 741 mm; September 267 mm; October 139 mm; November 46 mm; May 83 mm",
+    "now": "Summer 944 mm; September 341 mm; October 175 mm; November 54 mm; May 105 mm",
+    "why": "Rain is now corrected from 2019 to the city observatory (SMN 30120, 0.4 km), where the grid caught about a third of what the gauge measured."
+   },
+   {
+    "field": "place.summaryImmersive / experience / history",
+    "was": "Afternoons 24 to 29.5 °C, nights 10 to 16 °C; winter 25/10 °C; summer 28/15 °C",
+    "now": "Afternoons 22 to 28 °C, nights 11 to 16.5 °C; winter 23/11 °C; summer 26.5/16 °C",
+    "why": "Temperature is now corrected to the city observatory (SMN 30120, 0.4 km); the grid’s afternoons were too warm."
+   },
+   {
+    "field": "place.growability / place.climate.hardinessZone / place.risks.extremeCold.note",
+    "was": "3,675 growing degree days; coldest night about 4 °C; zone 10b",
+    "now": "3,520 growing degree days; coldest night about 5.6 °C; zone 11a (estimate)",
+    "why": "Temperature is now corrected to the city observatory (SMN 30120, 0.4 km); the grid’s afternoons were too warm."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020 in the gridded record",
+    "now": "Observatory June–August afternoons 25.9 °C in 1951–1972 and 27.1 °C in 2019–2025",
+    "why": "The grid’s warming is gone after the correction; the station means are computed from its daily file."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "no station correction; grid probably too dry; grid warmer by day than the observatory",
+    "now": "Correction described, with the gauge’s 2,400 mm and the years still too dry",
+    "why": "The record was corrected in December 2026."
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "was": "Puebla 814 mm against 1,413 mm; Xalapa 1,377 mm and January nights near 9 °C",
+    "now": "Puebla 920 mm against about 2,400 mm at Orizaba’s gauge; Xalapa 1,763 mm and January nights near 8 °C",
+    "why": "Those records were corrected too."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about five on average",
+    "now": "five or six on average",
+    "why": "Counts of 6, 3, 2, 1, 12 and 9 days average 5.5."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "Nights usually cool to about 15 °C",
+    "now": "Even summer nights usually cool to about 16 °C",
+    "why": "The corrected record’s summer nights average 15.8 °C, and May’s 16.3 °C."
+   },
+   {
+    "field": "history.why",
+    "was": "Maltrata’s 1961–1990 normal is 751 mm, about a third of that, because",
+    "now": "Maltrata’s 1961–1990 normal is 751 mm, less than a third of the observatory’s recent figure, because",
+    "why": "“That” could be read as the 1,788 mm just before it, of which 751 mm is over 40%."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The rain is probably still well too low.",
+    "now": "The rain figure is probably still much too low.",
+    "why": "Clumsy wording."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 23.7 °C in 2019–2025",
+    "now": "about 23.6 °C in 2019–2025",
+    "why": "The station’s daily file gives 23.63 °C."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "is probably still well too low",
+    "now": "is probably still much too low",
+    "why": "Clumsy wording."
    }
   ],
   "removed": [

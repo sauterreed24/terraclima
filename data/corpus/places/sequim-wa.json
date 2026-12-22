@@ -270,9 +270,9 @@
    "birding",
    "rail-trail cycling"
   ],
-  "whoWouldLove": "People who want Northwest scenery with far less rain, mild summers without air conditioning, a small town with ferries and Olympic trailheads nearby, and a long, gentle season for lavender, herbs and berries.",
+  "whoWouldLove": "People who want Northwest scenery with far less rain, mild summers without air conditioning, a small town with ferries and Olympic trailheads nearby, and a cool, gentle growing season for lavender, herbs and berries.",
   "whoMightNot": "Anyone who wants hot summers, deep snow or a young population, or who expects to garden without irrigation; families should know almost half the town is 65 or older, and new wells need water-right mitigation under a state rule.",
-  "confidence": "high",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Sequim",
@@ -581,7 +581,7 @@
     "url": "https://airportguide.com/airport/info/SQV"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Sequim 2 E station (GHCN-Daily USC00457544, 3.3 km away, 31 overlapping years). The validation notes warn that the raw grid blends in wetter foothills and misses the cold-air pool, which is why the station correction matters. Sunshine is not measured here, so no sunshine figures are given. The station’s 1991–2020 normals (about 428 mm a year) agree closely with the corrected record. The hardiness zone was read from the 2023 USDA state map and matches the record’s coldest night of about −8°C. Risk levels, trends and the soil pH range are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Sequim 2 E station (GHCN-Daily USC00457544, 3.3 km away, 31 overlapping years). The validation notes warn that the raw grid blends in wetter foothills and misses the cold-air pool, which is why the station correction matters. On the days both measured, the raw grid gave about 37% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high. Sunshine is not measured here, so no sunshine figures are given. The station’s 1991–2020 normals (about 428 mm a year) agree closely with the corrected record. The hardiness zone was read from the 2023 USDA state map and matches the record’s coldest night of about −8°C. Risk levels, trends and the soil pH range are editorial.",
   "climateChange": {
    "outlook2050": "The corrected record shows only small changes so far: summer afternoons about 0.2°C warmer and January nights about 0.2°C warmer than the 1991–2020 means, with precipitation about 4% lower. The larger pressure is water. EPA cites projections that Washington’s spring snowpack falls about 44% by the 2040s under a moderate scenario, and the Dungeness is a snow-fed river.",
    "outlook2100": "The same projections reach about a 65% loss of spring snowpack in Washington by the 2080s, and Olympic glaciers are expected largely to disappear by 2070. In the editor’s reading, the rain shadow itself will persist because it is set by the mountains, but late-summer river flow, already the valley’s limiting resource, is likely to tighten further.",
@@ -667,7 +667,7 @@
   "alt": "A lavender farm in Sequim, Washington, during the Lavender Festival, photographed in 2004"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryShort",
@@ -1596,6 +1596,24 @@
     "was": "about 243 frost-free days, against about 205 at Sequim, where winter nights fall a little lower",
     "now": "about 289 frost-free days, against about 205 at Sequim, where winter nights run about 3.5 °C colder",
     "why": "Port Townsend’s night temperatures are now corrected to its town station, which the sea keeps milder."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which is why the station correction matters.",
+    "now": "which is why the station correction matters. On the days both measured, the raw grid gave about 37% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "and a long, gentle season for lavender, herbs and berries",
+    "now": "and a cool, gentle growing season for lavender, herbs and berries",
+    "why": "Growability describes a short, cool season with too little heat for tomatoes; “long” contradicted it."
    }
   ],
   "removed": []

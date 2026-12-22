@@ -13,7 +13,7 @@
   "elevationM": 670,
   "reliefContext": "Atlin sits on the eastern shore of Atlin Lake at an elevation of about 670 m, just above a lake surface at 669 m. Atlin Mountain, 2,046 m, stands about 12 km west-southwest across the water in the Coast Mountains, and the Teslin Plateau, with its volcanic cones, lies to the east. The Juneau Icefield feeds the lake’s southern end.",
   "biome": "Boreal white and black spruce forest near the lake, with spruce–willow–birch above it and alpine tundra on the heights",
-  "koppen": "Dsc",
+  "koppen": "Dfc",
   "archetypes": [
    "lake-moderated",
    "subarctic-continental",
@@ -26,7 +26,7 @@
   ],
   "summaryShort": "A gold-rush town on British Columbia’s largest natural lake, reached by one road from Yukon, with long winters and a short, cool, very light summer.",
   "summaryImmersive": "Around the June solstice the sun is up for more than 18 hours over Atlin Lake, and a July afternoon averages only about 18 °C. The town stands on the eastern shore of a lake 137 km long and up to 289 m deep, with Atlin Mountain across the water and the Juneau Icefield feeding the southern end. The Coast Mountains take much of the Pacific’s rain and snow, so the shore is far drier than Juneau. Winter is the long season: January nights average near −16 °C, and in January 1996 the town station reached −47 °C. About 550 people live here, counting the Taku River Tlingit reserves. Groceries, a clinic and a school are in town, but the hospital is in Whitehorse, and the only road out runs north through Yukon.",
-  "whyDistinct": "Two influences meet at Atlin. The Coast Mountains stand between it and the Pacific, so it receives about 457 mm of precipitation a year in the grid record, and less at the town gauge, against about 2,572 mm in Juneau on the coast. A deep lake also lies along its western side. In the record Atlin’s nights run milder than Whitehorse’s from September to March, by about 3.5 °C in November and in January, while its July afternoons are about 2.5 °C cooler. That pattern is what a big lake would produce, though Atlin’s position nearer the Pacific probably contributes, and nobody has measured the lake’s share here.",
+  "whyDistinct": "Two influences meet at Atlin. The Coast Mountains stand between it and the Pacific, so it receives only about 372 mm of precipitation a year, against about 2,572 mm in Juneau on the coast. A deep lake also lies along its western side. In the record Atlin’s nights run milder than Whitehorse’s from September to March, by about 3.5 °C in November and in January, while its July afternoons are about 2.5 °C cooler. That pattern is what a big lake would produce, though Atlin’s position nearer the Pacific probably contributes, and nobody has measured the lake’s share here.",
   "climate": {
    "tempHighC": [
     -8,
@@ -155,12 +155,12 @@
    "flood": {
     "level": "low",
     "trend": "mixed",
-    "note": "No dated flood in the townsite was found. The wettest five days of an average year bring about 35 mm in the grid record, and the station’s wettest day was 54 mm on 29 November 1988. The lake lies only a few metres below town, and when a weir was proposed at its outlet, residents objected that higher water could flood and erode the shore."
+    "note": "No dated flood in the townsite was found. The wettest five days of an average year bring about 30 mm in the climate record, and the station’s wettest day was 54 mm on 29 November 1988. The lake lies only a few metres below town, and when a weir was proposed at its outlet, residents objected that higher water could flood and erode the shore."
    },
    "drought": {
     "level": "low",
     "trend": "mixed",
-    "note": "Spring is the dry season, with about 18 mm in April and a longest dry spell of about 28 days in an average year. Snow on the ground for about 205 days and a glacier-fed lake offset that, though gardens need watering in May and June."
+    "note": "Spring is the dry season, with about 13 mm in April and a longest dry spell of about 28 days in an average year. Snow on the ground for about 205 days and a glacier-fed lake offset that, though gardens need watering in May and June."
    },
    "extremeHeat": {
     "level": "very-low",
@@ -206,7 +206,7 @@
    {
     "placeId": "whitehorse-yt",
     "label": "Whitehorse, YT",
-    "note": "About 148 km north-northwest, and the service city for Atlin. Its climate record is drier, about 285 mm a year against 457 mm, with colder January nights near −19 °C and warmer July afternoons near 21 °C."
+    "note": "About 148 km north-northwest, and the service city for Atlin. Its climate record is drier, about 285 mm a year against 372 mm, with colder January nights near −19 °C and warmer July afternoons near 21 °C."
    },
    {
     "placeId": "juneau-ak",
@@ -325,9 +325,9 @@
   "feel": "Cool, dry and wide open. July afternoons average about 18 °C and July nights about 8 °C, while January runs from about −9 °C by day to −16 °C at night. Snow lies on the ground for about 205 days in an average year.",
   "seasons": {
    "winter": "Afternoons average near −7 °C and nights near −14.5 °C, with cold spells that can go below −30 °C. January is the snowiest month, with about 42 cm at the town station (1991–2020), and in late December the sun is up for about six hours.",
-   "spring": "Slow to arrive and dry. March afternoons are still near −1 °C, April brings only about 18 mm of precipitation and afternoons near 6 °C, and May reaches about 12 °C while nights hover just above freezing.",
-   "summer": "Afternoons near 17 °C and nights near 6.5 °C, with about 114 mm of rain from June to August. The sun is up for more than 18 hours around the solstice, and the station averages only about 27 days a year above 20 °C.",
-   "autumn": "The wettest season, with about 158 mm. September is the wettest month and still averages about 12 °C by day; in half of all years the station has frozen by 8 September, and by November afternoons are near −3 °C and most precipitation falls as snow."
+   "spring": "Slow to arrive and dry. March afternoons are still near −1 °C, April brings only about 13 mm of precipitation and afternoons near 6 °C, and May reaches about 12 °C while nights hover just above freezing.",
+   "summer": "Afternoons near 17 °C and nights near 6.5 °C, with about 109 mm of rain from June to August. The sun is up for more than 18 hours around the solstice, and the station averages only about 27 days a year above 20 °C.",
+   "autumn": "The wettest season, with about 118 mm. September, with about 44 mm, is the wettest month, just ahead of August, and still averages about 12 °C by day; in half of all years the station has frozen by 8 September, and by November afternoons are near −3 °C and most precipitation falls as snow."
   },
   "travelerFit": "Visitors come for Atlin Lake, trips by boat or aircraft toward the glaciers, fishing, hiking and the gold-rush buildings. Plan it as a road trip through Yukon, and bring warm layers even in July.",
   "residentFit": "It suits self-reliant people who want a very small community, now with fibre-optic internet and mobile service, and who can accept a nurse-led clinic, a long drive to hospital and nearly seven months of snow cover.",
@@ -338,7 +338,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Atlin station (generated climate record)",
     "kind": "daymet",
-    "note": "Precipitation corrected to GHCN-Daily CAN01200560 (Atlin, 1.4 km, 29 overlapping years); temperature is the grid’s own.",
+    "note": "Precipitation corrected to GHCN-Daily CAN01200560 (Atlin, 1.4 km, 30 overlapping years), month by month; 2021–2025, after the gauge stopped, is held at the corrected 2011–2020 level. Temperature is the grid’s own.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -451,7 +451,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Precipitation was corrected to the Atlin station 1.4 km away, and for 1991–2020 the corrected grid agrees with it (363 mm against the station’s 362 mm). The 457 mm for 1996–2025 is about 26% higher because of very wet grid values for 2021–2025, which cannot be checked: the station’s daily record ends in June 2021. The town gauge is the better guide. The grid cell also stands about 39 m higher than the town, and the station’s July afternoons are about 0.9 °C warmer. Snowfall, extremes and day counts are the station’s 1991–2020 normals. Growing warmth and the frost-free season differ too: about 227 growing degree days and 113 frost-free days in the grid, about 292 growing degree days and 92 frost-free days at the station. Both sources give Köppen Dsc, but the grid only just does, and Dfc is a near neighbour. Hardiness zone 2b is the official Canadian zone for Atlin (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3b on the US scale. Day length is calculated from latitude. Soil values, risk levels and scores are editorial, and the food-cost, power-cut, lake-ice and glacier-loss statements rest on search results.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Precipitation has been corrected month by month to the Atlin station (GHCN-Daily CAN01200560), 1.4 km away. The uncorrected grid is too wet here, and more so in recent years. The record now gives about 372 mm a year, close to the station’s 1991–2020 normal of 362 mm; an earlier version of this profile gave 457 mm. The gauge stopped in June 2021, so 2021–2025 is held at the corrected 2011–2020 level and adds no new information about rain or snow in those years; that is why confidence is moderate. Temperature is not corrected. The grid cell also stands about 39 m higher than the town, and the station’s July afternoons are about 0.9 °C warmer. Snowfall, extremes and day counts are the station’s 1991–2020 normals. Growing warmth and the frost-free season differ too: about 227 growing degree days and 113 frost-free days in the grid, about 292 growing degree days and 92 frost-free days at the station. The Köppen code is Dfc, but only just: April’s 13.3 mm is a shade over a third of January’s 39.8 mm, and a slightly drier April would make it Dsc. Hardiness zone 2b is the official Canadian zone for Atlin (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3b on the US scale. Day length is calculated from latitude. Soil values, risk levels and scores are editorial, and the food-cost, power-cut, lake-ice and glacier-loss statements rest on search results.",
   "climateChange": {
    "outlook2050": "The town station’s annual mean rose from 1.1 °C in the 1981–2010 normals to 1.4 °C in those for 1991–2020. A 2026 federal assessment reports that lake ice has shortened by one to four weeks in parts of the country, British Columbia among them, and expects further shortening across Canada. No projection for the townsite in 2050 is used here.",
    "outlook2100": "A 2011 study by the Pacific Climate Impacts Consortium for the Atlin–Taku area found that yearly snowfall could fall by as much as 40% by 2100 as more precipitation arrives as rain, and that lake levels may drop. A 2026 conference abstract gives a prediction that the glaciers feeding the lake will be about 60% gone by then.",
@@ -486,7 +486,7 @@
     "paragraphs": [
      "Atlin Lake is the largest natural lake in British Columbia: about 137 km long, about 6.4 km wide and up to 289 m deep. Water that deep warms and cools slowly. The town stands right on its eastern shore, so the lake’s temperature should reach the houses in every season, cooling June and slowing the slide into winter.",
      "The record fits that picture. Compared with Whitehorse, Atlin’s October nights are about 1.6 °C milder and its November nights about 3.5 °C milder. Its July afternoons are about 2.5 °C cooler, and its summer day–night swing about 11 °C rather than nearly 13 °C. Atlin also lies closer to the Pacific, so this comparison cannot separate the lake’s effect from the ocean’s.",
-     "The mountains do the drying. Juneau, on the far side of the icefield, receives more than five times the precipitation in the grid record. The town gauge reads lower still than the grid, about 362 mm a year in the 1991–2020 normals against 457 mm, and the newest years explain the gap: for 1991–2020 the same grid averages about 363 mm. Its total jumps once 2021–2025 is counted, after the station’s daily record ended, so no gauge here confirms the rise."
+     "The mountains do the drying. Juneau, on the far side of the icefield, receives almost seven times the precipitation: about 2,572 mm a year against 372 mm here. The town gauge supports the lower figure, with about 362 mm a year in the 1991–2020 normals. It stopped reporting in 2021, so the climate record holds the years since then at the 2011–2020 level, and nobody can say from it whether the most recent years were wetter."
     ]
    },
    {
@@ -510,7 +510,7 @@
   ]
  },
  "history": {
-  "why": "Atlin is dry for a place so near the Pacific and mild for a place so far north, and both facts come from its position. The Coast Mountains and the Juneau Icefield stand between the lake and the sea, and the air loses much of its moisture crossing them: Juneau gets about 2,572 mm a year and Atlin about 457 mm in the grid record. On the town’s western side lies a lake up to 289 m deep. Water of that depth gives up heat slowly in autumn and takes it up slowly in spring, which would explain why Atlin’s autumn nights are milder than Whitehorse’s and its summer afternoons cooler. The lake does not cancel the latitude. Nights near −16 °C are normal in January, and in half of all years the last spring freeze comes on or after 6 June.",
+  "why": "Atlin is dry for a place so near the Pacific and mild for a place so far north, and both facts come from its position. The Coast Mountains and the Juneau Icefield stand between the lake and the sea, and the air loses much of its moisture crossing them: Juneau gets about 2,572 mm a year and Atlin about 372 mm. On the town’s western side lies a lake up to 289 m deep. Water of that depth gives up heat slowly in autumn and takes it up slowly in spring, which would explain why Atlin’s autumn nights are milder than Whitehorse’s and its summer afternoons cooler. The lake does not cancel the latitude. Nights near −16 °C are normal in January, and in half of all years the last spring freeze comes on or after 6 June.",
   "immersive": "In late June the sun over Atlin Lake sets for only about five hours, and twilight lasts through the night. The water comes from ice at the lake’s far end, and Atlin Mountain fills the view to the west. Six months later the same shore gets about six hours of sun and nights near −13 °C. The town between those two extremes is small: buildings from the gold rush, a lake boat on the shore, a school, a clinic. The road leaves northward, into Yukon, and it is the way in for almost everything the town does not grow, catch or generate.",
   "seasons": {
    "summer": "July afternoons average about 18 °C and nights fall to about 7.6 °C. Around the solstice the sun is up for more than 18 hours. In the 1991–2020 normals the station passes 20 °C on only about ten days in July, and July and August each bring about 36 mm of rain there."
@@ -547,10 +547,10 @@
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter −7 / −14.5 °C, summer 17 / 6.5 °C, autumn about 158 mm, summer about 114 mm, April about 18 mm",
+    "claim": "Winter −7 / −14.5 °C, summer 17 / 6.5 °C, autumn about 118 mm, summer about 109 mm, April about 13 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter -7.2/-14.5; summer 17.3/6.5, 113.5 mm; autumn 158.2 mm; April 18.1 mm",
+    "quote": "winter -7.2/-14.5; summer 17.3/6.5, 109.2 mm; autumn 117.9 mm; April 13.3 mm; annual 371.5 mm",
     "via": "datasheet"
    },
    {
@@ -563,18 +563,18 @@
    },
    {
     "field": "place.koppen",
-    "claim": "Dsc, only just in the grid",
+    "claim": "Dfc, only just",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "April 18.1 mm against October 54.9 mm (one third 18.3); June, July and August means above 10 °C",
+    "quote": "April 13.3 mm against January 39.8 mm (one third 13.27); June, July and August means above 10 °C",
     "via": "datasheet"
    },
    {
     "field": "place.risks.drought / flood / extremeCold",
-    "claim": "Dry spell about 28 days, five wettest days about 35 mm, coldest night about −35 °C",
+    "claim": "Dry spell about 28 days, five wettest days about 30 mm, coldest night about −35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "longestDrySpellDays 28.1; wettest5DayMm 35.2; coldestNightOfAnAverageYearC -34.8",
+    "quote": "longestDrySpellDays 27.9; wettest5DayMm 29.5; coldestNightOfAnAverageYearC -34.8",
     "via": "datasheet"
    },
    {
@@ -990,6 +990,84 @@
     "was": "about 292 and 92 at the station",
     "now": "about 292 growing degree days and 92 frost-free days at the station",
     "why": "The detached figures were not rescaled by the unit converter, which looks for “growing degree days”."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Dsc",
+    "now": "Dfc",
+    "why": "Computed from the corrected record: April’s 13.3 mm is just over a third of January’s 39.8 mm, so the dry-summer letter no longer applies."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "so it receives about 457 mm of precipitation a year in the grid record, and less at the town gauge, against about 2,572 mm in Juneau on the coast.",
+    "now": "so it receives only about 372 mm of precipitation a year, against about 2,572 mm in Juneau on the coast.",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "bring about 35 mm in the grid record",
+    "now": "bring about 30 mm in the climate record",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "with about 18 mm in April",
+    "now": "with about 13 mm in April",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 285 mm a year against 457 mm",
+    "now": "about 285 mm a year against 372 mm",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "April brings only about 18 mm",
+    "now": "April brings only about 13 mm",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with about 114 mm of rain",
+    "now": "with about 109 mm of rain",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The wettest season, with about 158 mm. September is the wettest month and still averages",
+    "now": "The wettest season, with about 118 mm. September, with about 44 mm, is the wettest month, just ahead of August, and still averages",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "29 overlapping years); temperature is the grid’s own.",
+    "now": "30 overlapping years), month by month; 2021–2025, after the gauge stopped, is held at the corrected 2011–2020 level. Temperature is the grid’s own.",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The mountains do the drying. Juneau, on the far side of the icefield, receives more than five times the precipitation in the grid record. The town gauge reads lower still than the grid, about 362 mm a year in the 1991–2020 normals against 457 mm, and the newest years explain the gap: for 1991–2020 the same grid averages about 363 mm. Its total jumps once 2021–2025 is counted, after the station’s daily record ended, so no gauge here confirms the rise.",
+    "now": "The mountains do the drying. Juneau, on the far side of the icefield, receives almost seven times the precipitation: about 2,572 mm a year against 372 mm here. The town gauge supports the lower figure, with about 362 mm a year in the 1991–2020 normals. It stopped reporting in 2021, so the climate record holds the years since then at the 2011–2020 level, and nobody can say from it whether the most recent years were wetter.",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "history.why",
+    "was": "Juneau gets about 2,572 mm a year and Atlin about 457 mm in the grid record.",
+    "now": "Juneau gets about 2,572 mm a year and Atlin about 372 mm.",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Precipitation was corrected to the Atlin station 1.4 km away, and for 1991–2020 the corrected grid agrees with it (363 mm against the station’s 362 mm). The 457 mm for 1996–2025 is about 26% higher because of very wet grid values for 2021–2025, which cannot be checked: the station’s daily record ends in June 2021. The town gauge is the better guide. The grid cell",
+    "now": "Precipitation has been corrected month by month to the Atlin station (GHCN-Daily CAN01200560), 1.4 km away. The uncorrected grid is too wet here, and more so in recent years. The record now gives about 372 mm a year, close to the station’s 1991–2020 normal of 362 mm; an earlier version of this profile gave 457 mm. The gauge stopped in June 2021, so 2021–2025 is held at the corrected 2011–2020 level and adds no new information about rain or snow in those years; that is why confidence is moderate. Temperature is not corrected. The grid cell",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Both sources give Köppen Dsc, but the grid only just does, and Dfc is a near neighbour.",
+    "now": "The Köppen code is Dfc, but only just: April’s 13.3 mm is a shade over a third of January’s 39.8 mm, and a slightly drier April would make it Dsc.",
+    "why": "The climate record’s precipitation is now corrected to the Atlin station month by month; the wet, unchecked grid values for 2021–2025 no longer raise it."
    }
   ],
   "removed": [

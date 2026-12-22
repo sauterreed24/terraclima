@@ -22,9 +22,9 @@
    "elevation-lapse-rate",
    "rain-shadow"
   ],
-  "summaryShort": "Coahuila’s capital, a carmaking city at 1,600 m between desert scrub and pine-topped mountains, with summer afternoons about 6 °C cooler than Monterrey’s and a strained aquifer.",
-  "summaryImmersive": "South of Saltillo the ground rises from dry scrub to pine and oak on the Serranía de Zapalinamé, whose highest peak reaches 3,140 m. The city itself, at about 1,600 m, has a drier and gentler version of northern Mexico’s heat: June afternoons average about 30 °C, nights near 16 °C, and only about four days a year pass 35 °C. Winter afternoons run near 20 °C and nights near 5 °C, with frost on about eight nights. Rain is scarce and bunched, about 436 mm a year in the station-corrected record, with September the wettest month; then weeks go by with nothing. Nearly 880,000 people lived in the municipality in 2020, car plants anchor the economy, and the taps depend mainly on wells. The mountains bring the relief and hold the recharge, which makes water the question behind every new neighbourhood.",
-  "whyDistinct": "Two things separate Saltillo from Monterrey, about 74 km east-northeast: height and the Sierra Madre Oriental. The city stands roughly 1,060 m above Monterrey, and its summer afternoons average about 29.6 °C against about 36.1 °C there; Monterrey has about 95 days a year above 35 °C and Saltillo about four. The range also stands between the Chihuahuan Desert and the Gulf of Mexico and blocks much of the Gulf’s moisture, so the air on this side is drier and nights cool quickly. Rain varies over short distances: the 1991–2020 normals give about 330 mm at the city station and about 479 mm at the observatory, which stands farther south at 1,790 m.",
+  "summaryShort": "Coahuila’s capital, a carmaking city at 1,600 m between desert scrub and pine-topped mountains, with summer afternoons more than 6 °C cooler than Monterrey’s and a strained aquifer.",
+  "summaryImmersive": "South of Saltillo the ground rises from dry scrub to pine and oak on the Serranía de Zapalinamé, whose highest peak reaches 3,140 m. The city itself, at about 1,600 m, has a drier and gentler version of northern Mexico’s heat: June afternoons average about 30 °C, nights near 16 °C, and only about four days a year pass 35 °C. Winter afternoons run near 20 °C and nights near 5 °C, with frost on about eight nights. Rain is scarce and bunched, about 335 mm a year in the station-corrected record, with July and September the wettest months; then weeks go by with nothing. Nearly 880,000 people lived in the municipality in 2020, car plants anchor the economy, and the taps depend mainly on wells. The mountains bring the relief and hold the recharge, which makes water the question behind every new neighbourhood.",
+  "whyDistinct": "Two things separate Saltillo from Monterrey, about 74 km east-northeast: height and the Sierra Madre Oriental. The city stands roughly 1,060 m above Monterrey, and its summer afternoons average about 29.6 °C against about 36.2 °C there; Monterrey has about 95 days a year above 35 °C and Saltillo about four. The range also stands between the Chihuahuan Desert and the Gulf of Mexico and blocks much of the Gulf’s moisture, so the air on this side is drier and nights cool quickly. Rain varies over short distances: the 1991–2020 normals give about 330 mm at the city station and about 479 mm at the observatory, which stands farther south at 1,790 m.",
   "climate": {
    "tempHighC": [
     16.8,
@@ -94,12 +94,12 @@
     "Apples and quinces, up in the Sierra de Arteaga"
    ],
    "tricky": [
-    "Anything unirrigated through a dry spell that averages about 76 days",
+    "Anything unirrigated through a dry spell that averages about 79 days",
     "Acid-loving plants in lime-rich soil",
     "Citrus and other tender trees in a hard freeze such as −13 °C in February 2011"
    ],
    "orchard": "The apple and quince country is in the mountains, not the city: San Antonio de las Alazanas, at 2,180 m about 46 km east-southeast, is known for both and holds an apple fair each September. Saltillo had large orchards of its own until factories replaced them in the second half of the twentieth century. Parras, a wine town founded in 1598, lies about 118 km west.",
-   "homeGarden": "The corrected record gives about 305 frost-free days and roughly 2,985 growing degree days (base 10 °C), so tomatoes, chiles and beans have ample time. Water sets the limit: only about 103 mm of rain falls from November to May. Frost can still come in March; the city station recorded one on 30 March 2003. The 9a zone is an estimate, because no official zone map was used for this part of Mexico."
+   "homeGarden": "The climate record gives about 305 frost-free days and roughly 2,985 growing degree days (base 10 °C), so tomatoes, chiles and beans have ample time. Water sets the limit: only about 82 mm of rain falls from November to May. Frost can still come in March; the city station recorded one on 30 March 2003. The 9a zone is an estimate, because no official zone map was used for this part of Mexico."
   },
   "risks": {
    "wildfire": {
@@ -115,7 +115,7 @@
    "drought": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "A 2024 Conagua study found no water left for new concessions in the Saltillo–Ramos Arizpe aquifer, Vanguardia reported. Rain is erratic too: SMN’s daily file for the city station adds up to only about 112 mm in 2011 and 176 mm in 2012. The longest dry spell of an average year runs about 76 days."
+    "note": "A 2024 Conagua study found no water left for new concessions in the Saltillo–Ramos Arizpe aquifer, Vanguardia reported. Rain is erratic too: SMN’s daily file for the city station adds up to only about 112 mm in 2011 and 176 mm in 2012. The longest dry spell of an average year runs about 79 days."
    },
    "extremeHeat": {
     "level": "low",
@@ -125,7 +125,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "Frost comes on about eight nights a year, and the coldest night of an average year is about −3 °C in the corrected record. Outbreaks from the north can go far lower: the city station fell to −13 °C on 4 February 2011 and −10 °C on 13 December 1997."
+    "note": "Frost comes on about eight nights a year, and the coldest night of an average year is about −3 °C in the grid record. Outbreaks from the north can go far lower: the city station fell to −13 °C on 4 February 2011 and −10 °C on 13 December 1997."
    },
    "smoke": {
     "level": "moderate",
@@ -265,12 +265,12 @@
    {
     "placeId": "monterrey-mx",
     "label": "Monterrey, Nuevo León",
-    "note": "About 74 km east-northeast on the far side of the sierra, at an elevation of about 540 m. Summer afternoons average about 36 °C against Saltillo’s 30 °C, and about 125 nights a year stay above 20 °C, against about three."
+    "note": "About 74 km east-northeast on the far side of the sierra, at an elevation of about 540 m. Summer afternoons average about 36 °C against Saltillo’s 30 °C, and about 165 nights a year stay above 20 °C, against about three."
    },
    {
     "placeId": "parras-de-la-fuente-mx",
     "label": "Parras de la Fuente, Coahuila",
-    "note": "About 118 km west in the same desert, at an elevation of about 1,520 m: a wine and denim town that is about 2 °C warmer on summer afternoons and drier in the atlas record, about 246 mm a year."
+    "note": "About 118 km west in the same desert, at an elevation of about 1,520 m: a wine and denim town that is about 2 °C warmer on summer afternoons and about as dry in the corrected record, 327 mm a year against 335 mm."
    },
    {
     "placeId": "real-catorce-mx",
@@ -286,10 +286,10 @@
  "experience": {
   "feel": "Bright, dry and rarely sticky. June afternoons average about 30 °C and the air cools about 14 °C by night; in January it goes from about 19 °C to about 4 °C. Desert scrub covers the lower ground, and pines darken the mountains to the south and east.",
   "seasons": {
-   "winter": "Afternoons near 20 °C and nights near 5 °C, with only about 26 mm of rain from December to February. Cold air from the north brings frost on some nights and, in some years, a little snow.",
-   "spring": "Afternoons climb from about 25 °C in March to about 30 °C in May, and relative humidity falls to its lowest of the year, about 38%. Rain stays light, about 61 mm over the three months.",
-   "summer": "Afternoons near 30 °C and nights near 16 °C, with thunderstorms building through the season: the observatory averages about nine days of thunder in July and again in August. June to August brings about 204 mm.",
-   "autumn": "September is the wettest month, about 102 mm, and afternoons drop to about 27 °C. The rain then shuts off quickly: October brings about 27 mm and November about 16 mm, with nights near 7 °C by then."
+   "winter": "Afternoons near 20 °C and nights near 5 °C, with only about 22 mm of rain from December to February. Cold air from the north brings frost on some nights and, in some years, a little snow.",
+   "spring": "Afternoons climb from about 25 °C in March to about 30 °C in May, and relative humidity falls to its lowest of the year, about 42%. Rain stays light, about 48 mm over the three months.",
+   "summer": "Afternoons near 30 °C and nights near 16 °C, with thunderstorms building through the season: the observatory averages about nine days of thunder in July and again in August. June to August brings about 164 mm, with July the wettest month at about 72 mm.",
+   "autumn": "September brings a second peak of rain, about 65 mm, and afternoons drop to about 27 °C. The rain then shuts off quickly: October brings about 24 mm and November about 12 mm, with nights near 7 °C by then."
   },
   "travelerFit": "Stop for the desert museum, the cathedral, the bird collection and the sarape, then go east to Arteaga’s orchards and pine valleys. The battlefield of La Angostura lies about 12 km south of the city.",
   "residentFit": "It suits people with work in the car plants, their suppliers, the state government or the universities who want cooler nights than Monterrey offers and can live with a dry garden and careful water use.",
@@ -298,10 +298,10 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Saltillo (DGE) station (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, with rain corrected to the Saltillo (DGE) station (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Corrected to GHCN-Daily MXN00005048 (20 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s)."
+    "note": "Rain is corrected month by month, separately for 1991–2011 and 2012–2025, to SMN station 5048 (34 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s). Humidity is corrected to the airport weather station, about 15 km north."
    },
    {
     "label": "SMN / Conagua — Normales climatológicas 1991–2020, station 5048 Saltillo (DGE)",
@@ -526,7 +526,7 @@
     "url": "https://www.cronica.com.mx/nacional/2026/02/21/la-presidenta-claudia-sheinbaum-da-banderazo-de-inicio-de-obra-del-hospital-regional-de-especialidades-de-saltillo/"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, corrected to the Saltillo (DGE) station, and the validation is rated high. Rain is the weak point: the corrected record gives about 436 mm a year for 1996–2025 and 388 mm for 1991–2020, SMN’s own 1991–2020 normal for the same station is about 330 mm, and the observatory about 9 km to the south-south-west, at 1,790 m, averages about 479 mm. The annual mean, about 18.0 °C, sits on the line between cool (BSk) and hot (BSh) semi-arid climate, and the station’s own 18.6 °C normal falls on the hot side; Wikipedia calls the city hot desert (BWh). Zone 9a is an estimate: the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file, while the corrected grid’s −3 °C would suggest 9b. Aquifer, fire, smoke, recent flood and rent details rest on search results, not opened pages. NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one. Soil texture and pH, risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025; confidence in them is moderate. Rain was corrected again in December 2026, month by month, to SMN station 5048, Saltillo (DGE). The grid ran about a third too dry up to 2011 and about a third too wet after it, so the single ratio used before gave too much rain, 436 mm a year. The record now gives about 335 mm for 1996–2025 and 333 mm for 1991–2020, close to the station’s own 1991–2020 normal of about 330 mm. Humidity is corrected to the airport weather station; temperatures are the grid’s own. What stays uncertain is how rain varies across the city: the observatory about 9 km to the south-south-west, at 1,790 m, averages about 479 mm. The annual mean, about 18.0 °C, sits on the line between cool (BSk) and hot (BSh) semi-arid climate, and the station’s own 18.6 °C normal falls on the hot side. Rain is only about 5% above the line for a desert climate, and Wikipedia calls the city hot desert (BWh). Zone 9a is an estimate: the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file, while the grid’s −3 °C would suggest 9b. Aquifer, fire, smoke, recent flood and rent details rest on search results, not opened pages. NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one. Soil texture and pH, risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "Mexico warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. If that pace held, Saltillo’s afternoons would keep edging closer to those of lower desert towns, though its height would still set it apart from Monterrey. No downscaled projection for the city is used here.",
    "outlook2100": "No local figure is available for the end of the century. A study of 40 protected areas in Mexico expected all of them to warm and 30 to receive less precipitation; for a city that leans on mountain recharge, less rain on the sierra would matter more than a slightly hotter afternoon.",
@@ -538,8 +538,8 @@
     },
     {
      "variable": "Days above 35 °C",
-     "direction": "up",
-     "note": "From about 3.5 a year in 1991–2020 to about 4.2 in 1996–2025 in the corrected record."
+     "direction": "mixed",
+     "note": "Almost no change: about 3.5 a year in 1991–2020 and 4.2 in 1996–2025 in the grid record, 4.5 and 4.9 in the city station’s daily log. The station had fewer of them after 2012 than before."
     },
     {
      "variable": "Groundwater levels",
@@ -549,7 +549,7 @@
     {
      "variable": "Yearly rain",
      "direction": "mixed",
-     "note": "The corrected record is about 12% wetter in 1996–2025 than in 1991–2020, but single years at the city station have ranged from about 112 mm in 2011 to about 528 mm in 2003."
+     "note": "The corrected record is less than 1% wetter in 1996–2025 than in 1991–2020, so it shows no trend, but single years at the city station have ranged from about 112 mm in 2011 to about 528 mm in 2003."
     }
    ],
    "resilienceNote": "Height is a lasting advantage against heat. Water is the weak side: wells supply most of the city, the main aquifer is without water for new concessions, and the forested mountains that feed the recharge are themselves exposed to fire."
@@ -559,15 +559,15 @@
     "id": "saltillo-monterrey-relief",
     "title": "What a thousand metres does to a summer",
     "paragraphs": [
-     "Saltillo and Monterrey are about 74 km apart in a straight line and roughly 1,060 m apart in height. In the atlas record Monterrey’s summer afternoons average about 36.1 °C and Saltillo’s about 29.6 °C. The gap at night is just as useful: Saltillo has about three nights a year above 20 °C, Monterrey about 125, so houses here can usually cool down with the windows open.",
-     "It is still a sunny desert climate. The observatory records about 2,987 hours of sunshine a year (1991–2020), and the city station has touched 41 °C, on 31 May 2012. Winter shows the other side of altitude: about eight nights of frost in the corrected record, and an occasional outbreak such as the −13 °C of 4 February 2011."
+     "Saltillo and Monterrey are about 74 km apart in a straight line and roughly 1,060 m apart in height. In the atlas record Monterrey’s summer afternoons average about 36.2 °C and Saltillo’s about 29.6 °C. The gap at night is just as useful: Saltillo has about three nights a year above 20 °C, Monterrey about 165, so houses here can usually cool down with the windows open.",
+     "It is still a sunny desert climate. The observatory records about 2,987 hours of sunshine a year (1991–2020), and the city station has touched 41 °C, on 31 May 2012. Winter shows the other side of altitude: about eight nights of frost in the grid record, and an occasional outbreak such as the −13 °C of 4 February 2011."
     ]
    },
    {
     "id": "saltillo-rain-and-wells",
     "title": "Uneven rain, and a city that drinks from wells",
     "paragraphs": [
-     "How much it rains depends on the gauge. SMN’s 1991–2020 normal for the city station is about 330 mm a year; the observatory, about 9 km south-south-west and higher up, averages about 479 mm. The corrected 1996–2025 record used here falls between them at about 436 mm. All agree on the season: June to September brings most of it, and the longest dry spell of an average year lasts about 76 days.",
+     "How much it rains depends on the gauge. SMN’s 1991–2020 normal for the city station is about 330 mm a year; the observatory, about 9 km south-south-west and higher up, averages about 479 mm. The record used here is corrected to the city station and gives about 335 mm for 1996–2025. Both gauges agree on the season, with most of it from June to September. The longest dry spell of an average year lasts about 79 days.",
      "The taps depend less on last week’s storm than on groundwater. Press reports put about 80% of the city’s supply down to wells outside the urban area, in fields such as Loma Alta, Zapalinamé and Carneros. Levels have moved both ways: the utility reported a 13 m recovery at San Lorenzo in the year to mid-2025, and a fall of about 10 m at Zapalinamé."
     ]
    },
@@ -582,13 +582,13 @@
   ]
  },
  "history": {
-  "why": "Saltillo owes its weather to height and to a wall of mountains. At about 1,600 m its summer afternoons average near 30 °C, about 6 °C cooler than in Monterrey on the lowland side. The Sierra Madre Oriental blocks much of the moisture coming from the Gulf, so the corrected record gives about 436 mm a year, most of it from June to September. A small spring-fed waterfall drew the first town in 1577; wells below the Zapalinamé range now carry most of a city of nearly 880,000. The pocket exists because high ground cools the air and catches water that the desert around it does not get.",
+  "why": "Saltillo owes its weather to height and to a wall of mountains. At about 1,600 m its summer afternoons average near 30 °C, more than 6 °C cooler than in Monterrey on the lowland side. The Sierra Madre Oriental blocks much of the moisture coming from the Gulf, so the corrected record gives about 335 mm a year, most of it from June to September. A small spring-fed waterfall drew the first town in 1577; wells below the Zapalinamé range now carry most of a city of nearly 880,000. The pocket exists because high ground cools the air and catches water that the desert around it does not get.",
   "feel": "The light is strong, the air is dry and evenings call for a jacket for much of the year. June afternoons average about 30 °C and nights about 16 °C; by January the range is about 19 °C to 4 °C. The lower hills carry desert scrub with yucca and prickly pear, and the Zapalinamé ridge stands over the south side of the city. In late summer clouds pile up on the mountains and the storms that follow send water down streets and arroyos that were dry an hour before.",
   "seasons": {
    "winter": "Clear and dry, with afternoons near 20 °C and nights near 5 °C. Frost comes on about eight nights a year. Snow and hard freezes are possible but do not come every winter; −13 °C on 4 February 2011 is the city station’s lowest reading since 1991.",
-   "spring": "Warming and very dry: about 25 °C on March afternoons and about 30 °C by May, with relative humidity near 38%. The three months bring about 61 mm of rain. This is also when mountain fires have caused trouble, as in March 2021.",
-   "summer": "Afternoons near 30 °C, nights near 16 °C, and about 204 mm of rain from June to August, much of it in thunderstorms. Monterrey, about 1,060 m lower, averages about 36 °C on the same afternoons.",
-   "autumn": "September is the wettest month at about 102 mm and the average afternoon falls to about 27 °C. By November rain is down to about 16 mm, afternoons are near 22 °C and nights near 7 °C."
+   "spring": "Warming and very dry: about 25 °C on March afternoons and about 30 °C by May, with relative humidity near 42%. The three months bring about 48 mm of rain. This is also when mountain fires have caused trouble, as in March 2021.",
+   "summer": "Afternoons near 30 °C, nights near 16 °C, and about 164 mm of rain from June to August, much of it in thunderstorms. Monterrey, about 1,060 m lower, averages about 36 °C on the same afternoons.",
+   "autumn": "September brings about 65 mm, nearly as much as July, and the average afternoon falls to about 27 °C. By November rain is down to about 12 mm, afternoons are near 22 °C and nights near 7 °C."
   },
   "travelerFit": "The cathedral and old centre, the desert museum and its dinosaurs, the bird collection, sarapes and pan de pulque fill a couple of days; the orchards and pine forests of the Sierra de Arteaga are an easy addition.",
   "contrasts": [
@@ -624,26 +624,26 @@
   "claims": [
    {
     "field": "place.climate text",
-    "claim": "June afternoons about 30 °C, September about 102 mm, 436 mm a year",
+    "claim": "June afternoons about 30 °C, July about 72 mm, September about 65 mm, 335 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June highC 30.3, lowC 15.7; September precipMm 101.6; annual precipMm 435.5",
+    "quote": "June highC 30.3, lowC 15.7; July precipMm 71.9; September precipMm 65.4; annual precipMm 335.3",
     "via": "datasheet"
    },
    {
     "field": "place.risks",
-    "claim": "About 8 frost nights, 4 days above 35 °C, 76-day dry spell, coldest night about −3 °C",
+    "claim": "About 8 frost nights, 4 days above 35 °C, 79-day dry spell, coldest night about −3 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 8.4; daysAbove35C 4.2; longestDrySpellDays 75.5; coldestNightOfAnAverageYearC -3",
+    "quote": "frostDays 8.4; daysAbove35C 4.2; longestDrySpellDays 78.5; coldestNightOfAnAverageYearC -3",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter 26 mm, spring 61 mm, summer 204 mm; summer afternoons 29.6 °C",
+    "claim": "Winter 22 mm, spring 48 mm, summer 164 mm; summer afternoons 29.6 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter precipMm 26.2; spring precipMm 60.6; summer meanHighC 29.6, precipMm 204.3",
+    "quote": "winter precipMm 22.2; spring precipMm 48.1; summer meanHighC 29.6, precipMm 163.5",
     "via": "datasheet"
    },
    {
@@ -656,18 +656,18 @@
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Monterrey: 36.1 °C summer afternoons, 95 days above 35 °C, 125 warm nights",
+    "claim": "Monterrey: 36.2 °C summer afternoons, 95 days above 35 °C, 165 warm nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "monterrey-mx summer meanHighC 36.1; daysAbove35C 95.4; nightsAbove20C 124.6",
+    "quote": "monterrey-mx summer meanHighC 36.2; daysAbove35C 95.5; nightsAbove20C 165.4",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Parras: about 2 °C warmer on summer afternoons, 246 mm a year",
+    "claim": "Parras: about 2 °C warmer on summer afternoons, 327 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "parras-de-la-fuente-mx summer meanHighC 31.5; annual precipMm 245.8",
+    "quote": "parras-de-la-fuente-mx summer meanHighC 31.5; annual precipMm 326.5",
     "via": "datasheet"
    },
    {
@@ -680,10 +680,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Rain about 12% wetter in 1996–2025 than 1991–2020",
+    "claim": "Rain almost the same in 1996–2025 as in 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0, janLowDeltaC 0, annualPrecipDeltaPct 12.2",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0, janLowDeltaC 0, annualPrecipDeltaPct 0.8",
     "via": "datasheet"
    },
    {
@@ -1103,6 +1103,216 @@
     "was": "9a equiv.",
     "now": "9a equivalent (estimate)",
     "why": "Labelled as an estimate."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 436 mm a year in the station-corrected record, with September the wettest month; then",
+    "now": "about 335 mm a year in the station-corrected record, with July and September the wettest months; then",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "against about 36.1 °C there",
+    "now": "against about 36.2 °C there",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "through a dry spell that averages about 76 days",
+    "now": "through a dry spell that averages about 79 days",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The corrected record gives about 305",
+    "now": "The climate record gives about 305",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "only about 103 mm of rain falls from November to May",
+    "now": "only about 82 mm of rain falls from November to May",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The longest dry spell of an average year runs about 76 days",
+    "now": "The longest dry spell of an average year runs about 79 days",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −3 °C in the corrected record",
+    "now": "is about −3 °C in the grid record",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 125 nights a year stay above 20 °C, against about three",
+    "now": "about 165 nights a year stay above 20 °C, against about three",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 2 °C warmer on summer afternoons and drier in the atlas record, about 246 mm a year",
+    "now": "about 2 °C warmer on summer afternoons and about as dry in the corrected record, 327 mm a year against 335 mm",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "only about 26 mm of rain from December to February",
+    "now": "only about 22 mm of rain from December to February",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to its lowest of the year, about 38%. Rain stays light, about 61 mm",
+    "now": "to its lowest of the year, about 42%. Rain stays light, about 48 mm",
+    "why": "Humidity is now corrected to the airport weather station."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "June to August brings about 204 mm.",
+    "now": "June to August brings about 164 mm, with July the wettest month at about 72 mm.",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the wettest month, about 102 mm, and afternoons drop to about 27 °C. The rain then shuts off quickly: October brings about 27 mm and November about 16 mm",
+    "now": "September brings a second peak of rain, about 65 mm, and afternoons drop to about 27 °C. The rain then shuts off quickly: October brings about 24 mm and November about 12 mm",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means, corrected to the Saltillo (DGE) station (generated climate record)",
+    "now": "1996–2025 means, with rain corrected to the Saltillo (DGE) station (generated climate record)",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily MXN00005048 (20 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s).",
+    "now": "Rain is corrected month by month, separately for 1991–2011 and 2012–2025, to SMN station 5048 (34 overlapping years; 0.8 km away by NOAA’s coordinates, about 8 km by SMN’s). Humidity is corrected to the airport weather station, about 15 km north.",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km means for 1996–2025, corrected to the Saltillo (DGE) station, and the validation is rated high. Rain is the weak point: the corrected record gives about 436 mm a year for 1996–2025 and 388 mm for 1991–2020, SMN’s own 1991–2020 normal for the same station is about 330 mm, and the observatory",
+    "now": "Climate figures are Daymet 1 km means for 1996–2025; confidence in them is moderate. Rain was corrected again in December 2026, month by month, to SMN station 5048, Saltillo (DGE). The grid ran about a third too dry up to 2011 and about a third too wet after it, so the single ratio used before gave too much rain, 436 mm a year. The record now gives about 335 mm for 1996–2025 and 333 mm for 1991–2020, close to the station’s own 1991–2020 normal of about 330 mm. Humidity is corrected to the airport weather station; temperatures are the grid’s own. What stays uncertain is how rain varies across the city: the observatory",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Wikipedia calls the city hot desert (BWh).",
+    "now": "Rain is only about 5% above the line for a desert climate, and Wikipedia calls the city hot desert (BWh).",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "while the corrected grid’s −3 °C",
+    "now": "while the grid’s −3 °C",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "in 1996–2025 in the corrected record.",
+    "now": "in 1996–2025 in the grid record.",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "The corrected record is about 12% wetter in 1996–2025 than in 1991–2020, but single years",
+    "now": "The corrected record is less than 1% wetter in 1996–2025 than in 1991–2020, so it shows no trend, but single years",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "summer afternoons average about 36.1 °C",
+    "now": "summer afternoons average about 36.2 °C",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Monterrey about 125, so houses",
+    "now": "Monterrey about 165, so houses",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about eight nights of frost in the corrected record",
+    "now": "about eight nights of frost in the grid record",
+    "why": "Describes the corrected record; only rain and humidity are corrected, temperatures are the grid’s."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The corrected 1996–2025 record used here falls between them at about 436 mm.",
+    "now": "The record used here is corrected to the city station and gives about 335 mm for 1996–2025.",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "the longest dry spell of an average year lasts about 76 days",
+    "now": "the longest dry spell of an average year lasts about 79 days",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "history.why",
+    "was": "the corrected record gives about 436 mm a year",
+    "now": "the corrected record gives about 335 mm a year",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "with relative humidity near 38%. The three months bring about 61 mm",
+    "now": "with relative humidity near 42%. The three months bring about 48 mm",
+    "why": "Humidity is now corrected to the airport weather station."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 204 mm of rain from June to August",
+    "now": "about 164 mm of rain from June to August",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "September is the wettest month at about 102 mm and the average afternoon falls to about 27 °C. By November rain is down to about 16 mm",
+    "now": "September brings about 65 mm, nearly as much as July, and the average afternoon falls to about 27 °C. By November rain is down to about 12 mm",
+    "why": "The rainfall record is now corrected month by month, in two periods, to SMN station 5048. The single ratio used before made the years after 2011 a third too wet."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "about 6 °C cooler than Monterrey’s",
+    "now": "more than 6 °C cooler than Monterrey’s",
+    "why": "The corrected neighbour record makes the gap 6.6 °C (36.2 against 29.6 °C)."
+   },
+   {
+    "field": "history.why",
+    "was": "about 6 °C cooler than in Monterrey",
+    "now": "more than 6 °C cooler than in Monterrey",
+    "why": "The corrected neighbour record makes the gap 6.6 °C (36.2 against 29.6 °C)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "falls on the hot side; Rain is only",
+    "now": "falls on the hot side. Rain is only",
+    "why": "Punctuation left over from an earlier edit."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "All agree on the season: June to September brings most of it, and the longest",
+    "now": "Both gauges agree on the season, with most of it from June to September. The longest",
+    "why": "“All” no longer had a clear subject after the record was tied to the city station."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The grid changes after 2011, when its stations drop out, and the city station shows almost no change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "From about 3.5 a year in 1991–2020 to about 4.2 in 1996–2025 in the grid record.",
+    "now": "Almost no change: about 3.5 a year in 1991–2020 and 4.2 in 1996–2025 in the grid record, 4.5 and 4.9 in the city station’s daily log. The station had fewer of them after 2012 than before.",
+    "why": "The rise was shown as a trend from the grid alone. Counts for station 5048 computed from its daily file (years with at least 330 readings): 5.6 a year in 1991–2012, 3.2 in 2013–2025."
    }
   ],
   "removed": [

@@ -23,8 +23,8 @@
    "rain-shadow"
   ],
   "summaryShort": "A fishing and arts town at the end of the Sterling Highway on Kachemak Bay, with winters mild for Alaska and July afternoons near 18 °C.",
-  "summaryImmersive": "The road ends on a gravel bar. The Homer Spit runs about 7.2 km into Kachemak Bay, crowded in summer with fishing boats, campers and the Salty Dawg Saloon, and across the water the Kenai Mountains hold glaciers above dark spruce. The bay sets the tone of the climate: in the station-corrected record January nights sit near −7 °C and July afternoons near 18 °C, with about 625 mm of precipitation a year, most of it from August to January, and snow on the ground on about 100 days. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms, though no measurement here isolates that effect. Homer, called Tuggeght in Dena’ina, has 5,522 people (2020), a harbor, a natural history museum and a refuge visitor centre, and it lives with bluff erosion, storm surge on the spit and fire in beetle-killed spruce.",
-  "whyDistinct": "Homer sits on Kachemak Bay, an arm of Cook Inlet where seabirds, sea otters and seals stay through the winter, and Wikipedia’s climate summary credits marine influence for its cool summers. In the station-corrected record winter nights are about 4 °C milder than Anchorage’s, roughly 200 km to the north-northeast, and summer afternoons about 2 °C cooler. The town also gets less rain and snow than its maritime setting suggests, about 625 mm a year; Wikipedia’s climate summary attributes this to shelter from mountains to the southeast, an inference from terrain rather than a measured contrast across the bay.",
+  "summaryImmersive": "The road ends on a gravel bar. The Homer Spit runs about 7.2 km into Kachemak Bay, crowded in summer with fishing boats, campers and the Salty Dawg Saloon, and across the water the Kenai Mountains hold glaciers above dark spruce. The bay sets the tone of the climate: in the climate record January nights sit near −7 °C and July afternoons near 18 °C, with about 625 mm of precipitation a year, most of it from August to January, and snow on the ground on about 100 days. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms, though no measurement here isolates that effect. Homer, called Tuggeght in Dena’ina, has 5,522 people (2020), a harbor, a natural history museum and a refuge visitor centre, and it lives with bluff erosion, storm surge on the spit and fire in beetle-killed spruce.",
+  "whyDistinct": "Homer sits on Kachemak Bay, an arm of Cook Inlet where seabirds, sea otters and seals stay through the winter, and Wikipedia’s climate summary credits marine influence for its cool summers. In the climate record winter nights are about 4 °C milder than Anchorage’s, roughly 200 km to the north-northeast, and summer afternoons about 2.5 °C cooler. The town also gets less rain and snow than its maritime setting suggests, about 625 mm a year; Wikipedia’s climate summary attributes this to shelter from mountains to the southeast, an inference from terrain rather than a measured contrast across the bay.",
   "climate": {
    "tempHighC": [
     -0.9,
@@ -123,12 +123,12 @@
    "extremeHeat": {
     "level": "very-low",
     "trend": "worsening",
-    "note": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993."
+    "note": "The climate record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993."
    },
    "extremeCold": {
     "level": "moderate",
     "trend": "improving",
-    "note": "The coldest night of an average year is about −19 °C in the station-corrected record and the airport’s record low is −31 °C, set in January 1989; EPA reports Alaska winters about 3 °C warmer over 60 years."
+    "note": "The coldest night of an average year is about −19 °C in the climate record, and the airport’s record low is −31 °C, set in January 1989; EPA reports Alaska winters about 3 °C warmer over 60 years."
    },
    "smoke": {
     "level": "moderate",
@@ -300,7 +300,7 @@
   "seasons": {
    "winter": "Winter hovers around freezing: about 0 °C in the afternoon and −6 °C at night, and snow covers the ground on about 100 days a year. December is among the wettest months, at about 80 mm, and the town stays milder than Anchorage or the interior.",
    "spring": "Spring is slow: March afternoons are about 3 °C and May's about 12 °C, and May is the driest month, at about 20 mm. More than 13,000 shorebirds stop in the bay on migration, celebrated by the festival in early May.",
-   "summer": "Afternoons near 17 °C and nights near 8 °C; the station-corrected record has no days above 35 °C. June is dry, about 22 mm, before August rain sets in. The spit fills with boats, campers and anglers.",
+   "summer": "Afternoons near 17 °C and nights near 8 °C; the climate record has no days above 35 °C. June is dry, about 22 mm, before August rain sets in. The spit fills with boats, campers and anglers.",
    "autumn": "Afternoons fall from about 13 °C in September to 2 °C in November, and September and October bring about 80 mm each as the wet season sets in; the November 2024 surge tore at the spit road."
   },
   "travelerFit": "Visitors come for halibut and salmon fishing, the spit and harbor, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
@@ -484,7 +484,7 @@
     "url": "https://www7.nau.edu/mpcer/direnet/publications/publications_b/files/Berg-2006-Spruce.pdf"
    }
   ],
-  "confidenceNotes": "Daymet precipitation corrected to GHCN-Daily USW00025507 (HOMER AP, 2 km, 35 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin. Temperatures are the Daymet grid; snow on the ground is Daymet snow water, not snowfall. The hardiness zone is read from the 2023 USDA map image, which shades the Homer shore 6a; Wikipedia says 6b, and the airport’s 1991–2020 mean annual minimum (−20.2 °C) and this record’s coldest night of an average year (−19.4 °C) both fall in the 6b range, so the town may sit on the 6a–6b line. The dry-lee explanation is an inference from terrain, and the risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid’s precipitation was too high here: it was cut by about 28% to match the gauge at Homer Airport (GHCN-Daily USW00025507), 2 km away, over 35 shared years. Because the uncorrected grid was more than 30% too wet, confidence in the record is moderate. Temperatures are uncorrected grid values; snow on the ground is Daymet snow water, not snowfall. The hardiness zone is read from the 2023 USDA map image, which shades the Homer shore 6a; Wikipedia says 6b, and the airport’s 1991–2020 mean annual minimum (−20.2 °C) and this record’s coldest night of an average year (−19.4 °C) both fall in the 6b range, so the town may sit on the 6a–6b line. The dry-lee explanation is an inference from terrain, and the risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that most of Alaska has warmed about 1.7 °C over 60 years, and about 3.3 °C in winter, and expects shrinking glaciers, eroding shores and more insect outbreaks and wildfires, with the area burned each year likely to double by 2050. Homer’s own record shows little change yet against 1991–2020.",
    "outlook2100": "By 2100 EPA expects the area burned in Alaska each year to triple, and it warns that more acidic seas harm shellfish and the plankton that feed salmon. For Homer that points to more fire in beetle-damaged spruce, a harder life for the fisheries, and a spit and bluff line under growing pressure.",
@@ -517,7 +517,7 @@
     "id": "the-bay-and-the-mountains",
     "title": "The bay and the mountains",
     "paragraphs": [
-     "Kachemak Bay is a 64 km arm of Cook Inlet, winter home to most of Lower Cook Inlet’s seabirds and waterfowl, and Wikipedia’s climate summary credits marine influence for the town’s cool summers. In the station-corrected record, winter afternoons hover around freezing and the coldest night of an average year reaches about −19 °C, against about −26 °C in Anchorage. Summer runs the other way: July afternoons near 18 °C and only about 250 growing degree days above 10 °C.",
+     "Kachemak Bay is a 64 km arm of Cook Inlet, winter home to most of Lower Cook Inlet’s seabirds and waterfowl, and Wikipedia’s climate summary credits marine influence for the town’s cool summers. In the climate record, winter afternoons hover around freezing and the coldest night of an average year reaches about −19 °C, against about −26 °C in Anchorage. Summer runs the other way: July afternoons near 18 °C and only about 250 growing degree days above 10 °C.",
      "Precipitation is the surprise. Homer’s record gives about 625 mm a year, modest for a coastal town on the Gulf of Alaska side of the continent, with a dry May and June and a wet season from August to January. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms. That is plausible given the Kenai Mountains across the bay, but no station comparison across the water was found, so the dry lee remains an inference rather than a measurement."
     ]
    },
@@ -552,14 +552,14 @@
    "Eagles became part of the town’s image through Jean Keene (1923–2009), the “Eagle Lady”: hundreds of bald eagles once gathered on the spit in winter to be fed by her. Since 1993 the Kachemak Bay Shorebird Festival has drawn birders each May, and the refuge’s visitor centre in town presents islands that most visitors will never reach.",
    "Homer has long been called the “Halibut Fishing Capital of the World” and “the end of the road,” and more recently “the cosmic hamlet by the sea.” It installed its first traffic light in 2005 and co-hosted the Arctic Winter Games in 2006; the singer Jewel and the writer Tom Bodett are among those linked to the town."
   ],
-  "why": "Homer’s character comes from the water in front of it. Kachemak Bay holds seabirds and sea otters through the winter, and in the station-corrected record winter afternoons hover around freezing while July afternoons reach only about 18 °C, cool summers that Wikipedia credits to marine influence. The town also receives about 625 mm of precipitation a year, little for a Gulf of Alaska coast; Wikipedia’s climate summary credits mountains to the southeast with sheltering it, an inference from terrain that no cross-bay measurement confirms. The result is a mild, damp, cool-summer climate where winter rarely grips hard and summer never really warms."
+  "why": "Homer’s character comes from the water in front of it. Kachemak Bay holds seabirds and sea otters through the winter, and in the climate record winter afternoons hover around freezing while July afternoons reach only about 18 °C, cool summers that Wikipedia credits to marine influence. The town also receives about 625 mm of precipitation a year, little for a Gulf of Alaska coast; Wikipedia’s climate summary credits mountains to the southeast with sheltering it, an inference from terrain that no cross-bay measurement confirms. The result is a mild, damp, cool-summer climate where winter rarely grips hard and summer never really warms."
  },
  "hero": {
   "file": "Overhead view of Homer and Kachemak Bay.jpg",
   "alt": "View from the hills above Homer, Alaska, over Kachemak Bay, with residential areas along East End Road in the foreground"
  },
  "verification": {
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.lat/lon",
@@ -1334,6 +1334,60 @@
     "was": "The station-corrected record has no days above 35 °C; Homer’s highest reading on record is 27 °C, on 10 July 1993.",
     "now": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993.",
     "why": "2026-12-08 third-pass re-check: a raw 29 °C reading in July 2011 failed NOAA's consistency check."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Daymet precipitation corrected to GHCN-Daily USW00025507 (HOMER AP, 2 km, 35 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin. Temperatures are the Daymet grid;",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid’s precipitation was too high here: it was cut by about 28% to match the gauge at Homer Airport (GHCN-Daily USW00025507), 2 km away, over 35 shared years. Because the uncorrected grid was more than 30% too wet, confidence in the record is moderate. Temperatures are uncorrected grid values;",
+    "why": "States plainly what was corrected, by how much, and why confidence is moderate."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in the station-corrected record January",
+    "now": "in the climate record January",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "In the station-corrected record winter nights",
+    "now": "In the climate record winter nights",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "summer afternoons about 2 °C cooler",
+    "now": "summer afternoons about 2.5 °C cooler",
+    "why": "June to August afternoons average 16.7 °C here and 19.2 °C in Anchorage."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record has",
+    "now": "The climate record has",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "in the station-corrected record and",
+    "now": "in the climate record, and",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "the station-corrected record has",
+    "now": "the climate record has",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "In the station-corrected record, winter",
+    "now": "In the climate record, winter",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
+   },
+   {
+    "field": "history.why",
+    "was": "in the station-corrected record winter",
+    "now": "in the climate record winter",
+    "why": "Only the precipitation was corrected to the station; the temperatures are uncorrected grid values, as the confidence notes say."
    }
   ],
   "removed": [

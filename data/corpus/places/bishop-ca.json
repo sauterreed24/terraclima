@@ -24,7 +24,7 @@
   ],
   "summaryShort": "Bishop sits on the Owens Valley floor in the rain shadow of the Sierra Nevada, with about 126 mm of precipitation a year, hot dry afternoons and hard-frost nights.",
   "summaryImmersive": "Looking west from Main Street, the Sierra Nevada rises as a granite wall more than 3,000 m above the valley floor; to the east the White Mountains climb as high. Bishop sits between them on the Owens Valley floor, which the Sierra keeps in its rain shadow: about 126 mm of precipitation falls in an average year, most of it from December to February. Summer afternoons average about 36 °C, yet the dry air lets nights fall back to about 12 °C. Winter afternoons are mild, near 13 °C, over nights below freezing. Water still comes down Bishop Creek from the high country, but most of the valley’s land and water rights have belonged to Los Angeles since the 1920s, and that settlement shapes the town as much as the weather does.",
-  "whyDistinct": "Pacific storms rise over the Sierra Nevada and drop most of their moisture on the western slope, so air reaching the Owens Valley has little left to give. The atlas record puts Bishop’s precipitation at about 126 mm a year, against about 539 mm at Mammoth Lakes, at an elevation of 2,400 m about 60 km west-northwest. The valley floor’s elevation keeps summer cooler than the low deserts, while dry, clear air lets it lose heat fast at night, giving a summer day-night swing of about 23.5 °C.",
+  "whyDistinct": "Pacific storms rise over the Sierra Nevada and drop most of their moisture on the western slope, so air reaching the Owens Valley has little left to give. The atlas record puts Bishop’s precipitation at about 126 mm a year, against about 539 mm at Mammoth Lakes, at an elevation of 2,461 m about 60 km west-northwest. The valley floor’s elevation keeps summer cooler than the low deserts, while dry, clear air lets it lose heat fast at night, giving a summer day-night swing of about 23.5 °C.",
   "climate": {
    "tempHighC": [
     8.6,
@@ -69,8 +69,9 @@
     25
    ],
    "snowCm": [
-    9,
-    2,
+    10.4,
+    2.3,
+    0.3,
     0,
     0,
     0,
@@ -78,9 +79,8 @@
     0,
     0,
     0,
-    0,
-    1,
-    2
+    1.0,
+    3.3
    ],
    "sunshinePct": [
     68,
@@ -260,7 +260,7 @@
   ],
   "whoWouldLove": "Climbers, anglers, packers and high-desert people who want granite, trout water and the bristlecone forest close by, and who like dry air, big skies and a small town.",
   "whoMightNot": "Anyone who needs a city, a wide choice of rentals, specialist medical care nearby or a green lawn without irrigation; summer brings weeks above 35 °C and wildfire smoke.",
-  "confidence": "high",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Bishop",
@@ -353,7 +353,7 @@
   "feel": "Dry and bright. Summer afternoons average about 36 °C but nights fall to about 12 °C, and winter brings mild afternoons near 13 °C over nights below freezing, under a wall of Sierra granite.",
   "seasons": {
    "winter": "Afternoons near 13 °C and nights near −4 °C, with frost most nights. December to February bring most of the year’s precipitation, about 71 mm in all, yet snow lies on the ground on only about 6 days a year; the airport station averages about 17 cm of snowfall a season.",
-   "spring": "Warming fast: April afternoons average about 23 °C, but nights still sit near 2 °C and the average last frost comes in early to mid-May. Spring and early autumn bring the valley’s most frequent high winds, which can raise dust.",
+   "spring": "Warming fast: April afternoons average about 23 °C, but nights still sit near 2.5 °C and the average last frost comes in early to mid-May. Spring and early autumn bring the valley’s most frequent high winds, which can raise dust.",
    "summer": "Hot and dry, with afternoons near 36 °C and about 72 days a year above 35 °C, but nights near 12 °C, because the dry air sheds heat after sunset. Smoke from Sierra fires can drift in during the fire season.",
    "autumn": "October afternoons average about 25 °C and nights about 3 °C, with little rain. The first frosts return, and the day-night swing stays wide until the winter storms."
   },
@@ -612,7 +612,7 @@
     "note": "Read as a search result."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the Bishop airport station (GHCN-Daily USW00023157, 3.4 km away, 35 overlapping years) because the raw grid ran warmer at night and wetter than the valley floor. Station records, extremes and snowfall come from the airport station, as given in NOAA’s 1991–2020 normals and Wikipedia’s station table. The rain-shadow mechanism is well documented; the size of the gradient rests on the atlas records for Bishop and Mammoth Lakes. The 2023 hardiness map shades the valley floor near Bishop 8a, but the station’s 1991–2020 mean annual minimum of about −14 °C falls in 7b, so cold-sensitive plants should be chosen for 7b. Hazard levels, scores and the soil water-holding rating are editorial estimates.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the Bishop airport station (GHCN-Daily USW00023157, 3.4 km away, 35 overlapping years) because the raw grid ran warmer at night and wetter than the valley floor. On the days both measured, the raw grid gave about 41% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high. Station records, extremes and snowfall come from the airport station, as given in NOAA’s 1991–2020 normals and Wikipedia’s station table. The rain-shadow mechanism is well documented; the size of the gradient rests on the atlas records for Bishop and Mammoth Lakes. The 2023 hardiness map shades the valley floor near Bishop 8a, but the station’s 1991–2020 mean annual minimum of about −14 °C falls in 7b, so cold-sensitive plants should be chosen for 7b. Hazard levels, scores and the soil water-holding rating are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA reports that California is warming, with heat waves becoming more common and snow melting earlier in spring, and that the state’s snowpack has declined since the 1950s. For Bishop the snowpack above the valley matters most: it feeds the creeks, the groundwater and the aqueduct that decide how much water stays in the valley. The atlas record shows summer afternoons about 0.5 °C warmer than in 1991–2020.",
    "outlook2100": "EPA expects a warmer climate to increase the need for water while reducing the supply, to make droughts more severe as dry spells lengthen, and to increase the severity, frequency and extent of wildfires. In the editor’s reading the rain shadow itself will not change, but a thinner, earlier-melting Sierra snowpack would leave the valley drier in late summer.",
@@ -646,7 +646,7 @@
     "title": "A rain shadow behind 4,000-metre peaks",
     "paragraphs": [
      "West of Bishop the Sierra Nevada rises in one escarpment: Mount Humphreys, about 27 km west-southwest, stands at an elevation of 4,265 m, more than 3,000 m above the town. Winter storms from the Pacific are lifted over that wall and lose most of their moisture on the western slope. Air sinking into the Owens Valley warms and dries, and Wikipedia’s summary of the valley calls it a rain shadow, the “Land of Little Rain” of Mary Austin’s 1903 book.",
-     "The atlas records show the size of the effect. Mammoth Lakes, at an elevation of 2,400 m close under the crest about 60 km west-northwest, gets about 539 mm of precipitation a year; Bishop gets about 126 mm, and the airport station’s 1991–2020 normal is about 123 mm. Height explains part of the gap, since high ground wrings out more rain anywhere, so the two figures show a gradient rather than measure the shadow alone. No line of gauges between the two was found."
+     "The atlas records show the size of the effect. Mammoth Lakes, at an elevation of 2,461 m close under the crest about 60 km west-northwest, gets about 539 mm of precipitation a year; Bishop gets about 126 mm, and the airport station’s 1991–2020 normal is about 123 mm. Height explains part of the gap, since high ground wrings out more rain anywhere, so the two figures show a gradient rather than measure the shadow alone. No line of gauges between the two was found."
     ]
    },
    {
@@ -687,7 +687,7 @@
   "alt": "Downtown Bishop along US 395 with the Sierra Nevada rising behind, September 2017"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryShort",
@@ -1334,6 +1334,42 @@
     "was": "reached its record 44 °C on 10 July 2021,",
     "now": "reached its record 44 °C on 10 July 2021 and equalled it on 7 July 2024,",
     "why": "Third pass (round 19): NOAA daily records show 111 °F equalled on 7 July 2024."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the raw grid ran warmer at night and wetter than the valley floor.",
+    "now": "because the raw grid ran warmer at night and wetter than the valley floor. On the days both measured, the raw grid gave about 41% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "at an elevation of 2,400 m about 60 km",
+    "now": "at an elevation of 2,461 m about 60 km",
+    "why": "The record’s elevation for Mammoth Lakes, also used in the nearby comparison, is 2,461 m; 2,400 m contradicted it."
+   },
+   {
+    "field": "profile.deepSections[bishop-sierra-rain-shadow].paragraphs[1]",
+    "was": "at an elevation of 2,400 m close",
+    "now": "at an elevation of 2,461 m close",
+    "why": "The record’s elevation for Mammoth Lakes, also used in the nearby comparison, is 2,461 m; 2,400 m contradicted it."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "nights still sit near 2 °C",
+    "now": "nights still sit near 2.5 °C",
+    "why": "April nights in the climate record average 2.5 °C."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[9, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2]",
+    "now": "[10.4, 2.3, 0.3, 0, 0, 0, 0, 0, 0, 0, 1.0, 3.3]",
+    "why": "The chart summed to 14 cm while the text gives the station’s 17 cm. Now the airport station’s monthly snowfall from the climate table on Wikipedia (4.1, 0.9, 0.1, … 0.4, 1.3 in; year 6.8 in), × 2.54."
    }
   ],
   "removed": [

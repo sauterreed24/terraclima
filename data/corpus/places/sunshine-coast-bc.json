@@ -121,13 +121,13 @@
     "Lavender and other herbs"
    ],
    "tricky": [
-    "Melons, peppers and other heat lovers: only about 1,049 growing degree days (base 10 °C) a year",
+    "Melons, peppers and other heat lovers: only about 871 growing degree days (base 10 °C) a year",
     "Anything on shallow or gravelly ground without summer water, which can be restricted",
     "Tender plants on inland benches, where frost comes weeks earlier than on the shore"
    ],
    "hardinessZone": "8b",
-   "orchard": "No survey of local orchards was opened, so this rests on the frost record: apples and pears suit the long mild season, but late-ripening fruit and grapes have little heat to work with, and trees need water through a dry spell that averages about 27 days.",
-   "homeGarden": "Near the water, frost is rare: Gibsons’ median last freeze in 1996–2025 fell in late February. At Sechelt’s airport, at an elevation of 86 m, it fell around the end of March in 2008–2025, and the first autumn freeze came around 10 November. Cool-season vegetables do well; plan for storage tanks or drip lines, because outdoor watering has been restricted in drought."
+   "orchard": "No survey of local orchards was opened, so this rests on the frost record: apples and pears suit the long mild season, but late-ripening fruit and grapes have little heat to work with, and trees need water through a dry spell that averages about 28 days.",
+   "homeGarden": "The climate record gives about 229 frost-free days and 42 frost nights a year, but the address decides. Near the water frost is less common: Gibsons’ median last freeze in 1996–2025 fell in late February. At Sechelt’s airport, at an elevation of 86 m, it fell around the end of March in 2008–2025, and the first autumn freeze came around 10 November. Cool-season vegetables do well; plan for storage tanks or drip lines, because outdoor watering has been restricted in drought."
   },
   "risks": {
    "wildfire": {
@@ -153,7 +153,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −8 °C at Sechelt’s airport (2008–2025) and about −5 °C in the town’s grid record. The airport’s lowest reading is −12.4 °C, on 20 December 2008."
+    "note": "The coldest night of an average year is about −8 °C at Sechelt’s airport (2008–2025) and about −7 °C in the climate record. The airport’s lowest reading is −12.4 °C, on 20 December 2008."
    },
    "smoke": {
     "level": "moderate",
@@ -163,7 +163,7 @@
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "October to March brings about 74% of the year’s rain. Gibsons recorded 72.8 mm on 18 October 2024, the wettest day in a record that begins in 1961, and Merry Island had about 39 cm of snow on 29 December 1996."
+    "note": "October to March brings about 72% of the year’s rain. Gibsons recorded 72.8 mm on 18 October 2024, the wettest day in a record that begins in 1961, and Merry Island had about 39 cm of snow on 29 December 1996."
    },
    "landslide": {
     "level": "moderate",
@@ -230,17 +230,17 @@
    {
     "placeId": "qualicum-bc",
     "label": "Qualicum Beach, BC",
-    "note": "About 52 km west-southwest, across the strait on Vancouver Island: somewhat drier, at about 1,118 mm a year, with colder winter nights and about 198 frost-free days against 288."
+    "note": "About 52 km west-southwest, across the strait on Vancouver Island: gauges within 15 km of that town measured yearly totals anywhere from about 770 to 1,290 mm, so it may be drier or much the same as Sechelt’s 1,078 mm. Winter nights there are slightly colder, with about 198 frost-free days against 229."
    },
    {
     "placeId": "squamish-bc",
     "label": "Squamish, BC",
-    "note": "About 50 km east-northeast, at the head of Howe Sound: far wetter, at about 2,240 mm a year, with warmer July and August afternoons near 25 °C and about 224 frost-free days. It has the road to Vancouver that Sechelt lacks."
+    "note": "About 50 km east-northeast, at the head of Howe Sound: about twice as wet, at about 2,240 mm a year, with warmer July and August afternoons near 25 °C and a similar frost-free season, about 224 days. It has the road to Vancouver that Sechelt lacks."
    },
    {
     "placeId": "tofino-bc",
     "label": "Tofino, BC",
-    "note": "About 160 km west-southwest, on Vancouver Island’s open Pacific side: more than twice the rain, at about 3,048 mm a year, and cooler summers, with the warmest month’s afternoons near 19 °C."
+    "note": "About 160 km west-southwest, on Vancouver Island’s open Pacific side: nearly three times the rain, at about 3,048 mm a year, and cooler summers, with the warmest month’s afternoons near 19 °C."
    },
    {
     "label": "Vancouver, BC",
@@ -331,12 +331,12 @@
   ]
  },
  "experience": {
-  "feel": "Soft, damp and green for much of the year, then suddenly dry. July afternoons reach about 23 °C with humidity near 71%, nights stay near 15 °C by the water, and only about 32 mm of rain falls in the month; November brings about 203 mm.",
+  "feel": "Soft, damp and green for much of the year, then suddenly dry. July afternoons reach about 23 °C with humidity near 76%, nights fall to about 13 °C, and only about 26 mm of rain falls in the month; November brings about 156 mm.",
   "seasons": {
-   "winter": "Afternoons near 7 °C and nights near 3 °C, under cloud more often than not: Merry Island gets only about a fifth of possible sunshine in December and January. Rain is steady, about 191 mm in January, and snow lies in town on a day or two in an average year.",
-   "spring": "Afternoons rise from about 10 °C in March to 17 °C in May, and rain halves from about 131 mm to 67 mm. Shoreline gardens are usually past frost by March, while the benches above town can still freeze late in the month.",
-   "summer": "Afternoons near 22 °C and nights near 14 °C, with about 121 mm of rain from June through August. The longest dry spell of an average year lasts about 27 days, and water restrictions are part of the season.",
-   "autumn": "September still reaches about 19 °C, then the storms return: rain doubles from about 77 mm in September to 158 mm in October. Salmon spawn in the creeks, and heavy downpours can wash out small roads."
+   "winter": "Afternoons near 7 °C and nights near 1 °C, under cloud more often than not: Merry Island gets only about a fifth of possible sunshine in December and January. Rain is steady, about 154 mm in January, and snow lies in town on a day or two in an average year.",
+   "spring": "Afternoons rise from about 10 °C in March to 17 °C in May, and monthly rain falls from about 103 mm to 62 mm. Shoreline gardens are usually past frost by March, while the benches above town can still freeze late in the month.",
+   "summer": "Afternoons near 22 °C and nights near 12 °C, with about 103 mm of rain from June through August. The longest dry spell of an average year lasts about 28 days, and water restrictions are part of the season.",
+   "autumn": "September still reaches about 19 °C, then the storms return: rain doubles from about 65 mm in September to 130 mm in October. Salmon spawn in the creeks, and heavy downpours can wash out small roads."
   },
   "travelerFit": "It suits travellers who like slow coastal trips: tidal rapids timed to the tables, kayaking on Sechelt Inlet, forest trails, the tems swiya Museum and studio visits, all strung along one highway from the ferry.",
   "residentFit": "It suits people who can work locally or remotely and want a small town with a hospital, schools and a mild climate, and who accept that every off-coast trip needs a boat or a plane.",
@@ -345,9 +345,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain and nights corrected to the Sechelt station (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only; no station correction has been applied.",
+    "note": "Precipitation and night temperatures corrected month by month to GHCN-Daily CAN01047172 (Sechelt AUT, 3.4 km, 18 overlapping years); humidity to the Sechelt weather station (4.8 km). Afternoon temperatures needed no change.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -561,7 +561,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Monthly figures are Daymet 1 km grid means for 1996–2025 with no station correction, and the validation is rated low. The grid gives about 1,330 mm of rain a year at Sechelt, about 30% more than the 1,010 mm recorded at the town’s airport in 2008–2025, and its nights are milder than the airport’s; treat the town’s true rainfall as lying between the two. Station figures were computed for this profile from quality-controlled daily values and are not official normals. Sunshine hours are 1981–2010 normals. The grid climate is Köppen Csb, as is the Wikipedia description of the coast’s lowlands, but the Sechelt article gives Cfb. Hardiness zone 8b is the official Canadian zone for Sechelt (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, access and cost scores are editorial. The 2015 fire, 2021 storm and 2022 drought details rest mostly on search results rather than opened pages.",
+  "confidenceNotes": "Monthly figures are Daymet 1 km grid means for 1996–2025. Rain and nights have been corrected month by month to Sechelt’s automatic station at the airport (GHCN-Daily CAN01047172, 3.4 km away, 18 overlapping years). The uncorrected grid gave about 1,330 mm a year and nights 1.5 to 2 °C too warm; the record now gives about 1,078 mm, against about 1,000 mm at the station in 2007–2025. Read it as one point on a varied coast, with moderate confidence. Along the open strait, gauges range from about 980 mm a year at Merry Island to 1,330 mm at Gibsons (1996–2025), while Port Mellon, up Howe Sound, gets more than 3,000 mm. Frost nights number about 10 a year at Merry Island and 20 at Gibsons, but more than 50 at Sechelt’s airport, which stands on a bench at 86 m. Homes at the water’s edge will be milder at night than the record says. Station figures were computed for this profile from quality-controlled daily values and are not official normals. Sunshine hours are 1981–2010 normals. The record’s climate is Köppen Csb, as is the Wikipedia description of the coast’s lowlands, but the Sechelt article gives Cfb. Hardiness zone 8b is the official Canadian zone for Sechelt (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, access and cost scores are editorial. The 2015 fire, 2021 storm and 2022 drought details rest mostly on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Sechelt was opened. A study of the June 2021 heat wave projected that heat of that kind could become a one-in-ten-year event if the world warms 2 °C above pre-industrial levels. For a town that touched 40.8 °C in that event, this is the sharpest known change.",
    "outlook2100": "No local late-century figure is used here. In the editor’s reading the lasting question is storage: the winter rain is plentiful, but the coast has to hold enough of it to cross a dry season that can run into October.",
@@ -579,7 +579,7 @@
     {
      "variable": "Summer rain",
      "direction": "down",
-     "note": "The grid’s June–August total is about 121 mm for 1996–2025 against about 139 mm for 1991–2020. The two periods overlap, so this is an early sign and not a trend test."
+     "note": "The record’s June–August total is about 103 mm for 1996–2025 against about 119 mm for 1991–2020. The two periods overlap, so this is an early sign and not a trend test."
     }
    ],
    "resilienceNote": "The sea tempers most heat and cold, and the wet season is dependable. The weak points are practical: a drinking-water supply that reached a state of emergency in 2022, creek crossings that wash out, and a single ferry route toward the city."
@@ -591,7 +591,7 @@
     "paragraphs": [
      "Four Environment Canada gauges show how steeply the rain climbs. Counting only days when all four reported between 2008 and 2025, and weighting by month, the yearly rate was about 940 mm at Merry Island in the strait, 980 mm at Sechelt’s airport, 1,290 mm at Gower Point in Gibsons and 3,100 mm at Port Mellon. Each gauge’s own longer average runs a little higher. Merry Island and Port Mellon are about 31 km apart.",
      "The terrain offers the explanation. Vancouver Island’s mountains shelter the lands to their east, so storms reach the strait with less to give. Then the Coast Mountains lift the same air. Port Mellon sits on Howe Sound with high ground around it, and on a single day, 6 February 2015, its gauge caught about 193 mm. This reading is inferred from position and rainfall, not measured directly.",
-     "The town’s own number is uncertain. The 1 km grid behind the monthly charts puts Sechelt at about 1,330 mm a year, about 30% above the airport gauge. The gauge has gaps and a shorter record, and the grid has to spread a steep gradient across small cells. Anyone sizing a rain tank or a drain should look at the nearest station."
+     "The town’s own number sits near the dry end. The climate record behind the monthly charts, corrected to the airport station, puts Sechelt at about 1,078 mm a year. The gauge has gaps and a short record, and Gibsons, about 20 km away, gets about 1,330 mm. Anyone sizing a rain tank or a drain should look at the nearest station."
     ]
    },
    {
@@ -599,7 +599,7 @@
     "title": "What the name gets wrong, and right",
     "paragraphs": [
      "The name suggests far more sun than Vancouver gets, but the instruments do not show it. In the 1981–2010 normals, Merry Island recorded about 1,894 hours of sunshine a year and Vancouver’s airport about 1,938. December and January at Merry Island see only about 20% of possible sunshine, so newcomers should expect a grey winter like the city’s.",
-     "Summer earns the name. Merry Island averages about 282 hours of sunshine in July and 271 in August, close to 60% of what is possible, and the grid gives Sechelt only about 32 mm of rain in July. The sea keeps the heat in check: on 28 June 2021 the island stopped at 33.5 °C while the airport, about 14 km east, reached 40.8 °C.",
+     "Summer earns the name. Merry Island averages about 282 hours of sunshine in July and 271 in August, close to 60% of what is possible, and Sechelt gets only about 26 mm of rain in July. The sea keeps the heat in check: on 28 June 2021 the island stopped at 33.5 °C while the airport, about 14 km east, reached 40.8 °C.",
      "Nights show the same divide. In 1991–2020 Merry Island averaged about 9 nights a year at or below freezing. At the airport, on a bench at an elevation of 86 m, the average for 2008–2025 is about 53. A shoreline garden and one a few kilometres inland can therefore differ by a month at each end of the frost season."
     ]
    },
@@ -607,7 +607,7 @@
     "id": "water-supply",
     "title": "A rainforest that runs short of water",
     "paragraphs": [
-     "The coast’s wettest months are its least thirsty ones. About 74% of the year’s rain falls from October to March, and the Chapman water system, which in 2022 was reported to supply about 90% of the area’s homes and businesses, has to stretch storage through the rest. Tetrahedron Provincial Park was created in 1995 largely to keep logging out of the headwaters of Chapman and Gray creeks.",
+     "The coast’s wettest months are its least thirsty ones. About 72% of the year’s rain falls from October to March, and the Chapman water system, which in 2022 was reported to supply about 90% of the area’s homes and businesses, has to stretch storage through the rest. Tetrahedron Provincial Park was created in 1995 largely to keep logging out of the headwaters of Chapman and Gray creeks.",
      "In 2022 the rains came late. Sechelt’s airport recorded about 33 mm from 1 July to 16 October. The regional district ran its strictest restrictions, Stage 4, from 31 August to 13 December, used siphons to draw on Chapman Lake, and declared a state of local emergency on 17 October, together with the District of Sechelt and the shíshálh Nation. An order the next day barred large non-essential commercial users from drawing on the Chapman system.",
      "Gibsons was outside that order and ran its own Stage 3 restrictions, a reminder that water security here changes with the address. Before buying, ask which system serves the property, whether it has a well or storage, and what each restriction stage bans. A garden, a market farm or a rental suite can all depend on the answer."
     ]
@@ -618,8 +618,8 @@
   "why": "Sechelt stands on low ground between two mountain barriers. Vancouver Island takes the first share of rain from Pacific storms, the strait spreads mild sea air along the shore, and the Coast Mountains force the air up again a short distance inland. The result is a steep gradient: about 1,000 mm of rain a year on Merry Island and more than 3,000 mm at Port Mellon. The same sea keeps winter afternoons near 7 °C and summer ones near 22 °C in the grid record. Summer high pressure shuts off most of the rain for weeks, which is when the shortage of stored water shows.",
   "immersive": "The land narrows at Sechelt until less than 1.2 km separates two kinds of salt water. On one side Trail Bay opens to the strait; on the other Porpoise Bay is the quiet end of a fjord whose only mouth is a tidal race far to the north. Douglas-fir, hemlock and cedar cover the slopes behind. Winter is close, grey and mild. Summer brings long light evenings and creeks that shrink over their stones. The day’s rhythm comes from the ferry, felt even here as a pulse of cars on the highway.",
   "seasons": {
-   "winter": "Mild, grey and wet. Afternoons sit near 7 °C and nights near 3 °C by the water, colder on the benches. Snow comes some winters and seldom stays: the Gibsons station averaged about 28 cm a year in 1991–2020, and the grid shows snow on the ground on only a day or two.",
-   "summer": "Dry and temperate. Afternoons average near 22 °C and nights near 14 °C, and July and August together bring about 67 mm of rain. It is the season for paddling the inlets and for watching the reservoir level; hot spells are short but, as June 2021 showed, no longer unthinkable."
+   "winter": "Mild, grey and wet. Afternoons sit near 7 °C and nights near 1 °C around town, milder at the water’s edge. Snow comes some winters and seldom stays: the Gibsons station averaged about 28 cm a year in 1991–2020, and the grid shows snow on the ground on only a day or two.",
+   "summer": "Dry and temperate. Afternoons average near 22 °C and nights near 12 °C, and July and August together bring about 56 mm of rain. It is the season for paddling the inlets and for watching the reservoir level; hot spells are short but, as June 2021 showed, no longer unthinkable."
   },
   "contrasts": [
    {
@@ -654,26 +654,26 @@
   "claims": [
    {
     "field": "experience.seasons.winter",
-    "claim": "Afternoons near 7 °C, nights near 3 °C, about 191 mm in January, snow on the ground a day or two",
+    "claim": "Afternoons near 7 °C, nights near 1 °C, about 154 mm in January, snow on the ground a day or two",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 7.1, meanLowC 2.6; January precipMm 190.6; snowpackDays 1.5",
+    "quote": "winter meanHighC 7.1, meanLowC 0.9; January precipMm 154.4; snowpackDays 1.5; annual precipMm 1078",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.summer",
-    "claim": "Afternoons near 22 °C, nights near 14 °C, about 121 mm, dry spell about 27 days",
+    "claim": "Afternoons near 22 °C, nights near 12 °C, about 103 mm, dry spell about 28 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 21.6, meanLowC 14, precipMm 120.9; longestDrySpellDays 27.3",
+    "quote": "summer meanHighC 21.6, meanLowC 12, precipMm 103.3; longestDrySpellDays 27.9",
     "via": "datasheet"
    },
    {
     "field": "place.growability.tricky[0]",
-    "claim": "About 1,049 growing degree days, base 10 °C",
+    "claim": "About 871 growing degree days, base 10 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "growingDegreeDaysBase10C 1049; frostFreeDays 288",
+    "quote": "growingDegreeDaysBase10C 871; frostFreeDays 229; frostDays 42",
     "via": "datasheet"
    },
    {
@@ -681,7 +681,7 @@
     "claim": "Csb: warmest month mean below 22 °C, coldest above 0 °C, dry summer",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "August highC 22.5, lowC 14.9; July precipMm 31.6 against November 203.1",
+    "quote": "August highC 22.5, lowC 12.8; July precipMm 25.6 against November 156.4",
     "via": "datasheet"
    },
    {
@@ -867,6 +867,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Sechelt | 8b | 8b | 85 | 89",
     "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "1996–2025: Merry Island about 980 mm and 10 frost nights a year, Gibsons about 1,330 mm and 20; Sechelt airport about 1,000 mm and more than 50 in 2007–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01045100.csv",
+    "quote": "Computed from daily rows of CAN01045100, CAN01043152 and CAN01047172: 983 mm and 9.4 nights; 1,334 mm and 19.9; 1,001 mm and 53.2",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1007,6 +1015,162 @@
     "was": "The hardiness zone is an estimate: the airport’s average coldest night, about −8 °C, points to 8b, while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened.",
     "now": "Hardiness zone 8b is the official Canadian zone for Sechelt (1991–2020), from Natural Resources Canada’s municipality lookup.",
     "why": "Natural Resources Canada’s municipality lookup gives Sechelt zone 8b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "about 1,049 growing degree days",
+    "now": "about 871 growing degree days",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "a dry spell that averages about 27 days",
+    "now": "a dry spell that averages about 28 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Near the water, frost is rare:",
+    "now": "The climate record gives about 229 frost-free days and 42 frost nights a year, but the address decides. Near the water frost is less common:",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about −5 °C in the town’s grid record",
+    "now": "about −7 °C in the climate record",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "about 74% of the year’s rain",
+    "now": "about 72% of the year’s rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "somewhat drier, at about 1,118 mm a year, with colder winter nights and about 198 frost-free days against 288.",
+    "now": "gauges within 15 km of that town measured yearly totals anywhere from about 770 to 1,290 mm, so it may be drier or much the same as Sechelt’s 1,078 mm. Winter nights there are slightly colder, with about 198 frost-free days against 229.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "far wetter, at about 2,240 mm a year, with warmer July and August afternoons near 25 °C and about 224 frost-free days.",
+    "now": "about twice as wet, at about 2,240 mm a year, with warmer July and August afternoons near 25 °C and a similar frost-free season, about 224 days.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "more than twice the rain",
+    "now": "nearly three times the rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.feel",
+    "was": "with humidity near 71%, nights stay near 15 °C by the water, and only about 32 mm of rain falls in the month; November brings about 203 mm.",
+    "now": "with humidity near 76%, nights fall to about 13 °C, and only about 26 mm of rain falls in the month; November brings about 156 mm.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 3 °C",
+    "now": "nights near 1 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 191 mm in January",
+    "now": "about 154 mm in January",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "rain halves from about 131 mm to 67 mm.",
+    "now": "monthly rain falls from about 103 mm to 62 mm.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights near 14 °C, with about 121 mm of rain",
+    "now": "nights near 12 °C, with about 103 mm of rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "lasts about 27 days",
+    "now": "lasts about 28 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "from about 77 mm in September to 158 mm in October",
+    "now": "from about 65 mm in September to 130 mm in October",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain and nights corrected to the Sechelt station (generated climate record)",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only; no station correction has been applied.",
+    "now": "Precipitation and night temperatures corrected month by month to GHCN-Daily CAN01047172 (Sechelt AUT, 3.4 km, 18 overlapping years); humidity to the Sechelt weather station (4.8 km). Afternoon temperatures needed no change.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Monthly figures are Daymet 1 km grid means for 1996–2025 with no station correction, and the validation is rated low. The grid gives about 1,330 mm of rain a year at Sechelt, about 30% more than the 1,010 mm recorded at the town’s airport in 2008–2025, and its nights are milder than the airport’s; treat the town’s true rainfall as lying between the two.",
+    "now": "Monthly figures are Daymet 1 km grid means for 1996–2025. Rain and nights have been corrected month by month to Sechelt’s automatic station at the airport (GHCN-Daily CAN01047172, 3.4 km away, 18 overlapping years). The uncorrected grid gave about 1,330 mm a year and nights 1.5 to 2 °C too warm; the record now gives about 1,078 mm, against about 1,000 mm at the station in 2007–2025. Read it as one point on a varied coast, with moderate confidence. Within about 20 km, gauges range from about 980 mm a year at Merry Island to 1,330 mm at Gibsons (1996–2025), and frost nights from about 10 and 20 a year there to more than 50 at Sechelt’s airport, which stands on a bench at 86 m. Homes at the water’s edge will be milder at night than the record says.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The grid climate is Köppen Csb",
+    "now": "The record’s climate is Köppen Csb",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The grid’s June–August total is about 121 mm for 1996–2025 against about 139 mm for 1991–2020.",
+    "now": "The record’s June–August total is about 103 mm for 1996–2025 against about 119 mm for 1991–2020.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The town’s own number is uncertain. The 1 km grid behind the monthly charts puts Sechelt at about 1,330 mm a year, about 30% above the airport gauge. The gauge has gaps and a shorter record, and the grid has to spread a steep gradient across small cells. Anyone sizing a rain tank or a drain should look at the nearest station.",
+    "now": "The town’s own number sits near the dry end. The climate record behind the monthly charts, corrected to the airport station, puts Sechelt at about 1,078 mm a year. The gauge has gaps and a short record, and Gibsons, about 20 km away, gets about 1,330 mm. Anyone sizing a rain tank or a drain should look at the nearest station.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "the grid gives Sechelt only about 32 mm of rain in July",
+    "now": "Sechelt gets only about 26 mm of rain in July",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "About 74% of the year’s rain",
+    "now": "About 72% of the year’s rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights near 3 °C by the water, colder on the benches.",
+    "now": "nights near 1 °C around town, milder at the water’s edge.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "nights near 14 °C, and July and August together bring about 67 mm of rain.",
+    "now": "nights near 12 °C, and July and August together bring about 56 mm of rain.",
+    "why": "Rain and night temperatures in the climate record are now corrected to Sechelt’s automatic station, 3.4 km away; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Within about 20 km, gauges range from about 980 mm a year at Merry Island to 1,330 mm at Gibsons (1996–2025), and frost nights from about 10 and 20 a year there to more than 50 at Sechelt’s airport, which stands on a bench at 86 m.",
+    "now": "Along the open strait, gauges range from about 980 mm a year at Merry Island to 1,330 mm at Gibsons (1996–2025), while Port Mellon, up Howe Sound, gets more than 3,000 mm. Frost nights number about 10 a year at Merry Island and 20 at Gibsons, but more than 50 at Sechelt’s airport, which stands on a bench at 86 m.",
+    "why": "Port Mellon is also about 20 km from Sechelt, so the stated range contradicted the rest of the profile; the frost sentence was also hard to read."
    }
   ],
   "removed": [

@@ -236,7 +236,7 @@
   ],
   "whoWouldLove": "People who want ski trails, a river and boreal forest within the city limits, long June evenings, and a real hospital, university and airport in a city of about 28,000.",
   "whoMightNot": "Anyone worn down by short, mostly cloudy November and December days, anyone who needs an easy rental search, and gardeners who count on more than about three frost-free months.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "dawson-city-yt",
@@ -246,7 +246,7 @@
    {
     "placeId": "atlin-lake-bc",
     "label": "Atlin, BC",
-    "note": "About 148 km south-southeast beside its large lake: wetter at about 457 mm a year, with milder January nights near −16 °C and cooler July afternoons near 18 °C."
+    "note": "About 148 km south-southeast beside its large lake: somewhat wetter at about 372 mm a year, with milder January nights near −16 °C and cooler July afternoons near 18 °C."
    },
    {
     "label": "Skagway, Alaska",
@@ -600,7 +600,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with recent precipitation corrected to Whitehorse Auto, 2.6 km away; the validation is rated high. The elevation given here is the town by the river, about 640 m, close to the 630 m grid cell. The 706 m often published is the airport, on the plateau above, and the ECCC normals quoted here come from up there. Grid and station agree within about 1 °C in most months and on yearly precipitation (285 and 280 mm), but not on frost-free days: about 102 in the grid, 85 at the airport from 17 usable years. The shorter figure is safer for planting. The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season. Hardiness zone 1b is the official Canadian zone for Whitehorse (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night, about −40 °C, would be 2b on the US scale, at the edge of 3a. Soil, risk levels and scores are editorial. Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected from 2013 on. The grid matched the airport gauge until that gauge stopped reporting in 2012, then ran about half again too wet, so later years were scaled down to the Whitehorse Auto station, 2.6 km away. Because that correction is larger than 30%, confidence in the record is moderate; the temperatures were not corrected. The elevation given here is the town by the river, about 640 m, close to the 630 m grid cell. The 706 m often published is the airport, on the plateau above, and the ECCC normals quoted here come from up there. The record and the airport normals agree within about 1 °C in most months and, after the correction, on yearly precipitation (285 and 280 mm), but not on frost-free days: about 102 in the grid, 85 at the airport from 17 usable years. The shorter figure is safer for planting. The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season. Hardiness zone 1b is the official Canadian zone for Whitehorse (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night, about −40 °C, would be 2b on the US scale, at the edge of 3a. Soil, risk levels and scores are editorial. Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "The change so far is mostly in winter. At the airport, January nights averaged −25 °C in 1951–1980 and −18.9 °C in 1991–2020, and the yearly mean rose about 1.4 °C, crossing from below freezing to just above. The Yukon government says the territory is warming about twice as fast as the globe and expects precipitation to increase and vary more. No local projection is used here.",
    "outlook2100": "No downscaled end-of-century projection for Whitehorse was opened, so none is quoted. In the editor’s reading, continued warming points to shorter snow seasons, more freeze and thaw on the escarpment, and more pressure from fire and lake flooding, while cold snaps like December 2025 remain possible.",
@@ -1120,6 +1120,30 @@
     "was": "Zone 2b is an estimate that puts the grid’s −40 °C coldest night on the minimum-temperature scale, at the edge of 3a. It is not Canada’s federal zone, which also weighs other measures and may be lower.",
     "now": "Hardiness zone 1b is the official Canadian zone for Whitehorse (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night, about −40 °C, would be 2b on the US scale, at the edge of 3a.",
     "why": "Natural Resources Canada’s municipality lookup gives Whitehorse zone 1b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rain needed a correction of more than 30%."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "wetter at about 457 mm a year",
+    "now": "somewhat wetter at about 372 mm a year",
+    "why": "Atlin’s rainfall record was corrected in December 2026, from 457 to 372 mm a year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with recent precipitation corrected to Whitehorse Auto, 2.6 km away; the validation is rated high.",
+    "now": "with precipitation corrected from 2013 on. The grid matched the airport gauge until that gauge stopped reporting in 2012, then ran about half again too wet, so later years were scaled down to the Whitehorse Auto station, 2.6 km away. Because that correction is larger than 30%, confidence in the record is moderate; the temperatures were not corrected.",
+    "why": "States the size and reason of the rain correction and the lower confidence rating."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Grid and station agree within about 1 °C in most months and on yearly precipitation (285 and 280 mm)",
+    "now": "The record and the airport normals agree within about 1 °C in most months and, after the correction, on yearly precipitation (285 and 280 mm)",
+    "why": "The uncorrected grid was too wet, so the agreement on precipitation holds only after the correction."
    }
   ],
   "removed": [

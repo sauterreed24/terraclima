@@ -207,7 +207,7 @@
   ],
   "whoWouldLove": "People who want cool, dry summers and mild winters, a walkable harbour town, boats and shoreline close by, and who can arrange work and medical visits around a ferry timetable.",
   "whoMightNot": "Anyone who needs specialist hospital care or a dependable commute to the mainland, anyone looking for warm summer evenings, and anyone living on local wages without housing already arranged.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "victoria-bc",
@@ -614,7 +614,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Aerial_Friday_Harbor_Washington_August_2009.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to Friday Harbor airport (GHCN-Daily USW00094276, 1.8 km away, 28 overlapping years); temperature is the uncorrected grid. The two agree on rain (about 459 mm against a 1991–2020 normal of about 469 mm) and on afternoon highs, but not on night cold: the airport counts about 40 nights a year at or below freezing and the grid about 19. The airport stands back from the shore on open ground, the likely reason, though this was not tested. Its temperature normals rest on 17 to 22 years of data. The hardiness zone is on a boundary: the USDA map appears to show 9a and the airport’s coldest nights fit 8b. Soil pH is an editor’s estimate, risk levels and scores are editorial, and sources marked as search results were read as extracts, not opened pages. The independent check could not reopen several National Park Service pages or confirm every local report, and details it could not trace were taken out.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to Friday Harbor airport (GHCN-Daily USW00094276, 1.8 km away, 28 overlapping years); temperature is the uncorrected grid. Confidence is moderate because the rain needed a large correction: the uncorrected grid gave about 40 percent more than the airport measures. After it, the record and the airport agree on rain (about 459 mm against a 1991–2020 normal of about 469 mm) and on afternoon highs, but not on night cold: the airport counts about 40 nights a year at or below freezing and the grid about 19. The airport stands back from the shore on open ground, the likely reason, though this was not tested. Its temperature normals rest on 17 to 22 years of data. The hardiness zone is on a boundary: the USDA map appears to show 9a and the airport’s coldest nights fit 8b. Soil pH is an editor’s estimate, risk levels and scores are editorial, and sources marked as search results were read as extracts, not opened pages. The independent check could not reopen several National Park Service pages or confirm every local report, and details it could not trace were taken out.",
   "climateChange": {
    "outlook2050": "EPA reports that most of Washington warmed by about 0.6 to 1.1 °C over the past century and expects higher temperatures to raise evaporation, so less water drains from the ground into streams. On an island that depends on its own rain, drier soils would tighten summer supply. No downscaled projection for Friday Harbor is used here.",
    "outlook2100": "EPA expects the area burned in the Northwest in an average year to more than double by the end of the century, which points to more smoke reaching the islands. It also warns that rising seas will erode shore property and could threaten ferry terminals; higher tides would reach roads already mapped as vulnerable.",
@@ -1204,6 +1204,18 @@
     "was": "but slightly colder winter nights, near 2 °C, and about 29 frost nights a year against 19 on the same grid",
     "now": "and similar winter nights, near 3 °C, with about 14 frost nights a year there after correction to its town station against 19 on the grid here",
     "why": "Port Townsend’s night temperatures are now corrected to its town station, which the sea keeps milder."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The two agree on rain",
+    "now": "Confidence is moderate because the rain needed a large correction: the uncorrected grid gave about 40 percent more than the airport measures. After it, the record and the airport agree on rain",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed."
    }
   ],
   "removed": [

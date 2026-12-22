@@ -24,8 +24,8 @@
    "monsoon-lift"
   ],
   "summaryShort": "An orchard and dairy city at 2,060 m in Chihuahua, where Mennonite colonies, frosty winter nights and deep wells built Mexico’s main apple district.",
-  "summaryImmersive": "On winter mornings frost can lie on the plain around Cuauhtémoc, and by afternoon the sun has the air near 19 °C. That daily swing comes from height: the city stands at 2,060 m in west-central Chihuahua, far from any sea. Winter cold rests the apple trees, and summer days near 30 °C ripen the fruit. Spring brings almost no rain. Then the monsoon arrives, and July to September delivers about 71% of a yearly total near 497 mm. Mennonite farmers from Canada settled the valley from 1922, and their colonies still stretch north of the city, alongside mestizo and Rarámuri neighbours. The orchards live on deep wells, hail and late frost can spoil a crop, and in June 2024 drought killed fish by the thousand in nearby Laguna Bustillos. Water is the question to ask first.",
-  "whyDistinct": "Height does most of the work here. At 2,060 m the plain is about 645 m above the city of Chihuahua, whose June afternoons average about 34.8 °C (1991–2020) against about 31.4 °C in the grid record for Cuauhtémoc. Dry air and distance from the sea let nights cool quickly, so winter brings regular frost, the chill that apple trees need before they will flower well. The wetter Sierra Tarahumara rises to the southwest, but the plain itself gets only about 497 mm a year, too little and too seasonal for commercial orchards without wells. The apple country rests on cold, sun and groundwater together.",
+  "summaryImmersive": "On winter mornings frost can lie on the plain around Cuauhtémoc, and by afternoon the sun lifts the air to 16 to 19 °C. That daily swing comes from height: the city stands at 2,060 m in west-central Chihuahua, far from any sea. Winter cold rests the apple trees, and summer days of 27 to 30 °C ripen the fruit. Spring brings almost no rain. Then the monsoon arrives, and July to September delivers about 71% of a yearly total near 497 mm. Mennonite farmers from Canada settled the valley from 1922, and their colonies still stretch north of the city, alongside mestizo and Rarámuri neighbours. The orchards live on deep wells, hail and late frost can spoil a crop, and in June 2024 drought killed fish by the thousand in nearby Laguna Bustillos. Water is the question to ask first.",
+  "whyDistinct": "Height does most of the work here. At 2,060 m the plain is about 645 m above the city of Chihuahua, whose June afternoons average about 34.8 °C against about 29.8 °C at Bachíniva, the nearest open station on this high ground (both 1991–2020). Dry air and distance from the sea let nights cool quickly, so winter brings regular frost, the chill that apple trees need before they will flower well. The wetter Sierra Tarahumara rises to the southwest, but the plain itself gets only about 497 mm a year, too little and too seasonal for commercial orchards without wells. The apple country rests on cold, sun and groundwater together.",
   "climate": {
    "tempHighC": [
     15.4,
@@ -122,7 +122,7 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The grid gives about 11 days a year above 35 °C, and only about 13 nights a year stay above 20 °C. The town station did reach 42 °C on 29 June 1994, so short hot spells happen; a 46 °C reading on 19 May 1996 stands well above the days around it and looks doubtful."
+    "note": "Days above 35 °C are rare: the station at Bachíniva, about 56 km northwest, has never logged more than 8 in a year since 1991, and nights there almost never stay above 20 °C. The grid’s higher averages, about 11 such days and 13 warm nights, come almost wholly from years after 2012 and are probably too high. The old town station’s readings of 42 °C in June 1994 and 46 °C in May 1996 fall in a run of years that looks faulty."
    },
    "extremeCold": {
     "level": "moderate",
@@ -203,7 +203,7 @@
    {
     "placeId": "creel-mx",
     "label": "Creel (Copper Canyon highlands)",
-    "note": "About 105 km southwest in the pine country of the Sierra Tarahumara, and nearly 300 m higher. The grid gives it about 707 mm of rain a year against 497 mm, and July afternoons near 27.1 °C against 29.9 °C."
+    "note": "About 105 km southwest in the pine country of the Sierra Tarahumara, and nearly 300 m higher. The grid gives it about 707 mm of rain a year, probably too little, against 497 mm here, and July afternoons near 25.5 °C against about 28 °C at the old Cuauhtémoc station."
    },
    {
     "label": "Cumbres de Majalca National Park",
@@ -288,12 +288,12 @@
   ]
  },
  "experience": {
-  "feel": "Cuauhtémoc is bright, dry and quick to cool. In the grid record July afternoons average about 30 °C and nights about 15 °C, and in winter the sun lifts the air by about 19 °C between dawn and mid-afternoon. For most of the year the ground is dusty; then the summer storms come and the plain turns green.",
+  "feel": "Cuauhtémoc is bright, dry and quick to cool. At the old town station July afternoons averaged about 28 °C and nights about 13 °C (1971–2000), about 2 °C cooler than in the grid, and in winter the sun lifts the air by about 19 °C between dawn and mid-afternoon. For most of the year the ground is dusty; then the summer storms come and the plain turns green.",
   "seasons": {
-   "winter": "Sunny afternoons average about 19.5 °C in the grid and dawns about 0.7 °C, though the weather stations of the district ran colder, with January nights near −2 °C. Snow falls on only a day or two in a usual year, and the bare orchards collect their chill.",
-   "spring": "Afternoons climb from about 24 °C in March to 30 °C in May while only about 14 mm of rain falls in three months. Fields lie dry and dusty, and growers watch the thermometer, because frost could still strike the blossom in late April at the old town station.",
-   "summer": "June is the hottest month, with afternoons near 31.4 °C. From July thunderstorms build through the afternoon, June to August brings about 322 mm of rain, and nights stay near 15 °C. Hail nets hang over the orchards that can afford them.",
-   "autumn": "September still brings about 86 mm of rain, then the sky clears. Afternoons slip from about 28 °C in September to 22.5 °C in November, nights fall from about 13 °C to 4 °C, and the apple harvest draws seasonal pickers, many of them Rarámuri."
+   "winter": "At the old town station sunny afternoons averaged about 17 °C and dawns about −2 °C (1971–2000); the grid, at 19.5 °C and 0.7 °C, is probably too warm. Snow falls on only a day or two in a usual year, and the bare orchards collect their chill.",
+   "spring": "Afternoons at the old town station climbed from about 21 °C in March to 28 °C in May (24 °C and 30 °C in the grid), while only about 14 mm of rain falls in three months. Fields lie dry and dusty, and growers watch the thermometer, because frost can still strike the blossom in late April.",
+   "summer": "June is the hottest month, with afternoons near 30 °C at the stations and 31.4 °C in the grid. From July thunderstorms build through the afternoon, June to August brings about 322 mm of rain, and nights drop to about 12 °C at the stations. Hail nets hang over the orchards that can afford them.",
+   "autumn": "September still brings about 86 mm of rain, then the sky clears. At the old town station afternoons slipped from about 26 °C in September to 20 °C in November and nights from about 10 °C to near freezing. The apple harvest draws seasonal pickers, many of them Rarámuri."
   },
   "travelerFit": "Travellers stop for the Mennonite museum and cheese, the Chepe railway, and the change of country between the desert basins to the east and the Sierra Tarahumara to the southwest.",
   "residentFit": "It suits people whose living comes from orchards, dairying, farm machinery or trade, and who value a full-sized market city with the state capital 103 km away on a four-lane road.",
@@ -304,7 +304,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only; not corrected to a station.",
+    "note": "Temperature and rain are grid only; humidity is corrected to the weather station at Temósachic, about 111 km away.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -521,7 +521,7 @@
     "url": "https://www.imss.gob.mx/directorio?page=261"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with no station correction, and confidence in them is low. The grid is warmer than both nearby weather stations: its January means of 18.8 °C by day and 0.2 °C by night compare with 16.2 °C and −2.5 °C at the closed Cuauhtémoc station (1971–2000), and 15.9 °C and −1.8 °C at Bachíniva, about 56 km northwest (1991–2020). It also shows about 66 frost nights a year where the town station averaged about 102. Real winter nights are therefore probably colder than the charts suggest. Rainfall agrees well with the town station, about 497 mm against 499 mm, but Bachíniva is drier at about 401 mm. SMN lists the town station at 1,935 m, while the published town elevation is 2,060 m. The BSk climate class holds in both the grid and the station data. The hardiness zone, soil pH, risk levels and scores are editorial. The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used. News, hospital, hail, fire-season and flood-death details marked as search results were not read in full.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, and confidence in them is low. Only humidity was corrected, in December 2026, to the weather station at Temósachic, about 111 km away. Temperature and rain are uncorrected, because the town station closed in 2003 and nothing newer stands within 15 km. The grid is warmer than both nearby weather stations: its January means of 18.8 °C by day and 0.2 °C by night compare with 16.2 °C and −2.5 °C at the closed Cuauhtémoc station (1971–2000), and 15.9 °C and −1.8 °C at Bachíniva, about 56 km northwest (1991–2020). It also shows about 66 frost nights a year where the town station averaged about 102. Most of that gap opens after 2012, when the grid’s winter nights jump by about 7 °C and its summer nights by about 5 °C, while Bachíniva’s rise by less than 2 °C. Before 2013 the grid had about 95 frost nights a year, close to the station. Real nights, summer and winter, are therefore probably colder than the charts suggest, and the counts of hot days and warm nights too high. Rainfall agrees well with the town station, about 497 mm against 499 mm, but Bachíniva is drier at about 401 mm. SMN lists the town station at 1,935 m, while the published town elevation is 2,060 m. The BSk climate class holds in both the grid and the station data. The hardiness zone, soil pH, risk levels and scores are editorial. The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used. News, hospital, hail, fire-season and flood-death details marked as search results were not read in full.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. No projection was made for this plain, but for apple growers the direction matters: milder winters mean less chill, and hotter dry springs mean more demand on wells before the July rains.",
    "outlook2100": "National projections run from about 1.3 to 4.8 °C of warming by 2090, with rainfall down by 3 to 15% for the country overall. At the upper end, varieties that need long chill would be hard to keep productive here, though that conclusion is the editor’s and not a published local forecast.",
@@ -544,7 +544,7 @@
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The grid shows about 2.8% more rain than in 1991–2020, while national projections lean drier."
+     "note": "In 1996–2025 the grid shows about 2.8% more rain than in 1991–2020, and the Bachíniva station’s daily log about 1% more. Both are too small to call a trend, and national projections lean drier."
     }
    ],
    "resilienceNote": "Height gives this plain a cooler starting point than the desert to the east, but it does not add water. Growers can answer hail with nets, frost with under-tree irrigation and warm winters with lower-chill varieties. All of those still rest on the aquifer, so its management is the real measure of how well the orchards will last."
@@ -555,7 +555,7 @@
     "title": "Cold nights on a high plain",
     "paragraphs": [
      "Dry air warms and cools quickly, and at 2,060 m there is less of it overhead to hold the day’s heat. In the grid record a winter afternoon is about 18.8 °C warmer than the dawn before it, and a summer afternoon about 15.5 °C warmer. That is why the same place can feel mild at lunch and freeze before sunrise.",
-     "Two weather stations in the district ran colder than the grid. The Cuauhtémoc station, now closed, averaged −2.5 °C on January nights in 1971–2000 and about 102 frost nights a year; its lowest reading was −16 °C, on 30 January 1949 and again on 30 December 1975. Bachíniva, still operating, averaged −1.8 °C in January for 1991–2020.",
+     "Two weather stations in the district ran colder than the grid. The Cuauhtémoc station, now closed, averaged −2.5 °C on January nights in 1971–2000 and about 102 frost nights a year; its lowest reading was −16 °C, on 30 January 1949 and again on 30 December 1975. Bachíniva, still operating, averaged −1.8 °C in January for 1991–2020. The grid was close to both until 2012; its later years are much warmer than anything Bachíniva has measured.",
      "For an apple tree this cold is useful. Buds need a spell of chill before they can open evenly in spring, and apples need more of it than other common fruit trees. The danger comes afterwards: once the blossom is out, one clear, still night can damage it, and half of the station’s last frosts in 1971–2000 came on or after 22 April."
     ]
    },
@@ -580,7 +580,7 @@
   ]
  },
  "history": {
-  "why": "Cuauhtémoc is cold for its latitude because it is high and far from the sea. At 2,060 m on the plains beside the Sierra Madre Occidental, thin dry air heats fast under the sun and loses that heat after dark. Winter nights freeze often enough to give apple trees their rest, and summer nights stay near 15 °C. Rain comes mainly with the monsoon: about 354 mm of the yearly 497 mm falls from July to September. June and October add smaller amounts and the other months are nearly dry, so the orchards are a story of wells as much as weather.",
+  "why": "Cuauhtémoc is cold for its latitude because it is high and far from the sea. At 2,060 m on the plains beside the Sierra Madre Occidental, thin dry air heats fast under the sun and loses that heat after dark. Winter nights freeze often enough to give apple trees their rest, and summer nights drop to about 12 °C at the stations. Rain comes mainly with the monsoon: about 354 mm of the yearly 497 mm falls from July to September. June and October add smaller amounts and the other months are nearly dry, so the orchards are a story of wells as much as weather.",
   "history": [
    "Before the 1920s this was San Antonio de los Arenales, a railway stop with a few shops, in country where Rarámuri and mestizo families lived. The line linked the state capital with the silver mines of Cusihuiriachi, and the station became a shipping point for cattle, crops and ore. The Zuloaga family, whose estate the railway crossed, laid out the first 16 blocks for ranchers, tenant farmers and sharecroppers who needed somewhere to go.",
    "In Canada, Manitoba and Saskatchewan had begun to require attendance at public schools, and conservative Mennonites looked for a country that would leave them alone. They negotiated privileges with President Álvaro Obregón, and on 1 March 1922 the first train left Plum Coulee, Manitoba. By 1925 about 3,200 people from Manitoba and 1,200 from the Swift Current area had come to roughly 930 km² of the Bustillos valley. They laid out street villages like those they had left, some with names already used in Canada and Russia.",
@@ -604,10 +604,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 497 mm a year; June high 31.4 °C, winter afternoons near 19 °C",
+    "claim": "About 497 mm a year in the grid; July afternoons about 30 °C in the grid",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 497.1; warmestMonthHighC 31.4; winter meanHighC 19.5",
+    "quote": "annual precipMm 497.1; warmestMonthHighC 31.4; July highC 29.9; winter meanHighC 19.5",
     "via": "datasheet"
    },
    {
@@ -620,7 +620,7 @@
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 11 days above 35 °C and 13 nights above 20 °C",
+    "claim": "The grid’s 11 days above 35 °C and 13 nights above 20 °C, judged too high against Bachíniva",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "daysAbove35C 10.8; nightsAbove20C 12.8",
@@ -628,10 +628,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Creel grid record: 707 mm a year, July high 27.1 °C",
+    "claim": "Creel record: 707 mm a year, July high 25.5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "creel-mx annual precipMm 707.3; July highC 27.1",
+    "quote": "creel-mx annual precipMm 707.3; July highC 25.5",
     "via": "datasheet"
    },
    {
@@ -1057,6 +1057,114 @@
     "was": "8a equiv.",
     "now": "8a equivalent (estimate)",
     "why": "Labelled as an estimate; −9.7 °C falls in 8a."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and by afternoon the sun has the air near 19 °C",
+    "now": "and by afternoon the sun lifts the air to 16 to 19 °C",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "summer days near 30 °C ripen the fruit",
+    "now": "summer days of 27 to 30 °C ripen the fruit",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "average about 34.8 °C (1991–2020) against about 31.4 °C in the grid record for Cuauhtémoc",
+    "now": "average about 34.8 °C against about 29.8 °C at Bachíniva, the nearest open station on this high ground (both 1991–2020)",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid gives about 11 days a year above 35 °C, and only about 13 nights a year stay above 20 °C. The town station did reach 42 °C on 29 June 1994, so short hot spells happen; a 46 °C reading on 19 May 1996 stands well above the days around it and looks doubtful.",
+    "now": "Days above 35 °C are rare: the station at Bachíniva, about 56 km northwest, has never logged more than 8 in a year since 1991, and nights there almost never stay above 20 °C. The grid’s higher averages, about 11 such days and 13 warm nights, come almost wholly from years after 2012 and are probably too high. The old town station’s readings of 42 °C in June 1994 and 46 °C in May 1996 fall in a run of years that looks faulty.",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The grid gives it about 707 mm of rain a year against 497 mm, and July afternoons near 27.1 °C against 29.9 °C.",
+    "now": "The grid gives it about 707 mm of rain a year, probably too little, against 497 mm here, and July afternoons near 25.5 °C against about 28 °C at the old Cuauhtémoc station.",
+    "why": "The neighbour’s record was corrected as well; its rain stays uncorrected and is probably too low."
+   },
+   {
+    "field": "experience.feel",
+    "was": "In the grid record July afternoons average about 30 °C and nights about 15 °C, and in winter",
+    "now": "At the old town station July afternoons averaged about 28 °C and nights about 13 °C (1971–2000), about 2 °C cooler than in the grid, and in winter",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Sunny afternoons average about 19.5 °C in the grid and dawns about 0.7 °C, though the weather stations of the district ran colder, with January nights near −2 °C.",
+    "now": "At the old town station sunny afternoons averaged about 17 °C and dawns about −2 °C (1971–2000); the grid, at 19.5 °C and 0.7 °C, is probably too warm.",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 24 °C in March to 30 °C in May while",
+    "now": "Afternoons at the old town station climbed from about 21 °C in March to 28 °C in May (24 °C and 30 °C in the grid), while",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with afternoons near 31.4 °C. From July",
+    "now": "with afternoons near 30 °C at the stations and 31.4 °C in the grid. From July",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and nights stay near 15 °C. Hail nets",
+    "now": "and nights drop to about 12 °C at the stations. Hail nets",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons slip from about 28 °C in September to 22.5 °C in November, nights fall from about 13 °C to 4 °C, and the apple",
+    "now": "At the old town station afternoons slipped from about 26 °C in September to 20 °C in November and nights from about 10 °C to near freezing. The apple",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only; not corrected to a station.",
+    "now": "Temperature and rain are grid only; humidity is corrected to the weather station at Temósachic, about 111 km away.",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025 with no station correction, and confidence in them is low.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, and confidence in them is low. Only humidity was corrected, in December 2026, to the weather station at Temósachic, about 111 km away. Temperature and rain are uncorrected, because the town station closed in 2003 and nothing newer stands within 15 km.",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Real winter nights are therefore probably colder than the charts suggest.",
+    "now": "Most of that gap opens after 2012, when the grid’s winter nights jump by about 7 °C and its summer nights by about 5 °C, while Bachíniva’s rise by less than 2 °C. Before 2013 the grid had about 95 frost nights a year, close to the station. Real nights, summer and winter, are therefore probably colder than the charts suggest, and the counts of hot days and warm nights too high.",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "averaged −1.8 °C in January for 1991–2020.",
+    "now": "averaged −1.8 °C in January for 1991–2020. The grid was close to both until 2012; its later years are much warmer than anything Bachíniva has measured.",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "history.why",
+    "was": "and summer nights stay near 15 °C.",
+    "now": "and summer nights drop to about 12 °C at the stations.",
+    "why": "The grid’s temperatures jump after 2012 (summer nights from about 12 to 18 °C, frost nights from about 95 to 29 a year), and Bachíniva, the nearest open station, shows only a small part of that. Station figures now come first."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "The grid shows about 2.8% more rain than in 1991–2020, while national projections lean drier.",
+    "now": "In 1996–2025 the grid shows about 2.8% more rain than in 1991–2020, and the Bachíniva station’s daily log about 1% more. Both are too small to call a trend, and national projections lean drier.",
+    "why": "The grid lost its stations here, so its change needed a check; Bachíniva gives about 404 and 409 mm, computed from its daily file."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "because frost could still strike the blossom in late April at the old town station.",
+    "now": "because frost can still strike the blossom in late April.",
+    "why": "Clumsy wording, and the station was named twice."
    }
   ],
   "removed": [

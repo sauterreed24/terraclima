@@ -13,7 +13,7 @@
   "elevationM": 676,
   "reliefContext": "Xilitla stands at an elevation of about 676 m on the steep eastern slope of the Sierra Gorda, part of the Sierra Madre Oriental. INEGI places the whole municipality in the Huastec karst and counts more than 99% of it as high, rugged sierra, from about 60 m near the lowland rivers to about 2,600 m. La Silleta, a thumb-shaped peak, rises about 10 km west of town.",
   "biome": "Tropical evergreen forest mixed with coffee, citrus and pasture around the town; cooler, wetter mountain forest higher up the slope",
-  "koppen": "Aw",
+  "koppen": "Am",
   "archetypes": [
    "limestone-karst",
    "cloud-forest"
@@ -98,7 +98,7 @@
     "Tender seedlings through the dry months of winter and spring"
    ],
    "orchard": "Coffee and citrus are the municipality’s main crops, and James built his garden among coffee and banana plantations. Winters are too mild for fruit that needs chill, yet rare freezes do reach the trees: the station read about −3 °C on 26 December 1983 and again on 9 January 2010.",
-   "homeGarden": "In the 1 km climate record frost is close to absent, and the coldest night of an average year is about 5 °C, so tropical plants can stay outdoors. By US zone limits that would be roughly 11a, an estimate only. The limits are thin soil, slope and rain: raised or terraced beds, ground cover, and stored water for the drier months of winter and spring.",
+   "homeGarden": "Frost is close to absent in the climate record, and the coldest night of an average year is about 7 °C there and about 6 °C at the station itself, so tropical plants can stay outdoors. By US zone limits that would be roughly 11a, an estimate only. The limits are thin soil, slope and rain: raised or terraced beds, ground cover, and stored water for the drier months of winter and spring.",
    "hardinessZone": "11a equiv."
   },
   "risks": {
@@ -119,13 +119,13 @@
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "The town’s station passed 35 °C on about 13 days a year in 1991–2009 and reached 44 °C on 16 April 1998. A 1 km climate record that runs warmer gives about 27 days, and humid nights near 21 °C bring little relief in summer."
+    "trend": "mixed",
+    "note": "The town’s station passed 35 °C on about 13 days a year in 1991–2009 and reached 44 °C on 16 April 1998. The 1996–2025 climate record, corrected to that station, gives about 8 such days, and its June–August afternoons averaged the same as in 1991–2020. Humid nights near 21 °C bring little relief in summer: about 133 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "Freezes are rare but real. The station fell to about −3 °C on 26 December 1983 and on 9 January 2010, and to about −2 °C on 23 December 1989; the coldest night of an average year is about 5 °C."
+    "note": "Freezes are rare but real. The station fell to about −3 °C on 26 December 1983 and on 9 January 2010, and to about −2 °C on 23 December 1989; the coldest night of an average year is about 6 °C at the station and 7 °C in the climate record."
    },
    "smoke": {
     "level": "low",
@@ -280,7 +280,7 @@
   ]
  },
  "experience": {
-  "feel": "Warm, wet and close. The town’s weather station averaged 2,552 mm of rain a year in 1991–2020, with May and June afternoons near 32 °C and January nights near 13 °C. The climate chart shown for Xilitla is drawn from a 1 km grid that runs warmer and much drier than that gauge, about 1,520 mm, so trust the station for rain.",
+  "feel": "Warm, wet and close. The town’s weather station averaged 2,552 mm of rain a year in 1991–2020, with May and June afternoons near 32 °C and January nights near 13 °C. The 1996–2025 climate record, corrected to that station, agrees: about 2,571 mm of rain a year, with September the wettest month and December the driest.",
   "seasons": {
    "winter": "Mild and the driest part of the year, but not dry: station afternoons average about 24 °C and nights about 14 °C (1991–2020), with about 169 mm of rain from December to February. Rare cold outbreaks can bring a freeze, as in January 2010.",
    "spring": "Heat builds before the rains. Station afternoons climb from about 28 °C in March to about 32 °C in May, with occasional readings above 40 °C, while rain rises from about 70 mm in March to about 171 mm in May.",
@@ -312,9 +312,9 @@
     "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00024105.csv"
    },
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the town station (generated climate record)",
     "kind": "daymet",
-    "note": "About 1,517 mm a year at the grid cell; far drier than the station from 2011 onward.",
+    "note": "About 2,571 mm a year after correction to SMN station 24105; the uncorrected grid was far drier than the station from 2012 onward.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -480,7 +480,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Las_Pozas,_Xilitla_(7159081639).jpg"
    }
   ],
-  "confidenceNotes": "The displayed climate record and the town’s gauge disagree on rain, and the text follows the gauge. The SMN station in Xilitla averaged 2,552 mm a year in 1991–2020 and about 2,320 mm in the ten complete years of record between 2011 and 2025. The Daymet 1 km record matches the gauge within 2% over their 20 shared years, yet its 1996–2025 mean is only about 1,517 mm, so the grid must turn much drier after 2010; NOAA’s copy of the station ends in December 2010, the likely reason. The grid also runs warmer, by about 1.7 °C on winter and spring afternoons. The Köppen code Aw is computed from the grid and sits on two boundaries: January’s mean is about 18.2 °C, just above the tropical limit, and with the station’s rain the code would be Am, while Wikipedia describes a humid subtropical climate bordering monsoon. The heat-day count uses 1991–2009 daily readings. INEGI’s figures cover the municipality, not the town, and the presence of cloud forest higher up is inferred from regional descriptions of middle elevations. Soil pH, hardiness equivalent, cost figure, risk levels and scores are editorial. Items marked as search results were not opened.",
+  "confidenceNotes": "Climate figures come from the town’s SMN station (24105) where it is named, and otherwise from the Daymet 1 km record for 1996–2025, which is corrected to that station over 31 overlapping years. The grid followed the gauge closely up to 2011. It then fell to about a quarter of its rain, while the gauge and nine others within 27 km stayed as wet as before, and its afternoons ran about 3 °C too warm; NOAA’s copy of the station ends in December 2010, the likely reason. The corrected record gives about 2,571 mm a year, against 2,552 mm in the station’s 1991–2020 normals and about 2,320 mm in its ten complete years between 2011 and 2025. What stays uncertain: only nine of those later years could be used for the rain correction, so the recent total may be somewhat high, and humidity comes from Matlapa, about 20 km away and some 540 m lower. The Köppen code Am, tropical monsoon, is computed from the corrected record; January’s mean of about 18.1 °C is only just above the tropical limit, and Wikipedia describes a humid subtropical climate bordering monsoon. The station’s heat-day count uses 1991–2009 daily readings. INEGI’s figures cover the municipality, not the town, and the presence of cloud forest higher up is inferred from regional descriptions of middle elevations. Soil pH, hardiness equivalent, cost figure, risk levels and scores are editorial. Items marked as search results were not opened.",
   "climateChange": {
    "outlook2050": "No projection made for Xilitla itself is used here. In general, warming lifts the height at which cloud forms, so forest that depends on cloud is squeezed towards the summits. For the town the practical question is heat: spring already brings readings above 40 °C in some years.",
    "outlook2100": "Later in the century the pressure falls hardest on the mountain forest above the town, which has only a limited height of slope left to climb. Cloud forest research also expects hurricanes that intensify quickly to become more frequent, a concern where storm rain already triggers slides.",
@@ -498,7 +498,7 @@
     {
      "variable": "Year-to-year rainfall",
      "direction": "mixed",
-     "note": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023, with no clear one-way trend read here."
+     "note": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023. The corrected record averages about 6% less rain in 1996–2025 than in 1991–2020, partly because 1991 to 1993 were very wet, so no clear one-way trend is read here."
     }
    ],
    "resilienceNote": "The slope still gathers more rain than the country on either side, which is an advantage in a warming region. In the editor’s reading the weak points are access and storage: limestone drains fast, few roads lead out, and one storm can close them."
@@ -538,7 +538,7 @@
   "immersive": "Water sets the pace in Xilitla. From June to October the gauge in town collects about three-quarters of the year’s 2,552 mm (1991–2020), and springs and streams feed the pools and waterfalls outside town. The heat never fully leaves at this height; summer nights average about 21 °C. The sixteenth-century convent was built to serve as a fortress as well as a church, and at Las Pozas concrete columns shaped like plants stand among real ones. By March the rain has thinned to a few days a week, the air is hot, and people in some hill villages are watching their springs.",
   "feel": "Steep, green and humid, with limestone under everything. Streets climb and drop, and from June to August rain falls on about half the days. Outside the town the land breaks into small villages, coffee and citrus groves, pasture and forest, linked by narrow, winding roads.",
   "seasons": {
-   "winter": "The gentlest season for heat. Station afternoons average about 24 °C and nights about 14 °C (1991–2020), with rain on about nine days a month in January and February. Cold outbreaks are short, though the gauge fell below freezing in 1983, 1989 and 2010.",
+   "winter": "The gentlest season for heat. Station afternoons average about 24 °C and nights about 14 °C (1991–2020), with rain on about nine days a month in January and February. Cold outbreaks are short, though the station fell below freezing in 1983, 1989 and 2010.",
    "spring": "Hotter each month, from March afternoons near 28 °C to about 32 °C in May. Rain is on the way but uneven, and dry-season water shortages bite hardest in outlying villages. The station’s record of 44 °C came in April 1998.",
    "summer": "The rains take over. June to August brings about 1,100 mm at the station, with afternoons near 31 °C, nights near 21 °C and rain on about half the days. Waterfalls run full, and paths and roads turn slick.",
    "autumn": "The wettest and riskiest stretch, then relief. September averages about 515 mm and October about 320 mm, and slides or floods are most likely now. By November the average falls to about 101 mm and afternoons to about 26 °C. Xantolo, the Huasteca’s festival for the dead, closes October."
@@ -681,10 +681,10 @@
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 27 days a year above 35 °C in the 1 km record",
+    "claim": "About 8 days a year above 35 °C and 133 nights above 20 °C; coldest night about 7 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual daysAbove35C 27; coldestNightOfAnAverageYearC 5.4",
+    "quote": "annual daysAbove35C 7.8; nightsAbove20C 132.9; coldestNightOfAnAverageYearC 7.1",
     "via": "datasheet"
    },
    {
@@ -944,6 +944,84 @@
     "was": "small local fires, apparently about 3.5 ha burned in the municipality in 2005–2011, and",
     "now": "small local fires and",
     "why": "Repeated the wildfire note with an extra hedge."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Aw",
+    "now": "Am",
+    "why": "Computed from the corrected record: the driest month brings about 39 mm, but 2,571 mm a year is enough for monsoon forest climate. The old Aw came from the grid’s lost rain."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "In the 1 km climate record frost is close to absent, and the coldest night of an average year is about 5 °C,",
+    "now": "Frost is close to absent in the climate record, and the coldest night of an average year is about 7 °C there and about 6 °C at the station itself,",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "A 1 km climate record that runs warmer gives about 27 days, and humid nights near 21 °C bring little relief in summer.",
+    "now": "The 1996–2025 climate record, corrected to that station, gives about 8 such days. Humid nights near 21 °C bring little relief in summer: about 133 nights a year stay above 20 °C.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the coldest night of an average year is about 5 °C.",
+    "now": "the coldest night of an average year is about 6 °C at the station and 7 °C in the climate record.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "experience.feel",
+    "was": "The climate chart shown for Xilitla is drawn from a 1 km grid that runs warmer and much drier than that gauge, about 1,520 mm, so trust the station for rain.",
+    "now": "The 1996–2025 climate record, corrected to that station, agrees: about 2,571 mm of rain a year, with September the wettest month and December the driest.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "profile.citations[3].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, corrected to the town station (generated climate record)",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "profile.citations[3].note",
+    "was": "About 1,517 mm a year at the grid cell; far drier than the station from 2011 onward.",
+    "now": "About 2,571 mm a year after correction to SMN station 24105; the uncorrected grid was far drier than the station from 2012 onward.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The displayed climate record and the town’s gauge disagree on rain, and the text follows the gauge. The SMN station in Xilitla averaged 2,552 mm a year in 1991–2020 and about 2,320 mm in the ten complete years of record between 2011 and 2025. The Daymet 1 km record matches the gauge within 2% over their 20 shared years, yet its 1996–2025 mean is only about 1,517 mm, so the grid must turn much drier after 2010; NOAA’s copy of the station ends in December 2010, the likely reason. The grid also runs warmer, by about 1.7 °C on winter and spring afternoons. The Köppen code Aw is computed from the grid and sits on two boundaries: January’s mean is about 18.2 °C, just above the tropical limit, and with the station’s rain the code would be Am, while Wikipedia describes a humid subtropical climate bordering monsoon.",
+    "now": "Climate figures come from the town’s SMN station (24105) where it is named, and otherwise from the Daymet 1 km record for 1996–2025, which is corrected to that station over 31 overlapping years. The grid followed the gauge closely up to 2011. It then fell to about a quarter of its rain, while the gauge and nine others within 27 km stayed as wet as before, and its afternoons ran about 3 °C too warm; NOAA’s copy of the station ends in December 2010, the likely reason. The corrected record gives about 2,571 mm a year, against 2,552 mm in the station’s 1991–2020 normals and about 2,320 mm in its ten complete years between 2011 and 2025. What stays uncertain: only nine of those later years could be used for the rain correction, so the recent total may be somewhat high, and humidity comes from Matlapa, about 20 km away and some 540 m lower. The Köppen code Am, tropical monsoon, is computed from the corrected record; January’s mean of about 18.1 °C is only just above the tropical limit, and Wikipedia describes a humid subtropical climate bordering monsoon.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The heat-day count uses 1991–2009 daily readings.",
+    "now": "The station’s heat-day count uses 1991–2009 daily readings.",
+    "why": "The record was corrected to the town’s own station (SMN 24105): after 2011 the grid had fallen to a quarter of its rain and its afternoons ran about 3 °C too warm, while the gauge and nine others nearby stayed as wet as before."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The corrected record shows no change in June–August afternoons between 1991–2020 and 1996–2025, and the station had fewer days above 35 °C after 2010 than before."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "gives about 8 such days. Humid",
+    "now": "gives about 8 such days, and its June–August afternoons averaged the same as in 1991–2020. Humid",
+    "why": "States why the trend is mixed; the datasheet gives a change of 0 °C."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "though the gauge fell below freezing",
+    "now": "though the station fell below freezing",
+    "why": "A rain gauge does not measure temperature."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023, with no clear one-way trend read here.",
+    "now": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023. The corrected record averages about 6% less rain in 1996–2025 than in 1991–2020, partly because 1991 to 1993 were very wet, so no clear one-way trend is read here.",
+    "why": "The text left out the 5.7% fall in the corrected record; the station’s daily file gives 3,597, 3,176 and 3,482 mm for 1991 to 1993."
    }
   ],
   "removed": [

@@ -22,9 +22,9 @@
    "elevation-lapse-rate",
    "cold-air-drainage"
   ],
-  "summaryShort": "Mexico’s highest state capital, about 400 m above Mexico City: bright winter afternoons near 21 °C, frosty dawns on the valley floor, and cool, wet summers under a volcano.",
-  "summaryImmersive": "In January an afternoon in Toluca can pass 20 °C and the next dawn can bring frost. The city lies at about 2,660 m, about 57 km west-southwest of Mexico City and roughly 400 m higher, behind the forested Sierra de las Cruces. It is a separate city, the capital of the State of Mexico, with its own valley, river and industries. The gridded record puts May, the warmest month, near 25 °C by day, and about 824 mm of rain falls in a year, most of it from June to September. Frost depends on where you stand: the observatory west of town averages just below freezing on January nights, while a station in the city averages about 5.6 °C warmer. The trade-offs are winter air pollution, flooding on the low ground by the Lerma River, and a shrinking aquifer.",
-  "whyDistinct": "Height does most of the work: at 19° north, an elevation of about 2,660 m keeps even May afternoons near 25 °C. The valley does the rest. Dry-season air is thin and dry, so the ground loses heat quickly after sunset, and mountains to the east and southwest enclose the basin. National weather service normals for 1991–2020 show January nights averaging −0.5 °C at the Toluca observatory and −0.3 °C at Calixtlahuaca, but 2.9 °C at San Francisco Tlalcilalcalpan, which is higher than both. A slope or a city street can therefore be milder than lower open ground. That cold air pools here is our reading of those stations, not a direct measurement.",
+  "summaryShort": "Mexico’s highest state capital, about 400 m above Mexico City: bright winter afternoons near 20 °C, frosty dawns on the valley floor, and cool, wet summers under a volcano.",
+  "summaryImmersive": "In January an afternoon in Toluca can pass 20 °C and the next dawn can bring frost. The city lies at about 2,660 m, about 57 km west-southwest of Mexico City and roughly 400 m higher, behind the forested Sierra de las Cruces. It is a separate city, the capital of the State of Mexico, with its own valley, river and industries. April and May, the warmest months, average near 24 °C by day, and about 824 mm of rain falls in a year, most of it from June to September. Frost depends on where you stand: the observatory west of town averages just below freezing on January nights, while the university’s station in the city averages about 5.6 °C warmer. The trade-offs are winter air pollution, flooding on the low ground by the Lerma River, and a shrinking aquifer.",
+  "whyDistinct": "Height does most of the work: at 19° north, an elevation of about 2,660 m keeps even May afternoons near 24 °C. The valley does the rest. Dry-season air is thin and dry, so the ground loses heat quickly after sunset, and mountains to the east and southwest enclose the basin. National weather service normals for 1991–2020 show January nights averaging −0.5 °C at the Toluca observatory and −0.3 °C at Calixtlahuaca, but 2.9 °C at San Francisco Tlalcilalcalpan, which is higher than both. A slope or a city street can therefore be milder than lower open ground. That cold air pools here is our reading of those stations, not a direct measurement.",
   "climate": {
    "tempHighC": [
     19.8,
@@ -98,7 +98,7 @@
    ],
    "annualPrecipMm": 820,
    "frostFreeDays": 200,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "9a equiv. (estimate)",
    "diurnalSummerC": 12,
    "diurnalWinterC": 20
   },
@@ -114,7 +114,7 @@
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "9a equiv. (estimate)",
    "growsWell": [
     "Maize",
     "Potatoes",
@@ -125,10 +125,10 @@
    "tricky": [
     "Frost-tender plants on open ground, where frost comes mainly from October to April",
     "Potatoes in the wet season, because late blight is long established in this valley",
-    "Heat-loving crops, since no month averages much above 25 °C by day"
+    "Heat-loving crops, since no month averages much above 24 °C by day"
    ],
    "orchard": "No source consulted here describes commercial orchards around Toluca, so none is claimed. Anyone trying fruit trees should plan around late frost: in the observatory’s daily record the last freeze of spring came as early as 1 March and, in most years, by mid-April.",
-   "homeGarden": "Cool-season vegetables suit the long, mild days. The grid gives about 1,600 growing degree days (base 10 °C), which is little heat for melons or long-season peppers. Water is needed through a dry spell that averages about 70 days, and tender plants need cover on winter nights. The hardiness zone is an estimate; open ground near the observatory is colder than the grid suggests."
+   "homeGarden": "Cool-season vegetables suit the long, mild days. The year brings about 1,300 growing degree days (base 10 °C), which is very little heat for melons or long-season peppers. The Nueva Oxtotitlán station in the city has a median of about 230 frost-free days (1996–2025), and tender plants need cover on winter nights. Water is needed through a dry spell that averages about 70 days. The hardiness zone, 9a, is an estimate; open ground near the observatory is colder still."
   },
   "risks": {
    "wildfire": {
@@ -149,12 +149,12 @@
    "extremeHeat": {
     "level": "very-low",
     "trend": "worsening",
-    "note": "The grid shows no days above 35 °C in an average year, and May afternoons average near 25 °C. The observatory’s one outlying maximum in its 1991–2020 normals is 37.4 °C, on 30 April 2003."
+    "note": "The record shows no days above 35 °C in an average year, and May afternoons average near 24 °C. The observatory’s one outlying maximum in its 1991–2020 normals is 37.4 °C, on 30 April 2003."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving",
-    "note": "The observatory froze on about 77 mornings a year in 1991–2020 and fell to −10.6 °C on 12 January 1997. The 1 km grid is milder, at about 18.5 frost nights a year, so the danger depends on the site."
+    "trend": "stable",
+    "note": "The observatory froze on about 77 mornings a year in 1991–2020 and fell to −10.6 °C on 12 January 1997. The Nueva Oxtotitlán station in the city has about 55 frost nights a year (1996–2025), so the danger depends on the site but is real in town too."
    },
    "smoke": {
     "level": "elevated",
@@ -185,12 +185,12 @@
    {
     "placeId": "cuernavaca-mx",
     "label": "Cuernavaca",
-    "note": "About 61 km southeast, at an elevation of about 1,510 m: May afternoons near 31 °C, January nights near 10 °C, and almost no frost in the gridded record."
+    "note": "About 61 km southeast, at an elevation of about 1,510 m: May afternoons near 31 °C, January nights near 12 °C, and almost no frost in the gridded record."
    },
    {
     "placeId": "valle-de-bravo-mx",
     "label": "Valle de Bravo",
-    "note": "About 52 km west-southwest, on a reservoir at an elevation of about 1,820 m: January nights near 7 °C and May afternoons near 29 °C, about 4 °C warmer than Toluca’s."
+    "note": "About 52 km west-southwest, on a reservoir at an elevation of about 1,820 m: January nights near 7 °C and May afternoons near 29 °C, about 7 °C and nearly 6 °C warmer than Toluca’s."
    }
   ],
   "scores": {
@@ -307,12 +307,12 @@
   ]
  },
  "experience": {
-  "feel": "Cool, bright and thin-aired. Sunlit afternoons run from about 20 °C in December to 25 °C in May, but the temperature drops about 19 °C between a winter afternoon and the following dawn. From June to September rain falls on most days at the observatory, about 637 mm in all on the grid.",
+  "feel": "Cool, bright and thin-aired. Sunlit afternoons run from about 20 °C in December and January to 24 °C in April and May, but the temperature drops about 19 °C between a winter afternoon and the following dawn. From June to September rain falls on most days at the observatory, about 637 mm in all on the grid.",
   "seasons": {
-   "winter": "Dry and sunny, with afternoons near 21 °C and only about 20 mm of rain in three months. Nights average about 2 °C on the grid, but close to freezing at the observatory, where January brings frost on about 22 mornings.",
-   "spring": "The warmest season, with afternoons near 25 °C and nights near 6.5 °C. March is still dry, at about 10 mm; storms build through May, which brings about 68 mm.",
-   "summer": "Cool and wet: about 485 mm of rain in three months, afternoons near 22 °C and nights near 9 °C. The observatory counts rain on about 24 days in July.",
-   "autumn": "September is still a rainy month, at about 152 mm, but November brings only about 13 mm. Afternoons stay near 22 °C while nights fall from about 9 °C to 4 °C, and frost returns to open ground, often in late October."
+   "winter": "Dry and sunny, with afternoons near 20 °C and only about 20 mm of rain in three months. Nights average about 1 °C, and January nights sit close to freezing; at the observatory that month brings frost on about 22 mornings.",
+   "spring": "The warmest season, with afternoons near 24 °C and nights near 5 °C. March is still dry, at about 10 mm; storms build through May, which brings about 68 mm.",
+   "summer": "Cool and wet: about 485 mm of rain in three months, afternoons near 22 °C and nights near 8 °C. The observatory counts rain on about 24 days in July.",
+   "autumn": "September is still a rainy month, at about 152 mm, but November brings only about 13 mm. Afternoons stay near 21 °C while nights fall from about 8 °C to 4 °C, and frost returns to open ground, often in late October."
   },
   "travelerFit": "Come for the stained glass of the Cosmovitral, the arcades, the ruins at Calixtlahuaca and Teotenango, and the sight of the Nevado de Toluca above the city; its crater was still reported closed to visitors in mid-2026, so check its status. Allow time to adjust to the altitude, and pack for a cold evening after a warm afternoon.",
   "residentFit": "It suits people who work in industry, government or at the state university, or who travel to Mexico City by train, and who prefer cool nights to warm ones. Check heating, water supply and flood history before choosing a home.",
@@ -324,7 +324,7 @@
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Grid only, not yet checked against a station; low confidence."
+    "note": "Temperature corrected (1991–2012 and 2013–2025 separately) to SMN station 15211 Nueva Oxtotitlán, 3.7 km away, 26 overlapping years. Rain left as it was: its mean agrees with that gauge within 5%."
    },
    {
     "label": "SMN — Normales climatológicas 1991–2020, station 15126 Toluca (Obs)",
@@ -541,22 +541,28 @@
     "label": "Wikipedia (Spanish) — San Mateo Atenco (2020 population)",
     "kind": "other",
     "url": "https://es.wikipedia.org/wiki/San_Mateo_Atenco"
+   },
+   {
+    "label": "SMN — Daily record, station 15211 Nueva Oxtotitlán (Toluca)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15211.txt",
+    "note": "At 2,695 m, 3.7 km west of the city point: about 55 frost nights a year and a median of about 230 frost-free days, counted for 1996–2025; the record has gaps."
    }
   ],
-  "confidenceNotes": "The climate record is a 1 km Daymet grid for 1996–2025 that has not been validated against a station, and its confidence is rated low. It is milder at night than open ground: about 18.5 frost nights a year against about 77 counted in the Toluca observatory’s 1991–2020 daily record, which has gaps. Stations also disagree on rain, from about 629 mm a year at the observatory to 839 mm at Calixtlahuaca and 1,042 mm at the university station, against 824 mm on the grid; siting, local storms and missing days may all contribute. The Köppen code Cwb follows from the grid. The hardiness zone is an estimate from the grid’s coldest night of an average year (−2.9 °C); the observatory’s mean annual minimum, near −7 °C, would put open ground about a zone colder. The atlas has no separate entry for Mexico City, so searches for the capital may lead here. Local news events, hospital details and the crater’s closure in 2026 rest on search results rather than opened pages, and risk levels, soil pH and scores are editorial.",
+  "confidenceNotes": "The climate record is a 1 km Daymet grid for 1996–2025. Its temperatures were corrected in December 2026 to the SMN station Nueva Oxtotitlán (15211), in the city 3.7 km from the point: the grid had turned about 1.5 °C too warm after 2012, as it did at 28 stations within 30 km. Averages are now rated high in confidence, but frost is still understated, because a monthly correction does not catch the coldest nights. The chart shows about 31 frost nights and 266 frost-free days; the station itself has about 55 nights at 0 °C or below and a median frost-free season of about 230 days, and the observatory’s 1991–2020 daily record, which has gaps, gives about 77 freezing mornings. Use the station figures for planting. Rain was not changed, since its thirty-year mean agrees with the same gauge within 5%. Other stations disagree on rain, from about 629 mm a year at the observatory to 839 mm at Calixtlahuaca and 1,042 mm at the university station, against 824 mm in the record; siting, local storms and missing days may all contribute. The Köppen code Cwb is unchanged. The hardiness zone, 9a, is an estimate: the coldest night of an average year is about −3.9 °C in the record, on the 9a/9b line, and about −5 °C at Nueva Oxtotitlán; near the observatory, at about −7 °C, open ground would be about a zone colder. The atlas has no separate entry for Mexico City, so searches for the capital may lead here. Local news events, hospital details and the crater’s closure in 2026 rest on search results rather than opened pages, and risk levels, soil pH and scores are editorial.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for Toluca was opened, so no future temperature is given here. If the recent direction holds, frost would become less frequent and summer afternoons a little warmer, while altitude would still keep the city far cooler than lowland Mexico.",
+   "outlook2050": "No downscaled projection for Toluca was opened, so no future temperature is given here. The record shows only a slight warming of summer afternoons so far. Further warming would make frost less frequent, while altitude would still keep the city far cooler than lowland Mexico.",
    "outlook2100": "The larger open question is water. The valley has already lost springs, marshes and river flow to pumping and to transfers toward Mexico City, and hotter dry seasons would add to demand. How rainfall will change is not projected here.",
    "keyShifts": [
     {
      "variable": "Summer afternoon temperature",
      "direction": "up",
-     "note": "June–August afternoons in 1996–2025 averaged about 0.5 °C warmer than in 1991–2020 on the grid."
+     "note": "June–August afternoons in 1996–2025 averaged about 0.3 °C warmer than in 1991–2020 in the corrected record."
     },
     {
      "variable": "January night temperature",
-     "direction": "up",
-     "note": "January nights averaged about 0.4 °C warmer over the same comparison."
+     "direction": "mixed",
+     "note": "No clear change: January nights averaged within about 0.1 °C of 1991–2020 over the same comparison."
     },
     {
      "variable": "Groundwater and wetlands",
@@ -580,8 +586,8 @@
     "id": "frost-by-address",
     "title": "Frost depends on the address",
     "paragraphs": [
-     "The gridded record averages the valley into 1 km squares and gives January nights near 1.7 °C and about 18.5 frost nights a year. The observatory, about 6 km west of the centre, tells a colder story: its 1991–2020 normal for January nights is −0.5 °C, and its daily record for those years shows about 77 freezing mornings a year, about 22 of them in January.",
-     "The city’s own station, at the state university, averages 5.1 °C on January nights. San Francisco Tlalcilalcalpan, about 12 km west and higher than the observatory, averages 2.9 °C, while Calixtlahuaca, lower and to the north, averages −0.3 °C. Height alone cannot explain that order. Cold air settling on open ground and heat held by buildings are the likely reasons, though no study of them was opened.",
+     "The Nueva Oxtotitlán station, in the city about 4 km west of the centre, averages about 0 °C on January nights and has about 55 frost nights a year (1996–2025). The chart here follows its averages but shows only about 31 frost nights, too few. The observatory, about 6 km west of the centre, is colder still: its 1991–2020 normal for January nights is −0.5 °C, and its daily record for those years shows about 77 freezing mornings a year, about 22 of them in January.",
+     "Other sites do not follow height. The state university’s station, also in the city, averages 5.1 °C on January nights. San Francisco Tlalcilalcalpan, about 12 km west and higher than the observatory, averages 2.9 °C, while Calixtlahuaca, lower and to the north, averages −0.3 °C. Cold air settling on open ground and heat held by buildings are the likely reasons, though no study of them was opened.",
      "For a gardener the dates matter as much as the averages. In the years with a nearly complete daily record between 1991 and 2020, the observatory’s last spring freeze typically fell around the start of April and its first autumn freeze in the second half of October. Snow is another matter: the last officially recorded snowfall in the city was on 10 January 1967."
     ]
    },
@@ -597,7 +603,7 @@
   ]
  },
  "history": {
-  "why": "At about 2,660 m, Toluca has a tropical latitude and a cool climate. Afternoons range only from about 20 °C in December to 25 °C in May on the gridded record, while the daily swing in winter is about 19 °C. Rain follows the calendar: about 637 of the year’s 824 mm falls from June to September, and the longest dry spell averages about 70 days. The Sierra de las Cruces separates this valley from Mexico City’s, and the Nevado de Toluca stands over it to the south-southwest. On still winter nights the open valley floor frosts while parts of the city do not. Factories and traffic add polluted air to the same enclosed basin.",
+  "why": "At about 2,660 m, Toluca has a tropical latitude and a cool climate. Afternoons range only from about 20 °C in December and January to 24 °C in April and May, while the daily swing in winter is about 19 °C. Rain follows the calendar: about 637 of the year’s 824 mm falls from June to September, and the longest dry spell averages about 70 days. The Sierra de las Cruces separates this valley from Mexico City’s, and the Nevado de Toluca stands over it to the south-southwest. On still winter nights the open valley floor frosts harder than parts of the city do. Factories and traffic add polluted air to the same enclosed basin.",
   "history": [
    "Speakers of Matlatzinca, Otomí, Mazahua and Nahuatl shared this valley before the Aztec conquest, and the city now called Calixtlahuaca ruled much of it. The Aztec ruler Axayácatl took the valley in the 1470s. One account says a slingshot wound to his leg, received in the fighting, never fully healed. He stripped Calixtlahuaca of its power and made Tollocan the provincial capital, which collected tribute in maize, cloth and warriors’ costumes. In 1476 or 1477 his army lost badly to the Purépecha on the valley’s western edge.",
    "Gonzalo de Sandoval took the valley for Spain in 1521 with Otomí allies, and the lands around Toluca entered the grant made to Hernán Cortés. Franciscan friars began work here in 1524; one of them, Andrés de Castro, learned Matlatzinca. In colonial times the town first earned its living from smoked and cured meats, chorizo above all. Spain confirmed Toluca as a city in 1799, and in October 1810 Miguel Hidalgo passed through on his way to the Battle of Monte de las Cruces, in the mountains to the east.",
@@ -644,10 +650,10 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "May averages near 25 °C by day and a year brings about 824 mm",
+    "claim": "April and May average near 24 °C by day and a year brings about 824 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual.precipMm 824.2; warmestMonthHighC 25.1",
+    "quote": "annual.precipMm 824.2; warmestMonthHighC 23.9; frostDays 31",
     "via": "datasheet"
    },
    {
@@ -825,6 +831,14 @@
     "sourceUrl": "https://es.wikipedia.org/wiki/Zinacantepec",
     "quote": "Según el censo de 2020 su población ronda los 203,872 habitantes",
     "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Nueva Oxtotitlán: about 55 frost nights and a median of 230 frost-free days a year (counted from the daily minimums, 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15211.txt",
+    "quote": "NOMBRE : NUEVA OXTOTITLAN MUNICIPIO : TOLUCA",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -983,6 +997,228 @@
     "was": "1 cm in January and December",
     "now": "0 in every month",
     "why": "The last officially recorded snowfall in the city was on 10 January 1967; the old values had no source."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "near 21 °C",
+    "now": "near 20 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The gridded record puts May, the warmest month, near 25 °C by day,",
+    "now": "April and May, the warmest months, average near 24 °C by day,",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "while a station in the city averages about 5.6 °C warmer.",
+    "now": "while the university’s station in the city averages about 5.6 °C warmer.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "May afternoons near 25 °C",
+    "now": "May afternoons near 24 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equiv.",
+    "now": "9a equiv. (estimate)",
+    "why": "The corrected coldest night of an average year, −3.9 °C, is on the 9a/9b line, and station 15211 averages about −5.1 °C, which is 9a."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9b equiv.",
+    "now": "9a equiv. (estimate)",
+    "why": "Same value as the climate field."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "25 °C",
+    "now": "24 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The grid gives about 1,600 growing degree days (base 10 °C), which is little heat",
+    "now": "The year brings about 1,300 growing degree days (base 10 °C), which is very little heat",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Water is needed",
+    "now": "The Nueva Oxtotitlán station in the city has a median of about 230 frost-free days (1996–2025), and tender plants need cover on winter nights. Water is needed",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 70 days, and tender plants need cover on winter nights.",
+    "now": "about 70 days.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is an estimate; open ground near the observatory is colder than the grid suggests.",
+    "now": "The hardiness zone, 9a, is an estimate; open ground near the observatory is colder still.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid shows no days above 35 °C in an average year, and May afternoons average near 25 °C.",
+    "now": "The record shows no days above 35 °C in an average year, and May afternoons average near 24 °C.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The 1 km grid is milder, at about 18.5 frost nights a year, so the danger depends on the site.",
+    "now": "The Nueva Oxtotitlán station in the city has about 55 frost nights a year (1996–2025), so the danger depends on the site but is real in town too.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012. Station 15211 has about 55 frost nights a year (54 in our count of 22 years, 1996–2025) and a median frost-free season of 230 days, against 31 and 266 in the corrected grid."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The warming of January nights came from a fault in the grid; in the corrected record it is about 0.1 °C."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "January nights near 10 °C",
+    "now": "January nights near 12 °C",
+    "why": "The Cuernavaca record was corrected in December 2026."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 4 °C warmer than Toluca’s",
+    "now": "between 5 °C and 6 °C warmer than Toluca’s",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.feel",
+    "was": "to 25 °C in May",
+    "now": "to 24 °C in May",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "afternoons near 21 °C",
+    "now": "afternoons near 20 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Nights average about 2 °C on the grid, but close to freezing at the observatory, where January brings frost on about 22 mornings.",
+    "now": "Nights average about 1 °C, and January nights sit close to freezing; at the observatory that month brings frost on about 22 mornings.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "afternoons near 25 °C and nights near 6.5 °C",
+    "now": "afternoons near 24 °C and nights near 5 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights near 9 °C",
+    "now": "nights near 8 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons stay near 22 °C while nights fall from about 9 °C to 4 °C",
+    "now": "Afternoons stay near 21 °C while nights fall from about 8 °C to 4 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not yet checked against a station; low confidence.",
+    "now": "Temperature corrected (1991–2012 and 2013–2025 separately) to SMN station 15211 Nueva Oxtotitlán, 3.7 km away, 26 overlapping years. Rain left as it was: its mean agrees with that gauge within 5%.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The climate record is a 1 km Daymet grid for 1996–2025 that has not been validated against a station, and its confidence is rated low. It is milder at night than open ground: about 18.5 frost nights a year against about 77 counted in the Toluca observatory’s 1991–2020 daily record, which has gaps. Stations also disagree on rain, from about 629 mm a year at the observatory to 839 mm at Calixtlahuaca and 1,042 mm at the university station, against 824 mm on the grid; siting, local storms and missing days may all contribute. The Köppen code Cwb follows from the grid. The hardiness zone is an estimate from the grid’s coldest night of an average year (−2.9 °C); the observatory’s mean annual minimum, near −7 °C, would put open ground about a zone colder. The atlas has no separate entry for Mexico City, so searches for the capital may lead here. Local news events, hospital details and the crater’s closure in 2026 rest on search results rather than opened pages, and risk levels, soil pH and scores are editorial.",
+    "now": "The climate record is a 1 km Daymet grid for 1996–2025. Its temperatures were corrected in December 2026 to the SMN station Nueva Oxtotitlán (15211), in the city 3.7 km from the point: the grid had turned about 1.5 °C too warm after 2012, as it did at 28 stations within 30 km. Averages are now rated high in confidence, but frost is still understated, because a monthly correction does not catch the coldest nights. The chart shows about 31 frost nights and 266 frost-free days; the station itself has about 55 nights at 0 °C or below and a median frost-free season of about 230 days, and the observatory’s 1991–2020 daily record, which has gaps, gives about 77 freezing mornings. Use the station figures for planting. Rain was not changed, since its thirty-year mean agrees with the same gauge within 5%. Other stations disagree on rain, from about 629 mm a year at the observatory to 839 mm at Calixtlahuaca and 1,042 mm at the university station, against 824 mm in the record; siting, local storms and missing days may all contribute. The Köppen code Cwb is unchanged. The hardiness zone, 9a, is an estimate: the coldest night of an average year is about −3.9 °C in the record, on the 9a/9b line, and about −5 °C at Nueva Oxtotitlán; near the observatory, at about −7 °C, open ground would be about a zone colder. The atlas has no separate entry for Mexico City, so searches for the capital may lead here. Local news events, hospital details and the crater’s closure in 2026 rest on search results rather than opened pages, and risk levels, soil pH and scores are editorial.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "If the recent direction holds, frost would become less frequent and summer afternoons a little warmer, while altitude",
+    "now": "The record shows only a slight warming of summer afternoons so far. Further warming would make frost less frequent, while altitude",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.5 °C warmer than in 1991–2020 on the grid.",
+    "now": "about 0.3 °C warmer than in 1991–2020 in the corrected record.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January nights averaged about 0.4 °C warmer over the same comparison.",
+    "now": "No clear change: January nights averaged within about 0.1 °C of 1991–2020 over the same comparison.",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The gridded record averages the valley into 1 km squares and gives January nights near 1.7 °C and about 18.5 frost nights a year. The observatory, about 6 km west of the centre, tells a colder story:",
+    "now": "The Nueva Oxtotitlán station, in the city about 4 km west of the centre, averages about 0 °C on January nights and has about 55 frost nights a year (1996–2025). The chart here follows its averages but shows only about 31 frost nights, too few. The observatory, about 6 km west of the centre, is colder still:",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012. Station 15211 has about 55 frost nights a year (54 in our count of 22 years, 1996–2025) and a median frost-free season of 230 days, against 31 and 266 in the corrected grid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The city’s own station, at the state university, averages 5.1 °C",
+    "now": "Other sites are milder. The state university’s station, also in the city, averages 5.1 °C",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "from about 20 °C in December to 25 °C in May on the gridded record",
+    "now": "from about 20 °C in December to 24 °C in May",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "frosts while parts of the city do not",
+    "now": "frosts harder than parts of the city do",
+    "why": "Temperatures were corrected in December 2026 to SMN station 15211 Nueva Oxtotitlán, in the city 3.7 km from the point. The grid had turned about 1.5 °C too warm after 2012."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "between 5 °C and 6 °C warmer than Toluca’s.",
+    "now": "about 7 °C and nearly 6 °C warmer than Toluca’s.",
+    "why": "January nights differ by 7.0 °C (7.1 against 0.1) and May afternoons by 5.6 °C (29.4 against 23.8) in the corrected record."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Other sites are milder. The state",
+    "now": "Other sites do not follow height. The state",
+    "why": "The paragraph includes Calixtlahuaca, at −0.3 °C, which is not milder than Nueva Oxtotitlán at about 0 °C."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Height alone cannot explain that order. Cold",
+    "now": "Cold",
+    "why": "Repeated the new opening sentence."
+   },
+   {
+    "field": "experience.feel",
+    "was": "from about 20 °C in December to 24 °C in May",
+    "now": "from about 20 °C in December and January to 24 °C in April and May",
+    "why": "January is the coolest month in the corrected record, 19.5 °C against 19.9 °C in December; April and May are level."
+   },
+   {
+    "field": "history.why",
+    "was": "from about 20 °C in December to 24 °C in May",
+    "now": "from about 20 °C in December and January to 24 °C in April and May",
+    "why": "January is the coolest month in the corrected record, 19.5 °C against 19.9 °C in December; April and May are level."
    }
   ],
   "removed": [

@@ -141,7 +141,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −0.2 °C in the grid record, and frost comes on two or three nights. On 20 December 2003 the town station fell to −4 °C and La Begoña, about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day."
+    "note": "The coldest night of an average year is about −0.2 °C in the grid record, with frost on two or three nights; the town station averages about five. On 20 December 2003 the town station fell to −4 °C and La Begoña, about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day."
    },
    "smoke": {
     "level": "moderate",
@@ -168,12 +168,12 @@
    {
     "placeId": "queretaro-mx",
     "label": "Querétaro",
-    "note": "About 52 km southeast. Its rain is almost the same, but winter nights average about 6.7 °C against 5.4 °C, and frost is rarer. It is the bigger service city, and its airport is the nearer of the region’s two."
+    "note": "About 52 km southeast. It is a little drier, about 553 mm of rain a year against about 628 mm, and milder at night: winter nights average about 9 °C against 5 °C, and most years pass without frost. It is the bigger service city, and its airport is the nearer of the region’s two."
    },
    {
     "placeId": "guanajuato-mx",
     "label": "Guanajuato",
-    "note": "The state capital, about 55 km west. Temperatures are within about 1 °C of San Miguel’s in every season, but summer is wetter: about 324 mm from June to August against about 277 mm."
+    "note": "The state capital, about 55 km west. It is about 1–2 °C warmer by day and about 2 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm."
    },
    {
     "label": "Dolores Hidalgo",
@@ -300,10 +300,10 @@
  "experience": {
   "feel": "Warm in the sun, cold in the shade. At about 1,910 m the air is dry and thin: January afternoons reach about 23 °C and the nights fall to about 5 °C. May is the hot, dusty peak at about 30 °C, and then the rains cool the afternoons and green the hills.",
   "seasons": {
-   "winter": "Afternoons average about 23 °C and nights about 5 °C, with only about 26 mm of rain in three months. Frost comes on a few nights, so a heater or a fireplace earns its place after dark.",
-   "spring": "The driest and hottest stretch. Afternoons average about 29 °C, nights about 10 °C, and the hills turn brown and dusty before the first storms of late May. In 2024 this season brought weeks at 35 °C or more.",
-   "summer": "The rainy season brings about 277 mm from June to August, more than half the year’s total. Afternoons ease to about 27 °C and nights stay near 13 °C; runoff can rush down the steep streets after a downpour.",
-   "autumn": "September is still wet, at about 93 mm, and October drops to about 30 mm. Afternoons average about 25 °C and nights about 10 °C, and the countryside stays green for a while after the rain ends."
+   "winter": "Afternoons average about 23 °C and nights about 5 °C, with only about 37 mm of rain in three months. Frost comes on a few nights, so a heater or a fireplace earns its place after dark.",
+   "spring": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons average about 29 °C, nights about 10 °C, and the hills turn brown and dusty before the first storms of late May. In 2024 this season brought weeks at 35 °C or more.",
+   "summer": "The rainy season brings about 358 mm from June to August, more than half the year’s total. Afternoons ease to about 27 °C and nights stay near 13 °C; runoff can rush down the steep streets after a downpour.",
+   "autumn": "September is still wet, at about 117 mm, and October drops to about 42 mm. Afternoons average about 25 °C and nights about 10 °C, and the countryside stays green for a while after the rain ends."
   },
   "travelerFit": "Visitors come for the neo-Gothic Parroquia, the colonial streets and galleries, Atotonilco’s murals and the late-September fiestas. Most are Mexican, many of them on weekend trips when hotels are busiest.",
   "residentFit": "It suits people who want a small, walkable art town with mild, dry winters, two hospitals and a sizeable foreign community, and who can handle hills, high housing costs and trips to Querétaro for more.",
@@ -314,7 +314,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Checked against GHCN-Daily MXN00011033 (La Begoña, about 11.8 km away, 22 overlapping years); no correction applied.",
+    "note": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -467,7 +467,7 @@
     "url": "https://www.telediario.mx/comunidad/guanajuato-registra-550-hectareas-afectadas-incendios-forestales-2026"
    }
   ],
-  "confidenceNotes": "Temperature and rain figures without a named station are Daymet 1 km grid means for 1996–2025. The grid and stations agree on temperature, but not on rain: the grid gives about 484 mm a year, while the 1991–2020 normals give 632 mm at the town station and 612 mm at La Begoña. Both stations stay above 600 mm over 1996–2025 too, so the period does not explain the gap; the grid probably smooths summer downpours, and the true figure in town is likely nearer the stations’. Climate type is BSk, on two boundaries: the grid’s yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and station rainfall comes close to the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+  "confidenceNotes": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the town is used here. The grid record already shows a small shift: June to August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020, and January nights about 0.2 °C warmer. Hotter, longer dry seasons like that of 2024 would raise demand on an aquifer that is already falling.",
    "outlook2100": "No projection to 2100 is used here. The clearest long-run signal is underground: a 2016 research abstract puts the fall of the water table at about 1 m a year, and a 2018 abstract found arsenic higher in some of the basin’s wells than in 1999. In the editor’s reading, water quality and cost, more than afternoon heat, will decide how comfortable the town stays.",
@@ -483,9 +483,9 @@
      "note": "The town station logged 36 days at 35 °C or more in 2024, matching 2011, against an average of about 7 a year in its 1991–2020 record."
     },
     {
-     "variable": "Rainfall in the grid record",
-     "direction": "down",
-     "note": "The 1996–2025 mean is about 10% below 1991–2020 in the grid; the two local stations do not show a matching fall."
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "No clear change: the corrected 1996–2025 mean is only about 2% below 1991–2020, while single years at the town station have run from about 319 mm to about 1,059 mm."
     }
    ],
    "resilienceNote": "Altitude keeps nights cool, which limits heat stress even in a hot May. Water has no such protection: evaporation at La Begoña, about 1,895 mm a year in the 1991–2020 normals, is about three times the rain. Roof catchment, storage and tested drinking water are the practical adaptations."
@@ -815,6 +815,22 @@
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "frostDays 2.5, coldestNightOfAnAverageYearC -0.2",
     "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 37 mm, summer about 358 mm, September about 117 mm, about 628 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 36.5; summer precipMm 358.2; September 117.1; annual precipMm 627.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Querétaro about 553 mm and winter nights about 9 °C; Guanajuato about 455 mm from June to August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "queretaro-mx annual precipMm 552.9, winter meanLowC 8.9; guanajuato-mx summer precipMm 455.2",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -937,6 +953,78 @@
     "was": "a news report counted more than 850 fires in San Miguel de Allende during 2026",
     "now": "a 2026 news report counted more than 850 fires in San Miguel de Allende so far that year",
     "why": "The report gives a count for the year to date, not for the whole of 2026."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Its rain is almost the same, but winter nights average about 6.7 °C against 5.4 °C, and frost is rarer.",
+    "now": "It is a little drier, about 553 mm of rain a year against about 628 mm, and milder at night: winter nights average about 9 °C against 5 °C, and most years pass without frost.",
+    "why": "The neighbour’s record was corrected in December 2026. The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "Temperatures are within about 1 °C of San Miguel’s in every season, but summer is wetter: about 324 mm from June to August against about 277 mm.",
+    "now": "It is about 1–2 °C warmer by day and about 2 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm.",
+    "why": "The neighbour’s record was corrected in December 2026. The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 26 mm",
+    "now": "about 37 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 277 mm",
+    "now": "about 358 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 93 mm, and October drops to about 30 mm",
+    "now": "about 117 mm, and October drops to about 42 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00011033 (La Begoña, about 11.8 km away, 22 overlapping years); no correction applied.",
+    "now": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperature and rain figures without a named station are Daymet 1 km grid means for 1996–2025. The grid and stations agree on temperature, but not on rain: the grid gives about 484 mm a year, while the 1991–2020 normals give 632 mm at the town station and 612 mm at La Begoña. Both stations stay above 600 mm over 1996–2025 too, so the period does not explain the gap; the grid probably smooths summer downpours, and the true figure in town is likely nearer the stations’. Climate type is BSk, on two boundaries: the grid’s yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and station rainfall comes close to the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+    "now": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].variable",
+    "was": "Rainfall in the grid record",
+    "now": "Annual rainfall",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The 1996–2025 mean is about 10% below 1991–2020 in the grid; the two local stations do not show a matching fall.",
+    "now": "No clear change: the corrected 1996–2025 mean is only about 2% below 1991–2020, while single years at the town station have run from about 319 mm to about 1,059 mm.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The driest and hottest stretch. Afternoons",
+    "now": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons",
+    "why": "Winter is drier: about 37 mm against 64 mm in spring in the corrected record."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "in the grid record, and frost comes on two or three nights.",
+    "now": "in the grid record, with frost on two or three nights; the town station averages about five.",
+    "why": "The note gave only the grid count, which the confidence notes call too low."
    }
   ],
   "removed": [

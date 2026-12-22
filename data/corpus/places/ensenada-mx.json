@@ -26,8 +26,8 @@
    "santa-ana"
   ],
   "summaryShort": "A working port on a sheltered Pacific bay, where cold water keeps summer mild, the fiercest heat blows in from the land in autumn, and water runs short.",
-  "summaryImmersive": "In Ensenada the hottest days of the year usually wait until summer is over. June to August afternoons average about 25 °C, because the cold California Current runs offshore and grey marine cloud often covers May and June mornings. Then autumn’s Santa Ana winds can reverse the flow and bring dry air from the interior: the station at the city dam reached 41.5 °C on 4 October 2026. Rain is scarce and nearly all of it falls from October to April, about 198 mm a year on the climate grid and nearer 250 mm at the dam. The city works for its living, with a deep-water port, a fishing fleet, an air force base, universities and ocean scientists as well as cruise passengers and wine visitors. The hard part is water. In February 2026 a business leader said more than 100 neighbourhoods had gone days without it. In early December 2026, when heavy rain arrived, homes near the Ensenada stream bed were evacuated as a precaution.",
-  "whyDistinct": "Two air masses take turns here. For most of the year the wind comes off the cold California Current, and that holds summer afternoons near 25 °C at a latitude where Mexicali, about 138 km inland to the northeast, averages about 43 °C in July. When a Santa Ana blows, air from the interior warms as it sinks toward the coast and the sea loses control for a few days. At the city dam, about 55% of the days that reached 35 °C in 1996–2025 fell in September, October or November, against about 17% in June to August. Distance from the water matters even inside the city: on the same August days, El Ciprés airfield near the southern beach ran about 2.7 °C cooler in the afternoon than the dam.",
+  "summaryImmersive": "In Ensenada the hottest days of the year usually wait until summer is over. June to August afternoons average about 26 °C, because the cold California Current runs offshore and grey marine cloud often covers May and June mornings. Then autumn’s Santa Ana winds can reverse the flow and bring dry air from the interior: the station at the city dam reached 41.5 °C on 4 October 2026. Rain is scarce and nearly all of it falls from October to April, about 241 mm a year. The city works for its living, with a deep-water port, a fishing fleet, an air force base, universities and ocean scientists as well as cruise passengers and wine visitors. The hard part is water. In February 2026 a business leader said more than 100 neighbourhoods had gone days without it. In early December 2026, when heavy rain arrived, homes near the Ensenada stream bed were evacuated as a precaution.",
+  "whyDistinct": "Two air masses take turns here. For most of the year the wind comes off the cold California Current, and that holds summer afternoons near 26 °C at a latitude where Mexicali, about 138 km inland to the northeast, averages about 43 °C in July. When a Santa Ana blows, air from the interior warms as it sinks toward the coast and the sea loses control for a few days. At the city dam, about 55% of the days that reached 35 °C in 1996–2025 fell in September, October or November, against about 17% in June to August. Distance from the water matters even inside the city: on the same August days, El Ciprés airfield near the southern beach ran about 2.7 °C cooler in the afternoon than the dam. The temperatures in this profile follow the dam, so afternoons right on the shore are cooler.",
   "climate": {
    "tempHighC": [
     18.8,
@@ -101,7 +101,7 @@
    ],
    "annualPrecipMm": 292,
    "frostFreeDays": 340,
-   "hardinessZone": "10a equivalent (estimate)",
+   "hardinessZone": "10b equivalent (estimate)",
    "diurnalSummerC": 8
   },
   "soil": {
@@ -125,13 +125,13 @@
     "Asparagus"
    ],
    "tricky": [
-    "Anything unwatered from May to October, when only about 20 mm of rain falls",
+    "Anything unwatered from May to October, when only about 24 mm of rain falls",
     "Salt-sensitive crops on the Maneadero plain, where well water has turned salty",
     "Tropical crops that need warm nights and steady moisture"
    ],
    "orchard": "Olives and grapes are the signature tree and vine crops of the municipality, but they are grown mostly in the Guadalupe valley to the north and other inland valleys, with irrigation. Close to the bay the cooler, cloudier early summer slows ripening.",
-   "homeGarden": "Frost is so rare that something can grow all year: the dam station fell to 0 °C or below on only four nights from 1991 to 2025. The limit is water, since the longest dry spell of an average year runs about 189 days and city supply can be rationed. Plant cool-season vegetables with the winter rain, choose drought-hardy shrubs, and plan storage for irrigation.",
-   "hardinessZone": "10a equivalent (estimate)"
+   "homeGarden": "Frost is so rare that something can grow all year: the dam station fell to 0 °C or below on only four nights from 1991 to 2025. The limit is water, since the longest dry spell of an average year runs about 186 days and city supply can be rationed. Plant cool-season vegetables with the winter rain, choose drought-hardy shrubs, and plan storage for irrigation.",
+   "hardinessZone": "10b equivalent (estimate)"
   },
   "risks": {
    "wildfire": {
@@ -152,12 +152,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Heat is brief but fierce when it comes from the land. The dam station averaged between one and two days a year above 35 °C in 1996–2025, then recorded five days in a row at 39 °C or more on 3–7 October 2026, peaking at 41.5 °C. The climate grid counts about four such days a year."
+    "note": "Heat is brief but fierce when it comes from the land. The dam station averaged between one and two days a year above 35 °C in 1996–2025, then recorded five days in a row at 39 °C or more on 3–7 October 2026, peaking at 41.5 °C. The 1996–2025 climate record counts about three."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −0.2 °C on the climate grid and nearer 3 °C at the dam station, whose lowest reading since 1991 is −3 °C, on 31 December 1992."
+    "note": "The coldest night of an average year is about 3 °C at the dam station, which froze on only two nights in 1996–2025, both in 2007. Its lowest reading since 1991 is −3 °C, on 31 December 1992."
    },
    "smoke": {
     "level": "moderate",
@@ -184,7 +184,7 @@
    {
     "placeId": "valle-guadalupe-mx",
     "label": "Valle de Guadalupe",
-    "note": "About 25 km north and inland, at an elevation of about 344 m: summer afternoons average about 30 °C against 25 °C in Ensenada, summer nights are about 2 °C cooler, and yearly rain is about 238 mm against 198 mm."
+    "note": "About 25 km north and inland, at an elevation of about 344 m: summer afternoons average about 30 °C against 26 °C in Ensenada, summer nights are about 4 °C cooler, and yearly rain is about 269 mm against 241 mm."
    },
    {
     "label": "El Ciprés airfield, on the southern shore",
@@ -324,12 +324,12 @@
   ]
  },
  "experience": {
-  "feel": "Mild, damp and often grey by the water, with little separating winter from summer: afternoons average about 20 °C from December to February and about 25 °C from June to August. The surprises come from the land, as dry autumn wind, or from the sky, as a few hard days of rain.",
+  "feel": "Mild, damp and often grey by the water, with little separating winter from summer: afternoons average about 20 °C from December to February and about 26 °C from June to August at the city dam, and are cooler right on the shore. The surprises come from the land, as dry autumn wind, or from the sky, as a few hard days of rain.",
   "seasons": {
-   "winter": "The rainy season, with about 119 mm from December to February on the climate grid. Afternoons still average about 20 °C and nights about 6 °C, and it is about 1 to 2 °C milder at the dam. Hills green up after a wet spell, gray whales pass offshore, and a strong storm can fill the city’s stream beds.",
-   "spring": "Afternoons rise only from about 21 °C in March to 22 °C in May, while rain fades to about 4 mm in the last month. The marine layer thickens as inland heat builds, as it does in Southern California’s “May Gray”.",
-   "summer": "Dry and mild, with afternoons near 24 °C in June and 26 °C in August and only about 3 mm of rain in three months. June cloud can linger. Grid nights average about 14 °C, though both city stations run about 3 °C warmer than that.",
-   "autumn": "September is the warmest month, with afternoons near 26.5 °C, and October still averages about 24.5 °C. This is when Santa Ana winds can push past 35 °C and raise fire danger. Useful rain usually waits for November and December."
+   "winter": "The rainy season, with about 142 mm from December to February. Afternoons still average about 20 °C and nights between 7 and 8 °C. Hills green up after a wet spell, gray whales pass offshore, and a strong storm can fill the city’s stream beds.",
+   "spring": "Afternoons rise only from about 21 °C in March to 23 °C in May, while rain fades to about 5 mm in the last month. The marine layer thickens as inland heat builds, as it does in Southern California’s “May Gray”.",
+   "summer": "Dry and mild, with afternoons near 24 °C in June and 27 °C in August and only about 4 mm of rain in three months. June cloud can linger. Nights average about 17 °C. Close to the beach, afternoons are cooler.",
+   "autumn": "September is as warm as August, with afternoons near 27 °C, and October still averages about 25 °C. This is when Santa Ana winds can push past 35 °C and raise fire danger. Useful rain usually waits for November and December."
   },
   "travelerFit": "It suits visitors who want one base for wine country, whale watching, seafood and the coast road, within a day’s drive of the border. Bring a layer even in July, and check the forecast for Santa Ana winds in autumn.",
   "residentFit": "It fits people who want a real city with work in ports, factories, research and teaching, and a climate that needs little heating or cooling. Ask about the water supply, storage tank and rationing schedule of any home before you commit.",
@@ -338,10 +338,10 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to El Ciprés (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 2072 at the city dam (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Corrected to GHCN-Daily MXN00002104 (9.9 km, 15 overlapping years)."
+    "note": "Rain, by month, and temperature corrected to Presa Emilio López Zamora, 2.7 km away, with 35 usable years; it replaces El Ciprés, whose record stops in 2014."
    },
    {
     "label": "SMN — Climate normals 1991–2020, station 2072, Presa Emilio López Zamora",
@@ -556,7 +556,7 @@
     "url": "https://www.imss.gob.mx/directorio/?page=262"
    }
   ],
-  "confidenceNotes": "Grid figures are Daymet 1 km means for 1996–2025, with temperature corrected to El Ciprés airfield. They match the afternoon highs of the weather service station at the city dam, but the grid’s summer nights are about 3 °C colder than both the dam and El Ciprés record, so treat its nights and day–night range as too cold and too wide. Rain differs too: about 198 mm a year on the grid against 246 mm at the dam for the same years, probably because the dam sits closer to the hills. The 2026 station readings are recent and may be revised; rain read in the morning can carry the next day’s date. Köppen BSk holds in both records, but the dam’s 17.7 °C mean is close to the 18 °C line for BSh. The hardiness zone is an estimate from the grid’s coldest nights, and soil pH, risk levels and scores are editorial. The water cuts and rationing, the Tijuana pipeline, fire counts, December 2026 evacuations, sea-water intrusion, erosion review, soil study and hospital listing rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, corrected for rain and temperature to the weather service station at the city dam, 2.7 km away, which has a complete record. It replaces El Ciprés airfield, which stopped in 2014. The grid lost its nearby stations around 2012 and then ran about a third too dry, too hot by day and far too cold at night. The correction raised yearly rain from 198 mm to 241 mm, against 246 mm at the dam. The shore differs: on days both stations recorded, El Ciprés had afternoons about 1 to 3 °C cooler, most of all in late summer, and nights up to about 1 °C warmer. Some extremes in the record are still wrong. Its 5 to 6 frost nights a year are left over from the broken grid, since the dam station froze on only two nights in those 30 years, and its 29 or so nights above 20 °C compare with about 7 at the dam. Humidity follows a naval airfield just across the border, about 91 km away. The 2026 station readings are recent and may be revised; rain read in the morning can carry the next day’s date. Köppen BSk holds in both records, but the dam’s 17.7 °C mean is close to the 18 °C line for BSh. The hardiness zone, 10b, is an estimate from the dam station’s coldest night of an average year, about 3 °C; the grid’s colder nights would give 10a. The soil pH, risk levels and scores are editorial. The water cuts and rationing, the Tijuana pipeline, fire counts, December 2026 evacuations, sea-water intrusion, erosion review, soil study and hospital listing rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Published projections for Mexico as a whole give 1.1–3.0 °C of warming by 2060, along with wider swings between flood and drought. No local projection for Ensenada is used here. How the cool coastal current and its cloud will respond is an open question, so the shore may not warm at the national pace.",
    "outlook2100": "National projections reach 1.3–4.8 °C of warming by 2090 with 3% to 15% less rain, though regional results range widely. Global sea level could rise by 30 cm to 1 m by 2100 even with deep emission cuts. For a city already short of water, with its port and beaches at sea level, both trends matter.",
@@ -589,7 +589,7 @@
     "id": "cold-sea-hot-land",
     "title": "Cold sea, hot land",
     "paragraphs": [
-     "The California Current carries cool water south along this coast, and winds that push surface water offshore draw up colder water from below. Air crossing that sea arrives cool and often cloudy. Ensenada gets the same May and June grey as Southern California, and its afternoons climb only about 6 °C between February, the coolest month at about 20 °C, and September, the warmest at about 26.5 °C.",
+     "The California Current carries cool water south along this coast, and winds that push surface water offshore draw up colder water from below. Air crossing that sea arrives cool and often cloudy. Ensenada gets the same May and June grey as Southern California, and its afternoons are only about 7 °C warmer in August and September, at about 27 °C, than in February, the coolest month at about 20 °C.",
      "Santa Ana winds break the pattern. Dry air flows out from high pressure inland, sinks toward the coast and warms as it is compressed, so the shore can turn hotter than the desert. The dam station averaged only about 1.4 days a year above 35 °C in 1996–2025, and most came in autumn. Its record is 43.5 °C, on 26 September 1963.",
      "The first week of October 2026 showed how quickly it can change. The dam station went from 28.5 °C on the 1st to 41 °C on the 3rd and 41.5 °C on the 4th, and stayed at 39 °C or higher through the 7th. On the 10th it recorded 59.6 mm of rain, more than five times what October normally brings."
     ]
@@ -615,7 +615,7 @@
   ]
  },
  "history": {
-  "why": "The California Current runs cold along this coast, and wind-driven upwelling cools it further. Sea air holds Ensenada’s June to August afternoons near 25 °C and brings the grey mornings of May and June. The same stable, cool air gives almost no summer rain, so the year depends on a few Pacific storms between October and April, about 198 mm on the climate grid. In autumn, Santa Ana winds can reverse the flow and carry hot, dry air from the interior down to the shore for several days. A short way inland the sea’s influence thins, which is why grapes ripen in the Valle de Guadalupe while the port stays cool.",
+  "why": "The California Current runs cold along this coast, and wind-driven upwelling cools it further. Sea air holds Ensenada’s June to August afternoons near 26 °C and brings the grey mornings of May and June. The same stable, cool air gives almost no summer rain, so the year depends on a few Pacific storms between October and April, about 241 mm a year in all. In autumn, Santa Ana winds can reverse the flow and carry hot, dry air from the interior down to the shore for several days. A short way inland the sea’s influence thins, which is why grapes ripen in the Valle de Guadalupe while the port stays cool.",
   "history": [
    "The Kumeyaay, called Kumiai in Mexico, had a village where the city now stands, known as Pa-tai, and lived by hunting and gathering around the bay and in the valleys inland, as did Kiliwa and Paipai people in the wider region. Juan Rodríguez Cabrillo reached the bay for Spain in September 1542 and named it San Mateo. In 1602 Sebastián Vizcaíno, mapping harbours for the Manila galleons, renamed it Ensenada de Todos Santos. Kumiai communities still live in the municipality, among them San Antonio Necua in the Guadalupe valley.",
    "In 1805 José Manuel Ruiz obtained permission to settle at the bay, and it stayed a small ranching community for decades. William Walker, who declared himself president of a republic of his own, briefly held Ruiz’s house in 1853–54. On 15 May 1882 Ensenada became the capital of the northern part of the Baja California territory. Mines in the surrounding mountains helped it grow, and the English-owned Mexican Land and Colonization Company tried to develop the area until the Mexican Revolution cut the work short.",
@@ -639,10 +639,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "June to August afternoons about 25 °C; about 198 mm a year",
+    "claim": "June to August afternoons about 26 °C; about 241 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 25.3; annual precipMm 198.3",
+    "quote": "summer meanHighC 25.7; annual precipMm 240.7",
     "via": "datasheet"
    },
    {
@@ -650,23 +650,23 @@
     "claim": "Seasonal highs, lows and rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 20.1, meanLowC 5.6, precipMm 119.1; summer meanLowC 13.9, precipMm 2.9; warmestMonthHighC 26.5",
+    "quote": "winter meanHighC 20.4, meanLowC 7.5, precipMm 142; summer meanLowC 16.8, precipMm 3.8; warmestMonthHighC 27.1",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "Longest dry spell about 189 days",
+    "claim": "Longest dry spell about 186 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "longestDrySpellDays 189.2; coldestNightOfAnAverageYearC -0.2",
+    "quote": "longestDrySpellDays 186.4; annual precipMm 240.7",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Valle de Guadalupe summer highs 30 °C, lows about 2 °C cooler, 238 mm",
+    "claim": "Valle de Guadalupe summer highs 30 °C, lows about 4 °C cooler, 269 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "valle-guadalupe-mx summer meanHighC 30, meanLowC 11.6; annual precipMm 238.3",
+    "quote": "valle-guadalupe-mx summer highC 27.4, 30.6, 31.8; lowC 10.7, 13.7, 15.2; annual precipMm 268.5",
     "via": "datasheet"
    },
    {
@@ -892,6 +892,14 @@
     "sourceUrl": "https://www.imss.gob.mx/directorio/?page=262",
     "quote": "Hospital General de Zona IV (HGZ) 8 at Reforma 84, Colonia Bahía, Ensenada",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The dam station froze on two nights in 1996–2025, both in 2007; its coldest night averaged about 3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "recomputed from daily minima, 1996 to 2025: 2 nights at or below 0 °C, mean yearly minimum 2.8 °C",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1050,6 +1058,132 @@
     "was": "erosion review and soil study rest",
     "now": "erosion review, soil study and hospital listing rest",
     "why": "The hospital listing is known only from a search result."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "average about 25 °C, because … about 198 mm a year on the climate grid and nearer 250 mm at the dam",
+    "now": "average about 26 °C, because … about 241 mm a year",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "summer afternoons near 25 °C … ran about 2.7 °C cooler in the afternoon than the dam.",
+    "now": "summer afternoons near 26 °C … ran about 2.7 °C cooler in the afternoon than the dam. The temperatures in this profile follow the dam, so afternoons right on the shore are cooler.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "about 20 mm",
+    "now": "about 24 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 189 days",
+    "now": "about 186 days",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10a",
+    "now": "10b",
+    "why": "The dam station’s coldest night averages about 3 °C (1996–2025), which is zone 10b; the grid’s colder figure is a leftover of its broken nights."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a",
+    "now": "10b",
+    "why": "The dam station’s coldest night averages about 3 °C (1996–2025), which is zone 10b; the grid’s colder figure is a leftover of its broken nights."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The climate grid counts about four such days a year.",
+    "now": "The 1996–2025 climate record counts about three.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −0.2 °C on the climate grid and nearer 3 °C at the dam station, whose lowest",
+    "now": "is about 3 °C at the dam station, which froze on only two nights in 1996–2025, both in 2007. Its lowest",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "about 30 °C against 25 °C in Ensenada, summer nights are about 2 °C cooler, and yearly rain is about 238 mm against 198 mm",
+    "now": "about 30 °C against 26 °C in Ensenada, summer nights are about 4 °C cooler, and yearly rain is about 269 mm against 241 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 25 °C from June to August",
+    "now": "about 26 °C from June to August at the city dam and less right on the shore",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 119 mm from December to February on the climate grid. Afternoons still average about 20 °C and nights about 6 °C, and it is about 1 to 2 °C milder at the dam.",
+    "now": "about 142 mm from December to February. Afternoons still average about 20 °C and nights between 7 and 8 °C.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 22 °C in May, while rain fades to about 4 mm",
+    "now": "to 23 °C in May, while rain fades to about 5 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and 26 °C in August and only about 3 mm … Grid nights average about 14 °C, though both city stations run about 3 °C warmer than that.",
+    "now": "and 27 °C in August and only about 4 mm … Nights average about 17 °C. Close to the beach, afternoons are cooler.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the warmest month, with afternoons near 26.5 °C, and October still averages about 24.5 °C.",
+    "now": "September is as warm as August, with afternoons near 27 °C, and October still averages about 25 °C.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to El Ciprés (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 2072 at the city dam (generated climate record)",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Corrected to GHCN-Daily MXN00002104 (9.9 km, 15 overlapping years).",
+    "now": "Rain, by month, and temperature corrected to Presa Emilio López Zamora, 2.7 km away, with 35 usable years; it replaces El Ciprés, whose record stops in 2014.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Grid figures are Daymet 1 km means for 1996–2025, with temperature corrected to El Ciprés airfield. They match the afternoon highs of the weather service station at the city dam, but the grid’s summer nights are about 3 °C colder than both the dam and El Ciprés record, so treat its nights and day–night range as too cold and too wide. Rain differs too: about 198 mm a year on the grid against 246 mm at the dam for the same years, probably because the dam sits closer to the hills. … The hardiness zone is an estimate from the grid’s coldest nights, … and soil pH, risk levels",
+    "now": "Climate figures are Daymet 1 km means for 1996–2025, corrected for rain and temperature to the weather service station at the city dam, 2.7 km away, which has a complete record. It replaces El Ciprés airfield, which stopped in 2014. The grid lost its nearby stations around 2012 and then ran about a third too dry, too hot by day and far too cold at night. Yearly rain rose from 198 mm to 241 mm, against 246 mm at the dam. The shore differs: on days both stations recorded, El Ciprés had afternoons about 1 to 3 °C cooler, most of all in late summer, and nights up to about 1 °C warmer. Some extremes in the record are still wrong. Its 5 to 6 frost nights a year are left over from the broken grid, since the dam station froze on only two nights in those 30 years, and its 29 or so nights above 20 °C compare with about 7 at the dam. Humidity follows a naval airfield just across the border, about 91 km away. … The hardiness zone, 10b, is an estimate from the dam station’s coldest night of an average year, about 3 °C; the grid’s colder nights would give 10a. The … soil pH, risk levels",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "climb only about 6 °C between February, the coolest month at about 20 °C, and September, the warmest at about 26.5 °C",
+    "now": "are only about 7 °C warmer in August and September, at about 27 °C, than in February, the coolest month at about 20 °C",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons near 25 °C … about 198 mm on the climate grid",
+    "now": "afternoons near 26 °C … about 241 mm a year in all",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Yearly rain rose from 198 mm to 241 mm",
+    "now": "The correction raised yearly rain from 198 mm to 241 mm",
+    "why": "The sentence read as a trend; the rise comes from the station correction, not from the weather."
+   },
+   {
+    "field": "experience.feel",
+    "was": "and about 26 °C from June to August at the city dam and less right on the shore.",
+    "now": "and about 26 °C from June to August at the city dam, and are cooler right on the shore.",
+    "why": "Clumsy sentence."
    }
   ],
   "removed": [

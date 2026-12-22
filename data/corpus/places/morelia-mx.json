@@ -13,7 +13,7 @@
   "elevationM": 1920,
   "reliefContext": "Morelia fills the Guayangareo valley between two rivers, the Grande and the Chiquito, in the Trans-Mexican Volcanic Belt. Cerro del Quinceo, on the west side, reaches 2,787 m, about 870 m above the city, and Cerro del Águila, farther southwest, is higher still. Water leaves northward to Lake Cuitzeo, in a basin with no natural outlet to the sea.",
   "biome": "Oak and pine-oak forest on the volcanic slopes; fields, grassland and remnants of deciduous dry forest around a largely built-up valley floor",
-  "koppen": "Cwb",
+  "koppen": "Cwa",
   "archetypes": [
    "volcanic-upland",
    "cold-air-pool"
@@ -23,8 +23,8 @@
    "monsoon-lift",
    "cold-air-drainage"
   ],
-  "summaryShort": "Michoacán’s pink-stone capital in a volcanic valley at 1,920 m: warm afternoons all year, cold clear winter nights, and rain packed into four months.",
-  "summaryImmersive": "A January day in Morelia can start near 4 °C and reach 25 °C by afternoon, so layers are the practical way to dress. The city, whose historic centre is built largely of pink cantera stone, sits at about 1,920 m in the Guayangareo valley, high enough to take the edge off tropical heat but not to remove it: May afternoons average nearly 32 °C. June to September brings about 530 mm of the year’s 651 mm; from November to April only about 44 mm falls. The open valley floor to the north is colder at night than the southern hills, and those hills are wetter. This is a full-sized state capital of 743,275 people (2020), with universities, an airport and heavy demands on its springs and reservoir. Its low streets flood when the Río Grande rises.",
+  "summaryShort": "Michoacán’s pink-stone capital in a volcanic valley at 1,920 m: warm afternoons all year, cool clear winter nights, and rain packed into four months.",
+  "summaryImmersive": "A January day in Morelia can start near 6 °C and reach 25 °C by afternoon, so layers are the practical way to dress. The city, whose historic centre is built largely of pink cantera stone, sits at about 1,920 m in the Guayangareo valley, high enough to take the edge off tropical heat but not to remove it: May afternoons average nearly 32 °C. June to September brings about 665 mm of the year’s 839 mm; from November to April only about 64 mm falls. The open valley floor to the north is colder at night than the southern hills, and those hills are wetter. This is a full-sized state capital of 743,275 people (2020), with universities, an airport and heavy demands on its springs and reservoir. Its low streets flood when the Río Grande rises.",
   "whyDistinct": "Altitude tempers the heat of this latitude, and the summer monsoon supplies nearly all the water. What sets Morelia apart is how much changes within a few kilometres. In the 1991–2020 station normals, January nights average about 3 °C at El Colegio on the open valley floor, 6 °C at the city observatory and 7 °C at Jesús del Monte, which is 300 m higher than El Colegio: cold air appears to settle on the floor while the slope stays milder. Yearly rain runs the same way, from about 740 mm at El Colegio to 827 mm in the city and 1,040 mm at Jesús del Monte. The slope is therefore wetter, and less prone to frost, than the plain below it.",
   "climate": {
    "tempHighC": [
@@ -96,12 +96,12 @@
    ],
    "tricky": [
     "Avocado and other frost-tender trees on the open valley floor, where El Colegio station usually logs several freezing nights a winter",
-    "Anything unirrigated from November to April, when about 44 mm of rain falls",
+    "Anything unirrigated from November to April, when about 64 mm of rain falls",
     "Fruit that needs a long winter chill, because winter afternoons average about 26 °C",
     "House foundations and garden walls on cracking clay"
    ],
    "orchard": "Avocado belongs to wetter ground: Uruapan, about 96 km west-southwest, is the centre of Mexico’s avocado region. Around Morelia the frost-prone valley floor is the poorer bet, and the slopes above it are milder at night. Choose low-chill varieties of any temperate fruit, because winter afternoons average about 26 °C.",
-   "homeGarden": "The gridded record averages about 348 frost-free days and 3,050 growing degree days (base 10 °C), so the calendar is set by water. Sow maize, beans and squash with the June rains; irrigate anything grown from November to April. Protect tender plants on low ground from November to March. The hardiness zone is an estimate for the city; the open valley floor is about half a zone colder."
+   "homeGarden": "In the city frost comes on fewer than one night in an average year, and the record gives about 3,400 growing degree days (base 10 °C), so the calendar is set by water. Sow maize, beans and squash with the June rains; irrigate anything grown from November to April. Protect tender plants on low ground from November to March. The hardiness zone is an estimate for the city; the open valley floor is about half a zone colder."
   },
   "risks": {
    "wildfire": {
@@ -116,18 +116,18 @@
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening",
+    "trend": "mixed",
     "note": "In September 2021 the city water utility, OOAPAS, said a three-year drought had hurt drinking-water quality and cut the output of La Mintzita spring by about a third; that March La Jornada reported the Cointzio reservoir below 50% of capacity. The longest dry spell of an average year lasts about 95 days."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening",
-    "note": "The gridded record averages about 3 days a year above 35 °C. The city observatory’s highest reading in its 1991–2020 normals is 39.8 °C, on 25 May 2005; it reached 39.7 °C on 15 May 2026. Nights stay cool: in the grid an average year has no night that stays above 20 °C."
+    "trend": "mixed",
+    "note": "The record averages about 5 days a year above 35 °C. The city observatory’s highest reading in its 1991–2020 normals is 39.8 °C, on 25 May 2005; it reached 39.7 °C on 15 May 2026. Nights stay cool: an average year has no night that stays above 20 °C."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "Frost is light and patchy. The grid gives about 3 frost nights a year, but El Colegio, on the open floor, had a median of 10 in the years 1991–2011, while Jesús del Monte on the southern slope usually had none. The city observatory’s lowest reading in 1991–2020 was −3 °C, on 28 November 2011."
+    "note": "Frost is light and patchy. The record for the city averages less than one frost night a year, but El Colegio, on the open floor, had a median of 10 in the years 1991–2011, while Jesús del Monte on the southern slope usually had none. The city observatory’s lowest reading in 1991–2020 was −3 °C, on 28 November 2011."
    },
    "smoke": {
     "level": "moderate",
@@ -212,7 +212,7 @@
     "label": "Morelia International Film Festival",
     "kind": "culture",
     "season": "October",
-    "note": "Founded in 2003 and devoted mainly to Mexican cinema, with screenings in theatres, auditoriums and public plazas. October still brings about 40 mm of rain."
+    "note": "Founded in 2003 and devoted mainly to Mexican cinema, with screenings in theatres, auditoriums and public plazas. October still brings about 58 mm of rain."
    },
    {
     "label": "Morelia International Music Festival",
@@ -251,14 +251,14 @@
    "monarch reserve day trips",
    "Lake Pátzcuaro base"
   ],
-  "whoWouldLove": "People who want a working Mexican city with universities, festivals and its own airport, warm afternoons in every month, and cold dry winter nights that call for a blanket.",
+  "whoWouldLove": "People who want a working Mexican city with universities, festivals and its own airport, warm afternoons in every month, and cool dry winter nights that call for a blanket.",
   "whoMightNot": "Anyone who needs a cool May, a city without traffic or water worries, or distance from Michoacán’s organised-crime problem, and anyone hoping for autumn colour or snow.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "patzcuaro-mx",
     "label": "Pátzcuaro, Michoacán",
-    "note": "About 48 km west-southwest at an elevation of about 2,140 m: June-to-August afternoons average about 26 °C against 29 °C here, and about 806 mm of rain falls in a year against 651 mm. It is a small town in a closed lake basin, a different scale of place altogether."
+    "note": "About 48 km west-southwest at an elevation of about 2,140 m: June-to-August afternoons average about 26 °C against 28 °C here, and about 937 mm of rain falls in a year against 839 mm. It is a small town in a closed lake basin, a different scale of place altogether."
    },
    {
     "label": "Uruapan, Michoacán",
@@ -271,12 +271,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm by day, cool by night, dry for half the year. Afternoons average 25 °C in January and nearly 32 °C in May, while nights are about 22 °C colder than the afternoon in winter and about 17 °C colder in summer.",
+  "feel": "Warm by day, cool by night, dry for half the year. Afternoons average 25 °C in January and nearly 32 °C in May, while nights are about 19 °C colder than the afternoon in winter and about 14 °C colder in summer.",
   "seasons": {
-   "winter": "Dry days near 26 °C and nights near 4 °C, with about 18 mm of rain in three months. Frost can whiten the open valley floor north of the city while the streets in the centre usually stay above freezing.",
-   "spring": "The hot season. Afternoons climb from about 29 °C in March to 32 °C in May, even May brings only about 36 mm of rain, and smoke from hill fires and field burning can haze the sky.",
-   "summer": "The rains arrive in June and take over: about 417 mm in three months. Afternoons ease to about 29 °C, nights hold near 12 °C, the hills turn green, and low streets near the rivers can flood.",
-   "autumn": "September is still wet, at about 115 mm, then the rain falls away to about 9 mm in November. Afternoons stay near 28 °C, with the film festival in October and Day of the Dead around the lake at Pátzcuaro."
+   "winter": "Dry days near 26 °C and nights near 7 °C, with about 24 mm of rain in three months. Frost can whiten the open valley floor north of the city while the streets in the centre usually stay above freezing.",
+   "spring": "The hot season. Afternoons climb from about 30 °C in March to 32 °C in April and May, even May brings only about 53 mm of rain, and smoke from hill fires and field burning can haze the sky.",
+   "summer": "The rains arrive in June and take over: about 531 mm in three months. Afternoons ease to about 28 °C, nights hold near 14 °C, the hills turn green, and low streets near the rivers can flood.",
+   "autumn": "September is still wet, at about 135 mm, then the rain falls away to about 14 mm in November. Afternoons stay near 27 °C, with the film festival in October and Day of the Dead around the lake at Pátzcuaro."
   },
   "travelerFit": "Good for a few days of colonial streets, museums and concerts, and as a base for Pátzcuaro, Cuitzeo and the monarch reserve. Pack layers for winter and a rain jacket from June to September; check current security advice for travel around Michoacán.",
   "residentFit": "It suits people who want city work, universities and culture at an altitude that spares them humid heat, and who will check a street’s flood history, its water supply and the ground under a house before signing.",
@@ -285,9 +285,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to El Colegio station (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the city observatory (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily MXN00016512 (El Colegio, 7.4 km, 18 overlapping years).",
+    "note": "Temperature and rain corrected to SMN station 16080 (Morelia observatory, 1.4 km, 33 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -504,20 +504,20 @@
     "url": "https://en.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to El Colegio station on the open valley floor. That choice makes the corrected nights colder than the city’s: the observatory’s January low is 6.3 °C against 3.7 °C in the grid. The grid is also drier than the gauges, at 651 mm a year against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020); the periods differ, but the city probably gets more than the grid says. The Köppen code Cwb is computed from the grid and sits close to two boundaries: a little less rain would make it semi-arid, and the observatory’s May mean of 22.6 °C would make it Cwa. The hardiness zone, 10a, is an estimate from the grid and the city observatory; the valley-floor station at El Colegio gives 9b. That cold air drains to the valley floor is inferred from three stations, not from a field study. Risk levels, scores, soil pH and cost are editorial. The fire, water-supply, landslide, flood-cause and hospital details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected to the city observatory (SMN 16080), 1.4 km from the point, over 33 overlapping years. The observatory replaces El Colegio, on the open valley floor, whose nights run 2 to 3 °C colder than both stations inside the city; the figures therefore describe the city, not the plain north of it. The grid’s rain had also dropped after 2012 while the observatory’s did not. The corrected record gives about 839 mm a year, against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020). The Köppen code Cwa is computed from the corrected record and sits near a boundary: May’s mean is 22.7 °C, and below 22 °C the code would be Cwb, which is likely on the higher slopes. The hardiness zone, 10a, is an estimate from the observatory’s own coldest night of an average year, about 1.1 °C; the corrected record is milder, about 2.7 °C, which would give 10b, and the valley-floor station at El Colegio gives 9b. That cold air drains to the valley floor is inferred from three stations, not from a field study. Risk levels, scores, soil pH and cost are editorial. The fire, water-supply, landslide, flood-cause and hospital details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for Morelia is used here. The recent record leans warmer and drier: against 1991–2020, summer afternoons and January nights in 1996–2025 averaged about 0.2 °C warmer, and mean yearly rain was about 6.5% lower. If that continues, the pressure falls on April and May, when heat, fire and low reservoirs already coincide.",
+   "outlook2050": "No downscaled projection for Morelia is used here. The recent record shows no clear change: summer afternoons, January nights and yearly rain in 1996–2025 all averaged about the same as in 1991–2020. Any further warming would weigh most on April and May, when heat, fire and low reservoirs already coincide.",
    "outlook2100": "No end-of-century figure is given, because none was found for this valley. In the editor’s reading the altitude will keep nights cooler than on the coast, while the city’s growth over the forests that recharge its aquifer matters as much to its water as the climate does.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
-     "direction": "up",
-     "note": "About 0.2 °C warmer in 1996–2025 than in 1991–2020 in the corrected grid."
+     "direction": "mixed",
+     "note": "No measurable change between 1991–2020 and 1996–2025 in the record corrected to the city observatory."
     },
     {
      "variable": "Yearly rainfall",
-     "direction": "down",
-     "note": "About 6.5% lower in 1996–2025 than in 1991–2020; the periods overlap, so this is an early signal, not a forecast."
+     "direction": "mixed",
+     "note": "About the same in 1996–2025 as in 1991–2020, within 1%; the periods overlap, so this says little about the future."
     },
     {
      "variable": "Pressure on springs and reservoir",
@@ -525,7 +525,7 @@
      "note": "La Mintzita spring’s output was reported down by about a third after a three-year drought, in September 2021."
     }
    ],
-   "resilienceNote": "Altitude is a lasting advantage: even in May the nights average about 11 °C. Water is the weak point. The city depends on the Cointzio reservoir, springs and wells, it sits in a basin with no natural outlet, and it is expanding over ground that feeds its own aquifer."
+   "resilienceNote": "Altitude is a lasting advantage: even in May the nights average about 14 °C. Water is the weak point. The city depends on the Cointzio reservoir, springs and wells, it sits in a basin with no natural outlet, and it is expanding over ground that feeds its own aquifer."
   },
   "deepSections": [
    {
@@ -541,7 +541,7 @@
     "id": "morelia-rain-and-rivers",
     "title": "Four months of rain, two rivers",
     "paragraphs": [
-     "June to September brings about 531 mm of the 651 mm in the gridded record, and an average year includes one dry spell of about 95 days. Rain gauges read higher: 827 mm at the observatory, 1,040 mm at Jesús del Monte and 1,357 mm at El Temazcal, in the hills about 26 km to the east-southeast. The mountains around the valley are much wetter than its floor.",
+     "June to September brings about 665 mm of the year’s 839 mm in the city (1996–2025), and an average year includes one dry spell of about 95 days. The gauges show how rain grows towards the hills. Their 1991–2020 normals are 740 mm at El Colegio on the valley floor, 827 mm at the observatory, 1,040 mm at Jesús del Monte and 1,357 mm at El Temazcal, in the hills about 26 km to the east-southeast. The mountains around the valley are much wetter than its floor.",
      "That mountain water runs through the city in the Grande and the Chiquito on its way to Lake Cuitzeo. In October 2018 rain from Tropical Storm Vicente and Hurricane Willa flooded 27 neighbourhoods, with water up to 1 m deep in places. Hundreds of homes were inundated, and the ground gave way under a freight train near Atapaneo. Ask neighbours how high the water came."
     ]
    },
@@ -564,21 +564,21 @@
   ]
  },
  "history": {
-  "why": "Morelia lies in the tropics by latitude and in the highlands by altitude, and the balance between the two makes its climate. At about 1,920 m the air is thin and, for half the year, dry, so the ground heats quickly by day and loses heat quickly after dark: winter nights average about 22 °C colder than the afternoons. Between June and September moist air and strong heating build storms over the volcanic hills, cloud holds the afternoons to about 29 °C, and nights are then only about 17 °C colder. The valley shape adds a local twist. Winter nights are coldest on the open floor and milder on the southern slope, and the slope also takes more rain.",
+  "why": "Morelia lies in the tropics by latitude and in the highlands by altitude, and the balance between the two makes its climate. At about 1,920 m the air is thin and, for half the year, dry, so the ground heats quickly by day and loses heat quickly after dark: winter nights average about 19 °C colder than the afternoons. Between June and September moist air and strong heating build storms over the volcanic hills, cloud holds the afternoons to about 28 °C, and nights are then only about 14 °C colder. The valley shape adds a local twist. Winter nights are coldest on the open floor and milder on the southern slope, and the slope also takes more rain.",
   "immersive": "The cantera is the colour of the place: a pink volcanic stone used for the cathedral, the arcades and most of the 1,113 listed buildings of the old city. Winter light is hard and clear, and a coat worn at breakfast is over an arm by noon. By late April the hills are straw-coloured and the haze thickens. Then the first real rains of June rinse the streets, and within weeks the slopes are green. In July the observatory records rain on nearly three days in four. Behind the pretty centre is a big, busy city with buses, universities, spreading suburbs and two rivers that need watching.",
   "feel": "Stone, altitude and students give the city its character. The wide streets of the original plan curve gently past churches, former convents and arcades, and most of an aqueduct of 253 arches still stands. The middle of a spring day is hot; after dark the same plaza cools quickly.",
   "seasons": {
-   "winter": "Bright and dry, with afternoons of about 25 to 27 °C and nights of about 4 to 5 °C. December averages under 3 mm of rain. To the east, monarch butterflies cluster in the mountain fir forests until March.",
-   "spring": "The year’s hottest stretch: about 30 °C in April and nearly 32 °C in May, with nights still dropping to between 6 and 11 °C. The countryside is parched, and fire crews are busy on the hills around the valley.",
-   "summer": "Green hills and wet pavements. July is the rainiest month at about 150 mm, afternoons average about 29 °C and nights about 12 °C, and the observatory counts rain on most days.",
-   "autumn": "The rain tapers from about 115 mm in September to 40 mm in October. The film festival comes in October, and in early November many visitors go on to the Noche de Muertos vigils around Lake Pátzcuaro."
+   "winter": "Bright and dry, with afternoons of about 25 to 28 °C and nights of about 6 to 8 °C. December averages about 4 mm of rain. To the east, monarch butterflies cluster in the mountain fir forests until March.",
+   "spring": "The year’s hottest stretch: near 32 °C in both April and May, with nights still dropping to between 9 and 14 °C. The countryside is parched, and fire crews are busy on the hills around the valley.",
+   "summer": "Green hills and wet pavements. July is the rainiest month at about 195 mm, afternoons average about 28 °C and nights about 14 °C, and the observatory counts rain on most days.",
+   "autumn": "The rain tapers from about 135 mm in September to 58 mm in October. The film festival comes in October, and in early November many visitors go on to the Noche de Muertos vigils around Lake Pátzcuaro."
   },
   "travelerFit": "Come for the cathedral, the aqueduct, the Morelos museums and the Clavijero palace, or time a visit for the film festival in October. Winter is driest and suits a side trip to the monarch reserve about 100 km east.",
-  "residentFit": "A state capital and university city that suits students, families and professionals who want culture and services without coastal heat, and who accept hot springs, a stretched water supply and Michoacán’s security problems.",
+  "residentFit": "A state capital and university city that suits students, families and professionals who want culture and services without coastal heat, and who accept a hot April and May, a stretched water supply and Michoacán’s security problems.",
   "contrasts": [
    {
     "label": "Pátzcuaro (≈48 km WSW, ≈220 m higher)",
-    "note": "Summer afternoons are about 3 °C cooler, and the year is wetter by about a quarter in the gridded record. A small lake-basin town against a large capital."
+    "note": "Summer afternoons are about 2 °C cooler, and the year is wetter by about an eighth. A small lake-basin town against a large capital."
    },
    {
     "label": "Uruapan (≈96 km WSW, ≈300 m lower)",
@@ -609,42 +609,42 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "January nights near 4 °C and afternoons near 25 °C; May afternoons nearly 32 °C; about 651 mm a year, 530 mm of it June–September",
+    "claim": "January nights near 6 °C and afternoons near 25 °C; May afternoons nearly 32 °C; about 839 mm a year, 665 mm of it June–September",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 25.5, lowC 3.7; May highC 31.6; June–September 125.1, 149.6, 141.9, 114.8; annual precipMm 650.9",
+    "quote": "January highC 25.1, lowC 6.4; May highC 31.9; June–September 160.6, 194.5, 175.4, 134.5; annual precipMm 838.9",
     "via": "datasheet"
    },
    {
     "field": "experience.feel / history.why",
-    "claim": "Nights about 22 °C colder than afternoons in winter and 17 °C in summer",
+    "claim": "Nights about 19 °C colder than afternoons in winter and 14 °C in summer",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summerDayNightSwingC 16.7; winterDayNightSwingC 21.8",
+    "quote": "summerDayNightSwingC 14; winterDayNightSwingC 19",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden / place.risks",
-    "claim": "About 348 frost-free days, 3,050 growing degree days, 3 frost nights, 3 days above 35 °C, dry spell about 95 days",
+    "claim": "Under one frost night a year, about 3,400 growing degree days, 5 days above 35 °C, dry spell about 95 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 348; frostDays 3.1; daysAbove35C 3.1; growingDegreeDaysBase10C 3053; longestDrySpellDays 95.2",
+    "quote": "frostFreeDays 365; frostDays 0.3; daysAbove35C 4.7; growingDegreeDaysBase10C 3406; longestDrySpellDays 95.2",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange",
-    "claim": "Summer afternoons and January nights about 0.2 °C warmer, rain about 6.5% lower than 1991–2020",
+    "claim": "Summer afternoons, January nights and yearly rain about the same as in 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.2; annualPrecipDeltaPct -6.5",
+    "quote": "jjaHighDeltaC 0; janLowDeltaC 0; annualPrecipDeltaPct -0.3",
     "via": "datasheet"
    },
    {
     "field": "place.koppen",
-    "claim": "Cwb, close to the Cwa and semi-arid boundaries",
+    "claim": "Cwa, close to the Cwb boundary",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "May highC 31.6, lowC 10.8 (mean 21.2); annual precipMm 650.9 against a dryness limit of 647 from the monthly means",
+    "quote": "May highC 31.9, lowC 13.5 (mean 22.7); annual precipMm 838.9 against a dryness limit of 666 from the monthly means",
     "via": "datasheet"
    },
    {
@@ -1108,6 +1108,234 @@
     "was": "No comparable housing-cost data",
     "now": "Large public hospitals include the state’s Dr. Miguel Silva general hospital and the social-security service’s regional hospital. No comparable housing-cost data",
     "why": "Adds hospital access, which the profile had left unchecked."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Cwb",
+    "now": "Cwa",
+    "why": "Computed from the corrected record: May’s mean is 22.7 °C, above the 22 °C limit that separates Cwa from Cwb."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is moderate, so the profile’s cannot be high."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "cold clear winter nights",
+    "now": "cool clear winter nights",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "can start near 4 °C",
+    "now": "can start near 6 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "June to September brings about 530 mm of the year’s 651 mm; from November to April only about 44 mm falls.",
+    "now": "June to September brings about 665 mm of the year’s 839 mm; from November to April only about 64 mm falls.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 44 mm",
+    "now": "about 64 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The gridded record averages about 348 frost-free days and 3,050 growing degree days (base 10 °C), so the calendar is set by water.",
+    "now": "In the city frost comes on fewer than one night in an average year, and the record gives about 3,400 growing degree days (base 10 °C), so the calendar is set by water.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.drought.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The evidence is one three-year drought; the corrected record shows no fall in yearly rain."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The corrected record shows no change in summer afternoons, and the observatory’s hot days show no steady rise since 1991."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The gridded record averages about 3 days a year above 35 °C.",
+    "now": "The record averages about 5 days a year above 35 °C.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "in the grid an average year has no night that stays above 20 °C",
+    "now": "an average year has no night that stays above 20 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid gives about 3 frost nights a year, but El Colegio, on the open floor, had a median of 10",
+    "now": "The record for the city averages less than one frost night a year, but El Colegio, on the open floor, had a median of 10",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 40 mm",
+    "now": "about 58 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "cold dry winter nights",
+    "now": "cool dry winter nights",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "June-to-August afternoons average about 26 °C against 29 °C here, and about 806 mm of rain falls in a year against 651 mm.",
+    "now": "June-to-August afternoons average about 26 °C against 28 °C here, and about 937 mm of rain falls in a year against 839 mm.",
+    "why": "Both records were corrected to gauges."
+   },
+   {
+    "field": "experience.feel",
+    "was": "while nights are about 22 °C colder than the afternoon in winter and about 17 °C colder in summer",
+    "now": "while nights are about 19 °C colder than the afternoon in winter and about 14 °C colder in summer",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 4 °C, with about 18 mm of rain",
+    "now": "nights near 7 °C, with about 24 mm of rain",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 29 °C in March to 32 °C in May, even May brings only about 36 mm of rain,",
+    "now": "Afternoons climb from about 30 °C in March to 32 °C in April and May, even May brings only about 53 mm of rain,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 417 mm in three months. Afternoons ease to about 29 °C, nights hold near 12 °C,",
+    "now": "about 531 mm in three months. Afternoons ease to about 28 °C, nights hold near 14 °C,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "at about 115 mm, then the rain falls away to about 9 mm in November. Afternoons stay near 28 °C,",
+    "now": "at about 135 mm, then the rain falls away to about 14 mm in November. Afternoons stay near 27 °C,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to El Colegio station",
+    "now": "corrected to the city observatory",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily MXN00016512 (El Colegio, 7.4 km, 18 overlapping years).",
+    "now": "Temperature and rain corrected to SMN station 16080 (Morelia observatory, 1.4 km, 33 overlapping years).",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature corrected to El Colegio station on the open valley floor. That choice makes the corrected nights colder than the city’s: the observatory’s January low is 6.3 °C against 3.7 °C in the grid. The grid is also drier than the gauges, at 651 mm a year against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020); the periods differ, but the city probably gets more than the grid says. The Köppen code Cwb is computed from the grid and sits close to two boundaries: a little less rain would make it semi-arid, and the observatory’s May mean of 22.6 °C would make it Cwa. The hardiness zone, 10a, is an estimate from the grid and the city observatory; the valley-floor station at El Colegio gives 9b.",
+    "now": "with temperature and rain corrected to the city observatory (SMN 16080), 1.4 km from the point, over 33 overlapping years. The observatory replaces El Colegio, on the open valley floor, whose nights run 2 to 3 °C colder than both stations inside the city; the figures therefore describe the city, not the plain north of it. The grid’s rain had also dropped after 2012 while the observatory’s did not. The corrected record gives about 839 mm a year, against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020). The Köppen code Cwa is computed from the corrected record and sits near a boundary: May’s mean is 22.7 °C, and below 22 °C the code would be Cwb, which is likely on the higher slopes. The hardiness zone, 10a, is an estimate from the observatory’s own coldest night of an average year, about 1.1 °C; the corrected record is milder, about 2.7 °C, which would give 10b, and the valley-floor station at El Colegio gives 9b.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The recent record leans warmer and drier: against 1991–2020, summer afternoons and January nights in 1996–2025 averaged about 0.2 °C warmer, and mean yearly rain was about 6.5% lower. If that continues, the pressure falls on April and May, when heat, fire and low reservoirs already coincide.",
+    "now": "The recent record shows no clear change: summer afternoons, January nights and yearly rain in 1996–2025 all averaged about the same as in 1991–2020. Any further warming would weigh most on April and May, when heat, fire and low reservoirs already coincide.",
+    "why": "The warmer and drier lean came from the grid losing its stations; it is gone after correction to the observatory."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The corrected record shows no change in summer afternoons between the two periods."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "About 0.2 °C warmer in 1996–2025 than in 1991–2020 in the corrected grid.",
+    "now": "No measurable change between 1991–2020 and 1996–2025 in the record corrected to the city observatory.",
+    "why": "The corrected record shows no change in summer afternoons between the two periods."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The 6.5% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 6.5% lower in 1996–2025 than in 1991–2020; the periods overlap, so this is an early signal, not a forecast.",
+    "now": "About the same in 1996–2025 as in 1991–2020, within 1%; the periods overlap, so this says little about the future.",
+    "why": "The 6.5% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "even in May the nights average about 11 °C",
+    "now": "even in May the nights average about 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 531 mm of the 651 mm in the gridded record, and an average year includes one dry spell of about 95 days. Rain gauges read higher: 827 mm at the observatory, 1,040 mm",
+    "now": "about 665 mm of the year’s 839 mm in the city (1996–2025), and an average year includes one dry spell of about 95 days. The gauges show how rain grows towards the hills. Their 1991–2020 normals are 740 mm at El Colegio on the valley floor, 827 mm at the observatory, 1,040 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "winter nights average about 22 °C colder than the afternoons",
+    "now": "winter nights average about 19 °C colder than the afternoons",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "holds the afternoons to about 29 °C, and nights are then only about 17 °C colder",
+    "now": "holds the afternoons to about 28 °C, and nights are then only about 14 °C colder",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "afternoons of about 25 to 27 °C and nights of about 4 to 5 °C. December averages under 3 mm of rain.",
+    "now": "afternoons of about 25 to 28 °C and nights of about 6 to 8 °C. December averages about 4 mm of rain.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 30 °C in April and nearly 32 °C in May, with nights still dropping to between 6 and 11 °C",
+    "now": "near 32 °C in both April and May, with nights still dropping to between 9 and 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 150 mm, afternoons average about 29 °C and nights about 12 °C",
+    "now": "about 195 mm, afternoons average about 28 °C and nights about 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 115 mm in September to 40 mm in October",
+    "now": "about 135 mm in September to 58 mm in October",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "Summer afternoons are about 3 °C cooler, and the year is wetter by about a quarter in the gridded record.",
+    "now": "Summer afternoons are about 2 °C cooler, and the year is wetter by about an eighth.",
+    "why": "Both records were corrected to gauges: 26.2 against 27.7 °C, and 937 against 839 mm."
+   },
+   {
+    "field": "history.residentFit",
+    "was": "who accept hot springs, a stretched water supply",
+    "now": "who accept a hot April and May, a stretched water supply",
+    "why": "“Hot springs” read as thermal springs; the season was meant."
    }
   ],
   "removed": [

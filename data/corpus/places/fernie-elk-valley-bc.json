@@ -260,7 +260,7 @@
   ],
   "whoWouldLove": "People who want a working town with deep snow on the ground for months, a ski hill about 5 km away, cool summer nights, a brick downtown and a hospital in town.",
   "whoMightNot": "Anyone who dislikes shovelling, needs specialist care or flights close by, wants a long garden season, is badly affected by smoke, or would not check flood and slope exposure before buying.",
-  "confidence": "high",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Fernie",
@@ -631,7 +631,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with precipitation corrected to the Fernie station (1.9 km away, 25 overlapping years); the validation is rated high. Snowfall, monthly rain and snow amounts and the comparisons with Sparwood and Cranbrook are Environment Canada’s 1981–2010 normals, whose Fernie observations end in 2007; no 1991–2020 normals were found for Fernie, while Sparwood’s 1991–2020 total, 614 mm, is almost unchanged. The station has gaps after 2009, so later totals are minimums and freeze dates use only years with a near-complete summer. The role of the Lizard Range and of cold-air drainage is inferred from terrain. Hardiness zone 5a is the official Canadian zone for Fernie (1991–2020), from Natural Resources Canada’s municipality lookup. Soil texture and pH are editor’s estimates. Flood impacts, highway closures, recent local fires, hospital services, smoke warnings, housing and the 1964 ceremony rest on search results rather than opened pages. Sources disagree on the 1902 mine explosion: 128 dead on 22 May in two of them, 109 on 23 May in another.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with precipitation corrected to the Fernie station (GHCN-Daily CAN01152850, 1.9 km away, 25 overlapping years); temperature is the grid’s own. Confidence is moderate because the rain needed a large correction: the station measures about half as much again as the uncorrected grid. Snowfall, monthly rain and snow amounts and the comparisons with Sparwood and Cranbrook are Environment Canada’s 1981–2010 normals, whose Fernie observations end in 2007; no 1991–2020 normals were found for Fernie, while Sparwood’s 1991–2020 total, 614 mm, is almost unchanged. The station has gaps after 2009, so later totals are minimums and freeze dates use only years with a near-complete summer. The role of the Lizard Range and of cold-air drainage is inferred from terrain. Hardiness zone 5a is the official Canadian zone for Fernie (1991–2020), from Natural Resources Canada’s municipality lookup. Soil texture and pH are editor’s estimates. Flood impacts, highway closures, recent local fires, hospital services, smoke warnings, housing and the 1964 ceremony rest on search results rather than opened pages. Sources disagree on the 1902 mine explosion: 128 dead on 22 May in two of them, 109 on 23 May in another.",
   "climateChange": {
    "outlook2050": "Canada’s land temperature rose 1.7 °C on average between 1948 and 2016, and winters rose more, 3.3 °C. The EPA describes the direction for neighbouring Montana: less precipitation falling as snow, more melt during winter and an earlier spring melt. In Fernie that would mean more winter rain on the valley floor. No downscaled projection for the valley is used here.",
    "outlook2100": "The EPA expects higher temperatures and drought to make wildfires in neighbouring Montana more severe, more frequent and larger. If the same holds across the border, Fernie’s wet climate would not spare it from smoky summers. How much snow the town keeps by the end of the century is not projected here.",
@@ -1085,6 +1085,18 @@
     "was": "The hardiness zone, 5a, is an estimate from the coldest night of an average year, about −28.9 °C, which falls on the 4b/5a boundary; it is not the Canadian federal map value, which could not be opened.",
     "now": "Hardiness zone 5a is the official Canadian zone for Fernie (1991–2020), from Natural Resources Canada’s municipality lookup.",
     "why": "Natural Resources Canada’s municipality lookup gives Fernie zone 5a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(1.9 km away, 25 overlapping years); the validation is rated high.",
+    "now": "(GHCN-Daily CAN01152850, 1.9 km away, 25 overlapping years); temperature is the grid’s own. Confidence is moderate because the rain needed a large correction: the station measures about half as much again as the uncorrected grid.",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed."
    }
   ],
   "removed": [

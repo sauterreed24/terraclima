@@ -184,7 +184,7 @@
    {
     "radiusKm": 138,
     "summerHighDeltaC": -4,
-    "note": "Against Puerto Escondido on the Pacific: June–August afternoons in Oaxaca average about 4 °C cooler (29.7 °C against 33.8 °C)."
+    "note": "Against Puerto Escondido on the Pacific: June–August afternoons in Oaxaca average about 4 °C cooler (29.7 °C against 34 °C in the climate records)."
    },
    {
     "radiusKm": 17,
@@ -196,7 +196,7 @@
    {
     "placeId": "puerto-escondido-mx",
     "label": "Puerto Escondido (Pacific coast)",
-    "note": "About 138 km south-southwest at sea level: the grid record there has afternoons near 33 to 35 °C all year and January nights near 18 °C, against about 8 °C in Oaxaca, with about 974 mm of rain. It has not been checked against a station. A highway opened in February 2024 cut a journey that took buses seven hours to one of about two and a half hours by car."
+    "note": "About 138 km south-southwest at sea level. The nearest gauge, closed in 1992, averaged about 996 mm of rain and afternoons near 32.5 °C; the climate record there, not corrected to a station, gives about 967 mm, afternoons near 33 to 35 °C all year and January nights near 18 °C, against about 8 °C in Oaxaca. A highway opened in February 2024 cut a journey that took buses seven hours to one of about two and a half hours by car."
    },
    {
     "label": "Villa de Etla",
@@ -354,9 +354,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Oaxaca station (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and humidity corrected to the Oaxaca station (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily MXM00076775 (Oaxaca, 2.8 km, 17 overlapping years).",
+    "note": "Corrected to GHCN-Daily MXM00076775 (Oaxaca, 2.8 km, 17 overlapping years); humidity to the same station’s hourly reports. Rain is the grid’s own.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -594,9 +594,15 @@
     "label": "Grupo Animal — Forest fire at San Lucas Quiaviní, 2024 (search result)",
     "kind": "other",
     "url": "https://grupoanimal.mx/estados/incendio-forestal-en-san-lucas-quiavini-oaxaca"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20246 La Ceiba (Santa María Colotepec), 1975–1992",
+    "kind": "smn",
+    "note": "At 23 m, about 8 km east of Puerto Escondido; closed in 1992. Averages worked out from the daily file, using months with at least 20 days of readings (26 for rain).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20246.txt"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Oaxaca station (GHCN-Daily MXM00076775, 2.8 km away, 17 overlapping years in broken runs). The weather service’s own station 20079, about 3 km north-northeast at 1,594 m, is wetter and has warmer nights: about 853 mm and a 14.2 °C mean low in its 1991–2020 normals, against about 724 mm and 12.3 °C here. Different years, instruments and a built-up station site may explain that; the cause has not been tested. On either set of figures the climate sits near the boundary between tropical savanna, semi-arid and dry-winter subtropical types; INEGI maps about two-fifths of the municipality as semi-dry. The 1 km figures used here work out as tropical savanna (Aw), the code shown and the type Wikipedia also gives. Heat differs too: about 15 days a year above 35 °C on the grid, about 39 at the station. Station extremes and day counts come from the raw daily file; 2011 and 2018 are left out of the average because they are incomplete or missing. Distances are straight lines from the city centre. The hardiness zone is inferred from the coldest night of an average year (about 4 °C), and the soil pH range is an editor’s estimate. Fire, flood, landslide, hail, smoke, water-supply, housing and hospital details rest on search results, not opened pages, and in the second check only the San Lucas Quiaviní fire could be confirmed again.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Oaxaca station (GHCN-Daily MXM00076775, 2.8 km away, 17 overlapping years in broken runs) and humidity to the same weather station: about 53% in March and April and 70% in September. Rain is uncorrected. The weather service’s own station 20079, about 3 km north-northeast at 1,594 m, is wetter and has warmer nights: about 853 mm and a 14.2 °C mean low in its 1991–2020 normals, against about 724 mm and 12.3 °C here. Different years, instruments and a built-up station site may explain that; the cause has not been tested. On either set of figures the climate sits near the boundary between tropical savanna, semi-arid and dry-winter subtropical types; INEGI maps about two-fifths of the municipality as semi-dry. The 1 km figures used here work out as tropical savanna (Aw), the code shown and the type Wikipedia also gives. Heat differs too: about 15 days a year above 35 °C on the grid, about 39 at the station. Station extremes and day counts come from the raw daily file; 2011 and 2018 are left out of the average because they are incomplete or missing. Distances are straight lines from the city centre. The hardiness zone is inferred from the coldest night of an average year (about 4 °C), and the soil pH range is an editor’s estimate. Fire, flood, landslide, hail, smoke, water-supply, housing and hospital details rest on search results, not opened pages, and in the second check only the San Lucas Quiaviní fire could be confirmed again.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The city’s station already shows a rise. Its mean afternoon high was 28.4 °C in the 1961–1990 normals and is 30.8 °C in those for 1991–2020, though a growing city around the station may account for part of that.",
    "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest rainfall changes in summer in the south. Summer is when the Valley of Oaxaca gets most of its water. The range is wide, and none of it is specific to this valley.",
@@ -629,7 +635,7 @@
     "id": "oaxaca-dry-wet-rhythm",
     "title": "Two halves of the year",
     "paragraphs": [
-     "About 93% of the year’s rain falls from May to October. The station-corrected record gives about 724 mm a year, with peaks in June, about 162 mm, and September, about 154 mm, and a lull between them in July at about 106 mm. That midsummer lull is known in Mexico as the canícula. For farmers who depend on rain it is the risky part of the season, because crops sown with the first rains are still growing.",
+     "About 93% of the year’s rain falls from May to October. The climate record gives about 724 mm a year, with peaks in June, about 162 mm, and September, about 154 mm, and a lull between them in July at about 106 mm. That midsummer lull is known in Mexico as the canícula. For farmers who depend on rain it is the risky part of the season, because crops sown with the first rains are still growing.",
      "From November to March only about 29 mm falls in all, and the longest dry spell of an average year runs about 90 days. Then the switch is quick: the city’s station normally records rain on about 4 days in March, 14 in May and 20 in each month from June to August (1991–2020). The station’s rain days thin out again just as fast, to about 12 in October and 4 in November.",
      "The two records do not match exactly. The weather service’s station in the city averages about 853 mm a year (1991–2020), some 18% more than the grid figure used here, and its totals swing widely: 2017 gave about 1,469 mm, and 2023 only 532 mm. Plan drains for the first number and a cistern for the second."
     ]
@@ -720,10 +726,10 @@
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Puerto Escondido afternoons 33 to 35 °C, January nights near 18 °C, about 974 mm a year; June–August 33.8 °C",
+    "claim": "Puerto Escondido record: afternoons 33 to 35 °C, January nights near 18 °C, about 967 mm a year; June–August 34 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "puerto-escondido-mx sheet: June, July, August highC 33.7, 33.9, 33.9; January lowC 18.1; monthly rain sums to 973.8",
+    "quote": "puerto-escondido-mx sheet: June, July, August highC 33.8, 34.1, 34; January lowC 18.3; annual precipMm 966.7",
     "via": "datasheet"
    },
    {
@@ -1027,6 +1033,48 @@
     "was": "[\"eternal-spring-highland\", \"monsoon-edge\", \"volcanic-upland\"]",
     "now": "[\"monsoon-edge\", \"rain-shadow-sanctuary\"]",
     "why": "No volcanic rock mapped; April afternoons near 33 °C are not an eternal spring; the Sierra Madre rain shadow is documented"
+   },
+   {
+    "field": "place.localContrast[0].note",
+    "was": "(29.7 °C against 33.8 °C)",
+    "now": "(29.7 °C against 34 °C in the climate records)",
+    "why": "Puerto Escondido’s record has been revised, and it has now been compared with a station that closed in 1992."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "at sea level: the grid record there has afternoons near 33 to 35 °C all year and January nights near 18 °C, against about 8 °C in Oaxaca, with about 974 mm of rain. It has not been checked against a station.",
+    "now": "at sea level. The nearest gauge, closed in 1992, averaged about 996 mm of rain and afternoons near 32.5 °C; the climate record there, not corrected to a station, gives about 967 mm, afternoons near 33 to 35 °C all year and January nights near 18 °C, against about 8 °C in Oaxaca.",
+    "why": "Puerto Escondido’s record has been revised, and it has now been compared with a station that closed in 1992."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to the Oaxaca station",
+    "now": "temperature and humidity corrected to the Oaxaca station",
+    "why": "The climate record’s humidity is now corrected to the city’s weather station."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "17 overlapping years).",
+    "now": "17 overlapping years); humidity to the same station’s hourly reports. Rain is the grid’s own.",
+    "why": "The climate record’s humidity is now corrected to the city’s weather station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "17 overlapping years in broken runs).",
+    "now": "17 overlapping years in broken runs) and humidity to the same weather station: about 53% in March and April and 70% in September. Rain is uncorrected.",
+    "why": "The climate record’s humidity is now corrected to the city’s weather station."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The station-corrected record gives about 724 mm",
+    "now": "The climate record gives about 724 mm",
+    "why": "Only temperature and humidity are corrected to the station; the rain is the grid’s own."
+   },
+   {
+    "field": "profile.citations[47].note",
+    "was": "At 23 m, 8 km east; closed.",
+    "now": "At 23 m, about 8 km east of Puerto Escondido; closed in 1992.",
+    "why": "The note did not say what the station lies east of, and read as if it were near Oaxaca City."
    }
   ],
   "removed": [

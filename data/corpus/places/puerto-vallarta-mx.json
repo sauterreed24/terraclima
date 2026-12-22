@@ -24,8 +24,8 @@
    "hurricane-track"
   ],
   "summaryShort": "A bay city under steep mountains, dry for half the year and drenched from June to October, where rainfall climbs sharply from the northern plain to the southern hills.",
-  "summaryImmersive": "In April the hills behind Puerto Vallarta are bare-branched and dry; by August the same slopes are green and the rivers that cross the city run high. The climate record gives about 1,072 mm of rain a year, and about 94% of it falls from June to October. Winter afternoons average about 30 °C and nights about 16 °C, and the longest dry spell of an average year lasts about 130 days. Summer afternoons sit near 34 °C, with nights that stay near 23 °C. Place matters even inside the city: the rain gauges climb from the northern plain to the old town and again to El Cuale station just behind it. Hurricanes are the hard edge. Kenna drove the sea through the waterfront in 2002, Nora brought down a bridge on the Cuale in 2021, and Lidia came ashore to the south in 2023.",
-  "whyDistinct": "The city sits where a flat river plain ends and a steep mountain front meets the bay, and the rain gauges show the change. In SMN’s 1961–1990 normals La Desembocada, on the plain about 9 km north-northeast, averaged about 1,052 mm a year and the old-town station about 1,429 mm. El Cuale, about 2 km southeast of the old-town church, averaged about 1,777 mm in 1991–2020. The likeliest cause is moist air rising against the slopes, which stand close behind the southern city; that is the editor’s reading of the terrain, not a measured airflow. The old town was about as hot as the plain, but El Cuale’s July afternoons average about 31 °C. For anyone choosing a neighbourhood, distance from the mountains matters as much as distance from the beach.",
+  "summaryImmersive": "In April the hills behind Puerto Vallarta are bare-branched and dry; by August the same slopes are green and the rivers that cross the city run high. The climate record gives about 1,369 mm of rain a year, and about 93% of it falls from June to October. Winter afternoons average about 30 °C and nights about 16 °C, and the longest dry spell of an average year lasts about 130 days. Summer afternoons sit near 34 °C, with nights that stay near 23 °C. Place matters even inside the city: the rain gauges climb from the northern plain to the old town and again to El Cuale station just behind it. Hurricanes are the hard edge. Kenna drove the sea through the waterfront in 2002, Nora brought down a bridge on the Cuale in 2021, and Lidia came ashore to the south in 2023.",
+  "whyDistinct": "The city sits where a flat river plain ends and a steep mountain front meets the bay, and the rain gauges show the change. In SMN’s 1961–1990 normals La Desembocada, on the plain about 9 km north-northeast, averaged about 1,052 mm a year and the old-town station about 1,429 mm. El Cuale, about 2 km southeast of the old-town church, averaged about 1,777 mm in 1991–2020. The climate record, at about 1,369 mm, falls between them. The likeliest cause is moist air rising against the slopes, which stand close behind the southern city; that is the editor’s reading of the terrain, not a measured airflow. The old town was about as hot as the plain, but El Cuale’s July afternoons average about 31 °C. For anyone choosing a neighbourhood, distance from the mountains matters as much as distance from the beach.",
   "climate": {
    "tempHighC": [
     29,
@@ -106,7 +106,7 @@
    "wildfire": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The surrounding tropical dry forest sheds its leaves in a dry season with only about 29 mm of rain from February to May. In mid-March 2026 local press reported more than 282 ha burned in forest fires in neighbouring Cabo Corrientes."
+    "note": "The surrounding tropical dry forest sheds its leaves in a dry season with only about 39 mm of rain from February to May. In mid-March 2026 local press reported more than 282 ha burned in forest fires in neighbouring Cabo Corrientes."
    },
    "flood": {
     "level": "high",
@@ -121,7 +121,7 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The climate record averages about 58 days a year above 35 °C and about 183 nights above 20 °C. At El Cuale station, southeast of the old town, days above 35 °C averaged under one a year in 1991–2020."
+    "note": "The climate record averages about 58 days a year above 35 °C and about 183 nights above 20 °C. Stations show how much this varies across the city: in 1996–2025 days at 35 °C or more averaged about 5 a year at El Cuale, southeast of the old town, and about 83 at San José del Valle on the northern plain."
    },
    "extremeCold": {
     "level": "very-low",
@@ -172,7 +172,7 @@
   ],
   "whoWouldLove": "People who want warm, dry winters with afternoons near 30 °C, a sizeable city with an international airport, boat access to roadless coves, and forested mountains that start at the edge of town.",
   "whoMightNot": "Anyone worn down by nights that stay near 23 °C from June to September, anyone uneasy about hurricanes, river floods, water cuts or cartel violence, which reached the city in February 2026, and buyers who expect prices set by local wages.",
-  "confidence": "high",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 14,
@@ -200,11 +200,11 @@
    {
     "placeId": "mazatlan-mx",
     "label": "Mazatlán, Sinaloa",
-    "note": "About 313 km north-northwest on the same Pacific coast: about 606 mm of rain a year against Puerto Vallarta’s 1,072 mm, and winter afternoons near 27 °C rather than 30 °C. Summer afternoons are alike, near 34 °C, but nights are warmer there, about 25 °C."
+    "note": "About 314 km north-northwest on the same Pacific coast: about 782 mm of rain a year against Puerto Vallarta’s 1,369 mm, and winter afternoons near 27 °C rather than 30 °C. Summer afternoons are alike, near 34 °C, but nights are warmer there, about 25 °C."
    },
    {
     "label": "Guadalajara, Jalisco",
-    "note": "About 195 km east at an elevation of about 1,566 m. SMN’s 1991–2020 normals give July afternoons of about 27 °C and nights of about 16 °C, and January nights near 11 °C. The yearly rain, about 1,014 mm, is close to Puerto Vallarta’s; the relief from heat comes from height, not dryness."
+    "note": "About 195 km east at an elevation of about 1,566 m. SMN’s 1991–2020 normals give July afternoons of about 27 °C and nights of about 16 °C, and January nights near 11 °C. The yearly rain, about 1,014 mm, is about three-quarters of Puerto Vallarta’s; the relief from heat comes from height."
    },
    {
     "label": "San Sebastián del Oeste, Jalisco",
@@ -289,12 +289,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm all year, but in two very different ways. From November to May the air is dry and the sky mostly rainless; from June to October days near 34 °C run into nights near 23 °C, and storms can drop 100 mm or more on the hillside neighbourhoods in a day.",
+  "feel": "Warm all year, but in two very different ways. From November to May the sky is mostly rainless and the air a little less humid; from June to October days near 34 °C run into nights near 23 °C, and storms can drop 100 mm or more on the hillside neighbourhoods in a day.",
   "seasons": {
-   "winter": "Afternoons near 30 °C and nights near 16 °C, with only about 30 mm of rain from December to February. Humpback whales gather around the Marieta Islands, and this is the busy season for visitors from the United States and Canada.",
-   "spring": "The driest months: about 20 mm of rain from March to May, with afternoons climbing from about 31 °C to 34 °C. Many trees in the dry forest behind the city stand leafless until the rains.",
-   "summer": "Rain usually sets in during June and brings about 652 mm by the end of August, much of it in heavy evening storms. Afternoons near 34 °C and nights near 23 °C leave little relief without shade or a fan.",
-   "autumn": "September is as wet as July, about 257 mm, and October is still in hurricane season: Kenna, Roslyn and Lidia all struck this coast in that month. By November only about 16 mm falls and nights ease to about 19 °C."
+   "winter": "Afternoons near 30 °C and nights near 16 °C, with only about 41 mm of rain from December to February. Humpback whales gather around the Marieta Islands, and this is the busy season for visitors from the United States and Canada.",
+   "spring": "The driest months: about 28 mm of rain from March to May, with afternoons climbing from about 31 °C to 34 °C. Many trees in the dry forest behind the city stand leafless until the rains.",
+   "summer": "Rain usually sets in during June and brings about 819 mm by the end of August, much of it in heavy evening storms. Afternoons near 34 °C and nights near 23 °C leave little relief without shade or a fan.",
+   "autumn": "September is as wet as August, about 330 mm, and October is still in hurricane season: Kenna, Roslyn and Lidia all struck this coast in that month. By November only about 24 mm falls and nights ease to about 19 °C."
   },
   "travelerFit": "Visitors come in winter for whales, dry beach weather and boat trips to coves without roads. The Malecón, the old streets above it and the botanical garden fill the days ashore. Summer is hotter and stormy, though most of the day may stay dry.",
   "residentFit": "It suits people who want a working city with an airport, a large foreign and retired community and no winter to speak of, and who can afford a location chosen with floods, slopes and water supply in mind rather than the view alone.",
@@ -303,9 +303,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2013 repaired from two gauges (generated climate record)",
     "kind": "daymet",
-    "note": "Checked against GHCN-Daily MXN00018030 (San José Valle, 8.9 km, 22 overlapping years): temperatures within 1.0 °C, precipitation within 19%; no correction applied.",
+    "note": "The grid’s false loss of rain in 2013 is repaired from SMN stations 14339 (El Cuale, 6.4 km) and 18030 (San José del Valle, 10.1 km). Temperatures are not corrected.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -552,7 +552,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Playa_de_Los_Muertos.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures without a station name are Daymet 1 km grid means for 1996–2025, checked against a station 8.9 km away. The mapped point is on the plain about 5 km north of the old town, so its rain and heat describe the northern city best: El Cuale station, southeast of the old town, averages about 66% more rain and cooler afternoons in SMN’s 1991–2020 normals, and the old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. The La Desembocada normal (1981–2010) agrees with the grid. The Köppen class is Aw, since the driest month is far too dry for Am. The hardiness zone is an estimate for a place outside the US map: the grid’s coldest night (10.9 °C) falls in 12a, and El Cuale’s averages 10.0 °C, on the line between 11b and 12a. That mountains cause the rainfall gap is inferred from terrain. Soil pH, risk levels, scores, cost and access figures are editorial. The 2026 water, dump-fire and wildfire reports, the October 2023 river and rockslide reports, the dates for El Salado and the motorway opening rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures without a station name are Daymet 1 km grid means for 1996–2025. From 2013 the grid lost about half its rain, while the gauges at El Cuale (6.4 km away) and San José del Valle (10.1 km) did not. That false drop is repaired from both, month by month, and the grid keeps its own earlier level, so the yearly figure rises from about 1,072 mm to about 1,369 mm. No gauge speaks for the whole city: in 1996–2025 rain averaged about 1,150 mm on the northern plain, at San José del Valle, and about 1,830 mm at El Cuale, at the foot of the southern hills. The old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. Temperatures are not corrected. The mapped point is on the plain about 5 km north of the old town, so its heat describes the northern city best: the record’s 58 days a year above 35 °C lie between about 5 days at 35 °C or more at El Cuale and about 83 at San José del Valle. Humidity is corrected to the airport station, about 4 km away. For these reasons confidence is moderate. The Köppen class is Aw, since the driest month is far too dry for Am. The hardiness zone is an estimate for a place outside the US map: the grid’s coldest night (10.9 °C) falls in 12a, and El Cuale’s averages 10.0 °C, on the line between 11b and 12a. That mountains cause the rainfall gap is inferred from terrain. Soil pH, risk levels, scores, cost and access figures are editorial. The 2026 water, dump-fire and wildfire reports, the October 2023 river and rockslide reports, the dates for El Salado and the motorway opening rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is projected to warm by about 1.1 to 3.0 °C by 2060. Here the rolling record already runs slightly warmer than its predecessor, and a city with about 58 days a year above 35 °C and nights near 23 °C all summer has little margin. No downscaled projection for Puerto Vallarta is used.",
    "outlook2100": "National projections point to about 3 to 15% less precipitation by 2090, with rain and drought both more erratic, along with stronger hurricanes and a higher sea. For a low waterfront that Kenna flooded in 2002, higher water would let the same storm reach farther; how much farther is not estimated here.",
@@ -564,8 +564,8 @@
     },
     {
      "variable": "Yearly rainfall",
-     "direction": "down",
-     "note": "The 1996–2025 mean is about 9% below 1991–2020 in the grid, and national projections lean drier; single years still swing widely."
+     "direction": "mixed",
+     "note": "The repaired record shows no change between 1991–2020 and 1996–2025. National projections lean drier, and single years still swing widely."
     },
     {
      "variable": "Hurricane intensity",
@@ -585,7 +585,7 @@
     "id": "one-city-two-rainfalls",
     "title": "One city, two rainfalls",
     "paragraphs": [
-     "Three weather stations inside the municipality describe different places. In SMN’s 1961–1990 normals La Desembocada, on the northern plain, averaged about 1,052 mm a year and the old-town station about 1,429 mm. El Cuale, by its published coordinates about 2 km southeast of the parish church, averaged about 1,777 mm in 1991–2020. The gridded record used here, about 1,072 mm, matches the plain and understates the south.",
+     "Three weather stations inside the municipality describe different places. In SMN’s 1961–1990 normals La Desembocada, on the northern plain, averaged about 1,052 mm a year and the old-town station about 1,429 mm. El Cuale, by its published coordinates about 2 km southeast of the parish church, averaged about 1,777 mm in 1991–2020. The climate record used here, about 1,369 mm, lies between them: read it as too wet for the plain and too dry for the southern hills.",
      "The south also gets heavy days far more often. In daily records from 1980 to 2026, El Cuale logged 28 days with at least 150 mm; La Desembocada, with observations since 1949, logged five. The plain is not spared the worst: its wettest day, about 281 mm on 10 August 1977, beats El Cuale’s 251 mm on 10 July 2012. Over 1991–2020 El Cuale reached 100 mm or more on 54 days, close to two a year, which is what drains, walls and river channels in the south must handle.",
      "Heat does not follow the rain so neatly. In 1961–1990 July afternoons averaged just over 33 °C both in the old town and on the plain, so the shore itself brought little relief. El Cuale, a short way inland, averages about 31 °C (1991–2020) and January nights near 14 °C. Rising moist air, cloud and shade are likely reasons, but no wind or cloud measurements were found to prove it."
     ]
@@ -611,14 +611,14 @@
   ]
  },
  "history": {
-  "why": "Puerto Vallarta’s weather is set by a warm sea, a steep mountain front and a sharp wet season. Rain is scarce from November to May, then about 94% of the year’s 1,072 mm arrives from June to October, much of it in evening storms. The mountains stand close behind the southern neighbourhoods and farther back from the northern plain, and the gauges reflect that: El Cuale station, southeast of the old town, averages about 1,777 mm a year (1991–2020), far above the plain, and its July afternoons are cooler, about 31 °C. Hurricanes add the extremes. Some, such as Lidia in 2023, come ashore to the south; others, such as Kenna in 2002, pass offshore and send only the sea.",
-  "immersive": "The year here has two halves. From November the air dries, afternoons settle near 30 °C, nights drop to about 16 °C and week after week passes without rain; by April the forest above the city has lost much of its leaf. In June the storms begin, usually late in the day, and the hills turn green within weeks. August nights stay near 23 °C and the rivers matter again. October can bring a hurricane or the first dry evening. Below, the Malecón runs along a shore that has been rebuilt after storms, and to the south the road climbs above coves where boats are still the main way in.",
+  "why": "Puerto Vallarta’s weather is set by a warm sea, a steep mountain front and a sharp wet season. Rain is scarce from November to May, then about 93% of the year’s 1,369 mm arrives from June to October, much of it in evening storms. The mountains stand close behind the southern neighbourhoods and farther back from the northern plain, and the gauges reflect that: El Cuale station, southeast of the old town, averages about 1,777 mm a year (1991–2020), far above the plain, and its July afternoons are cooler, about 31 °C. Hurricanes add the extremes. Some, such as Lidia in 2023, come ashore to the south; others, such as Kenna in 2002, pass offshore and send only the sea.",
+  "immersive": "The year here has two halves. From November the rain stops, afternoons settle near 30 °C, nights drop to about 16 °C and week after week passes without rain; by April the forest above the city has lost much of its leaf. In June the storms begin, usually late in the day, and the hills turn green within weeks. August nights stay near 23 °C and the rivers matter again. October can bring a hurricane or the first dry evening. Below, the Malecón runs along a shore that has been rebuilt after storms, and to the south the road climbs above coves where boats are still the main way in.",
   "feel": "A steep old town of cobbled streets rises from the seafront, with the crowned tower of the parish church above the roofs and the Cuale dividing Centro from the Zona Romántica. North along the shore the scale changes to hotels, a marina and an airport; inland, east of the hotels, are the residential districts. Winter is dry and busy. Summer is hot, wet and quieter, with thunderheads over the sierra by evening and one eye on the Pacific until the end of October.",
   "seasons": {
-   "winter": "The dry, busy season: afternoons near 30 °C, nights near 16 °C, and about 30 mm of rain in three months. Humpback whales come to give birth off the nearby Nayarit coast, and visitor numbers peak.",
+   "winter": "The dry, busy season: afternoons near 30 °C, nights near 16 °C, and about 41 mm of rain in three months. Humpback whales come to give birth off the nearby Nayarit coast, and visitor numbers peak.",
    "spring": "Hotter and drier still, with afternoons reaching about 34 °C in May and nights near 20 °C. The dry forest stands bare, the last whales leave around March, and gardens depend on irrigation.",
-   "summer": "Afternoons near 34 °C and nights near 23 °C, with about 652 mm of rain from June to August. Most of it falls in heavy bursts, often in the evening, and rivers and arroyos rise quickly.",
-   "autumn": "September is still very wet and October is the month of Kenna, Roslyn and Lidia. After that the rain fades to about 16 mm in November, while the hills remain green for a while."
+   "summer": "Afternoons near 34 °C and nights near 23 °C, with about 819 mm of rain from June to August. Most of it falls in heavy bursts, often in the evening, and rivers and arroyos rise quickly.",
+   "autumn": "September is still very wet and October is the month of Kenna, Roslyn and Lidia. After that the rain fades to about 24 mm in November, while the hills remain green for a while."
   },
   "travelerFit": "Most visitors divide their time between the Malecón, the Zona Romántica beaches and boats: to Los Arcos for snorkelling, to Yelapa for a village without through traffic, and out into the bay for whales in winter. The botanical garden and San Sebastián del Oeste show the mountain side.",
   "contrasts": [
@@ -628,7 +628,7 @@
    },
    {
     "label": "Guadalajara (≈195 km E, ≈1,560 m higher)",
-    "note": "Jalisco’s capital has cooler nights in every season, about 16 °C in July against about 23 °C here, but nearly as much rain in a year."
+    "note": "Jalisco’s capital has cooler nights in every season, about 16 °C in July against about 23 °C here, and about a quarter less rain in a year."
    }
   ],
   "history": [
@@ -654,18 +654,18 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 1,072 mm a year, about 94% from June to October; longest dry spell about 130 days",
+    "claim": "About 1,369 mm a year, about 93% from June to October; longest dry spell about 130 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 1071.5; Jun–Oct precipMm 128.4, 263.1, 260.3, 257.1, 96.5; longestDrySpellDays 129.9",
+    "quote": "annual precipMm 1368.8; Jun–Oct precipMm 176.1, 312.2, 330.6, 329.8, 127.2; longestDrySpellDays 128.7",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter about 30/16 °C and 30 mm; spring 20 mm; summer 34/23 °C and 652 mm; November 16 mm",
+    "claim": "Winter about 30/16 °C and 41 mm; spring 28 mm; summer 34/23 °C and 819 mm; November 24 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 30.3, meanLowC 15.5, precipMm 30; spring precipMm 19.7; summer 34.4/23.4, 651.8; November precipMm 16.4",
+    "quote": "winter meanHighC 30.3, meanLowC 15.5, precipMm 41; spring precipMm 28.3; summer 34.4/23.4, 818.9; November precipMm 23.6",
     "via": "datasheet"
    },
    {
@@ -678,18 +678,18 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons 0.3 °C warmer and yearly rain 9% lower than in 1991–2020",
+    "claim": "Summer afternoons 0.3 °C warmer and yearly rain unchanged against 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3; annualPrecipDeltaPct -8.9",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3; annualPrecipDeltaPct -0.1",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Mazatlán: about 606 mm a year, winter afternoons near 27 °C, summer about 34 °C with nights about 25 °C",
+    "claim": "Mazatlán: about 782 mm a year, winter afternoons near 27 °C, summer about 34 °C with nights about 25 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "mazatlan-mx winter meanHighC 26.9; summer meanHighC 33.9, meanLowC 25.2; monthly precipMm sums to 606",
+    "quote": "mazatlan-mx annual precipMm 781.6; winter meanHighC 26.9; summer meanHighC 33.9, meanLowC 25.2",
     "via": "datasheet"
    },
    {
@@ -1185,6 +1185,162 @@
     "was": "tropical-isothermal",
     "now": "removed",
     "why": "Average nights run from about 15 °C to over 23 °C and the text describes two contrasting halves of the year."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 1,072 mm of rain a year, and about 94%",
+    "now": "about 1,369 mm of rain a year, and about 93%",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "averaged about 1,777 mm in 1991–2020. The",
+    "now": "averaged about 1,777 mm in 1991–2020. The climate record, at about 1,369 mm, falls between them. The",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 29 mm",
+    "now": "about 39 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "At El Cuale station, southeast of the old town, days above 35 °C averaged under one a year in 1991–2020.",
+    "now": "Stations show how much this varies across the city: in 1996–2025 days at 35 °C or more averaged about 5 a year at El Cuale, southeast of the old town, and about 83 at San José del Valle on the northern plain.",
+    "why": "Adds the northern gauge and gives both on one threshold and period, recomputed from the SMN daily files (28 and 23 near-complete years)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The record’s confidence is moderate: no gauge represents the whole city and the rain after 2012 is repaired."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 606 mm of rain a year against Puerto Vallarta’s 1,072 mm",
+    "now": "about 782 mm of rain a year against Puerto Vallarta’s 1,369 mm",
+    "why": "Both places’ rain records were corrected."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The yearly rain, about 1,014 mm, is close to Puerto Vallarta’s; the relief from heat comes from height, not dryness.",
+    "now": "The yearly rain, about 1,014 mm, is about three-quarters of Puerto Vallarta’s; the relief from heat comes from height.",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 30 mm of rain",
+    "now": "about 41 mm of rain",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 20 mm of rain",
+    "now": "about 28 mm of rain",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 652 mm",
+    "now": "about 819 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is as wet as July, about 257 mm",
+    "now": "September is as wet as August, about 330 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 16 mm falls",
+    "now": "about 24 mm falls",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain from 2013 repaired from two gauges (generated climate record)",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00018030 (San José Valle, 8.9 km, 22 overlapping years): temperatures within 1.0 °C, precipitation within 19%; no correction applied.",
+    "now": "The grid’s false loss of rain in 2013 is repaired from SMN stations 14339 (El Cuale, 6.4 km) and 18030 (San José del Valle, 10.1 km). Temperatures are not corrected.",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "are Daymet 1 km grid means for 1996–2025, checked against a station 8.9 km away. The mapped point is on the plain about 5 km north of the old town, so its rain and heat describe the northern city best: El Cuale station, southeast of the old town, averages about 66% more rain and cooler afternoons in SMN’s 1991–2020 normals, and the old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. The La Desembocada normal (1981–2010) agrees with the grid.",
+    "now": "are Daymet 1 km grid means for 1996–2025. From 2013 the grid lost about half its rain, while the gauges at El Cuale (6.4 km away) and San José del Valle (10.1 km) did not. That false drop is repaired from both, month by month, and the grid keeps its own earlier level, so the yearly figure rises from about 1,072 mm to about 1,369 mm. No gauge speaks for the whole city: in 1996–2025 rain averaged about 1,150 mm on the northern plain, at San José del Valle, and about 1,830 mm at El Cuale, at the foot of the southern hills. The old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. Temperatures are not corrected. The mapped point is on the plain about 5 km north of the old town, so its heat describes the northern city best: the record’s 58 days a year above 35 °C lie between about 5 days at 35 °C or more at El Cuale and about 83 at San José del Valle. Humidity is corrected to the airport station, about 4 km away. For these reasons confidence is moderate.",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The fall came from the grid’s false change in 2013; the repaired record shows none."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 mean is about 9% below 1991–2020 in the grid, and national projections lean drier; single years still swing widely.",
+    "now": "The repaired record shows no change between 1991–2020 and 1996–2025. National projections lean drier, and single years still swing widely.",
+    "why": "The fall came from the grid’s false change in 2013; the repaired record shows none."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The gridded record used here, about 1,072 mm, matches the plain and understates the south.",
+    "now": "The climate record used here, about 1,369 mm, lies between them: read it as too wet for the plain and too dry for the southern hills.",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "history.why",
+    "was": "about 94% of the year’s 1,072 mm",
+    "now": "about 93% of the year’s 1,369 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 30 mm of rain",
+    "now": "about 41 mm of rain",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 652 mm",
+    "now": "about 819 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 16 mm",
+    "now": "about 24 mm",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "but nearly as much rain in a year.",
+    "now": "and about a quarter less rain in a year.",
+    "why": "The climate grid lost about half its rain in 2013, which no gauge here shows. That false drop is repaired from El Cuale and San José del Valle, so the record is wetter."
+   },
+   {
+    "field": "experience.feel",
+    "was": "From November to May the air is dry and the sky mostly rainless;",
+    "now": "From November to May the sky is mostly rainless and the air a little less humid;",
+    "why": "Humidity is now corrected to the airport station and averages 65–73% from November to May; the dry air was in the old record only."
+   },
+   {
+    "field": "history.immersive",
+    "was": "From November the air dries, afternoons settle",
+    "now": "From November the rain stops, afternoons settle",
+    "why": "Humidity is now corrected to the airport station and still averages 65–73% from November to May; it is the rain that stops, not the damp."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 313 km",
+    "now": "About 314 km",
+    "why": "The two map points are 313.5 km apart; now the same figure as in the Mazatlán file."
    }
   ],
   "removed": [

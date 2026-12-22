@@ -24,8 +24,8 @@
    "hurricane-track"
   ],
   "summaryShort": "A desert capital on a warm gulf bay, where a night wind from the Pacific eases summer and one tropical storm can bring years of rain.",
-  "summaryImmersive": "Late on a summer afternoon in La Paz, the wind can turn southwest and strengthen across the bay. This is the Coromuel, cool Pacific air drawn across a low part of the peninsula, and it often blows until mid-morning. It is welcome: afternoons average near 37 °C in July and August, and about 116 days a year pass 35 °C. Winter is the easy season, with afternoons near 26 °C, nights near 12 °C and no frost in the record. About 162 mm of rain falls in an average year, almost half of it in September, but averages hide the pattern here. The city’s weather station measured 524 mm in 2023 and 17 mm in 2024. Water is the lasting worry, because the local aquifer is overdrawn and taking in seawater. Hurricanes are the other: Liza killed more than 400 people in the city in 1976.",
-  "whyDistinct": "Mountains line most of the Baja California peninsula, but near La Paz there is a break in them. On late spring and summer evenings, cool marine air from the Pacific is drawn through it towards the warmer gulf, arriving as the south to southwest wind called the Coromuel. The city still has a gulf climate by day. Its water reaches about 30 °C in late summer, and its July afternoons average about 37 °C, against about 32 °C at Todos Santos on the Pacific shore. The same warm gulf side brings humid air in late summer, when humidity averages about 71% in September. The wind lowers the heat of the evening; it does not remove the hot season.",
+  "summaryImmersive": "Late on a summer afternoon in La Paz, the wind can turn southwest and strengthen across the bay. This is the Coromuel, cool Pacific air drawn across a low part of the peninsula, and it often blows until mid-morning. It is welcome: afternoons average near 37 °C in July and August, and about 116 days a year pass 35 °C. Winter is the easy season, with afternoons near 26 °C, nights near 12 °C and no frost in the record. About 171 mm of rain falls in an average year, more than two fifths of it in September, but averages hide the pattern here. The city’s weather station measured 524 mm in 2023 and 17 mm in 2024. Water is the lasting worry, because the local aquifer is overdrawn and taking in seawater. Hurricanes are the other: Liza killed more than 400 people in the city in 1976.",
+  "whyDistinct": "Mountains line most of the Baja California peninsula, but near La Paz there is a break in them. On late spring and summer evenings, cool marine air from the Pacific is drawn through it towards the warmer gulf, arriving as the south to southwest wind called the Coromuel. The city still has a gulf climate by day. Its water reaches about 30 °C in late summer, and its July afternoons average about 37 °C, against about 31 °C at Todos Santos on the Pacific shore. The same warm gulf side brings humid air in late summer: relative humidity averages about 67% in September. The wind lowers the heat of the evening; it does not remove the hot season.",
   "climate": {
    "tempHighC": [
     23.6,
@@ -97,7 +97,7 @@
     "Nopal and pitaya cactus"
    ],
    "tricky": [
-    "Anything without irrigation, since an average year has a dry spell of about 186 days",
+    "Anything without irrigation, since an average year has a dry spell of about 185 days",
     "Apples, cherries and other fruit that needs winter chill",
     "Leafy greens and other cool-season vegetables after April, as afternoons pass 31 °C",
     "Salt-sensitive crops where wells are drawing in seawater"
@@ -119,7 +119,7 @@
    "drought": {
     "level": "high",
     "trend": "worsening",
-    "note": "About 162 mm of rain falls in an average year, and the city station logged only 17 mm in all of 2024. Overpumping of the aquifer has long troubled the city’s supply, and a study published in 2023 (seen as a search result) links seawater entering the La Paz aquifer to pumping above natural recharge, so dry years add to an existing shortage."
+    "note": "About 171 mm of rain falls in an average year, and the city station logged only 17 mm in all of 2024. Overpumping of the aquifer has long troubled the city’s supply, and a study published in 2023 (seen as a search result) links seawater entering the La Paz aquifer to pumping above natural recharge, so dry years add to an existing shortage."
    },
    "extremeHeat": {
     "level": "high",
@@ -199,7 +199,7 @@
    {
     "placeId": "todos-santos-mx",
     "label": "Todos Santos, BCS",
-    "note": "About 78 km south on the Pacific side, where fog and sea air cool the days. July afternoons average about 32 °C against about 37 °C in La Paz, and about 31 days a year pass 35 °C, against 116."
+    "note": "About 78 km south on the Pacific side, where fog and sea air cool the days. July afternoons average about 31 °C against about 37 °C in La Paz, and only about four days a year pass 35 °C, against 116."
    },
    {
     "label": "El Triunfo, BCS",
@@ -212,7 +212,7 @@
    {
     "placeId": "mazatlan-mx",
     "label": "Mazatlán, Sinaloa",
-    "note": "About 410 km east-southeast across the gulf, linked by ferry. It receives about 606 mm of rain a year, more than three times the total in La Paz, and most of it falls from June to September."
+    "note": "About 410 km east-southeast across the gulf, linked by ferry. It receives about 782 mm of rain a year, more than four times the total in La Paz, and most of it falls from June to September."
    }
   ],
   "settlementsWithinZone": [
@@ -286,12 +286,12 @@
   ]
  },
  "experience": {
-  "feel": "Dry, bright and warm for much of the year, then hot and heavy at the end of summer. About 162 mm of rain falls in an average year. January afternoons average near 25.5 °C, August afternoons near 37 °C, and by September the humidity averages about 71%.",
+  "feel": "Dry, bright and warm for much of the year, then hot and heavy at the end of summer. About 171 mm of rain falls in an average year. January afternoons average near 25.5 °C, August afternoons near 37 °C, and by September the humidity averages about 67%.",
   "seasons": {
-   "winter": "Afternoons near 26 °C and nights near 12 °C, with about 11 mm of rain in the whole season. The bay cools to about 19 °C in February. Gray whales calve in Magdalena Bay, about 178 km west-northwest on the Pacific coast.",
+   "winter": "Afternoons near 26 °C and nights near 12 °C, with about 12 mm of rain in the whole season. The bay cools to about 19 °C in February. Gray whales calve in Magdalena Bay, about 178 km west-northwest on the Pacific coast.",
    "spring": "Almost no rain, about 2 mm from March to May, while afternoons climb from about 29 °C in March to 34 °C in May. Nights still fall to about 15 °C, and by late spring the Coromuel begins to blow in the evenings.",
-   "summer": "Afternoons near 37 °C and nights rising to about 25 °C in August. June is still dry and July brings about 8 mm of rain; by August the air is more humid and the gulf is near 29 °C. The Coromuel can blow from late afternoon to mid-morning.",
-   "autumn": "September is the wettest month, about 79 mm, and tropical storms bring much of it. Afternoons stay near 36 °C in September and 34 °C in October. By November they ease to about 30 °C, with nights near 17 °C."
+   "summer": "Afternoons near 37 °C and nights rising to about 25 °C in August. June is still dry and July brings about 9 mm of rain; by August the air is more humid and the gulf is near 29 °C. The Coromuel can blow from late afternoon to mid-morning.",
+   "autumn": "September is the wettest month, about 75 mm, and tropical storms bring much of it. Afternoons stay near 36 °C in September and 34 °C in October. By November they ease to about 30 °C, with nights near 17 °C."
   },
   "travelerFit": "Visitors use the city as a base for Isla Espíritu Santo, whale sharks, Balandra and the hill town of El Triunfo. Winter and spring are the most comfortable seasons; from August to October a trip needs flexible dates.",
   "residentFit": "It suits people who want a full-service capital with mild winters, sailing and marine science, and who can live with a long hot season, allow for a strained water supply and prepare a house for tropical storms.",
@@ -303,7 +303,7 @@
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Checked against GHCN-Daily MXN00003074 (La Paz DGE, 2.3 km, 22 overlapping years); no correction needed."
+    "note": "Rain is corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (32 overlapping years), and humidity to the La Paz weather station. Temperatures needed no correction."
    },
    {
     "label": "SMN/CONAGUA — climate normals 1991–2020, station 3074 La Paz (DGE)",
@@ -562,7 +562,7 @@
     "note": "Overpumped aquifers and air quality."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the La Paz (DGE) station, 2.3 km away, over 22 overlapping years and needed no correction. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and wetter (about 185 mm a year against 162 mm); a few storm days change such averages a great deal. Daily rain and temperature extremes come from the station’s log, which has gaps (no rain readings in 2018 or 2021, almost none in 2020, and part of 2017 missing), and assigns rain to the day it was read. The Köppen code BWh is computed from the climate record. The hardiness zone is an estimate from the coldest night of an average year (7.6 °C), just on the warm side of the 11a–11b boundary. The soil pH range, scores and risk levels are editorial. The seawater studies, housing, pearl farm, bay mangroves, whale shark rules and state rainfall projection rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away, because the grid lost rain after 2009; three other gauges show the same change. That raised the yearly total from 162 to about 171 mm. Humidity is corrected to the La Paz weather station. Temperatures were checked against the station and left as they are. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and still wetter (about 185 mm a year); a few storm days change such averages a great deal. Daily rain and temperature extremes come from the station’s log, which has gaps (no rain readings in 2018 or 2021, almost none in 2020, and part of 2017 missing), and assigns rain to the day it was read. The Köppen code BWh is computed from the climate record. The hardiness zone is an estimate from the coldest night of an average year (7.6 °C), just on the warm side of the 11a–11b boundary. The soil pH range, scores and risk levels are editorial. The seawater studies, housing, pearl farm, bay mangroves, whale shark rules and state rainfall projection rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Research cited in a Mexican journal projects 3–9% less rain by 2050 for the Baja California peninsula, with heavy downpours becoming more frequent in the state. National projections compiled on Wikipedia give a rise of 1.1–3.0 °C by 2060. No projection for the city itself is used here.",
    "outlook2100": "National projections give warming of 1.3–4.8 °C by 2090 and point to stronger hurricanes and higher seas on Mexican coasts. In a low city with an overdrawn coastal aquifer, both would matter, but how much is not calculated here.",
@@ -596,7 +596,7 @@
     "title": "The Coromuel, a borrowed Pacific wind",
     "paragraphs": [
      "Two seas shape the weather at La Paz. By day the city belongs to the Gulf of California, whose water at La Paz warms from about 19 °C in February to about 30 °C in September. By late spring the desert and the gulf are much warmer than the Pacific shore, and cool marine air is drawn across the peninsula towards them. Mountains block that flow along most of Baja California. Near La Paz they do not.",
-     "The wind blows from the south to southwest, mostly in late spring and summer. It starts in the late afternoon or early evening, often suddenly, and can last through the night into mid-morning. It can be very strong on the bay, which matters to anyone sailing or anchoring there. The Pacific shore stays much cooler in this season: at Todos Santos June afternoons average about 29 °C, against about 36 °C in La Paz.",
+     "The wind blows from the south to southwest, mostly in late spring and summer. It starts in the late afternoon or early evening, often suddenly, and can last through the night into mid-morning. It can be very strong on the bay, which matters to anyone sailing or anchoring there. The Pacific shore stays much cooler in this season: at Todos Santos June afternoons average about 27 °C, against about 36 °C in La Paz.",
      "The relief has limits. In the 1996–2025 record La Paz still averages about 132 nights a year above 20 °C, and August nights sit near 25 °C. No comparison of nights with and without the Coromuel was found, so its cooling is described here, not measured. How much of it reaches a particular street or house will depend on buildings and hills to the southwest."
     ]
    },
@@ -604,7 +604,7 @@
     "id": "rain-that-arrives-in-storms",
     "title": "Rain that arrives in storms",
     "paragraphs": [
-     "The average year brings about 162 mm of rain, and about 117 mm of it falls in August and September. The longest dry spell of an average year lasts about 186 days, roughly half the year. The hills are wetter: El Triunfo, at an elevation of 483 m, averages about 421 mm a year in the 1991–2020 normals, against about 185 mm at the La Paz station.",
+     "The average year brings about 171 mm of rain, and about 116 mm of it falls in August and September. The longest dry spell of an average year lasts about 185 days, roughly half the year. The hills are wetter: El Triunfo, at an elevation of 483 m, averages about 421 mm a year in the 1991–2020 normals, against about 185 mm at the La Paz station.",
      "Few years look like the average. The station’s daily log adds up to 524 mm in 2023 and 17 mm in 2024. As Tropical Storm Lidia approached and crossed the peninsula in 2017, the log shows 459 mm in three days, from 30 August to 1 September, with 261 mm credited to the last of them. That is well over two years of normal rain at the same station.",
      "This is why the dry streambeds matter to anyone choosing a house. On 30 September 1976 the station logged 137 mm as Hurricane Liza approached. A dam on El Cajoncito creek, at the edge of the city, burst and sent water and mud through the neighbourhoods below. In La Paz 412 people died, about 20,000 lost their homes, and the governor ordered low-lying residents to move permanently."
     ]
@@ -621,7 +621,7 @@
   ]
  },
  "history": {
-  "why": "La Paz faces the warm Gulf of California, so its days are hotter than those on the Pacific side: July afternoons average about 37 °C, against about 32 °C at Todos Santos. Mountains line most of the peninsula, but not here, and on many late spring and summer evenings cool Pacific air crosses to the bay as the Coromuel wind. Winter stays mild, with nights near 12 °C and no frost in the record. Rain averages about 162 mm a year and depends on tropical storms, so one year can bring many times as much as the next. The city sits between sea level and about 27 m, close to the storm surge as well as the breeze.",
+  "why": "La Paz faces the warm Gulf of California, so its days are hotter than those on the Pacific side: July afternoons average about 37 °C, against about 31 °C at Todos Santos. Mountains line most of the peninsula, but not here, and on many late spring and summer evenings cool Pacific air crosses to the bay as the Coromuel wind. Winter stays mild, with nights near 12 °C and no frost in the record. Rain averages about 171 mm a year and depends on tropical storms, so one year can bring many times as much as the next. The city sits between sea level and about 27 m, close to the storm surge as well as the breeze.",
   "history": [
    "People have lived with this gulf for a very long time: fishhooks cut from pearl oyster shell on Isla Espíritu Santo are more than 8,000 years old. The Pericú, who travelled by wooden raft and lived on fish, shellfish and desert plants, held the islands and the cape to the south. Historians still debate whether the bay itself was Pericú or Guaycura land, or disputed between them. In 1533 mutineers under Fortún Ximénez landed, plundered and raped, and he was killed in the fight that followed. Hernán Cortés arrived on 3 May 1535, but his colony failed for lack of food.",
    "Sebastián Vizcaíno gave the bay the name La Paz, peace, in 1596, though his settlement was soon abandoned too. The Jesuits Juan de Ugarte and Jaime Bravo founded a mission in 1720 at a place known as Airapí. It was sacked in the Pericú revolt of 1734 and abandoned in 1748, when its remaining converts were moved to Todos Santos. War and disease had destroyed the Pericú as a separate people by the late eighteenth century. After heavy rains ruined Loreto in 1828, the territorial government moved first to San Antonio and by 1830 to La Paz.",
@@ -805,10 +805,10 @@
    },
    {
     "field": "place.risks.drought",
-    "claim": "Average rain about 162 mm a year",
+    "claim": "Average rain about 171 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 162.2 (data sheet)",
+    "quote": "annual precipMm 170.8 (data sheet)",
     "via": "datasheet"
    },
    {
@@ -972,6 +972,126 @@
     "was": "The aquifer, housing,",
     "now": "The seawater studies, housing,",
     "why": "Overpumping itself now has an opened source."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "About 162 mm of rain falls in an average year, almost half of it in September, but",
+    "now": "About 171 mm of rain falls in an average year, more than two fifths of it in September, but",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "against about 32 °C at Todos Santos on the Pacific shore",
+    "now": "against about 31 °C at Todos Santos on the Pacific shore",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "when humidity averages about 71% in September",
+    "now": "when humidity averages about 67% in September",
+    "why": "Humidity is now corrected to the La Paz weather station."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "a dry spell of about 186 days",
+    "now": "a dry spell of about 185 days",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "About 162 mm of rain falls in an average year, and the city station",
+    "now": "About 171 mm of rain falls in an average year, and the city station",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "July afternoons average about 32 °C against about 37 °C in La Paz, and about 31 days a year pass 35 °C, against 116.",
+    "now": "July afternoons average about 31 °C against about 37 °C in La Paz, and only about four days a year pass 35 °C, against 116.",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "It receives about 606 mm of rain a year, more than three times the total in La Paz",
+    "now": "It receives about 782 mm of rain a year, more than four times the total in La Paz",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "experience.feel",
+    "was": "About 162 mm of rain falls in an average year. January",
+    "now": "About 171 mm of rain falls in an average year. January",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "experience.feel",
+    "was": "by September the humidity averages about 71%",
+    "now": "by September the humidity averages about 67%",
+    "why": "Humidity is now corrected to the La Paz weather station."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "with about 11 mm of rain in the whole season",
+    "now": "with about 12 mm of rain in the whole season",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July brings about 8 mm of rain",
+    "now": "July brings about 9 mm of rain",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the wettest month, about 79 mm",
+    "now": "September is the wettest month, about 75 mm",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00003074 (La Paz DGE, 2.3 km, 22 overlapping years); no correction needed.",
+    "now": "Rain is corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (32 overlapping years), and humidity to the La Paz weather station. Temperatures needed no correction.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "They were checked against the La Paz (DGE) station, 2.3 km away, over 22 overlapping years and needed no correction. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and wetter (about 185 mm a year against 162 mm); a few storm days",
+    "now": "Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away, because the grid lost rain after 2009; three other gauges show the same change. That raised the yearly total from 162 to about 171 mm. Humidity is corrected to the La Paz weather station. Temperatures were checked against the station and left as they are. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and still wetter (about 185 mm a year); a few storm days",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "June afternoons average about 29 °C, against about 36 °C in La Paz",
+    "now": "June afternoons average about 27 °C, against about 36 °C in La Paz",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "brings about 162 mm of rain, and about 117 mm of it",
+    "now": "brings about 171 mm of rain, and about 116 mm of it",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "lasts about 186 days, roughly half the year",
+    "now": "lasts about 185 days, roughly half the year",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "history.why",
+    "was": "against about 32 °C at Todos Santos. Mountains",
+    "now": "against about 31 °C at Todos Santos. Mountains",
+    "why": "The neighbour’s record was corrected as well."
+   },
+   {
+    "field": "history.why",
+    "was": "Rain averages about 162 mm a year",
+    "now": "Rain averages about 171 mm a year",
+    "why": "The rainfall record is now corrected month by month to SMN station 3074, 2.5 km away; the grid lost rain after 2009."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "brings humid air in late summer, when humidity averages about 67% in September.",
+    "now": "brings humid air in late summer: relative humidity averages about 67% in September.",
+    "why": "Clumsy double time reference."
    }
   ],
   "removed": [

@@ -149,7 +149,7 @@
     "Early-blooming fruit trees, when freezes often come into June",
     "Any crop without a dependable water source; the longest dry spell averages about 59 days"
    ],
-   "homeGarden": "Plan for about 106 frost-free days in the corrected record and only about 1,000 growing degree days (base 10 °C). Peas, greens and root crops suit that; tomatoes need an early variety and a cover ready in June and September. Rain from June to August totals only about 20 mm, so every bed needs watering. The 2023 USDA map puts the city in zone 6b.",
+   "homeGarden": "Plan for about 106 frost-free days in the climate record, or 99 by the airport’s median, and only about 1,000 growing degree days (base 10 °C). Peas, greens and root crops suit that; tomatoes need an early variety and a cover ready in June and September. Rain from June to August totals only about 20 mm, so every bed needs watering. The 2023 USDA map puts the city in zone 6b.",
    "orchard": "This is field-crop country, not orchard country. The airport’s median last freeze is 9 June (1991–2020), well after most fruit trees flower, so a home fruit tree needs a hardy late-blooming variety and a site above the low ground."
   },
   "risks": {
@@ -171,12 +171,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The station-corrected record averages about four days a year above 35 °C, and nights almost never stay above 20 °C. The airport reached 39.4 °C, the highest in its daily record (1959–1970 and since late 1997), on 28 June 2021 and again on 29 July 2022."
+    "note": "The climate record averages about four days a year above 35 °C, and nights almost never stay above 20 °C. The airport reached 39.4 °C, the highest in its daily record (1959–1970 and since late 1997), on 28 June 2021 and again on 29 July 2022."
    },
    "extremeCold": {
     "level": "moderate",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −16 °C in the corrected record and nearer −19 °C at the airport. The airport fell to −28.2 °C on 5 and 6 January 2017 and to −31.7 °C on 23 January 1962."
+    "note": "The coldest night of an average year is about −16 °C in the climate record and nearer −19 °C at the airport. The airport fell to −28.2 °C on 5 and 6 January 2017 and to −31.7 °C on 23 January 1962."
    },
    "smoke": {
     "level": "high",
@@ -270,7 +270,7 @@
   ],
   "whoWouldLove": "People who want dry air, cool summer nights, four clear seasons and big flocks of waterfowl close by, in a small city with its own hospital, a university campus and a daily train.",
   "whoMightNot": "Anyone whose lungs suffer in smoke or stagnant winter air, gardeners set on long-season crops, buyers who assume a well or irrigation supply is secure, and people who need frequent flights.",
-  "confidence": "high",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Klamath Falls",
@@ -351,9 +351,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to Klamath Falls airport (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Klamath Falls airport (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily USW00094236 (about 10 km away, 28 overlapping years).",
+    "note": "Precipitation corrected to GHCN-Daily USW00094236 (about 10 km away, 28 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -618,7 +618,7 @@
     "url": "https://en.wikipedia.org/wiki/Captain_Jack%27s_Stronghold"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years); the validation is rated high, and grid and airport agree on precipitation (about 284 mm and 283 mm a year). The older in-town station, Klamath Falls 2 SSW, averaged about 360 mm in 1981–2010, so the city itself may be wetter than the airport. The airport has no snowfall normals, so monthly snowfall comes from that in-town station for 1981–2010, and may not reflect recent winters. The Köppen code is Dsb with the 0 °C boundary; December averages about −0.1 °C, so the place sits on the line with Csb. The 2023 USDA map gives zone 6b, while the grid’s coldest night of an average year (−16.3 °C) would fall in 7a. How strongly cold air pools in particular hollows is inferred from terrain, the hardiness map and two stations with different periods. Smoke-day counts, the 2021 canal closure and dry wells, the 2026 allocation, the salmon at Link River Dam in 2025 and the soil series details rest on search results rather than opened pages; each was found again in a second, separate search.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years). Confidence is moderate because that correction was large: the uncorrected grid gave nearly half as much again as the airport measures. After it, record and airport agree (about 284 mm and 283 mm a year). Temperature is the grid’s own, and it shows fewer freezing nights than the airport, about 168 a year against 184. The older in-town station, Klamath Falls 2 SSW, averaged about 360 mm in 1981–2010, so the city itself may be wetter than the airport. The airport has no snowfall normals, so monthly snowfall comes from that in-town station for 1981–2010, and may not reflect recent winters. The Köppen code is Dsb with the 0 °C boundary; December averages about −0.1 °C, so the place sits on the line with Csb. The 2023 USDA map gives zone 6b, while the grid’s coldest night of an average year (−16.3 °C) would fall in 7a. How strongly cold air pools in particular hollows is inferred from terrain, the hardiness map and two stations with different periods. Smoke-day counts, the 2021 canal closure and dry wells, the 2026 allocation, the salmon at Link River Dam in 2025 and the soil series details rest on search results rather than opened pages; each was found again in a second, separate search.",
   "climateChange": {
    "outlook2050": "EPA reports that most of Oregon has warmed by about 1.1 °C over the past century and that Cascade snowpack has fallen about 20 percent since 1950. By 2050 it expects snow to melt three to four weeks earlier, leaving less summer streamflow. In a basin that stores spring runoff in a shallow lake, that is likely to tighten the summer water budget. No projection made for Klamath Falls itself is used here.",
    "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and notes that forests of the Eastern Cascades may be more vulnerable than those farther west. For this basin that points to more smoke; how much more is not projected here.",
@@ -636,7 +636,7 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the corrected record."
+     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the climate record."
     }
    ],
    "resilienceNote": "Cool nights soften the heat, but water is the binding constraint: farms, two endangered fish species, downstream salmon and the refuges draw on the same lake and river. The winter air has improved through wood-stove rules and replacements, which shows that at least one local problem can be managed."
@@ -1066,6 +1066,54 @@
     "was": "so monthly snowfall comes from the older in-town station, Klamath Falls 2 SSW, for 1981–2010,",
     "now": "so monthly snowfall comes from that in-town station for 1981–2010,",
     "why": "Avoids naming the station twice."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years); the validation is rated high, and grid and airport agree on precipitation (about 284 mm and 283 mm a year).",
+    "now": "with precipitation corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years). Confidence is moderate because that correction was large: the uncorrected grid gave nearly half as much again as the airport measures. After it, record and airport agree (about 284 mm and 283 mm a year). Temperature is the grid’s own, and it shows fewer freezing nights than the airport, about 168 a year against 184.",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed. The old text also implied that temperature was corrected."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 106 frost-free days in the corrected record",
+    "now": "about 106 frost-free days in the climate record, or 99 by the airport’s median,",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record averages",
+    "now": "The climate record averages",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "in the corrected record",
+    "now": "in the climate record",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "in the corrected record",
+    "now": "in the climate record",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means, corrected to Klamath Falls airport",
+    "now": "1996–2025 means, precipitation corrected to Klamath Falls airport",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily",
+    "now": "Precipitation corrected to GHCN-Daily",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
    }
   ],
   "removed": [

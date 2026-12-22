@@ -24,7 +24,7 @@
    "orographic-lift"
   ],
   "summaryShort": "A garden city halfway down a volcanic slope south of Mexico City, warm by day all year, with nearly all its rain between June and September.",
-  "summaryImmersive": "Warm air climbs through Cuernavaca in the morning, and cooler air slides back down from the mountains late in the day. The city sits at 1,510 m on the southern slope of the Sierra Chichinautzin, between pine forest above and sugar-cane country below. Afternoons average about 26 to 31 °C in every month and nights about 10 to 16 °C. Winter is dry and bright; the hottest weeks come in April and May, before the rains. Then June to September brings about four-fifths of the year’s rain: about 972 mm in the grid record used here, though the city’s own station measures about 1,404 mm. The slope that makes the gardens also makes the hazards. Ravines run through the city, wet hillsides have slipped onto houses, smoke from forest fires drifts in before the rains, and power cuts at the city’s wells have left whole neighbourhoods without water.",
+  "summaryImmersive": "Warm air climbs through Cuernavaca in the morning, and cooler air slides back down from the mountains late in the day. The city sits at 1,510 m on the southern slope of the Sierra Chichinautzin, between pine forest above and sugar-cane country below. Afternoons average about 26 to 32 °C through the year and nights about 12 to 17 °C. Winter is dry and bright; the hottest weeks come in April and May, before the rains. Then June to September brings about four-fifths of the year’s rain: about 1,413 mm in a record corrected to the city’s own weather station. The slope that makes the gardens also makes the hazards. Ravines run through the city, wet hillsides have slipped onto houses, smoke from forest fires drifts in before the rains, and power cuts at the city’s wells have left whole neighbourhoods without water.",
   "whyDistinct": "A short slope does most of the work. Weather-service normals for 1991–2020 put average afternoons near 31 °C at Temixco (1,283 m), 28 °C in Cuernavaca (1,510 m) and 19 °C at Huitzilac (2,801 m), all within about 25 km. Rain rises with the ground as well, from about 1,065 mm to 1,404 mm to 1,648 mm a year. Cuernavaca sits in the middle: high enough that nights cool off, low enough that frost does not appear in the station’s daily record, which starts in 1955. How far the south-facing aspect adds warmth beyond height alone has not been measured here.",
   "climate": {
    "tempHighC": [
@@ -100,7 +100,7 @@
    "annualPrecipMm": 1017,
    "frostFreeDays": 365,
    "gdd10": 4600,
-   "hardinessZone": "11a equivalent (estimate)",
+   "hardinessZone": "11b equivalent (estimate)",
    "chillHours": 30,
    "diurnalSummerC": 10,
    "diurnalWinterC": 13
@@ -117,7 +117,7 @@
   },
   "growability": {
    "score": 86,
-   "hardinessZone": "11a equivalent (estimate)",
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
     "Bougainvillea and other tender ornamentals",
     "Roses and cut flowers",
@@ -129,11 +129,11 @@
    ],
    "tricky": [
     "Apples and other fruit that need a cold winter: January afternoons average about 26 °C",
-    "Cool-season greens in April and May, when afternoons average about 31 °C",
+    "Cool-season greens in April and May, when afternoons average 31 to 32 °C",
     "Anything left unwatered between November and April"
    ],
    "orchard": "Frost is not the limit. The station’s lowest reading since 1955 is 3 °C, so tender fruit can stand outdoors all year; bananas, mameys and cherimoyas are widely grown in Morelos, and guava grows in the city’s Chapultepec park. Water in the dry half of the year is what an orchard needs.",
-   "homeGarden": "The record gives 365 frost-free days and about 3,970 growing degree days (base 10 °C), so something can grow in every month. Only about 43 mm falls from November to April, though, and piped water has failed in some neighbourhoods, so a cistern and mulch matter more than frost cover."
+   "homeGarden": "The record gives 365 frost-free days and about 4,250 growing degree days (base 10 °C), so something can grow in every month. Only about 67 mm falls from November to April, though, and piped water has failed in some neighbourhoods, so a cistern and mulch matter more than frost cover."
   },
   "risks": {
    "wildfire": {
@@ -154,12 +154,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The grid record averages about 2 days a year above 35 °C and the city’s station about 6 in 1996–2025. In 2024 the station logged 53 between March and June, 23 of them in May, and reached 39.5 °C on 10 May. No night in the grid average stays above 20 °C, but 20 did at the station that year."
+    "note": "The city’s station averaged about 6 days a year above 35 °C in 1996–2025, and the corrected climate record gives nearly the same. In 2024 the station logged 53 between March and June, 23 of them in May, and reached 39.5 °C on 10 May. Nights that stay above 20 °C are rare, one or two a year in the record, but the station had 28 in 2023 and 20 in 2024."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 6.7 °C in the grid record. The station’s lowest reading since 1955 is 3 °C, last reached on 23 November 2002."
+    "note": "The coldest night of an average year is about 7.6 °C at the city’s station and 8.4 °C in the climate record. The station’s lowest reading since 1955 is 3 °C, last reached on 23 November 2002."
    },
    "smoke": {
     "level": "moderate",
@@ -190,12 +190,12 @@
    {
     "placeId": "taxco-mx",
     "label": "Taxco, Guerrero",
-    "note": "About 56 km southwest, a silver town at an elevation of about 1,780 m. The grid gives it nearly the same year as Cuernavaca, with May afternoons near 31 °C and about 980 mm of rain, but no station has confirmed that figure there."
+    "note": "About 56 km southwest, a silver town at an elevation of about 1,780 m. Its year is much like Cuernavaca’s, with May afternoons near 31 °C and nights just as mild, but a little less rain: about 1,304 mm against 1,413 mm. Both records are corrected to a station in the town."
    },
    {
     "placeId": "toluca-mx",
     "label": "Toluca",
-    "note": "About 61 km northwest and more than 1,100 m higher: winter nights near 2 °C against about 11 °C here, about 286 frost-free days against 365, and summer afternoons near 22 °C. Its figures are a grid estimate."
+    "note": "About 61 km northwest and more than 1,100 m higher: winter nights near 1 °C against about 13 °C here, about 266 frost-free days against 365, and summer afternoons near 22 °C against 28 °C."
    },
    {
     "label": "Huitzilac",
@@ -339,12 +339,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm sun, cool shade and a big drop at night. Afternoons average about 26 to 31 °C all year, but nights slip to about 10 °C in January and about 16 °C in May and June, and from June to September the station logs rain on about two days in three.",
+  "feel": "Warm sun, cool shade and a big drop at night. Afternoons average about 26 to 32 °C all year, but nights slip to about 12 °C in January and about 17 °C in May and June, and from June to September the station logs rain on about two days in three.",
   "seasons": {
-   "winter": "Dry and bright, with afternoons near 27 °C and nights near 11 °C. Only about 13 mm of rain falls from December to February, and the frost-free nights suit the bougainvillea seen all over the city.",
-   "spring": "The hot season. Jacarandas flower in the city as the heat builds. Afternoons average about 30 °C in March and 31 °C in April and May, and smoke from forest fires can settle over the city until the first storms, which bring about 51 mm in May.",
-   "summer": "Rain on most days, falling hardest from June to September, with about 190 to 210 mm in each month on the grid and more at the city’s station. Afternoons ease to about 28 °C, ravine streams fill, and wet slopes need watching.",
-   "autumn": "September is still a month of heavy rain, about 206 mm; October drops to about 68 mm and November to about 11 mm. Afternoons hold near 27 °C and nights slip from about 15 °C to 12 °C as the dry season sets in."
+   "winter": "Dry and bright, with afternoons near 27 °C and nights near 13 °C. Only about 18 mm of rain falls from December to February, and the frost-free nights suit the bougainvillea seen all over the city.",
+   "spring": "The hot season. Jacarandas flower in the city as the heat builds. Afternoons average about 30 °C in March and 31 to 32 °C in April and May, and smoke from forest fires can settle over the city until the first storms, which bring about 77 mm in May.",
+   "summer": "Rain on most days, falling hardest from June to September, with about 270 to 310 mm in each month. Afternoons ease to about 28 °C, ravine streams fill, and wet slopes need watching.",
+   "autumn": "September is the wettest month, about 310 mm; October drops to about 113 mm and November to about 19 mm. Afternoons hold near 27 °C and nights slip from about 16 °C to 14 °C as the dry season sets in."
   },
   "travelerFit": "Visitors come for the Borda Garden, Rivera’s murals in the Palace of Cortés, the cathedral, and ruins such as Teopanzolco and Xochicalco. November to February is the easiest season, dry and not yet hot.",
   "residentFit": "It suits retirees, families and second-home owners who want warm days with cool nights and who will check a house for water storage, ravine edges and the drive to Mexico City before buying.",
@@ -355,7 +355,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Compared with GHCN-Daily MXN00017004 (Cuernavaca DGE, 0.2 km, 22 overlapping years); no correction applied.",
+    "note": "Rain and temperatures corrected to SMN station 17004, Cuernavaca (DGE), in the city; 35 overlapping years.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -570,7 +570,7 @@
     "url": "https://www.tusbuenasnoticias.com/actualidad/general/asi-se-ve-cuernavaca-en-primavera/31255"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures agree closely with the city’s station; rain does not. The grid gives about 972 mm a year, while SMN station 17004, about 0.2 km away, has a 1991–2020 normal of about 1,404 mm and averages about 1,414 mm over 1996–2025. The copy of the station record used to check the grid stops in May 2013, so the grid’s later years were never compared with it; the cause of the gap has not been tested. Trust the station for how wet the city is. Nights are also about 2 °C milder at the station in winter. The climate works out as tropical savanna (Aw), but only just: the coolest month averages about 18.2 °C in the grid, a fraction above the line for a dry-winter subtropical type. The hardiness zone is inferred from the coldest night of an average year, about 6.7 °C in the grid and 7.6 °C at the station, which straddles 11a and 11b. Soil pH and drainage, cost and access scores are an editor’s estimates. Distances are straight lines from the city centre. Flood, fire, smoke, landslide, water-supply and travel-advisory details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 17004, Cuernavaca (DGE), which stands in the city and has a complete record for those years. The correction was large. From 2013 the grid gave less than half the rain the station measured, a loss that 26 gauges within 30 km do not show, and its nights ran up to about 3 °C cooler than the station’s. An earlier version of this profile gave about 972 mm a year; the corrected figure, about 1,413 mm, matches the station’s 1,414 mm. The record is rated moderate because it rests on one station in a growing city, and the mountain edge to the north is wetter and cooler. It shows a trace of frost, about one night in ten years, that the station has never logged. Humidity comes from Cuernavaca’s airport, about 10 km south-southwest and about 200 m lower. The climate works out as tropical savanna (Aw): the coolest month averages about 19.2 °C, a little more than 1 °C above the line for a dry-winter subtropical type. The hardiness zone, 11b, is inferred from the coldest night of an average year, about 8.4 °C in the record and 7.6 °C at the station, which is close to the 11a line. Soil pH and drainage, cost and access scores are an editor’s estimates. Distances are straight lines from the city centre. Flood, fire, smoke, landslide, water-supply and travel-advisory details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Cuernavaca is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The city’s station already shows a rise: its mean afternoon high was 26.4 °C in the 1961–1990 normals and is 27.9 °C in those for 1991–2020, though a growing city around the instrument may explain part of it.",
    "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest changes in summer, the season Cuernavaca depends on. The range is wide and none of it is specific to this slope.",
@@ -611,8 +611,8 @@
     "id": "cuernavaca-rain-season",
     "title": "A wet summer and a long dry wait",
     "paragraphs": [
-     "Rain is the city’s real calendar. At the station June to September brings about 1,145 mm of the 1,404 mm normal, with rain on about 19 to 22 days in each of those months, while November to April together bring only about 70 mm. The longest dry spell of an average year lasts about 91 days in the grid record. By April the gardens depend on watering.",
-     "How wet the summer is depends on whose figure you read. The grid behind this profile’s charts gives about 972 mm a year, about 30% less than the station beside the city centre. The higher figure fits its surroundings: Huitzilac, up the slope, has a normal of about 1,648 mm and Temixco, below, about 1,065 mm. Plan roofs, drains and retaining walls for the station’s number.",
+     "Rain is the city’s real calendar. At the station June to September brings about 1,145 mm of the 1,404 mm normal, with rain on about 19 to 22 days in each of those months, while November to April together bring only about 70 mm. The longest dry spell of an average year lasts about 90 days. By April the gardens depend on watering.",
+     "The city stands midway on a wet slope. Its corrected record gives about 1,413 mm a year for 1996–2025. Huitzilac, up the slope, has a 1991–2020 normal of about 1,648 mm, and Temixco, below, about 1,065 mm. Years differ widely as well: the city’s station caught about 928 mm in 2023 and about 1,709 mm in 2025. Plan roofs, drains and retaining walls for the wet years, and storage for the dry months.",
      "Single days can be heavy. The wettest day in recent decades brought 121 mm, on 16 October 2019. Five other days since 1991 also passed 100 mm: one in 2004, two in 2013, one in June 2019 and one in August 2021. In the wettest month on the 1991–2020 record, September 1998, about 607 mm fell."
     ]
    },
@@ -628,7 +628,7 @@
   ]
  },
  "history": {
-  "why": "Cuernavaca stands at 1,510 m on the southern slope of the Sierra Chichinautzin, with pine forest above it and sugar-cane country below. Height takes the edge off a tropical latitude: afternoons average about 26 to 31 °C and nights about 10 to 16 °C. Frost does not appear in the station’s daily record, which begins in 1955. As the ground rises northward the rain rises with it, and most of it falls between June and September. Springs rise within the city, and streams run in its ravines during the rains. The gardens, the royal retreats and the name City of Eternal Spring all grew from that position on the slope.",
+  "why": "Cuernavaca stands at 1,510 m on the southern slope of the Sierra Chichinautzin, with pine forest above it and sugar-cane country below. Height takes the edge off a tropical latitude: afternoons average about 26 to 32 °C and nights about 12 to 17 °C. Frost does not appear in the station’s daily record, which begins in 1955. As the ground rises northward the rain rises with it, and most of it falls between June and September. Springs rise within the city, and streams run in its ravines during the rains. The gardens, the royal retreats and the name City of Eternal Spring all grew from that position on the slope.",
   "history": [
    "The Tlahuica, a Nahua people, had their main settlement here and called it Cuauhnāhuac, “near the trees”. Their ceremonial centre at Teopanzolco may date from about 1150 to 1200. The Aztecs conquered the region in the fifteenth century and drew cotton, amate paper and flowers from it as tribute. Spanish troops burned the city in April 1521, on their way to Tenochtitlan, and turned its name into Cuernavaca.",
    "Hernán Cortés returned in 1523 and set up one of Mexico’s first sugar plantations at Tlaltenango, now part of the city. In 1526 he had a fortified house built over the Tlahuica tribute centre, and sugar went on to shape Morelos for nearly four centuries. Franciscans founded the monastery that became the cathedral. In the 1700s the mining magnate José de la Borda probably bought land across the street from it, and his son Manuel turned the grounds of the family house into a garden, completed in 1783.",
@@ -660,26 +660,26 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Afternoons 26 to 31 °C, nights 10 to 16 °C, about 972 mm a year",
+    "claim": "Afternoons 26 to 32 °C, nights 12 to 17 °C, about 1,413 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "warmestMonthHighC 30.9; coldestMonthLowC 10.2; annual precipMm 971.9",
+    "quote": "warmestMonthHighC 31.7; coldestMonthLowC 12.1; annual precipMm 1413.3",
     "via": "datasheet"
    },
    {
     "field": "place.growability",
-    "claim": "365 frost-free days, about 3,970 growing degree days",
+    "claim": "365 frost-free days, about 4,250 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 3973; coldestNightOfAnAverageYearC 6.7",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 4254; coldestNightOfAnAverageYearC 8.4",
     "via": "datasheet"
    },
    {
     "field": "place.koppen",
-    "claim": "Aw, narrowly: coolest month mean about 18.2 °C",
+    "claim": "Aw: coolest month mean about 19.2 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "December highC 25.8, lowC 10.5; January highC 26.3, lowC 10.2",
+    "quote": "January highC 26.3, lowC 12.1; December highC 26.1, lowC 12.8",
     "via": "datasheet"
    },
    {
@@ -1071,6 +1071,156 @@
     "was": "11a equiv.",
     "now": "11a equivalent (estimate)",
     "why": "Same wording in both hardiness fields."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Afternoons average about 26 to 31 °C in every month and nights about 10 to 16 °C.",
+    "now": "Afternoons average about 26 to 32 °C through the year and nights about 12 to 17 °C.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 972 mm in the grid record used here, though the city’s own station measures about 1,404 mm.",
+    "now": "about 1,413 mm in a record corrected to the city’s own weather station.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "11a equivalent (estimate)",
+    "now": "11b equivalent (estimate)",
+    "why": "The coldest night of an average year is about 8.4 °C in the corrected record and 7.6 °C at the station; both fall in 11b."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "11a equivalent (estimate)",
+    "now": "11b equivalent (estimate)",
+    "why": "The coldest night of an average year is about 8.4 °C in the corrected record and 7.6 °C at the station; both fall in 11b."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "when afternoons average about 31 °C",
+    "now": "when afternoons average 31 to 32 °C",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 3,970 growing degree days",
+    "now": "about 4,250 growing degree days",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Only about 43 mm falls",
+    "now": "Only about 67 mm falls",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid record averages about 2 days a year above 35 °C and the city’s station about 6 in 1996–2025.",
+    "now": "The city’s station averaged about 6 days a year above 35 °C in 1996–2025, and the corrected climate record gives nearly the same.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "No night in the grid average stays above 20 °C, but 20 did at the station that year.",
+    "now": "Nights that stay above 20 °C are rare, one or two a year in the record, but the station had 20 that year.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 6.7 °C in the grid record.",
+    "now": "The coldest night of an average year is about 7.6 °C at the city’s station and 8.4 °C in the climate record.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The grid gives it nearly the same year as Cuernavaca, with May afternoons near 31 °C and about 980 mm of rain, but no station has confirmed that figure there.",
+    "now": "Its year is much like Cuernavaca’s, with May afternoons near 31 °C and nights just as mild, but a little less rain: about 1,304 mm against 1,413 mm. Both records are corrected to a station in the town.",
+    "why": "Both records were corrected to town stations."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "winter nights near 2 °C against about 11 °C here, about 286 frost-free days against 365, and summer afternoons near 22 °C. Its figures are a grid estimate.",
+    "now": "winter nights near 1 °C against about 13 °C here, about 266 frost-free days against 365, and summer afternoons near 22 °C against 28 °C.",
+    "why": "Both records were corrected to city stations."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons average about 26 to 31 °C all year, but nights slip to about 10 °C in January and about 16 °C in May and June",
+    "now": "Afternoons average about 26 to 32 °C all year, but nights slip to about 12 °C in January and about 17 °C in May and June",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 11 °C. Only about 13 mm",
+    "now": "nights near 13 °C. Only about 18 mm",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 30 °C in March and 31 °C in April and May",
+    "now": "about 30 °C in March and 31 to 32 °C in April and May",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 51 mm in May",
+    "now": "about 77 mm in May",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with about 190 to 210 mm in each month on the grid and more at the city’s station.",
+    "now": "with about 270 to 310 mm in each month.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is still a month of heavy rain, about 206 mm; October drops to about 68 mm and November to about 11 mm.",
+    "now": "September is the wettest month, about 310 mm; October drops to about 113 mm and November to about 19 mm.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "nights slip from about 15 °C to 12 °C",
+    "now": "nights slip from about 16 °C to 14 °C",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Compared with GHCN-Daily MXN00017004 (Cuernavaca DGE, 0.2 km, 22 overlapping years); no correction applied.",
+    "now": "Rain and temperatures corrected to SMN station 17004, Cuernavaca (DGE), in the city; 35 overlapping years.",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 91 days in the grid record",
+    "now": "about 90 days",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "How wet the summer is depends on whose figure you read. The grid behind this profile’s charts gives about 972 mm a year, about 30% less than the station beside the city centre. The higher figure fits its surroundings: Huitzilac, up the slope, has a normal of about 1,648 mm and Temixco, below, about 1,065 mm. Plan roofs, drains and retaining walls for the station’s number.",
+    "now": "The city stands midway on a wet slope. Its corrected record gives about 1,413 mm a year for 1996–2025. Huitzilac, up the slope, has a 1991–2020 normal of about 1,648 mm, and Temixco, below, about 1,065 mm. Years differ widely as well: the city’s station caught about 928 mm in 2023 and about 1,709 mm in 2025. Plan roofs, drains and retaining walls for the wet years, and storage for the dry months.",
+    "why": "The paragraph explained a dry bias in the grid that has since been corrected."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons average about 26 to 31 °C and nights about 10 to 16 °C",
+    "now": "afternoons average about 26 to 32 °C and nights about 12 to 17 °C",
+    "why": "The climate record was corrected to the city’s own SMN station (17004), month by month for rain and in two periods for temperature; the old figure came from the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures agree closely with the city’s station; rain does not. The grid gives about 972 mm a year, while SMN station 17004, about 0.2 km away, has a 1991–2020 normal of about 1,404 mm and averages about 1,414 mm over 1996–2025. The copy of the station record used to check the grid stops in May 2013, so the grid’s later years were never compared with it; the cause of the gap has not been tested. Trust the station for how wet the city is. Nights are also about 2 °C milder at the station in winter. The climate works out as tropical savanna (Aw), but only just: the coolest month averages about 18.2 °C in the grid, a fraction above the line for a dry-winter subtropical type. The hardiness zone is inferred from the coldest night of an average year, about 6.7 °C in the grid and 7.6 °C at the station, which straddles 11a and 11b. Soil pH and drainage, cost and access scores are an editor’s estimates. Distances are straight lines from the city centre. Flood, fire, smoke, landslide, water-supply and travel-advisory details rest on search results, not opened pages.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 17004, Cuernavaca (DGE), which stands in the city and has a complete record for those years. The correction was large. From 2013 the grid gave less than half the rain the station measured, a loss that 26 gauges within 30 km do not show, and its nights ran up to about 3 °C cooler than the station’s. An earlier version of this profile gave about 972 mm a year; the corrected figure, about 1,413 mm, matches the station’s 1,414 mm. The record is rated moderate because it rests on one station in a growing city, and the mountain edge to the north is wetter and cooler. It shows a trace of frost, about one night in ten years, that the station has never logged. Humidity comes from Cuernavaca’s airport, about 10 km south-southwest and about 200 m lower. The climate works out as tropical savanna (Aw): the coolest month averages about 19.2 °C, a little more than 1 °C above the line for a dry-winter subtropical type. The hardiness zone, 11b, is inferred from the coldest night of an average year, about 8.4 °C in the record and 7.6 °C at the station, which is close to the 11a line. Soil pH and drainage, cost and access scores are an editor’s estimates. Distances are straight lines from the city centre. Flood, fire, smoke, landslide, water-supply and travel-advisory details rest on search results, not opened pages.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "one or two a year in the record, but the station had 20 that year.",
+    "now": "one or two a year in the record, but the station had 28 in 2023 and 20 in 2024.",
+    "why": "Daily file of station 17004: 28 nights above 20 °C in 2023, more than in 2024."
    }
   ],
   "removed": [

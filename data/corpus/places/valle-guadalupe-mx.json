@@ -22,8 +22,8 @@
    "sea-breeze"
   ],
   "summaryShort": "Wine valley in the hills behind Ensenada, where sea air tempers hot, nearly rainless summers and one overdrawn aquifer decides how much can grow.",
-  "summaryImmersive": "You can cross the river here and not see water: the Guadalupe arroyo runs beneath a smooth, sandy valley floor rimmed with granite hills, and surfaces only after heavy rain. The valley lies about 24 km inland, open at its lower end to sea breezes and fog, without which it would be closer to desert. August afternoons average about 31 °C and nights near 13 °C, and only about 4 mm of rain falls from June through August, out of about 238 mm in a year. An estimated 70% of Mexican wine comes from here. The same aquifer supplies the vines, the villages and the city of Ensenada, and official figures for 2015 put the pumping about 30% above the recharge. Wildfire is the other hard edge: a fire in June 2024 burned about 800 ha here.",
-  "whyDistinct": "Several valleys near Ensenada run roughly at right angles to the Pacific, and that lets sea breezes and fog move inland. Valle de Guadalupe is far enough from the water to warm strongly, with summer afternoons averaging 30 °C against about 25 °C in Ensenada, yet open enough at its southwestern end for cool air to enter. The result is a wide day–night swing of about 18 °C in summer on the climate grid. Rain follows the Mediterranean calendar, with about five-sixths of it falling from November to March, but the total is small enough to count as semi-arid. How far fog reaches up the valley on a given day has not been measured here.",
+  "summaryImmersive": "You can cross the river here and not see water: the Guadalupe arroyo runs beneath a smooth, sandy valley floor rimmed with granite hills, and surfaces only after heavy rain. The valley lies about 24 km inland, open at its lower end to sea breezes and fog, without which it would be closer to desert. August afternoons average about 32 °C and nights near 15 °C, and only about 5 mm of rain falls from June through August, out of about 269 mm in a year. An estimated 70% of Mexican wine comes from here. The same aquifer supplies the vines, the villages and the city of Ensenada, and official figures for 2015 put the pumping about 30% above the recharge. Wildfire is the other hard edge: a fire in June 2024 burned about 800 ha here.",
+  "whyDistinct": "Several valleys near Ensenada run roughly at right angles to the Pacific, and that lets sea breezes and fog move inland. Valle de Guadalupe is far enough from the water to warm strongly, with summer afternoons averaging 30 °C against about 26 °C in Ensenada, yet open enough at its southwestern end for cool air to enter. The result is a wide day–night swing of about 17 °C in summer. Rain follows the Mediterranean calendar, with about five-sixths of it falling from November to March, but the total is small enough to count as semi-arid. How far fog reaches up the valley on a given day has not been measured here.",
   "climate": {
    "tempHighC": [
     18.3,
@@ -98,7 +98,7 @@
    "annualPrecipMm": 249,
    "frostFreeDays": 260,
    "gdd10": 2200,
-   "hardinessZone": "9b equivalent (estimate)",
+   "hardinessZone": "10a equivalent (estimate)",
    "chillHours": 700,
    "diurnalSummerC": 15,
    "diurnalWinterC": 14
@@ -115,7 +115,7 @@
   },
   "growability": {
    "score": 78,
-   "hardinessZone": "9b equivalent (estimate)",
+   "hardinessZone": "10a equivalent (estimate)",
    "growsWell": [
     "Wine grapes, including Tempranillo, Nebbiolo, Cabernet Sauvignon and Chenin Blanc",
     "Olives",
@@ -123,12 +123,12 @@
     "Vegetables and herbs with irrigation"
    ],
    "tricky": [
-    "Anything unwatered from May to October, when only about 25 mm falls",
+    "Anything unwatered from May to October, when only about 29 mm falls",
     "Semillon and Viognier grapes, which do poorly with salty water",
     "Frost-tender plants on cold sites: frost counts differ widely between nearby stations"
    ],
    "orchard": "Grapes are the highest-value crop and need irrigation from wells and springs. Red Bordeaux varieties are the most typical, and harvest starts in late July even though June fog slows ripening. Olive and orange trees are grown too, and the Dominican mission raised pears, olives and grapes here in the 1830s.",
-   "homeGarden": "The 1 km climate grid gives about 306 frost-free days and roughly 2,250 growing degree days (base 10 °C), enough for a long vegetable season if you can water it. The longest dry spell of an average year lasts about 167 days. Test the well for salt first, and watch a full winter on your own plot before planting anything tender."
+   "homeGarden": "The climate record gives about 306 frost-free days and roughly 2,600 growing degree days (base 10 °C), enough for a long vegetable season if you can water it. The longest dry spell of an average year lasts about 166 days. Test the well for salt first, and watch a full winter on your own plot before planting anything tender."
   },
   "risks": {
    "wildfire": {
@@ -149,12 +149,12 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024, and Olivares Mexicanos about 22; the climate grid gives about 12. Both stations reached 47 °C in the heat of 5–6 September 2020."
+    "note": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 12 and probably counts too few. Both stations reached 47 °C in the heat of 5–6 September 2020."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −1.7 °C on the climate grid. Rare outbreaks go lower: Agua Caliente recorded −7 °C on 14 January 2007 and Olivares Mexicanos −9 °C on 11 December 1966."
+    "note": "The coldest night of an average year is about −0.9 °C in the climate record. Rare outbreaks go lower: Agua Caliente recorded −7 °C on 14 January 2007 and Olivares Mexicanos −9 °C on 11 December 1966."
    },
    "smoke": {
     "level": "moderate",
@@ -181,11 +181,11 @@
    {
     "placeId": "ensenada-mx",
     "label": "Ensenada",
-    "note": "About 25 km south, on the Pacific at an elevation of about 15 m: summer afternoons average about 25 °C there against 30 °C in the valley, and yearly rain is about 198 mm against 238 mm. It is the service city for the valley."
+    "note": "About 25 km south, on the Pacific at an elevation of about 15 m: summer afternoons average about 26 °C there against 30 °C in the valley, and yearly rain is about 241 mm against 269 mm. It is the service city for the valley."
    },
    {
     "label": "La Misión",
-    "note": "About 24 km west, on the coast: August afternoons average about 27 °C in the weather service’s 1951–2010 normals, against about 31 °C on the valley floor."
+    "note": "About 24 km west, on the coast: August afternoons average about 27 °C in the weather service’s 1951–2010 normals, against about 32 °C on the valley floor."
    },
    {
     "label": "Mexicali",
@@ -284,7 +284,7 @@
     "label": "Go to the Fiestas de la Vendimia",
     "kind": "seasonal",
     "season": "August",
-    "note": "The harvest festival, held each August since the 1990s, brings tastings, concerts and dinners to the valley and to Ensenada. August afternoons average about 31 °C on the grid and can go far higher."
+    "note": "The harvest festival, held each August since the 1990s, brings tastings, concerts and dinners to the valley and to Ensenada. August afternoons average about 32 °C and can go far higher."
    },
    {
     "label": "See the Museo de la Vid y el Vino",
@@ -319,12 +319,12 @@
   ]
  },
  "experience": {
-  "feel": "Hot by day, cool by night, and dry for months. August afternoons average about 31 °C and nights about 13 °C on the climate grid, and the longest dry spell of an average year lasts about 167 days.",
+  "feel": "Hot by day, cool by night, and dry for months. August afternoons average about 32 °C and nights about 15 °C, and the longest dry spell of an average year lasts about 166 days.",
   "seasons": {
-   "winter": "Afternoons reach about 20 °C and nights fall to about 3 °C. Most of the year’s rain comes now, about 141 mm from December to February, and a big storm can bring the river briefly to the surface. How often it freezes depends on the site.",
-   "spring": "Afternoons climb from about 21 °C in March to 25 °C in May as the rain fades: about 37 mm in March, 15 mm in April and 6 mm in May.",
-   "summer": "Afternoons average about 30 °C and only about 4 mm of rain falls in three months. June fog slows the grapes, yet the harvest starts in late July and the festival fills August. The worst heat waves pass 40 °C.",
-   "autumn": "September is still full summer, with afternoons near 30 °C, and in 2020 it brought 47 °C to both nearby stations. By November afternoons ease to about 23 °C, and the month brings about 20 mm of rain."
+   "winter": "Afternoons reach about 20 °C and nights fall to about 5 °C. Most of the year’s rain comes now, about 152 mm from December to February, and a big storm can bring the river briefly to the surface. How often it freezes depends on the site.",
+   "spring": "Afternoons climb from about 21 °C in March to 25 °C in May as the rain fades: about 45 mm in March, 18 mm in April and 7 mm in May.",
+   "summer": "Afternoons average about 30 °C and only about 5 mm of rain falls in three months. June fog slows the grapes, yet the harvest starts in late July and the festival fills August. The worst heat waves pass 40 °C.",
+   "autumn": "September is still full summer, with afternoons near 30 °C, and in 2020 it brought 47 °C to both nearby stations. By November afternoons ease to about 24 °C, and the month brings about 25 mm of rain."
   },
   "travelerFit": "Visitors come for the wineries, the August harvest festival and country restaurants, with Kumiai and Russian colony museums close by and Ensenada’s port about 25 km south.",
   "residentFit": "It suits growers, winemakers and hospitality workers who can live with a village’s services, take care over water, and share the valley with a busy tourist trade.",
@@ -335,7 +335,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Not corrected to a local station; grid cell elevation 392 m.",
+    "note": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest; grid cell elevation 392 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -505,25 +505,25 @@
     "url": "https://www.imss.gob.mx/directorio?page=850"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They have not been corrected to a local station, so confidence is moderate. Two weather-service stations near the valley agree with the grid on afternoons and rain (about 258 mm a year at Agua Caliente in 1991–2020, against about 238 mm here) but have warmer summer nights: August lows average 17.3 °C at Agua Caliente and 14 °C at Olivares Mexicanos (1961–1990), against 13 °C on the grid. They also count far more days above 35 °C, about 31 and 22 a year against 12. Site differences and the smoothing in a grid may explain that; the cause was not tested. The Köppen code is computed from the grid: about 238 mm is too dry for a true Mediterranean class, and the 16 °C annual mean makes it cool semi-arid (BSk). Agua Caliente’s 18.4 °C mean would make it hot semi-arid (BSh). Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The hardiness zone and soil pH range are estimates. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 50 m lower than the grid cell. The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight or nine. Frost is now close to Olivares Mexicanos, which averaged five or six such nights a year in 2007–2024. Hot days do not: the record gives about 12 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. On the climate grid, June–August afternoons in 1996–2025 already ran about 0.7 °C warmer than in 1991–2020, and yearly rain was about 12.5% lower.",
+   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
    "outlook2100": "For the country as a whole, estimates run to about 1.3 to 4.8 °C of warming by 2090, with 3 to 15% less rain. The range is wide and none of it is specific to this valley. In the editor’s reading, more heat would raise the vines’ demand on an aquifer that is already overdrawn.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons were about 0.7 °C warmer in 1996–2025 than in 1991–2020 on the climate grid."
+     "note": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record."
     },
     {
      "variable": "Winter rain and aquifer recharge",
      "direction": "down",
-     "note": "Yearly rain on the grid fell about 12.5% between the same two periods, and wells in the wine region dropped by as much as 9 m in the drought of 2010–2015."
+     "note": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less."
     },
     {
      "variable": "Frost nights",
      "direction": "mixed",
-     "note": "Olivares Mexicanos averaged about 20 frost nights a year in 1961–1989 and under 2 in 2014–2024, but the grid shows January nights slightly colder, so the trend is unsettled."
+     "note": "Olivares Mexicanos averaged about 20 frost nights a year in 1961–1989 and under 2 in 2014–2024, but the fall was sudden, from ten or more a year in 2007–2013 to four or fewer since, so a change at the station cannot be ruled out. January nights in the climate record have barely changed."
     }
    ],
    "resilienceNote": "Water is the weak point. Growers have turned to drip irrigation, reclaimed waste water and white grapes, which ripen faster. A plan to bring in treated water from Tijuana had still not gone ahead by June 2026, and a growers’ leader blamed the cost."
@@ -533,16 +533,16 @@
     "id": "valle-guadalupe-marine-intrusion",
     "title": "Sea air in a semi-arid valley",
     "paragraphs": [
-     "The valley runs about 24 km from northeast to southwest, and its lower end opens toward the ocean. Cool air and fog come in that way and take the edge off the heat, and June fog slows the ripening of the grapes. Summer afternoons still average about 30 °C, roughly 5 °C warmer than in Ensenada on the coast.",
+     "The valley runs about 24 km from northeast to southwest, and its lower end opens toward the ocean. Cool air and fog come in that way and take the edge off the heat, and June fog slows the ripening of the grapes. Summer afternoons still average about 30 °C, about 4 °C warmer than in Ensenada on the coast.",
      "Inland, the difference grows. Agua Caliente, about 14 km east at 400 m, averages 33.5 °C on August afternoons in the weather service’s 1991–2020 normals and about 31 days a year above 35 °C. In Mexicali, about 123 km east-northeast on the desert side of the mountains, July afternoons average about 43 °C.",
-     "Rain keeps a Mediterranean calendar but not a Mediterranean amount. Of about 238 mm a year, roughly 141 mm falls from December to February and 4 mm from June to August. Totals swing widely: Olivares Mexicanos, in the southwest, recorded 147 mm in 2014 and 517 mm in 2019."
+     "Rain keeps a Mediterranean calendar but not a Mediterranean amount. Of about 269 mm a year, roughly 152 mm falls from December to February and 5 mm from June to August. Totals swing widely: Olivares Mexicanos, in the southwest, recorded 147 mm in 2014 and 517 mm in 2019."
     ]
    },
    {
     "id": "valle-guadalupe-cold-nights",
     "title": "Three stations, three kinds of night",
     "paragraphs": [
-     "Rain and afternoon heat are broadly similar across the area; nights are not. The climate grid gives about 30 frost nights a year at the mapped point. Agua Caliente averaged fewer than one a year in 1996–2024, while Olivares Mexicanos averaged five or six in 2007–2024, most of them before 2014, though both sit within about 60 m of each other in elevation.",
+     "Rain and afternoon heat are broadly similar across the area; nights are not. The climate record, corrected to Olivares Mexicanos, gives eight or nine frost nights a year at the mapped point. Agua Caliente averaged fewer than one a year in 1996–2024, while Olivares Mexicanos averaged five or six in 2007–2024, most of them before 2014, though both sit within about 60 m of each other in elevation.",
      "Ejido Carmen Serdán, about 16 km north at 560 m, averaged about 34 frost nights a year in the eleven nearly complete years on file between 1998 and 2019, but single years ran from 2 to 72. Cold air settling in low or enclosed ground would explain such gaps, but nobody has tested that for these sites, and instruments and observers also differ.",
      "For a grower the lesson is practical. Buds and citrus blossom respond to the coldest hour on their own slope, and a regional average cannot say when that comes. A winter of readings from a thermometer on the plot will tell you more about frost there than a distant station can."
     ]
@@ -559,7 +559,7 @@
   ]
  },
  "history": {
-  "why": "Valle de Guadalupe is a sandy, granite-rimmed valley about 24 km from the Pacific. Its southwestern end opens toward the ocean, so sea breezes and fog temper a climate that would otherwise be closer to desert. Afternoons from June to August still average about 30 °C, and nights fall well below that. Rain comes mostly from November to March and adds up to only about 238 mm a year, so the vines live on groundwater. The river that feeds the aquifer runs under its own bed and shows itself only after heavy rain. That mix of heat, cool nights and scarce water shapes both the wine and the arguments over how much more can be built.",
+  "why": "Valle de Guadalupe is a sandy, granite-rimmed valley about 24 km from the Pacific. Its southwestern end opens toward the ocean, so sea breezes and fog temper a climate that would otherwise be closer to desert. Afternoons from June to August still average about 30 °C, and nights fall well below that. Rain comes mostly from November to March and adds up to only about 269 mm a year, so the vines live on groundwater. The river that feeds the aquifer runs under its own bed and shows itself only after heavy rain. That mix of heat, cool nights and scarce water shapes both the wine and the arguments over how much more can be built.",
   "history": [
    "People have lived in the valley for an estimated 7,000 to 10,000 years. The Kumiai (Kumeyaay) called the area Ojá cuñurr, “painted cave”, after a great overhanging granite boulder with coloured pictographs. In June 1834 the Dominican Félix Caballero founded the mission of Nuestra Señora de Guadalupe del Norte here, the last of the Dominican missions, with nearly 5,000 head of cattle, wheat, olives, pears and vines. In 1840 Jatñil, a Kumiai captain who had earlier supported the missions, led a rebellion against forced conversions, and Caballero abandoned the site.",
    "The former mission lands then passed between private owners, and in 1858 the government sold the valley as unoccupied land, ignoring the Indigenous people who lived there. In 1905 a colony of religious dissenters from the Russian Empire, known as Molokans, bought the main ranch. About 104 families came between 1905 and 1911, building whitewashed adobe houses with steep shingled roofs. In 1928 wheat was the only crop they sold, though they also kept orchards, vegetable gardens and vineyards.",
@@ -583,50 +583,50 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "August afternoons about 31 °C, nights about 13 °C; about 4 mm June–August of about 238 mm a year",
+    "claim": "August afternoons about 32 °C, nights about 15 °C; about 5 mm June–August of about 269 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "August highC 31.4, lowC 13; summer precipMm 4; annual precipMm 238.3",
+    "quote": "August highC 31.8, lowC 15.2; summer precipMm 4.9; annual precipMm 268.5",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter about 20 °C and 3 °C with 141 mm; March 37, April 15, May 6 mm; November about 23 °C and 20 mm",
+    "claim": "Winter about 20 °C and 5 °C with 152 mm; March 45, April 18, May 7 mm; November about 24 °C and 25 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 19.7, meanLowC 3.2, precipMm 140.7; March 37.2, April 15.2, May 5.9; November highC 23.1, precipMm 20.3",
+    "quote": "winter meanHighC 20.4, meanLowC 4.9, precipMm 152; March 44.7, April 17.9, May 7.3; November highC 23.9, precipMm 24.7",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "306 frost-free days, about 2,250 growing degree days, longest dry spell about 167 days",
+    "claim": "306 frost-free days, about 2,600 growing degree days, longest dry spell about 166 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 306; growingDegreeDaysBase10C 2246; longestDrySpellDays 166.7",
+    "quote": "frostFreeDays 306; growingDegreeDaysBase10C 2599; longestDrySpellDays 165.6",
     "via": "datasheet"
    },
    {
     "field": "place.koppen",
-    "claim": "BSk: annual mean near 16 °C with about 238 mm, winter-wet",
+    "claim": "BSk: annual mean near 17 °C with about 269 mm, winter-wet",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 238.3; monthly highC and lowC average to a 16.0 °C annual mean",
+    "quote": "annual precipMm 268.5; monthly highC and lowC average to a 17.0 °C annual mean",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "June–August afternoons 0.7 °C warmer and yearly rain 12.5% lower than in 1991–2020",
+    "claim": "June–August afternoons 0.6 °C warmer and yearly rain about 4% lower than in 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.7, janLowDeltaC -0.7, annualPrecipDeltaPct -12.5",
+    "quote": "jjaHighDeltaC 0.6, janLowDeltaC 0.1, annualPrecipDeltaPct -3.7",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "Ensenada: summer afternoons about 25 °C and about 198 mm a year",
+    "claim": "Ensenada: summer afternoons about 26 °C and about 241 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "ensenada-mx summer meanHighC 25.3; annual precipMm 198.3",
+    "quote": "ensenada-mx summer meanHighC 25.7; annual precipMm 240.7",
     "via": "datasheet"
    },
    {
@@ -1064,6 +1064,192 @@
     "was": "July afternoons average about 42 °C",
     "now": "July afternoons average about 43 °C",
     "why": "The article’s 1991–2020 table gives 43.3 °C and 70.1 mm; the old temperature came from its 1951–2010 table."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "August afternoons average about 31 °C and nights near 13 °C, and only about 4 mm of rain falls from June through August, out of about 238 mm in a year.",
+    "now": "August afternoons average about 32 °C and nights near 15 °C, and only about 5 mm of rain falls from June through August, out of about 269 mm in a year.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "against about 25 °C in Ensenada",
+    "now": "against about 26 °C in Ensenada",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "a wide day–night swing of about 18 °C in summer on the climate grid",
+    "now": "a wide day–night swing of about 17 °C in summer",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equivalent (estimate)",
+    "now": "10a equivalent (estimate)",
+    "why": "The coldest night of an average year is about −0.9 °C in the corrected record and about −0.4 °C at Olivares Mexicanos in 2007–2024, just inside 10a."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9b equivalent (estimate)",
+    "now": "10a equivalent (estimate)",
+    "why": "The coldest night of an average year is about −0.9 °C in the corrected record and about −0.4 °C at Olivares Mexicanos in 2007–2024, just inside 10a."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "only about 25 mm falls",
+    "now": "only about 29 mm falls",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 1 km climate grid gives about 306 frost-free days and roughly 2,250 growing degree days",
+    "now": "The climate record gives about 306 frost-free days and roughly 2,600 growing degree days",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "lasts about 167 days",
+    "now": "lasts about 166 days",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024, and Olivares Mexicanos about 22; the climate grid gives about 12.",
+    "now": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 12 and probably counts too few.",
+    "why": "Recounted from the station’s daily file for 17 nearly complete years, 2007–2024; the record understates hot days."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −1.7 °C on the climate grid",
+    "now": "is about −0.9 °C in the climate record",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "summer afternoons average about 25 °C there against 30 °C in the valley, and yearly rain is about 198 mm against 238 mm",
+    "now": "summer afternoons average about 26 °C there against 30 °C in the valley, and yearly rain is about 241 mm against 269 mm",
+    "why": "Both records were corrected to nearby stations."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against about 31 °C on the valley floor",
+    "now": "against about 32 °C on the valley floor",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "August afternoons average about 31 °C on the grid and can go far higher.",
+    "now": "August afternoons average about 32 °C and can go far higher.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.feel",
+    "was": "August afternoons average about 31 °C and nights about 13 °C on the climate grid, and the longest dry spell of an average year lasts about 167 days.",
+    "now": "August afternoons average about 32 °C and nights about 15 °C, and the longest dry spell of an average year lasts about 166 days.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights fall to about 3 °C. Most of the year’s rain comes now, about 141 mm",
+    "now": "nights fall to about 5 °C. Most of the year’s rain comes now, about 152 mm",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 37 mm in March, 15 mm in April and 6 mm in May",
+    "now": "about 45 mm in March, 18 mm in April and 7 mm in May",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "only about 4 mm of rain",
+    "now": "only about 5 mm of rain",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November afternoons ease to about 23 °C, and the month brings about 20 mm of rain.",
+    "now": "By November afternoons ease to about 24 °C, and the month brings about 25 mm of rain.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Not corrected to a local station; grid cell elevation 392 m.",
+    "now": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest; grid cell elevation 392 m.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "roughly 5 °C warmer than in Ensenada",
+    "now": "about 4 °C warmer than in Ensenada",
+    "why": "Both records were corrected: 29.9 °C here against 25.7 °C in Ensenada."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Of about 238 mm a year, roughly 141 mm falls from December to February and 4 mm from June to August.",
+    "now": "Of about 269 mm a year, roughly 152 mm falls from December to February and 5 mm from June to August.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The climate grid gives about 30 frost nights a year at the mapped point.",
+    "now": "The climate record, corrected to Olivares Mexicanos, gives eight or nine frost nights a year at the mapped point.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "history.why",
+    "was": "only about 238 mm a year",
+    "now": "only about 269 mm a year",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "On the climate grid, June–August afternoons in 1996–2025 already ran about 0.7 °C warmer than in 1991–2020, and yearly rain was about 12.5% lower.",
+    "now": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons were about 0.7 °C warmer in 1996–2025 than in 1991–2020 on the climate grid.",
+    "now": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Yearly rain on the grid fell about 12.5% between the same two periods, and wells in the wine region dropped by as much as 9 m in the drought of 2010–2015.",
+    "now": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "but the grid shows January nights slightly colder, so the trend is unsettled.",
+    "now": "but the fall was sudden, from ten or more a year up to 2013 to four or fewer since, so a change at the station cannot be ruled out. January nights in the climate record have barely changed.",
+    "why": "The colder January nights were a fault in the grid; yearly counts recomputed from the station’s daily file."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025. They have not been corrected to a local station, so confidence is moderate. Two weather-service stations near the valley agree with the grid on afternoons and rain (about 258 mm a year at Agua Caliente in 1991–2020, against about 238 mm here) but have warmer summer nights: August lows average 17.3 °C at Agua Caliente and 14 °C at Olivares Mexicanos (1961–1990), against 13 °C on the grid. They also count far more days above 35 °C, about 31 and 22 a year against 12. Site differences and the smoothing in a grid may explain that; the cause was not tested. The Köppen code is computed from the grid: about 238 mm is too dry for a true Mediterranean class, and the 16 °C annual mean makes it cool semi-arid (BSk). Agua Caliente’s 18.4 °C mean would make it hot semi-arid (BSh). Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The hardiness zone and soil pH range are estimates. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 60 m lower. The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight or nine. Frost now agrees with Olivares Mexicanos. Hot days do not: the record gives about 12 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 10 km southwest and about 60 m lower.",
+    "now": "about 10 km southwest and about 50 m lower than the grid cell.",
+    "why": "The station is at 340 m and the grid cell at 392 m; 60 m is the gap to Agua Caliente, at 400 m."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost now agrees with Olivares Mexicanos.",
+    "now": "Frost is now close to Olivares Mexicanos, which averaged five or six such nights a year in 2007–2024.",
+    "why": "Eight or nine against five or six is close, not agreement; the text gives the station’s figure elsewhere."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "from ten or more a year up to 2013 to four or fewer since",
+    "now": "from ten or more a year in 2007–2013 to four or fewer since",
+    "why": "Several earlier years, such as 1961, 1962 and 1978, had fewer than ten in the station’s daily file."
    }
   ],
   "removed": [

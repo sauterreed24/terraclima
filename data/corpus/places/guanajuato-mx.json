@@ -13,7 +13,7 @@
   "elevationM": 2045,
   "reliefContext": "The city fills a narrow valley in the Sierra de Guanajuato, with its municipal seat listed at 2,045 m. Peaks named in the municipality, among them Santa Rosa, Sirena and the Bufa crags, average about 2,400 m, and to the south and west the land drops to the Bajío plain at about 1,700 to 1,800 m.",
   "biome": "Highland grassland on the lower slopes, with oak and other forest higher in the sierra",
-  "koppen": "BSh",
+  "koppen": "Cwa",
   "archetypes": [
    "mild-winter-foothills",
    "canyon-sheltered",
@@ -25,7 +25,7 @@
    "monsoon-lift"
   ],
   "summaryShort": "A silver-mining city packed into a narrow highland valley at 2,045 m, with mild winters, summer downpours, and streets in the tunnels built to carry its river.",
-  "summaryImmersive": "In Guanajuato the main road runs under the city. For about 3 km it follows the old bed of the Guanajuato River, while houses, alleys and long stairways climb the valley walls above. Height tempers the climate: in the 1 km record, afternoons average about 23 °C in January and 30 °C in May, and January nights fall to about 5 °C, usually without frost. Rain is a summer matter. About four-fifths of the year’s total falls from June to September, and the longest dry spell averages about 94 days. The 1 km grid gives about 528 mm a year, but the city’s weather observatory averages about 763 mm (1991–2020), so plan for more. The same steep ground that makes the streets worth walking still sends storm water into the underground road, where cars were swept along in July 2025.",
+  "summaryImmersive": "In Guanajuato the main road runs under the city. For about 3 km it follows the old bed of the Guanajuato River, while houses, alleys and long stairways climb the valley walls above. Height tempers the climate: afternoons average about 23 °C in January and 32 °C in May, and January nights fall to about 7 °C, usually without frost. Rain is a summer matter. About four-fifths of the year’s total falls from June to September, and the longest dry spell averages about 94 days. The year brings about 743 mm in the 1996–2025 record, but single years have run from about 425 mm to 1,275 mm at the city’s observatory. The same steep ground that makes the streets worth walking still sends storm water into the underground road, where cars were swept along in July 2025.",
   "whyDistinct": "Two things set Guanajuato apart from the flat Bajío towns below it: height and slope. At 2,045 m its nights are cool in every month, and the sierra around it draws heavier summer rain as it rises; the station at Ciénega de Negros, about 17 km north at 2,475 m, averages about 936 mm a year (1991–2020). Then the valley walls decide the rest. A slope that faces the winter sun warms earlier than the one opposite, and runoff from every side converges on the same narrow floor. The difference between one street and the next has not been measured here; it is inferred from the terrain.",
   "climate": {
    "tempHighC": [
@@ -129,7 +129,7 @@
     "Fruit that needs a long, cold winter: January afternoons average about 23 °C"
    ],
    "orchard": "Fruit from the state’s central sierra includes guavas, tejocote, apples, limes and quince, along with prickly pears, garambullo and xoconostle. Farming inside the municipality is very limited because the ground is so rugged, though some sorghum, alfalfa, peanuts and fruit are grown.",
-   "homeGarden": "Frost comes on fewer than one night in an average year, and the record gives roughly 3,020 growing degree days (base 10 °C), so pots and terraces can produce in every month. Water is the limit: only about 50 mm falls from November to April in the 1 km record, and about 75 mm at the city’s observatory. Stored water, mulch and drought-hardy plants matter more than frost cover."
+   "homeGarden": "Frost comes on fewer than one night in an average year, and the record gives roughly 3,530 growing degree days (base 10 °C), so pots and terraces can produce in every month. Water is the limit: only about 71 mm falls from November to April. Stored water, mulch and drought-hardy plants matter more than frost cover."
   },
   "risks": {
    "wildfire": {
@@ -150,12 +150,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The 1 km record averages less than one day a year above 35 °C, but the city’s observatory, at about 1,999 m, is warmer: about 10 such days a year in 2016–2025, 31 of them in 2024, and a peak of 40.3 °C on 16 May 2025. Nights are the relief, averaging about 14 to 15 °C from May to August."
+    "note": "The 1996–2025 record averages about 6 days a year above 35 °C, and recent years run higher: the city’s observatory counted about 10 such days a year in 2016–2025, 31 of them in 2024, and a peak of 40.3 °C on 16 May 2025. Nights are the relief, averaging about 14 to 15 °C from May to August."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "improving",
-    "note": "Frost comes on fewer than one night a year, and the coldest night of an average year is about 1.4 °C. The city’s observatory last logged a reading at or below 0 °C in January 2008; its lowest since 1991 is −2.4 °C, on 14 December 1997."
+    "note": "Frost comes on fewer than one night a year, and the coldest night of an average year is about 3 °C in the record and nearer 1.6 °C at the observatory itself (1991–2020). The city’s observatory last logged a reading at or below 0 °C in January 2008; its lowest since 1991 is −2.4 °C, on 14 December 1997."
    },
    "smoke": {
     "level": "moderate",
@@ -303,12 +303,12 @@
    {
     "placeId": "san-miguel-de-allende-mx",
     "label": "San Miguel de Allende",
-    "note": "About 55 km east-southeast at an elevation of about 1,910 m: slightly drier, about 484 mm a year in the atlas record against 528 mm here, with near-identical afternoons but more frost, two or three nights a year rather than fewer than one."
+    "note": "About 55 km east-southeast at an elevation of about 1,910 m: drier, about 628 mm a year against 743 mm here, with May afternoons about 2 °C cooler but more frost, two or three nights a year rather than fewer than one."
    },
    {
     "placeId": "zacatecas-mx",
     "label": "Zacatecas",
-    "note": "About 238 km northwest, another silver city but at an elevation of about 2,440 m: May afternoons near 27 °C rather than 30 °C, frost on about ten nights a year, and about 411 mm of rain."
+    "note": "About 238 km northwest, another silver city but at an elevation of about 2,440 m: May afternoons near 27 °C rather than 32 °C, frost on about ten nights a year, and about 493 mm of rain a year against 743 mm."
    },
    {
     "label": "León",
@@ -317,12 +317,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm by day, cool at night, and steep all the time. In the 1 km record afternoons average between about 23 °C in January and 30 °C in May, June nights still fall to about 14 °C, and almost every errand includes a stairway.",
+  "feel": "Warm by day, cool at night, and steep all the time. Afternoons average between about 23 °C in January and 32 °C in May, June nights still fall to about 15 °C, and almost every errand includes a stairway.",
   "seasons": {
-   "winter": "Dry days near 23 °C and nights near 6 °C, so a jacket comes on and off. Only about 25 mm of rain falls from December to February, and frost is rare. A home that misses the low sun will feel colder than these averages.",
-   "spring": "The warm, dry season. Afternoons average about 29 °C and peak near 30 °C in May, while nights warm from about 9 °C in March to 13 °C. The city’s observatory, which sits a little lower, averages nearer 32 °C in May. Hillsides wait for rain, and this is when fires burn in the oak forest.",
-   "summer": "The rains arrive in June, and the 1 km record gives about 324 mm in three months, with July the wettest. Afternoons ease to about 28 °C and nights stay near 13 °C. Heavy storms can flood the underground street quickly.",
-   "autumn": "September is still wet, about 102 mm, then the rain falls away to about 25 mm in October and 8 mm in November. Afternoons average about 25 °C, and the Cervantino festival fills the city in October."
+   "winter": "Dry days near 24 °C and nights near 8 °C, so a jacket comes on and off. Only about 33 mm of rain falls from December to February, and frost is rare. A home that misses the low sun will feel colder than these averages.",
+   "spring": "The warm, dry season. Afternoons average about 31 °C and peak near 32 °C in May, while nights warm from about 11 °C in March to 15 °C. Hillsides wait for rain, and this is when fires burn in the oak forest.",
+   "summer": "The rains arrive in June, and about 455 mm falls in three months, with July the wettest. Afternoons ease to about 29 °C and nights stay near 15 °C. Heavy storms can flood the underground street quickly.",
+   "autumn": "September is still wet, about 136 mm, then the rain falls away to about 40 mm in October and 11 mm in November. Afternoons average about 27 °C, and the Cervantino festival fills the city in October."
   },
   "travelerFit": "Come for a colonial mining city best seen on foot: plazas, theatres, baroque churches, the Alhóndiga, the mines above town and the streets underneath it. October adds the Cervantino festival and its crowds.",
   "residentFit": "It suits students, academics, artists and others who want a small state capital with a full cultural calendar, and who are content to live with stairs, errands on foot and limited car access.",
@@ -331,9 +331,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the city observatory (generated climate record)",
     "kind": "daymet",
-    "note": "Temperatures checked against GHCN-Daily MXN00011094 (Guanajuato DGE), about 1 km southwest of the profile point.",
+    "note": "Temperature and rain corrected to SMN station 11024 (Guanajuato observatory, 1 km, 35 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -496,7 +496,7 @@
     "url": "https://es.wikipedia.org/wiki/Alh%C3%B3ndiga_de_Granaditas"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. The city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) disagrees with the grid. It is warmer: 31.7 °C against 30.3 °C for May afternoons and 7.3 °C against 5.4 °C for January nights, in its 1991–2020 normals. It is much wetter: about 763 mm a year in those normals and about 745 mm over 1996–2025, against 528 mm in the grid for the same years. Four other stations within about 17 km have normals of about 650 to 936 mm, so the grid is probably too dry here; smoothing of mountain rain is one possible cause, not tested. On the grid figures the climate works out as hot semi-arid (BSh), only just warmer than the cold semi-arid type; on the observatory’s figures it is a dry-winter subtropical type (Cwa), and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone is inferred from the coldest night of an average year (about 1.4 °C). Distances are straight lines. The 2024 and 2025 fires, the 2025 flood, the 2026 slides and the new hospital rest on search results, not opened pages. Sun and shade contrasts between slopes are inferred from terrain, and the soil pH range, risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Temperature and rain are corrected to the city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) over 35 overlapping years, because the uncorrected grid was too cool and much too dry, and its shortfall of rain widened after 2013. The corrected record gives about 743 mm a year, against about 745 mm at the observatory for the same years and about 763 mm in its 1991–2020 normals. Four other stations within about 17 km have normals of about 650 to 936 mm. What stays uncertain: the observatory stands lower than much of the city, so houses high on the valley walls are probably cooler than the figures, by an amount not measured here. The climate works out as a dry-winter subtropical type (Cwa), with rain only about 10% above the semi-arid limit, and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone, 10a, is inferred from the observatory’s coldest night of an average year (about 1.6 °C in 1991–2020) and sits on the boundary with 10b, which the corrected record, at about 3 °C, would give. Distances are straight lines. The 2024 and 2025 fires, the 2025 flood, the 2026 slides and the new hospital rest on search results, not opened pages. Sun and shade contrasts between slopes are inferred from terrain, and the soil pH range, risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the city is used here. The observatory already shows warming: its mean afternoon high was about 25.4 °C in 1961–1990 and 27.2 °C in 1991–2020, and days above 35 °C went from rare to about 10 a year in 2016–2025. A continued rise would mean more springs like 2024, and more demand on water at the end of the dry season.",
    "outlook2100": "A study of 40 protected areas in Mexico expects all of them to warm and 30 to receive less rain. None of its results is specific to this valley. Here, where about four-fifths of the rain falls in four months, a drier future would lengthen the hardest part of the year.",
@@ -504,7 +504,7 @@
     {
      "variable": "Afternoon heat",
      "direction": "up",
-     "note": "Mean highs at the city’s observatory rose about 1.9 °C between 1961–1990 and 1991–2020; site or instrument changes may account for part of that."
+     "note": "Mean highs at the city’s observatory rose from about 25.4 °C in 1961–1990 to 27.2 °C in 1991–2020; site or instrument changes may account for part of that."
     },
     {
      "variable": "Days above 35 °C",
@@ -514,18 +514,18 @@
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The observatory’s years since 2015 run from about 507 mm in 2023 to about 1,275 mm in 2018, while the 1 km record for 1996–2025 is about 10% below its own 1991–2020 mean."
+     "note": "The observatory’s years since 2015 run from about 507 mm in 2023 to about 1,275 mm in 2018, while the corrected record for 1996–2025 is only about 2.5% below its own 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Height is a real buffer against hot nights, less so against hot afternoons. Water is the weak point in both directions: some years bring barely half the rain of others, and the narrow valley floods when too much falls at once."
+   "resilienceNote": "Height is a real buffer against hot nights, less so against hot afternoons. Water is the weak point in both directions: some years bring less than half the rain of others, and the narrow valley floods when too much falls at once."
   },
   "deepSections": [
    {
     "id": "guanajuato-canyon-microclimate",
-    "title": "Height, slope and two rain records",
+    "title": "Height, slope and the rain gauges",
     "paragraphs": [
      "Climb out of the city and the climate changes quickly. At Calderones, about 5 km east-southeast of the city’s observatory and some 350 m higher, May afternoons average about 26.8 °C, against 31.7 °C at the observatory (both 1991–2020). Go down instead, to the Presa La Purísima about 17 km south at 1,840 m, and May reaches about 31.5 °C, hardly different from town.",
-     "How much rain falls depends on which record you read. The 1 km grid gives about 528 mm a year. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. For a roof, a cistern or a drain, trust the gauges.",
+     "How much rain falls depends more on the year than on the street. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. The climate record for 1996–2025, corrected to the observatory, gives about 743 mm. Size a cistern for the dry years, and a roof or a drain for the wet ones.",
      "Within the city, the walls matter more than the averages. At this latitude the winter sun stands to the south, so a south-facing slope gets more of it than the one opposite, and tall houses over narrow alleys add shade of their own. No published street-level readings were found, so visit a home in the morning and again late in the day before judging it."
     ]
    },
@@ -550,7 +550,7 @@
   ]
  },
  "history": {
-  "why": "Guanajuato is where it is because of silver, and it feels as it does because of height and slope. At 2,045 m the nights are cool all year, May afternoons average 30 °C or a little more, and frost is rare. Rain is packed into June to September, about four-fifths of the yearly total, and it runs off steep hillsides into one narrow valley. That is why the city has tunnels, why the tunnels became streets, and why they still flood. Slopes that catch the winter sun warm first; the opposite wall waits. Miners built in this awkward place because the ore was here, and everything since has had to fit around the terrain.",
+  "why": "Guanajuato is where it is because of silver, and it feels as it does because of height and slope. At 2,045 m the nights are cool all year, May afternoons average about 32 °C, and frost is rare. Rain is packed into June to September, about four-fifths of the yearly total, and it runs off steep hillsides into one narrow valley. That is why the city has tunnels, why the tunnels became streets, and why they still flood. Slopes that catch the winter sun warm first; the opposite wall waits. Miners built in this awkward place because the ore was here, and everything since has had to fit around the terrain.",
   "history": [
    "The Otomi are the first people known to have lived here; they were displaced by Chichimeca groups, and there was Purépecha contact along old trading routes. Otomi speakers call the city Ndänuë. Its Spanish name comes from the Purépecha kuanhasï juáta, “frog hill”. Spaniards found metal here in the 1540s, and in 1548 the outpost was formally established as Real de Minas de Guanajuato. Attacks by Chichimeca groups continued, but migrants, traders and Indigenous and mestizo workers kept arriving, and quarters grew up around mines such as Rayas, Mellado and Cata.",
    "In the 18th century Guanajuato was the world’s leading silver centre. The Valenciana mine, on the northern edge of the city, reached its highest output between 1768 and 1804 and once employed more than 3,000 workers. Its owner, Antonio de Obregón y Alcocer, became Count of Valenciana in 1780 and paid for the church of San Cayetano beside the mine. Wealth built baroque churches and mansions in pink and green sandstone, but it did not reach the labourers: before independence, a revolt over high taxes attacked the building that held the Crown’s share of the silver.",
@@ -574,10 +574,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "1 km record: January afternoons about 23 °C, nights about 5 °C; May about 30 °C; 528 mm a year; dry spell about 94 days",
+    "claim": "January afternoons about 23 °C, nights about 7 °C; May about 32 °C; 743 mm a year; dry spell about 94 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 22.7, lowC 5.4; May highC 30.3; annual precipMm 528; longestDrySpellDays 94.1",
+    "quote": "January highC 23.2, lowC 7.1; May highC 32.2; annual precipMm 743.1; longestDrySpellDays 94.1",
     "via": "datasheet"
    },
    {
@@ -585,31 +585,31 @@
     "claim": "Seasonal highs, lows and rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 23.4, meanLowC 6; spring 28.9; summer 27.6, precipMm 323.5; autumn 25.4",
+    "quote": "winter meanHighC 24.1, meanLowC 7.7, precipMm 33; spring 30.6; summer 29.1, precipMm 455.2; autumn 26.5",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "Under one frost night a year, about 3,020 growing degree days",
+    "claim": "Under one frost night a year, about 3,530 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 0.7; growingDegreeDaysBase10C 3018; coldestNightOfAnAverageYearC 1.4",
+    "quote": "frostDays 0.4; growingDegreeDaysBase10C 3534; coldestNightOfAnAverageYearC 3",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "San Miguel de Allende about 484 mm a year and two or three frost nights",
+    "claim": "San Miguel de Allende about 628 mm a year and two or three frost nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "san-miguel-de-allende-mx annual precipMm 483.5; frostDays 2.5; warmestMonthHighC 30.2",
+    "quote": "san-miguel-de-allende-mx annual precipMm 627.6; frostDays 2.5; warmestMonthHighC 30.2",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Zacatecas May afternoons near 27 °C, about ten frost nights, 411 mm",
+    "claim": "Zacatecas May afternoons near 27 °C, about ten frost nights, 493 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "zacatecas-mx May highC 27.2; frostDays 10.1; annual precipMm 411.4",
+    "quote": "zacatecas-mx May highC 27.2; frostDays 10.1; annual precipMm 492.9",
     "via": "datasheet"
    },
    {
@@ -1029,6 +1029,144 @@
     "was": "La Luz",
     "now": "Mineral de la Luz",
     "why": "Official name in INEGI’s census file."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSh",
+    "now": "Cwa",
+    "why": "Computed from the corrected record: 743 mm a year is above the dryness limit of about 673 mm, and May’s mean is 23.4 °C. The old BSh came from the grid’s lost rain."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in the 1 km record, afternoons average about 23 °C in January and 30 °C in May, and January nights fall to about 5 °C,",
+    "now": "afternoons average about 23 °C in January and 32 °C in May, and January nights fall to about 7 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The 1 km grid gives about 528 mm a year, but the city’s weather observatory averages about 763 mm (1991–2020), so plan for more.",
+    "now": "The year brings about 743 mm in the 1996–2025 record, but single years have run from about 425 mm to 1,275 mm at the city’s observatory.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,020 growing degree days",
+    "now": "roughly 3,530 growing degree days",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "only about 50 mm falls from November to April in the 1 km record, and about 75 mm at the city’s observatory.",
+    "now": "only about 71 mm falls from November to April.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The 1 km record averages less than one day a year above 35 °C, but the city’s observatory, at about 1,999 m, is warmer: about 10 such days a year in 2016–2025,",
+    "now": "The 1996–2025 record averages about 6 days a year above 35 °C, and recent years run higher: the city’s observatory counted about 10 such days a year in 2016–2025,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the coldest night of an average year is about 1.4 °C.",
+    "now": "the coldest night of an average year is about 3 °C in the record and nearer 1.6 °C at the observatory itself (1991–2020).",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "slightly drier, about 484 mm a year in the atlas record against 528 mm here, with near-identical afternoons but more frost,",
+    "now": "drier, about 628 mm a year against 743 mm here, with May afternoons about 2 °C cooler but more frost,",
+    "why": "Both records were corrected to their own town stations."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "May afternoons near 27 °C rather than 30 °C, frost on about ten nights a year, and about 411 mm of rain.",
+    "now": "May afternoons near 27 °C rather than 32 °C, frost on about ten nights a year, and about 493 mm of rain a year against 743 mm.",
+    "why": "Both records were corrected to their own city stations."
+   },
+   {
+    "field": "experience.feel",
+    "was": "In the 1 km record afternoons average between about 23 °C in January and 30 °C in May, June nights still fall to about 14 °C,",
+    "now": "Afternoons average between about 23 °C in January and 32 °C in May, June nights still fall to about 15 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Dry days near 23 °C and nights near 6 °C, so a jacket comes on and off. Only about 25 mm",
+    "now": "Dry days near 24 °C and nights near 8 °C, so a jacket comes on and off. Only about 33 mm",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 29 °C and peak near 30 °C in May, while nights warm from about 9 °C in March to 13 °C. The city’s observatory, which sits a little lower, averages nearer 32 °C in May.",
+    "now": "Afternoons average about 31 °C and peak near 32 °C in May, while nights warm from about 11 °C in March to 15 °C.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and the 1 km record gives about 324 mm in three months, with July the wettest. Afternoons ease to about 28 °C and nights stay near 13 °C.",
+    "now": "and about 455 mm falls in three months, with July the wettest. Afternoons ease to about 29 °C and nights stay near 15 °C.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 102 mm, then the rain falls away to about 25 mm in October and 8 mm in November. Afternoons average about 25 °C,",
+    "now": "about 136 mm, then the rain falls away to about 40 mm in October and 11 mm in November. Afternoons average about 27 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, corrected to the city observatory (generated climate record)",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Temperatures checked against GHCN-Daily MXN00011094 (Guanajuato DGE), about 1 km southwest of the profile point.",
+    "now": "Temperature and rain corrected to SMN station 11024 (Guanajuato observatory, 1 km, 35 overlapping years).",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) disagrees with the grid. It is warmer: 31.7 °C against 30.3 °C for May afternoons and 7.3 °C against 5.4 °C for January nights, in its 1991–2020 normals. It is much wetter: about 763 mm a year in those normals and about 745 mm over 1996–2025, against 528 mm in the grid for the same years. Four other stations within about 17 km have normals of about 650 to 936 mm, so the grid is probably too dry here; smoothing of mountain rain is one possible cause, not tested. On the grid figures the climate works out as hot semi-arid (BSh), only just warmer than the cold semi-arid type; on the observatory’s figures it is a dry-winter subtropical type (Cwa), and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone is inferred from the coldest night of an average year (about 1.4 °C).",
+    "now": "Temperature and rain are corrected to the city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) over 35 overlapping years, because the uncorrected grid was too cool and much too dry, and its shortfall of rain widened after 2013. The corrected record gives about 743 mm a year, against about 745 mm at the observatory for the same years and about 763 mm in its 1991–2020 normals. Four other stations within about 17 km have normals of about 650 to 936 mm. What stays uncertain: the observatory stands lower than much of the city, so houses high on the valley walls are probably cooler than the figures, by an amount not measured here. The climate works out as a dry-winter subtropical type (Cwa), with rain only about 10% above the semi-arid limit, and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone, 10a, is inferred from the observatory’s coldest night of an average year (about 1.6 °C in 1991–2020) and sits on the boundary with 10b, which the corrected record, at about 3 °C, would give.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "while the 1 km record for 1996–2025 is about 10% below its own 1991–2020 mean",
+    "now": "while the corrected record for 1996–2025 is only about 2.5% below its own 1991–2020 mean",
+    "why": "Most of the 10% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.deepSections[0].title",
+    "was": "Height, slope and two rain records",
+    "now": "Height, slope and the rain gauges",
+    "why": "The record and the observatory now agree on rain, so there are no longer two rain records to choose between."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "How much rain falls depends on which record you read. The 1 km grid gives about 528 mm a year. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. For a roof, a cistern or a drain, trust the gauges.",
+    "now": "How much rain falls depends more on the year than on the street. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. The climate record for 1996–2025, corrected to the observatory, gives about 743 mm. Size a cistern for the dry years, and a roof or a drain for the wet ones.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "May afternoons average 30 °C or a little more",
+    "now": "May afternoons average about 32 °C",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "rose about 1.9 °C between 1961–1990 and 1991–2020;",
+    "now": "rose from about 25.4 °C in 1961–1990 to 27.2 °C in 1991–2020;",
+    "why": "The stated rise of 1.9 °C did not match the two averages given in the outlook."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "some years bring barely half the rain of others",
+    "now": "some years bring less than half the rain of others",
+    "why": "The observatory has ranged from 425 mm to 1,275 mm, and logged 1,088 mm in 2015 against 507 mm in 2023."
    }
   ],
   "removed": [

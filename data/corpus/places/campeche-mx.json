@@ -206,7 +206,7 @@
    {
     "placeId": "merida-mx",
     "label": "Mérida, Yucatán",
-    "note": "About 160 km northeast and inland. Afternoons are much alike, about 36 °C in May in both, but Mérida’s January nights average about 17 °C against 18 °C here, and it gets less rain, about 961 mm a year against 1,080 mm."
+    "note": "About 160 km northeast and inland. May afternoons are hotter there, about 38 °C against 36 °C here, while January nights are alike, near 18 °C. Mérida gets less rain, about 961 mm a year against 1,080 mm."
    },
    {
     "label": "Hecelchakán, Campeche",
@@ -215,7 +215,7 @@
    {
     "placeId": "palenque-mx",
     "label": "Palenque, Chiapas",
-    "note": "About 300 km south-southwest, at the foot of the Chiapas mountains. The rain lasts much longer there: about 2,354 mm a year against 1,080 mm, with about 76 mm in January, when Campeche gets about 19 mm."
+    "note": "About 300 km south-southwest, at the foot of the Chiapas mountains. The rain lasts much longer there: about 2,409 mm a year against 1,080 mm, with about 112 mm in January, when Campeche gets about 19 mm."
    }
   ],
   "settlementsWithinZone": [
@@ -296,7 +296,7 @@
   ]
  },
  "experience": {
-  "feel": "Warm even at dawn for most of the year. About 264 nights a year stay above 20 °C, May afternoons reach about 36 °C, and from September to December the air holds more than 80% humidity.",
+  "feel": "Warm even at dawn for most of the year. About 264 nights a year stay above 20 °C, May afternoons reach about 36 °C, and from September to December relative humidity averages about 80%.",
   "seasons": {
    "winter": "The easiest season. Afternoons average about 30 °C and nights about 18 °C, with some 52 mm of rain from December to February. When a norte blows in, afternoons can stay near 20 °C, as they did on 10 and 11 January 2010.",
    "spring": "Hot, dry weeks. Only about 4 mm of rain falls in March and 9 mm in April. Afternoons average about 35 °C over the season and 36 °C in May, though the sea keeps April a little less fierce than it is inland.",
@@ -515,7 +515,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:15-07-15-Centro_hist%C3%B3rico_de_San_Francisco_de_Campeche-RalfR-WMA_0826.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against SMN station 4038 about 2 km away: temperatures agree within 0.5 °C and rain within 1% over 21 shared years. The station’s 1991–2020 normal is wetter, 1,178.5 mm a year, partly because it includes the storms of 1995. Station readings are nearly all in whole degrees from 2010 to 2022 and again from 2024, so counts of days at 40 °C or more are less exact than the averages, and 1997 rainfall looks incomplete and was not used. INEGI gives the city’s altitude as 5 m; Wikipedia gives 10 m. Hardiness 12a is an estimate from the coldest night of an average year, about 12 °C. Soil pH, cost and access figures, risk levels and scores are editorial. The hospital, tap water, housing and October 2026 flood details rest on search results rather than opened pages; the searches were repeated on 22 December 2026 and agreed. Averages of days at 40 °C or more leave out 1972–1974 and 1981, when many readings are missing.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against SMN station 4038 about 2 km away: temperatures agree within 0.5 °C and rain within 1% over 21 shared years. Humidity is corrected to the airport station, about 4 km away: it averages about 67% from March to May and about 80% from September to December. The station’s 1991–2020 normal is wetter, 1,178.5 mm a year, partly because it includes the storms of 1995. Station readings are nearly all in whole degrees from 2010 to 2022 and again from 2024, so counts of days at 40 °C or more are less exact than the averages, and 1997 rainfall looks incomplete and was not used. INEGI gives the city’s altitude as 5 m; Wikipedia gives 10 m. Hardiness 12a is an estimate from the coldest night of an average year, about 12 °C. Soil pH, cost and access figures, risk levels and scores are editorial. The hospital, tap water, housing and October 2026 flood details rest on search results rather than opened pages; the searches were repeated on 22 December 2026 and agreed. Averages of days at 40 °C or more leave out 1972–1974 and 1981, when many readings are missing.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is expected to warm by about 1.1–3.0 °C by 2060. Where May afternoons already average about 36 °C, that means a longer hot season and heavier use of cooling. No downscaled projection for the city is used here.",
    "outlook2100": "National projections give about 1.3–4.8 °C of warming by 2090 and 3 to 15% less rain, falling in more uneven bursts. Global sea level could stand roughly 0.3–1.0 m higher by 2100 even with deep emission cuts, a large step for a city about 5 m above the water and for the mangroves beside it.",
@@ -605,10 +605,10 @@
    },
    {
     "field": "experience.feel",
-    "claim": "About 264 nights above 20 °C; humidity above 80% September to December",
+    "claim": "About 264 nights above 20 °C; humidity about 80% September to December",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "nightsAbove20C 263.5; humidityPct Sep 81.7, Oct 81.5, Nov 81.1, Dec 81.3",
+    "quote": "nightsAbove20C 263.5; humidityPct Sep 80, Oct 80.6, Nov 79.9, Dec 80.6",
     "via": "datasheet"
    },
    {
@@ -1034,6 +1034,36 @@
     "was": "about 1,799 mm a year against 1,080 mm, with about 70 mm in January",
     "now": "about 2,354 mm a year against 1,080 mm, with about 76 mm in January",
     "why": "Palenque’s record has since been corrected to the town’s own station."
+   },
+   {
+    "field": "experience.feel",
+    "was": "the air holds more than 80% humidity",
+    "now": "relative humidity averages about 80%",
+    "why": "Humidity in the record is now corrected to the airport station, 3.9 km away."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Afternoons are much alike, about 36 °C in May in both, but Mérida’s January nights average about 17 °C against 18 °C here, and it gets less rain",
+    "now": "May afternoons are hotter there, about 38 °C against 36 °C here, while January nights are alike, near 18 °C. Mérida gets less rain",
+    "why": "The Mérida record is now corrected to its city observatory: hotter afternoons and warmer nights."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 2,354 mm a year against 1,080 mm, with about 76 mm in January",
+    "now": "about 2,409 mm a year against 1,080 mm, with about 112 mm in January",
+    "why": "The Palenque rain record was corrected month by month."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "rain within 1% over 21 shared years.",
+    "now": "rain within 1% over 21 shared years. Humidity is corrected to the airport station, about 4 km away; that lowers March to May to about 67% and leaves September to December near 80%.",
+    "why": "Humidity in the record is now corrected to the airport station, 3.9 km away."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 4 km away; that lowers March to May to about 67% and leaves September to December near 80%.",
+    "now": "about 4 km away: it averages about 67% from March to May and about 80% from September to December.",
+    "why": "The sentence described a change to the record that readers never saw; the figures are the same."
    }
   ],
   "removed": [

@@ -572,9 +572,27 @@
     "kind": "other",
     "note": "Kelowna is zone 7a for 1991–2020 and was 6a for 1961–1990.",
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna Quails Gate, BC (CAN01123993)",
+    "kind": "noaa",
+    "note": "Daily record 1995–2014, elevation 417 m, on the west side of the lake: 346 mm a year in the seven years with the fullest rain record against 360 mm on the grid in the same years.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123993.csv"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna UBCO, BC (CAN01123996)",
+    "kind": "noaa",
+    "note": "Daily record from December 2013, elevation 456 m: 269 mm a year in its ten complete years between 2014 and 2025 against 348 mm on the grid in the same years.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123996.csv"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna, BC, airport (CAN01123939)",
+    "kind": "noaa",
+    "note": "Daily record from September 2009, elevation 433 m: precipitation about 19% below the grid in its ten complete years between 2011 and 2025, and nights about 2.3 °C colder.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123939.csv"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station, so climate confidence is rated low. They still agree closely with the old nursery station near the lake: about 346 mm a year against 344.5 mm in its 1981–2010 normals. The airport, higher and inland, is colder and wetter, and its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so station comparisons here use 1981–2010. The Köppen code Dfa sits on several boundaries. The record’s total is only about 8 mm above the semi-arid limit; its warmest month, about 22.3 °C, just passes the hot-summer line, which none of the three stations reach (they give Dfb); and a −3 °C winter limit would make it Cfa. Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a. Haze days count hours when the station reported haze, and stand in for smoke. The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results. Soil values, risk levels, access, cost and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station, so climate confidence is rated low. A check in December 2026 left them unchanged. The best-placed recent gauge, Quails Gate, about 7 km southwest across the lake, reads within about 4% of the grid in the same years, but it has only 11 usable years (1995–2014) and the check asks for 15. The old nursery station near the lake also agrees closely: 344.5 mm a year in its 1981–2010 normals against about 346 mm here. Two newer gauges on higher ground inland read lower. UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years, and the airport’s gauge caught about 19% less than the grid in its ten complete years between 2011 and 2025. The reason is not settled, so recent rainfall is uncertain. The airport was not used to correct the record because cold air pools there: its nights since late 2009 are about 2.3 °C colder than the grid’s. Its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so the comparisons between the nursery, airport and bench stations use 1981–2010. The Köppen code Dfa sits on several boundaries. The record’s total is only about 8 mm above the semi-arid limit, so a total as low as UBC Okanagan’s would count as semi-arid; its warmest month, about 22.3 °C, just passes the hot-summer line, which none of those three stations reach in their normals (they give Dfb); and a −3 °C winter limit would make it Cfa. Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a. Haze days count hours when the station reported haze, and stand in for smoke. The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results. Soil values, risk levels, access, cost and scores are editorial.",
   "climateChange": {
    "outlook2050": "A 2020 study for the three Okanagan regional districts projects about 22 days a year above 30 °C across the region by the 2050s, up from about six in its baseline. That average includes high ground, so valley towns already see more: Kelowna’s airport averaged about 28 in the 1991–2020 normals. A provincial farming guidebook projects about 49 more frost-free days a year by the 2050s, against 1961–1990, as an average for the Central Okanagan and Okanagan-Similkameen districts together.",
    "outlook2100": "No late-century figure for Kelowna itself is given here. The 2020 regional study expects hotter, drier summers and more precipitation in the other seasons. If that continues beyond the 2050s, orchards and lawns will need more water in July and August, and how far it goes depends on emissions.",
@@ -609,7 +627,7 @@
     "paragraphs": [
      "Three weather stations show how much the ground matters. In the 1981–2010 normals, a nursery near the lake at an elevation of about 350 m averaged 118 nights a year at or below freezing. The airport, about 80 m higher on the valley floor to the northeast, averaged 150. The lake does not freeze in most winters and releases heat to the shore.",
      "Height alone does not explain the difference. A station on the East Kelowna bench, at about 491 m, was higher than the airport but had milder nights: 13.4 °C on average in July against 11.1 °C. Its median last frost came on 23 April, against 16 May at the airport. Cold air drains downhill at night and settles on low ground, which is why a slope can suit fruit better.",
-     "Rain changes over the same short distance. The nursery averaged about 345 mm of precipitation a year, the airport 387 mm and the bench 414 mm. The stations covered slightly different years between 1981 and 2005, so read these as a pattern and not as a forecast for one street. A frost record from the lot itself is worth more than any of them."
+     "Rain changes over the same short distance. The nursery averaged about 345 mm of precipitation a year, the airport 387 mm and the bench 414 mm. The stations covered slightly different years between 1981 and 2005, so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan, on higher ground inland, breaks that pattern: it averaged only about 269 mm a year in its ten complete years between 2014 and 2025, and the reason is not settled. For frost, a record from the lot itself is worth more than any station."
     ]
    },
    {
@@ -901,6 +919,30 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Kelowna | 6a | 7a | 64 | 72",
     "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The Quails Gate gauge has a daily record starting in 1995 (totals computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123993.csv",
+    "quote": "\"CAN01123993\",\"1995-06-15\",\"49.8422\",\"-119.5728\",\"417.0\",\"KELOWNA QUAILS GATE, BC CA\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "UBC Okanagan averaged about 269 mm a year in ten complete years between 2014 and 2025 (computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123996.csv",
+    "quote": "\"CAN01123996\",\"2013-12-16\",\"49.9408\",\"-119.4002\",\"456.0\",\"KELOWNA UBCO, BC CA\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The airport’s newer gauge caught about 19% less precipitation than the grid in ten complete years between 2011 and 2025, and its nights average about 2.3 °C colder (computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123939.csv",
+    "quote": "\"CAN01123939\",\"2009-09-03\",\"49.9572\",\"-119.3778\",\"433.1\",\"KELOWNA, BC CA\",\"   65\",\",,C\",\"  207\",\",,C\",\"  100\",\",,C\"",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1065,6 +1107,60 @@
     "was": "Hardiness zone 6b is an estimate on the US scale, not Canada’s federal zone: the grid’s coldest night, −17.2 °C, falls just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
     "now": "Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
     "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "have not been corrected to a station, so climate confidence is rated low. They still agree closely with the old nursery station near the lake: about 346 mm a year against 344.5 mm in its 1981–2010 normals. The airport, higher and inland, is colder and wetter, and its 1991–2020",
+    "now": "have not been corrected to a station, so climate confidence is rated low. A check in December 2026 left them unchanged. The best-placed recent gauge, Quails Gate, about 7 km southwest across the lake, reads within about 4% of the grid in the same years, but it has only 11 usable years (1995–2014) and the check asks for 15. The old nursery station near the lake also agrees closely: 344.5 mm a year in its 1981–2010 normals against about 346 mm here. Later gauges on higher ground inland read lower: UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years. The reason is not settled, so recent rainfall is uncertain. The airport was not used because cold air pools there: its nights since late 2009 are about 2.3 °C colder than the grid’s. Its 1991–2020",
+    "why": "The December 2026 station check left the Kelowna record uncorrected; the text now says why, and gives the stations that agree and disagree with it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The record’s total is only about 8 mm above the semi-arid limit;",
+    "now": "The record’s total is only about 8 mm above the semi-arid limit, so a total as low as UBC Okanagan’s would count as semi-arid;",
+    "why": "Shows how much the climate code depends on the uncertain rain total."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "so read these as a pattern and not as a forecast for one street.",
+    "now": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan has been drier, at about 269 mm a year in its ten complete years between 2014 and 2025.",
+    "why": "UBC Okanagan’s gauge differs from the grid by more than 15%, which the text has to state."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Later gauges on higher ground inland read lower: UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years. The reason is not settled, so recent rainfall is uncertain.",
+    "now": "Two newer gauges on higher ground inland read lower. UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years, and the airport’s gauge caught about 19% less than the grid in its ten complete years between 2011 and 2025. The reason is not settled, so recent rainfall is uncertain.",
+    "why": "The sentence spoke of several gauges but named one. The airport figure was recomputed from the NOAA daily rows against the Daymet daily grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The airport was not used because cold air pools there:",
+    "now": "The airport was not used to correct the record because cold air pools there:",
+    "why": "The text does use the airport for comparisons, so the old wording contradicted it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so station comparisons here use 1981–2010.",
+    "now": "so the comparisons between the nursery, airport and bench stations use 1981–2010.",
+    "why": "The notes now also compare newer gauges, so the old wording no longer held."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which none of the three stations reach (they give Dfb)",
+    "now": "which none of those three stations reach in their normals (they give Dfb)",
+    "why": "Five stations are now named, so “the three stations” was unclear."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan has been drier, at about 269 mm a year in its ten complete years between 2014 and 2025. A frost record from the lot itself is worth more than any of them.",
+    "now": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan, on higher ground inland, breaks that pattern: it averaged only about 269 mm a year in its ten complete years between 2014 and 2025, and the reason is not settled. For frost, a record from the lot itself is worth more than any station.",
+    "why": "UBC Okanagan is higher and inland yet drier, which contradicts the rise in rain with height just described; the frost sentence no longer followed from the rain figures."
+   },
+   {
+    "field": "profile.citations[46].note",
+    "was": "in its seven complete years against",
+    "now": "in the seven years with the fullest rain record against",
+    "why": "Seven complete years read as a contradiction of the 11 usable years in the confidence notes; the two counts use different tests."
    }
   ],
   "removed": [

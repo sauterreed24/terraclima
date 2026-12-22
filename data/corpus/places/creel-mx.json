@@ -144,7 +144,7 @@
     "Anything unwatered from March to mid-June",
     "Citrus and figs, which belong to the warm canyons below"
    ],
-   "homeGarden": "Plan on a short season. At the town station the median last frost fell about 24 May and the first about 6 October (1971–1993), roughly 135 days. In 2020–2022 the last frost came between late March and mid-April, but 2024 still had one on 29 April. The atlas grid’s 196 frost-free days is too hopeful for a cold spot. Zone 7b is an estimate from the old station’s coldest nights, near −13 °C in an average year; it is not an official Mexican rating.",
+   "homeGarden": "Plan on a short season. At the town station the median last frost fell about 24 May and the first about 6 October (1971–1993), roughly 135 days. In 2020–2022 the last frost came between late March and mid-April, but 2024 still had one on 29 April. The 1996–2025 climate record, matched to the town’s stations, gives about 158 frost-free days; expect fewer in a cold spot. Zone 7b is an estimate from coldest nights near −13 °C in an average year; it is not an official Mexican rating.",
    "hardinessZone": "7b equiv. (estimate)",
    "orchard": "Apples are among the fruits Rarámuri families grow, and the cold winters suit them, but spring frost is the limit: at the old town station the last frost came after 24 May in half of the complete years from 1971 to 1993. Choose late-flowering trees on a slope, not in a valley bottom. No commercial orchard figures were found for Creel itself."
   },
@@ -167,7 +167,7 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "June is the hottest month, with station afternoons averaging 27.3 °C (1928–2012). The operating station has passed 35 °C on only a few days, reaching 37.5 °C in June 1980 and 36.5 °C in June 2019, and its nights cool below 16 °C. The atlas grid’s 16 such days a year looks too high."
+    "note": "June is the hottest month, with station afternoons averaging 27.3 °C (1928–2012). The operating station has passed 35 °C on only a few days, reaching 37.5 °C in June 1980 and 36.5 °C in June 2019, and its nights cool below 16 °C. In the 1996–2025 climate record such days come less than once a year on average."
    },
    "extremeCold": {
     "level": "elevated",
@@ -203,7 +203,7 @@
    {
     "placeId": "cuauhtemoc-mx",
     "label": "Cuauhtémoc",
-    "note": "About 105 km northeast and nearly 300 m lower, on open farm plains. The atlas grid gives it about 497 mm of rain a year against 707 mm at Creel. It is also the nearest large city, with 135,586 people in 2020."
+    "note": "About 105 km northeast and nearly 300 m lower, on open farm plains. Creel’s old town gauge averaged 732 mm of rain a year (1971–2000); the climate grid gives Cuauhtémoc about 497 mm a year. It is also the nearest large city, with 135,586 people in 2020."
    },
    {
     "label": "San Juanito",
@@ -330,12 +330,12 @@
   ]
  },
  "experience": {
-  "feel": "Cool, dry and sharp for much of the year. Creel’s station averaged 13.3 °C by day and −4.9 °C at night in January, and 25.0 °C and 10.3 °C in July (1928–2012). The atlas chart, drawn from a model grid, shows warmer winters than the town’s own thermometer.",
+  "feel": "Cool, dry and sharp for much of the year. Creel’s station averaged 13.3 °C by day and −4.9 °C at night in January, and 25.0 °C and 10.3 °C in July (1928–2012). The more recent 1996–2025 record is a little milder in winter, at 16.4 °C and −2.7 °C in January.",
   "seasons": {
    "winter": "Station afternoons average 13 to 15 °C from December to February, with nights near −4 to −5 °C (1928–2012). Most days are dry and bright, but winter storms bring some rain and about four days of snow a year, and ice can shut the roads.",
-   "spring": "Station afternoons climb from about 18 °C in March to 25 °C in May, while frost remains common through April and in half of the station’s complete years from 1971 to 1993 came after 24 May. Rain almost stops, with about 21 mm falling from March to May in the grid record, and fire danger builds in the dry forest.",
-   "summer": "June is the hottest month, near 27 °C in the afternoon at the station. The rains then cool July and August to about 25 °C, with nights near 10 °C. The grid record gives July about 207 mm, and the station counted rain on 18 July days (1971–2000).",
-   "autumn": "September is still wet and green, with about 101 mm in the grid record. By October rain has thinned to about 39 mm, station nights average 2.6 °C, and the first frost usually comes early in the month. Canyon slopes gain colour as alders and poplars turn."
+   "spring": "Station afternoons climb from about 18 °C in March to 25 °C in May, while frost remains common through April. In half of the station’s complete years from 1971 to 1993 the last frost came after 24 May. Rain almost stops, with about 47 mm from March to May at the old town gauge (1971–2000) and about 21 mm in the more recent grid record, and fire danger builds in the dry forest.",
+   "summer": "June is the hottest month, near 27 °C in the afternoon at the station. The rains then cool July and August to about 25 °C, with nights near 10 °C. The old town gauge averaged about 153 mm in July, with rain on 18 days (1971–2000); the grid record gives about 207 mm.",
+   "autumn": "September is still wet and green, with about 104 mm at the old town gauge (1971–2000). By October rain has thinned to about 53 mm there, station nights average 2.6 °C, and the first frost usually comes early in the month. Canyon slopes gain colour as alders and poplars turn."
   },
   "travelerFit": "Visitors come for the Chepe railway, the rim at El Divisadero, Lake Arareco and the road to Batopilas. Pack for frost from October to May, even when the canyon floors call for summer clothes.",
   "residentFit": "Creel suits people drawn to a small mountain town with cool summers and strong Rarámuri presence in the country around it. Daily life means heating through cold nights, travelling far for many services, and watching the forest in the dry spring.",
@@ -344,10 +344,10 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Creel stations (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Not corrected to a local station; winters run several degrees warmer than the Creel stations."
+    "note": "Temperature corrected to SMN stations 8038 (to 2012) and 8297 (from 2019), both in town. Rain is the uncorrected grid."
    },
    {
     "label": "SMN — Creel (CFE), station 8038, extreme values and means, 1928–2012",
@@ -525,7 +525,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:El_Divisadero_Chihuahua_-_panoramio.jpg"
    }
   ],
-  "confidenceNotes": "Rain is well supported: the 1996–2025 grid gives about 707 mm a year and the town station’s 1971–2000 normal is 732 mm, though the grid puts less of it in winter (about 58 mm against 129 mm). Temperature is not. The grid’s January, about 20.3 °C by day and 0.7 °C at night, is far warmer than the 13.3 °C and −4.9 °C of station 8038 (1928–2012), or the 14.6 °C and −2.3 °C of station 8297 (January 2021–2025). The text therefore leads with the stations; the chart shows the grid, which has not been corrected locally and may be drawing on warmer, lower stations. Frost dates come from 16 complete years between 1971 and 1993, and recent years are patchy. Köppen Cwb fits the grid, and Wikipedia uses it too, but it is close to a boundary: in the station’s 1971–2000 normal only about 68% of the rain falls from April to September and no winter month is dry enough for the strict winter-dry rule. Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993); the operating station’s, near −11 °C over 12 complete years, and the grid’s −9.8 °C would both mean 8a. Snowfall in centimetres has no published monthly normal. Cold-air pooling is inferred from terrain, soil ratings and risk levels are editorial, and the fire, flood and road-closure reports rest on search results whose documents could not be opened.",
+  "confidenceNotes": "Confidence in the climate record is low. Rain is uncorrected. The town’s older gauge has a 1971–2000 normal of 732 mm a year; its later months, 1996–2012, many of them incomplete, add up to nearer 560 mm; and the operating gauge caught about 380, 406 and 823 mm in 2020, 2021 and 2022, its only complete recent years. The 1996–2025 grid gives about 707 mm, but it loses about half its rain after 2012, when it lost its nearby stations, and it puts less in winter than the old normal (about 58 mm against 129 mm). Temperature has been corrected to the two stations in town, 8038 before 2013 and 8297 from 2019, because the grid had turned about 7 to 9 °C too warm. That lowered January from 20.3 °C by day and 0.7 °C at night to 16.4 °C and −2.7 °C. The later station has only three to six usable years for each month. Nights in the corrected record may be slightly too cold: they average 3.6 °C over the year with about 103 frosts, where station 8297 averaged 5.2 °C with nearly 90 in 2019–2025. The older station was colder still, so the text quotes the stations with their years. Humidity follows Temósachic, about 135 km away and about 400 m lower. Frost dates come from 16 complete years between 1971 and 1993, and recent years are patchy. Köppen Cwb fits the corrected record, and Wikipedia uses it too, but it is close to a boundary: in the station’s 1971–2000 normal only about 68% of the rain falls from April to September and no winter month is dry enough for the strict winter-dry rule. Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993), and the corrected record agrees, at about −13 to −14 °C; the operating station’s, near −11 °C over 12 complete years, would mean 8a. Snowfall in centimetres has no published monthly normal. Cold-air pooling is inferred from terrain, soil ratings and risk levels are editorial, and the fire, flood and road-closure reports rest on search results whose documents could not be opened.",
   "climateChange": {
    "outlook2050": "National projections put Mexico’s warming at about 1.1 to 3.0 °C by 2060. In Creel’s setting that would mean fewer hard frosts and a longer growing season, but also thirstier forest in the dry spring. No projection made for Creel itself is used here.",
    "outlook2100": "By 2090 warming of about 1.3 to 4.8 °C is projected for Mexico, with national precipitation down by 3% to 15%, though regional results vary widely. For a pine forest town, hotter dry seasons are the concern; how far the forest itself would change is not settled.",
@@ -559,10 +559,10 @@
    },
    {
     "id": "creel-dry-cold-air",
-    "title": "Why the chart looks too warm",
+    "title": "What the town’s thermometers show",
     "paragraphs": [
-     "Our climate chart shows January afternoons near 20.3 °C and nights near 0.7 °C. The town’s own stations say otherwise. Station 8038 averaged 13.3 °C and −4.9 °C in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. A model grid has to fill gaps between few mountain stations, and here it seems to fill them too warmly.",
-     "So trust the frost. In complete years from 1971 to 1993 the old station froze on about 159 nights, with a median last frost about 24 May and a first about 6 October. San Juanito, about 25 km north, froze on about 193 nights a year (1969–1986). Cold air sinking into valley bottoms probably explains part of that, although nobody has measured it lot by lot.",
+     "Creel has had two weather stations. Station 8038 averaged 13.3 °C by day and −4.9 °C at night in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. Our climate chart is matched to both and shows 16.4 °C and −2.7 °C for 1996–2025. The recent station covers only a few years, so read the chart as good to a couple of degrees.",
+     "Take the frost seriously. In complete years from 1971 to 1993 the old station froze on about 159 nights, with a median last frost about 24 May and a first about 6 October. San Juanito, about 25 km north, froze on about 193 nights a year (1969–1986). Cold air sinking into valley bottoms probably explains part of that, although nobody has measured it lot by lot.",
      "The cold still arrives in bursts. On 9 January 2025 the operating station stayed at −4 °C all day and caught about 10 mm of precipitation; the next morning it read −14 °C. By 2 February an afternoon reached 23 °C. A house here needs sun on its windows, protected pipes and heating that works through the night."
     ]
    },
@@ -570,7 +570,7 @@
     "id": "creel-fire-monsoon",
     "title": "Dry spring, green summer",
     "paragraphs": [
-     "The year turns on the first good storms. Grid rainfall falls to about 6.5 mm in April and 7.1 mm in May, then jumps to 71.8 mm in June and 207 mm in July. The gap can be long: in 2021 the operating station had no day of 1 mm or more from 15 February to 19 June, and that year ended with only about 406 mm.",
+     "The year turns on the first good storms. The old town gauge averaged about 14 mm in April and 15 mm in May, then 69 mm in June and 153 mm in July (1971–2000); the grid record shows an even sharper jump. The gap can be long: in 2021 the operating station had no day of 1 mm or more from 15 February to 19 June, and that year ended with only about 406 mm.",
      "Fire fills that gap. In April 2025 the state counted 289 forest fires since January, covering roughly 43,200 ha of Chihuahua, and inspected at least two houses affected at Ahuichique, in Bocoyna. One bulletin in May listed fourteen fires burning at once in the Sierra Tarahumara. Forest covers about 83% of this municipality, so anyone buying at the edge of town should ask about access roads, water and cleared ground.",
      "When the rain comes it can overdo things. The operating station caught about 332 mm in August 2022, and a flood in Creel on 25 June 2025 carried off vehicles, by the state’s account. Rain here also parts ways: about 59% of the municipality drains to the Conchos and on toward the Gulf of Mexico, while the rest runs west to the Pacific side by the Fuerte and Yaqui basins."
     ]
@@ -679,18 +679,18 @@
    },
    {
     "field": "experience.seasons",
-    "claim": "Grid rain: spring 21 mm, July 207 mm, September 101 mm, October about 39 mm; year 707 mm",
+    "claim": "Grid record rain: spring 21 mm, July 207 mm; year 707 mm (uncorrected)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "spring precipMm 21.4; July 207; September 101.2; October 38.5; annual precipMm 707.3",
+    "quote": "spring precipMm 21.4; July 207; annual precipMm 707.3",
     "via": "datasheet"
    },
    {
     "field": "profile.deepSections[1]",
-    "claim": "Grid January 20.3/0.7 °C; 196 frost-free days; 16 days above 35 °C",
+    "claim": "Corrected record: January 16.4/−2.7 °C; 158 frost-free days; under one day above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 20.3, lowC 0.7; frostFreeDays 196; daysAbove35C 16",
+    "quote": "January highC 16.4, lowC -2.7; frostFreeDays 158; frostDays 103; daysAbove35C 0.7",
     "via": "datasheet"
    },
    {
@@ -908,6 +908,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Enrique_Creel",
     "quote": "vice-president of Kansas City, Mexico and Orient Railway, as well as governor of Chihuahua on two occasions",
     "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station 8297 averaged 5.2 °C at night with nearly 90 frost nights a year in 2019–2025; 380, 406 and 823 mm in 2020–2022",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+    "quote": "recomputed from daily readings, 2019 to 2025: mean low 5.2 °C, about 88 nights at or below 0 °C",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1018,6 +1026,102 @@
     "was": "an aqueduct",
     "now": "aqueducts",
     "why": "The source has the plural."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The atlas grid’s 196 frost-free days is too hopeful for a cold spot. Zone 7b is an estimate from the old station’s coldest nights, near −13 °C in an average year; it is not an official Mexican rating.",
+    "now": "The 1996–2025 climate record, matched to the town’s stations, gives about 158 frost-free days; expect fewer in a cold spot. Zone 7b is an estimate from coldest nights near −13 °C in an average year; it is not an official Mexican rating.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The atlas grid’s 16 such days a year looks too high.",
+    "now": "In the 1996–2025 climate record such days come less than once a year on average.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "The atlas grid gives it about 497 mm of rain a year against 707 mm at Creel.",
+    "now": "Creel’s old town gauge averaged 732 mm of rain a year (1971–2000); the climate grid gives Cuauhtémoc about 497 mm a year.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.feel",
+    "was": "The atlas chart, drawn from a model grid, shows warmer winters than the town’s own thermometer.",
+    "now": "The more recent 1996–2025 record is a little milder in winter, at 16.4 °C and −2.7 °C in January.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "with about 21 mm falling from March to May in the grid record,",
+    "now": "with about 47 mm from March to May at the old town gauge (1971–2000) and about 21 mm in the more recent grid record,",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "The grid record gives July about 207 mm, and the station counted rain on 18 July days (1971–2000).",
+    "now": "The old town gauge averaged about 153 mm in July, with rain on 18 days (1971–2000); the grid record gives about 207 mm.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "with about 101 mm in the grid record. By October rain has thinned to about 39 mm, station",
+    "now": "with about 104 mm at the old town gauge (1971–2000). By October rain has thinned to about 53 mm there, station",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Creel stations (generated climate record)",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Not corrected to a local station; winters run several degrees warmer than the Creel stations.",
+    "now": "Temperature corrected to SMN stations 8038 (to 2012) and 8297 (from 2019), both in town. Rain is the uncorrected grid.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is well supported: the 1996–2025 grid gives about 707 mm a year and the town station’s 1971–2000 normal is 732 mm, though the grid puts less of it in winter (about 58 mm against 129 mm). Temperature is not. The grid’s January, about 20.3 °C by day and 0.7 °C at night, is far warmer than the 13.3 °C and −4.9 °C of station 8038 (1928–2012), or the 14.6 °C and −2.3 °C of station 8297 (January 2021–2025). The text therefore leads with the stations; the chart shows the grid, which has not been corrected locally and may be drawing on warmer, lower stations. Frost dates … Köppen Cwb fits the grid … Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993); the operating station’s, near −11 °C over 12 complete years, and the grid’s −9.8 °C would both mean 8a.",
+    "now": "Confidence in the climate record is low. Rain is uncorrected. The town’s older gauge has a 1971–2000 normal of 732 mm a year; its later months, 1996–2012, many of them incomplete, add up to nearer 560 mm; and the operating gauge caught about 380, 406 and 823 mm in 2020, 2021 and 2022, its only complete recent years. The 1996–2025 grid gives about 707 mm, but it loses about half its rain after 2012, when it lost its nearby stations, and it puts less in winter than the old normal (about 58 mm against 129 mm). Temperature has been corrected to the two stations in town, 8038 before 2013 and 8297 from 2019, because the grid had turned about 7 to 9 °C too warm. That lowered January from 20.3 °C by day and 0.7 °C at night to 16.4 °C and −2.7 °C. The later station has only three to six usable years for each month. Nights in the corrected record may be slightly too cold: they average 3.6 °C over the year with about 103 frosts, where station 8297 averaged 5.2 °C with nearly 90 in 2019–2025. The older station was colder still, so the text quotes the stations with their years. Frost dates … Köppen Cwb fits the corrected record … Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993), and the corrected record agrees, at about −13 to −14 °C; the operating station’s, near −11 °C over 12 complete years, would mean 8a.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.title",
+    "was": "Why the chart looks too warm",
+    "now": "What the town’s thermometers show",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Our climate chart shows January afternoons near 20.3 °C and nights near 0.7 °C. The town’s own stations say otherwise. Station 8038 averaged 13.3 °C and −4.9 °C in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. A model grid has to fill gaps between few mountain stations, and here it seems to fill them too warmly.",
+    "now": "Creel has had two weather stations. Station 8038 averaged 13.3 °C by day and −4.9 °C at night in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. Our climate chart is matched to both and shows 16.4 °C and −2.7 °C for 1996–2025. The recent station covers only a few years, so read the chart as good to a couple of degrees.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "So trust the frost.",
+    "now": "Take the frost seriously.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Grid rainfall falls to about 6.5 mm in April and 7.1 mm in May, then jumps to 71.8 mm in June and 207 mm in July.",
+    "now": "The old town gauge averaged about 14 mm in April and 15 mm in May, then 69 mm in June and 153 mm in July (1971–2000); the grid record shows an even sharper jump.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost dates",
+    "now": "Humidity follows Temósachic, about 135 km away and about 400 m lower. Frost dates",
+    "why": "Names the source of the humidity figures, which now follow a distant station."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "while frost remains common through April and in half of the station’s complete years from 1971 to 1993 came after 24 May.",
+    "now": "while frost remains common through April. In half of the station’s complete years from 1971 to 1993 the last frost came after 24 May.",
+    "why": "The sentence had lost its subject."
    }
   ],
   "removed": [

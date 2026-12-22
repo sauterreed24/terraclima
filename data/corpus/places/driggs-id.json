@@ -70,18 +70,18 @@
     36
    ],
    "snowCm": [
-    48,
-    36,
-    28,
-    18,
-    4,
+    39.9,
+    22.1,
+    22.4,
+    9.4,
+    1.0,
+    0.3,
     0,
     0,
-    0,
-    0,
-    5,
-    32,
-    52
+    0.3,
+    6.6,
+    24.4,
+    48.5
    ],
    "sunshinePct": [
     42,
@@ -272,7 +272,7 @@
   ],
   "whoWouldLove": "People who want long, snowy winters, dry summer days with cool nights, the Tetons on the skyline and a small farm town with Grand Targhee and the national forest close by.",
   "whoMightNot": "Anyone who dreads nights of −25 °C or colder, wants a long garden season or a big hospital nearby, or cannot accept a commute that depends on one mountain pass.",
-  "confidence": "high",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Driggs",
@@ -545,7 +545,7 @@
     "url": "https://www.dot.state.wy.us/news/wydot-closes-wyo-22-teton-pass-due-to-avalanche"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to GHCN-Daily USC00102676 (Driggs) because the grid overstates valley-floor precipitation; the datasheet rates the validation high. Station figures (snowfall, records, the Grand Targhee comparison) come from NOAA normals for different periods, 1991–2020 in Driggs and 2007–2020 at Grand Targhee, so the 2 °C contrast is indicative. That cold air pools on the floor is inferred from those averages and the terrain, not measured by an inversion study. The grid’s monthly rainfall puts the valley on the Dsb side of the Dsb/Dfb line; the Driggs station normals, wetter in July, would give Dfb. The hardiness zone follows University of Idaho Extension and the 2023 USDA map; the soil pH range is an editor’s estimate; risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to GHCN-Daily USC00102676 (Driggs, 6.2 km away, 31 overlapping years) because the grid overstates valley-floor precipitation. On the days both measured, the raw grid gave about 47% more than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate. The station’s own 1991–2020 normal, about 491 mm, is still about 9% above the corrected 450 mm. Station figures (snowfall, records, the Grand Targhee comparison) come from NOAA normals for different periods, 1991–2020 in Driggs and 2007–2020 at Grand Targhee, so the 2 °C contrast is indicative. That cold air pools on the floor is inferred from those averages and the terrain, not measured by an inversion study. The grid’s monthly rainfall puts the valley on the Dsb side of the Dsb/Dfb line; the Driggs station normals, wetter in July, would give Dfb. The hardiness zone follows University of Idaho Extension and the 2023 USDA map; the soil pH range is an editor’s estimate; risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that most of Idaho warmed by about 0.6–1.1 °C over the last century, that snowpack has declined at most sites since the 1950s, and that snow is melting earlier. In this valley’s grid record, summer afternoons are about 0.4 °C warmer than the 1991–2020 average, while January nights show no change.",
    "outlook2100": "EPA expects less precipitation to fall as snow, lower summer streamflow and more fire: the area burned in Northwest forests is likely to more than double by the end of the century. How the valley’s cold-air pooling will respond has not been studied.",
@@ -631,7 +631,7 @@
   "alt": "Part of Driggs, the largest town in Teton Valley, Idaho, photographed in August 2006"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryImmersive",
@@ -1210,6 +1210,24 @@
     "was": "about 84 frost-free days against about 103 here, and a coldest night of an average year near −28 °C",
     "now": "about 77 frost-free days against about 103 here, and a coldest night of an average year near −29 °C",
     "why": "Jackson’s night temperatures are now corrected to its town station."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "GHCN-Daily USC00102676 (Driggs) because the grid overstates valley-floor precipitation; the datasheet rates the validation high.",
+    "now": "GHCN-Daily USC00102676 (Driggs, 6.2 km away, 31 overlapping years) because the grid overstates valley-floor precipitation. On the days both measured, the raw grid gave about 47% more than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate. The station’s own 1991–2020 normal, about 491 mm, is still about 9% above the corrected 450 mm.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[48, 36, 28, 18, 4, 0, 0, 0, 0, 5, 32, 52]",
+    "now": "[39.9, 22.1, 22.4, 9.4, 1.0, 0.3, 0, 0, 0.3, 6.6, 24.4, 48.5]",
+    "why": "The chart summed to 223 cm while the text gives the Driggs station’s 175 cm. Now the station’s monthly snowfall from the climate table on Wikipedia (15.7, 8.7, 8.8, 3.7, 0.4, 0.1, 0, 0, 0.1, 2.6, 9.6, 19.1 in; year 68.8 in), × 2.54."
    }
   ],
   "removed": [

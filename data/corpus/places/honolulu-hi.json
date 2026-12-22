@@ -172,7 +172,7 @@
   ],
   "whoWouldLove": "People who want warm sea air every month, city jobs, a major hospital and a large airport, and who like being able to choose their rainfall by choosing how far up a valley to live.",
   "whoMightNot": "Anyone on a tight housing budget, anyone who needs cool nights or four seasons, and anyone uneasy about living hours by air from the mainland, on a low shore or beside a stream that can rise fast.",
-  "confidence": "high",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 85,
    "accessFriction": 8,
@@ -567,7 +567,7 @@
     "url": "https://www.usgs.gov/publications/geology-hydrology-and-mechanics-a-slow-moving-clay-rich-landslide-honolulu-hawaii"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rainfall scaled to the Waikīkī station (GHCN-Daily USC00519397, 5.8 km away, 26 overlapping years); temperature is the grid’s own, and its August afternoon runs about 1 °C below the airport’s normal. The city record of about 508 mm a year is close to Waikīkī’s 1991–2020 normal of 525 mm but about 22% above the airport’s 417 mm, and it spreads rain too evenly: it gives June about 27 mm where Waikīkī measures 15 mm. On these figures the climate code is hot semi-arid, though a few kilometres inland the rain is enough for a wet tropical one. The rainfall gradient is measured at gauges; the reasons for it come from the Weather Service. Soil pH, risk levels and scores are editorial. Sources give the highest Koʻolau peak as either 945 or 960 m, so the text says about 950 m. No downscaled climate projection is used, and no count of smoke or haze days was found. The soil classes, 2019 Kalihi fire and housing-price record rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rainfall scaled to the Waikīkī station (GHCN-Daily USC00519397, 5.8 km away, 26 overlapping years); temperature is the grid’s own, and its August afternoon runs about 1 °C below the airport’s normal. Confidence is moderate because the rain needed a very large correction: the uncorrected grid gave more than twice what Waikīkī measures. The city record of about 508 mm a year is close to Waikīkī’s 1991–2020 normal of 525 mm but about 22% above the airport’s 417 mm, and it spreads rain too evenly: it gives June about 27 mm where Waikīkī measures 15 mm. On these figures the climate code is hot semi-arid, though a few kilometres inland the rain is enough for a wet tropical one. The rainfall gradient is measured at gauges; the reasons for it come from the Weather Service. Soil pH, risk levels and scores are editorial. Sources give the highest Koʻolau peak as either 945 or 960 m, so the text says about 950 m. No downscaled climate projection is used, and no count of smoke or haze days was found. The soil classes, 2019 Kalihi fire and housing-price record rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "EPA reports that sea level along Hawaiʻi’s shores rose about 5 to 20 cm from 1960 to 2016 and that a higher sea makes waves, hurricanes and extreme tides worse. For Honolulu that means more frequent flooding of low streets and pressure on Waikīkī’s beach.",
    "outlook2100": "EPA expects the ocean’s acidity to rise a further 40 to 50 percent by 2100, and says up to 40 percent of reef fish could lose their habitat even with large emission cuts. Reefs help shield the shore, so their loss would add to the coastal risk. It calls projections of future rainfall uncertain.",
@@ -1270,6 +1270,24 @@
     "was": "elevated",
     "now": "high",
     "why": "Mānoa Stream flooded in 2004 and March 2026 and set a gauge record in August 2026; floods also closed the H-1 in December 2021 and August 2026."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "below the airport’s normal. ",
+    "now": "below the airport’s normal. Confidence is moderate because the rain needed a very large correction: the uncorrected grid gave about twice what Waikīkī measures. ",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the uncorrected grid gave about twice what Waikīkī measures.",
+    "now": "the uncorrected grid gave more than twice what Waikīkī measures.",
+    "why": "The station-to-grid ratio is 0.46, so the grid gave about 2.2 times the station’s rain."
    }
   ],
   "removed": [

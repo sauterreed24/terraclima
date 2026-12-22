@@ -24,7 +24,7 @@
    "hurricane-track"
   ],
   "summaryShort": "A colonial silver town in the Sonoran foothills where the hills stand grey until July, then turn green as the monsoon delivers most of the year’s rain.",
-  "summaryImmersive": "In June the hills around Álamos are bare and afternoons average near 38 °C. In July storms build over the Sierra Madre Occidental foothills and the tropical dry forest comes into leaf. About three-quarters of the year’s rain falls from July to September. How much falls is less certain: the gauge at Minas Nuevas, about 8 km away, averages 676 mm a year (1991–2020), while the gridded record charted here shows about 397 mm, which looks low for the foothills. Winter is dry and mild, with afternoons near 27 °C and nights near 9 °C. Silver paid for the arcades and mansions; tourism now leads the town’s economy. The hard edges are heat, unreliable water, and the remnants of Pacific hurricanes: Norbert flooded most of the town in October 2008 and killed five people here.",
+  "summaryImmersive": "In June the hills around Álamos are bare and afternoons average near 38 °C. In July storms build over the Sierra Madre Occidental foothills and the tropical dry forest comes into leaf. About three-quarters of the year’s rain falls from July to September. The year brings about 604 mm in the 1996–2025 record, which follows the gauge at Minas Nuevas, about 8 km away; that gauge averages 676 mm in its 1991–2020 normals. Winter is dry and mild, with afternoons near 27 °C and nights near 9 °C. Silver paid for the arcades and mansions; tourism now leads the town’s economy. The hard edges are heat, unreliable water, and the remnants of Pacific hurricanes: Norbert flooded most of the town in October 2008 and killed five people here.",
   "whyDistinct": "Summer moisture from the Gulf of California reaches the coastal plain first, but storms build most readily where the ground begins to rise. Álamos sits on that rise. The official 1991–2020 normals show the result: Navojoa, on the plain about 51 km west, averages 391 mm a year, while Minas Nuevas, in the hills about 8 km from Álamos, averages 676 mm. The rains vary widely: that gauge logged 1,021 mm in 2015 and 229 mm in 2020. The extra rain supports tropical dry forest close to the northern limit of its range. The same position has a cost. Hurricanes that turn into the Gulf of California can send their rain against these hills in a single day, which is how the station’s four wettest days since 1991 came about.",
   "climate": {
    "tempHighC": [
@@ -244,7 +244,7 @@
    {
     "placeId": "creel-mx",
     "label": "Creel, Chihuahua",
-    "note": "About 152 km east-northeast on the high sierra, at an elevation of about 2,338 m. Its hottest month averages about 28 °C in the afternoon, and it has about 79 frost nights a year where Álamos has almost none."
+    "note": "About 152 km east-northeast on the high sierra, at an elevation of about 2,338 m. Its hottest month averages about 28 °C in the afternoon, and it has about 103 frost nights a year where Álamos has almost none."
    }
   ],
   "settlementsWithinZone": [
@@ -318,8 +318,8 @@
   "feel": "Warm and dry for most of the year, fierce in June, then humid and loud with thunder. Afternoons average near 27 °C in January and near 38 °C in June. When the monsoon arrives in July the hills turn from grey to green, and nights stay near 22 °C until September.",
   "seasons": {
    "winter": "Dry, bright days near 27 °C and nights near 9 °C. The forest is leafless, and visitors arrive for the late-January music festival. Now and then a front brings a soaking: 168 mm fell on the town in three days in January 1981.",
-   "spring": "The driest stretch. Afternoons climb from about 31 °C in March to 36 °C in May, and almost no rain falls. Nights are still pleasant, near 13 °C on average, but the hills are bare and fire danger rises.",
-   "summer": "June is the hardest month, near 38 °C and mostly rainless. Storms take over in July and August, often late in the day, and the forest leafs out. Afternoons ease only slightly, to about 36 °C, and nights stay near 22 °C.",
+   "spring": "The driest stretch. Afternoons climb from about 31 °C in March to 36 °C in May, and only about 10 mm of rain falls in three months. Nights are still pleasant, near 13 °C on average, but the hills are bare and fire danger rises.",
+   "summer": "June is the hardest month, near 38 °C, with only about 31 mm of rain. Storms take over in July and August, often late in the day, and the forest leafs out. Afternoons ease only slightly, to about 36 °C, and nights stay near 22 °C.",
    "autumn": "September is still hot and wet, near 35 °C, and its rain can include the remnants of Pacific hurricanes. By November the rain has mostly gone, afternoons average about 30 °C and nights drop to about 12 °C."
   },
   "travelerFit": "Come between November and March for warm, dry days, the arcaded streets and birding, with the music festival in late January. Come in August for green hills, and accept heat, humidity and storms.",
@@ -329,9 +329,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain corrected to Minas Nuevas station (generated climate record)",
     "kind": "daymet",
-    "note": "Grid cell at an elevation of about 395 m.",
+    "note": "Grid cell at an elevation of about 395 m; rain corrected month by month to SMN station 26053, 7.8 km away.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -543,7 +543,7 @@
     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26080.txt"
    }
   ],
-  "confidenceNotes": "Temperatures come from a 1 km climate grid for 1996–2025 and agree with the Minas Nuevas station (SMN 26053, about 8 km away) within about 1.5 °C in every month when the same years are averaged. Rainfall does not agree. The grid gives about 397 mm a year; Minas Nuevas averages 676 mm for 1991–2020, about 615 mm when its daily file is averaged over 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. Its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. The gauges are still the better guide, and the charted rainfall should be read as low. With the grid’s rainfall the climate is BSh, only just wetter than desert; with the gauge it is still BSh but within about 10% of the savanna boundary, and Wikipedia also describes it as bordering on tropical savanna. The hardiness zone is an estimate: the grid’s coldest night of an average year, 2.4 °C, and the station’s, about 1.9 °C, both fall in the cooler half of 10b. Water supply, fire, hospital, crop and forest-limit details marked as search results were not opened in full. Risk levels, scores, soil pH and the cost figure are editorial.",
+  "confidenceNotes": "Temperatures come from a 1 km climate grid for 1996–2025 and agree with the Minas Nuevas station (SMN 26053, about 8 km away) within about 1.5 °C in every month when the same years are averaged. Rainfall is corrected month by month to the same station, because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna. The hardiness zone is an estimate: the grid’s coldest night of an average year, 2.4 °C, and the station’s, about 1.9 °C, both fall in the cooler half of 10b. Water supply, fire, hospital, crop and forest-limit details marked as search results were not opened in full. Risk levels, scores, soil pH and the cost figure are editorial.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. Here that would make a long hot season longer, since about 133 days a year already pass 35 °C. No projection made for Álamos itself is used here, and how the summer rains will change is uncertain.",
    "outlook2100": "By 2090 the national range is a rise of about 1.3 to 4.8 °C. The weeks before the rains, already the hardest of the year, would carry most of the strain on people, cattle and water, whatever happens to the monsoon’s total.",
@@ -556,7 +556,7 @@
     {
      "variable": "Annual rainfall",
      "direction": "down",
-     "note": "The gridded record for 1996–2025 is about 18.5% drier than 1991–2020. At the Minas Nuevas gauge the drop is about 9%, and it had five dry years in a row from 2020 to 2024. The period is short, so this may not last."
+     "note": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024. The period is short, so this may not last."
     },
     {
      "variable": "Winter nights",
@@ -572,7 +572,7 @@
     "title": "Rain on the first hills",
     "paragraphs": [
      "The North American monsoon is centred over the Sierra Madre Occidental. Humid air moves inland from the Gulf of California in early summer, the ground heats it, and storms build in the afternoon, most readily over high ground. Álamos is on the first real rise inland from the coast. At Minas Nuevas about 13 days bring rain in July and again in August; at Navojoa, on the plain, it is eight or nine.",
-     "That difference adds up. The 1991–2020 normals give Minas Nuevas 676 mm a year and Navojoa 391 mm. The climate grid charted here gives Álamos about 397 mm, close to the plain’s total and well below the gauges in the hills, including the town’s own station, which averaged about 687 mm from 1961 to 1984. Grids smooth out rain in broken country, and that may be what happened here."
+     "That difference adds up. The 1991–2020 normals give Minas Nuevas 676 mm a year and Navojoa 391 mm. The record charted here, corrected to the Minas Nuevas gauge, gives Álamos about 604 mm for 1996–2025, a period that takes in the dry years from 2020 to 2024. The town’s own station, now closed, averaged about 687 mm from 1961 to 1984. All three put the foothills well above the plain."
     ]
    },
    {
@@ -603,12 +603,12 @@
  },
  "history": {
   "why": "Two seasons do the work here. From November to June little rain falls, the forest drops its leaves, and heat builds until June afternoons average near 38 °C. In July humid air from the Gulf of California meets the first hills of the Sierra Madre Occidental and thunderstorms follow, giving about three-quarters of the year’s rain by the end of September. Winters stay mild because the town is only about 400 m above sea level and freezing nights are rare. The hills that lift the summer storms also turn hurricane remnants into floods.",
-  "immersive": "The year in Álamos turns on one change. By late May the forest on the hills is a mesh of bare grey branches, and almost no rain has fallen for months. Humidity in the gridded record averages only about 20 to 24% from March to June. Then the clouds begin to build over the sierra. After the first good storms of July the hillsides leaf out and the streams run. Afternoons are still hot, near 36 °C, and now the air is damp as well, with nights near 22 °C. By November the sky has cleared, the leaves begin to go, and nights drop to about 12 °C. The mild winter that follows is the easiest time to live in or visit the town.",
+  "immersive": "The year in Álamos turns on one change. By late May the forest on the hills is a mesh of bare grey branches, and almost no rain has fallen for months. Humidity averages below 60% from March to May, against about 75% in September. Then the clouds begin to build over the sierra. After the first good storms of July the hillsides leaf out and the streams run. Afternoons are still hot, near 36 °C, and now the air is damp as well, with nights near 22 °C. By November the sky has cleared, the leaves begin to go, and nights drop to about 12 °C. The mild winter that follows is the easiest time to live in or visit the town.",
   "feel": "Álamos is a compact town of cobbled streets, tall arcades and restored mansions, set among low hills in southern Sonora. In the dry months the country around it looks grey and worn; in August it is green to the skyline. Winter days are warm and easy, and June is something to be endured. Silver built the place, the mines’ decline halved it, and restoration and tourism brought it back.",
   "seasons": {
    "winter": "The easy season: afternoons near 27 °C, nights near 9 °C, and long runs of dry days. The hills are leafless, and the festival fills late January with music.",
-   "spring": "Afternoons rise past 33 °C by April, with about 5 mm of rain in the whole season. In the hills moths emerge from last year’s jumping beans and lay eggs on the flowering shrubs.",
-   "summer": "Three hot months of two kinds: a dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring well over half the year’s rain.",
+   "spring": "Afternoons rise past 33 °C by April, with about 10 mm of rain in the whole season. In the hills moths emerge from last year’s jumping beans and lay eggs on the flowering shrubs.",
+   "summer": "Three hot months of two kinds: a mostly dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring about 60% of the year’s rain, some 360 mm.",
    "autumn": "September can bring the year’s heaviest single storm. The hills stay green for a while after the rain thins out, and by November nights are back near 12 °C."
   },
   "travelerFit": "Visitors come for the arcaded streets and mansions, the January music festival, and a reserve at the edge of town where tropical birds reach far north. Winter is comfortable; late summer is greener, hotter and stormier.",
@@ -619,7 +619,7 @@
    },
    {
     "label": "Hermosillo (about 304 km northwest, in the Sonoran Desert)",
-    "note": "A desert city with hotter summers, near 39 °C in the afternoon and 26 °C at night, and less rain: about 309 mm a year against 397 mm in the same gridded record."
+    "note": "A desert city with hotter summers, near 39 °C in the afternoon and 26 °C at night, and less rain: about 370 mm a year against 604 mm in Álamos (1996–2025 records)."
    }
   ],
   "history": [
@@ -645,10 +645,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "June afternoons near 38 °C, January about 27 °C by day, about 397 mm of rain in the grid",
+    "claim": "June afternoons near 38 °C, January about 27 °C by day, about 604 mm of rain a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June highC 37.9; January highC 26.7; annual precipMm 397",
+    "quote": "June highC 37.9; January highC 26.7; annual precipMm 603.5",
     "via": "datasheet"
    },
    {
@@ -661,10 +661,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer highs up 0.4 °C, January nights up 0.2 °C, rainfall down 18.5% in the grid",
+    "claim": "Summer highs up 0.4 °C, January nights up 0.2 °C, rainfall down about 8%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0.2; annualPrecipDeltaPct -18.5",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0.2; annualPrecipDeltaPct -7.8",
     "via": "datasheet"
    },
    {
@@ -677,10 +677,10 @@
    },
    {
     "field": "place.nearbyContrasts[2].note",
-    "claim": "Creel has about 79 frost nights and a warmest month near 28 °C",
+    "claim": "Creel has about 103 frost nights and a warmest month near 28 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 79.2; warmestMonthHighC 27.9",
+    "quote": "frostDays 103; warmestMonthHighC 27.8",
     "via": "datasheet"
    },
    {
@@ -1148,6 +1148,84 @@
     "was": "climate 10b equiv.; growability 10b",
     "now": "10b equiv. (estimate)",
     "why": "The two fields should match and be labelled as an estimate, since Mexico has no official zone map."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "How much falls is less certain: the gauge at Minas Nuevas, about 8 km away, averages 676 mm a year (1991–2020), while the gridded record charted here shows about 397 mm, which looks low for the foothills.",
+    "now": "The year brings about 604 mm in the 1996–2025 record, which follows the gauge at Minas Nuevas, about 8 km away; that gauge averages 676 mm in its 1991–2020 normals.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "near 38 °C and mostly rainless",
+    "now": "near 38 °C, with only about 31 mm of rain",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and almost no rain falls",
+    "now": "and only about 10 mm of rain falls in three months",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 5 mm of rain",
+    "now": "about 10 mm of rain",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "a dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring well over half the year’s rain.",
+    "now": "a mostly dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring about 60% of the year’s rain, some 360 mm.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Humidity in the gridded record averages only about 20 to 24% from March to June.",
+    "now": "Humidity averages below 60% from March to May, against about 75% in September.",
+    "why": "The record’s humidity was corrected to the weather station at Choix, about 73 km away; the old 20 to 24% was far too dry."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "about 309 mm a year against 397 mm in the same gridded record",
+    "now": "about 370 mm a year against 604 mm in Álamos (1996–2025 records)",
+    "why": "Both records were corrected to local gauges; both old figures were too low."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 79 frost nights a year where Álamos has almost none",
+    "now": "about 103 frost nights a year where Álamos has almost none",
+    "why": "Creel’s temperatures were corrected to its own station."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The gridded record for 1996–2025 is about 18.5% drier than 1991–2020. At the Minas Nuevas gauge the drop is about 9%, and it had five dry years in a row from 2020 to 2024.",
+    "now": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024.",
+    "why": "The old 18.5% was mostly the grid losing its stations after 2012, not a real fall in rain."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The climate grid charted here gives Álamos about 397 mm, close to the plain’s total and well below the gauges in the hills, including the town’s own station, which averaged about 687 mm from 1961 to 1984. Grids smooth out rain in broken country, and that may be what happened here.",
+    "now": "The record charted here, corrected to the Minas Nuevas gauge, gives Álamos about 604 mm for 1996–2025, a period that takes in the dry years from 2020 to 2024. The town’s own station, now closed, averaged about 687 mm from 1961 to 1984. All three put the foothills well above the plain.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain corrected to Minas Nuevas station (generated climate record)",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid cell at an elevation of about 395 m.",
+    "now": "Grid cell at an elevation of about 395 m; rain corrected month by month to SMN station 26053, 7.8 km away.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rainfall does not agree. The grid gives about 397 mm a year; Minas Nuevas averages 676 mm for 1991–2020, about 615 mm when its daily file is averaged over 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. Its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. The gauges are still the better guide, and the charted rainfall should be read as low. With the grid’s rainfall the climate is BSh, only just wetter than desert; with the gauge it is still BSh but within about 10% of the savanna boundary, and Wikipedia also describes it as bordering on tropical savanna.",
+    "now": "Rainfall is corrected month by month to the same station, because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
    }
   ],
   "removed": [

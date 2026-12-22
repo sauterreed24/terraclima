@@ -23,7 +23,7 @@
    "rain-shadow"
   ],
   "summaryShort": "A retirement town on a tidal beach behind Vancouver Island’s mountains, with dry, mild summers, grey, wet winters and rainfall that changes sharply within a few kilometres.",
-  "summaryImmersive": "At low tide the sea draws back from Qualicum Beach and leaves wide flats facing the Strait of Georgia. Behind the town the mountains of Vancouver Island take much of the Pacific rain first: the climate record gives about 1,118 mm here in a year, against about 3,048 mm at Tofino on the open coast. Only about 82 mm of that falls from June to August, when afternoons average near 23 °C and nights near 10 °C. Winter is the price, with about 450 mm of rain from December to February, afternoons near 7 °C and nights close to freezing. In March herring come inshore to spawn and brant geese stop to feed. This is above all a town of older people, with a median age of 67.5 in 2021, and the full regional hospital is in Nanaimo.",
+  "summaryImmersive": "At low tide the sea draws back from Qualicum Beach and leaves wide flats facing the Strait of Georgia. Behind the town the mountains of Vancouver Island take much of the Pacific rain first. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Only about 67 mm at the airport, or 82 mm in the record, falls from June to August, when afternoons average near 23 °C and nights near 10 °C. Winter is the price: more rain than any other season, afternoons near 7 °C and nights close to freezing. In March herring come inshore to spawn and brant geese stop to feed. This is above all a town of older people, with a median age of 67.5 in 2021, and the full regional hospital is in Nanaimo.",
   "whyDistinct": "Pacific storms climb the west side of Vancouver Island and drop much of their rain before they reach the Strait of Georgia. What sets Qualicum Beach apart is how fast that shelter changes. In daily station data for 2007–2025, monthly means add up to about 1,770 mm a year at Port Alberni behind the mountains, about 1,240 mm at the Big Qualicum River about 14 km up the coast, about 790 mm at the town’s airport and about 670 mm on Ballenas Island offshore. The strait then steadies the temperature at the shore: on Ballenas Island January nights average about 4 °C, while the airport’s are about 1 °C.",
   "climate": {
    "tempHighC": [
@@ -124,12 +124,12 @@
    "flood": {
     "level": "low",
     "trend": "mixed",
-    "note": "Heavy rain comes in multi-day storms: the wettest five days of an average year bring about 107 mm. The hatchery on the Little Qualicum River logged 100.6 mm on 17 March 1997. No dated flood in the town was found, but low ground by the river mouth deserves a check."
+    "note": "Heavy rain comes in multi-day storms: the wettest five days of an average year bring about 107 mm in the climate record. The hatchery on the Little Qualicum River logged 100.6 mm on 17 March 1997. No dated flood in the town was found, but low ground by the river mouth deserves a check."
    },
    "drought": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Only about 82 mm of rain falls from June to August, and the longest dry spell of an average year lasts about 30 days. The Town’s website says its water comes from two deep well fields. In July 2023 the regional district put its own water systems under Stage 4 limits but listed the Town, which runs a separate system, at Stage 2."
+    "note": "Only about 67 mm of rain falls from June to August at the airport, or 82 mm in the climate record. The longest dry spell of an average year lasts about 30 days. The Town’s website says its water comes from two deep well fields. In July 2023 the regional district put its own water systems under Stage 4 limits but listed the Town, which runs a separate system, at Stage 2."
    },
    "extremeHeat": {
     "level": "low",
@@ -208,22 +208,22 @@
   ],
   "whoWouldLove": "People who want mild winters, dry summers near 23 °C rather than real heat, a walkable beach, and a small town where gardens, theatre and arts groups run largely on volunteers.",
   "whoMightNot": "Anyone who needs a full hospital close by, a large job market or many neighbours under 40, and anyone worn down by grey, wet months from October to March.",
-  "confidence": "high",
+  "confidence": "low",
   "nearbyContrasts": [
    {
     "placeId": "tofino-bc",
     "label": "Tofino, BC",
-    "note": "About 109 km west on the open Pacific: about 3,048 mm of rain a year against about 1,118 mm here, and June–August afternoons near 18 °C rather than 23 °C. The ocean also keeps winter nights milder, near 3 °C."
+    "note": "About 109 km west on the open Pacific: about 3,048 mm of rain a year, against about 790 mm at Qualicum Beach’s airport and 1,118 mm in its climate record, and June–August afternoons near 18 °C rather than 23 °C. The ocean also keeps winter nights milder, near 3 °C."
    },
    {
     "placeId": "victoria-bc",
     "label": "Victoria, BC",
-    "note": "About 129 km southeast, and drier still: about 755 mm of rain a year, about 305 frost-free days against 198 here, and winter nights near 3 °C rather than just above freezing."
+    "note": "About 129 km southeast, with about 755 mm of rain a year, a little less than the 790 mm at Qualicum Beach’s airport and well below the 1,118 mm in its climate record. It has about 305 frost-free days against 198 here, and winter nights near 3 °C rather than just above freezing."
    },
    {
     "placeId": "salt-spring-bc",
     "label": "Salt Spring Island, BC",
-    "note": "About 88 km southeast among the Gulf Islands: similar summer afternoons but warmer nights, about 972 mm of rain a year, and more growing heat, about 1,040 degree days (base 10 °C) against 825."
+    "note": "About 88 km southeast among the Gulf Islands: similar summer afternoons but warmer nights, and more growing heat, about 1,040 degree days (base 10 °C) against 825. Its rain, about 972 mm a year, lies between the 790 mm at Qualicum Beach’s airport and the 1,118 mm in its climate record."
    },
    {
     "label": "Port Alberni, BC",
@@ -312,12 +312,12 @@
   ]
  },
  "experience": {
-  "feel": "Mild, bright and dry in summer, damp and grey in winter. July and August afternoons average about 24 °C and nights about 11 °C, and a day above 35 °C is rare. The air is moist all year, and about 78 percent of the yearly rain falls from October to March.",
+  "feel": "Mild, bright and dry in summer, damp and grey in winter. July and August afternoons average about 24 °C and nights about 11 °C, and a day above 35 °C is rare. The air is moist all year, and about three-quarters of the yearly rain falls from October to March.",
   "seasons": {
-   "winter": "Afternoons average near 7 °C and nights just above freezing, with about 450 mm of rain from December to February. Snow comes most years but seldom stays: the record shows it on the ground on about three days, although single storms can be heavy.",
+   "winter": "Afternoons average near 7 °C and nights just above freezing, with about 300 mm of rain at the town’s airport from December to February and about 450 mm in the climate record. Snow comes most years but seldom stays: the record shows it on the ground on about three days, although single storms can be heavy.",
    "spring": "Afternoons climb from about 10 °C in March to about 18 °C in May while the rain falls away. Nights stay cool, near 3 °C as a seasonal average. Herring spawn in the shallows in March, and brant geese gather to feed before flying north.",
-   "summer": "Afternoons average near 23 °C and nights near 10 °C, with only about 82 mm of rain in three months. The longest dry spell of an average year lasts about 30 days, and lawns brown without water.",
-   "autumn": "September is usually still pleasant, with afternoons near 20 °C and about 58 mm of rain. October brings about 127 mm and November about 179 mm, and the first gales of the season cross the strait."
+   "summer": "Afternoons average near 23 °C and nights near 10 °C, with only about 67 mm of rain in three months at the airport, or 82 mm in the climate record. The longest dry spell of an average year lasts about 30 days, and lawns brown without water.",
+   "autumn": "September is usually still pleasant, with afternoons near 20 °C and about 45 mm of rain at the airport. October brings about 88 mm there and November about 122 mm (127 mm and 179 mm in the climate record), and the first gales of the season cross the strait."
   },
   "travelerFit": "Come for low tide on the beach, the brant and herring season in early spring, the old trees at Cathedral Grove and the caves at Horne Lake. The town is also a natural stop where Highway 4 leaves the coast for Tofino.",
   "residentFit": "It suits retirees, gardeners and people who like a quiet town with an active arts scene. Working families should look hard at jobs and housing, and anyone with complex health needs should plan around the trip to Nanaimo.",
@@ -606,7 +606,7 @@
     "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Little Qualicum hatchery (5.2 km away, 22 overlapping years). The hatchery has colder nights than the town’s airport, so summer nights in town may run warmer than the record says. Rain is the larger doubt: the grid gives about 1,118 mm a year and the hatchery’s 1981–2010 normals about 1,083 mm, but the airport, about 4 km from the map point, averages only about 790 mm in 2007–2025. The airport record is short and has gaps, and its automatic gauge may miss some rain, but the drop toward the east fits the other stations. Airport and island means are sums of monthly means worked out for this profile, not published normals. Distances are straight lines. Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial. Details of the seawall damage, shoreline studies, water supply and watering stages, fire size and the goose count rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Little Qualicum hatchery (5.2 km away, 22 overlapping years). The hatchery has colder nights than the town’s airport, so summer nights in town may run warmer than the record says. Rain is the larger doubt, and the reason confidence is low. It is not corrected to any station, because four gauges within 15 km disagree, from about 770 mm to about 1,290 mm a year depending on the gauge and the years compared, and the grid’s 1,118 mm lies between them. The airport, about 4 km from the map point, averages only about 790 mm in 2007–2025; the hatchery’s 1981–2010 normals give about 1,083 mm. The airport record is short and has gaps, and its automatic gauge may miss some rain, but the drop toward the east fits the other stations. Airport and island means are sums of monthly means worked out for this profile, not published normals. Distances are straight lines. Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial. Details of the seawall damage, shoreline studies, water supply and watering stages, fire size and the goose count rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Qualicum Beach was opened, so none is used. The local record already shows the direction. At the Big Qualicum River station June–August afternoons averaged about 1.3 °C warmer in 1996–2025 than in 1963–1992, and nights about 1 °C warmer, while yearly precipitation hardly changed.",
    "outlook2100": "Two questions matter late in the century, and neither has a local figure here. One is how the seawall and shore road cope as the sea rises; a 2022 conference paper used Qualicum Beach as a case study in protecting a shore against sea-level rise and erosion. The other is whether wells that refill in the wet season can carry a warmer, dry summer.",
@@ -639,7 +639,7 @@
     "id": "qualicum-rain-shadow",
     "title": "A rain shadow with a steep edge",
     "paragraphs": [
-     "Moist Pacific air is forced up the west side of Vancouver Island and loses much of its water there. As it sinks toward the Strait of Georgia it warms and dries. The climate record shows the result: about 3,048 mm of rain a year at Tofino and about 1,118 mm at Qualicum Beach, about 109 km to the east.",
+     "Moist Pacific air is forced up the west side of Vancouver Island and loses much of its water there. As it sinks toward the Strait of Georgia it warms and dries. The totals show the result. Tofino gets about 3,048 mm of rain a year; Qualicum Beach, about 109 km to the east, gets about 790 mm at the airport and 1,118 mm in the climate record.",
      "The shelter is uneven even over a short stretch of coast. In daily data for 2007–2025, monthly means add up to about 1,240 mm a year at the Big Qualicum River, about 14 km west-northwest of town, but only about 790 mm at the airport, about 4 km east-southeast of the map point. On Ballenas Island, about 20 km east, the total is about 670 mm.",
      "That matters to anyone choosing a lot. The record for the town point is about 40 percent higher than what the town’s own airport measures, so a garden toward Parksville may get noticeably less rain than one near the Little Qualicum River. The stations agree on the season, though: July and August are the driest months at all of them."
     ]
@@ -665,7 +665,7 @@
   ]
  },
  "history": {
-  "why": "Qualicum Beach sits on the sheltered side of Vancouver Island, where air that has crossed the mountains arrives with much of its rain already gone. The record gives about 1,118 mm a year, little more than a third of what Tofino receives on the open coast, and only about 82 mm of it from June to August. The Strait of Georgia keeps the shore from extremes, so summer afternoons average near 23 °C and winter nights stay close to freezing. The shelter is not as deep as Victoria’s, and it thins quickly along the coast to the northwest. That mild, dry summer beside a wide beach is what drew a resort here in 1913, and later the retirees who now make up most of the town.",
+  "why": "Qualicum Beach sits on the sheltered side of Vancouver Island, where air that has crossed the mountains arrives with much of its rain already gone. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Little of it falls from June to August: about 67 mm at the airport, 82 mm in the record. The Strait of Georgia keeps the shore from extremes, so summer afternoons average near 23 °C and winter nights stay close to freezing. The shelter thins quickly along the coast to the northwest. That mild, dry summer beside a wide beach is what drew a resort here in 1913, and later the retirees who now make up most of the town.",
   "history": [
    "This is the territory of the Qualicum First Nation, and the name comes from a word in pentl’ach, the Pentlatch language, for the place where the chum salmon run. People gathered camas in spring, dug clams and came for the autumn salmon. The Pentlatch once numbered at least 3,000 people in some 90 settlements. War and smallpox, including the epidemic of 1862, killed so many that Robert Brown’s exploring party of 1864 found the area deserted. The last fluent speaker, Joe Nim Nim, died in 1940. In 2017 the elder Bill Recalma began recording what he knew, and in 2023 pentl’ach was recognised as a living language again.",
    "In 1856 Adam Grant Horne of the Hudson’s Bay Company, guided by Indigenous men, followed an existing trade trail from the Qualicum River across the island to the Alberni Inlet. Settlers came in the 1880s, and the road from Nanaimo reached Qualicum in 1894. The railway arrived in 1914. A company promoted by the railway official H. E. Beasley had by then laid out the town and opened a hotel and golf links, in 1913. Noel Money ran the hotel, which served as a hospital in the First World War.",
@@ -949,6 +949,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Qualicum Beach | 7b | 8a | 78 | 84",
     "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Airport rain in 2007–2025: about 302 mm in December–February, 67 mm in June–August, 45 mm in September, 88 mm in October and 122 mm in November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: DJF 302, JJA 67, Sep 45, Oct 88, Nov 122 mm; October–March 76 percent of the year",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1077,6 +1085,120 @@
     "was": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate; risk levels and scores are editorial.",
     "now": "Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial.",
     "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "low",
+    "why": "The climate record’s confidence is now low, because four gauges within 15 km disagree on rainfall and the record is not corrected for it; the figures are unchanged."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "take much of the Pacific rain first: the climate record gives about 1,118 mm here in a year, against about 3,048 mm at Tofino on the open coast. Only about 82 mm of that falls from June to August, when",
+    "now": "take much of the Pacific rain first. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Only about 67 mm at the airport, or 82 mm in the record, falls from June to August, when",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Winter is the price, with about 450 mm of rain from December to February, afternoons",
+    "now": "Winter is the price: more rain than any other season, afternoons",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "the wettest five days of an average year bring about 107 mm.",
+    "now": "the wettest five days of an average year bring about 107 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 82 mm of rain falls from June to August",
+    "now": "The airport measures only about 67 mm of rain from June to August and the climate record about 82 mm",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 3,048 mm of rain a year against about 1,118 mm here",
+    "now": "about 3,048 mm of rain a year, against about 790 mm at Qualicum Beach’s airport and 1,118 mm in its climate record",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "and drier still: about 755 mm of rain a year,",
+    "now": "with about 755 mm of rain a year, a little less than the 790 mm at Qualicum Beach’s airport and well below the 1,118 mm in its climate record. It has",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 972 mm of rain a year,",
+    "now": "about 972 mm of rain a year (between Qualicum Beach’s airport, about 790 mm, and its climate record, 1,118 mm),",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 78 percent of the yearly rain",
+    "now": "about three-quarters of the yearly rain",
+    "why": "The airport gives 76 percent and the record 78 percent."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "with about 450 mm of rain from December to February.",
+    "now": "with about 300 mm of rain at the town’s airport from December to February and about 450 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with only about 82 mm of rain in three months.",
+    "now": "with only about 67 mm of rain in three months at the airport, or 82 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and about 58 mm of rain. October brings about 127 mm and November about 179 mm, and",
+    "now": "and about 45 mm of rain at the airport. October brings about 88 mm there and November about 122 mm (127 mm and 179 mm in the climate record), and",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The climate record shows the result: about 3,048 mm of rain a year at Tofino and about 1,118 mm at Qualicum Beach, about 109 km to the east.",
+    "now": "The result shows in the totals: about 3,048 mm of rain a year at Tofino, and about 109 km to the east, at Qualicum Beach, about 790 mm at the airport and 1,118 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "history.why",
+    "was": "The record gives about 1,118 mm a year, little more than a third of what Tofino receives on the open coast, and only about 82 mm of it from June to August.",
+    "now": "The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Little of it falls from June to August: about 67 mm at the airport, 82 mm in the record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "history.why",
+    "was": "The shelter is not as deep as Victoria’s, and it thins",
+    "now": "The shelter thins",
+    "why": "With 790 mm at the airport and 755 mm at Victoria, the gap with Victoria is too uncertain to state."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is the larger doubt: the grid gives about 1,118 mm a year and the hatchery’s 1981–2010 normals about 1,083 mm, but the airport, about 4 km from the map point, averages only about 790 mm in 2007–2025.",
+    "now": "Rain is the larger doubt, and the reason confidence is low. It is not corrected to any station, because four gauges within 15 km disagree, from about 770 mm to about 1,290 mm a year depending on the gauge and the years compared, and the grid’s 1,118 mm lies between them. The airport, about 4 km from the map point, averages only about 790 mm in 2007–2025; the hatchery’s 1981–2010 normals give about 1,083 mm.",
+    "why": "States that rainfall is uncorrected, why, and that confidence is low."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The airport measures only about 67 mm of rain from June to August and the climate record about 82 mm, and the longest",
+    "now": "Only about 67 mm of rain falls from June to August at the airport, or 82 mm in the climate record. The longest",
+    "why": "Clearer sentence; the figures are unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "similar summer afternoons but warmer nights, about 972 mm of rain a year (between Qualicum Beach’s airport, about 790 mm, and its climate record, 1,118 mm), and more growing heat, about 1,040 degree days (base 10 °C) against 825.",
+    "now": "similar summer afternoons but warmer nights, and more growing heat, about 1,040 degree days (base 10 °C) against 825. Its rain, about 972 mm a year, lies between the 790 mm at Qualicum Beach’s airport and the 1,118 mm in its climate record.",
+    "why": "Clearer sentence; the figures are unchanged."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The result shows in the totals: about 3,048 mm of rain a year at Tofino, and about 109 km to the east, at Qualicum Beach, about 790 mm at the airport and 1,118 mm in the climate record.",
+    "now": "The totals show the result. Tofino gets about 3,048 mm of rain a year; Qualicum Beach, about 109 km to the east, gets about 790 mm at the airport and 1,118 mm in the climate record.",
+    "why": "Clearer sentence; the figures are unchanged."
    }
   ],
   "removed": [

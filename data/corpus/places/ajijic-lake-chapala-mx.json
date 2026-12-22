@@ -24,7 +24,7 @@
    "tropical-convection"
   ],
   "summaryShort": "A nearly frost-free highland village on Lake Chapala’s north shore, where the water keeps winter nights mild and about nine-tenths of the rain falls from June to October.",
-  "summaryImmersive": "Ajijic lies between Lake Chapala and a steep volcanic ridge, at about 1,540 m. The 1 km climate grid averages winter afternoons near 25 °C and nights near 8.5 °C; May, the hottest month, reaches about 32 °C. Close to the water the days are narrower still: the weather station in Chapala town, about 7 km east, averages 12 °C on January nights. The rains then break the heat. About 650 mm of the year’s 776 mm falls from June to September, often in the evening or at night, and the slopes turn green. The village had 11,439 people in 2020, and many retired Americans and Canadians live among them. The steep ridge has a cost: floodwater and mud swept into the village in October 2021. The lake is shallow, and it also supplies Guadalajara, receives polluted river water and rises and falls with the rains of a much larger basin.",
+  "summaryImmersive": "Ajijic lies between Lake Chapala and a steep volcanic ridge, at about 1,540 m. Winter afternoons average about 24 °C and winter nights about 13 °C; May, the hottest month, reaches about 31 °C. Those figures follow the weather station in Chapala town, about 7 km east on the same shore, where the water keeps January nights near 12 °C. The rains then break the heat. About 650 mm of the year’s 776 mm falls from June to September, often in the evening or at night, and the slopes turn green. The village had 11,439 people in 2020, and many retired Americans and Canadians live among them. The steep ridge has a cost: floodwater and mud swept into the village in October 2021. The lake is shallow, and it also supplies Guadalajara, receives polluted river water and rises and falls with the rains of a much larger basin.",
   "whyDistinct": "Height keeps this tropical latitude mild, and near the shore the lake narrows the daily swing. SMN’s 1991–2020 normals show it: at Chapala, by the shore, January runs from 12.0 °C at night to 22.9 °C by day. At Atequiza, about 13 km inland and at almost the same height, it runs from 5.4 °C to 26.5 °C. The day–night swing there is nearly twice as wide, and Atequiza has recorded −6.5 °C in December while Chapala’s lowest December reading is 2 °C. How far this effect reaches up the slope behind Ajijic has not been measured here.",
   "climate": {
    "tempHighC": [
@@ -99,8 +99,7 @@
    ],
    "annualPrecipMm": 926,
    "frostFreeDays": 365,
-   "hardinessZone": "10b equiv.",
-   "chillHours": 80,
+   "hardinessZone": "11b equiv.",
    "diurnalSummerC": 11,
    "diurnalWinterC": 16
   },
@@ -120,7 +119,7 @@
   },
   "growability": {
    "score": 84,
-   "hardinessZone": "10b equiv.",
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
     "Maize",
     "Chayote",
@@ -136,13 +135,13 @@
     "Plants that rot in heavy, wet clay from June to September"
    ],
    "orchard": "Around Jocotepec, at the lake’s western end, maize and chayote fields are common and strawberries, blackberries and raspberries are grown for export. Avocado, mango, lime, lemon and orange trees are abundant in that municipality too, on a shore where frost is close to absent.",
-   "homeGarden": "Frost is close to absent (0.3 frost days a year in the grid) and warmth is ample, about 3,740 growing degree days (base 10 °C), so the calendar turns on water. Beds need irrigation from November to May and free drainage once the June rains begin. Zone 10b is an estimate from the grid’s coldest night of an average year, 3.8 °C."
+   "homeGarden": "Frost is close to absent (Chapala’s station has never logged a freeze) and warmth is ample, about 4,110 growing degree days (base 10 °C), so the calendar turns on water. Beds need irrigation from November to May and free drainage once the June rains begin. Zone 11b is an estimate from the coldest night of an average year, about 7.9 °C; rare colder nights, and cooler ground away from the water, call for more care than that label suggests."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The hills behind the village can burn late in the dry season: the grid gives only about 32 mm of rain from March to May, and afternoons near 32 °C in May. The Guadalajara Reporter has described crews and a volunteer brigade from Ajijic fighting a blaze at Mesa de los Encinos, above the village."
+    "note": "The hills behind the village can burn late in the dry season: only about 32 mm of rain falls from March to May, and May afternoons average about 31 °C. The Guadalajara Reporter has described crews and a volunteer brigade from Ajijic fighting a blaze at Mesa de los Encinos, above the village."
    },
    "flood": {
     "level": "elevated",
@@ -157,12 +156,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The grid averages about 3 days a year above 35 °C, and no nights above 20 °C. A late rainy season changes that: in June 2023 Chapala’s station reached 35 °C or more on 16 days, with 37 °C on 13 June."
+    "note": "The record averages about one day a year above 35 °C and nine or ten nights that stay above 20 °C. A late rainy season changes that: in June 2023 Chapala’s station reached 35 °C or more on 16 days, with 37 °C on 13 June."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 3.8 °C in the grid. Chapala’s station, with records from the mid-1930s, has not logged a freeze; its lowest reading is 0.1 °C, on 14 February 1955. Light frost is still possible on the shore: Mezcala, about 25 km east, fell to −1.2 °C on 3 February 1998."
+    "note": "The coldest night of an average year is about 7.9 °C. Chapala’s station, with records from the mid-1930s, has not logged a freeze; its lowest reading is 0.1 °C, on 14 February 1955. Light frost is still possible on the shore: Mezcala, about 25 km east, fell to −1.2 °C on 3 February 1998."
    },
    "smoke": {
     "level": "moderate",
@@ -193,7 +192,7 @@
    {
     "placeId": "mazamitla-mx",
     "label": "Mazamitla, Jalisco",
-    "note": "About 49 km south-southeast, beyond the lake in the Sierra del Tigre, at an elevation of about 2,220 m. Winter nights there average 4.6 °C against Ajijic’s 8.5 °C in the same grid, and summer afternoons are about 3.5 °C cooler."
+    "note": "About 49 km south-southeast, beyond the lake in the Sierra del Tigre, at an elevation of about 2,220 m. Winter nights there average about 4.6 °C against Ajijic’s 12.7 °C, and summer afternoons are about 2.4 °C cooler."
    },
    {
     "label": "Atequiza",
@@ -312,12 +311,12 @@
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Warm dry days and cool nights for half the year, then green, humid months of evening storms. The grid averages 24.8 °C on January afternoons and 31.9 °C in May; by the shore at Chapala, station nights stay between 12 °C and about 18 °C all year (1991–2020).",
+  "feel": "Warm dry days and mild nights for half the year, then green, humid months of evening storms. Afternoons average 23 °C in January and 31 °C in May, and nights stay between about 12 °C and 18 °C all year, a narrow range that the lake helps to hold.",
   "seasons": {
-   "winter": "Dry and bright, with afternoons near 25 °C and nights near 8.5 °C in the grid. Nights by the water are milder: Chapala’s station averages 12.0 °C in January. Pelicans from the north are on the lake.",
-   "spring": "The driest and hottest stretch, with only about 32 mm of rain from March to May. Afternoons climb from about 29 °C in March to 32 °C in May, the slopes turn brown and fires become a concern.",
-   "summer": "Rain cools the days, from about 30 °C in June to 28 °C in July and August. Roughly 500 mm falls in the three months, commonly at night, and humidity averages above 60%.",
-   "autumn": "September is still a wet month, about 151 mm, but November brings only about 12 mm. Afternoons hold near 27 °C while nights slip from about 16 °C in September to 11 °C in November."
+   "winter": "Dry and bright, with afternoons near 24 °C and nights near 13 °C close to the water. Streets higher on the slope or away from the shore can be colder before dawn. Pelicans from the north are on the lake.",
+   "spring": "The driest and hottest stretch, with only about 32 mm of rain from March to May. Afternoons climb from about 28 °C in March to 31 °C in May, the slopes turn brown and fires become a concern.",
+   "summer": "Rain cools the days, from about 29 °C in June to 27 °C in July and August. Roughly 500 mm falls in the three months, commonly at night, and humidity averages about 60%.",
+   "autumn": "September is still a wet month, about 151 mm, but November brings only about 12 mm. Afternoons hold near 26 °C while nights slip from about 18 °C in September to 14 °C in November."
   },
   "travelerFit": "It suits visitors who want an easy lakeside base near Guadalajara for walking, murals, birds and village festivals, and who come to look at the lake more than to swim in it.",
   "residentFit": "It suits retirees, remote workers and gardeners who value a steady climate and an established foreign community, and who will check water supply, drainage and slope before choosing a house.",
@@ -326,9 +325,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Chapala station (generated climate record)",
     "kind": "daymet",
-    "note": "Not corrected to a station at this place.",
+    "note": "Temperature corrected to SMN 14040 (Chapala, 7.2 km, 33 overlapping years); rain is the grid’s own.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -363,7 +362,7 @@
    {
     "label": "SMN/CONAGUA — Datos diarios, station 14040 Chapala",
     "kind": "smn",
-    "note": "Source of the 2023 rainfall total, the June 2023 hot days and the October 2021 rainfall.",
+    "note": "Source of the 2023 rainfall total, the ten-year rain averages, the counts of nights at 20 °C or more, the June 2023 hot days and the October 2021 rainfall.",
     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14040.txt"
    },
    {
@@ -499,20 +498,20 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ajijic_Malecon_Sunset.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station here, so climate confidence is moderate. The Chapala station (SMN 14040, about 7 km east, by the lake) has 1991–2020 nights about 4 °C milder in January and annual rain of 859 mm against the grid’s 776 mm. The grid probably misses part of the lake’s effect; true nights in Ajijic depend on distance from the water. Its records thin out after 2023, so later years are not quoted. The climate code Cwa sits not far above the dry-climate limit. The hardiness zone, soil pH, organic matter, risk levels and scores are editorial estimates. Fire, flood, landslide, hospital, housing, 2026 lake-level and Lake Chapala Society details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected in December 2026 to the Chapala station (SMN 14040), about 7 km east on the same shore and at the same height. The uncorrected grid had missed the lake: it gave January nights of 8.0 °C instead of about 12 °C, and May afternoons near 32 °C instead of 31 °C. Temperature is now well supported for homes near the water, but true nights in Ajijic still depend on distance from the lake. Rain is not corrected: the grid’s 776 mm a year is about a tenth below the station’s 1991–2020 normal of 859 mm. The station’s records thin out after 2023, so later years are not quoted. The climate code Cwa is close to two limits: the coldest month averages about 17.6 °C, just under the 18 °C of a tropical climate, and the rain is not far above the dry-climate limit. The hardiness zone, soil pH, organic matter, risk levels and scores are editorial estimates. Fire, flood, landslide, hospital, housing, 2026 lake-level and Lake Chapala Society details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "No local projection is quoted here. The measured record already leans warmer and drier: in the grid, June to August afternoons in 1996–2025 were about 0.4 °C warmer than in 1991–2020, and annual rain was about 5% lower. If that continues, hotter dry seasons and a more variable lake are the changes to plan for.",
+   "outlook2050": "No local projection is quoted here. The measured record already leans drier, and its nights warmer: annual rain in 1996–2025 was about 5% lower than in 1991–2020, and nights that stay at 20 °C or more have become more common at Chapala. If that continues, warmer nights and a more variable lake are the changes to plan for.",
    "outlook2100": "Altitude will still keep Ajijic milder than lowland Jalisco. The less certain part is the lake, because its level depends on rain and water use across the Lerma basin. A shallower lake warms and evaporates faster, a cycle already described for Chapala.",
    "keyShifts": [
     {
-     "variable": "Summer afternoon heat",
+     "variable": "Warm nights",
      "direction": "up",
-     "note": "June–August afternoons about 0.4 °C warmer in 1996–2025 than in 1991–2020 (grid)."
+     "note": "Chapala’s station averaged about 6 nights a year at 20 °C or more in 1996–2005 and about 14 in 2014–2023. Summer afternoons show no change in the corrected record."
     },
     {
      "variable": "Annual rainfall",
      "direction": "down",
-     "note": "About 5% lower in 1996–2025 than in 1991–2020 (grid); year-to-year swings are far larger."
+     "note": "About 5% lower in 1996–2025 than in 1991–2020 (grid). Chapala’s gauge points the same way, about 870 mm a year in 1991–2000 against 813 mm in 2014–2023; year-to-year swings are far larger."
     },
     {
      "variable": "Stress on lake level and water quality",
@@ -529,7 +528,7 @@
     "paragraphs": [
      "Two weather stations show the lake’s effect. Chapala stands by the shore at 1,530 m; Atequiza is about 13 km to the north-northeast, inland, at 1,520 m. In SMN’s 1991–2020 normals, January nights average 12.0 °C at Chapala and 5.4 °C at Atequiza, while January afternoons average 22.9 °C and 26.5 °C. Water stores heat slowly and gives it back slowly, so the shore has the smaller swing at both ends of the day.",
      "The contrast continues into the hot season. May afternoons average 30.8 °C at Chapala and 34.2 °C at Atequiza. Mezcala, another lakeside station about 25 km east of Ajijic, matches Chapala by day but has cooler January nights, 9.4 °C, so a shoreline address alone does not settle the matter: slope, shelter and the exact site count as well.",
-     "The atlas grid gives Ajijic 8.0 °C on January nights, about 4 °C colder than the Chapala station. A 1 km grid drawn between stations can blur a narrow strip of warmed shore. Expect homes near the water to behave more like the station and streets higher on the hill to differ. No street-by-street comparison was found."
+     "For Ajijic itself, the record used here follows the Chapala station, on the same shore at the same height, and gives January nights of about 12 °C. The 1 km climate grid on its own, drawn largely between inland stations, had put them about 4 °C colder. That gap shows how narrow the strip of warmed shore can be. Expect homes near the water to behave like the station, and streets higher on the hill to differ. No street-by-street comparison was found."
     ]
    },
    {
@@ -578,42 +577,42 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Winter afternoons near 25 °C, nights near 8.5 °C; May about 32 °C; 776 mm a year",
+    "claim": "Winter afternoons about 24 °C, nights about 13 °C; May about 31 °C; 776 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 25.4, meanLowC 8.5; May highC 31.9; annual precipMm 776.3",
+    "quote": "winter meanHighC 23.8, meanLowC 12.7; May highC 31; annual precipMm 776.3",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "0.3 frost days, 3,740 growing degree days, coldest night 3.8 °C",
+    "claim": "4,110 growing degree days, coldest night about 7.9 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 0.3; growingDegreeDaysBase10C 3736; coldestNightOfAnAverageYearC 3.8",
+    "quote": "frostDays 0.1; growingDegreeDaysBase10C 4110; coldestNightOfAnAverageYearC 7.9",
     "via": "datasheet"
    },
    {
     "field": "place.risks.drought.note",
-    "claim": "Dry spell of about 109 days",
+    "claim": "Dry spell of about 109 days; about one day above 35 °C; nine or ten nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "longestDrySpellDays 109.4; wettest5DayMm 93.7; daysAbove35C 2.9",
+    "quote": "longestDrySpellDays 109.4; daysAbove35C 1.1; nightsAbove20C 9.5",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons 0.4 °C warmer, rain about 5% lower than 1991–2020",
+    "claim": "Summer afternoons unchanged, rain about 5% lower than 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.4; janLowDeltaC 0.1; annualPrecipDeltaPct -5.4",
+    "quote": "jjaHighDeltaC 0; janLowDeltaC 0.1; annualPrecipDeltaPct -5.4",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Mazamitla winter nights 4.6 °C, summer afternoons about 3.5 °C cooler",
+    "claim": "Mazamitla winter nights 4.6 °C, summer afternoons about 2.4 °C cooler",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "mazamitla-mx: winter meanLowC 4.6; summer meanHighC 25.2 (Ajijic 28.7)",
+    "quote": "mazamitla-mx: winter meanLowC 4.6; summer meanHighC 25.2 (Ajijic 27.6)",
     "via": "datasheet"
    },
    {
@@ -1033,6 +1032,48 @@
     "was": "mild-winter-foothills",
     "now": "(removed)",
     "why": "The place is a lakeshore village in a highland basin; the text and record support the other two tags, not this one."
+   },
+   {
+    "field": "place.summaryImmersive / experience",
+    "was": "Winter 25/8.5 °C; January afternoons 24.8 °C, May 31.9 °C; autumn nights 16 to 11 °C",
+    "now": "Winter 24/13 °C; January afternoons 23 °C, May 31 °C; autumn nights 18 to 14 °C",
+    "why": "Temperature is now corrected to the Chapala station (SMN 14040), 7 km along the same shore at the same height; the grid had missed the lake’s warmth at night."
+   },
+   {
+    "field": "place.risks.extremeHeat.note / place.risks.extremeCold.note",
+    "was": "About 3 days a year above 35 °C and no nights above 20 °C; coldest night of an average year 3.8 °C",
+    "now": "About one day, nine or ten nights above 20 °C; coldest night about 7.9 °C",
+    "why": "Temperature is now corrected to the Chapala station (SMN 14040), 7 km along the same shore at the same height; the grid had missed the lake’s warmth at night."
+   },
+   {
+    "field": "place.growability.homeGarden / place.growability.hardinessZone / place.climate.hardinessZone",
+    "was": "3,740 growing degree days; zone 10b",
+    "now": "4,110 growing degree days; zone 11b (estimate)",
+    "why": "The coldest night of an average year is 7.9 °C in the corrected record, inside 11b (7.2 to 10 °C)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The atlas grid gives Ajijic 8.0 °C on January nights, about 4 °C colder than the Chapala station.",
+    "now": "The record follows the Chapala station and gives January nights of about 12 °C.",
+    "why": "Temperature is now corrected to the Chapala station (SMN 14040), 7 km along the same shore at the same height; the grid had missed the lake’s warmth at night."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0] / outlook2050",
+    "was": "June–August afternoons about 0.4 °C warmer in 1996–2025 than in 1991–2020 (grid)",
+    "now": "Nights at 20 °C or more at Chapala: about 6 a year in 1996–2005, about 14 in 2014–2023",
+    "why": "The warming of summer afternoons came from the grid and is gone after the correction; the night counts are from the station’s daily file."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "Ajijic winter nights 8.5 °C; Mazamitla’s summer afternoons about 3.5 °C cooler",
+    "now": "Ajijic winter nights 12.7 °C; about 2.4 °C cooler",
+    "why": "Temperature is now corrected to the Chapala station (SMN 14040), 7 km along the same shore at the same height; the grid had missed the lake’s warmth at night."
+   },
+   {
+    "field": "place.climate.chillHours",
+    "was": "80",
+    "now": "(removed)",
+    "why": "An old estimate made for January nights near 8 °C. The corrected record puts them near 12 °C and the coldest night of an average year at 7.9 °C, above the chill threshold of about 7 °C."
    }
   ],
   "removed": [

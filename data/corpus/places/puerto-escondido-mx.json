@@ -24,7 +24,7 @@
    "hurricane-track"
   ],
   "summaryShort": "A surf and fishing town on Oaxaca’s Pacific coast, hot in every month, nearly rainless from November to April, and in the path of hurricanes after that.",
-  "summaryImmersive": "Puerto Escondido looks south over the Pacific from bluffs above a small bay, with Zicatela’s heavy surf to the east. Temperature barely marks the seasons here: in the gridded record afternoons average 33 to 35 °C in every month, and nights run from about 18 °C in January to 22 °C in June. Rain does the marking. From November to April about 27 mm falls in all, and most trees in this coast’s dry forest drop their leaves. From May to October about 940 mm arrives, in a year that averages about 967 mm. Hurricanes come with it: Carlotta made landfall near the town in June 2012, Agatha down the coast in May 2022, and Erick cut power to at least 30,000 people here in June 2025. No station close by agrees well with the grid, so read these as estimates, least certain for hot afternoons at the shore.",
+  "summaryImmersive": "Puerto Escondido looks south over the Pacific from bluffs above a small bay, with Zicatela’s heavy surf to the east. Temperature barely marks the seasons here: in the gridded record afternoons average 33 to 35 °C in every month, and nights run from about 18 °C in January to 22 °C in June. Rain does the marking. From November to April only about 30 mm falls in all, and most trees in this coast’s dry forest drop their leaves. The nearest gauge, closed since 1992, averaged about 996 mm a year, nearly all from May to October; the grid’s 967 mm is probably too low. Hurricanes belong to the wet season too: Carlotta made landfall near the town in June 2012, Agatha down the coast in May 2022, and Erick cut power to at least 30,000 people here in June 2025. Read the grid’s temperatures and rain as estimates.",
   "whyDistinct": "Three things meet here. The coast faces south at about 16° north, so there is no cool season, only a dry one and a wet one. The sea holds the nights up: on the same 3,414 days between 1975 and 1988, a station by the shore 8 km east and one 14 km north, inland at San Pedro Mixtepec, had equal afternoons, but the inland nights were about 4 °C cooler. And the high sierra behind takes far more rain than the beach: about 1,540 mm a year at Juquila in the 1961–1990 normals. That inland chill may also owe something to its valley site, which has not been tested.",
   "climate": {
    "tempHighC": [
@@ -102,7 +102,7 @@
     "Tall, brittle plants such as bananas in an exposed spot during hurricane season"
    ],
    "orchard": "Mango, banana, coconut, lemon, lime, orange, tamarind, sapodilla and mamey sapote are all listed among the municipality’s fruit trees. Coconuts, mangos and limes are also farmed around Pochutla, down the coast. Coffee belongs higher up: Pluma Hidalgo’s old station, at 1,338 m, averaged about 2,880 mm of rain a year in 1961–1990, three times the coast’s share.",
-   "homeGarden": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C), so something can grow in any month. Water decides what does. The longest dry spell averages about 117 days, so a garden needs stored water, mulch and shade through spring, then drainage that can cope with about 150 mm in five days once the rains come."
+   "homeGarden": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C), so something can grow in any month. Water decides what does. The longest dry spell averages about 117 days, so a garden needs stored water, mulch and shade through spring, then drainage that can cope with 150 mm or more in five days once the rains come."
   },
   "risks": {
    "wildfire": {
@@ -113,17 +113,17 @@
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The wettest five days of an average year bring about 153 mm. Single days can beat that: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived."
+    "note": "Single days can bring a month’s rain: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived. The grid’s wettest five days of an average year, about 153 mm, are probably an underestimate."
    },
    "drought": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Only about 27 mm falls from November to April. Yearly totals swing widely: Cozoaltepec, 38 km east, logged about 458 mm in 1994 and 1,881 mm in 2017. Lack of drinking water kept the bay almost unsettled until the 1930s, and how reliable today’s supply is was not confirmed."
+    "note": "Only about 37 mm fell from November to April at the old La Ceiba gauge (1975–1992), and the grid gives 27 mm. Yearly totals swing widely: Cozoaltepec, 38 km east, logged about 458 mm in 1994 and 1,881 mm in 2017. Lack of drinking water kept the bay almost unsettled until the 1930s, and how reliable today’s supply is was not confirmed."
    },
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The grid gives about 96 days a year above 35 °C and 225 nights above 20 °C, with humidity of 67 to 79%. The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014."
+    "note": "The grid gives about 96 days a year above 35 °C and 225 nights above 20 °C, with humidity of 70 to 82%. The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014."
    },
    "extremeCold": {
     "level": "very-low",
@@ -133,7 +133,7 @@
    "smoke": {
     "level": "low",
     "trend": "stable",
-    "note": "No dated smoke episode or air-quality record for the town was found, so this level is an editor’s estimate. The likeliest time is the dry season, November to April, when only about 27 mm of rain falls and the forest stands leafless."
+    "note": "No dated smoke episode or air-quality record for the town was found, so this level is an editor’s estimate. The likeliest time is the dry season, November to April, when only about 30 mm of rain falls and the forest stands leafless."
    },
    "storm": {
     "level": "high",
@@ -294,10 +294,10 @@
  "experience": {
   "feel": "Hot when you wake and hotter by lunch, in any month. Afternoons average 33 to 35 °C all year and nights rarely feel cool, so shade, a breeze and the hour of the day matter more than the date.",
   "seasons": {
-   "winter": "Dry and bright, with afternoons near 33 °C and nights near 18.5 °C, the easiest sleeping of the year. December to February brings about 3 mm of rain in all, and the hills behind town fade to brown.",
-   "spring": "The hottest stretch, with afternoons near 35 °C from March to May. The forest stands leafless and gardens live on stored water until May, when about 64 mm of rain breaks the dry season.",
-   "summer": "Wet and close. About 541 mm falls from June to August, nights stay near 22 °C, and humidity runs at 74 to 79%. Zicatela’s biggest waves come in these months, and so do hurricanes: Carlotta in 2012 and Erick in 2025 both came in June.",
-   "autumn": "September is the wettest month, at about 227 mm, and October still brings about 108 mm. By November the total drops to about 14 mm, the sky dries out, and the town’s festival month begins on green hills."
+   "winter": "Dry and bright, with afternoons near 33 °C and nights near 18.5 °C, the easiest sleeping of the year. December to February brings less than 20 mm of rain in all, and the hills behind town fade to brown.",
+   "spring": "The hottest stretch, with afternoons near 35 °C from March to May. The forest stands leafless and gardens live on stored water until May, when about 60 mm of rain breaks the dry season.",
+   "summer": "Wet and close. June to August brought about 584 mm at the old La Ceiba gauge, against 541 mm in the grid; nights stay near 22 °C, and humidity runs at 77 to 79%. Zicatela’s biggest waves come in these months, and so do hurricanes: Carlotta in 2012 and Erick in 2025 both came in June.",
+   "autumn": "September brought about 237 mm at the old La Ceiba gauge and is the grid’s wettest month, at 227 mm; October still brings roughly 75 to 110 mm. By November the total drops below 15 mm, the sky dries out, and the town’s festival month begins on green hills."
   },
   "travelerFit": "Surfers come for Zicatela, and others for the small coves, the glowing lagoon at Manialtepec, the mangroves of Chacahua and the turtle beaches to the east. The airport is in town, and Oaxaca is about two and a half hours away by road.",
   "residentFit": "It suits people who like steady heat and a working beach town and can plan around a long dry season, storm warnings and power cuts. Mongabay Latam linked a coastal building boom to the 2024 highway, and services are shared between two municipalities that dispute their boundary.",
@@ -308,7 +308,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid only: no station correction. Annual rain about 967 mm; mean afternoon high about 33.9 °C, mean night low about 20.5 °C.",
+    "note": "Temperature and rain are grid only, and the rain is probably too low; humidity is corrected to the Puerto Ángel weather station, 66 km east-southeast. Annual rain about 967 mm; mean afternoon high about 33.9 °C, mean night low about 20.5 °C.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -524,20 +524,20 @@
     "url": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca"
    }
   ],
-  "confidenceNotes": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, read at the town centre, and no close station agrees well enough, over the same years, to confirm them. The nearest, La Ceiba (8 km east, 23 m), closed in 1992: its rain is close, about 996 mm, and its nights match, but its afternoons average about 32.5 °C against the grid’s 33.9 °C, and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night. Cozoaltepec, still open 38 km east at 145 m, is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming. The shore itself may therefore be a little less hot by day than stated. Station averages were worked out from raw daily files with gaps. The climate code is tropical savanna (Aw); rain is about 17% above the line for semi-arid. The hardiness zone is inferred from the coldest night of an average year (about 14 °C). Published elevation is 60 m; the point used here is 52 m. Distances are straight lines. The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it. The nearest, La Ceiba (8 km east, 23 m), closed in 1992: its rain is close, about 996 mm, and its nights match, but its afternoons average about 32.5 °C against the grid’s 33.9 °C, and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night. Cozoaltepec, still open 38 km east at 145 m, is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming. The shore itself may therefore be a little less hot by day than stated. Station averages were worked out from raw daily files with gaps. The climate code is tropical savanna (Aw); even the grid’s rain is about 17% above the line for semi-arid. The hardiness zone is inferred from the coldest night of an average year (about 14 °C). Published elevation is 60 m; the point used here is 52 m. Distances are straight lines. The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
   "climateChange": {
    "outlook2050": "No downscaled projection for this coast is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. In a town that already averages 33 °C or more every afternoon, that means more nights that never cool and more days above 35 °C, though by how much is not worked out here.",
    "outlook2100": "National estimates run from 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain over the country as a whole and the largest changes in summer in the south. Summer brings this coast more than half of its rain. Rising seas and stronger hurricanes are expected on Mexico’s coasts generally.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
-     "direction": "up",
-     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
+     "direction": "mixed",
+     "note": "No local trend can be given. The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat."
     },
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The 1996–2025 grid mean is about 5% lower than for 1991–2020; national projections also lean drier, with wide uncertainty."
+     "note": "No local trend can be given. The grid is drier in recent years, but that comes from stations that stopped reporting, and Cozoaltepec, 38 km east, shows no such fall. National projections lean drier, with wide uncertainty."
     },
     {
      "variable": "Hurricane strength",
@@ -557,8 +557,8 @@
     "id": "two-seasons-by-rain",
     "title": "Two seasons, told apart by rain",
     "paragraphs": [
-     "The gap between the hottest and coolest months is tiny: afternoons average 35.1 °C in May and 33.0 °C in December. Rain is another matter. January averages 0.3 mm and September about 227 mm. The longest dry spell of a typical year lasts about 117 days, and most trees in the region’s dry forest shed their leaves to get through it.",
-     "Rain usually returns in May and is in full flow by June, at about 209 mm. July eases to about 153 mm before the total climbs again to a September peak. Averages hide the swings, though. At Cozoaltepec, 38 km east, the wettest full year on file, 2017, had about four times the rain of 1994, and 349 mm of it fell in one day."
+     "The gap between the hottest and coolest months is tiny: afternoons average 35.1 °C in May and 33.0 °C in December. Rain is another matter. January averages about 5 mm at the old La Ceiba gauge and almost nothing in the grid; September brings about 237 and 227 mm. The longest dry spell of a typical year lasts about 117 days, and most trees in the region’s dry forest shed their leaves to get through it.",
+     "Rain usually returns in May and is in full flow by June, at about 159 mm at La Ceiba and 209 mm in the grid. July eases to between 140 and 155 mm before the total climbs again in August and September. Averages hide the swings, though. At Cozoaltepec, 38 km east, the wettest full year on file, 2017, had about four times the rain of 1994, and 349 mm of it fell in one day."
     ]
    },
    {
@@ -581,14 +581,14 @@
     "id": "what-the-numbers-cannot-say",
     "title": "What the numbers cannot say",
     "paragraphs": [
-     "No station near the town, open or closed, agrees well with the climate figures shown here. The closest one closed in 1992. It is close to the grid on rainfall and on nights, over earlier years, but its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days a year above 35 °C where the grid gives 96. Some of that may be the sea nearby and some warming since; the two cannot be separated.",
+     "No station near the town, open or closed, agrees well with the climate figures shown here. The closest one closed in 1992. Its rain, about 996 mm a year, and its nights are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days a year above 35 °C where the grid gives 96. Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
      "Cozoaltepec, 38 km east and higher, does not settle it. It logged fewer than 50 such days a year before 2002, then more than 150 a year from 2014, a jump that hints at a change in the instrument or its site. So the honest range for a house in Puerto Escondido is wide. A terrace above the bay may miss many of the hottest readings, while a street a few kilometres back from the water may get more of them."
     ]
    }
   ]
  },
  "history": {
-  "why": "At about 16° north, on a coast that faces south, the sun is high for most of the year and no cold air arrives to make a winter. Afternoons average 33 to 35 °C in every month. The year turns on rain instead: about 27 mm falls from November to April and about 940 mm from May to October, when thunderstorms build and tropical cyclones pass. The sea keeps shoreline nights warm, about 4 °C warmer than at a foothill station 14 km inland when both were running in 1975–1988. The high mountains behind catch far more rain than the beach, though that foothill station was drier. No station near the town is open today to test these figures.",
+  "why": "At about 16° north, on a coast that faces south, the sun is high for most of the year and no cold air arrives to make a winter. Afternoons average 33 to 35 °C in every month. The year turns on rain instead: at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when thunderstorms build and tropical cyclones pass. The sea keeps shoreline nights warm, about 4 °C warmer than at a foothill station 14 km inland when both were running in 1975–1988. The high mountains behind catch far more rain than the beach, though that foothill station was drier. No station near the town is open today to test these figures.",
   "history": [
    "Indigenous peoples lived around the bay for centuries, but no sizeable town grew here before or during the colonial era. Chatino communities lie in the hills around Juquila, and a Chatino archaeological site survives at Bajos de Chila, west of town. To the west, Tututepec, or Yucu Dzaa in Mixtec, ruled a coastal empire until Pedro de Alvarado conquered it in early 1522 with Zapotec allies from Tehuantepec.",
    "The name comes from a legend of La Escondida, “the hidden one”: a young Mixtec woman from Huatulco, seized by pirates, who swam ashore from their ship and vanished into the forest. By the early twentieth century the bay was called Punta Escondida, then Puerto Escondido, and ships called now and then for coffee. Few people stayed, because there was little water to drink. Two night watchmen for the coffee, Nazario Castellanos and Escolástica Valencia, are remembered as the first residents.",
@@ -620,7 +620,7 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "About 27 mm from November to April and about 940 mm from May to October, 967 mm a year",
+    "claim": "Grid: about 27 mm from November to April and about 940 mm from May to October, 967 mm a year; treated as a minimum",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "precipMm 0.3, 1.5, 2.9, 7.3, 63.8, 208.7, 153.1, 178.8, 227.4, 107.9, 13.9, 1.1; annual 966.7",
@@ -644,15 +644,15 @@
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 96 days above 35 °C, 225 nights above 20 °C, humidity 67–79%",
+    "claim": "About 96 days above 35 °C, 225 nights above 20 °C, humidity 70–82%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 95.8; nightsAbove20C 225.4; humidityPct 66.7 to 79.4",
+    "quote": "daysAbove35C 95.8; nightsAbove20C 225.4; humidityPct 69.8 to 82",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "June–August highs up 0.3 °C and rain down about 5% against 1991–2020",
+    "claim": "The grid’s 0.3 °C rise in June–August highs and 5% fall in rain against 1991–2020 are stated or judged as artefacts, not local trends",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "jjaHighDeltaC 0.3; annualPrecipDeltaPct -5.2 (changeSince1991to2020)",
@@ -1175,6 +1175,162 @@
     "was": "Bahías de Huatulco",
     "now": "La Crucecita, Bahías de Huatulco",
     "why": "Names the exact place the distance is measured to."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "From May to October about 940 mm arrives, in a year that averages about 967 mm.",
+    "now": "The nearest gauge, closed since 1992, averaged about 996 mm a year, nearly all from May to October; the grid’s 967 mm is probably too low.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "From November to April about 27 mm falls in all",
+    "now": "From November to April only about 30 mm falls in all",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "No station close by agrees well with the grid, so read these as estimates, least certain for hot afternoons at the shore.",
+    "now": "Read these grid figures as estimates.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "then drainage that can cope with about 150 mm in five days once the rains come",
+    "now": "then drainage that can cope with 150 mm or more in five days once the rains come",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The wettest five days of an average year bring about 153 mm. Single days can beat that: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived.",
+    "now": "Single days can bring a month’s rain: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived. The grid’s wettest five days of an average year, about 153 mm, are probably an underestimate.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 27 mm falls from November to April.",
+    "now": "Only about 37 mm fell from November to April at the old La Ceiba gauge (1975–1992), and the grid gives 27 mm.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "with humidity of 67 to 79%",
+    "now": "with humidity of 70 to 82%",
+    "why": "Humidity is now corrected to the Puerto Ángel weather station."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "November to April, when only about 27 mm of rain falls",
+    "now": "November to April, when only about 30 mm of rain falls",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "December to February brings about 3 mm of rain in all",
+    "now": "December to February brings less than 20 mm of rain in all",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "until May, when about 64 mm of rain breaks the dry season",
+    "now": "until May, when about 60 mm of rain breaks the dry season",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "About 541 mm falls from June to August, nights stay near 22 °C, and humidity runs at 74 to 79%.",
+    "now": "June to August brought about 584 mm at the old La Ceiba gauge, against 541 mm in the grid; nights stay near 22 °C, and humidity runs at 77 to 79%.",
+    "why": "Humidity is now corrected to the Puerto Ángel weather station."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the wettest month, at about 227 mm, and October still brings about 108 mm. By November the total drops to about 14 mm",
+    "now": "September brought about 237 mm at the old La Ceiba gauge and is the grid’s wettest month, at 227 mm; October still brings roughly 75 to 110 mm. By November the total drops below 15 mm",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only: no station correction. Annual rain about 967 mm;",
+    "now": "Temperature and rain are grid only, and the rain is probably too low; humidity is corrected to the Puerto Ángel weather station, 66 km east-southeast. Annual rain about 967 mm;",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, read at the town centre, and no close station agrees well enough, over the same years, to confirm them.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it.",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "rain is about 17% above the line for semi-arid",
+    "now": "even the grid’s rain is about 17% above the line for semi-arid",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 grid mean is about 5% lower than for 1991–2020; national projections also lean drier, with wide uncertainty.",
+    "now": "No local trend can be given. The grid is drier in recent years, but that comes from stations that stopped reporting, and Cozoaltepec, 38 km east, shows no such fall. National projections lean drier, with wide uncertainty.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "January averages 0.3 mm and September about 227 mm.",
+    "now": "January averages about 5 mm at the old La Ceiba gauge and almost nothing in the grid; September brings about 237 and 227 mm.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "is in full flow by June, at about 209 mm. July eases to about 153 mm before the total climbs again to a September peak.",
+    "now": "is in full flow by June, at about 159 mm at La Ceiba and 209 mm in the grid. July eases to between 140 and 155 mm before the total climbs again in August and September.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "It is close to the grid on rainfall and on nights, over earlier years, but its afternoons",
+    "now": "Its rain, about 996 mm a year, and its nights are close to the grid’s, but over earlier years, and its afternoons",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Some of that may be the sea nearby and some warming since; the two cannot be separated.",
+    "now": "Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "history.why",
+    "was": "about 27 mm falls from November to April and about 940 mm from May to October, when",
+    "now": "at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the grid’s 967 mm is probably too low. Hurricanes come with it: Carlotta",
+    "now": "the grid’s 967 mm is probably too low. Hurricanes belong to the wet season too: Carlotta",
+    "why": "“It” had lost its subject when the rain sentence was rewritten."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in June 2025. Read these grid figures as estimates.",
+    "now": "in June 2025. Read the grid’s temperatures and rain as estimates.",
+    "why": "The sentence follows the hurricanes, so “these figures” was unclear."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "are close to the grid’s, but over earlier years, and its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days",
+    "now": "are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days",
+    "why": "Run-on sentence."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The grid’s rise follows a jump after 2012, when its stations stopped reporting."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020.",
+    "now": "No local trend can be given. The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat.",
+    "why": "The trend came from the grid’s lost stations: June–August highs average 33.1 °C in 1991–2012 and 35.2 °C in 2013–2025."
    }
   ],
   "removed": [
