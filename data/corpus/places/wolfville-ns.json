@@ -143,7 +143,7 @@
     "Shallow-rooted crops without irrigation in a summer as dry as 2025"
    ],
    "orchard": "Railway shipping from the 1860s turned valley apples from a minor local crop into a large export trade to Britain, which collapsed around the Second World War and later steadied at a smaller scale. A federal research station in Kentville, founded in 1911, began testing grape varieties in 1913, and L’Acadie Blanc became one of the province’s most successful vines.",
-   "homeGarden": "The climate record gives about 160 frost-free days and about 1,007 growing degree days (base 10 °C), enough for potatoes, beans and early tomatoes but thin for melons. At the colder Waterville Cambridge station the average last frost is 19 May and the first 1 October, a season of 134 days (1991–2020), so expect low ground to lose weeks. Zone 6a is an estimate on the US scale from the coldest night of an average year, near −22 °C; Canada’s own zones are worked out differently."
+   "homeGarden": "The climate record gives about 160 frost-free days and about 1,007 growing degree days (base 10 °C), enough for potatoes, beans and early tomatoes but thin for melons. At the colder Waterville Cambridge station the average last frost is 19 May and the first 1 October, a season of 134 days (1991–2020), so expect low ground to lose weeks. Natural Resources Canada places Wolfville in hardiness zone 6a (1991–2020), and the coldest night of an average year is near −22 °C."
   },
   "risks": {
    "wildfire": {
@@ -605,9 +605,15 @@
     "label": "Wikimedia Commons — File:Cape Blomidon-mid-day.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Cape_Blomidon-mid-day.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Wolfville is zone 6a for 1991–2020 and was 5b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Kentville station 9.8 km away and rated high; its precipitation, about 1,295 mm, runs wetter than Waterville Cambridge’s 1,216 mm (1991–2020). The grid’s own count of days with snow water on the ground is much higher, about 145, than the 86 days with at least 1 cm measured at Waterville Cambridge, so the station figure is used. Snowfall and frost dates are also normals from Waterville Cambridge, about 23 km west, because Kentville has no published 1991–2020 normals. The comparison of 1961–1990 with 1997–2025 leaves out years with many missing days and joins two Kentville station records at the same site, so a change of instruments may account for part of it. Köppen Dfb follows from the grid: January averages about −5 °C and July about 19 °C. Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s federal zone. How much warmer a given slope is than the valley floor has not been measured here. Soil ratings, risk levels, cost and scores are editorial. Freeze damage, housing, dry-well and dyke-funding details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Kentville station 9.8 km away and rated high; its precipitation, about 1,295 mm, runs wetter than Waterville Cambridge’s 1,216 mm (1991–2020). The grid’s own count of days with snow water on the ground is much higher, about 145, than the 86 days with at least 1 cm measured at Waterville Cambridge, so the station figure is used. Snowfall and frost dates are also normals from Waterville Cambridge, about 23 km west, because Kentville has no published 1991–2020 normals. The comparison of 1961–1990 with 1997–2025 leaves out years with many missing days and joins two Kentville station records at the same site, so a change of instruments may account for part of it. Köppen Dfb follows from the grid: January averages about −5 °C and July about 19 °C. Hardiness zone 6a is the official Canadian zone for Wolfville (1991–2020), from Natural Resources Canada’s municipality lookup. How much warmer a given slope is than the valley floor has not been measured here. Soil ratings, risk levels, cost and scores are editorial. Freeze damage, housing, dry-well and dyke-funding details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Canada’s environment department lists longer growing seasons, more heatwaves, fewer cold spells and more precipitation among the effects of a warming climate. At Kentville part of that has already happened: the average year in 1997–2025 was about 1 °C warmer than in 1961–1990. No projection for Wolfville itself is used here.",
    "outlook2100": "Sea level is expected to rise most in a few regions, southeastern Canada among them. A 2021 Dalhousie University student design study found that a century of rise would let tides overtop the present dyke between Wolfville and Long Island, so the future of the low fields depends on whether dykes are raised or land is given back.",
@@ -967,6 +973,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Wolfville",
     "quote": "They developed a major expansion in 1808, the three-mile-long Wickwire Dyke",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Wolfville is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Nova Scotia | Wolfville | 5b | 6a | 57 | 62",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1089,6 +1103,18 @@
     "was": "aspect-slope, hurricane-track",
     "now": "cold-air-drainage, aspect-slope, hurricane-track",
     "why": "The text and records show frost settling on the valley floor: a 134-day season at Waterville Cambridge against about 160 at Kentville."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate on the US scale from the coldest night of an average year, near −22 °C; Canada’s own zones are worked out differently.",
+    "now": "Natural Resources Canada places Wolfville in hardiness zone 6a (1991–2020), and the coldest night of an average year is near −22 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Wolfville zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s federal zone.",
+    "now": "Hardiness zone 6a is the official Canadian zone for Wolfville (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Wolfville zone 6a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

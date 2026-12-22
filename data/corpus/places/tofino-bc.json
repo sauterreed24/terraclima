@@ -99,7 +99,7 @@
    "annualPrecipMm": 3480,
    "frostFreeDays": 270,
    "gdd10": 800,
-   "hardinessZone": "9a",
+   "hardinessZone": "7b",
    "chillHours": 1400,
    "diurnalSummerC": 6,
    "diurnalWinterC": 4
@@ -116,7 +116,7 @@
   },
   "growability": {
    "score": 52,
-   "hardinessZone": "9a",
+   "hardinessZone": "7b",
    "growsWell": [
     "Kale, cabbage and other brassicas",
     "Lettuce, spinach and chard",
@@ -132,7 +132,7 @@
     "Watering in a dry August, when the town may restrict water use"
    ],
    "orchard": "Fruit is a gamble here. The grid gives only about 640 growing degree days (base 10 °C) a year, and fog and drizzle can come in any summer month. Ada Annie Rae-Arthur, known as Cougar Annie, did keep a nursery and orchard at Boat Basin, about 50 km to the northwest in Clayoquot Sound, and sold bulbs and plants by mail.",
-   "homeGarden": "Cold is not the limit: the grid gives about 247 frost-free days and a coldest night of an average year near −4.4 °C, about zone 9a on the US scale (an estimate; Canada’s own zones are worked out differently). Heat and drainage are. Leafy greens, peas and brassicas suit the cool summer; raise the beds, add lime where a soil test calls for it, and store winter rain for the dry spell of about 22 days that comes in an average year."
+   "homeGarden": "Cold is not the limit; heat and drainage are. The grid gives about 247 frost-free days and a coldest night of an average year near −4.4 °C, about 9a on the US scale, but Natural Resources Canada places Tofino in zone 7b (1991–2020) because its index also counts summer warmth, and summers here are cool. Leafy greens, peas and brassicas suit the cool summer; raise the beds, add lime where a soil test calls for it, and store winter rain for the dry spell of about 22 days that comes in an average year."
   },
   "risks": {
    "wildfire": {
@@ -555,9 +555,15 @@
     "label": "Wikimedia Commons — File:Tofino sunset blue hour.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Tofino_sunset_blue_hour.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Tofino is zone 7b for 1991–2020 and was 8a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport station about 13 km southeast (32 overlapping years); the validation is rated high and no correction was needed. The airport’s 1981–2010 normals are about 7 percent wetter (3,271 mm) and count more frost, about 48 nights a year against 25 in the grid for the town. Those normals are the latest that opened with figures; the 1991–2020 page for this station showed none. Fog and smoke counts are the editor’s tally of the airport’s hourly weather reports for 1998–2013. The hardiness zone, 9a, is an estimate on the US scale from the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport; it is not Canada’s federal zone. Soil texture and pH are estimates, risk levels and scores are editorial, and the highway closures, the tsunami-evacuation height and times, the District’s water planning and the sea-level trend rest on search results and not on opened pages. The airport’s daily file has no reading for 28 June 2021, when the published record of 35.4 °C was set.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport station about 13 km southeast (32 overlapping years); the validation is rated high and no correction was needed. The airport’s 1981–2010 normals are about 7 percent wetter (3,271 mm) and count more frost, about 48 nights a year against 25 in the grid for the town. Those normals are the latest that opened with figures; the 1991–2020 page for this station showed none. Fog and smoke counts are the editor’s tally of the airport’s hourly weather reports for 1998–2013. Hardiness zone 7b is the official Canadian zone for Tofino (1991–2020), from Natural Resources Canada’s municipality lookup. Its index also weighs summer warmth, rain, snow and wind, and cool summers pull it down; the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport, would be about 9a on the US scale. Soil texture and pH are estimates, risk levels and scores are editorial, and the highway closures, the tsunami-evacuation height and times, the District’s water planning and the sea-level trend rest on search results and not on opened pages. The airport’s daily file has no reading for 28 June 2021, when the published record of 35.4 °C was set.",
   "climateChange": {
    "outlook2050": "No projection made for Tofino is used here. In the measured record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 and the year’s rain was about 2.4 percent lower, which is within ordinary variation. The nearer concern is supply: the District’s Water Master Plan calls for another water source and more treatment capacity by 2043.",
    "outlook2100": "Sea level is the long question. The land here is rising, and the Tofino gauge fell by about 12.4 cm per century over 1910–2014 while other gauges in the province rose. If the ocean rises faster than the land, that advantage goes, and one study finds that a great earthquake could suddenly drop the coast here by 1 to 2 m.",
@@ -895,7 +901,15 @@
    },
    {
     "field": "place.growability.hardinessZone",
-    "claim": "The average coldest night of the year points to zone 9a on the US scale",
+    "claim": "Tofino is in Canadian hardiness zone 7b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Tofino | 8a | 7b | 81 | 76",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "The coldest night of an average year, −4.4 °C, would be about 9a on the US scale",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "annual: coldestNightOfAnAverageYearC -4.4; validation confidence high",
@@ -1070,6 +1084,30 @@
     "was": "Pink evening sky over calm water and small islands at Tofino, photographed on 26 June 2017",
     "now": "Dusk at Tofino, British Columbia, photographed on 26 June 2017",
     "why": "The file page gives only the place, the blue-hour title and the time; the image could not be opened to confirm the colours, water and islands."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9a",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Tofino zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9a",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Tofino zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Cold is not the limit: the grid gives about 247 frost-free days and a coldest night of an average year near −4.4 °C, about zone 9a on the US scale (an estimate; Canada’s own zones are worked out differently). Heat and drainage are.",
+    "now": "Cold is not the limit; heat and drainage are. The grid gives about 247 frost-free days and a coldest night of an average year near −4.4 °C, about 9a on the US scale, but Natural Resources Canada places Tofino in zone 7b (1991–2020) because its index also counts summer warmth, and summers here are cool.",
+    "why": "Natural Resources Canada’s municipality lookup gives Tofino zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 9a, is an estimate on the US scale from the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport; it is not Canada’s federal zone.",
+    "now": "Hardiness zone 7b is the official Canadian zone for Tofino (1991–2020), from Natural Resources Canada’s municipality lookup. Its index also weighs summer warmth, rain, snow and wind, and cool summers pull it down; the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport, would be about 9a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Tofino zone 7b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

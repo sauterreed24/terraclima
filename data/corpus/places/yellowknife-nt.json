@@ -505,13 +505,13 @@
     "url": "https://travel.destinationcanada.com/en-us/things-to-do/the-best-time-to-see-the-aurora-in-yellowknife-a-month-by-month-guide"
    },
    {
-    "label": "Natural Resources Canada — Canada’s plant hardiness zone maps get an update, 2025 (search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "note": "Yellowknife moved from zone 0b to zone 1b in the 1991–2020 federal map.",
-    "url": "https://natural-resources.canada.ca/stories/simply-science/zone-canada-s-plant-hardiness-zone-maps-website-get-update"
+    "note": "Yellowknife is zone 1b for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Unless a station is named, climate figures are uncorrected Daymet grid means for 1996–2025. Stations near the city disagree with one another about nights and winter afternoons, so none was used to correct the grid; the airport, about 4 km west, agrees with it best. Even so, the airport’s 1991–2020 normals are about 2 °C colder on January afternoons and about 1.5 °C warmer on July nights, while yearly precipitation is nearly the same (294 mm against 288 mm). The hardiness zone, 1b, is Canada’s federal zone from the 2025 update, seen in a search result; it weighs several climate measures and is not the same as a zone read from winter lows alone. The Köppen code is computed from the grid: April’s 9.8 mm is just under a third of October’s 30.2 mm, which gives Dsc. The airport normals give Dfc, and summer is the wettest season. The published elevation, 206 m, matches the airport; the waterfront is lower and the grid cell is set at 250 m. The lake’s part in autumn cloud and snow and in the long frost-free season is inferred. Soil pH, risk levels, scores and cost pressure are editorial. Permafrost, drought, garden, housing and aurora-season details rest on search results, not opened pages.",
+  "confidenceNotes": "Unless a station is named, climate figures are uncorrected Daymet grid means for 1996–2025. Stations near the city disagree with one another about nights and winter afternoons, so none was used to correct the grid; the airport, about 4 km west, agrees with it best. Even so, the airport’s 1991–2020 normals are about 2 °C colder on January afternoons and about 1.5 °C warmer on July nights, while yearly precipitation is nearly the same (294 mm against 288 mm). Hardiness zone 1b is the official Canadian zone for Yellowknife (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 2b on the US scale. The Köppen code is computed from the grid: April’s 9.8 mm is just under a third of October’s 30.2 mm, which gives Dsc. The airport normals give Dfc, and summer is the wettest season. The published elevation, 206 m, matches the airport; the waterfront is lower and the grid cell is set at 250 m. The lake’s part in autumn cloud and snow and in the long frost-free season is inferred. Soil pH, risk levels, scores and cost pressure are editorial. Permafrost, drought, garden, housing and aurora-season details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Yellowknife is used here. The measured direction is clear: the airport’s yearly mean temperature rose about 1.3 °C between 1961–1990 and 1991–2020, and winter nights warmed about 2.7 °C. In the editor’s reading, milder winters mean less certain ice for winter roads and more settling where frozen silt and peat thaw.",
    "outlook2100": "Not projected here. If the warming already measured continues, the ground between the rock knobs, lake ice and the boreal forest are the parts of this place most exposed. The rock beneath much of the city does not depend on frozen ground, while roads and lots on silt, clay and peat do.",
@@ -850,6 +850,14 @@
     "sourceUrl": "https://www.gov.nt.ca/ecc/en/services/monitoring-legacy-arsenic-yellowknife-area",
     "quote": "safe to eat garden vegetables grown near Yellowknife, Ndilǫ and Dettah",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Yellowknife is in Canadian hardiness zone 1b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Northwest Territories | Yellowknife | 0a | 1b | 0 | 15",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1014,6 +1022,12 @@
     "was": "About 1,103 km northwest, above the Arctic Circle.",
     "now": "To the northwest, about 1,103 km away and above the Arctic Circle.",
     "why": "Reworded so the distance is read correctly by the bearing check; the figure is unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 1b, is Canada’s federal zone from the 2025 update, seen in a search result; it weighs several climate measures and is not the same as a zone read from winter lows alone.",
+    "now": "Hardiness zone 1b is the official Canadian zone for Yellowknife (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 2b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Yellowknife zone 1b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1021,6 +1035,11 @@
     "field": "profile.climateChange.keyShifts.2.note",
     "claim": "Peatland ground temperatures between about −0.2 and −1.9 °C",
     "why": "A repeated search did not find these two readings; replaced with the general limit a 2015 conference paper gives."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Natural Resources Canada — Canada’s plant hardiness zone maps get an update, 2025 (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

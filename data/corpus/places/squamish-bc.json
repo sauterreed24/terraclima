@@ -568,9 +568,15 @@
     "label": "UBC archives — Letter and Report from the Squamish Flood Committee, 1940 (search result)",
     "kind": "other",
     "url": "https://ubcischool.arcabc.ca/node/237"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Squamish is zone 8b for 1991–2020 and was 8a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Squamish Airport 9.1 km north of the town point; monthly temperatures agree within 0.6 °C on average and precipitation within 5%. The airport is frostier than the grid at the town (about 74 nights a year at or below freezing against 48, and 192 frost-free days against 224); the airport stands inland, away from the water, and its frost-date average rests on 15 years. Snowfall comes from closed stations whose data end in 2005 and 2007. The climate code is Cfb by a narrow margin: July’s 42 mm sits just above the 40 mm line below which the summer would count as dry. The 8b hardiness zone is an estimate on the US scale, not Canada’s federal zone, from the grid’s coldest night of an average year, about −9.1 °C, close to the 8a boundary. Soil texture and pH, risk levels, cost pressure and scores are editorial. The three deaths in November 2026, the 2003 bridge washout and the start of the 2025 fire come from opened pages; other details of that fire, of the 2003, 1940 and 2026 floods, the dikes, the debris-flow barrier and rental vacancy rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Squamish Airport 9.1 km north of the town point; monthly temperatures agree within 0.6 °C on average and precipitation within 5%. The airport is frostier than the grid at the town (about 74 nights a year at or below freezing against 48, and 192 frost-free days against 224); the airport stands inland, away from the water, and its frost-date average rests on 15 years. Snowfall comes from closed stations whose data end in 2005 and 2007. The climate code is Cfb by a narrow margin: July’s 42 mm sits just above the 40 mm line below which the summer would count as dry. Hardiness zone 8b is the official Canadian zone for Squamish (1991–2020), from Natural Resources Canada’s municipality lookup. Soil texture and pH, risk levels, cost pressure and scores are editorial. The three deaths in November 2026, the 2003 bridge washout and the start of the 2025 fire come from opened pages; other details of that fire, of the 2003, 1940 and 2026 floods, the dikes, the debris-flow barrier and rental vacancy rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No local projection is used here. Across the border in Washington, the EPA expects mountain snow to melt three to four weeks earlier by 2050, after a 20% loss of average snowpack since 1950. The Squamish River also starts from an icefield and is fed by glaciers, so earlier melt and lower late-summer rivers are the reasonable direction, not a measured forecast.",
    "outlook2100": "The EPA expects the area burned across the Northwest in an average year to more than double by the end of the century, though it notes that forests on the wetter western slopes may be less vulnerable. Higher seas would press on the delta from one side while heavier rain loads the rivers from the other.",
@@ -976,6 +982,14 @@
     "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
     "quote": "to melt three to four weeks earlier",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Squamish is in Canadian hardiness zone 8b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Squamish | 8a | 8b | 84 | 89",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1074,6 +1088,12 @@
     "was": "The 8b hardiness zone is an estimate from",
     "now": "The 8b hardiness zone is an estimate on the US scale, not Canada’s federal zone, from",
     "why": "The scale was not named."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 8b hardiness zone is an estimate on the US scale, not Canada’s federal zone, from the grid’s coldest night of an average year, about −9.1 °C, close to the 8a boundary.",
+    "now": "Hardiness zone 8b is the official Canadian zone for Squamish (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Squamish zone 8b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

@@ -105,7 +105,7 @@
     "Beans under greenhouse cover"
    ],
    "tricky": [
-    "Any vegetable outdoors: only about 16 growing degree days a year (base 10 °C) in the grid record, and about 31 at the airport (1991–2020)",
+    "Any vegetable outdoors: only about 16 growing degree days a year (base 10 °C) in the grid record, and about 31 growing degree days at the airport (1991–2020)",
     "Tomatoes, which local growers raise only inside the greenhouse",
     "Trees: Iqaluit is beyond the natural tree line, and a few planted black spruce survive under winter snowdrifts"
    ],
@@ -503,12 +503,13 @@
     "url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Apex_Iqaluit_looking_into_Frobisher_Bay.jpg"
    },
    {
-    "label": "Halifax Seed — Canadian hardiness zones by town (search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "url": "https://www.halifaxseed.ca/tips/hardiness-zones"
+    "note": "Iqaluit is zone 0a for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures without a stated period are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Iqaluit Climate station (1.3 km away, 20 overlapping years); the validation is rated high. Snowfall, wind, wind chill and extremes come from ECCC’s 1991–2020 normals and long-term record for Iqaluit. That station gives about 361 mm of precipitation a year against the grid’s 312 mm; periods and methods differ, and blown snow is hard to measure. It also gives a shorter frost-free season (78 days against 88) and more summer warmth (about 31 growing degree days against 16). Wikipedia’s climate table gives a lower record minimum than ECCC’s page, and the ECCC figure is used. The warmest month averages about 8 °C, clearly within the tundra (ET) class. The hardiness zone, 0a, is meant as the Canadian zone; a seed retailer’s list gives it for Iqaluit, but the federal map could not be opened to confirm it: summer warmth, not only winter cold, limits plants here. Day lengths are calculated from latitude. Housing, greenhouse, water-supply, permafrost, smoke and coastal-flood details rest partly on search results rather than opened pages. The soil pH range, risk levels, cost figure and scores are editorial.",
+  "confidenceNotes": "Climate figures without a stated period are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Iqaluit Climate station (1.3 km away, 20 overlapping years); the validation is rated high. Snowfall, wind, wind chill and extremes come from ECCC’s 1991–2020 normals and long-term record for Iqaluit. That station gives about 361 mm of precipitation a year against the grid’s 312 mm; periods and methods differ, and blown snow is hard to measure. It also gives a shorter frost-free season (78 days against 88) and more summer warmth (about 31 growing degree days against 16). Wikipedia’s climate table gives a lower record minimum than ECCC’s page, and the ECCC figure is used. The warmest month averages about 8 °C, clearly within the tundra (ET) class. Hardiness zone 0a is the official Canadian zone for Iqaluit (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3a on the US scale. Summer warmth, not only winter cold, limits plants here. Day lengths are calculated from latitude. Housing, greenhouse, water-supply, permafrost, smoke and coastal-flood details rest partly on search results rather than opened pages. The soil pH range, risk levels, cost figure and scores are editorial.",
   "climateChange": {
    "outlook2050": "Northern Canada’s average temperature rose about 2.3 °C between 1948 and 2016, roughly three times the global rate. The Arctic Ocean is expected to see its first practically ice-free September before 2050; that is a statement about the ocean as a whole, and no projection for Frobisher Bay is used here.",
    "outlook2100": "The course beyond mid-century depends on emissions, and no downscaled projection for Iqaluit is used here. Continued warming would mean deeper summer thaw beneath roads and buildings, and less dependable sea ice for hunting and travel.",
@@ -550,7 +551,7 @@
     "id": "tundra-by-the-sea",
     "title": "Why there are no trees",
     "paragraphs": [
-     "Winter alone does not explain the bare hills. January here is about as cold as in Yellowknife, where spruce and birch are plentiful, though February is about 4 °C colder. The difference is summer: cold water off Baffin Island keeps July afternoons near 12 °C, and the whole year brings only about 16 growing degree days above 10 °C in the grid record, or about 31 by the airport’s 1991–2020 normals. Trondheim in Norway, at nearly the same latitude, averages about 15 °C warmer over the year.",
+     "Winter alone does not explain the bare hills. January here is about as cold as in Yellowknife, where spruce and birch are plentiful, though February is about 4 °C colder. The difference is summer: cold water off Baffin Island keeps July afternoons near 12 °C, and the whole year brings only about 16 growing degree days above 10 °C in the grid record, or about 31 growing degree days by the airport’s 1991–2020 normals. Trondheim in Norway, at nearly the same latitude, averages about 15 °C warmer over the year.",
      "Plants survive by staying low. Arctic willow may spread several metres but stands only about 15 cm tall, under the snow in winter and out of the worst wind. A few black spruce planted on south-facing ground survive where drifts cover them. Snow lies for about 239 days a year in the climate record, and the airport’s average depth peaks at about 26 cm in April (1991–2020).",
      "Precipitation is modest but frequent. The airport’s 1991–2020 normals give about 361 mm a year, somewhat more than the 312 mm in the grid record used here, and about 190 cm of snowfall. August is the wettest month in both. Measurable rain or snow falls on about 152 days a year at the airport, though most falls are light."
     ]
@@ -926,6 +927,14 @@
     "sourceUrl": "https://nunatsiaq.com/stories/article/smoke-advisory-issued-for-iqaluit-kinngait-and-kimmirut/",
     "quote": "Smoke advisory issued for Iqaluit, Kinngait and Kimmirut",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Iqaluit is in Canadian hardiness zone 0a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Nunavut | Iqaluit | 0a | 0a | 0 | 0",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1030,6 +1039,24 @@
     "was": "(missing)",
     "now": "0a",
     "why": "Set to match the climate block."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 0a, is meant as the Canadian zone; a seed retailer’s list gives it for Iqaluit, but the federal map could not be opened to confirm it: summer warmth, not only winter cold, limits plants here.",
+    "now": "Hardiness zone 0a is the official Canadian zone for Iqaluit (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3a on the US scale. Summer warmth, not only winter cold, limits plants here.",
+    "why": "Natural Resources Canada’s municipality lookup gives Iqaluit zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "and about 31 at the airport (1991–2020)",
+    "now": "and about 31 growing degree days at the airport (1991–2020)",
+    "why": "The detached 31 was not rescaled by the unit converter."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "or about 31 by the airport’s 1991–2020 normals",
+    "now": "or about 31 growing degree days by the airport’s 1991–2020 normals",
+    "why": "The detached 31 was not rescaled by the unit converter."
    }
   ],
   "removed": [
@@ -1042,6 +1069,11 @@
     "field": "place.growability.growsWell",
     "claim": "Wild crowberry (paurngaq) on the tundra",
     "why": "The crowberry article gives an Inuktut name and a circumboreal range but does not place the plant at Iqaluit."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Halifax Seed — Canadian hardiness zones by town (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

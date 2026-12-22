@@ -84,7 +84,7 @@
    ],
    "annualPrecipMm": 876,
    "frostFreeDays": 170,
-   "hardinessZone": "5b"
+   "hardinessZone": "6a"
   },
   "soil": {
    "texture": "Thin clay loam and loam over limestone (Hillier clay loam in the west, Farmington loam on the southeastern points)",
@@ -98,7 +98,7 @@
   },
   "growability": {
    "score": 78,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
     "Pinot Noir, Chardonnay and Riesling grapes, with winter protection",
     "Apples",
@@ -587,9 +587,15 @@
     "label": "Wikipedia — Quinte Health",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Quinte_Health"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Picton is zone 6a for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at a point in the middle of the peninsula, checked against Mountainview 12.8 km away and rated high. The shore differs: Point Petre’s 1991–2020 normals are cooler in spring and summer. Monthly snowfall is Trenton’s 1991–2020 normal, from the mainland about 30 km northwest; the County stations found have only 1981–2010 snowfall normals: about 145 cm at Mountainview, 180 cm at Cressy and 182 cm at Picton. The warmest month averages about 21.3 °C, just under the 22 °C limit that would make the Köppen class Dfa instead of Dfb. Hardiness zone 5b is an estimate from the record’s coldest night of an average year on the US scale; Canada maps plant hardiness with its own formula, and the official Canadian zone for the County could not be opened, so its number may differ. Soil pH, risk levels and scores are editorial. Flood, shoreline, drought, vine-uncovering, barley-trade, emergency-care and housing details rest partly on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at a point in the middle of the peninsula, checked against Mountainview 12.8 km away and rated high. The shore differs: Point Petre’s 1991–2020 normals are cooler in spring and summer. Monthly snowfall is Trenton’s 1991–2020 normal, from the mainland about 30 km northwest; the County stations found have only 1981–2010 snowfall normals: about 145 cm at Mountainview, 180 cm at Cressy and 182 cm at Picton. The warmest month averages about 21.3 °C, just under the 22 °C limit that would make the Köppen class Dfa instead of Dfb. Hardiness zone 6a is the official Canadian zone for Picton (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year alone would give 5b on the US scale. Soil pH, risk levels and scores are editorial. Flood, shoreline, drought, vine-uncovering, barley-trade, emergency-care and housing details rest partly on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the County is used here. The nearby Trenton normals already show the direction: between 1981–2010 and 1991–2020 the yearly mean rose about 0.3 °C, December nights warmed about 0.7 °C, and the frost-free season went from about 158 to 161 days. Canada’s environment department lists longer growing seasons and more heatwaves among the effects of climate change.",
    "outlook2100": "How far the changes go by 2100 depends on emissions, and no local figure is given here. NOAA’s long record already shows Great Lakes maximum ice cover declining over recent decades. In the editor’s reading, less ice would leave this shore more exposed to winter waves, while warmer winters would ease the strain on vines without removing sudden deep cold.",
@@ -949,6 +955,14 @@
     "sourceUrl": "https://southeasthealthline.ca/displayService.aspx?id=153113",
     "quote": "open 24 hours a day, 7 days a week",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Picton is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Picton | 6a | 6a | 63 | 64",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1089,6 +1103,24 @@
     "was": "Canada maps plant hardiness with its own formula, so zone numbers may differ.",
     "now": "Canada maps plant hardiness with its own formula, and the official Canadian zone for the County could not be opened, so its number may differ.",
     "why": "The note did not say that the federal map had not been checked."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "5b",
+    "now": "6a",
+    "why": "Natural Resources Canada’s municipality lookup gives Picton zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "5b",
+    "now": "6a",
+    "why": "Natural Resources Canada’s municipality lookup gives Picton zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 5b is an estimate from the record’s coldest night of an average year on the US scale; Canada maps plant hardiness with its own formula, and the official Canadian zone for the County could not be opened, so its number may differ.",
+    "now": "Hardiness zone 6a is the official Canadian zone for Picton (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year alone would give 5b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Picton zone 6a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

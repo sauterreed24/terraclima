@@ -110,7 +110,7 @@
     "Cool-season greens in July, when nights average about 18 °C"
    ],
    "orchard": "Grapes are the best-documented perennial crop: the Lake Erie North Shore wine region covers this coast, and Pelee Island has about 200 ha of vineyard. Winters limit tender fruit. The coldest night of an average year is about −18.7 °C, but Kingsville reached −27 °C in 2014 and −24 °C in 2015.",
-   "homeGarden": "About 195 frost-free days and 1,601 growing degree days (base 10 °C) give tomatoes, peppers, squash and melons a long run. Kingsville’s record includes freezes on 13 May 2013 and 9 May 2020, so keep covers ready. The listed zone 7a is an estimate on the Canadian scale; by the US method, measured winter lows sit nearer 6b."
+   "homeGarden": "About 195 frost-free days and 1,601 growing degree days (base 10 °C) give tomatoes, peppers, squash and melons a long run. Kingsville’s record includes freezes on 13 May 2013 and 9 May 2020, so keep covers ready. Natural Resources Canada places Leamington in hardiness zone 7a (1991–2020), but measured winter lows are 6b on the US scale, so choose the hardier plant when a label gives US zones."
   },
   "risks": {
    "wildfire": {
@@ -521,12 +521,13 @@
     "url": "https://www.leamington.ca/ltw"
    },
    {
-    "label": "Global News — 1991–2020 plant hardiness zones map of Canada, Windsor area (search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "url": "https://globalnews.ca/news/11354127/1991-2020-plant-hardiness-zones-map-canada"
+    "note": "Leamington is zone 7a for 1991–2020 and was 7a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Kingsville station, 6.4 km west, within 0.2 °C on monthly temperature and 6% on precipitation. Snowfall is Kingsville’s 1991–2020 normal, built from 22 years. Frost-free length varies by site and method: 195 days in the grid, 180 at Harrow and 197 at Windsor in the station normals. The Köppen code Dfa sits near two limits, with a January mean of −3.3 °C (−3 °C separates it from Cfa in one common scheme) and a July mean of 22.6 °C (22 °C separates it from Dfb). Zone 7a is an estimate on the Canadian scale: the federal map could not be opened, but Global News reported that its 1991–2020 update put the Windsor area at 7b, up from 7a. By the US method the average coldest nights in the grid and at Kingsville, −18.7 °C and −18.8 °C, would fall in 6b. Soil chemistry, risk levels and scores are editorial. The 2018 and 2019 shoreline damage, light bylaw, housing and Windsor heat projection rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Kingsville station, 6.4 km west, within 0.2 °C on monthly temperature and 6% on precipitation. Snowfall is Kingsville’s 1991–2020 normal, built from 22 years. Frost-free length varies by site and method: 195 days in the grid, 180 at Harrow and 197 at Windsor in the station normals. The Köppen code Dfa sits near two limits, with a January mean of −3.3 °C (−3 °C separates it from Cfa in one common scheme) and a July mean of 22.6 °C (22 °C separates it from Dfb). Hardiness zone 7a is the official Canadian zone for Leamington (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the average coldest nights in the grid and at Kingsville, −18.7 °C and −18.8 °C, would give 6b on the US scale. Soil chemistry, risk levels and scores are editorial. The 2018 and 2019 shoreline damage, light bylaw, housing and Windsor heat projection rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "A University of Waterloo Intact Centre report, as covered by CBC, projects about 79 days a year of 30 °C heat in Windsor by the 2050s, against about 22 in recent history; other coverage of the report gives a range of 60 to 79. No projection for Leamington was found. Kingsville has had about a third as many such days as Windsor, so the lake should still take the edge off, though by how much is unknown.",
    "outlook2100": "Parks Canada says that losses at current projected rates could put the Tip exhibit area at Point Pelee at risk within 50 to 100 years. Future lake levels are uncertain in both directions, but high water combined with stronger storms would press hardest on the beaches and on land behind the dikes.",
@@ -883,6 +884,14 @@
     "sourceUrl": "https://www.leamington.ca/ltw",
     "quote": "Municipality of Leamington Announces Discontinuation of Leamington to Windsor Transit Service",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Leamington is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Leamington | 7a | 7a | 70 | 74",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1005,6 +1014,18 @@
     "was": "Zone 7a is an estimate, since the US map does not cover Canada; the average",
     "now": "Zone 7a is an estimate on the Canadian scale: the federal map could not be opened, but Global News reported that its 1991–2020 update put the Windsor area at 7b, up from 7a. By the US method the average",
     "why": "Gives the basis for the Canadian zone and separates it from the US method."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The listed zone 7a is an estimate on the Canadian scale; by the US method, measured winter lows sit nearer 6b.",
+    "now": "Natural Resources Canada places Leamington in hardiness zone 7a (1991–2020), but measured winter lows are 6b on the US scale, so choose the hardier plant when a label gives US zones.",
+    "why": "Natural Resources Canada’s municipality lookup gives Leamington zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 7a is an estimate on the Canadian scale: the federal map could not be opened, but Global News reported that its 1991–2020 update put the Windsor area at 7b, up from 7a. By the US method the average coldest nights in the grid and at Kingsville, −18.7 °C and −18.8 °C, would fall in 6b.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Leamington (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the average coldest nights in the grid and at Kingsville, −18.7 °C and −18.8 °C, would give 6b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Leamington zone 7a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1017,6 +1038,11 @@
     "field": "history.history[3]",
     "claim": "The Mennonite, Italian, Portuguese and Lebanese arrivals date to the twentieth century",
     "why": "The Wikipedia article names the groups without dating their arrival."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Global News — 1991–2020 plant hardiness zones map of Canada, Windsor area (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

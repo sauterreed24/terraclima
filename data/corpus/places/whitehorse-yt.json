@@ -114,7 +114,7 @@
    ],
    "annualPrecipMm": 260,
    "frostFreeDays": 70,
-   "hardinessZone": "2b"
+   "hardinessZone": "1b"
   },
   "soil": {
    "texture": "Mixed valley deposits, broadly sandy to silty over gravel; varies by terrace and lot",
@@ -128,7 +128,7 @@
   },
   "growability": {
    "score": 30,
-   "hardinessZone": "2b",
+   "hardinessZone": "1b",
    "growsWell": [
     "Potatoes",
     "Carrots and other root vegetables",
@@ -592,9 +592,15 @@
     "label": "Wikipedia — Yukon River (salmon)",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Yukon_River"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Whitehorse is zone 1b for 1991–2020 and was 0b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with recent precipitation corrected to Whitehorse Auto, 2.6 km away; the validation is rated high. The elevation given here is the town by the river, about 640 m, close to the 630 m grid cell. The 706 m often published is the airport, on the plateau above, and the ECCC normals quoted here come from up there. Grid and station agree within about 1 °C in most months and on yearly precipitation (285 and 280 mm), but not on frost-free days: about 102 in the grid, 85 at the airport from 17 usable years. The shorter figure is safer for planting. The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season. Zone 2b is an estimate that puts the grid’s −40 °C coldest night on the minimum-temperature scale, at the edge of 3a. It is not Canada’s federal zone, which also weighs other measures and may be lower. Soil, risk levels and scores are editorial. Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with recent precipitation corrected to Whitehorse Auto, 2.6 km away; the validation is rated high. The elevation given here is the town by the river, about 640 m, close to the 630 m grid cell. The 706 m often published is the airport, on the plateau above, and the ECCC normals quoted here come from up there. Grid and station agree within about 1 °C in most months and on yearly precipitation (285 and 280 mm), but not on frost-free days: about 102 in the grid, 85 at the airport from 17 usable years. The shorter figure is safer for planting. The Köppen code is computed from the record: April’s 8.2 mm is under a third of October’s 28.1 mm, which gives Dsc. It is close to Dfc, the class the airport normals give, and summer is the wettest season. Hardiness zone 1b is the official Canadian zone for Whitehorse (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night, about −40 °C, would be 2b on the US scale, at the edge of 3a. Soil, risk levels and scores are editorial. Landslide, flood, wildfire, rental, berry-trial and Yukon government climate details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "The change so far is mostly in winter. At the airport, January nights averaged −25 °C in 1951–1980 and −18.9 °C in 1991–2020, and the yearly mean rose about 1.4 °C, crossing from below freezing to just above. The Yukon government says the territory is warming about twice as fast as the globe and expects precipitation to increase and vary more. No local projection is used here.",
    "outlook2100": "No downscaled end-of-century projection for Whitehorse was opened, so none is quoted. In the editor’s reading, continued warming points to shorter snow seasons, more freeze and thaw on the escarpment, and more pressure from fire and lake flooding, while cold snaps like December 2025 remain possible.",
@@ -978,6 +984,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Schwatka_Lake",
     "quote": "have the longest freshwater migration route of any salmon",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Whitehorse is in Canadian hardiness zone 1b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Yukon | Whitehorse | 0b | 1b | 9 | 17",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1088,6 +1102,24 @@
     "was": "academic",
     "now": "other",
     "why": "It is a CBC news story, not an academic source."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "2b",
+    "now": "1b",
+    "why": "Natural Resources Canada’s municipality lookup gives Whitehorse zone 1b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "2b",
+    "now": "1b",
+    "why": "Natural Resources Canada’s municipality lookup gives Whitehorse zone 1b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 2b is an estimate that puts the grid’s −40 °C coldest night on the minimum-temperature scale, at the edge of 3a. It is not Canada’s federal zone, which also weighs other measures and may be lower.",
+    "now": "Hardiness zone 1b is the official Canadian zone for Whitehorse (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night, about −40 °C, would be 2b on the US scale, at the edge of 3a.",
+    "why": "Natural Resources Canada’s municipality lookup gives Whitehorse zone 1b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

@@ -114,7 +114,7 @@
    "annualPrecipMm": 382,
    "frostFreeDays": 122,
    "gdd10": 1450,
-   "hardinessZone": "4a",
+   "hardinessZone": "4b",
    "chillHours": 2400,
    "diurnalSummerC": 16,
    "diurnalWinterC": 12
@@ -135,7 +135,7 @@
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "4a",
+   "hardinessZone": "4b",
    "growsWell": [
     "Spring wheat",
     "Durum",
@@ -152,7 +152,7 @@
     "Young trees and tall plants without a windbreak"
    ],
    "orchard": "Winter thaws are the difficulty for fruit trees here, more than cold alone. Chinooks can bring plants out of dormancy or weaken their hardiness, which leaves them open to damage when the cold returns; some apple, raspberry and juneberry varieties that thrive in steadier Winnipeg are difficult in the chinook belt. Choose varieties proven locally and give them shelter from the west wind.",
-   "homeGarden": "Expect about 124 frost-free days in the station-checked record; the 1991–2020 normals put the average last spring frost on 21 May and the first autumn frost on 17 September. Growing warmth is modest, about 904 growing degree days (base 10 °C), so short-season vegetables suit the place best. July and August bring only about 65 mm of rain together, so plan on watering and a windbreak. The hardiness zone is an estimate on the US scale, from a coldest night near −33.5 °C in an average year; Canada’s own zones are worked out differently."
+   "homeGarden": "Expect about 124 frost-free days in the station-checked record; the 1991–2020 normals put the average last spring frost on 21 May and the first autumn frost on 17 September. Growing warmth is modest, about 904 growing degree days (base 10 °C), so short-season vegetables suit the place best. July and August bring only about 65 mm of rain together, so plan on watering and a windbreak. Natural Resources Canada places Lethbridge in hardiness zone 4b (1991–2020), but the coldest night of an average year, near −33.5 °C, is 4a on the US scale, so check which scale a plant label uses."
   },
   "risks": {
    "wildfire": {
@@ -671,9 +671,15 @@
     "kind": "other",
     "note": "The irrigation districts decided to raise the seasonal limit set in May.",
     "url": "https://alberta.ca/system/files/epa-notice-of-irrigation-allocation-increase.pdf"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Lethbridge is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Lethbridge CDA research station and rated high; they needed no correction. Snowfall, frost dates, wind and the number of hot days are Environment and Climate Change Canada’s 1991–2020 normals, a composite of Lethbridge stations, which give about 373 mm of precipitation a year against the grid’s 352 mm. Single-day events come from hourly and daily files of the CDA station; its precipitation has gaps, so no yearly totals are taken from it. The Köppen class is BSk, close to the line with Dfb: a slightly wetter or cooler record would cross it. The hardiness zone, soil values, cost figure, risk levels and scores are editorial estimates. At Medicine Hat the 1991–2020 station normal is about 18% wetter than the grid, so that comparison is approximate. The great group of the local soil was not confirmed. Grass-fire areas, the 2024 water-sharing terms, smoke readings and wartime prisoner numbers rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Lethbridge CDA research station and rated high; they needed no correction. Snowfall, frost dates, wind and the number of hot days are Environment and Climate Change Canada’s 1991–2020 normals, a composite of Lethbridge stations, which give about 373 mm of precipitation a year against the grid’s 352 mm. Single-day events come from hourly and daily files of the CDA station; its precipitation has gaps, so no yearly totals are taken from it. The Köppen class is BSk, close to the line with Dfb: a slightly wetter or cooler record would cross it. Hardiness zone 4b is the official Canadian zone for Lethbridge (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values, the cost figure, risk levels and scores are editorial estimates. At Medicine Hat the 1991–2020 station normal is about 18% wetter than the grid, so that comparison is approximate. The great group of the local soil was not confirmed. Grass-fire areas, the 2024 water-sharing terms, smoke readings and wartime prisoner numbers rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Canada’s land area warmed by about 1.7 °C between 1948 and 2016, winters faster than summers, and the Prairies were among the regions that warmed most. Continued warming would mean fewer severe cold nights and a longer frost-free season, with more water lost from soil in summer. No local projection for Lethbridge is used here.",
    "outlook2100": "The larger question is water. Alberta’s supply is expected to fall as mountain snowpack shrinks, and Lethbridge depends on rivers that rise in the Rockies. How chinook frequency will change is not established by the sources used here, so this profile makes no claim about it.",
@@ -1133,6 +1139,14 @@
     "sourceUrl": "https://alberta.ca/system/files/epa-notice-of-irrigation-allocation-increase.pdf",
     "quote": "increase their seasonal irrigation allocation from 8 inches per acre",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Lethbridge is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Lethbridge | 4a | 4b | 42 | 45",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1249,6 +1263,30 @@
     "was": "The change left the flood plain to trees and trails, and it is why a river that still floods threatens few homes inside the city.",
     "now": "The change left the flood plain to trees and trails.",
     "why": "No opened source counts homes at risk or gives this as the cause."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is an estimate on the US scale, from a coldest night near −33.5 °C in an average year; Canada’s own zones are worked out differently.",
+    "now": "Natural Resources Canada places Lethbridge in hardiness zone 4b (1991–2020), but the coldest night of an average year, near −33.5 °C, is 4a on the US scale, so check which scale a plant label uses.",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, soil values, cost figure, risk levels and scores are editorial estimates.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Lethbridge (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values, the cost figure, risk levels and scores are editorial estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

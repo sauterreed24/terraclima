@@ -144,7 +144,7 @@
     "Tender crops set out early: the frost-free season averages about 183 days"
    ],
    "orchard": "Orchards on the Naramata side have grown peaches, plums, pears, cherries, apricots and apples, and Kaleden was the valley’s largest apricot producer by 1918. Vineyards have since replaced many fruit trees. The cold of January 2024 was the reminder of the limit: the growers’ association reported serious damage to peaches, apricots and nectarines, and an industry report projected a British Columbia grape and wine crop 97–99 percent below normal.",
-   "homeGarden": "About 183 frost-free days and roughly 1,415 growing degree days (base 10 °C) suit tomatoes, peppers, squash and melons with steady watering, since July and August bring only about 20 mm of rain each in the record and 27–28 mm at the airport (1991–2020). Zone 7a is an estimate on the US scale, not Canada’s own rating, from the record’s coldest night of an average year, about −16 °C; the coldest nights on record are far lower."
+   "homeGarden": "About 183 frost-free days and roughly 1,415 growing degree days (base 10 °C) suit tomatoes, peppers, squash and melons with steady watering, since July and August bring only about 20 mm of rain each in the record and 27–28 mm at the airport (1991–2020). Natural Resources Canada places Penticton in hardiness zone 7a (1991–2020); the coldest night of an average year is about −16 °C, but the coldest on record are far lower."
   },
   "risks": {
    "wildfire": {
@@ -570,9 +570,15 @@
     "label": "Keremeos Review — Past landslides have devastated Summerland (1970 collapse) (search result)",
     "kind": "other",
     "url": "https://www.keremeosreview.com/news/past-landslides-have-devastated-summerland/"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Penticton is zone 7a for 1991–2020 and was 6b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Penticton airport (3.6 km away, 20 overlapping years) and used without correction; the validation is rated high. The airport’s 1991–2020 normals, read from a table that cites ECCC, agree closely over the year, about 344 mm against 336 mm, with July afternoons near 29 °C against 30 °C. July and August are the exception: the airport averages 28 and 27 mm of rain, the record about 20 and 19 mm, partly because the periods differ. The climate code BSk sits on a boundary: rain and snow fall only a few millimetres below the semi-arid limit computed from the record, so a slightly wetter period would read as a humid climate instead. Hardiness zone 7a is estimated on the US scale from the coldest night of an average year, and is not a reading of Canada’s own hardiness map. The moderating role of the lakes is inferred from lake-ice history and neighbouring records. Soil drainage and pH, risk levels and scores are editorial. Details of the 2020 evacuations, the 2017 lake level, drought levels, crop losses, silt-bluff hazards and climate projections rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Penticton airport (3.6 km away, 20 overlapping years) and used without correction; the validation is rated high. The airport’s 1991–2020 normals, read from a table that cites ECCC, agree closely over the year, about 344 mm against 336 mm, with July afternoons near 29 °C against 30 °C. July and August are the exception: the airport averages 28 and 27 mm of rain, the record about 20 and 19 mm, partly because the periods differ. The climate code BSk sits on a boundary: rain and snow fall only a few millimetres below the semi-arid limit computed from the record, so a slightly wetter period would read as a humid climate instead. Hardiness zone 7a is the official Canadian zone for Penticton (1991–2020), from Natural Resources Canada’s municipality lookup. The moderating role of the lakes is inferred from lake-ice history and neighbouring records. Soil drainage and pH, risk levels and scores are editorial. Details of the 2020 evacuations, the 2017 lake level, drought levels, crop losses, silt-bluff hazards and climate projections rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "A 2020 study for the three Okanagan regional districts expects warmer temperatures all year, considerably hotter summers and a longer growing season by the 2050s. For the regional district’s valley bottom, a summary puts the hottest day of the year near 40.2 °C, up from 35.8 °C in the study’s baseline.",
    "outlook2100": "The same summary puts the hottest day near 42.8 °C by the 2080s. That is about 7 °C hotter than the baseline, and the summary warns that cooling buildings would take much more energy. The study gives regional figures, not a forecast for Penticton itself.",
@@ -1006,6 +1012,14 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penticton_Okanagan_Beach_Lakeshore.jpg",
     "quote": "Lakeshore Drive and Okanagan Beach on Okanagan Lake in Penticton British Columbia",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Penticton is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Penticton | 6b | 7a | 66 | 71",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1206,6 +1220,18 @@
     "was": "Hardiness zone 7a is estimated from the coldest night of an average year.",
     "now": "Hardiness zone 7a is estimated on the US scale from the coldest night of an average year, and is not a reading of Canada’s own hardiness map.",
     "why": "Same label."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 7a is an estimate on the US scale, not Canada’s own rating, from the record’s coldest night of an average year, about −16 °C; the coldest nights on record are far lower.",
+    "now": "Natural Resources Canada places Penticton in hardiness zone 7a (1991–2020); the coldest night of an average year is about −16 °C, but the coldest on record are far lower.",
+    "why": "Natural Resources Canada’s municipality lookup gives Penticton zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 7a is estimated on the US scale from the coldest night of an average year, and is not a reading of Canada’s own hardiness map.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Penticton (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Penticton zone 7a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

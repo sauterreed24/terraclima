@@ -553,9 +553,15 @@
     "label": "Coast Reporter — Seawatch covenant protects Sechelt from claims, B.C. appeals court rules (search result)",
     "kind": "other",
     "url": "https://coastreporter.net/local-news/seawatch-covenant-protects-sechelt-from-claims-bc-appeals-court-rules-4473753"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Sechelt is zone 8b for 1991–2020 and was 8b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Monthly figures are Daymet 1 km grid means for 1996–2025 with no station correction, and the validation is rated low. The grid gives about 1,330 mm of rain a year at Sechelt, about 30% more than the 1,010 mm recorded at the town’s airport in 2008–2025, and its nights are milder than the airport’s; treat the town’s true rainfall as lying between the two. Station figures were computed for this profile from quality-controlled daily values and are not official normals. Sunshine hours are 1981–2010 normals. The grid climate is Köppen Csb, as is the Wikipedia description of the coast’s lowlands, but the Sechelt article gives Cfb. The hardiness zone is an estimate: the airport’s average coldest night, about −8 °C, points to 8b, while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened. Soil values, risk levels, access and cost scores are editorial. The 2015 fire, 2021 storm and 2022 drought details rest mostly on search results rather than opened pages.",
+  "confidenceNotes": "Monthly figures are Daymet 1 km grid means for 1996–2025 with no station correction, and the validation is rated low. The grid gives about 1,330 mm of rain a year at Sechelt, about 30% more than the 1,010 mm recorded at the town’s airport in 2008–2025, and its nights are milder than the airport’s; treat the town’s true rainfall as lying between the two. Station figures were computed for this profile from quality-controlled daily values and are not official normals. Sunshine hours are 1981–2010 normals. The grid climate is Köppen Csb, as is the Wikipedia description of the coast’s lowlands, but the Sechelt article gives Cfb. Hardiness zone 8b is the official Canadian zone for Sechelt (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, access and cost scores are editorial. The 2015 fire, 2021 storm and 2022 drought details rest mostly on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Sechelt was opened. A study of the June 2021 heat wave projected that heat of that kind could become a one-in-ten-year event if the world warms 2 °C above pre-industrial levels. For a town that touched 40.8 °C in that event, this is the sharpest known change.",
    "outlook2100": "No local late-century figure is used here. In the editor’s reading the lasting question is storage: the winter rain is plentiful, but the coast has to hold enough of it to cross a dry season that can run into October.",
@@ -853,6 +859,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Harbour_Air",
     "quote": "airline specializes in routes between Vancouver, Nanaimo, Victoria, Sechelt, Comox, Whistler and the Gulf Islands",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Sechelt is in Canadian hardiness zone 8b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Sechelt | 8b | 8b | 85 | 89",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -987,6 +1001,12 @@
     "was": "while Wikipedia gives 9a for the shore and 8b inland.",
     "now": "while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened.",
     "why": "States why the federal zone is not used."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate: the airport’s average coldest night, about −8 °C, points to 8b, while Wikipedia gives 9a for the shore and 8b inland. The federal Canadian hardiness map could not be opened.",
+    "now": "Hardiness zone 8b is the official Canadian zone for Sechelt (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Sechelt zone 8b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

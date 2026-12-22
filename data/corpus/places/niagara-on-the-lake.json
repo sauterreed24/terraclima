@@ -146,7 +146,7 @@
     "Ground that drains slowly after summers as wet as 2026"
    ],
    "orchard": "Tender fruit is the signature crop. The peninsula’s main fruit and wine country runs along Lake Ontario between Niagara-on-the-Lake and Stoney Creek, about 56 km to the west, and the Greenbelt Foundation says the Niagara area grows about 90% of Ontario’s peaches. Ontario’s peach area of 1,787 hectares in 2025 was the smallest Statistics Canada has recorded.",
-   "homeGarden": "About 198 frost-free days and roughly 1,550 growing degree days (base 10 °C) suit tomatoes, peppers, beans and dwarf fruit trees. In Vineland’s 1965–2011 record the last freeze fell on or after 25 April in half of all years and on or after 10 May in one year in ten, so tender plants are safer outside after mid-May. The 7a rating is an estimate: average winter minimums sit almost exactly on the line between zones 6b and 7a."
+   "homeGarden": "About 198 frost-free days and roughly 1,550 growing degree days (base 10 °C) suit tomatoes, peppers, beans and dwarf fruit trees. In Vineland’s 1965–2011 record the last freeze fell on or after 25 April in half of all years and on or after 10 May in one year in ten, so tender plants are safer outside after mid-May. Natural Resources Canada places the town in hardiness zone 7a (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -581,9 +581,15 @@
     "label": "The Weather Network — St. Catharines declares state of emergency after back-to-back floods, August 2026 (search result)",
     "kind": "other",
     "url": "https://www.theweathernetwork.com/en/news/weather/severe/st-catharines-ont-declares-state-of-emergency-after-back-to-back-floods?page=post"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Niagara-on-the-Lake is zone 7a for 1991–2020 and was 7a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "The climate record is an uncorrected grid estimate, so overall confidence is moderate. It agrees within about 5% with precipitation at Vineland, 27 km away, and within about 9% with the town’s own 1981–2010 station, but its 198 frost-free days are more generous than Vineland’s median of 179, a figure from 1965–2011. Dfa sits close to two boundaries: the warmest month averages about 22.6 °C against a 22 °C threshold, and the coldest about −3 °C, where some versions of the system place Cfa. The hardiness zone, 7a, is an estimate from winter lows on the 6b/7a line, not the Canadian federal map value, which could not be opened. Snowfall comes from the older 1981–2010 station normals because no newer series exists for the town. Several recent local events are known from search results only.",
+  "confidenceNotes": "The climate record is an uncorrected grid estimate, so overall confidence is moderate. It agrees within about 5% with precipitation at Vineland, 27 km away, and within about 9% with the town’s own 1981–2010 station, but its 198 frost-free days are more generous than Vineland’s median of 179, a figure from 1965–2011. Dfa sits close to two boundaries: the warmest month averages about 22.6 °C against a 22 °C threshold, and the coldest about −3 °C, where some versions of the system place Cfa. Hardiness zone 7a is the official Canadian zone for Niagara-on-the-Lake (1991–2020), from Natural Resources Canada’s municipality lookup. Snowfall comes from the older 1981–2010 station normals because no newer series exists for the town. Several recent local events are known from search results only.",
   "climateChange": {
    "outlook2050": "Expect a longer frost-free season, more humid heat and heavier downpours. EPA’s summary for neighbouring New York State expects precipitation and heavy storms to keep increasing, mostly in winter and spring, while warmer summers dry the soil. Cold snaps will still occur between mild spells.",
    "outlook2100": "Nights cold enough for icewine are likely to become fewer and less dependable. EPA expects the Great Lakes to keep warming, which means less ice; how lake-effect snow will respond is uncertain.",
@@ -700,7 +706,7 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 1,550 growing degree days; winter minimum on the 6b/7a line",
+    "claim": "About 1,550 growing degree days (base 10 °C)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "growingDegreeDaysBase10C 1553; coldestNightOfAnAverageYearC -17.9",
@@ -1041,6 +1047,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Ice_wine",
     "quote": "Inniskillin and Reif lost their entire crop to hungry birds",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Niagara-on-the-Lake is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Niagara-on-the-Lake | 7a | 7a | 70 | 74",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1223,6 +1237,18 @@
     "was": "The hardiness zone is an estimate on the 6b/7a line.",
     "now": "The hardiness zone, 7a, is an estimate from winter lows on the 6b/7a line, not the Canadian federal map value, which could not be opened.",
     "why": "Says which scale the zone is on."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 7a rating is an estimate: average winter minimums sit almost exactly on the line between zones 6b and 7a.",
+    "now": "Natural Resources Canada places the town in hardiness zone 7a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Niagara-on-the-Lake zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 7a, is an estimate from winter lows on the 6b/7a line, not the Canadian federal map value, which could not be opened.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Niagara-on-the-Lake (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Niagara-on-the-Lake zone 7a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

@@ -82,7 +82,7 @@
    ],
    "annualPrecipMm": 240,
    "frostFreeDays": 60,
-   "hardinessZone": "1a"
+   "hardinessZone": "0a"
   },
   "soil": {
    "texture": "Dark organic surface layers over silt, clay or gravel, frozen below the summer thaw layer",
@@ -96,7 +96,7 @@
   },
   "growability": {
    "score": 12,
-   "hardinessZone": "1a",
+   "hardinessZone": "0a",
    "growsWell": [
     "Lettuce, spinach, kale and other quick leafy greens",
     "Radishes",
@@ -499,9 +499,15 @@
     "label": "Wikimedia Commons — hero photo, looking up the river toward Inuvik, 30 June 2015",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:View_up_Mackenzie_River_east_channel_to_Inuvik,_NT.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Inuvik is zone 0a for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Inuvik airport (11.7 km away, 15 overlapping years); the validation is rated high. The grid gives about 207 mm of precipitation a year, about 17% below the station’s 250 mm (1991–2020); periods, sites and snow measurement differ, so treat the total as roughly 200 to 250 mm. The grid has about 93 frost-free days, the station 78, and gardeners should trust the shorter figure. Monthly snowfall is the airport’s 1981–2010 normal, because the 1991–2020 series lacks three months. The hardiness zone 1a is an estimate of the Canadian zone, not an official figure, because the federal map could not be opened; on the US scale, which uses only the coldest night, the record’s −40.7 °C would fall near the line between 2b and 3a. Soil pH, risk levels and scores are editorial. Published distances for the 2023 fire range from about 10 to 17 km. The 2023 and 1968 fires, the smoke advisory, the church floor, the 2014 barge, the greenhouse and the long-term warming figure rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Inuvik airport (11.7 km away, 15 overlapping years); the validation is rated high. The grid gives about 207 mm of precipitation a year, about 17% below the station’s 250 mm (1991–2020); periods, sites and snow measurement differ, so treat the total as roughly 200 to 250 mm. The grid has about 93 frost-free days, the station 78, and gardeners should trust the shorter figure. Monthly snowfall is the airport’s 1981–2010 normal, because the 1991–2020 series lacks three months. Hardiness zone 0a is the official Canadian zone for Inuvik (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the record’s coldest night, −40.7 °C, would be 2b on the US scale. Soil pH, risk levels and scores are editorial. Published distances for the 2023 fire range from about 10 to 17 km. The 2023 and 1968 fires, the smoke advisory, the church floor, the 2014 barge, the greenhouse and the long-term warming figure rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Warming is already in the station record: the annual mean rose from −8.2 °C in the 1981–2010 normals to −7.0 °C in those for 1991–2020. Across the Arctic, studies expect permafrost to thaw beneath about 42% of the settlements built on it by 2050. No projection made for Inuvik itself is used here.",
    "outlook2100": "Later in the century the costs of thaw depend heavily on emissions. Cuts in line with the Paris Agreement are projected to steady the risk to northern infrastructure after mid-century; without them it keeps growing. For Inuvik that would mean more repairs to foundations, pipes and gravel roads.",
@@ -820,6 +826,14 @@
     "sourceUrl": "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/77263/57106/246821",
     "quote": "increase observed in mean annual air temperature between 1961–90 and 1991–2020",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Inuvik is in Canadian hardiness zone 0a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Northwest Territories | Inuvik | 0a | 0a | 0 | 0",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -924,6 +938,24 @@
     "was": "(missing)",
     "now": "1a",
     "why": "Set to match the climate block."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "1a",
+    "now": "0a",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "1a",
+    "now": "0a",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone 1a is an estimate of the Canadian zone, not an official figure, because the federal map could not be opened; on the US scale, which uses only the coldest night, the record’s −40.7 °C would fall near the line between 2b and 3a.",
+    "now": "Hardiness zone 0a is the official Canadian zone for Inuvik (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the record’s coldest night, −40.7 °C, would be 2b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

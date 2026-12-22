@@ -83,7 +83,7 @@
    ],
    "annualPrecipMm": 412,
    "frostFreeDays": 70,
-   "hardinessZone": "3a"
+   "hardinessZone": "0b"
   },
   "soil": {
    "texture": "Peat over permafrost on impermeable silt-clay, with shallow stony soil on the coastal rock ridges",
@@ -97,7 +97,7 @@
   },
   "growability": {
    "score": 14,
-   "hardinessZone": "3a",
+   "hardinessZone": "0b",
    "growsWell": [
     "Leafy greens grown indoors in hydroponic units",
     "Wild blueberries, cloudberries, crowberries and cranberries on the tundra"
@@ -108,7 +108,7 @@
     "Any crop that needs warmth: about 233 growing degree days (base 10 °C) in a year"
    ],
    "orchard": "No orchard crop is realistic here. Even black spruce is stunted by shallow soil, permafrost and wind-driven ice, and the fruit of the district is wild: cloudberries, blueberries, crowberries and cranberries ripen in late summer and early autumn.",
-   "homeGarden": "Plan on containers, raised beds and shelter from the wind. The airport’s last spring frost falls on 18 June on average and the first autumn frost on 18 September (1991–2020 normals). The Churchill Northern Studies Centre grows leafy greens indoors all year in a converted sea container and supplies the town. The 3a zone is an estimate from the record’s coldest nights, not an official Canadian rating."
+   "homeGarden": "Plan on containers, raised beds and shelter from the wind. The airport’s last spring frost falls on 18 June on average and the first autumn frost on 18 September (1991–2020 normals). The Churchill Northern Studies Centre grows leafy greens indoors all year in a converted sea container and supplies the town. Natural Resources Canada places Churchill in hardiness zone 0b (1991–2020), far below the 3a that winter lows alone would give on the US scale; its index also counts summer warmth, and there is little of it here."
   },
   "risks": {
    "wildfire": {
@@ -482,9 +482,15 @@
     "label": "Wikimedia Commons — Polar Bears - Churchill, Manitoba (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Polar_Bears_-_Churchill,_Manitoba_(39489485710).jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Churchill is zone 0b for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Churchill airport (6.5 km away, 16 overlapping years); the validation is rated high. Precipitation is less certain: the grid gives about 348 mm a year and the airport’s 1991–2020 normal is about 448 mm. The two cover different years, and wind-blown snow is hard to gauge. Monthly snowfall is the older 1981–2010 normal, measured in 1981–2003, because the 1991–2020 set lacks May, July and an annual total. The warmest months average about 13 °C and only two pass 10 °C, which is close to the tundra boundary. The Köppen code is computed from the record: April’s 10 mm is under a third of October’s 36.2 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season. The 3a hardiness zone is an estimate from the coldest night of an average year (−39 °C) on the minimum-temperature scale; Canada’s own zones use other measures and may be lower. Smoke, fog and blizzard hours were counted from ECCC hourly reports, and day length was calculated from latitude. Soil pH, scores, cost and access figures are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Churchill airport (6.5 km away, 16 overlapping years); the validation is rated high. Precipitation is less certain: the grid gives about 348 mm a year and the airport’s 1991–2020 normal is about 448 mm. The two cover different years, and wind-blown snow is hard to gauge. Monthly snowfall is the older 1981–2010 normal, measured in 1981–2003, because the 1991–2020 set lacks May, July and an annual total. The warmest months average about 13 °C and only two pass 10 °C, which is close to the tundra boundary. The Köppen code is computed from the record: April’s 10 mm is under a third of October’s 36.2 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season. Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale. Smoke, fog and blizzard hours were counted from ECCC hourly reports, and day length was calculated from latitude. Soil pH, scores, cost and access figures are editorial.",
   "climateChange": {
    "outlook2050": "The ice-free season in western Hudson Bay has already lengthened by nearly a month since the 1980s, according to Parks Canada. For 2051–2080 it projects a yearly mean of about −1.5 °C at Wapusk National Park under moderate emissions, against −5.8 °C in 1961–1990, with most of the extra precipitation in winter.",
    "outlook2100": "Under high emissions the same models put the park’s 2051–2080 mean near 0.3 °C, with a frost-free season of about 130 days instead of 87. These are averages for the park and for 2051–2080, not a forecast for the town in 2100. A yearly mean around freezing would threaten the permafrost that holds up both the wetlands and the ground under buildings.",
@@ -787,6 +793,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_River_Hydroelectric_Project",
     "quote": "reduces the flow of the Churchill River to 15% of its natural flow",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Churchill is in Canadian hardiness zone 0b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Manitoba | Churchill | 0a | 0b | 0 | 6",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -849,6 +863,30 @@
     "was": "goods arrive by rail, air or ship, prices jumped when the railway was cut in 2017, and living costs were raised as a local issue in 2025 election coverage.",
     "now": "goods arrive by rail, air or ship, and prices jumped when the railway was cut in 2017.",
     "why": "The election statement rested on a search result only and added little."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "3a",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "3a",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 3a zone is an estimate from the record’s coldest nights, not an official Canadian rating.",
+    "now": "Natural Resources Canada places Churchill in hardiness zone 0b (1991–2020), far below the 3a that winter lows alone would give on the US scale; its index also counts summer warmth, and there is little of it here.",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 3a hardiness zone is an estimate from the coldest night of an average year (−39 °C) on the minimum-temperature scale; Canada’s own zones use other measures and may be lower.",
+    "now": "Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

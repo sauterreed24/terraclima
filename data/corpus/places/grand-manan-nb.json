@@ -126,7 +126,7 @@
     "Fruit trees and tall crops without a windbreak"
    ],
    "orchard": "Fruit trees face two limits here: little summer heat, about 863 growing degree days (base 10 °C), and salt wind. No commercial orchard was found, so treat apples as an experiment for a sheltered yard.",
-   "homeGarden": "Leaf and root crops suit summer afternoons near 22 °C. The grid gives about 172 frost-free days near the shore, but the airport station’s daily readings suggest closer to 128 in a typical year, so ask neighbours about frost on your own lot. Zone 6a is an estimate from the coldest night of an average year, about −20.6 °C, on the line between 6a and 6b."
+   "homeGarden": "Leaf and root crops suit summer afternoons near 22 °C. The grid gives about 172 frost-free days near the shore, but the airport station’s daily readings suggest closer to 128 in a typical year, so ask neighbours about frost on your own lot. Natural Resources Canada places both Grand Harbour and North Head in hardiness zone 6a (1991–2020), and the coldest night of an average year is about −20.6 °C."
   },
   "risks": {
    "wildfire": {
@@ -523,9 +523,15 @@
     "label": "CBC — The island where seaweed is king: spreading grounds and old camps at Dark Harbour (search result)",
     "kind": "other",
     "url": "https://www.cbc.ca/newsinteractives/features/dulse-grand-manan-climate-change"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Grand Harbour and North Head are both zone 6a.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the island’s Environment Canada station within 0.5 °C and 4% for precipitation. Station figures come from the 1991–2020 normals, which rest on data from about 2000 onward. Frost is the weak point: the grid gives 172 frost-free days and the station’s daily readings about 128, and both appear in the text. The Köppen class is Dfb because the coldest month averages about −4.7 °C, below the −3 °C line used here. Snowfall is a 1981–2010 normal from Seal Cove, read through Wikipedia, because no newer monthly normal exists for the island. No fog count was found for Grand Manan, so mainland counts are given and named. Hardiness, soil, cost and access scores are editorial estimates; the federal Canadian hardiness map could not be opened. Storm-surge, dulse and air-ambulance details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the island’s Environment Canada station within 0.5 °C and 4% for precipitation. Station figures come from the 1991–2020 normals, which rest on data from about 2000 onward. Frost is the weak point: the grid gives 172 frost-free days and the station’s daily readings about 128, and both appear in the text. The Köppen class is Dfb because the coldest month averages about −4.7 °C, below the −3 °C line used here. Snowfall is a 1981–2010 normal from Seal Cove, read through Wikipedia, because no newer monthly normal exists for the island. No fog count was found for Grand Manan, so mainland counts are given and named. Hardiness zone 6a is the official Canadian zone for Grand Harbour and North Head (1991–2020), from Natural Resources Canada’s municipality lookup. Soil, cost and access scores are editorial estimates. Storm-surge, dulse and air-ambulance details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "The record already shows small shifts: January nights in 1996–2025 ran about 0.4 °C warmer than in 1991–2020, and summer afternoons about 0.1 °C warmer. Environment Canada says Canada is warming at about twice the global rate. No projection made for Grand Manan itself was found, so further warming is likely but its pace here is not stated.",
    "outlook2100": "Coastal flooding is expected to increase in many parts of Canada as the sea rises, by up to 1.6 m in some areas. That is a national figure, not one for this island. For Grand Manan the exposed points are the wharves, the eastern shore roads and the ferry landing, which all sit close to high water.",
@@ -847,6 +853,14 @@
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "frostFreeDays 172, growingDegreeDaysBase10C 863",
     "via": "datasheet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Grand Harbour is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "New Brunswick | Grand Harbour | 5b | 6a | 59 | 62",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -921,6 +935,18 @@
     "was": "Hardiness, soil, cost and access scores are editorial estimates.",
     "now": "Hardiness, soil, cost and access scores are editorial estimates; the federal Canadian hardiness map could not be opened.",
     "why": "States why the federal zone is not used."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate from the coldest night of an average year, about −20.6 °C, on the line between 6a and 6b.",
+    "now": "Natural Resources Canada places both Grand Harbour and North Head in hardiness zone 6a (1991–2020), and the coldest night of an average year is about −20.6 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Grand Harbour zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness, soil, cost and access scores are editorial estimates; the federal Canadian hardiness map could not be opened.",
+    "now": "Hardiness zone 6a is the official Canadian zone for Grand Harbour and North Head (1991–2020), from Natural Resources Canada’s municipality lookup. Soil, cost and access scores are editorial estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Grand Harbour zone 6a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

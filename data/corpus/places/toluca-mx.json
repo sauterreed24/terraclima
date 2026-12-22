@@ -69,7 +69,6 @@
     8
    ],
    "snowCm": [
-    1,
     0,
     0,
     0,
@@ -80,7 +79,8 @@
     0,
     0,
     0,
-    1
+    0,
+    0
    ],
    "humidity": [
     60,
@@ -977,6 +977,12 @@
     "was": "9b",
     "now": "9b equiv.",
     "why": "Same labelled estimate as in growability."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "1 cm in January and December",
+    "now": "0 in every month",
+    "why": "The last officially recorded snowfall in the city was on 10 January 1967; the old values had no source."
    }
   ],
   "removed": [

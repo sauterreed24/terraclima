@@ -143,7 +143,7 @@
     "Anything tender planted before June"
    ],
    "orchard": "Summer warmth is the limit for tree fruit: the grid gives about 631 growing degree days (base 10 °C) a year. No local orchard trial was found for this profile, so treat fruit trees as an experiment for a sheltered, well-drained spot. The dependable fruit is wild: partridgeberries and bakeapples are both picked and made into jam in the province.",
-   "homeGarden": "The airport's average last spring frost is 28 May and its first autumn frost 18 October, about 142 days; the grid gives 152. Raised beds help on stony, slow-draining ground, and a fence or hedge against wind matters as much as the date. Memorial University Botanical Garden keeps a demonstration vegetable garden where gardeners can see what grows. The Canadian hardiness zone, 6a, is an estimate from third-party listings."
+   "homeGarden": "The airport's average last spring frost is 28 May and its first autumn frost 18 October, about 142 days; the grid gives 152. Raised beds help on stony, slow-draining ground, and a fence or hedge against wind matters as much as the date. Memorial University Botanical Garden keeps a demonstration vegetable garden where gardeners can see what grows. Natural Resources Canada places St. John's in hardiness zone 6a (1991–2020); winter lows alone would be 7a on the US scale, but cool summers and wind limit what thrives."
   },
   "risks": {
    "wildfire": {
@@ -567,23 +567,18 @@
     "url": "https://www.gov.nl.ca/farm-guide/interesting-facts-about-our-agriculture-industry/"
    },
    {
-    "label": "Plantmaps — St. John's climate data, zone 6a (search result)",
-    "kind": "other",
-    "url": "https://www.plantmaps.com/en/clim/c/ca/newfoundland-and-labrador/st-johns/climate-data"
-   },
-   {
-    "label": "Global News — 1991–2020 plant hardiness zones map of Canada (search result)",
-    "kind": "other",
-    "note": "Eastern Newfoundland dropped by half a zone.",
-    "url": "https://globalnews.ca/news/11354127/1991-2020-plant-hardiness-zones-map-canada"
-   },
-   {
     "label": "Wikimedia Commons — St. John's Harbour, 8 August 2019 (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:St._John%27s_Harbour_-_St._John%27s,_Newfoundland_2019-08-08.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "St. John's is zone 6a for 1991–2020 and was 5b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025, not yet checked against a station. The airport, about 7 km to the north-northwest at an elevation of 140.5 m, is wetter in its 1991–2020 normals (about 1,539 mm against 1,379 mm, or 12% more) and has colder January nights (−7.8 °C against −6.2 °C); height, exposure and the different periods probably all contribute. Snowfall, fog, wind and freezing rain are airport normals, and its frost dates rest on 1991–2010 only. The climate is Dfb, very close to the Cfb line where that line is drawn at −3 °C: the grid's February mean is about −3.1 °C. Hardiness zone 6a is an estimate from a third-party map; the grid's coldest night would suggest a milder zone, while Canada's 2025 map lowered eastern Newfoundland by half a zone. Soil pH, scores and risk levels are editorial. The soil study, climate projections, provincial crop list and 2009 wave damage were read only as search results.",
+  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025, not yet checked against a station. The airport, about 7 km to the north-northwest at an elevation of 140.5 m, is wetter in its 1991–2020 normals (about 1,539 mm against 1,379 mm, or 12% more) and has colder January nights (−7.8 °C against −6.2 °C); height, exposure and the different periods probably all contribute. Snowfall, fog, wind and freezing rain are airport normals, and its frost dates rest on 1991–2010 only. The climate is Dfb, very close to the Cfb line where that line is drawn at −3 °C: the grid's February mean is about −3.1 °C. Hardiness zone 6a is the official Canadian zone for St. John's (1991–2020), from Natural Resources Canada's municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid's coldest night alone, about −16.2 °C, would give 7a on the US scale. Soil pH, scores and risk levels are editorial. The soil study, climate projections, provincial crop list and 2009 wave damage were read only as search results.",
   "climateChange": {
    "outlook2050": "A Memorial University study for the province, as reported in the press, expected Newfoundland to warm by 2 to 4 °C by 2050. That is a figure for the whole island, not a forecast for the city. Near the freezing point even a small change matters, because it decides whether a storm falls as snow or rain.",
    "outlook2100": "The Climate Atlas of Canada's city report, for a high-emissions future in 2051–2080, shows every month much warmer and the year wetter. Winters would hold fewer cold days. How the Labrador Current, fog and storm tracks will respond is not settled by the sources used here.",
@@ -900,6 +895,14 @@
     "sourceUrl": "https://climateatlas.ca/sites/default/files/cityreports/StJohns-EN.pdf",
     "quote": "All months are expected to become much warmer",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "St. John's is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Newfoundland & Labrador | St. John's | 5b | 6a | 57 | 60",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1016,6 +1019,18 @@
     "was": "The hardiness zone, 6a, is an estimate.",
     "now": "The Canadian hardiness zone, 6a, is an estimate from third-party listings.",
     "why": "The federal map could not be opened; the text now says where the zone comes from."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The Canadian hardiness zone, 6a, is an estimate from third-party listings.",
+    "now": "Natural Resources Canada places St. John's in hardiness zone 6a (1991–2020); winter lows alone would be 7a on the US scale, but cool summers and wind limit what thrives.",
+    "why": "Natural Resources Canada’s municipality lookup gives St. John's zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate from a third-party map; the grid's coldest night would suggest a milder zone, while Canada's 2025 map lowered eastern Newfoundland by half a zone.",
+    "now": "Hardiness zone 6a is the official Canadian zone for St. John's (1991–2020), from Natural Resources Canada's municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid's coldest night alone, about −16.2 °C, would give 7a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives St. John's zone 6a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1023,6 +1038,16 @@
     "field": "place.risks.wildfire.note / profile.citations",
     "claim": "Final size of the Paddy's Pond fire, 318 ha",
     "why": "Known only from a search result about a safety event; the page could not be opened."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Plantmaps — St. John's climate data, zone 6a (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Global News — 1991–2020 plant hardiness zones map of Canada (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

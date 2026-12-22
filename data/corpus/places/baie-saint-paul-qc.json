@@ -141,7 +141,7 @@
     "Early planting on the valley floor, where half of the last spring frosts came on or after 20 May (records of 1966–1997)"
    ],
    "orchard": "No figures on commercial orchards here were found, so this is a reading of the frost record. Hardy apples are plausible on a slope with good air drainage; low ground by the river carries more frost risk, and the coldest reading at the former station was −36 °C, on 4 January 1981.",
-   "homeGarden": "Plan on about 131 frost-free days on the valley floor, from about 20 May to 27 September. Those are medians from 19 years of records between 1966 and 1997, so they are old. The shore station had about four weeks more. With roughly 800 to 930 growing degree days (base 10 °C), choose quick varieties and use a cold frame. Two published lists of Quebec hardiness zones put the town in zone 4b."
+   "homeGarden": "Plan on about 131 frost-free days on the valley floor, from about 20 May to 27 September. Those are medians from 19 years of records between 1966 and 1997, so they are old. The shore station had about four weeks more. With roughly 800 to 930 growing degree days (base 10 °C), choose quick varieties and use a cold frame. Natural Resources Canada places Baie-Saint-Paul in hardiness zone 4b (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -549,22 +549,18 @@
     "url": "https://baiesaintpaul.com/storage/app/media/ville/vie-democratique/consultations-publiques/consultations-terminees/paradigme-rapport-consultations-citoyennes-ville-baie-st-paul-47806-final.pdf"
    },
    {
-    "label": "Botanix — Plant hardiness zones in Quebec (Baie-Saint-Paul listed as 4b; search result)",
-    "kind": "other",
-    "url": "https://botanix.com/en/blogs/experts/plant-hardiness-zones-in-quebec"
-   },
-   {
-    "label": "Plantmaps — Quebec plant hardiness zones (Baie-Saint-Paul listed as 4b; search result)",
-    "kind": "other",
-    "url": "https://www.plantmaps.com/en/ca/f/hz/province/quebec/plant-hardiness-zones"
-   },
-   {
     "label": "CNW — Mérite québécois de la sécurité civile 2024, Baie-Saint-Paul (search result)",
     "kind": "other",
     "url": "https://www.newswire.ca/fr/news-releases/merite-quebecois-de-la-securite-civile-2024-baie-saint-paul-recoit-les-honneurs-du-gouvernement-du-quebec-813893108.html"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Baie-Saint-Paul is zone 4b for 1991–2020 and was 4b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Seasonal figures are Daymet 1 km grid means for 1996–2025, without a station correction. The town’s own station (32 m) closed in 2004, so its 1981–2010 normals rest on about 21 or 22 years of data and are not current; its frost dates rest on 19 years between 1966 and 1997. The two agree on precipitation (about 1,015 mm and 996 mm) and July afternoons but not on cold: the grid has January nights near −15 °C, 165 frost-free days, about 930 growing degree days and 163 days with snow cover, while the station had −17.9 °C, a median frost-free period of 131 days, about 800 degree days and 141 days. The grid cell lies at an elevation of 7 m by the shore and looks more like the Petite-Rivière-Saint-François station; warming since the station’s years may add to the gap. Cold-air pooling is the editor’s explanation, not a measurement. The hardiness zone, 4b, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare. No published town elevation was found; 15 m is approximate. Flood, hospital and smoke details, and the town’s climate report, rest on search results, not opened pages, and risk levels and scores are editorial.",
+  "confidenceNotes": "Seasonal figures are Daymet 1 km grid means for 1996–2025, without a station correction. The town’s own station (32 m) closed in 2004, so its 1981–2010 normals rest on about 21 or 22 years of data and are not current; its frost dates rest on 19 years between 1966 and 1997. The two agree on precipitation (about 1,015 mm and 996 mm) and July afternoons but not on cold: the grid has January nights near −15 °C, 165 frost-free days, about 930 growing degree days and 163 days with snow cover, while the station had −17.9 °C, a median frost-free period of 131 days, about 800 degree days and 141 days. The grid cell lies at an elevation of 7 m by the shore and looks more like the Petite-Rivière-Saint-François station; warming since the station’s years may add to the gap. Cold-air pooling is the editor’s explanation, not a measurement. Hardiness zone 4b is the official Canadian zone for Baie-Saint-Paul (1991–2020), from Natural Resources Canada’s municipality lookup. No published town elevation was found; 15 m is approximate. Flood, hospital and smoke details, and the town’s climate report, rest on search results, not opened pages, and risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the town is used here. The town’s 2021 adaptation report ranks shoreline erosion first among its climate hazards towards 2050, followed by heavy rain with flooding. For Quebec as a whole, intense rain is projected to become more common and winters milder, with less snow and more rain.",
    "outlook2100": "The published direction for Quebec is warmer winters, more intense rain and more flooding, with a longer growing season for some crops. How far each goes by 2100 in this valley was not found in the sources used, so no figure is given.",
@@ -1007,6 +1003,14 @@
     "sourceUrl": "https://baiesaintpaul.com/storage/app/media/ville/vie-democratique/consultations-publiques/consultations-terminees/paradigme-rapport-consultations-citoyennes-ville-baie-st-paul-47806-final.pdf",
     "quote": "Le mur de béton derrière la rue Ménard n’a pu contenir le niveau d’eau de la rivière avant de céder",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Baie-Saint-Paul is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Quebec | Baie-Saint-Paul | 4b | 4b | 45 | 48",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1189,6 +1193,18 @@
     "was": "The hardiness zone is an estimate: the grid’s coldest night of an average year (−27.9 °C) points to 5a, the station’s record to 4b or colder.",
     "now": "The hardiness zone, 4b, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare.",
     "why": "Botanix and Plantmaps lists both place Baie-Saint-Paul in zone 4b, so the zone no longer rests on an estimate. The federal lookup page could not be opened."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Two published lists of Quebec hardiness zones put the town in zone 4b.",
+    "now": "Natural Resources Canada places Baie-Saint-Paul in hardiness zone 4b (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Baie-Saint-Paul zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 4b, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Baie-Saint-Paul (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Baie-Saint-Paul zone 4b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1211,6 +1227,16 @@
     "field": "place.risks.wildfire.note",
     "claim": "The farmed valley floor is a poor carrier of fire",
     "why": "No source."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Botanix — Plant hardiness zones in Quebec (Baie-Saint-Paul listed as 4b; search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Plantmaps — Quebec plant hardiness zones (Baie-Saint-Paul listed as 4b; search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

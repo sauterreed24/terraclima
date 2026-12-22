@@ -70,22 +70,22 @@
     28
    ],
    "snowCm": [
-    30,
-    25,
-    32,
-    24,
-    6,
+    21.0,
+    25.6,
+    35.2,
+    25.0,
+    9.7,
     0,
     0,
-    0,
-    2,
-    12,
-    30,
-    36
+    2.5,
+    10.9,
+    24.0,
+    27.6,
+    22.2
    ],
    "annualPrecipMm": 500,
    "frostFreeDays": 105,
-   "hardinessZone": "4a"
+   "hardinessZone": "4b"
   },
   "soil": {
    "texture": "Black Chernozem, a dark grassland topsoil (regional type)",
@@ -99,7 +99,7 @@
   },
   "growability": {
    "score": 52,
-   "hardinessZone": "4a",
+   "hardinessZone": "4b",
    "growsWell": [
     "Pasture grass and hay",
     "Barley",
@@ -113,7 +113,7 @@
     "Tall or brittle plants on open, west-facing ground"
    ],
    "orchard": "Fruit trees are a gamble. The problem is less the depth of cold than the thaws: chinooks can wake plants in midwinter, and the next Arctic spell damages them. Some apple, raspberry and juneberry varieties that do well in steadily cold Winnipeg are hard to grow in the chinook belt.",
-   "homeGarden": "The record averages about 122 frost-free days; the airport’s 1991–2020 normals give about 110, from 24 May to 12 September on average. Only about 714 growing degree days (base 10 °C) build up, so root crops, peas and cabbage fit better than tomatoes. A windbreak comes first. The 4a hardiness zone is an estimate from the coldest night of an average year."
+   "homeGarden": "The record averages about 122 frost-free days; the airport’s 1991–2020 normals give about 110, from 24 May to 12 September on average. Only about 714 growing degree days (base 10 °C) build up, so root crops, peas and cabbage fit better than tomatoes. A windbreak comes first. Natural Resources Canada places the town in hardiness zone 4b (1991–2020), but the coldest night of an average year, about −32.9 °C, is 4a on the US scale, so check which scale a plant label uses."
   },
   "risks": {
    "wildfire": {
@@ -357,7 +357,7 @@
    {
     "label": "NOAA NCEI — GHCN-Daily, Pincher Creek A (CAN03035202), daily record 1979–1994",
     "kind": "noaa",
-    "note": "Snowfall averaged about 198 cm a year; snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "note": "Snow-depth readings for eight seasons, 1980–81 to 1988–89.",
     "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035202.csv"
    },
    {
@@ -580,9 +580,21 @@
     "kind": "noaa",
     "note": "288.2 mm in June 2005; 58.6 mm on 10 September 2005.",
     "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035208.csv"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Pincher Creek is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "ECCC — Monthly data, Pincher Creek A (3035202), 1985; the same page serves each year",
+    "kind": "eccc",
+    "note": "Monthly snowfall means were worked out for this profile from 13 complete years, 1980–1989 and 1991–1993: about 204 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=3035202&StartYear=1840&EndYear=2026&Year=1985&Month=1&Day=1"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree closely with a station 5.7 km away. Wind, gusts, frost dates and extremes are Environment and Climate Change Canada’s 1991–2020 normals for the airport, on higher, more open ground than the town, so sheltered streets may be calmer. The airport normals are wetter than the grid (about 550 mm against 485 mm a year) and give a shorter frost-free season (110 days against 122). There is no published 1991–2020 monthly snowfall normal; the snowfall chart is an older estimate that totals close to the airport’s 1979–1994 average. The climate is cold-winter Dfb with four months averaging above 10 °C and May just below, so it lies toward the cool edge of that class. The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil values are estimates too. The airport has two gauges, and they can differ widely in big storms. The channelling of wind by the pass and valleys is a widely repeated explanation, not something measured here. The airport’s own daily file for 2011 onward supplies the recent hot-day counts. Local water, flood-study, emergency-department, housing, soil and projection details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree closely with a station 5.7 km away. Wind, gusts, frost dates and extremes are Environment and Climate Change Canada’s 1991–2020 normals for the airport, on higher, more open ground than the town, so sheltered streets may be calmer. The airport normals are wetter than the grid (about 550 mm against 485 mm a year) and give a shorter frost-free season (110 days against 122). There is no published 1991–2020 monthly snowfall normal. The monthly snowfall is a mean worked out for this profile from ECCC’s monthly data for the old airport station, using its 13 complete years (1980–1989 and 1991–1993), about 204 cm a year. The climate is cold-winter Dfb with four months averaging above 10 °C and May just below, so it lies toward the cool edge of that class. Hardiness zone 4b is the official Canadian zone for Pincher Creek (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values are estimates. The airport has two gauges, and they can differ widely in big storms. The channelling of wind by the pass and valleys is a widely repeated explanation, not something measured here. The airport’s own daily file for 2011 onward supplies the recent hot-day counts. Local water, flood-study, emergency-department, housing, soil and projection details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Summers in the record are already moving: June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020, and January nights about 0.3 °C warmer. A 2023 regional study projects much hotter summers with less summer precipitation in a world 3 °C warmer. That would lean harder on a reservoir that already fell short in 2023.",
    "outlook2100": "The same 2023 study describes a world 3 °C warmer rather than a fixed date. In that case it projects a frost-free season 58 to 69 days longer than in 1976–2005 across much of the region. A longer season helps crops only if there is water for them, and the study expects drier summers.",
@@ -633,7 +645,7 @@
     "id": "snow-that-comes-and-goes",
     "title": "Snow that comes and goes",
     "paragraphs": [
-     "The old airport station measured about 198 cm of snowfall a year between 1979 and 1994, a respectable total for a place known for bare winter fields. Heavy falls can come at either end of winter: 34 cm on 5 September 1985 and about 34 cm on 15 May 1981. What sets the town apart is how often the snow is taken away again.",
+     "The old airport station averaged about 204 cm of snowfall a year in its 13 complete years between 1980 and 1993, a respectable total for a place known for bare winter fields. Heavy falls can come at either end of winter: 34 cm on 5 September 1985 and about 34 cm on 15 May 1981. What sets the town apart is how often the snow is taken away again.",
      "The climate grid keeps some snow on the ground for about 123 days a year, but it models snow from temperature and precipitation and may miss wind-driven loss. In the eight seasons from 1980 to 1989 with at least 300 daily readings, the airport had 1 cm or more lying on 64 to 102 days. The years and the spot differ, and some readings are missing, but in the editor’s reading the grid overstates lasting cover.",
      "That matters beyond scenery. Snow is a blanket for roots and a store of water for spring, and a field scoured bare has neither. Blackfoot people have called the interior chinook the “snow eater”; Parks Canada gives another Blackfoot name, asi’kssopo, meaning “warm wind”. The snow it moves can also end up as drifts across the roads."
     ]
@@ -1017,6 +1029,22 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek_Echo",
     "quote": "founded in 1900 by publisher E.T. Saunders as the Rocky Mountain Echo",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Pincher Creek is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Pincher Creek | 4a | 4b | 42 | 47",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Pincher Creek A measured 235.1 cm of snowfall in 1985, one of the 13 years averaged",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=3035202&StartYear=1840&EndYear=2026&Year=1985&Month=1&Day=1",
+    "quote": "Sum 346.7 235.1 542.0",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1199,6 +1227,54 @@
     "was": "The hardiness zone and soil values are estimates.",
     "now": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil values are estimates too. The airport has two gauges, and they can differ widely in big storms.",
     "why": "States what the zone is based on and discloses the gauge conflict."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 4a hardiness zone is an estimate from the coldest night of an average year.",
+    "now": "Natural Resources Canada places the town in hardiness zone 4b (1991–2020), but the coldest night of an average year, about −32.9 °C, is 4a on the US scale, so check which scale a plant label uses.",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil values are estimates too.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Pincher Creek (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values are estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "There is no published 1991–2020 monthly snowfall normal; the snowfall chart is an older estimate that totals close to the airport’s 1979–1994 average.",
+    "now": "There is no published 1991–2020 monthly snowfall normal. The monthly snowfall is a mean worked out for this profile from ECCC’s monthly data for the old airport station, using its 13 complete years (1980–1989 and 1991–1993), about 204 cm a year.",
+    "why": "Same basis as the new monthly series: ECCC monthly data for Pincher Creek A, complete years only."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "measured about 198 cm of snowfall a year between 1979 and 1994, a respectable total",
+    "now": "averaged about 204 cm of snowfall a year in its 13 complete years between 1980 and 1993, a respectable total",
+    "why": "Same basis as the new monthly series: ECCC monthly data for Pincher Creek A, complete years only."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[30, 25, 32, 24, 6, 0, 0, 0, 2, 12, 30, 36]",
+    "now": "[21.0, 25.6, 35.2, 25.0, 9.7, 0, 0, 2.5, 10.9, 24.0, 27.6, 22.2]",
+    "why": "The old series had no source. Means of ECCC monthly data for Pincher Creek A (3035202), the 13 complete years 1980–1989 and 1991–1993, sum to about 204 cm."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Snowfall averaged about 198 cm a year; snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "now": "Snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "why": "The yearly snowfall now comes from ECCC’s monthly data, complete years only."
    }
   ],
   "removed": [

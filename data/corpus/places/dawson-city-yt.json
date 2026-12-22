@@ -86,7 +86,7 @@
    ],
    "annualPrecipMm": 308,
    "frostFreeDays": 70,
-   "hardinessZone": "1b"
+   "hardinessZone": "0b"
   },
   "soil": {
    "texture": "River alluvium on the flats, over permafrost that is widespread but not continuous",
@@ -113,7 +113,7 @@
     "Tomatoes, peppers and squash without a greenhouse",
     "Anything rooted in ground that stays cold above permafrost"
    ],
-   "hardinessZone": "1b",
+   "hardinessZone": "0b",
    "orchard": "This is not orchard country: the coldest night of an average year is about −45.8 °C. The Tr’ondëk Hwëch’in teaching farm, set up in 2014 in the Klondike valley about 16 km above the town, has planned berries and apple trees, and raspberries are among its reported produce (search results).",
    "homeGarden": "Plan for a short, bright season. At the airport the average last spring frost is 30 May and the first of autumn 16 August (1991–2020 normals), and growing warmth is modest at about 438 degree days (base 10 °C). Cabbages, kale and root crops suit it; raised beds and a greenhouse help where the ground is cold. The river flats may be kinder than the airport: July nights in town averaged about 2.3 °C warmer on shared days in 1976–1978."
   },
@@ -580,9 +580,15 @@
     "label": "Wikimedia Commons — Fifth Avenue, Dawson City (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Quinta_Avenida,_Dawson_City,_Yuk%C3%B3n,_Canad%C3%A1,_2017-08-27,_DD_30.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Dawson is zone 0b for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Dawson airport station 14.8 km away: temperatures agree within 0.6 °C and precipitation within 8%. Snowfall, frost dates, wind and snow depth are ECCC 1991–2020 airport normals. The grid gives about 86 frost-free days and the airport 77, because the periods and sites differ. The inversion was calculated for this profile from daily station records on shared days; the high station is about 73 km away, so slopes just above town may differ. Smoke days count any June–August day with at least one hour of smoke logged at the airport. Day length and sun height are calculated from latitude for a level horizon. The hardiness zone is an editor’s estimate from the grid’s coldest night (−45.8 °C), almost exactly on the line between 1b and 2a. Köppen Dfc rests on three months averaging above 10 °C. Permafrost details, crops, housing, the Sunnydale slide, the ice bridge and the 2021 and 2023 events rest on search results rather than opened pages. Risk levels, scores and soil ratings are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Dawson airport station 14.8 km away: temperatures agree within 0.6 °C and precipitation within 8%. Snowfall, frost dates, wind and snow depth are ECCC 1991–2020 airport normals. The grid gives about 86 frost-free days and the airport 77, because the periods and sites differ. The inversion was calculated for this profile from daily station records on shared days; the high station is about 73 km away, so slopes just above town may differ. Smoke days count any June–August day with at least one hour of smoke logged at the airport. Day length and sun height are calculated from latitude for a level horizon. Hardiness zone 0b is the official Canadian zone for Dawson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−45.8 °C) would give 1b on the US scale, close to 2a. Köppen Dfc rests on three months averaging above 10 °C. Permafrost details, crops, housing, the Sunnydale slide, the ice bridge and the 2021 and 2023 events rest on search results rather than opened pages. Risk levels, scores and soil ratings are editorial.",
   "climateChange": {
    "outlook2050": "The measured direction is toward milder extremes: at the airport, nights below −40 °C fell from about 20 a year in 1977–1995 to about 11 in 2016–2025. Average temperature across northern Canada rose about 2.3 °C between 1948 and 2016. No downscaled projection for Dawson is used here; in the editor’s reading, thaw beneath buildings and roads and less certain river ice are the changes residents will notice first.",
    "outlook2100": "Not projected here. If the warming already measured continues, the frozen ground under the town, the winter river crossing and the surrounding spruce forest are the parts of Dawson most exposed. Severe cold would become rarer but, as January 2026 showed with −49.1 °C at the airport, it has not gone.",
@@ -927,6 +933,14 @@
     "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=2100402&Year=2004&Month=7&Day=1&timeframe=1",
     "quote": "CSV row: -139.13, 64.04, DAWSON A, 2100402, 2004-07-01 05:00, 2004, 07, 01, 05:00, 13.4, 8.8, 74, 0, 4.0, 97.13, Smoke",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Dawson is in Canadian hardiness zone 0b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Yukon | Dawson | 0a | 0b | 1 | 6",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1073,6 +1087,24 @@
     "was": "In the north end the frozen layer starts below about 1.5 m, while part of Front Street sits on unfrozen sand and gravel, so conditions change from lot to lot (search results).",
     "now": "Much of it is frozen, but not all, so conditions change from lot to lot (search results).",
     "why": "The 1.5 m depth and the Front Street detail came from snippets matched to a paper only by its title."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "1b",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "1b",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an editor’s estimate from the grid’s coldest night (−45.8 °C), almost exactly on the line between 1b and 2a.",
+    "now": "Hardiness zone 0b is the official Canadian zone for Dawson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−45.8 °C) would give 1b on the US scale, close to 2a.",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

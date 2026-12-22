@@ -112,7 +112,7 @@
    ],
    "annualPrecipMm": 286,
    "frostFreeDays": 160,
-   "hardinessZone": "6a"
+   "hardinessZone": "6b"
   },
   "soil": {
    "texture": "Silt, sand and gravel left by glacial lakes on terraces and slopes, with river deposits along the valley floor",
@@ -126,7 +126,7 @@
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "6a",
+   "hardinessZone": "6b",
    "growsWell": [
     "Wine grapes, including Riesling, Chardonnay, Marquette and Maréchal Foch",
     "Apples, with irrigation",
@@ -139,7 +139,7 @@
     "Tender fruit trees, because the coldest night of an average year is near −22 °C"
    ],
    "orchard": "Wine grapes are the best-documented fruit crop today: four wineries have been established in the Thompson valley since 2012, and Riesling, Chardonnay, Pinot Noir, Cabernet Franc, Maréchal Foch and Marquette are all planted. Fruit growing is older than that, since the airport was built on land leased in 1931 from a company called BC Fruitlands.",
-   "homeGarden": "About 173 frost-free days and roughly 1,300 growing degree days (base 10 °C) suit tomatoes, squash and beans if they are watered. At the airport the average last spring frost falls on 25 April and the first autumn frost on 12 October (1991–2020 normals), but one spring in ten still has frost after 14 May. Zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s own rating."
+   "homeGarden": "About 173 frost-free days and roughly 1,300 growing degree days (base 10 °C) suit tomatoes, squash and beans if they are watered. At the airport the average last spring frost falls on 25 April and the first autumn frost on 12 October (1991–2020 normals), but one spring in ten still has frost after 14 May. Natural Resources Canada places Kamloops in hardiness zone 6b (1991–2020), but the coldest night of an average year, near −22 °C, is 6a on the US scale, so choose the hardier plant when a label gives US zones."
   },
   "risks": {
    "wildfire": {
@@ -590,9 +590,15 @@
     "label": "Wikipedia — Thompson Rivers University",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Thompson_Rivers_University"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Kamloops is zone 6b for 1991–2020 and was 5b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Kamloops A (GHCN-Daily, 8.6 km away, 21 overlapping years) and rated high confidence. The grid’s 318 mm a year is about 17% above the airport’s 1991–2020 normal of 273 mm; the periods differ and the airport sits a little lower on the valley floor. Snowfall, frost dates and cloud hours are airport normals. Köppen BSk is close to a boundary: the grid total falls only just below the semi-arid threshold, while the airport is clearly inside it. Hardiness zone 6a is an estimate on the US scale from the grid’s coldest night (−22 °C), not a reading of Canada’s official map. Soil ratings, risk levels, access and cost scores are editorial. Smoke days, the Juniper Ridge fire, the 1972 flood, slope failures, vacancy and projections rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Kamloops A (GHCN-Daily, 8.6 km away, 21 overlapping years) and rated high confidence. The grid’s 318 mm a year is about 17% above the airport’s 1991–2020 normal of 273 mm; the periods differ and the airport sits a little lower on the valley floor. Snowfall, frost dates and cloud hours are airport normals. Köppen BSk is close to a boundary: the grid total falls only just below the semi-arid threshold, while the airport is clearly inside it. Hardiness zone 6b is the official Canadian zone for Kamloops (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night (−22 °C) alone would give 6a on the US scale. Soil ratings, risk levels, access and cost scores are editorial. Smoke days, the Juniper Ridge fire, the 1972 flood, slope failures, vacancy and projections rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "The Pacific Climate Impacts Consortium’s summary for the wider Thompson-Okanagan region has the 2050s about 1.8 °C warmer than 1961–1990, within a range of 1.1 to 2.7 °C. Its median has about 9% less summer and 7% more winter precipitation, changes it calls modest beside past variability. These are regional figures, not a projection for the Kamloops valley floor.",
    "outlook2100": "By the 2080s the same summary has the region about 2.7 °C warmer than 1961–1990, within a range of 1.6 to 4.4 °C. Its seasonal rain and snow figures for that decade could not be confirmed, so none are given. More heat alone would dry out grassland and forest sooner in July and August.",
@@ -891,6 +897,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Creek",
     "quote": "boarded the tender of a westbound CP passenger train at Ducks",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Kamloops is in Canadian hardiness zone 6b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Kamloops | 5b | 6b | 58 | 65",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1043,6 +1057,30 @@
     "was": "Hardiness zone 6a is an estimate from",
     "now": "Hardiness zone 6a is an estimate on the US scale from",
     "why": "Same label."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Kamloops zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Kamloops zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s own rating.",
+    "now": "Natural Resources Canada places Kamloops in hardiness zone 6b (1991–2020), but the coldest night of an average year, near −22 °C, is 6a on the US scale, so choose the hardier plant when a label gives US zones.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kamloops zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate on the US scale from the grid’s coldest night (−22 °C), not a reading of Canada’s official map.",
+    "now": "Hardiness zone 6b is the official Canadian zone for Kamloops (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night (−22 °C) alone would give 6a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kamloops zone 6b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

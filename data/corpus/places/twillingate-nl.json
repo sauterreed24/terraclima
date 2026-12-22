@@ -69,18 +69,18 @@
     125
    ],
    "snowCm": [
-    100,
-    85,
-    70,
-    30,
-    5,
+    63.8,
+    71.9,
+    53.3,
+    30.8,
+    5.6,
+    0.4,
     0,
     0,
     0,
-    0,
-    10,
-    55,
-    90
+    3.9,
+    17.4,
+    53.4
    ],
    "humidity": [
     80,
@@ -516,17 +516,24 @@
     "url": "https://nlhealthservices.ca/news/updated-temporary-virtual-er-at-notre-dame-bay-memorial-health-centre/"
    },
    {
-    "label": "PlantMaps — Twillingate climate data, zone 5a (search result)",
-    "kind": "other",
-    "url": "https://www.plantmaps.com/en/clim/f/ca/newfoundland-and-labrador/twillingate/climate-data"
-   },
-   {
     "label": "Wikimedia Commons — hero photo, Back Harbour, Twillingate",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Lonely_Road_-_Back_Harbour_-_Twillingate_-_Newfoundlad.JPG"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Twillingate is zone 5a for 1991–2020 and was 4b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "ECCC — Monthly data, Twillingate (8404000), 1960; the same page serves each year",
+    "kind": "eccc",
+    "note": "Station at an elevation of 4.9 m. Monthly snowfall means were worked out for this profile from 15 complete years, 1952–1966: about 300 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=8404000&StartYear=1840&EndYear=2026&Year=1960&Month=1&Day=1"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Twillingate weather station 3 km away, which agrees within 0.7 °C on average for temperature and 11% for precipitation. Figures called station normals are Environment and Climate Change Canada's for 1991–2020. That station stands about 90 m up on an exposed headland, so its May and July afternoons run about 1.4 °C cooler than the grid at the town, its frosts are similar (the frost medians rest on 12 years, 2005–2019), and its coldest nights are less severe. The climate code is Dfb, close to the Dfc boundary: June averages about 11.2 °C in the grid but only 10.2 °C at the station, against a threshold of 10 °C. No 1991–2020 snowfall normal is published for Twillingate, so the monthly snowfall bars are an older editorial estimate; Gander's 443 cm a year is the nearest measured figure found. No fog count for the town was found either. The hardiness zone, 5a, comes from a third-party listing (search result), because the federal Canadian map could not be opened; the coldest nights alone would suggest a warmer zone. Soil pH, housing-cost score, risk levels and other scores are editors' estimates. The 2017 ice, soil depth, hospital closure and winery details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Twillingate weather station 3 km away, which agrees within 0.7 °C on average for temperature and 11% for precipitation. Figures called station normals are Environment and Climate Change Canada's for 1991–2020. That station stands about 90 m up on an exposed headland, so its May and July afternoons run about 1.4 °C cooler than the grid at the town, its frosts are similar (the frost medians rest on 12 years, 2005–2019), and its coldest nights are less severe. The climate code is Dfb, close to the Dfc boundary: June averages about 11.2 °C in the grid but only 10.2 °C at the station, against a threshold of 10 °C. No 1991–2020 snowfall normal is published for Twillingate. The monthly snowfall is a mean worked out for this profile from ECCC's monthly data for the old station close to sea level, in 15 complete years, 1952–1966, about 300 cm a year; it is a measured local series but an old one, so recent winters may differ. Gander, inland, averages about 443 cm (1991–2020). No fog count for the town was found either. Hardiness zone 5a is the official Canadian zone for Twillingate (1991–2020), from Natural Resources Canada's municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid's coldest night alone, about −19.6 °C, would give 6b on the US scale. Soil pH, housing-cost score, risk levels and other scores are editors' estimates. The 2017 ice, soil depth, hospital closure and winery details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "The record already leans warmer: in 1996–2025, June–August afternoons ran about 0.6 °C warmer and January nights about 0.8 °C warmer than in 1991–2020. No downscaled projection for Twillingate is used here, and how the Labrador Current will respond is left open.",
    "outlook2100": "Coastal flooding is expected to increase in many parts of Canada as sea level rises, by an amount that depends on whether the land is rising or sinking. Low harbour frontage and causeways are the places to watch at Twillingate. No local sea-level figure was found.",
@@ -575,7 +582,7 @@
     "id": "snow-ice",
     "title": "Snow, pack ice and icebergs",
     "paragraphs": [
-     "Snow lies on the ground for about 157 days in an average year of the gridded record. No recent monthly snowfall normal is published for Twillingate; Gander, inland, averages about 443 cm a year. Depth at the Twillingate station has reached 120 cm more than once, in March 2014 and again in March 2017, and it still measured 119 cm on 2 April 2017.",
+     "Snow lies on the ground for about 157 days in an average year of the gridded record. The old Twillingate station, close to sea level, averaged about 300 cm of snowfall a year in 1952–1966, and no recent normal is published for the town; Gander, inland, averages about 443 cm a year. Depth at the Twillingate station has reached 120 cm more than once, in March 2014 and again in March 2017, and it still measured 119 cm on 2 April 2017.",
      "Sea ice and icebergs are different things. Pack ice is frozen sea, pushed south in late winter and spring; icebergs are pieces of Greenland's glaciers and are most common here in late May and early June. Both vary greatly from year to year. In April 2017 kilometres of pack ice lay outside the harbour and kept some crab boats in port, according to a newspaper report seen only as a search result."
     ]
    }
@@ -932,6 +939,22 @@
     "sourceUrl": "https://www.gov.nl.ca/iet/mines-geoscience-reports-maps-docs-open-file-002E-1989/",
     "quote": "most of the samples were taken from thin (<0.5 m) B, B/C and C-horizon soils overlying bedrock",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Twillingate is in Canadian hardiness zone 5a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Newfoundland & Labrador | Twillingate | 4b | 5a | 46 | 53",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Twillingate measured 213.0 cm of snowfall in 1960, one of the 15 years averaged",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=8404000&StartYear=1840&EndYear=2026&Year=1960&Month=1&Day=1",
+    "quote": "Sum 543.4 213.0 756.4",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1030,6 +1053,30 @@
     "was": "(none)",
     "now": "5a",
     "why": "Same zone as place.climate, so the two fields agree."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 5a, comes from a third-party listing (search result), because the federal Canadian map could not be opened; the coldest nights alone would suggest a warmer zone.",
+    "now": "Hardiness zone 5a is the official Canadian zone for Twillingate (1991–2020), from Natural Resources Canada's municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid's coldest night alone, about −19.6 °C, would give 6b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Twillingate zone 5a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No 1991–2020 snowfall normal is published for Twillingate, so the monthly snowfall bars are an older editorial estimate; Gander's 443 cm a year is the nearest measured figure found.",
+    "now": "No 1991–2020 snowfall normal is published for Twillingate. The monthly snowfall is a mean worked out for this profile from ECCC's monthly data for the old station close to sea level, in 15 complete years, 1952–1966, about 300 cm a year; it is a measured local series but an old one, so recent winters may differ. Gander, inland, averages about 443 cm (1991–2020).",
+    "why": "A measured town series was found: ECCC monthly data for Twillingate (8404000)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "No recent monthly snowfall normal is published for Twillingate; Gander, inland, averages about 443 cm a year.",
+    "now": "The old Twillingate station, close to sea level, averaged about 300 cm of snowfall a year in 1952–1966, and no recent normal is published for the town; Gander, inland, averages about 443 cm a year.",
+    "why": "A measured town series was found: ECCC monthly data for Twillingate (8404000)."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[100, 85, 70, 30, 5, 0, 0, 0, 0, 10, 55, 90]",
+    "now": "[63.8, 71.9, 53.3, 30.8, 5.6, 0.4, 0, 0, 0, 3.9, 17.4, 53.4]",
+    "why": "The old series had no source. Means of ECCC monthly data for Twillingate (8404000), the 15 complete years 1952–1966, sum to about 300 cm."
    }
   ],
   "removed": [
@@ -1047,6 +1094,11 @@
     "field": "place.liveSignals.note",
     "claim": "Summer rentals may tighten supply",
     "why": "Housing-cost speculation with no source."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "PlantMaps — Twillingate climate data, zone 5a (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

@@ -151,7 +151,7 @@
     "Leafy cool-season crops in July and August heat"
    ],
    "orchard": "The first commercial orchard dates from 1907, with cherries, apricots, nectarines, peaches, plums, pears and apples, and irrigation water reached the west bench in 1927. Many orchards have since become vineyards. Heat is reliable, but winter is not: the cold of December 2022 and January 2024 hurt vines, and in 2024 it hurt stone fruit across the Okanagan too.",
-   "homeGarden": "The grid gives about 176 frost-free days and roughly 1,530 growing degree days (base 10 °C), enough for tomatoes, peppers and melons if they are watered. At the town’s station the median last frost falls on 22 April and the first on 12 October (1991–2020 normals, from 11 years of data). Hardiness zone 7a is an estimate on the US scale, not a reading of Canada’s own map, from the coldest night of an average year, about −16.5 °C."
+   "homeGarden": "The grid gives about 176 frost-free days and roughly 1,530 growing degree days (base 10 °C), enough for tomatoes, peppers and melons if they are watered. At the town’s station the median last frost falls on 22 April and the first on 12 October (1991–2020 normals, from 11 years of data). Natural Resources Canada places Osoyoos in hardiness zone 7a (1991–2020), and the coldest night of an average year is about −16.5 °C."
   },
   "risks": {
    "wildfire": {
@@ -617,9 +617,15 @@
     "label": "Wikimedia Commons — File:Osoyoos BC 2008.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Osoyoos_BC_2008.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Osoyoos is zone 7a for 1991–2020 and was 6b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Osoyoos station (2 km away) within 0.4 °C in temperature and 8% in precipitation over 35 overlapping years. Summer rain is the weak spot: the grid gives about 16 mm for July where the station’s 1991–2020 normal is about 33 mm, a normal drawn from a gauge record with many gaps and a different span of years. Köppen BSk is close to a boundary, because 326 mm sits only a little under the dry-climate limit of about 347 mm for this temperature and seasonality. Snowfall is a 1981–2010 normal from Osoyoos West, whose data there end in 2007; no 1991–2020 snowfall normal exists here. The zone 7a rating is an estimate on the US scale from the coldest night of an average year, not the federal Canadian zone. Soil values, risk levels, cost pressure and scores are editorial. Fire size aside, the 2021 evacuation details, the 2018 flood, smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Osoyoos station (2 km away) within 0.4 °C in temperature and 8% in precipitation over 35 overlapping years. Summer rain is the weak spot: the grid gives about 16 mm for July where the station’s 1991–2020 normal is about 33 mm, a normal drawn from a gauge record with many gaps and a different span of years. Köppen BSk is close to a boundary, because 326 mm sits only a little under the dry-climate limit of about 347 mm for this temperature and seasonality. Snowfall is a 1981–2010 normal from Osoyoos West, whose data there end in 2007; no 1991–2020 snowfall normal exists here. Hardiness zone 7a is the official Canadian zone for Osoyoos (1991–2020), from Natural Resources Canada’s municipality lookup. Soil values, risk levels, cost pressure and scores are editorial. Fire size aside, the 2021 evacuation details, the 2018 flood, smoke-warning counts, the 2024 crop losses and the 2016 rockfall rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Canada’s land warmed by about 1.7 °C between 1948 and 2016, and a 2015 study expects the number of days on which fires spread in Canada to rise by 35 to 400% by 2050. Here that points to longer, hotter summers with more irrigation demand. No downscaled projection for Osoyoos is used.",
    "outlook2100": "No local end-of-century projection was opened for this profile. If warming continues, the likely direction is more days above 35 °C, more pressure on lake and canal water, and a longer growing season that still carries the risk of a sudden winter freeze.",
@@ -670,7 +676,7 @@
     "id": "osoyoos-wine-bench",
     "title": "Ripening heat, killing cold",
     "paragraphs": [
-     "Growers come for the heat. The grid gives about 1,530 growing degree days (base 10 °C) against about 1,415 at Penticton, and Okanagan growers plant Merlot, Cabernet Sauvignon and Syrah as well as whites. The Osoyoos Indian Band planted an early commercial vineyard of European grape varieties in the 1970s, and its leased land now supplies about 40% of the wine grapes used in the Okanagan.",
+     "Growers come for the heat. The grid gives about 1,530 growing degree days (base 10 °C), roughly 8% more than at Penticton, and Okanagan growers plant Merlot, Cabernet Sauvignon and Syrah as well as whites. The Osoyoos Indian Band planted an early commercial vineyard of European grape varieties in the 1970s, and its leased land now supplies about 40% of the wine grapes used in the Okanagan.",
      "Winter sets the limit. The town’s station fell to −21.8 °C on 22 December 2022 and to −22.3 °C on 13 January 2024. After the second freeze the industry projected losing almost the whole British Columbia grape crop for the year, and growers across the Okanagan reported heavy losses of peaches, apricots and nectarines. Apples came through better.",
      "Site choice helps on ordinary frosty nights, since cold air drains off slopes and settles low. How large that difference is on any one bench has not been measured for this profile, so a grower should ask for on-site records rather than rely on the town’s averages, which come from a single station near the lake."
     ]
@@ -946,6 +952,14 @@
     "sourceUrl": "https://www.cbc.ca/lite/story/1.7249339",
     "quote": "stone fruit trees suffered significant damage, especially peaches, apricots and nectarines",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Osoyoos is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Osoyoos | 6b | 7a | 67 | 71",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1098,6 +1112,24 @@
     "was": "The zone 7a rating is an estimate from the coldest night of an average year.",
     "now": "The zone 7a rating is an estimate on the US scale from the coldest night of an average year, not the federal Canadian zone.",
     "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Hardiness zone 7a is an estimate on the US scale, not a reading of Canada’s own map, from the coldest night of an average year, about −16.5 °C.",
+    "now": "Natural Resources Canada places Osoyoos in hardiness zone 7a (1991–2020), and the coldest night of an average year is about −16.5 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Osoyoos zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The zone 7a rating is an estimate on the US scale from the coldest night of an average year, not the federal Canadian zone.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Osoyoos (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Osoyoos zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "about 1,530 growing degree days (base 10 °C) against about 1,415 at Penticton, and",
+    "now": "about 1,530 growing degree days (base 10 °C), roughly 8% more than at Penticton, and",
+    "why": "The unit converter rescales only figures attached to “growing degree days”, so the second figure stayed in the metric base. 1,530 / 1,415 = 1.08."
    }
   ],
   "removed": [

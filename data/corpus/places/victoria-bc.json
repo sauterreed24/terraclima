@@ -114,7 +114,7 @@
    "annualPrecipMm": 809,
    "frostFreeDays": 240,
    "gdd10": 1150,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "chillHours": 1600,
    "diurnalSummerC": 10,
    "diurnalWinterC": 6
@@ -131,7 +131,7 @@
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "growsWell": [
     "Cool-climate wine grapes such as Pinot Gris, Pinot Noir and Ortega on the Saanich Peninsula",
     "Apples and pears",
@@ -147,7 +147,7 @@
     "Citrus outdoors in winter without protection"
    ],
    "orchard": "The Saanich Peninsula is described as Vancouver Island’s second wine district after the Cowichan Valley, with vineyards close to the sea and early-ripening varieties such as Ortega and Pinot Gris. Summer heat is the limit: the record gives only about 855 growing degree days (base 10 °C) a year.",
-   "homeGarden": "The city’s frost-free season averages about 305 days in the grid record, but at the airport the average last spring frost falls on 4 April and the first autumn frost on 4 November (1991–2020 normals, from 18 years of record). Water is the bigger limit, since June to August brings only about 49 mm of rain. Natural Resources Canada’s 2025 map puts Victoria in its zone 9a; the zone shown here is a cautious estimate on the US scale."
+   "homeGarden": "The city’s frost-free season averages about 305 days in the grid record, but at the airport the average last spring frost falls on 4 April and the first autumn frost on 4 November (1991–2020 normals, from 18 years of record). Water is the bigger limit, since June to August brings only about 49 mm of rain. Natural Resources Canada places Victoria in hardiness zone 9a (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -684,11 +684,6 @@
     "url": "https://sis.agr.gc.ca/cansis/soils/bc/SAC/mot~~/A/description.html"
    },
    {
-    "label": "Natural Resources Canada — plant hardiness zone update, 2025: Victoria 9A (search result)",
-    "kind": "other",
-    "url": "https://natural-resources.canada.ca/stories/simply-science/zone-canada-s-plant-hardiness-zone-maps-website-get-update"
-   },
-   {
     "label": "Times Colonist — vineyards on the Saanich Peninsula (search result)",
     "kind": "other",
     "url": "https://www.pressreader.com/canada/times-colonist/20180816/282351155616517"
@@ -752,9 +747,15 @@
     "label": "Campbell River Mirror — southern Vancouver Island projections: heat waves and extreme rain (search result)",
     "kind": "other",
     "url": "https://www.campbellrivermirror.com/news/southern-vancouver-island-projecting-worse-heat-waves-more-extreme-rain-7337182"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Victoria is zone 9a for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and are not corrected to a station. For temperature they agree closely with Gonzales Heights. For precipitation the grid (about 755 mm) sits between Gonzales (about 675 mm, from 23 years of record) and the airport (about 901 mm), which differs from the grid by about 16 percent, because rain increases from the southern shore toward the airport. Snowfall by month is the airport’s 1991–2020 normal; Gonzales publishes none, and the city probably gets less. The pH range, risk levels and scores are editorial. The hardiness zone is an estimate on the US scale. The climate projections, tsunami times, coastal and earthquake studies, water-restriction rules, bluff erosion, housing figures, vineyard details and the 1858 passenger counts rest on search results rather than opened pages; in the December 2026 check, only the climate projections and the housing, doctor and Mount Jack fire items among these could be searched again.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and are not corrected to a station. For temperature they agree closely with Gonzales Heights. For precipitation the grid (about 755 mm) sits between Gonzales (about 675 mm, from 23 years of record) and the airport (about 901 mm), which differs from the grid by about 16 percent, because rain increases from the southern shore toward the airport. Snowfall by month is the airport’s 1991–2020 normal; Gonzales publishes none, and the city probably gets less. The pH range, risk levels and scores are editorial. Hardiness zone 9a is the official Canadian zone for Victoria (1991–2020), from Natural Resources Canada’s municipality lookup. The climate projections, tsunami times, coastal and earthquake studies, water-restriction rules, bluff erosion, housing figures, vineyard details and the 1858 passenger counts rest on search results rather than opened pages; in the December 2026 check, only the climate projections and the housing, doctor and Mount Jack fire items among these could be searched again.",
   "climateChange": {
    "outlook2050": "The regional report of April 2024 projects days above 25 °C rising from about 10 a year to about 32 by the 2050s across the Capital Region, with less summer rain and more dry days. It expects total precipitation to rise by about 4 percent, with the gain in the colder months.",
    "outlook2100": "By the 2080s, if emissions stay high, the same report projects about 11 percent more precipitation a year and longer heat waves, approaching nine days or more at a stretch. More winter rain does not remove the summer shortage, so storage at Sooke Lake is likely to matter more over time.",
@@ -1187,6 +1188,14 @@
     "sourceUrl": "https://www.campbellrivermirror.com/news/southern-vancouver-island-projecting-worse-heat-waves-more-extreme-rain-7337182",
     "quote": "annual precipitation rising about four per cent by 2050 and 11 per cent by the 2080s",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Victoria is in Canadian hardiness zone 9a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Victoria | 7b | 9a | 78 | 90",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1273,6 +1282,30 @@
     "was": "\"high\"",
     "now": "\"moderate\"",
     "why": "The climate record has no reviewed station match"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Natural Resources Canada’s 2025 map puts Victoria in its zone 9a; the zone shown here is a cautious estimate on the US scale.",
+    "now": "Natural Resources Canada places Victoria in hardiness zone 9a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the US scale.",
+    "now": "Hardiness zone 9a is the official Canadian zone for Victoria (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1295,6 +1328,11 @@
     "field": "profile.climateChange.keyShifts",
     "claim": "“No local percentage was found”, “in the editor’s reading”",
     "why": "Text about how the profile was made does not belong outside the confidence notes"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Natural Resources Canada — plant hardiness zone update, 2025: Victoria 9A (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

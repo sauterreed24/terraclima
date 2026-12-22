@@ -98,7 +98,7 @@
    ],
    "annualPrecipMm": 823,
    "frostFreeDays": 230,
-   "hardinessZone": "8b"
+   "hardinessZone": "9a"
   },
   "soil": {
    "texture": "Sandy loam as a working estimate; shallow over rock on ridges, deeper in the valleys",
@@ -127,9 +127,9 @@
     "Heat-loving vegetables: about 1,040 growing degree days (base 10 °C) is a modest total",
     "Unfenced gardens, since deer are overabundant across the Gulf Islands"
    ],
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "orchard": "Orchards were among the first things settlers planted. Parks Canada calls the Gulf Islands British Columbia’s one-time top apple-producing region, and apples, pears, cherries, plums and quince still stand in the heritage orchards of the national park reserve. The islands are also a recognised wine region, and olives have been planted on Salt Spring since the mid-1990s; treat them as a gamble, because recorded lows of −12.5 °C and −17.5 °C are far colder than the average winter suggests.",
-   "homeGarden": "Near the harbour, about 256 frost-free days give a long season for greens, peas, potatoes and berries, with little frost outside winter. Only about 68 mm of rain falls from June to August, so plan storage or a reliable well before planting. Inland, ask about frost: the Cusheon Lake station’s frost-free period averaged 169 days in the 1981–2010 normals. Zone 8b is a cautious estimate on the US scale, not a reading of Canada’s own hardiness map."
+   "homeGarden": "Near the harbour, about 256 frost-free days give a long season for greens, peas, potatoes and berries, with little frost outside winter. Only about 68 mm of rain falls from June to August, so plan storage or a reliable well before planting. Inland, ask about frost: the Cusheon Lake station’s frost-free period averaged 169 days in the 1981–2010 normals. Natural Resources Canada places Ganges, at the harbour, in hardiness zone 9a (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -521,9 +521,15 @@
     "label": "Wikimedia Commons — File:Saltspring Island.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Saltspring_Island.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Ganges is zone 9a for 1991–2020 and was 8a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Ganges, checked against the St. Mary Lake station 4.9 km away: temperatures agree within 0.5 °C and precipitation within 2 percent, so no correction was applied. Snowfall, frost dates and the contrast between St. Mary Lake and Cusheon Lake come from Environment Canada’s 1981–2010 normals; the two stations cover different years within that period (1981–2007 and 1981–2001), which could account for part of the gap. Frost-pocket behaviour elsewhere on the island is inferred. Zone 8b is a deliberately cautious estimate on the US scale, not the federal Canadian zone: the grid’s coldest night of an average year, −5.8 °C, would fit 9a, while recorded lows reach −17.5 °C. Soil texture and pH, risk levels, costs and scores are editorial. The windstorm, flood, water-district, wildfire and climate-projection details rest on search results, not opened pages; confirm water connections with the district before buying.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Ganges, checked against the St. Mary Lake station 4.9 km away: temperatures agree within 0.5 °C and precipitation within 2 percent, so no correction was applied. Snowfall, frost dates and the contrast between St. Mary Lake and Cusheon Lake come from Environment Canada’s 1981–2010 normals; the two stations cover different years within that period (1981–2007 and 1981–2001), which could account for part of the gap. Frost-pocket behaviour elsewhere on the island is inferred. Hardiness zone 9a is the official Canadian zone for Ganges (1991–2020), from Natural Resources Canada’s municipality lookup. It describes typical years by the harbour; recorded lows on the island reach −17.5 °C. Soil texture and pH, risk levels, costs and scores are editorial. The windstorm, flood, water-district, wildfire and climate-projection details rest on search results, not opened pages; confirm water connections with the district before buying.",
   "climateChange": {
    "outlook2050": "The Capital Regional District’s 2017 projections, which cover the Southern Gulf Islands, point to an annual average about 3 °C warmer by the 2050s, with about 5 percent more precipitation over the year, under a business-as-usual emissions scenario. A 2024 update expects about 25 percent more winter rain and about 15 percent less summer rain by the 2050s, and a one-in-20-year hottest day of 36 °C instead of 32 °C.",
    "outlook2100": "The 2017 report puts the increase in annual precipitation at about 12 percent by the 2080s, with autumn gaining most. For an island supplied by lakes and wells, that means more water in the season that already has plenty and longer demands on storage in the season that has little. No projection made for Salt Spring alone is used here.",
@@ -887,6 +893,14 @@
     "sourceUrl": "https://pacificclimate.org/sites/default/files/publications/ClimateProjectionsCapitalRegion2024.pdf",
     "quote": "total rainfall in the winter increases by 25%, while total snowfall drops by nearly 60%",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Ganges is in Canadian hardiness zone 9a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Ganges | 8a | 9a | 82 | 92",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1015,6 +1029,30 @@
     "was": "Zone 8b is an estimate: the grid’s",
     "now": "Zone 8b is a deliberately cautious estimate on the US scale, not the federal Canadian zone: the grid’s",
     "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 8b is a cautious estimate on the US scale, not a reading of Canada’s own hardiness map.",
+    "now": "Natural Resources Canada places Ganges, at the harbour, in hardiness zone 9a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 8b is a deliberately cautious estimate on the US scale, not the federal Canadian zone: the grid’s coldest night of an average year, −5.8 °C, would fit 9a, while recorded lows reach −17.5 °C.",
+    "now": "Hardiness zone 9a is the official Canadian zone for Ganges (1991–2020), from Natural Resources Canada’s municipality lookup. It describes typical years by the harbour; recorded lows on the island reach −17.5 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

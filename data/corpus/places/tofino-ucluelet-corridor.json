@@ -85,7 +85,7 @@
    ],
    "annualPrecipMm": 3532,
    "frostFreeDays": 320,
-   "hardinessZone": "8b"
+   "hardinessZone": "7b"
   },
   "soil": {
    "texture": "Acidic organic layer over leached rainforest mineral soil, with bog on flat ground and glacial gravel on the Kennedy Flats (editor’s estimate for the town)",
@@ -99,7 +99,7 @@
   },
   "growability": {
    "score": 44,
-   "hardinessZone": "8b",
+   "hardinessZone": "7b",
    "growsWell": [
     "Kale, cabbage and other brassicas",
     "Lettuce, spinach and chard",
@@ -114,7 +114,7 @@
     "Anything that rots in saturated, acidic ground from October to March",
     "Tender plants in April, when the station’s median last frost falls in mid-month"
    ],
-   "orchard": "This is poor country for fruit that needs heat. The grid gives only about 613 growing degree days (base 10 °C) a year, about three-quarters of Qualicum Beach’s 825 on the sheltered side of the island, and rain falls in every month.",
+   "orchard": "This is poor country for fruit that needs heat. The grid gives only about 613 growing degree days (base 10 °C) a year, about three-quarters of the total at Qualicum Beach on the sheltered side of the island, and rain falls in every month.",
    "homeGarden": "The season is long but cool: about 240 frost-free days in the grid, with summer nights near 11 °C. Leafy greens, peas and brassicas suit it. At the Kennedy Camp station the median last frost of 1991–2020 fell on 16 April and the first on 1 November. Raise the beds for the winter rain and store water for summer, when the District has restricted its use."
   },
   "risks": {
@@ -575,9 +575,15 @@
     "label": "Wikimedia Commons — File:Islands on the wild pacific trail.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Islands_on_the_wild_pacific_trail.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Ucluelet is zone 7b for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Ucluelet Kennedy Camp, 1.4 km away (34 overlapping years); the validation is rated high and no correction was needed. The station’s 1981–2010 normals are about 9 percent wetter (3,351 mm) and rest on 19 to 27 years of data; the 1991–2020 page returned no figures for it. It also counts more frost, about 41 nights below 0 °C a year in 1991–2020 against 27 in the grid. Station records, monthly totals and frost dates are the editor’s reading of the daily file. The hardiness zone, 8b, is a cautious estimate on the US scale, not a reading of the federal Canadian map, since the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) fall in the 9a range. Fog and smoke counts are the editor’s tally of the airport’s hourly daytime reports for July to September of 1998–2013. Soil texture and pH are estimates, risk levels and scores are editorial, and the water, tsunami-planning, flood-study, short-term rental, sea-level and 2020 and 2023 road-closure details rest on search results and not on opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Ucluelet Kennedy Camp, 1.4 km away (34 overlapping years); the validation is rated high and no correction was needed. The station’s 1981–2010 normals are about 9 percent wetter (3,351 mm) and rest on 19 to 27 years of data; the 1991–2020 page returned no figures for it. It also counts more frost, about 41 nights below 0 °C a year in 1991–2020 against 27 in the grid. Station records, monthly totals and frost dates are the editor’s reading of the daily file. Hardiness zone 7b is the official Canadian zone for Ucluelet (1991–2020), from Natural Resources Canada’s municipality lookup. Its index also weighs summer warmth, rain, snow and wind, and cool summers pull it down; the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) would be 9a on the US scale. Fog and smoke counts are the editor’s tally of the airport’s hourly daytime reports for July to September of 1998–2013. Soil texture and pH are estimates, risk levels and scores are editorial, and the water, tsunami-planning, flood-study, short-term rental, sea-level and 2020 and 2023 road-closure details rest on search results and not on opened pages.",
   "climateChange": {
    "outlook2050": "No projection made for Ucluelet is used here. In the grid record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 and the year’s rain was about 2.3 percent lower, both small changes. The pressing question is water in late summer, when the aquifer drops and visitor numbers are high.",
    "outlook2100": "The District’s 2020 flood study follows provincial guidance to plan for 1 m of sea-level rise by 2100. The gauge at Tofino fell by about 12.4 cm per century over 1910–2014 because the land is rising, which delays the effect here but does not cancel it if the ocean rises faster. A great earthquake could lower the coast by 1 to 2 m at once.",
@@ -974,6 +980,14 @@
     "sourceUrl": "https://amp.cbc.ca/news/canada/british-columbia/tofino-ucluelet-highway-4-road-construction-rock-blasting-1.5437531",
     "quote": "Tofino, Ucluelet cut off after rock-blasting mishap shuts down highway",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Ucluelet is in Canadian hardiness zone 7b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Ucluelet | 7b | 7b | 78 | 75",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1114,6 +1128,30 @@
     "was": "78",
     "now": "70",
     "why": "The text describes one road closed three times since 2020, wells that run low, storms and a tsunami hazard; 78 was also above Tofino’s 70 on the same road."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Ucluelet zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Ucluelet zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 8b, is a cautious estimate on the US scale, not a reading of the federal Canadian map, since the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) fall in the 9a range.",
+    "now": "Hardiness zone 7b is the official Canadian zone for Ucluelet (1991–2020), from Natural Resources Canada’s municipality lookup. Its index also weighs summer warmth, rain, snow and wind, and cool summers pull it down; the average coldest nights of both the grid (−4.5 °C) and the station (−6.0 °C) would be 9a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Ucluelet zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "about three-quarters of Qualicum Beach’s 825 on the sheltered side of the island",
+    "now": "about three-quarters of the total at Qualicum Beach on the sheltered side of the island",
+    "why": "The detached 825 was not rescaled by the unit converter."
    }
   ],
   "removed": [

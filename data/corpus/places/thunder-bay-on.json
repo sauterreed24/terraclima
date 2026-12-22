@@ -111,7 +111,7 @@
     "Melons, peppers and field tomatoes without a head start indoors or cover"
    ],
    "orchard": "Tender fruit is a poor bet: the coldest night of an average year is near −34 °C, and the last airport freeze often comes around the start of June. Only the hardiest apples and berries make sense, on sites with free air drainage; that advice is the editor’s, drawn from the temperature record rather than from local orchard trials.",
-   "homeGarden": "Plan for about 120 frost-free days and about 763 growing degree days (base 10 °C). Potatoes, peas, cabbage and greens fit that season; tomatoes and squash need transplants and frost cloth. A garden close to the lake should escape frost longer than one near the airport, though how much longer on a given street has not been measured. The 3b hardiness zone is an estimate from a third-party map of Canada; by the US method it is close to 4a."
+   "homeGarden": "Plan for about 120 frost-free days and about 763 growing degree days (base 10 °C). Potatoes, peas, cabbage and greens fit that season; tomatoes and squash need transplants and frost cloth. A garden close to the lake should escape frost longer than one near the airport, though how much longer on a given street has not been measured. Natural Resources Canada places Thunder Bay in hardiness zone 3b (1991–2020), while winter lows alone would be 4a on the US scale."
   },
   "risks": {
    "wildfire": {
@@ -551,12 +551,13 @@
     "url": "https://commons.wikimedia.org/wiki/File:Sleeping_Giant_Provincial_Park_Cliffs_-_Amethyst_Harbour_-_Ontario_-_Canada_in_Autumn.jpg"
    },
    {
-    "label": "Plantmaps — Thunder Bay climate data, zone 3b (search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "url": "https://www.plantmaps.com/en/clim/c/ca/ontario/thunder-bay/climate-data"
+    "note": "Thunder Bay is zone 3b for 1991–2020 and was 3a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Thunder Bay CS station at the airport (6 km away, 20 overlapping years); the validation is rated high. The lake contrasts are the editor’s own comparison of daily station records on matching days, and the frost-season comparison rests on only six years with near-complete data at both stations. The 1991–2020 ECCC normals give no snowfall, so monthly snowfall is the airport’s 1981–2010 normal as listed on Wikipedia, about 163 cm a year; the station’s daily record is complete only for 1981–1992, which averages about 173 cm. The Köppen code Dfb follows from four months averaging above 10 °C, with September the fourth at about 12.8 °C. Hardiness 3b is an estimate from a third-party map of Canada, near the edge of 4a by the US method, as the coldest night of an average year is about −33.8 °C. Soil pH, risk levels, costs and scores are editorial. The effects of the 2012 flood, the 2025 smoke, evacuee numbers, field crops and the local projections rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Thunder Bay CS station at the airport (6 km away, 20 overlapping years); the validation is rated high. The lake contrasts are the editor’s own comparison of daily station records on matching days, and the frost-season comparison rests on only six years with near-complete data at both stations. The 1991–2020 ECCC normals give no snowfall, so monthly snowfall is the airport’s 1981–2010 normal as listed on Wikipedia, about 163 cm a year; the station’s daily record is complete only for 1981–1992, which averages about 173 cm. The Köppen code Dfb follows from four months averaging above 10 °C, with September the fourth at about 12.8 °C. Hardiness zone 3b is the official Canadian zone for Thunder Bay (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year, about −33.8 °C, would give 4a on the US scale. Soil pH, risk levels, costs and scores are editorial. The effects of the 2012 flood, the 2025 smoke, evacuee numbers, field crops and the local projections rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "The City of Thunder Bay’s climate adaptation page cites projections that the yearly average could rise 2.7 °C by 2050. The page appears to date from before 2015, so newer modelling may differ. That would mean fewer nights below −30 °C, but not an end to them, and more winter precipitation falling as rain. Those two effects are the editor’s reading; the page was seen only as a search result.",
    "outlook2100": "The same city page says the average could rise 4.6 °C by 2080. How the lake would answer is uncertain. One study found it warming faster than the air around it, and suggested it could be routinely ice-free by 2040, yet it reached about 95% ice cover in 2019.",
@@ -948,6 +949,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Kakabeka_Falls",
     "quote": "going into the gorge below the falls is prohibited",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Thunder Bay is in Canadian hardiness zone 3b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Thunder Bay | 3a | 3b | 30 | 36",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1034,6 +1043,18 @@
     "was": "Hardiness 3b is an estimate near the edge of 4a, as",
     "now": "Hardiness 3b is an estimate from a third-party map of Canada, near the edge of 4a by the US method, as",
     "why": "The basis of the zone is now stated."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 3b hardiness zone is an estimate from a third-party map of Canada; by the US method it is close to 4a.",
+    "now": "Natural Resources Canada places Thunder Bay in hardiness zone 3b (1991–2020), while winter lows alone would be 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Thunder Bay zone 3b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 3b is an estimate from a third-party map of Canada, near the edge of 4a by the US method, as the coldest night of an average year is about −33.8 °C.",
+    "now": "Hardiness zone 3b is the official Canadian zone for Thunder Bay (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year, about −33.8 °C, would give 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Thunder Bay zone 3b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1041,6 +1062,11 @@
     "field": "place.growability.tricky",
     "claim": "Winter canola, which did not survive trials at the local research station",
     "why": "A repeat search found crop trials at the station but nothing on winter canola failing."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Plantmaps — Thunder Bay climate data, zone 3b (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

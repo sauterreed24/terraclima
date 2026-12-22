@@ -97,7 +97,7 @@
    ],
    "annualPrecipMm": 1086,
    "frostFreeDays": 120,
-   "hardinessZone": "4a"
+   "hardinessZone": "4b"
   },
   "soil": {
    "texture": "Thin, stony soils on Appalachian slopes, with deeper ground in the river valleys (editor’s estimate)",
@@ -111,7 +111,7 @@
   },
   "growability": {
    "score": 44,
-   "hardinessZone": "4a",
+   "hardinessZone": "4b",
    "growsWell": [
     "Potatoes, carrots and other root vegetables",
     "Cabbage, peas and leafy greens through the mild summer",
@@ -124,7 +124,7 @@
     "Peaches and other fruit that needs a long, hot summer"
    ],
    "orchard": "This is not an orchard district. Apple trees still stand in the old fields of the fishing families at Grande-Grave, which shows that hardy kinds survive on the bay shore, but about 645 growing degree days (base 10 °C) is too little heat for peaches or most wine grapes.",
-   "homeGarden": "Plan for a short season. The airport’s normals put the average last spring frost on 4 June and the first autumn frost on 17 September, about 104 days, while the smoother grid record gives about 130. Cool-season vegetables suit it, and families in the Anse-au-Griffon valley lived largely on grain, vegetables and cattle around 1900. Two published lists of Quebec hardiness zones put the town in zone 4a."
+   "homeGarden": "Plan for a short season. The airport’s normals put the average last spring frost on 4 June and the first autumn frost on 17 September, about 104 days, while the smoother grid record gives about 130. Cool-season vegetables suit it, and families in the Anse-au-Griffon valley lived largely on grain, vegetables and cattle around 1900. Natural Resources Canada places Gaspé in hardiness zone 4b (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -557,22 +557,18 @@
     "url": "https://newswire.ca/fr/news-releases/une-premiere-pelletee-de-terre-pour-32-logements-sociaux-et-abordables-a-gaspe-834312103.html"
    },
    {
-    "label": "Botanix — Plant hardiness zones in Quebec (Gaspé listed as 4a; search result)",
-    "kind": "other",
-    "url": "https://botanix.com/en/blogs/experts/plant-hardiness-zones-in-quebec"
-   },
-   {
     "label": "Wikimedia Commons — File:Rocher Percé – Percé, QC – (2018-07-19).jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Rocher_Perc%C3%A9_%E2%80%93_Perc%C3%A9,_QC_%E2%80%93_(2018-07-19).jpg"
    },
    {
-    "label": "Passion Jardins — Hardiness zones of Quebec (Gaspé listed as 4a; search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "url": "https://passionjardins.com/en/blog/hardiness-zones-of-quebec"
+    "note": "Gaspé is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Gaspé airport (6.1 km south of the point, 21 overlapping years); the validation is rated high. Snowfall, fog, wind and frost dates are the airport’s ECCC normals for 1991–2020, except that the frost dates use 1991–2012. Elevation: 34 m is the only published figure found, but it is not a height for the town centre. Wikipedia takes its 34.1 m from the climate normals of Gaspé airport, about 6 km south of the town. The 63 m grid cell is the one that covers the town: it averages a square kilometre around the point. The town begins at the waterfront, so the cell probably takes in higher ground behind it. The older 10 m had no source and would suit only the lowest streets. 34 m is kept as a working figure between the two, not a surveyed height. The grid gives about 130 frost-free days and the airport about 104. The periods and methods differ, and the airport lies low in the valley, so gardeners should trust the shorter figure. The Köppen code Dfb rests on four months with means above 10 °C, June to September; September, near 12 °C, is the margin. The hardiness zone, 4a, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare. Soil values, risk levels and scores are editorial. The 2007 flood, the housing details and the 4a zone rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Gaspé airport (6.1 km south of the point, 21 overlapping years); the validation is rated high. Snowfall, fog, wind and frost dates are the airport’s ECCC normals for 1991–2020, except that the frost dates use 1991–2012. Elevation: 34 m is the only published figure found, but it is not a height for the town centre. Wikipedia takes its 34.1 m from the climate normals of Gaspé airport, about 6 km south of the town. The 63 m grid cell is the one that covers the town: it averages a square kilometre around the point. The town begins at the waterfront, so the cell probably takes in higher ground behind it. The older 10 m had no source and would suit only the lowest streets. 34 m is kept as a working figure between the two, not a surveyed height. The grid gives about 130 frost-free days and the airport about 104. The periods and methods differ, and the airport lies low in the valley, so gardeners should trust the shorter figure. The Köppen code Dfb rests on four months with means above 10 °C, June to September; September, near 12 °C, is the margin. Hardiness zone 4b is the official Canadian zone for Gaspé (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s winter lows alone would give 5a on the US scale. Soil values, risk levels and scores are editorial. The 2007 flood and the housing details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Parks Canada expects the tip of the Penouille sand spit, where a service building already had to be moved, to be completely under water by 2050. It also reports that ice often no longer protects the shore before early January, so early-winter storms do more damage. No downscaled projection for Gaspé is used here.",
    "outlook2100": "No figure for the late century was found for the town. Parks Canada describes sea level as rising and sea ice as shrinking, which means the shore road, harbours and low beaches would keep facing storms with less protection. That is a direction, not a forecast.",
@@ -965,6 +961,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Jacques-Cartier",
     "quote": "the highest mountain in the Canadian Appalachians",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Gaspé is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Quebec | Gaspé | 4a | 4b | 42 | 45",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1099,6 +1103,36 @@
     "was": "The large Quebec fires of June 2023 burned far to the west: Chibougamau, which was evacuated, is about 725 km away.",
     "now": "Among the Quebec towns evacuated because of the fires of June 2023 was Chibougamau, about 725 km to the west.",
     "why": "The cited page does not say that all the large fires of that month were far to the west; the sentence now claims only what it shows."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Gaspé zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Gaspé zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Two published lists of Quebec hardiness zones put the town in zone 4a.",
+    "now": "Natural Resources Canada places Gaspé in hardiness zone 4b (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Gaspé zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 4a, comes from two published gardening lists for Quebec. Such lists may define zones by winter lows alone, while the federal Canadian zone uses more variables; the federal lookup page could not be opened to compare.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Gaspé (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s winter lows alone would give 5a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Gaspé zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2007 flood, the housing details and the 4a zone rest on",
+    "now": "The 2007 flood and the housing details rest on",
+    "why": "Natural Resources Canada’s municipality lookup gives Gaspé zone 4b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -1116,6 +1150,16 @@
     "field": "place.risks.flood.note",
     "claim": "The two victims died when their house was carried away",
     "why": "A repeat search confirmed two deaths but not the circumstances."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Botanix — Plant hardiness zones in Quebec (Gaspé listed as 4a; search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Passion Jardins — Hardiness zones of Quebec (Gaspé listed as 4a; search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

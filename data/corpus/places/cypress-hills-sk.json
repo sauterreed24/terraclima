@@ -115,7 +115,7 @@
     "Trees and shrubs not proven through nights near −34 °C"
    ],
    "orchard": "No commercial orchard was found in the sources opened. With about 680 growing degree days (base 10 °C) and a median last frost around 22 May at the park station, only very hardy, early-ripening apples or berry shrubs look realistic, and that is an inference from the frost record.",
-   "homeGarden": "The record gives about 118 frost-free days, but the last frost at the park station has come as late as 10 June and the first as early as 7 September (1996–2025). Low ground is riskier: the older station about 2.2 km northeast, some 75 m lower than the park station, averaged a last frost of 11 June and a first frost of 31 August. Choose fast, cool-season vegetables and keep covers ready. The coldest night of an average year, about −34 °C, sits on the line between zones 3b and 4a on the US scale; this is an estimate, not a reading from Canada’s own hardiness map."
+   "homeGarden": "The record gives about 118 frost-free days, but the last frost at the park station has come as late as 10 June and the first as early as 7 September (1996–2025). Low ground is riskier: the older station about 2.2 km northeast, some 75 m lower than the park station, averaged a last frost of 11 June and a first frost of 31 August. Choose fast, cool-season vegetables and keep covers ready. Natural Resources Canada’s zone 4a (1991–2020) is for Maple Creek, on the plain about 29 km north and some 470 m lower, so it is only a guide up here, where the coldest night of an average year is about −34 °C."
   },
   "risks": {
    "wildfire": {
@@ -515,9 +515,15 @@
     "label": "Wikimedia Commons — File:CypressHills1.JPG (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:CypressHills1.JPG"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Maple Creek is zone 4a; the hills are not listed separately.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Cypress Hills Park station, 2.5 km away, to within 0.7 °C on average and 8% for precipitation, so no correction was applied. An older station about 2.2 km northeast gives a wetter 1981–2010 normal, about 601 mm a year against 507 mm; its period and site differ, and it stopped before the park station’s recent dry years. Monthly snowfall is that older station’s 1981–2010 normal, from readings in 1981–2007; no 1991–2020 snowfall normal exists here. That older station also had a much shorter frost-free season, from 11 June to 31 August on average, so low ground may be frostier than the figures shown; the periods differ, so the size of that gap is uncertain. Comparisons with Maple Creek use only days when both stations reported. The reason for the milder winter nights, the hardiness zone (on the 3b–4a boundary of the US scale), the soil values, risk levels, access and cost figures are editorial inference or estimate. The wider hills reach 1,466 m in Alberta; this entry describes the Centre Block at 1,238 m. Dfb is near its boundary with Dfc: September averages about 11.6 °C here, but the older station’s September normal of 9.6 °C would make that site Dfc. The drought emergency, fire history, forest plan, smoke and hospital details rest on search results rather than opened pages. Accounts of how many people died in the 1873 massacre differ.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Cypress Hills Park station, 2.5 km away, to within 0.7 °C on average and 8% for precipitation, so no correction was applied. An older station about 2.2 km northeast gives a wetter 1981–2010 normal, about 601 mm a year against 507 mm; its period and site differ, and it stopped before the park station’s recent dry years. Monthly snowfall is that older station’s 1981–2010 normal, from readings in 1981–2007; no 1991–2020 snowfall normal exists here. That older station also had a much shorter frost-free season, from 11 June to 31 August on average, so low ground may be frostier than the figures shown; the periods differ, so the size of that gap is uncertain. Comparisons with Maple Creek use only days when both stations reported. The reason for the milder winter nights, the soil values, risk levels, access and cost figures are editorial inference or estimate. The wider hills reach 1,466 m in Alberta; this entry describes the Centre Block at 1,238 m. Dfb is near its boundary with Dfc: September averages about 11.6 °C here, but the older station’s September normal of 9.6 °C would make that site Dfc. The drought emergency, fire history, forest plan, smoke and hospital details rest on search results rather than opened pages. Hardiness zone 4a is the official Canadian zone for Maple Creek (1991–2020), from Natural Resources Canada’s municipality lookup. The hills have no listing of their own; the map point stands about 29 km south of that town and some 470 m higher, so its own zone may differ. Accounts of how many people died in the 1873 massacre differ.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the Cypress Hills is used here. The local record shows the direction so far: summer afternoons and January nights in 1996–2025 each ran about 0.5 °C warmer than in 1991–2020. If that continues, the plateau should stay cooler than the plain while its own summers lengthen and dry out faster between rains.",
    "outlook2100": "How much warming the pine, spruce and fescue can take is not projected here. The hills offer little higher ground to retreat to, so in the editor’s reading the forest’s long-term future depends on summer moisture, fire and insects more than on winter cold.",
@@ -925,6 +931,14 @@
     "sourceUrl": "https://globalnews.ca/news/3736658/southern-saskatchwan-environment-canada-air-quality-statement-smoke-wildfires-september-12",
     "quote": "Shaunavon – Maple Creek – Val Marie – Cypress Hills",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Maple Creek is in Canadian hardiness zone 4a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Saskatchewan | Maple Creek | 3b | 4a | 35 | 43",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1011,6 +1025,24 @@
     "was": "from a photograph dated October 2007",
     "now": "photographed in October 2007",
     "why": "The Commons file’s camera data give 7 October 2007, two days before the upload."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The coldest night of an average year, about −34 °C, sits on the line between zones 3b and 4a on the US scale; this is an estimate, not a reading from Canada’s own hardiness map.",
+    "now": "Natural Resources Canada’s zone 4a (1991–2020) is for Maple Creek, on the plain about 29 km north and some 470 m lower, so it is only a guide up here, where the coldest night of an average year is about −34 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Maple Creek zone 4a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the hardiness zone (on the 3b–4a boundary of the US scale), the soil values",
+    "now": "the soil values",
+    "why": "The zone is no longer an estimate; the official Maple Creek value is used."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Accounts of how many people died",
+    "now": "Hardiness zone 4a is the official Canadian zone for Maple Creek (1991–2020), from Natural Resources Canada’s municipality lookup. The hills have no listing of their own; the map point stands about 29 km south of that town and some 470 m higher, so its own zone may differ. Accounts of how many people died",
+    "why": "Natural Resources Canada’s municipality lookup gives Maple Creek zone 4a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

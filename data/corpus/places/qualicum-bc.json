@@ -84,7 +84,7 @@
    ],
    "annualPrecipMm": 970,
    "frostFreeDays": 260,
-   "hardinessZone": "8b"
+   "hardinessZone": "8a"
   },
   "soil": {
    "texture": "Loamy sand and gravelly loamy sand on glacial deposits",
@@ -98,7 +98,7 @@
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "8b",
+   "hardinessZone": "8a",
    "growsWell": [
     "Apples",
     "Raspberries and strawberries with summer water",
@@ -113,7 +113,7 @@
     "Any shallow-rooted crop left unwatered on sandy ground through a dry spell that averages about 30 days"
    ],
    "orchard": "No survey of local orchards was opened, so this rests on the frost and heat record: apples suit the long, mild season, but about 825 growing degree days (base 10 °C) a year leave late fruit short of heat. Fruit trees grow in the park around the town’s old railway station.",
-   "homeGarden": "Cool-season vegetables do well, and tomatoes need shelter and an early variety. The record gives about 198 frost-free days. At the Big Qualicum River station the average last spring frost fell on 15 April and the first autumn frost on 23 October (1981–2010). Zone 8b is an estimate from a coldest night of an average year near −8 °C. Feed the sandy, acid soil, and check the Town’s watering stage before July and August. The town’s volunteer-run Seedy Saturday has been a place to swap seed since 2002."
+   "homeGarden": "Cool-season vegetables do well, and tomatoes need shelter and an early variety. The record gives about 198 frost-free days. At the Big Qualicum River station the average last spring frost fell on 15 April and the first autumn frost on 23 October (1981–2010). Natural Resources Canada places Qualicum Beach in hardiness zone 8a (1991–2020), while the coldest night of an average year, near −8 °C, is 8b on the US scale. Feed the sandy, acid soil, and check the Town’s watering stage before July and August. The town’s volunteer-run Seedy Saturday has been a place to swap seed since 2002."
   },
   "risks": {
    "wildfire": {
@@ -598,9 +598,15 @@
     "label": "CTV News — Cameron Bluffs wildfire under control, June 2023 (search result)",
     "kind": "other",
     "url": "https://ctvnews.ca/vancouver/vancouver-island/article/cameron-bluffs-wildfire-under-control-helijet-offers-detour-bypass"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Qualicum Beach is zone 8a for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Little Qualicum hatchery (5.2 km away, 22 overlapping years). The hatchery has colder nights than the town’s airport, so summer nights in town may run warmer than the record says. Rain is the larger doubt: the grid gives about 1,118 mm a year and the hatchery’s 1981–2010 normals about 1,083 mm, but the airport, about 4 km from the map point, averages only about 790 mm in 2007–2025. The airport record is short and has gaps, and its automatic gauge may miss some rain, but the drop toward the east fits the other stations. Airport and island means are sums of monthly means worked out for this profile, not published normals. Distances are straight lines. The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate; risk levels and scores are editorial. Details of the seawall damage, shoreline studies, water supply and watering stages, fire size and the goose count rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Little Qualicum hatchery (5.2 km away, 22 overlapping years). The hatchery has colder nights than the town’s airport, so summer nights in town may run warmer than the record says. Rain is the larger doubt: the grid gives about 1,118 mm a year and the hatchery’s 1981–2010 normals about 1,083 mm, but the airport, about 4 km from the map point, averages only about 790 mm in 2007–2025. The airport record is short and has gaps, and its automatic gauge may miss some rain, but the drop toward the east fits the other stations. Airport and island means are sums of monthly means worked out for this profile, not published normals. Distances are straight lines. Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial. Details of the seawall damage, shoreline studies, water supply and watering stages, fire size and the goose count rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Qualicum Beach was opened, so none is used. The local record already shows the direction. At the Big Qualicum River station June–August afternoons averaged about 1.3 °C warmer in 1996–2025 than in 1963–1992, and nights about 1 °C warmer, while yearly precipitation hardly changed.",
    "outlook2100": "Two questions matter late in the century, and neither has a local figure here. One is how the seawall and shore road cope as the sea rises; a 2022 conference paper used Qualicum Beach as a case study in protecting a shore against sea-level rise and erosion. The other is whether wells that refill in the wet season can carry a warmer, dry summer.",
@@ -935,6 +941,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Port_Alberni",
     "quote": "Health services are provided in town by West Coast General Hospital",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Qualicum Beach is in Canadian hardiness zone 8a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Qualicum Beach | 7b | 8a | 78 | 84",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1039,6 +1053,30 @@
     "was": "The hardiness zone and soil pH are estimates;",
     "now": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate;",
     "why": "States what the zone is based on."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 8b is an estimate from a coldest night of an average year near −8 °C.",
+    "now": "Natural Resources Canada places Qualicum Beach in hardiness zone 8a (1991–2020), while the coldest night of an average year, near −8 °C, is 8b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate; risk levels and scores are editorial.",
+    "now": "Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial.",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

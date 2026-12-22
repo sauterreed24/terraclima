@@ -7,7 +7,7 @@
   "country": "Canada",
   "region": "British Columbia",
   "municipality": "Revelstoke",
-  "name": "Revelstoke (Snow Capital)",
+  "name": "Revelstoke (Columbia Mountains)",
   "lat": 50.9989,
   "lon": -118.1958,
   "elevationM": 453,
@@ -83,7 +83,7 @@
    ],
    "annualPrecipMm": 972,
    "frostFreeDays": 140,
-   "hardinessZone": "6a"
+   "hardinessZone": "6b"
   },
   "soil": {
    "texture": "Silt loam and sandy loam on river deposits (editor’s estimate)",
@@ -97,7 +97,7 @@
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "6a",
+   "hardinessZone": "6b",
    "growsWell": [
     "Raspberries",
     "Currants",
@@ -593,9 +593,15 @@
     "label": "Revelstoke Mountaineer — New Vancouver to Revelstoke air service (search result)",
     "kind": "other",
     "url": "https://revelstokemountaineer.com/aircraft-ticket-prices-schedule-announced-for-new-vancouver-to-revelstoke-air-service/"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Revelstoke is zone 6b for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so climate confidence is rated low. They can still be checked: airport temperature normals for 1991–2020 are within about 1.1 °C of the grid in every month, and the eight months that have precipitation normals total about 4% more than the grid. The published elevation and the grid cell differ by 56 m, and the town is the lower figure. Environment Canada’s old station in the town stood at 456 m and the airport is at about 444 m, so the profile’s 453 m is the settled valley floor. The grid cell’s 509 m is close to the base of the ski resort (about 512 m) and most likely averages in rising ground; Wikipedia gives 480 m for the city without a source. The gap matters little for temperature: a height difference of 56 m is worth only about 0.4 °C, and the airport’s July afternoons average about 26.5 °C, slightly below the grid. The 1991–2020 normals carry no snowfall: the monthly snowfall is a mean of 24 years at the airport, 1970–1973 and 1975–1994, about 425 cm. That period includes the snowy 1970s, so recent winters are likely to bring less: the 1981–2010 normal quoted on Wikipedia is 381 cm, and local reporting gives 385 cm for 1969–2018. The same older normal puts precipitation at about 950 mm a year, about 10% above the grid. The Köppen class Dfb depends on the 0 °C boundary; the coldest month averages about −3.6 °C, close to the −3 °C limit some maps use. Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not a reading of the federal Canadian map. Soil, smoke, scores and risk levels are editorial, and the hospital, rental, flood-study, 385 cm snowfall and 2021 evacuation details rest on search results.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so climate confidence is rated low. They can still be checked: airport temperature normals for 1991–2020 are within about 1.1 °C of the grid in every month, and the eight months that have precipitation normals total about 4% more than the grid. The published elevation and the grid cell differ by 56 m, and the town is the lower figure. Environment Canada’s old station in the town stood at 456 m and the airport is at about 444 m, so the profile’s 453 m is the settled valley floor. The grid cell’s 509 m is close to the base of the ski resort (about 512 m) and most likely averages in rising ground; Wikipedia gives 480 m for the city without a source. The gap matters little for temperature: a height difference of 56 m is worth only about 0.4 °C, and the airport’s July afternoons average about 26.5 °C, slightly below the grid. The 1991–2020 normals carry no snowfall: the monthly snowfall is a mean of 24 years at the airport, 1970–1973 and 1975–1994, about 425 cm. That period includes the snowy 1970s, so recent winters are likely to bring less: the 1981–2010 normal quoted on Wikipedia is 381 cm, and local reporting gives 385 cm for 1969–2018. The same older normal puts precipitation at about 950 mm a year, about 10% above the grid. The Köppen class Dfb depends on the 0 °C boundary; the coldest month averages about −3.6 °C, close to the −3 °C limit some maps use. Hardiness zone 6b is the official Canadian zone for Revelstoke (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 6a on the US scale. Soil, smoke, scores and risk levels are editorial, and the hospital, rental, flood-study, 385 cm snowfall and 2021 evacuation details rest on search results.",
   "climateChange": {
    "outlook2050": "Canada’s land warmed 1.7 °C on average between 1948 and 2016, and its winters warmed 3.3 °C. Revelstoke’s valley floor is sensitive to that, because December and January afternoons already average only about 1 °C below freezing. In the editor’s reading, more winter storms would arrive in the city as rain or wet snow while higher slopes stay white. Parks Canada’s model summary for Mount Revelstoke National Park says the same: rising winter temperatures can bring more rain instead of snow.",
    "outlook2100": "For the national park above the city, Parks Canada projects average temperatures about 4 °C higher by 2051–2080 if emissions stay high, with heavier five-day rains. It also reports that glaciers in Canada’s western mountains are projected to lose 70% to 95% of their 2005 ice volume by 2100, which would change river flow. How much snow the city keeps by then is not projected here, but valley snow is more exposed than snow at Rogers Pass or on the upper ski runs.",
@@ -1157,6 +1163,14 @@
     "sourceUrl": "https://revelstokemountaineer.com/aircraft-ticket-prices-schedule-announced-for-new-vancouver-to-revelstoke-air-service/",
     "quote": "schedule announced for new Vancouver to Revelstoke air service",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Revelstoke is in Canadian hardiness zone 6b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Revelstoke | 6a | 6b | 63 | 68",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1297,6 +1311,30 @@
     "was": "Hardiness zone 6a is an estimate from the coldest night of an average year.",
     "now": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not a reading of the federal Canadian map.",
     "why": "The scale of the estimate was not named."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not a reading of the federal Canadian map.",
+    "now": "Hardiness zone 6b is the official Canadian zone for Revelstoke (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 6a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.name",
+    "was": "Revelstoke (Snow Capital)",
+    "now": "Revelstoke (Columbia Mountains)",
+    "why": "No source gives the nickname; the mountain range is a plain description of the setting."
    }
   ],
   "removed": [

@@ -71,7 +71,7 @@
    ],
    "annualPrecipMm": 481,
    "frostFreeDays": 90,
-   "hardinessZone": "3b"
+   "hardinessZone": "3a"
   },
   "soil": {
    "texture": "Calcareous valley-floor soils, from very fine sandy loam to silty clay loam, with gravelly alluvial-fan deposits on nearby benches",
@@ -85,7 +85,7 @@
   },
   "growability": {
    "score": 28,
-   "hardinessZone": "3b",
+   "hardinessZone": "3a",
    "growsWell": [
     "Kale, spinach and lettuce",
     "Radishes",
@@ -97,7 +97,7 @@
     "Anything unfenced where elk and deer walk through town"
    ],
    "orchard": "This is not orchard country. The station’s average last spring frost falls on 19 June and the first of autumn on 23 August (1991–2020 normals), and stop-start winter dormancy makes some apple and raspberry varieties hard to grow in Alberta’s chinook belt.",
-   "homeGarden": "Plan for frost in any month and choose fast, cold-tolerant greens and roots. The station gathers about 394 growing degree days (base 10 °C) in a year. Banff also has community greenhouses run by a local gardening society, which local press has reported as short of space. Zone 3b is an estimate from station lows, not a published rating."
+   "homeGarden": "Plan for frost in any month and choose fast, cold-tolerant greens and roots. The station gathers about 394 growing degree days (base 10 °C) in a year. Banff also has community greenhouses run by a local gardening society, which local press has reported as short of space. Natural Resources Canada places Banff in hardiness zone 3a (1991–2020), a half zone colder than station lows alone would give on the US scale; its index also counts summer warmth."
   },
   "risks": {
    "wildfire": {
@@ -533,9 +533,15 @@
     "kind": "eccc",
     "note": "Elevation 1,524 m: 279.1 cm of snowfall a year; median frost-free period 14 days.",
     "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=lake&searchMethod=contains&climate_id=3053760&dispBack=0"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Banff is zone 3a for 1991–2020 and was 2a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Seasonal and monthly means are Daymet 1 km grid means for 1996–2025; they match the Banff CS station (2.1 km away) within 0.2 °C on average and 11% for precipitation, and the validation is rated high. Snowfall, freeze dates, heat and cold day counts are Environment and Climate Change Canada normals for 1991–2020. The two sources disagree on the frost-free season: 93 days on the grid, 64 days at the station (24 years, to 2017). Early- and late-summer nights sit so close to freezing here that a few tenths of a degree, and different years, probably explain most of the gap; the text uses the more cautious station figure. The climate code is Dfc, but September averages 9.75 °C on the grid, just short of the 10 °C that would make it Dfb. The hardiness zone is an estimate on the US scale: the lowest reading of the year averaged about −36.7 °C at the station in 1996–2025 (3b), against −33.3 °C on the grid (4a). The effect of chinooks is documented, but the station record does not say which thaws were chinooks. Soil pH, risk levels, scores and access and housing indices are editorial. Housing, 1999 debris-flow, 2013 river-flow, smoke, Verdant Creek and greenhouse details rest on search results rather than opened pages. The crop list is a judgement from the frost record, not a local planting guide.",
+  "confidenceNotes": "Seasonal and monthly means are Daymet 1 km grid means for 1996–2025; they match the Banff CS station (2.1 km away) within 0.2 °C on average and 11% for precipitation, and the validation is rated high. Snowfall, freeze dates, heat and cold day counts are Environment and Climate Change Canada normals for 1991–2020. The two sources disagree on the frost-free season: 93 days on the grid, 64 days at the station (24 years, to 2017). Early- and late-summer nights sit so close to freezing here that a few tenths of a degree, and different years, probably explain most of the gap; the text uses the more cautious station figure. The climate code is Dfc, but September averages 9.75 °C on the grid, just short of the 10 °C that would make it Dfb. Hardiness zone 3a is the official Canadian zone for Banff (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the lowest reading of the year, about −36.7 °C on average at the station in 1996–2025 and −33.3 °C on the grid, would give 3b or 4a on the US scale. The effect of chinooks is documented, but the station record does not say which thaws were chinooks. Soil pH, risk levels, scores and access and housing indices are editorial. Housing, 1999 debris-flow, 2013 river-flow, smoke, Verdant Creek and greenhouse details rest on search results rather than opened pages. The crop list is a judgement from the frost record, not a local planting guide.",
   "climateChange": {
    "outlook2050": "Parks Canada’s climate summary, averaged over the whole park, puts the mean annual temperature at −1.8 °C in 1961–1990 and projects 1.1 °C (moderate emissions) to 2.3 °C (high emissions) for 2051–2080. It expects a shorter winter snowpack and more frequent and severe heat waves, droughts and wildfires. No projection for the townsite alone is used here.",
    "outlook2100": "The Canadian Rockies’ glaciers lost about a quarter of their mass in the twentieth century, and Peyto Glacier, north of Lake Louise, is at risk of losing 80–90% of what remains by 2100. Bow Glacier, at the head of the Bow River, had already retreated about 1.1 km between 1850 and 1953, and less ice means less cold meltwater in the park’s streams.",
@@ -896,6 +902,14 @@
     "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=lake&searchMethod=contains&climate_id=3053760&dispBack=0",
     "quote": "Probability of frost-free period equal to or less than indicated period (Days) 1 6 9 14 21 28 47",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Banff is in Canadian hardiness zone 3a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Banff | 2a | 3a | 23 | 30",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1012,6 +1026,30 @@
     "was": "yet press reports in 2025 still put the rental vacancy rate at about 1% or lower.",
     "now": "yet CBC still reported a shortage of 700 to 1,000 homes in 2025.",
     "why": "The vacancy reports disagreed and were seen only as search results."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "3b",
+    "now": "3a",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "3b",
+    "now": "3a",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 3b is an estimate from station lows, not a published rating.",
+    "now": "Natural Resources Canada places Banff in hardiness zone 3a (1991–2020), a half zone colder than station lows alone would give on the US scale; its index also counts summer warmth.",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the US scale: the lowest reading of the year averaged about −36.7 °C at the station in 1996–2025 (3b), against −33.3 °C on the grid (4a).",
+    "now": "Hardiness zone 3a is the official Canadian zone for Banff (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the lowest reading of the year, about −36.7 °C on average at the station in 1996–2025 and −33.3 °C on the grid, would give 3b or 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

@@ -116,7 +116,7 @@
    ],
    "hardinessZone": "5a",
    "orchard": "Frelighsburg, about 18 km west-southwest, lies in a valley of orchards at the foot of Mont Pinacle, and the piedmont around Dunham, about 15 km west, is considered the heartland of Quebec wine grapes. Growers there plant hybrids bred for hard winters and early ripening. Late frost is the recurring threat: in May 2023 a winemaker in Brome-Missisquoi was reported struggling to keep vines alive through a freeze.",
-   "homeGarden": "Plan for about 1,180 growing degree days (base 10 °C) and a frost-free season that depends on where you stand: about 150 days in the atlas grid, but a median of 136 at Sutton’s station, from 13 May to 30 September. Peas, greens, potatoes and hay suit it, and long-season vegetables need protection at both ends. Zone 5a is an estimate on the Canadian scale, because no published zone for Sutton was found, and the coldest night of an average year, about −29.7 °C, would fall in the colder 4b band of the USDA scale."
+   "homeGarden": "Plan for about 1,180 growing degree days (base 10 °C) and a frost-free season that depends on where you stand: about 150 days in the atlas grid, but a median of 136 at Sutton’s station, from 13 May to 30 September. Peas, greens, potatoes and hay suit it, and long-season vegetables need protection at both ends. Natural Resources Canada places Sutton in hardiness zone 5a (1991–2020), but the coldest night of an average year, about −29.7 °C, is 4b on the US scale, so choose the hardier plant when a label gives US zones."
   },
   "risks": {
    "wildfire": {
@@ -454,11 +454,6 @@
     "url": "https://en.wikipedia.org/wiki/Maple_syrup"
    },
    {
-    "label": "Wikipedia — Hardiness zone (Canadian and USDA scales)",
-    "kind": "other",
-    "url": "https://en.wikipedia.org/wiki/Hardiness_zone"
-   },
-   {
     "label": "Wikipedia — January 1998 North American ice storm",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm"
@@ -522,9 +517,15 @@
     "label": "Wikimedia Commons — File:View at Mont SUTTON.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:View_at_Mont_SUTTON.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Sutton is zone 5a for 1991–2020 and was 4b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Temperature, precipitation and season figures are Daymet 1 km grid means for 1996–2025, checked against the Brome station 9.1 km away and not corrected. Snowfall, frost dates, heat and cold day counts, thunderstorms and records are from ECCC’s Sutton station (1991–2020 normals; records from 1978), which sits about 7 km southwest of the village, near Abercorn. The two sources agree within about 5 % on precipitation. They differ on snow cover: the grid models about 163 days with snow on the ground, the station measured about 123 days with at least 1 cm, and the text uses the station. The cold-air reading rests on comparing two stations: Sutton’s, at about 244 m and so above the valley floor, with frost medians from 35 years between 1979 and 2020, and Frelighsburg’s, with only 10 years between 1997 and 2017. No slope-to-valley measurements were found. Zone 5a, soil pH, scores and risk levels are editorial estimates. Town notices on outages, flooding and water, the hospital address, the trail length and the 2023 vine frost rest on search results rather than opened pages.",
+  "confidenceNotes": "Temperature, precipitation and season figures are Daymet 1 km grid means for 1996–2025, checked against the Brome station 9.1 km away and not corrected. Snowfall, frost dates, heat and cold day counts, thunderstorms and records are from ECCC’s Sutton station (1991–2020 normals; records from 1978), which sits about 7 km southwest of the village, near Abercorn. The two sources agree within about 5 % on precipitation. They differ on snow cover: the grid models about 163 days with snow on the ground, the station measured about 123 days with at least 1 cm, and the text uses the station. The cold-air reading rests on comparing two stations: Sutton’s, at about 244 m and so above the valley floor, with frost medians from 35 years between 1979 and 2020, and Frelighsburg’s, with only 10 years between 1997 and 2017. No slope-to-valley measurements were found. Hardiness zone 5a is the official Canadian zone for Sutton, Quebec (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4b on the US scale. Soil pH, scores and risk levels are editorial estimates. Town notices on outages, flooding and water, the hospital address, the trail length and the 2023 vine frost rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Sutton is used here. For Vermont, just across the border, EPA reports that it became more than 1.1 °C warmer in the last century, earlier springs, and more frequent heavy rain, and says warmer winters may bring more rain and less snow, a direct concern for a town that lives partly from skiing.",
    "outlook2100": "EPA expects heavy downpours across the Northeast to keep increasing over the century, with flooding likely worse in winter and spring and drying of soils in summer and autumn. It also expects suitable habitat for sugar maple to shift north into Canada; what that means for woods already on the Quebec side is not stated.",
@@ -803,6 +804,14 @@
     "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
     "quote": "Warmer winters may bring more rain and less snow to Vermont.",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Sutton is in Canadian hardiness zone 5a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Quebec | Sutton | 4b | 5a | 47 | 54",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -961,6 +970,18 @@
     "was": "Zone 5a is an estimate, and the coldest night",
     "now": "Zone 5a is an estimate on the Canadian scale, because no published zone for Sutton was found, and the coldest night",
     "why": "The scale was not named. Two searches found no published zone for the town."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 5a is an estimate on the Canadian scale, because no published zone for Sutton was found, and the coldest night of an average year, about −29.7 °C, would fall in the colder 4b band of the USDA scale.",
+    "now": "Natural Resources Canada places Sutton in hardiness zone 5a (1991–2020), but the coldest night of an average year, about −29.7 °C, is 4b on the US scale, so choose the hardier plant when a label gives US zones.",
+    "why": "Natural Resources Canada’s municipality lookup gives Sutton zone 5a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 5a, soil pH, scores and risk levels are editorial estimates.",
+    "now": "Hardiness zone 5a is the official Canadian zone for Sutton, Quebec (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4b on the US scale. Soil pH, scores and risk levels are editorial estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Sutton zone 5a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
@@ -973,6 +994,11 @@
     "field": "place.risks.storm.note",
     "claim": "and the town was posting outage updates again on 11–12 January 2024",
     "why": "The year rested only on a search summary; the notice could not be opened to confirm it."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Wikipedia — Hardiness zone (Canadian and USDA scales)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

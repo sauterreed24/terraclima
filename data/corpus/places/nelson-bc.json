@@ -112,7 +112,7 @@
    ],
    "annualPrecipMm": 692,
    "frostFreeDays": 160,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b"
   },
   "soil": {
    "texture": "Mixed glacial and stream deposits on steep valley sides; silt loam over till is an editor’s estimate",
@@ -126,7 +126,7 @@
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
     "Apples",
     "Raspberries and other hardy berries",
@@ -141,7 +141,7 @@
     "Mediterranean herbs through wet, snowy winters"
    ],
    "orchard": "Orchards belong mostly to the lake’s past, and home trees are the safer expectation today. English immigrants planted lakeside orchards in the early 20th century, Johnsons Landing up the lake was known for its apples, and Procter had a jam factory until about 1920.",
-   "homeGarden": "The gridded record gives about 173 frost-free days, and at the town station the median last freeze in 1993–2025 was in the third week of April and the first in the third week of October. A bed up the hill will usually start later. Zone 7a is an estimate from the coldest night of an average year, about −15.6 °C, not a reading of a Canadian hardiness map."
+   "homeGarden": "The gridded record gives about 173 frost-free days, and at the town station the median last freeze in 1993–2025 was in the third week of April and the first in the third week of October. A bed up the hill will usually start later. Natural Resources Canada places Nelson in hardiness zone 7b (1991–2020), while the coldest night of an average year, about −15.6 °C, is 7a on the US scale."
   },
   "risks": {
    "wildfire": {
@@ -586,9 +586,15 @@
     "label": "Nelson Star — A timeline of Nelson’s hydropower history (search result)",
     "kind": "other",
     "url": "https://www.nelsonstar.com/news/a-timeline-of-nelsons-hydropower-history-4837357"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Nelson is zone 7b for 1991–2020 and was 6b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, validated against the Nelson CS station. The grid cell averages an elevation of 582 m, about 47 m above the town station, and is about 1 °C cooler on January nights than the station’s 1991–2020 normal. The town station publishes no snowfall normal: the monthly snowfall comes from daily records at Nelson NE, near the shore about 12 km away, and the older in-town station gives nearly the same yearly total. Smoke-day counts are observer reports from Castlegar, where the station changed in 2013. The Köppen code is Dfb, with January averaging about −1.5 °C; under the −3 °C convention it would be Cfb, and August at about 33 mm is close to the dry-summer line. Soil, hardiness zone, costs, risk levels and scores are estimates. That slopes facing north lose winter sun is inferred from terrain. Hospital, housing, water-supply and climate-projection details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, validated against the Nelson CS station. The grid cell averages an elevation of 582 m, about 47 m above the town station, and is about 1 °C cooler on January nights than the station’s 1991–2020 normal. The town station publishes no snowfall normal: the monthly snowfall comes from daily records at Nelson NE, near the shore about 12 km away, and the older in-town station gives nearly the same yearly total. Smoke-day counts are observer reports from Castlegar, where the station changed in 2013. The Köppen code is Dfb, with January averaging about −1.5 °C; under the −3 °C convention it would be Cfb, and August at about 33 mm is close to the dry-summer line. Hardiness zone 7b is the official Canadian zone for Nelson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 7a on the US scale. Soil, costs, risk levels and scores are estimates. That slopes facing north lose winter sun is inferred from terrain. Hospital, housing, water-supply and climate-projection details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "A Pacific Climate Impacts Consortium summary, built on regional climate models, expects every part of the Canadian Columbia Basin to be warmer by the 2050s, with higher warm extremes and somewhat more precipitation over the year. A provincial scenario sheet expects summers to turn drier, with about 13 percent less summer precipitation at Creston by 2050. With Nelson’s January already averaging close to freezing, warming would turn more winter snow to rain near the lake. These are regional results, not a forecast for the town.",
    "outlook2100": "No end-of-century figure for Nelson was found, so none is given. The direction in the regional sources is less snowpack and lower summer rivers, which matters for a city that drinks from snow-fed creeks, and longer dry spells for the forest around it.",
@@ -901,6 +907,14 @@
     "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=1141456&Year=2021&Month=8&Day=1&timeframe=1&submit=Download+Data",
     "quote": "days with \"Smoke\" in the Weather column",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Nelson is in Canadian hardiness zone 7b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Nelson | 6b | 7b | 69 | 78",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -957,6 +971,30 @@
     "was": "[\"orographic-lift\", \"elevation-lapse-rate\", \"river-moderation\", \"aspect-slope\"]",
     "now": "[\"orographic-lift\", \"elevation-lapse-rate\", \"river-moderation\"]",
     "why": "Aspect-slope removed: the text says no station has measured a difference between slopes here."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "7a",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Nelson zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "7a",
+    "now": "7b",
+    "why": "Natural Resources Canada’s municipality lookup gives Nelson zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 7a is an estimate from the coldest night of an average year, about −15.6 °C, not a reading of a Canadian hardiness map.",
+    "now": "Natural Resources Canada places Nelson in hardiness zone 7b (1991–2020), while the coldest night of an average year, about −15.6 °C, is 7a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Nelson zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil, hardiness zone, costs, risk levels and scores are estimates.",
+    "now": "Hardiness zone 7b is the official Canadian zone for Nelson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 7a on the US scale. Soil, costs, risk levels and scores are estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Nelson zone 7b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

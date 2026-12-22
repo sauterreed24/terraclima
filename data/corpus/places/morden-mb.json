@@ -83,7 +83,7 @@
    ],
    "annualPrecipMm": 538,
    "frostFreeDays": 155,
-   "hardinessZone": "4a"
+   "hardinessZone": "3b"
   },
   "soil": {
    "texture": "Loamy sand to loam on the higher ground, finer clay on the old lake bed to the east",
@@ -101,7 +101,7 @@
   },
   "growability": {
    "score": 72,
-   "hardinessZone": "4a",
+   "hardinessZone": "3b",
    "growsWell": [
     "Corn",
     "Apples (hardy cultivars)",
@@ -517,9 +517,15 @@
     "label": "Wikimedia Commons — File:Pembina Valley Provincial Park fall colours.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Pembina_Valley_Provincial_Park_fall_colours.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Morden is zone 3b for 1991–2020 and was 3a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Morden CDA CS station 1.4 km away; the two agree closely, so no correction was made. Frost dates, day counts, extremes and comparisons with other towns are station normals for 1991–2020, with gaps in some records: the frost averages rest on 18 years at Morden (1993–2017) and 21 at Winnipeg (1991–2016), so the 13-day difference is approximate. No December snowfall normal exists for that period, so the December value in the chart comes from the 1981–2010 normals. Why Morden’s nights are milder is inferred from terrain, and station siting may play a part. The hardiness zone, 4a, is an estimate from the grid’s coldest night (−33.7 °C), close to the 3b boundary; it is not the official Canadian federal zone, whose map could not be opened, and Wikipedia lists 3a. Soil pH, organic matter, risk levels, scores and the housing figure are editorial. The 2021 drought, 2022 flood, hospital, wastewater, 1976–2005 Winnipeg heat and Climate Atlas details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Morden CDA CS station 1.4 km away; the two agree closely, so no correction was made. Frost dates, day counts, extremes and comparisons with other towns are station normals for 1991–2020, with gaps in some records: the frost averages rest on 18 years at Morden (1993–2017) and 21 at Winnipeg (1991–2016), so the 13-day difference is approximate. No December snowfall normal exists for that period, so the December value in the chart comes from the 1981–2010 normals. Why Morden’s nights are milder is inferred from terrain, and station siting may play a part. Hardiness zone 3b is the official Canadian zone for Morden (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−33.7 °C) would give 4a on the US scale. Soil pH, organic matter, risk levels, scores and the housing figure are editorial. The 2021 drought, 2022 flood, hospital, wastewater, 1976–2005 Winnipeg heat and Climate Atlas details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "Warming already shows in the grid: compared with 1991–2020, the 1996–2025 means have January nights about 0.6 °C warmer and summer afternoons about 0.3 °C warmer. No projection for Morden itself was opened. For Manitoba, the Climate Atlas of Canada projects that many southern communities would see three or even four times as many very hot days under high emissions; Winnipeg averaged 11 days above 30 °C in 1976–2005.",
    "outlook2100": "No end-of-century figures for Morden were found. If the provincial direction holds here, summer heat would become a larger cost, and more evaporation would press harder on a reservoir that already ran short in 2021. That is the editor’s inference, not a published projection.",
@@ -548,7 +554,7 @@
     "title": "The advantage arrives after dark",
     "paragraphs": [
      "Morden has a reputation as one of Manitoba’s warm spots, and its station normals show where the warmth is. July afternoons average 25.6 °C, a shade below Winnipeg airport’s 25.8 °C. July nights average 14.3 °C against 13.2 °C, and January nights −18.5 °C against −21.2 °C (1991–2020). The average last spring frost comes on 15 May here and 23 May at Winnipeg.",
-     "Those milder nights add up. Morden’s normals count about 1,096 growing degree days above 10 °C, compared with 1,077 at Emerson, 1,026 at Portage la Prairie, 1,016 at Winnipeg and 845 at Brandon. A corn or bean grower feels that as a longer safe window between frosts, since midsummer afternoons are close to the same across the valley.",
+     "Those milder nights add up. Morden’s normals count about 1,096 growing degree days above 10 °C, roughly 2% more than at Emerson, 7% more than at Portage la Prairie, 8% more than at Winnipeg and 30% more than at Brandon. A corn or bean grower feels that as a longer safe window between frosts, since midsummer afternoons are close to the same across the valley.",
      "The likeliest cause is the lie of the land. The town stands at about 300 m near the foot of the Pembina Escarpment, and the ground keeps falling eastward to Winkler, so on calm nights chilled air has somewhere to go. This is the editor’s inference. The slopes do sort their own plants by exposure: oak favoured the drier, sunnier sides and aspen the cooler, shadier ones."
     ]
    },
@@ -948,6 +954,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Manitoba_Highway_3",
     "quote": "is designated as the Boundary Commission Trail",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Morden is in Canadian hardiness zone 3b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Manitoba | Morden | 3a | 3b | 33 | 39",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1172,6 +1186,30 @@
     "was": "orchard-valley, thermal-belt",
     "now": "thermal-belt",
     "why": "No source describes commercial orchards; the festival and plant breeding do not make an orchard valley. Milder nights near the escarpment foot support thermal-belt."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "3b",
+    "why": "Natural Resources Canada’s municipality lookup gives Morden zone 3b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "3b",
+    "why": "Natural Resources Canada’s municipality lookup gives Morden zone 3b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 4a, is an estimate from the grid’s coldest night (−33.7 °C), close to the 3b boundary; it is not the official Canadian federal zone, whose map could not be opened, and Wikipedia lists 3a.",
+    "now": "Hardiness zone 3b is the official Canadian zone for Morden (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−33.7 °C) would give 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Morden zone 3b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 1,096 growing degree days above 10 °C, compared with 1,077 at Emerson, 1,026 at Portage la Prairie, 1,016 at Winnipeg and 845 at Brandon.",
+    "now": "about 1,096 growing degree days above 10 °C, roughly 2% more than at Emerson, 7% more than at Portage la Prairie, 8% more than at Winnipeg and 30% more than at Brandon.",
+    "why": "The detached figures were not rescaled by the unit converter; the percentages follow from 1,096 against 1,077, 1,026, 1,016 and 845."
    }
   ],
   "removed": [

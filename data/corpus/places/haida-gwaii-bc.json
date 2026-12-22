@@ -99,7 +99,7 @@
    ],
    "annualPrecipMm": 2165,
    "frostFreeDays": 265,
-   "hardinessZone": "8b",
+   "hardinessZone": "8a",
    "diurnalSummerC": 6
   },
   "soil": {
@@ -131,7 +131,7 @@
    ],
    "orchard": "Heat is the limit for fruit trees. August afternoons average only about 17.6 °C, so treat apples as a trial on a sheltered, well-drained site.",
    "homeGarden": "The grid gives about 256 frost-free days; at Sandspit the median run is shorter, about 211 days from mid-April to mid-November. Either way it is a long season, but a cool one. That suits hardy vegetables such as potatoes, kale and cabbage better than anything that needs heat. The Council of the Haida Nation acquired a long-running organic farm at Tlell in September 2024. Raised beds and wind shelter help.",
-   "hardinessZone": "8b"
+   "hardinessZone": "8a"
   },
   "risks": {
    "wildfire": {
@@ -603,9 +603,15 @@
     "label": "Wikimedia Commons — File:Gwaii Haanas (28210876994).jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Gwaii_Haanas_(28210876994).jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Queen Charlotte City (now Daajing Giids), Skidegate and Sandspit are 8a; Masset is 8b.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Daajing Giids, not corrected to a station, and the validation is rated low. Monthly mean highs and lows agree with Sandspit airport’s 1991–2020 normals to within about 1 °C, but frost nights (23 in the grid, 38 at the airport) and rain do not: the grid’s 2,025 mm is about 53% above Sandspit’s 1,322 mm and about 17% above the old Queen Charlotte City gauge (about 1,730 mm, 1914–1948). Part of that is the real gradient towards the mountains, part may be grid error, and the periods differ. The Mitchell Inlet and Queen Charlotte City totals were calculated here from daily records, using months missing no more than three days. The climate is Cfb with four months averaging 10 °C or more, the minimum for that class, so it borders Cfc. The hardiness zone, 8b, is an editor’s estimate from winter lows, not a reading of the federal Canadian map, which could not be opened: the grid’s coldest average night (−5.6 °C) would suggest 9a, and Sandspit’s (about −7 °C) 8b. Risk levels, scores, soil pH and cost pressure are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Daajing Giids, not corrected to a station, and the validation is rated low. Monthly mean highs and lows agree with Sandspit airport’s 1991–2020 normals to within about 1 °C, but frost nights (23 in the grid, 38 at the airport) and rain do not: the grid’s 2,025 mm is about 53% above Sandspit’s 1,322 mm and about 17% above the old Queen Charlotte City gauge (about 1,730 mm, 1914–1948). Part of that is the real gradient towards the mountains, part may be grid error, and the periods differ. The Mitchell Inlet and Queen Charlotte City totals were calculated here from daily records, using months missing no more than three days. The climate is Cfb with four months averaging 10 °C or more, the minimum for that class, so it borders Cfc. Hardiness zone 8a is the official Canadian zone for Daajing Giids (1991–2020), from Natural Resources Canada’s municipality lookup. The lookup lists the village under its former name, Queen Charlotte City; Skidegate and Sandspit are 8a too, and Masset is 8b. The index also weighs summer warmth, rain, snow and wind; winter lows alone (−5.6 °C in the grid, about −7 °C at Sandspit) would give 9a or 8b on the US scale. Risk levels, scores, soil pH and cost pressure are editorial.",
   "climateChange": {
    "outlook2050": "No projection made for Haida Gwaii alone was found, so none is given here. What has been measured is warming: Sandspit’s yearly mean rose by about 0.8 °C between 1951–1980 and 1991–2020, and British Columbia is among the parts of Canada that have warmed most since 1948.",
    "outlook2100": "University of Victoria researchers reported in 2007 that sea level here was rising about 16 cm a century, twice the rate around Victoria. In an older local newspaper report, a geographer from the university expected 11 to 24 cm more over the following century and thought the east-coast highway of Graham Island would probably not last that long, because storm surges speed up erosion. Newer planning studies should be checked before buying near the shore.",
@@ -1044,6 +1050,14 @@
     "sourceUrl": "https://www.haidanation.ca/hl-stories/fireweed-farm",
     "quote": "acquired the Riverworks Farm on September 16, 2024",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Queen Charlotte City is in Canadian hardiness zone 8a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Queen Charlotte City | 7a | 8a | 71 | 81",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1226,6 +1240,24 @@
     "was": "(none)",
     "now": "Sandspit averaged about 61 nights a year at or below freezing in 1951–1980, against 38 in the 1991–2020 normals.",
     "why": "Replaces unconfirmed regional projections with a change calculated from the airport’s daily record (GHCN-Daily CAN01057050)."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 8b, is an editor’s estimate from winter lows, not a reading of the federal Canadian map, which could not be opened: the grid’s coldest average night (−5.6 °C) would suggest 9a, and Sandspit’s (about −7 °C) 8b.",
+    "now": "Hardiness zone 8a is the official Canadian zone for Daajing Giids (1991–2020), from Natural Resources Canada’s municipality lookup. The lookup lists the village under its former name, Queen Charlotte City; Skidegate and Sandspit are 8a too, and Masset is 8b. The index also weighs summer warmth, rain, snow and wind; winter lows alone (−5.6 °C in the grid, about −7 °C at Sandspit) would give 9a or 8b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

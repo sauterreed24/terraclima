@@ -98,18 +98,18 @@
     75
    ],
    "sunshinePct": [
-    48,
-    56,
-    62,
-    62,
-    60,
-    62,
+    41,
+    49,
+    47,
+    58,
+    59,
+    63,
     72,
     72,
-    64,
-    55,
+    58,
+    54,
     42,
-    40
+    39
    ],
    "annualPrecipMm": 348,
    "frostFreeDays": 130,
@@ -147,7 +147,7 @@
     "Tender plants set out before mid-May: the average last frost at the airport is 12 May"
    ],
    "orchard": "Fruit trees are a gamble here. Chinook thaws break winter dormancy on and off, which makes some apple, raspberry and juneberry varieties that do well in steadily cold Winnipeg hard to grow in Alberta’s chinook belt.",
-   "homeGarden": "The record gives about 134 frost-free days and about 1,086 growing degree days (base 10 °C), enough for a full warm-season vegetable garden if it is watered through July and August. The airport’s 1991–2020 averages put the last spring frost on 12 May and the first autumn frost on 25 September. The hardiness zone, 4b, is on the Canadian scale for 1991–2020."
+   "homeGarden": "The record gives about 134 frost-free days and about 1,086 growing degree days (base 10 °C), enough for a full warm-season vegetable garden if it is watered through July and August. The airport’s 1991–2020 averages put the last spring frost on 12 May and the first autumn frost on 25 September. Natural Resources Canada places Medicine Hat in hardiness zone 4b (1991–2020), but winter lows alone are 4a on the US scale, so check which scale a plant label uses."
   },
   "risks": {
    "wildfire": {
@@ -359,7 +359,7 @@
    {
     "label": "ECCC — Canadian Climate Normals 1981–2010, Medicine Hat A",
     "kind": "eccc",
-    "note": "Bright sunshine 2,544.3 hours a year, with measurable sunshine on 330.4 days.",
+    "note": "Bright sunshine 2,544.3 hours a year, with measurable sunshine on 330.4 days. Monthly share of possible sunshine from the same page.",
     "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034480&dispBack=1"
    },
    {
@@ -521,17 +521,18 @@
     "url": "https://www.medicinehat.ca/news/posts/medicine-hat-moves-to-restore-scheduled-air-service/"
    },
    {
-    "label": "Grower’s Guide — hardiness zone shift in Canada: Medicine Hat 4b, 1991–2020 (search result)",
-    "kind": "other",
-    "url": "https://growersguide.ca/hardiness-zone-shift-canada"
-   },
-   {
     "label": "Wikimedia Commons — File:Medicine Hat Fall Landmarks.jpg (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Medicine_Hat_Fall_Landmarks.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Medicine Hat is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Medicine Hat RCS station, 3.2 km away, to about 0.1 °C on average; precipitation agrees within 16%. The grid’s 280 mm a year is about 15% below the station’s 1991–2020 normal of 331 mm: roughly half of that gap is drier recent years, and the rest is a difference between grid and gauge. Snowfall, frost dates, records and storm days are Environment and Climate Change Canada station figures. The snowfall average uses observations to March 2007 and the frost dates to July 2008. Sunshine is the 1981–2010 normal, measured to 2002. The hardiness zone, 4b, is the Canadian value for 1991–2020 as given by a third-party listing of the federal lookup (search result); the federal map itself could not be opened. The Canadian formula uses more than winter cold, so it can differ from a zone based on the coldest night alone (−33.8 °C in the grid). Soil ranges, risk levels, scores and the cost figure are editorial. The irrigation cut, the 2019 fires, the berms, the search for a new airline and Kipling’s 1910 letter rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the Medicine Hat RCS station, 3.2 km away, to about 0.1 °C on average; precipitation agrees within 16%. The grid’s 280 mm a year is about 15% below the station’s 1991–2020 normal of 331 mm: roughly half of that gap is drier recent years, and the rest is a difference between grid and gauge. Snowfall, frost dates, records and storm days are Environment and Climate Change Canada station figures. The snowfall average uses observations to March 2007 and the frost dates to July 2008. Sunshine is the 1981–2010 normal, measured to 2002. Hardiness zone 4b is the official Canadian zone for Medicine Hat (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night alone (−33.8 °C in the grid) would give 4a on the US scale. Soil ranges, risk levels, scores and the cost figure are editorial. The irrigation cut, the 2019 fires, the berms, the search for a new airline and Kipling’s 1910 letter rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Medicine Hat is used here. What has been measured is warming: Canada’s land warmed about 1.7 °C between 1948 and 2016, and the Prairies were among the faster-warming regions. In the local record, summer afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020.",
    "outlook2100": "Nationally, winters warmed about 3.3 °C between 1948 and 2016 and summers about 1.5 °C. If that continues, extreme cold should ease while summer evaporation rises on land that is already short of water; how far precipitation will change here is uncertain.",
@@ -870,6 +871,22 @@
     "sourceUrl": "https://calgary.ctvnews.ca/southern-alberta-farmers-allocated-50-less-water-than-normal-for-2024-smrid-1.6834190",
     "quote": "southern alberta farmers allocated 50 less water than normal for 2024",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Medicine Hat is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Medicine Hat | 4a | 4b | 40 | 45",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.sunshinePct",
+    "claim": "Monthly share of possible sunshine at Medicine Hat A, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=medicine+hat&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=3034480&dispBack=1",
+    "quote": "% of possible daylight hours 41.2 48.6 47.4 58.3 59.3 62.5 71.7 72.3 58.3 54.3 42.0 38.9",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1034,6 +1051,24 @@
     "was": "and the city was seeking a replacement carrier at that time, so check for news.",
     "now": "and the city was still looking for a replacement carrier in the latest reports found, so check for news.",
     "why": "A fresh search found no replacement airline announced."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone, 4b, is on the Canadian scale for 1991–2020.",
+    "now": "Natural Resources Canada places Medicine Hat in hardiness zone 4b (1991–2020), but winter lows alone are 4a on the US scale, so check which scale a plant label uses.",
+    "why": "Natural Resources Canada’s municipality lookup gives Medicine Hat zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 4b, is the Canadian value for 1991–2020 as given by a third-party listing of the federal lookup (search result); the federal map itself could not be opened. The Canadian formula uses more than winter cold, so it can differ from a zone based on the coldest night alone (−33.8 °C in the grid).",
+    "now": "Hardiness zone 4b is the official Canadian zone for Medicine Hat (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night alone (−33.8 °C in the grid) would give 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Medicine Hat zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.climate.sunshinePct",
+    "was": "[48, 56, 62, 62, 60, 62, 72, 72, 64, 55, 42, 40]",
+    "now": "[41, 49, 47, 58, 59, 63, 72, 72, 58, 54, 42, 39]",
+    "why": "The station’s 1981–2010 normals for the share of possible daylight hours; the old series had no source."
    }
   ],
   "removed": [
@@ -1051,6 +1086,11 @@
     "field": "profile.confidenceNotes",
     "claim": "; some web listings give 4b, and Canada’s own map uses a different formula",
     "why": "No source for either statement was opened."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Grower’s Guide — hardiness zone shift in Canada: Medicine Hat 4b, 1991–2020 (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

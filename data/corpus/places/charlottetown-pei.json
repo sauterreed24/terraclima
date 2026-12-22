@@ -84,7 +84,21 @@
    ],
    "annualPrecipMm": 1265,
    "frostFreeDays": 150,
-   "hardinessZone": "5b"
+   "hardinessZone": "5b",
+   "snowCm": [
+    73.2,
+    61.7,
+    41.9,
+    21.4,
+    2.2,
+    0,
+    0,
+    0,
+    0,
+    1.5,
+    20.5,
+    62.5
+   ]
   },
   "soil": {
    "texture": "Deep fine sandy loam over glacial till from red sandstone (Charlottetown series)",
@@ -112,7 +126,7 @@
     "Crops without irrigation in a dry August such as 2025"
    ],
    "orchard": "Winter sets the limit for fruit trees: the coldest night of an average year is about −23 °C, and the airport fell to −27.1 °C on 4 February 2023. That points to cold-hardy apples, on a site sheltered from the wind.",
-   "homeGarden": "The average last frost at the airport is 17 May and the average first is 18 October. Start tomatoes and squash indoors, give them a wall or windbreak, and test the soil before liming, since vegetables want less acidity than potatoes do. Zone 5b is the Canadian federal zone for the city on the map updated in 2025 (search result)."
+   "homeGarden": "The average last frost at the airport is 17 May and the average first is 18 October. Start tomatoes and squash indoors, give them a wall or windbreak, and test the soil before liming, since vegetables want less acidity than potatoes do. Natural Resources Canada places Charlottetown in hardiness zone 5b (1991–2020)."
   },
   "risks": {
    "wildfire": {
@@ -305,7 +319,7 @@
    {
     "label": "ECCC — Canadian Climate Normals 1991–2020, Charlottetown (Airport)",
     "kind": "eccc",
-    "note": "Yearly precipitation 1,135.7 mm, snowfall 284.8 cm, frost-free period 153 days.",
+    "note": "Yearly precipitation 1,135.7 mm, snowfall 284.8 cm, frost-free period 153 days. The monthly snowfall series is from this page.",
     "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0"
    },
    {
@@ -534,12 +548,13 @@
     "url": "https://en.wikipedia.org/wiki/Northumberland_Ferries_Limited"
    },
    {
-    "label": "CBC News — P.E.I. plant hardiness zones on the 2025 federal map (search result)",
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
     "kind": "other",
-    "url": "https://www.cbc.ca/lite/story/1.7624075"
+    "note": "Charlottetown is zone 5b for 1991–2020 and was 5b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures come from the Daymet grid for 1996–2025, checked against Charlottetown airport. The airport’s own 1991–2020 normals run about 1.6 °C colder on January nights and give 153 frost-free days against the grid’s 169; the airport stands inland and higher than the harbour and the periods differ, so both are quoted with their source. Hardiness 5b is Natural Resources Canada’s zone on the 2025 map, as reported by CBC (search result); it is not a US zone, which would use winter cold alone and falls on the 5b/6a line here. The rental vacancy, sea-level, downtown-building and potato-crop figures and the ranking in the provincial risk assessment come from search results whose pages were not opened.",
+  "confidenceNotes": "Climate figures come from the Daymet grid for 1996–2025, checked against Charlottetown airport. The airport’s own 1991–2020 normals run about 1.6 °C colder on January nights and give 153 frost-free days against the grid’s 169; the airport stands inland and higher than the harbour and the periods differ, so both are quoted with their source. Hardiness zone 5b is the official Canadian zone for Charlottetown (1991–2020), from Natural Resources Canada’s municipality lookup. Monthly snowfall is the airport’s 1991–2020 normal. The rental vacancy, sea-level, downtown-building and potato-crop figures and the ranking in the provincial risk assessment come from search results whose pages were not opened.",
   "climateChange": {
    "outlook2050": "The province’s 2021 climate risk assessment, which looks ahead to 2050, ranks coastal erosion among the most significant hazards. For the city this mostly means higher water in the harbour during storms and faster wear on soft sandstone banks.",
    "outlook2100": "A 2025 city report says more than 550 downtown buildings could be at risk by the end of the century, up from about 200 in a 2020 study. The land around Charlottetown is also slowly sinking, so the sea gains on it faster than the global rise alone would suggest.",
@@ -1083,11 +1098,19 @@
    },
    {
     "field": "place.growability.hardinessZone",
-    "claim": "Charlottetown stays in Canadian zone 5b on the 2025 federal map",
+    "claim": "Charlottetown is in Canadian hardiness zone 5b (1991–2020)",
     "verdict": "supported",
-    "sourceUrl": "https://www.cbc.ca/lite/story/1.7624075",
-    "quote": "Charlottetown saw no change; it remains a 5B",
-    "via": "search-snippet"
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Prince Edward Island | Charlottetown | 5b | 5b | 55 | 59",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall normals at the airport, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=charlottetown&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8300301&dispBack=0",
+    "quote": "Snowfall (cm) 73.2 61.7 41.9 21.4 2.2 0.0 0.0 0.0 0.0 1.5 20.5 62.5 284.8 C",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1210,6 +1233,24 @@
     "was": "continentality, sea-breeze, hurricane-track",
     "now": "continentality, hurricane-track",
     "why": "No opened source measures or describes a sea breeze at Charlottetown."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 5b is the Canadian federal zone for the city on the map updated in 2025 (search result).",
+    "now": "Natural Resources Canada places Charlottetown in hardiness zone 5b (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Charlottetown zone 5b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 5b is Natural Resources Canada’s zone on the 2025 map, as reported by CBC (search result); it is not a US zone, which would use winter cold alone and falls on the 5b/6a line here.",
+    "now": "Hardiness zone 5b is the official Canadian zone for Charlottetown (1991–2020), from Natural Resources Canada’s municipality lookup. Monthly snowfall is the airport’s 1991–2020 normal.",
+    "why": "Natural Resources Canada’s municipality lookup gives Charlottetown zone 5b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "(none)",
+    "now": "[73.2, 61.7, 41.9, 21.4, 2.2, 0, 0, 0, 0, 1.5, 20.5, 62.5]",
+    "why": "ECCC 1991–2020 monthly normals for the airport, 284.8 cm a year."
    }
   ],
   "removed": [
@@ -1227,6 +1268,11 @@
     "field": "place.growability.orchard",
     "claim": "No figures for commercial orchards or vineyards near the city were found.",
     "why": "A remark about how the profile was researched, not about the place."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "CBC News — P.E.I. plant hardiness zones on the 2025 federal map (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
    }
   ]
  }

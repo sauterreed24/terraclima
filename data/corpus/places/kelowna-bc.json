@@ -102,7 +102,7 @@
    ],
    "annualPrecipMm": 351,
    "frostFreeDays": 165,
-   "hardinessZone": "6b"
+   "hardinessZone": "7a"
   },
   "soil": {
    "texture": "Silt, sand and gravel laid down by glaciers, meltwater lakes and streams, varying from one bench to the next",
@@ -116,7 +116,7 @@
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "growsWell": [
     "Wine grapes",
     "Apples",
@@ -130,7 +130,7 @@
     "Anything unirrigated through a dry spell that averages about 31 days"
    ],
    "orchard": "Father Charles Pandosy planted the valley’s first vineyard at the Kelowna mission in 1859, and commercial fruit growing was well established by the 1890s. Vineyards are common in and south of the city. The UBC Okanagan station fell to −26.9 °C on 13 January 2024. The head of the BC Fruit Growers’ Association then projected losses of at least 90% in peaches, apricots, nectarines and plums, while apple trees coped much better.",
-   "homeGarden": "Site matters more than date here. In the 1981–2010 normals the median last frost fell on 23 April at a bench station in East Kelowna, 1 May at a nursery near the lake and 16 May at the airport; median first frosts fell between 23 September and 14 October. Water all summer. Zone 6b is an estimate on the US scale, not Canada’s federal zone: the shore leans towards 7a and exposed ground inland towards 6a."
+   "homeGarden": "Site matters more than date here. In the 1981–2010 normals the median last frost fell on 23 April at a bench station in East Kelowna, 1 May at a nursery near the lake and 16 May at the airport; median first frosts fell between 23 September and 14 October. Water all summer. Natural Resources Canada places Kelowna in hardiness zone 7a (1991–2020), but yearly lows on higher ground at UBC Okanagan are nearer 6a on the US scale, so choose hardier plants away from the lake."
   },
   "risks": {
    "wildfire": {
@@ -566,9 +566,15 @@
     "kind": "eccc",
     "note": "January nights −5.9 °C, July afternoons 28.5 °C, 27.8 days a year above 30 °C; no annual precipitation or snowfall normal.",
     "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&climate_id=1123970&dispBack=0"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Kelowna is zone 7a for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station, so climate confidence is rated low. They still agree closely with the old nursery station near the lake: about 346 mm a year against 344.5 mm in its 1981–2010 normals. The airport, higher and inland, is colder and wetter, and its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so station comparisons here use 1981–2010. The Köppen code Dfa sits on several boundaries. The record’s total is only about 8 mm above the semi-arid limit; its warmest month, about 22.3 °C, just passes the hot-summer line, which none of the three stations reach (they give Dfb); and a −3 °C winter limit would make it Cfa. Hardiness zone 6b is an estimate on the US scale, not Canada’s federal zone: the grid’s coldest night, −17.2 °C, falls just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a. Haze days count hours when the station reported haze, and stand in for smoke. The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results. Soil values, risk levels, access, cost and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station, so climate confidence is rated low. They still agree closely with the old nursery station near the lake: about 346 mm a year against 344.5 mm in its 1981–2010 normals. The airport, higher and inland, is colder and wetter, and its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so station comparisons here use 1981–2010. The Köppen code Dfa sits on several boundaries. The record’s total is only about 8 mm above the semi-arid limit; its warmest month, about 22.3 °C, just passes the hot-summer line, which none of the three stations reach (they give Dfb); and a −3 °C winter limit would make it Cfa. Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a. Haze days count hours when the station reported haze, and stand in for smoke. The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results. Soil values, risk levels, access, cost and scores are editorial.",
   "climateChange": {
    "outlook2050": "A 2020 study for the three Okanagan regional districts projects about 22 days a year above 30 °C across the region by the 2050s, up from about six in its baseline. That average includes high ground, so valley towns already see more: Kelowna’s airport averaged about 28 in the 1991–2020 normals. A provincial farming guidebook projects about 49 more frost-free days a year by the 2050s, against 1961–1990, as an average for the Central Okanagan and Okanagan-Similkameen districts together.",
    "outlook2100": "No late-century figure for Kelowna itself is given here. The 2020 regional study expects hotter, drier summers and more precipitation in the other seasons. If that continues beyond the 2050s, orchards and lawns will need more water in July and August, and how far it goes depends on emissions.",
@@ -887,6 +893,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
     "quote": "near Vernon at least 200 homes were destroyed, according to the Okanagan Indian Band",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Kelowna is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Kelowna | 6a | 7a | 64 | 72",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1027,6 +1041,30 @@
     "was": "An 80-year-old woman died trying to escape it.",
     "now": "An 80-year-old woman died trying to escape it. Near Vernon, at the north end of the valley, fires destroyed at least 200 homes, according to the Okanagan Indian Band.",
     "why": "The account of August 2026 left out its largest loss of homes, given on the same page."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6b is an estimate on the US scale, not Canada’s federal zone: the shore leans towards 7a and exposed ground inland towards 6a.",
+    "now": "Natural Resources Canada places Kelowna in hardiness zone 7a (1991–2020), but yearly lows on higher ground at UBC Okanagan are nearer 6a on the US scale, so choose hardier plants away from the lake.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6b is an estimate on the US scale, not Canada’s federal zone: the grid’s coldest night, −17.2 °C, falls just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

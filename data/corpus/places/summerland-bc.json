@@ -142,7 +142,7 @@
     "Early blossom on low ground, where cold air collects"
    ],
    "orchard": "Peaches, cherries, apricots, apples and pears are the district’s established tree fruits, and wineries now share the benches. About half of years at the town’s station had their last frost by 19 April, though one came as late as 17 May 2003. The cold of December 2022 caused significant vine damage across the Okanagan, and irrigation water is rationed in dry years.",
-   "homeGarden": "About 175 frost-free days and roughly 1,250 growing degree days (base 10 °C) suit most warm-season vegetables, given summer water; permanent watering restrictions apply. Early May can still bring frost. Zone 7a is an estimate from the coldest night of an average year, about −17.6 °C, and sits on the edge of zone 6b."
+   "homeGarden": "About 175 frost-free days and roughly 1,250 growing degree days (base 10 °C) suit most warm-season vegetables, given summer water; permanent watering restrictions apply. Early May can still bring frost. Natural Resources Canada places Summerland in hardiness zone 7a (1991–2020), and the coldest night of an average year is about −17.6 °C."
   },
   "risks": {
    "wildfire": {
@@ -567,9 +567,15 @@
     "label": "Government of British Columbia — News release on the Highway 97 slide of 31 January 2019 (search result)",
     "kind": "other",
     "url": "https://news.gov.bc.ca/releases/2019TRAN0026-000323"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Summerland is zone 7a for 1991–2020 and was 6b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The town’s climate station, 4.5 km away, agrees within 0.5 °C on average, but its gauge catches less: its monthly means add up to about 300 mm a year against 368 mm in the grid. Many winter months are missing at the station, an open gauge misses some snow, and the grid cell is higher, so the true figure probably lies between. That gap matters for the Köppen class. The grid gives Dfb, about 40 mm above the dry-climate limit of about 324 mm, while the station’s total would give BSk. The coldest month averages about −1.4 °C, so a −3 °C dividing line would give Cfb. Zone 7a is an estimate and lies within half a degree of zone 6b; the federal Canadian hardiness map could not be opened. Snowfall and sunshine are 1971–2000 normals from the closed Summerland CDA station; no newer ones exist here. The local 2018 flood, the 2023 slides, the drought levels of 2025–26, the 2005 irrigation share and the split of fire losses rest on search results rather than opened pages. No local climate projection was opened; the outlooks reason from national figures. Soil values, risk levels, cost pressure and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The town’s climate station, 4.5 km away, agrees within 0.5 °C on average, but its gauge catches less: its monthly means add up to about 300 mm a year against 368 mm in the grid. Many winter months are missing at the station, an open gauge misses some snow, and the grid cell is higher, so the true figure probably lies between. That gap matters for the Köppen class. The grid gives Dfb, about 40 mm above the dry-climate limit of about 324 mm, while the station’s total would give BSk. The coldest month averages about −1.4 °C, so a −3 °C dividing line would give Cfb. Hardiness zone 7a is the official Canadian zone for Summerland (1991–2020), from Natural Resources Canada’s municipality lookup. Snowfall and sunshine are 1971–2000 normals from the closed Summerland CDA station; no newer ones exist here. The local 2018 flood, the 2023 slides, the drought levels of 2025–26, the 2005 irrigation share and the split of fire losses rest on search results rather than opened pages. No local climate projection was opened; the outlooks reason from national figures. Soil values, risk levels, cost pressure and scores are editorial.",
   "climateChange": {
    "outlook2050": "Canada’s land warmed by about 1.7 °C between 1948 and 2016, and a 2015 study expects the number of days on which fires spread in Canada to rise by 35 to 400% by 2050. For Summerland that points to hotter, drier fire seasons and more demand on the Trout Creek reservoirs.",
    "outlook2100": "If warming continues, the likely direction is a longer growing season with more days above 35 °C, less reliable summer water, and winters that still deliver the occasional damaging freeze.",
@@ -1051,6 +1057,14 @@
     "sourceUrl": "https://globalnews.ca/news/4170902/flooding-prompts-local-state-of-emergency-in-summerland/amp",
     "quote": "declared a local state of emergency in Garnet Valley after the swollen creek breached its banks",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Summerland is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Summerland | 6b | 7a | 66 | 72",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1209,6 +1223,18 @@
     "was": "rain-shadow, lake-effect, cold-air-drainage",
     "now": "rain-shadow, cold-air-drainage",
     "why": "No measured lake effect at Summerland; midwinter nights at its station are colder than at Penticton’s airport."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 7a is an estimate from the coldest night of an average year, about −17.6 °C, and sits on the edge of zone 6b.",
+    "now": "Natural Resources Canada places Summerland in hardiness zone 7a (1991–2020), and the coldest night of an average year is about −17.6 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Summerland zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 7a is an estimate and lies within half a degree of zone 6b; the federal Canadian hardiness map could not be opened.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Summerland (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Summerland zone 7a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

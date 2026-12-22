@@ -113,7 +113,7 @@
     "Deep-rooted crops on lots where bedrock is close to the surface"
    ],
    "orchard": "Commercial apple growing in Nova Scotia is centred on the sheltered Annapolis Valley, not on this cool coast. Apples can suit a protected Halifax garden, but spring is late and salt wind and hurricanes are real risks. Blueberries like acid ground, and lowbush blueberry grows wild on Nova Scotia’s barrens.",
-   "homeGarden": "The grid gives about 184 frost-free days, and Shearwater averages 181 (30 April to 29 October, 1991–2012 data). Inland is shorter: the airport’s median is 159 days, from 8 May to 17 October (1961–2010). Cool-season vegetables fit best; raised beds help where soil is thin. Zone 6b is an estimate from the coldest night of an average year, about −19.9 °C, not a Canadian map reading."
+   "homeGarden": "The grid gives about 184 frost-free days, and Shearwater averages 181 (30 April to 29 October, 1991–2012 data). Inland is shorter: the airport’s median is 159 days, from 8 May to 17 October (1961–2010). Cool-season vegetables fit best; raised beds help where soil is thin. Natural Resources Canada places Halifax in hardiness zone 6b (1991–2020), and the coldest night of an average year is about −19.9 °C."
   },
   "risks": {
    "wildfire": {
@@ -546,9 +546,15 @@
     "label": "Wikimedia Commons — Halifax Harbour Sunset Skyline (hero photo)",
     "kind": "other",
     "url": "https://commons.wikimedia.org/wiki/File:Halifax_Harbour_Sunset_Skyline,_Nova_Scotia_(24237034620).jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Halifax is zone 6b for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The record is not corrected to a station and its own confidence is low, but it sits within about 1 °C of Shearwater’s 1991–2020 monthly normals, 6 km away, and within 3% of its yearly precipitation. Snowfall, fog and heat-day counts are station normals for 1991–2020; frost dates come from shorter or older runs, 1991–2012 at Shearwater and 1961–2010 at the airport. The Köppen code Dfb holds with January averaging about −3.7 °C, but that is close to the −3 °C line some versions use, beyond which the coast would be oceanic. The hardiness zone, soil pH, drainage and water-holding are estimates. Risk levels and scores are editorial. Sea-level rates, projections, housing, the 2025 water restrictions and the general soil description rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The record is not corrected to a station and its own confidence is low, but it sits within about 1 °C of Shearwater’s 1991–2020 monthly normals, 6 km away, and within 3% of its yearly precipitation. Snowfall, fog and heat-day counts are station normals for 1991–2020; frost dates come from shorter or older runs, 1991–2012 at Shearwater and 1961–2010 at the airport. The Köppen code Dfb holds with January averaging about −3.7 °C, but that is close to the −3 °C line some versions use, beyond which the coast would be oceanic. Hardiness zone 6b is the official Canadian zone for Halifax (1991–2020), from Natural Resources Canada’s municipality lookup. Soil pH, drainage and water-holding are estimates. Risk levels and scores are editorial. Sea-level rates, projections, housing, the 2025 water restrictions and the general soil description rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "The Climate Atlas of Canada’s high-emissions scenario gives Halifax a mean yearly temperature near 8.6 °C for 2021–2050, against 6.8 °C for 1976–2005, with somewhat more precipitation (search result). That points to more winter rain and less lasting snow. The municipality, whose climate plan is called HalifACT, expects more heat waves, more rain and more severe storms and floods (search result).",
    "outlook2100": "An older federal study of Halifax Harbour put sea-level rise over 2000–2100 at 16 cm if the past rate simply continued, and at 57 cm as its upper limit (search result). Each step lets a surge like Juan’s reach further inland. Newer projections should be checked before buying near the shore.",
@@ -866,6 +872,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Point_Pleasant_Park",
     "quote": "Nearly three quarters of the park's trees were knocked down",
     "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Halifax is in Canadian hardiness zone 6b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Nova Scotia | Halifax | 6a | 6b | 62 | 67",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1030,6 +1044,18 @@
     "was": "cool-summer-maritime, hurricane-coast",
     "now": "cool-summer-maritime, hurricane-coast, fog-belt-coast",
     "why": "ECCC normals give fog on about 104 days a year at the airport, and 10 to 14 days a month from May to August at Shearwater."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6b is an estimate from the coldest night of an average year, about −19.9 °C, not a Canadian map reading.",
+    "now": "Natural Resources Canada places Halifax in hardiness zone 6b (1991–2020), and the coldest night of an average year is about −19.9 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Halifax zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, soil pH, drainage and water-holding are estimates.",
+    "now": "Hardiness zone 6b is the official Canadian zone for Halifax (1991–2020), from Natural Resources Canada’s municipality lookup. Soil pH, drainage and water-holding are estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Halifax zone 6b for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [

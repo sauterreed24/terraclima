@@ -98,7 +98,7 @@
    ],
    "annualPrecipMm": 2618,
    "frostFreeDays": 220,
-   "hardinessZone": "7b"
+   "hardinessZone": "8a"
   },
   "soil": {
    "texture": "Organic muskeg soils over glaciomarine clay, some glacial till and bedrock",
@@ -112,7 +112,7 @@
   },
   "growability": {
    "score": 30,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
     "Kale, cabbage and other cool-season brassicas",
     "Lettuce and spinach",
@@ -546,9 +546,15 @@
     "label": "City of Prince Rupert — Boil water notice to continue 4–6 weeks, January 2025 (search result)",
     "kind": "other",
     "url": "https://www.princerupert.ca/node/1486"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Prince Rupert is zone 8a for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Prince Rupert airport; precipitation is uncorrected. The grid’s 2,108 mm a year is about 20% below the airport’s 1981–2010 normal of 2,619 mm and further below the city gauges, so read it as a cautious figure: a 1 km cell and sparse stations can miss local rain, and the periods differ. The newer airport station averaged about 2,421 mm in 2019–2025, its most complete recent years. No 1991–2020 normals are published for Prince Rupert. The Köppen code is Cfb, with exactly four months averaging 10 °C or more, so it lies close to the cooler Cfc. The hardiness zone is an editor’s estimate, not the Canadian federal map value, which was not opened: airport lows averaged about −14 °C in 1996–2005, which fits 7b, but the grid’s −11 °C would suggest 8a. Soil pH, scores and risk levels are editorial. The 1957 slide, the 2025 road closure, the 2026 derailment, the water emergency and boil-water notices, the emergency-department closures and the national sea-level range rest on search results.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Prince Rupert airport; precipitation is uncorrected. The grid’s 2,108 mm a year is about 20% below the airport’s 1981–2010 normal of 2,619 mm and further below the city gauges, so read it as a cautious figure: a 1 km cell and sparse stations can miss local rain, and the periods differ. The newer airport station averaged about 2,421 mm in 2019–2025, its most complete recent years. No 1991–2020 normals are published for Prince Rupert. The Köppen code is Cfb, with exactly four months averaging 10 °C or more, so it lies close to the cooler Cfc. Hardiness zone 8a is the official Canadian zone for Prince Rupert (1991–2020), from Natural Resources Canada’s municipality lookup. The coldest night of the year averaged about −14 °C at the airport in 1996–2005, against −11 °C in the grid. Soil pH, scores and risk levels are editorial. The 1957 slide, the 2025 road closure, the 2026 derailment, the water emergency and boil-water notices, the emergency-department closures and the national sea-level range rest on search results.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Prince Rupert is used here. The measured direction is towards milder winters: at the airport, December–February nights averaged about −2.2 °C in 1963–1982 and about −0.6 °C in 1984–2003. More of the winter’s precipitation is therefore likely to arrive as rain, while cold snaps such as January 2012 still occur.",
    "outlook2100": "No confirmed local figure is given here. Canada’s 2019 climate assessment puts relative sea-level change along the country’s coasts by 2100, under high emissions, anywhere from a fall of 84 cm to a rise of 93 cm, depending largely on whether the land itself is rising or sinking. Any rise at Prince Rupert would reach docks and low waterfront first.",
@@ -979,6 +985,14 @@
     "sourceUrl": "https://changingclimate.ca/CCCR2019/chapter/7-0/7-5/7-5-2/7-5-2-4/figure-7-16-4/",
     "quote": "Values range from a sea-level fall of 84 cm to a sea-level rise of 93 cm",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Prince Rupert is in Canadian hardiness zone 8a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Prince Rupert | 7b | 8a | 75 | 84",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1107,6 +1121,24 @@
     "was": "the water emergency, the",
     "now": "the water emergency and boil-water notices, the",
     "why": "Adds the notices to the list of search-only facts."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "7b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Prince Rupert zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "7b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Prince Rupert zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an editor’s estimate, not the Canadian federal map value, which was not opened: airport lows averaged about −14 °C in 1996–2005, which fits 7b, but the grid’s −11 °C would suggest 8a.",
+    "now": "Hardiness zone 8a is the official Canadian zone for Prince Rupert (1991–2020), from Natural Resources Canada’s municipality lookup. The coldest night of the year averaged about −14 °C at the airport in 1996–2005, against −11 °C in the grid.",
+    "why": "Natural Resources Canada’s municipality lookup gives Prince Rupert zone 8a for 1991–2020 (page opened 22 December 2026)."
    }
   ],
   "removed": [
