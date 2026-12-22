@@ -33,6 +33,7 @@ import {
 import { placeFeelScore } from "./place-feel";
 import { computeKoppen, parseAuthoredKoppen } from "./koppen";
 import { computeBioclim } from "./bioclim";
+import { hardinessZoneLabel } from "./hardiness";
 import { fmtDelta, fmtPrecip, fmtTemp } from "./units";
 
 // Ranking notes are written in the reader's units (°F, inches) straight from
@@ -327,7 +328,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
       }
       case "best-growability":
         return { place: p, score: p.scores.growability, note: [
-          p.climate.hardinessZone && `Hardiness zone ${p.climate.hardinessZone}`,
+          p.climate.hardinessZone && `Hardiness zone ${hardinessZoneLabel(p)}`,
           p.climate.frostFreeDays != null && `${p.climate.frostFreeDays} frost-free days`,
         ].filter(Boolean).join(" · ") || undefined };
       case "hidden-gems":

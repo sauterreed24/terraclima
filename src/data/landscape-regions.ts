@@ -25,6 +25,7 @@ export const LANDSCAPE_REGIONS: Readonly<Record<string, string>> = {
   "White Mountains": "mount-washington-nh",
   "Green Mountains": "stowe-vt",
   Berkshires: "pittsfield-ma",
+  "Mount Desert Island Acadia": "bar-harbor-me",
   "Finger Lakes": "ithaca-ny",
   "Eastern Sierra": "bishop-ca lone-pine-ca mammoth-lakes-ca",
   "Lake Tahoe": "truckee-ca",

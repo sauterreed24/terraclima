@@ -77,4 +77,16 @@ describe("buildGrowabilityRationale", () => {
     expect(text).toContain("active growing-season moisture index undefined");
     expect(text).toContain("growing degree days");
   });
+
+  it("names the scale of a Canadian zone", () => {
+    const seasonLine = (country: "Canada" | "USA" | "Mexico", hardinessZone: string) => buildGrowabilityRationale(makePlace({
+      country,
+      climate: makeClimate({ tempHighC: M(Array(12).fill(15)), precipMm: M(Array(12).fill(100)), hardinessZone }),
+      soil: { notes: "Deep loam." } as never,
+      growability: { score: 50, hardinessZone, growsWell: [], tricky: [] },
+    })).lines.join(" ");
+    expect(seasonLine("Canada", "6b")).toContain("zone 6b (Canadian scale).");
+    expect(seasonLine("USA", "6b")).toContain("zone 6b.");
+    expect(seasonLine("Mexico", "12a equiv.")).toContain("zone 12a equivalent.");
+  });
 });

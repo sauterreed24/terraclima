@@ -70,6 +70,23 @@ describe("hardiness zones", () => {
     expect(PLACES_BY_ID[ids("zone 6 colorado")[0]!]!.region).toBe("Colorado");
     expect(ids("zone 99")).toEqual([]);
   });
+
+  it("a named scale keeps to the places that use it", () => {
+    const canadian = (q: string) => ids(q).map(id => PLACES_BY_ID[id]!.country === "Canada");
+    for (const zone of ["5", "6-8"]) {
+      const all = ids(`zone ${zone}`);
+      const usda = ids(`usda zone ${zone}`);
+      const canada = ids(`canadian zone ${zone}`);
+      expect(usda.length).toBeGreaterThan(0);
+      expect(canada.length).toBeGreaterThan(0);
+      expect(canadian(`usda zone ${zone}`)).not.toContain(true);
+      expect(canadian(`canadian zone ${zone}`)).not.toContain(false);
+      expect([...usda, ...canada].sort()).toEqual([...all].sort());
+      expect(ids(`zone ${zone} usda`)).toEqual(usda);
+      expect(ids(`usda or canadian zone ${zone}`)).toEqual(all);
+    }
+    expect(new Set(ids("canadian zone 1-9 ontario").map(id => PLACES_BY_ID[id]!.region))).toEqual(new Set(["Ontario"]));
+  });
 });
 
 describe("names people slip on", () => {
@@ -138,4 +155,46 @@ describe("words that name the place Enter may open", () => {
     "mountain", "beach", "desert", "ocean", "lake", "coast", "snow", "coffee", "san", "colorado", "colarado", "californa",
     "oregan", "pennsilvania", "pheonix", "durango", "grand marais", "nashville", "sacramento", "richmond", "zone 9", "humdi",
   ])("%s goes to the list", q => expect(opens(q)).toBeNull());
+});
+
+describe("towns inside a zone", () => {
+  it.each([
+    // A whole town name and its state.
+    ["Shelter Valley CA", "borrego-springs-ca"], ["North East PA", "erie-pa"], ["mountain city ga", "clayton-ga"],
+    ["valley head al", "mentone-al"], ["Alley Spring MO", "eminence-mo"], ["rock island washington", "wenatchee-wa"],
+    ["madison ohio", "geneva-on-the-lake-oh"], ["bend or", "bend-or"], ["seaside ca", "monterey-ca"],
+    // The place's own name before a town of that name next door, and before another state's.
+    ["Marfa TX", "marfa-tx"], ["Crested Butte Colorado", "crested-butte-co"], ["Grand Marais MI", "grand-marais-mi"], ["boulder c", "boulder-co"],
+    // The last town in its list.
+    ["plain wa", "leavenworth-wa"], ["Sandy", "alta-ut"], ["Albion", "mendocino-ca"],
+    // A town's whole name before part of another place's.
+    ["Townsend", "gatlinburg-tn"], ["Fern Valley", "idyllwild-ca"], ["The Dalles", "hood-river-gorge"], ["victor", "driggs-id"],
+    ["san miguel", "san-miguel-de-allende-mx"],
+    // The last word still being typed.
+    ["suttons b", "traverse-city-mi"], ["suttons ba", "traverse-city-mi"], ["sister ba", "door-county-wi"], ["auke ba", "juneau-ak"],
+    ["sturgeon ba", "door-county-wi"], ["egg ha", "door-county-wi"],
+    ["Mount Desert Island", "bar-harbor-me"], ["acadia", "bar-harbor-me"],
+  ])("%s leads to %s", (q, id) => expect(ids(q)[0]).toBe(id));
+
+  it("a word that mostly describes places stays a description", () => {
+    expect(ids("beach")[0]).not.toBe("medora-nd");
+    expect(ids("plain")[0]).not.toBe("leavenworth-wa");
+    // Mount Desert Island is no desert.
+    expect(ids("desert").indexOf("bar-harbor-me")).toBeGreaterThan(20);
+    expect(regions("washington").has("Washington")).toBe(true);
+    expect(ids("washington").indexOf("st-george-ut")).toBeGreaterThan(ids("washington").indexOf("leavenworth-wa"));
+  });
+
+  it("a town with its state finds the places in that state that have it", () => {
+    const missed: string[] = [];
+    // One town in three keeps this quick.
+    const towns = PLACES.flatMap(p => (p.settlementsWithinZone ?? []).map(({ name }) => ({ name, region: p.region }))).filter((_, i) => i % 3 === 0);
+    for (const { name, region } of towns) {
+      const { rankByPlace } = searchPlaces(PLACES, `${name} ${region}`);
+      const best = Math.min(...rankByPlace.values());
+      const top = PLACES.filter(p => rankByPlace.get(p) === best);
+      if (!top.length || !top.every(p => p.region === region && p.settlementsWithinZone?.some(s => s.name === name))) missed.push(`${name} ${region}`);
+    }
+    expect(missed).toEqual([]);
+  });
 });

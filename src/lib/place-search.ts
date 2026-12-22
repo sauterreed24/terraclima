@@ -43,7 +43,11 @@
 // and everything else only as a whole word, singular or plural: not the Oliver
 // Mansion, not Brandywine. A town it begins (Cornwall, half typed) comes last.
 //
-// "zone 9b" is a filter on the USDA hardiness zone, not two words.
+// "zone 9b" is a filter on the hardiness zone, not two words. "usda zone 9b" leaves out Canada, whose
+// zones are on its own scale; "canadian zone 5b" keeps only Canada.
+//
+// Towns. A query that is a town's whole name ("davis"), or that name and its state ("valley head al"),
+// puts the town's place first; the start of a longer town name ("suttons b") counts as locality.
 //
 // Abbreviations. "mt", "ft", "pt", "st" and a few more also match their
 // spelled-out word, and the reverse, as whole words (`WORD_VARIANTS`).
@@ -180,8 +184,18 @@ function zoneSpan(zone: string): ZoneSpan {
   return [half?.toLowerCase() === "b" ? lo + 1 : lo, half?.toLowerCase() === "a" ? lo : lo + 1];
 }
 
+/** A named scale, with the "or" between two of them ("usda or canadian zone 5"). */
+const ZONE_SCALE = /\b(usda|canadian)\b(?:\s*(?:\/|&|\bor\b|\band\b)\s*(?=(?:usda|canadian)\b))?/gi;
+
+interface HardinessZoneQuery {
+  spans: ZoneSpan[];
+  /** The scale asked for by name; null when none, or both, are named. */
+  scale: "usda" | "canadian" | null;
+  rest: string;
+}
+
 /** The hardiness zones asked for in the query ("zone 9", "usda zone 9b", "zones 8 and 9", "zone 9-10"), or null. */
-export function hardinessZoneQuery(query: string | null | undefined): { spans: ZoneSpan[]; rest: string } | null {
+export function hardinessZoneQuery(query: string | null | undefined): HardinessZoneQuery | null {
   const pattern = BARE_HALF_ZONE.test(query ?? "") ? BARE_HALF_ZONE : ZONE;
   const asked = pattern.exec(query ?? "")?.[1];
   if (!asked) return null;
@@ -189,7 +203,12 @@ export function hardinessZoneQuery(query: string | null | undefined): { spans: Z
     const ends = (part.match(/\d+\s*[ab]?/gi) ?? []).map(zoneSpan).flat();
     return [Math.min(...ends), Math.max(...ends)];
   });
-  return { spans, rest: query!.replace(pattern, " ") };
+  const scales = new Set([...query!.matchAll(ZONE_SCALE)].map(m => m[1]!.toLowerCase()));
+  return {
+    spans,
+    scale: scales.size === 1 ? (scales.has("usda") ? "usda" : "canadian") : null,
+    rest: query!.replace(pattern, " ").replace(ZONE_SCALE, " "),
+  };
 }
 
 /** "9b equiv.", "9a/9b" and "10b/11a" hold several zones; a zone without a letter ("11") covers both halves. */
@@ -278,7 +297,9 @@ function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number
     // keeps the locality tier, so partial typing still finds the town's place.
     // The same goes for one word of a longer town name: "desert" is not what Mount Desert, Maine is.
     const partOfNearbyTownOnly =
-      !token.phrase && !fields.locality.includes(`  ${token.text}  `) && !fieldHas(fields.ownLocality, token, false);
+      !token.phrase && !fields.locality.includes(`  ${token.text}  `)
+      // The last town in the list has a single space after it.
+      && !fields.locality.endsWith(`  ${token.text} `) && !fieldHas(fields.ownLocality.replace(" mount desert ", " "), token, false);
     if (!partOfNearbyTownOnly || !isDescriptiveWord(token.text)) return SEARCH_TIER.locality;
     if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
     return SEARCH_TIER.headline;
@@ -298,6 +319,86 @@ function wholeNameTier(fields: PlaceSearchFields, normalized: string): number {
   if (fields.name === padded || fields.nameCore === padded) return SEARCH_TIER.nameExact;
   if (fields.name.startsWith(` ${normalized}`)) return SEARCH_TIER.nameStart;
   return NO_MATCH;
+}
+
+const TOWN_NAMES = new WeakMap<Place, string>();
+
+/** The towns inside a place's zone, each between double spaces, with and without a parenthetical. */
+function townNames(place: Place): string {
+  let towns = TOWN_NAMES.get(place);
+  if (towns === undefined) {
+    towns = (place.settlementsWithinZone ?? [])
+      .flatMap(s => [s.name, s.name.replace(/\s*\(.*$/, "")])
+      .map(name => ` ${normalizeSearchText(name)} `).join("");
+    TOWN_NAMES.set(place, towns);
+  }
+  return towns;
+}
+
+/**
+ * Rank when `words` are the place's own name, or a town in its zone, and then its state or country. After
+ * the place's own name the state may be half typed: "boulder c" is Boulder, Colorado before Boulder Creek
+ * (but behind a whole state: "grand marais mi" is not Minnesota).
+ */
+function namedWithRegionRank(place: Place, fields: PlaceSearchFields, words: readonly string[]): number {
+  const last = words[words.length - 1]!;
+  const region = normalizeSearchText(place.region);
+  if (!region.includes(` ${last} `) && !fields.codes.includes(` ${last} `)) {
+    const halfTyped = region.includes(` ${last}`) && fields.nameCore === ` ${words.slice(0, -1).join(" ")} `;
+    return halfTyped ? SEARCH_TIER.nameWord * 100 + 1 : Infinity;
+  }
+  for (let n = words.length - 1; n > 0; n--) {
+    const word = words[n]!;
+    if (!region.includes(` ${word} `) && !fields.codes.includes(` ${word} `)) return Infinity;
+    const name = ` ${words.slice(0, n).join(" ")} `;
+    if (fields.nameCore === name) return SEARCH_TIER.nameWord * 100;
+    if (townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100;
+  }
+  return Infinity;
+}
+
+/** This many places named or described by a word make it a description before it is one town's name ("beach"). */
+const DESCRIPTIVE_USES = 2;
+
+/**
+ * Put the places whose town the query names ahead of partial name matches: "davis" is the town in
+ * Canaan Valley before it is a word of Fort Davis, "madison ohio" is not Madison (Ohio River). They
+ * keep the locality tier; the names they pass follow them there in their old order. A place's own name
+ * with its state still leads: Marfa, Texas is a town near Fort Davis too.
+ */
+function putNamedTownsFirst(
+  places: readonly Place[], fields: readonly PlaceSearchFields[], normalized: string, rankByPlace: Map<Place, number>,
+): void {
+  const words = normalized.split(" ");
+  const named = new Map<Place, number>();
+  if (words.length >= 2) {
+    places.forEach((p, i) => {
+      const rank = namedWithRegionRank(p, fields[i]!, words);
+      if (rank !== Infinity) named.set(p, rank);
+    });
+  }
+  const withRegion = named.size > 0;
+  if (!withRegion) {
+    for (const p of places) if (townNames(p).includes(`  ${normalized}  `)) named.set(p, SEARCH_TIER.locality * 100);
+    if (named.size === 0) return;
+    // A state's or country's name means the state, whatever town shares it.
+    if (places.some(p => normalizeSearchText(p.region) === ` ${normalized} ` || p.country.toLowerCase() === normalized)) return;
+    if (words.length === 1) {
+      const word = ` ${normalized} `;
+      const uses = fields.filter((f, i) => !named.has(places[i]!) && (f.name.includes(word) || f.classification.includes(word) || f.headline.includes(word)));
+      if (uses.length >= DESCRIPTIVE_USES) return;
+    }
+  }
+  for (const [place, rank] of named) rankByPlace.set(place, Math.min(rankByPlace.get(place) ?? Infinity, rank));
+  const whole = ` ${normalized} `;
+  for (let i = 0; i < places.length; i++) {
+    const rank = rankByPlace.get(places[i]!);
+    if (rank === undefined || rank >= SEARCH_TIER.locality * 100 || named.has(places[i]!)) continue;
+    const { name, nameCore } = fields[i]!;
+    // The query is this place's name, or its first whole words ("san miguel" → San Miguel de Allende).
+    if (nameCore === whole || name === whole || (!withRegion && name.startsWith(whole))) continue;
+    rankByPlace.set(places[i]!, SEARCH_TIER.locality * 100 + rank / 1000);
+  }
 }
 
 /** Damerau–Levenshtein (optimal string alignment) distance, abandoning past `max`. */
@@ -384,7 +485,8 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
   const zoned = hardinessZoneQuery(query);
   if (zoned) {
     const rest = searchPlaces(places, zoned.rest);
-    const inZone = places.filter(p => inHardinessZone(p, zoned.spans) && (rest.mode === "none" || rest.rankByPlace.has(p)));
+    const inScale = (p: Place) => zoned.scale === null || (p.country === "Canada") === (zoned.scale === "canadian");
+    const inZone = places.filter(p => inScale(p) && inHardinessZone(p, zoned.spans) && (rest.mode === "none" || rest.rankByPlace.has(p)));
     return {
       mode: rest.mode === "fuzzy" ? "fuzzy" : "exact",
       rankByPlace: new Map(inZone.map(p => [p, rest.rankByPlace.get(p) ?? SEARCH_TIER.classification * 100])),
@@ -429,6 +531,9 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
     phraseTiers = row.map(t => (t <= admitted ? t : NO_MATCH));
   }
 
+  // Several words that begin a town's name, the last perhaps unfinished: "suttons b" → Suttons Bay.
+  const townStart = parsed.tokens.length >= 2 && parsed.tokens.every(t => !t.phrase) ? `  ${parsed.normalized}` : null;
+
   for (let i = 0; i < places.length; i++) {
     let worst = 0;
     let sum = 0;
@@ -439,7 +544,8 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
       sum += tier;
       if (worst === NO_MATCH) break;
     }
-    const phraseTier = phraseTiers?.[i] ?? NO_MATCH;
+    let phraseTier = phraseTiers?.[i] ?? NO_MATCH;
+    if (townStart && phraseTier > SEARCH_TIER.locality && townNames(places[i]!).includes(townStart)) phraseTier = SEARCH_TIER.locality;
     if (worst === NO_MATCH && phraseTier === NO_MATCH) continue;
     const whole = wholeNameTier(fields[i]!, parsed.normalized);
     // Whole-name hits sort ahead of everything; otherwise worst token tier, then the tier total.
@@ -457,9 +563,10 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
       }
     }
     // A phrase hit counts as every word matching at the phrase's tier.
-    const phraseRank = phraseTier === NO_MATCH ? Infinity : phraseTier * 100;
+    const phraseRank = phraseTier === NO_MATCH ? Infinity : phraseTier * 100 + 1;
     rankByPlace.set(places[i]!, Math.min(tokenRank, phraseRank));
   }
+  putNamedTownsFirst(places, fields, parsed.normalized, rankByPlace);
   // Only the middle of a name matched ("ashville" in Nashville): most likely a slip for a name that
   // starts with the same letter (Asheville), so look for one before settling for the middle.
   const midNameOnly = rankByPlace.size > 0 &&
