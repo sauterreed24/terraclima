@@ -11,22 +11,21 @@
   "lat": 17.0732,
   "lon": -96.7266,
   "elevationM": 1555,
-  "reliefContext": "Central valleys of Oaxaca at ~1500 m, surrounded by the Sierra Madre del Sur and Sierra Madre de Oaxaca.",
-  "biome": "Oak–pine and tropical deciduous mosaic on volcanic-sedimentary substrate",
-  "koppen": "Cwb",
+  "reliefContext": "Oaxaca de Juárez lies at about 1,555 m where the three arms of the Valley of Oaxaca meet: Etla to the northwest, Tlacolula to the east and the Valle Grande to the south. The Sierra Madre de Oaxaca rises on the north side, where Cerro San Felipe reaches 3,111 m, and the Sierra Madre del Sur stands between the valley and the Pacific.",
+  "biome": "Tropical dry forest and scrub around a farmed and built-up valley floor, grading into scrub oak and then pine–oak forest on the slopes to the north",
+  "koppen": "Aw",
   "archetypes": [
-   "eternal-spring-highland",
    "monsoon-edge",
-   "volcanic-upland"
+   "rain-shadow-sanctuary"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "monsoon-lift",
    "aspect-slope"
   ],
-  "summaryShort": "A cultural capital where elevation produces almost year-round spring — highs in the high 20s to low 30s month after month.",
-  "summaryImmersive": "At 1555 m in the central valleys of Oaxaca, the city sits at exactly the elevation where subtropical heat yields to temperate comfort. Afternoons hover near 28–32 °C for most of the year; summer nights often sit near 14–15 °C, while winter nights can dip near 3–8 °C. The dry season stretches from November through May — golden light, crisp mornings, brilliant skies. The wet season arrives in June with afternoon thunderstorms that build over the surrounding sierras and roll across the valleys, usually dissipating by evening. In ten months of the year you can reasonably plan to eat outdoors. The valleys run east-west, funneling moisture from the Isthmus of Tehuantepec, and the encircling sierras rise over 3000 m, producing pronounced orographic enhancement of summer rainfall. It's a climate shaped by altitude, monsoon geometry, and the sheltering mass of Mexico's great southern ranges.",
-  "whyDistinct": "Tropical latitude (17°N) combined with 1555 m elevation produces a climate that is effectively 'perpetual spring.' The surrounding sierras both protect the valleys from Gulf/Pacific moisture extremes and enhance convective rainfall in the wet season.",
+  "summaryShort": "A state capital known for mole and mezcal, in a high valley with warm afternoons all year, cool nights, a nearly rainless winter and a water supply that runs short.",
+  "summaryImmersive": "In April, before the rains, afternoons in Oaxaca average about 33 °C and the hills around the city have had months to dry; the longest dry spell of an average year lasts about 90 days. Then the wet season breaks. June brings about 162 mm, July eases, and September builds to a second peak near 154 mm, out of about 724 mm for the year. The city sits at about 1,555 m where three valley arms meet, in the rain shadow of the Sierra Madre de Oaxaca, so it is hot by day and cool by night: about 28 °C and 8 °C in January, with frost close to unknown. Zapotec builders levelled a mountaintop above this junction around 500 BCE and made Monte Albán. The hard edges are water and heat. In March 2024 shortages reached most of the utility’s service area, and that May the city’s station averaged 38 °C afternoons.",
+  "whyDistinct": "Two things pull a city at 17° north away from the tropical coast. Height takes the edge off the heat: at about 1,555 m, June–August afternoons average about 4 °C cooler than at Puerto Escondido on the Pacific, and nights about 7 °C cooler. Mountains take much of the rain: the Sierra Madre de Oaxaca intercepts moist wind from the Gulf of Mexico on its eastern slopes and leaves the Valley of Oaxaca in its rain shadow. What remains is a warm, dry-winter valley with a day–night swing of about 20 °C in the cool months. Rainfall also changes over short distances. Villa de Etla, about 17 km up the northwestern arm, records about 598 mm a year against about 853 mm at the national weather service’s station in the city (1991–2020).",
   "climate": {
    "tempHighC": [
     25.1,
@@ -107,106 +106,111 @@
    "diurnalWinterC": 17
   },
   "soil": {
-   "texture": "Andisol / clay loam on volcanic parent material in the valleys; sandy loams on piedmont",
+   "texture": "Mainly Cambisols, with Regosols and thin Leptosols, outside the built-up area; some alluvium",
    "drainage": "good",
    "phRange": [
     6.4,
     7.6
    ],
-   "organicMatterPct": [
-    2,
-    5
-   ],
    "waterHolding": "moderate",
-   "notes": "Volcanic soils are broadly fertile; milpa (maize-bean-squash) agriculture has sustained for 6000+ years on these soils. Mezcal agave grows on hillside margins."
+   "notes": "INEGI’s 2010 municipal compendium lists Cambisol as the main soil outside the built-up area, followed by Regosol and Leptosol, over sandstone, shale, metamorphic rock and a little alluvium. It covers the municipality, not the farmland along the valley arms. No published pH was found: the 6.4–7.6 range is an editor’s estimate, so test your own plot."
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "10b equivalent",
+   "hardinessZone": "10b equivalent (estimate)",
    "growsWell": [
-    "Agave (mezcal)",
-    "Maize (milpa system)",
-    "Beans",
-    "Squash",
-    "Avocado",
-    "Citrus",
-    "Coffee (on sierra slopes)",
-    "Stone fruit at higher elevation"
+    "Maize, beans and squash sown with the rains",
+    "Agave, including espadín for mezcal",
+    "Nopal cactus",
+    "Chayote and tomatoes",
+    "Frost-tender ornamentals, where they can be watered"
    ],
    "tricky": [
-    "Chill-hour-dependent apples in the valley",
-    "Cool-climate perennials"
+    "Apples and other fruit that need long winter chill: January afternoons average about 28 °C",
+    "Anything unwatered between November and April",
+    "Rain-fed crops in years when the July–August lull runs long"
    ],
-   "orchard": "Piedmont orchards of stone fruit and citrus exist; coffee thrives on the sierras' outer flanks, roughly 1,000–1,700 m up.",
-   "homeGarden": "A remarkable gardening climate — year-round production possible, with wet-season and dry-season crop plans."
+   "orchard": "Frost is so rare that tender fruit is possible with water: Oaxaca’s Ethnobotanical Garden, in the city centre, grows sapodilla, soursop, mamey, guava and mango. Fruit that needs a cold winter is a poor match for the valley floor. The state’s coffee districts are elsewhere, in the mountains near the Pacific around Pluma Hidalgo and Candelaria Loxicha.",
+   "homeGarden": "The record shows about 365 frost-free days and roughly 4,070 growing degree days (base 10 °C), so something can grow in every month. Water sets the limit: only about 29 mm falls from November to March, and piped supply can be rationed, so a cistern, mulch and drought-hardy plants matter more than frost cover."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Dry-season slash-and-burn plus dry forests; intensifying with drought."
+    "note": "In late February 2024 five community members died fighting a forest fire at San Lucas Quiaviní, in the Tlacolula arm of the valley. In April 2025 crews fought another at Santo Domingo Tomaltepec, about 12 km east of the city."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In early September 2017 a stream overflowed and damaged about 200 homes in Santa Cruz Xoxocotlán, on the city’s southern edge. June that year brought about 550 mm to the city’s station, nearly three times its 1991–2020 June normal of 188 mm. Ask how close a house stands to the Atoyac, the Salado or a side stream."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city’s station measured only about 532 mm in 2023, its driest complete year since 1993. By March 2024 water shortages were reported across 90% of the area served by the local utility, SOAPA, with some neighbourhoods waiting 50 days and two hospitals affected."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The 1 km record averages about 15 days a year above 35 °C; the city’s own station averaged about 39 in 1996–2025 and logged 89 in 2024, when May afternoons averaged about 38 °C. Its highest reading is 43 °C, on 6 and 7 May 1998. Nights usually cool off, but 36 stayed above 20 °C at the station in 2024."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about 4 °C in the station-corrected record, and frost falls on fewer than one day a year. The city station’s lowest reading is 0 °C, on 30 December 1942."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 12 April 2025 the state health service raised a yellow air-quality alert, meaning acceptable rather than good, for the metropolitan area because of smoke around Santo Domingo Tomaltepec. The late dry season, when hillsides burn, is the time for sensitive people to watch the air."
    },
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "Afternoon convection; occasional cyclone remnants inland."
+    "note": "In mid-April 2023 a hailstorm brought down trees and flooded streets in the city. The station’s wettest day is 117 mm, on 4 October 2005, and it has logged two others above 100 mm: 17 May 2005 and 8 June 1986."
    },
    "landslide": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Hillside communities vulnerable during wet-season storms."
+    "note": "On 17 May 2024 a rain-soaked hillside gave way and killed three people at Faustino G. Olivera, in San Francisco Telixtlahuaca, about 32 km northwest beyond Etla. In September 2017 a slide partly blocked the road on the Cerro del Fortín, inside the city."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 1,555 m, with a mountain range between the valley and the Pacific, about 138 km away at Puerto Escondido; no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 140,
-    "summerHighDeltaC": -5,
-    "note": "vs Pacific-coast Oaxaca (Puerto Escondido) — the valley runs about 5°C cooler on July afternoons."
+    "radiusKm": 138,
+    "summerHighDeltaC": -4,
+    "note": "Against Puerto Escondido on the Pacific: June–August afternoons in Oaxaca average about 4 °C cooler (29.7 °C against 33.8 °C)."
    },
    {
-    "radiusKm": 50,
-    "precipDeltaPct": -30,
-    "note": "vs the rainier southern sierra slopes."
+    "radiusKm": 17,
+    "precipDeltaPct": 43,
+    "note": "Against Villa de Etla, up the northwestern arm: the weather service station in Oaxaca records about 853 mm a year and Etla’s about 598 mm (1991–2020)."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "puerto-escondido-mx",
     "label": "Puerto Escondido (Pacific coast)",
-    "note": "Hot humid coastal tropics; >32°C most afternoons."
+    "note": "About 138 km south-southwest at sea level: the grid record there has afternoons near 33 to 35 °C all year and January nights near 18 °C, against about 8 °C in Oaxaca, with about 974 mm of rain. It has not been checked against a station. A highway opened in February 2024 cut a journey that took buses seven hours to one of about two and a half hours by car."
    },
    {
-    "label": "Sierra Norte (2800 m)",
-    "note": "Cloud-forest cool; mist most afternoons; coffee country."
+    "label": "Villa de Etla",
+    "note": "About 17 km north-northwest at an elevation of about 1,660 m: drier, at about 598 mm a year, and about 3 °C cooler in the afternoon on average than the city’s station (1991–2020 normals)."
+   },
+   {
+    "label": "Cerro San Felipe and Benito Juárez National Park",
+    "note": "The park’s southern edge is about 5 km north of the city and climbs from 1,650 m to 3,050 m, from tropical dry forest in the canyons through scrub oak to pine and oak. Its streams help supply the city."
    }
   ],
   "scores": {
    "hiddenGem": 44,
    "microclimateUniqueness": 84,
-   "comfort": 90,
+   "comfort": 74,
    "resilience": 60,
    "growability": 82,
    "tradeoff": 34
@@ -214,141 +218,848 @@
   "liveSignals": {
    "costPressure": 32,
    "accessFriction": 26,
-   "note": "Affordable for relocators on USD/CAD incomes but rapid tourism-driven gentrification has tightened the historic centre; OAX airport links Mexico City and US gateways.",
+   "note": "Oaxaca International Airport, about 7 km south, handled 1,864,967 passengers in 2025, with flights to Mexico City and nonstops to Dallas and Houston. The main general hospital is in the city and a federal specialty hospital is in San Bartolo Coyotepec. One press report put annual rent rises at 6–7% and tied them to gentrification. Piped water is rationed in many neighbourhoods, so many homes depend on cisterns.",
    "sources": [
     {
-     "label": "INEGI — Oaxaca de Juárez urban profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Oaxaca International Airport (location, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Xoxocotl%C3%A1n_International_Airport"
     },
     {
-     "label": "INECC — Oaxaca climate vulnerability assessment",
-     "url": "https://www.gob.mx/inecc"
+     "label": "Grupo Animal — Water shortage in Oaxaca, 21 March 2024 (search result)",
+     "url": "https://grupoanimal.mx/estados/escasez-agua-oaxaca-abasto-hospitales-restaurantes-suspenden-servicio"
+    },
+    {
+     "label": "Vallarta Daily — Annual rents up 6–7% in Oaxaca and Mérida (search result)",
+     "url": "https://www.vallartadaily.com/gentrification-is-being-blamed-for-annual-rent-prices-rising-6-7-in-oaxaca-and-merida"
     }
    ]
   },
   "relocationFit": [
-   "creatives",
-   "writers",
-   "families wanting mild year-round",
-   "digital nomads",
-   "food-culture lovers"
+   "remote workers",
+   "artists and craftspeople",
+   "food culture",
+   "year-round warm days"
   ],
   "travelFit": [
-   "Día de Muertos",
-   "archaeology (Monte Albán)",
-   "mezcal trails",
-   "dry-season any time"
+   "archaeology (Monte Albán, Mitla)",
+   "Guelaguetza and Night of the Radishes",
+   "mezcal and mole",
+   "craft villages",
+   "dry-season sun"
   ],
-  "whoWouldLove": "Those chasing year-round spring, deep culture, and strong food/craft traditions.",
-  "whoMightNot": "Those who need four distinct seasons; fire/smoke-sensitive people in late dry season.",
-  "confidence": "high"
+  "whoWouldLove": "People who want warm afternoons and cool nights in every month, a walkable old centre with markets, museums and printmaking workshops, and Zapotec towns, ruins and mountain forest within a short drive.",
+  "whoMightNot": "Anyone who needs dependable tap water, who struggles with weeks of 33 °C afternoons in April and May, or who is uneasy about strong earthquakes, dry-season smoke or a housing market reshaped by tourism.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Oaxaca de Juárez",
+    "role": "hub",
+    "population": "258,913 (2020)",
+    "note": "State capital at the junction of the three valley arms; the metropolitan area counted 713,925 people in 2020."
+   },
+   {
+    "name": "Santa Cruz Xoxocotlán",
+    "role": "town",
+    "population": "81,848 (2020)",
+    "note": "About 4 km south-southwest; its municipality holds Monte Albán and the airport, and fast housing growth has strained its services."
+   },
+   {
+    "name": "Santa María Atzompa",
+    "role": "town",
+    "population": "28,586 (2020)",
+    "note": "About 7 km northwest, known for green-glazed pottery and for hilltop ruins linked to Monte Albán."
+   },
+   {
+    "name": "Villa de Etla",
+    "role": "town",
+    "population": "6,486 (2005)",
+    "note": "About 17 km north-northwest in the Etla arm, with a Wednesday market known for its white cheese and a Dominican church finished in 1636."
+   },
+   {
+    "name": "Tlacolula de Matamoros",
+    "role": "town",
+    "population": "14,074 (2005)",
+    "note": "About 29 km east-southeast at about 1,600 m, the market town of the eastern arm; its Sunday market draws people from the surrounding villages."
+   },
+   {
+    "name": "Teotitlán del Valle",
+    "role": "village",
+    "population": "4,427 (2005)",
+    "note": "About 22 km east at about 1,670 m, a Zapotec-speaking community where about 150 families weave wool rugs, many with natural dyes."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the main plaza of Monte Albán",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The old Zapotec capital stands about 5 km west-southwest of the centre at an elevation of about 1,940 m, some 400 m above the valley floor, around a levelled plaza about 300 m long and 150 m wide. Very little rain falls from November to March."
+   },
+   {
+    "label": "See the Tomb 7 treasure at Santo Domingo",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Museum of Oaxacan Cultures, in the former Dominican monastery, shows the gold and silver from the Mixtec burial Alfonso Caso found at Monte Albán in 1932."
+   },
+   {
+    "label": "Visit the Ethnobotanical Garden",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Beside the Santo Domingo church, planted with cacti, agaves, maize and its wild relative teosinte; the artist Francisco Toledo helped save the site from becoming a car park."
+   },
+   {
+    "label": "Go to Tlacolula’s Sunday market",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "One of the oldest and largest markets in the state, about 29 km east-southeast; it is held for the region’s own shoppers and sells mostly food and household goods."
+   },
+   {
+    "label": "Stand under the Árbol del Tule",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A Montezuma cypress in the churchyard at Santa María del Tule, about 10 km east, with a girth of about 42 m when measured in 2005; it is the stoutest tree trunk known."
+   },
+   {
+    "label": "See the stone mosaics at Mitla",
+    "kind": "historic",
+    "season": "autumn to spring",
+    "note": "In the upper Tlacolula arm, about 44 km from the city: walls covered in geometric fretwork made from cut stones fitted without mortar. Its Zapotec name, Lyobaa, means “place of rest”."
+   },
+   {
+    "label": "Watch the Guelaguetza in July",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Communities from across the state dance in the hillside auditorium on the Cerro del Fortín, on the two Mondays after 16 July (a week later when the first would fall on 18 July)."
+   },
+   {
+    "label": "Buy crafts where they are made",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Polished black pottery in San Bartolo Coyotepec, about 12 km south; painted wooden alebrijes in San Martín Tilcajete, about 23 km south; rugs in Teotitlán del Valle, about 22 km east."
+   }
+  ]
  },
  "experience": {
-  "feel": "Oaxaca feels like the calendar barely moves. At 1,555 m the city sits exactly where subtropical heat yields to temperate ease — afternoons in the high 20s °C month after month, golden dry-season light most of the year, and ten months when eating outdoors is simply the default.",
+  "feel": "Warm by day and cool by night for most of the year. January runs from about 8 °C at dawn to 28 °C in the afternoon; April peaks near 33 °C with dry hills all round; from June the air turns more humid and storms arrive.",
   "seasons": {
-   "winter": "The heart of the dry season — warm, brilliant afternoons near 29°C, crisp mornings dipping toward 8°C, and skies so clear the surrounding sierras stand sharp on the horizon.",
-   "spring": "The warmest, driest stretch before the rains — afternoons climbing near 33°C through April and May, dusty and bright, the valleys waiting for the first storms to break the heat.",
-   "summer": "The wet-season rhythm sets in: warm mornings give way to afternoon thunderstorms that build over the sierras and clear by evening, holding highs near a comfortable 25°C and greening the whole valley.",
-   "autumn": "Rains taper through September and October back into golden dry-season light — warm afternoons near 29°C, freshening nights, and the valleys at their most lush before the dust returns."
+   "winter": "The dry heart of the year: about 6 mm of rain from December to February, afternoons near 29 °C and nights near 9 °C. The gap of about 20 °C between day and night means a jacket at breakfast and shade by early afternoon.",
+   "spring": "The hottest stretch. Afternoons average about 32 °C in March and 33 °C in April, and hillsides are at their driest and most likely to burn. The first heavier rains come in May, about 56 mm, and nights warm to about 15 °C.",
+   "summer": "Rain on about two days in three at the city’s station, with about 396 mm from June to August and a dip in July between wetter months. Afternoons ease to about 30 °C, nights hold near 15 °C, and the hills turn green.",
+   "autumn": "September is nearly as wet as June, about 154 mm, and streams can flood. Rain falls away through October, about 64 mm, and November is dry again. Afternoons stay near 29 °C while nights slip from about 15 °C to 10 °C."
   },
-  "travelerFit": "Visitors come for the food and mezcal, Monte Albán and the craft villages, and Day of the Dead — all under a near-perfect highland sky.",
-  "residentFit": "It rewards remote workers, retirees, and culture-seekers who want perpetual spring, deep food and arts traditions, and a walkable historic core.",
-  "texture": "An exceptionally easy climate; the things to weigh are lived rather than meteorological — altitude, water reliability, and the pressures that come with a fast-growing visitor economy."
+  "travelerFit": "Visitors come for Monte Albán and Mitla, the Santo Domingo museum, markets, mole and mezcal, and the craft towns of the valley. Winter is driest; the Guelaguetza falls in the rains of July, and the Night of the Radishes on 23 December.",
+  "residentFit": "It suits people who want a compact, walkable centre with a strong food and art life, an airport close by and garden weather all year, and who will check a home’s cistern, water deliveries and earthquake resistance before its view.",
+  "texture": "The same dry season that gives months of clear mornings also empties wells, dries the hills for fire and leaves neighbourhoods waiting for water. Tourism brings work and pushes up rents. And the ground moves: the earthquake of January 1931 destroyed or badly damaged most of the city’s buildings."
  },
  "profile": {
   "citations": [
    {
-    "label": "Servicio Meteorológico Nacional — Oaxaca Observatorio",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Oaxaca station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily MXM00076775 (Oaxaca, 2.8 km, 17 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 20079 Oaxaca",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "note": "At 1,594 m: annual mean high 30.8 °C, low 14.2 °C, rain 853 mm, about 128 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20079.txt"
    },
    {
-    "label": "INEGI topographic layers — Valles Centrales",
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 20079 Oaxaca",
+    "kind": "smn",
+    "note": "Annual mean high 28.4 °C, low 12.7 °C, rain 728 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20079.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20079 Oaxaca",
+    "kind": "smn",
+    "note": "Source of the dated extremes, the 2024 count of days above 35 °C and the wettest day.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20079.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Monthly record, station 20079 Oaxaca",
+    "kind": "smn",
+    "note": "2023 total 532 mm; June 2017 total 549.8 mm; May 2024 mean high 38.4 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/oax/mes20079.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 20034 Etla",
+    "kind": "smn",
+    "note": "At 1,671 m: annual mean high 27.4 °C, rain 598 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20034.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Oaxaca de Juárez",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/"
+    "note": "Climate types, rock, soils and rivers of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20067.pdf"
    },
    {
-    "label": "WorldClim 2.1 — 30s resolution",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "Wikipedia — Oaxaca City (climate, history, landmarks, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oaxaca_City"
    },
    {
-    "label": "INECC — Regional climate vulnerability assessments",
-    "kind": "inecc",
-    "url": "https://www.gob.mx/inecc"
+    "label": "Wikipedia — Central Valleys of Oaxaca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valley_of_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Sierra Madre de Oaxaca (rain shadow, ecology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Madre_de_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Benito Juárez National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Benito_Ju%C3%A1rez_National_Park"
+   },
+   {
+    "label": "Wikipedia — Monte Albán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Mitla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mitla"
+   },
+   {
+    "label": "Wikipedia — Guilá Naquitz Cave",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guil%C3%A1_Naquitz_Cave"
+   },
+   {
+    "label": "Wikipedia — Árbol del Tule",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/%C3%81rbol_del_Tule"
+   },
+   {
+    "label": "Wikipedia — Guelaguetza",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guelaguetza"
+   },
+   {
+    "label": "Wikipedia — Night of the Radishes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Night_of_the_Radishes"
+   },
+   {
+    "label": "Wikipedia — 1931 Oaxaca earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1931_Oaxaca_earthquake"
+   },
+   {
+    "label": "Wikipedia — Benito Juárez",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Benito_Ju%C3%A1rez"
+   },
+   {
+    "label": "Wikipedia — Jardín Etnobotánico de Oaxaca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jard%C3%ADn_Etnobot%C3%A1nico_de_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Teotitlán del Valle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teotitl%C3%A1n_del_Valle"
+   },
+   {
+    "label": "Wikipedia — San Bartolo Coyotepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Bartolo_Coyotepec"
+   },
+   {
+    "label": "Wikipedia — San Martín Tilcajete",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Mart%C3%ADn_Tilcajete"
+   },
+   {
+    "label": "Wikipedia — Santa Cruz Xoxocotlán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Xoxocotl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Santa María Atzompa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_Atzompa"
+   },
+   {
+    "label": "Wikipedia — Villa de Etla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Villa_de_Etla"
+   },
+   {
+    "label": "Wikipedia — Tlacolula de Matamoros",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tlacolula_de_Matamoros"
+   },
+   {
+    "label": "Wikipedia — Puerto Escondido, Oaxaca (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Oaxaca (state: peoples, crops, coffee districts)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Mezcal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mezcal"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Grupo Animal — Water shortage in Oaxaca, 21 March 2024 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/estados/escasez-agua-oaxaca-abasto-hospitales-restaurantes-suspenden-servicio"
+   },
+   {
+    "label": "La Jornada — Floods in Santa Cruz Xoxocotlán, 4 September 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2017/09/04/estados/034n2est"
+   },
+   {
+    "label": "Quadratín — Rains, floods and rising rivers in Oaxaca, September 2017 (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/dejan-lluvias-inundaciones-crecimientos-rios-oaxaca/"
+   },
+   {
+    "label": "Quadratín — Three killed by landslide in Oaxaca, 17 May 2024 (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/mueren-3-por-derrumbe-en-oaxaca/"
+   },
+   {
+    "label": "Mexico News Daily — Five die battling forest fire in central Oaxaca (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/news/5-die-battling-forest-fire-in-central-oaxaca"
+   },
+   {
+    "label": "Oaxaca state government — Firefighting at Santo Domingo Tomaltepec, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.oaxaca.gob.mx/comunicacion/wp-json/wp/v2/posts/151852"
+   },
+   {
+    "label": "Oaxaca health services — Yellow air-quality alert, 12 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.oaxaca.gob.mx/salud/wp-content/uploads/sites/32/2025/04/12-de-abril-de-2025-Emite-SSO-recomendaciones-ante-semaforo-ambiental-amarillo-en-Zona-Metropolitana-.pdf"
+   },
+   {
+    "label": "Quadratín — Hail fells trees and floods streets in Oaxaca, April 2023 (search result)",
+    "kind": "other",
+    "url": "https://mexico.quadratin.com.mx/granizo-tumba-arboles-y-anega-calles-en-oaxaca/"
+   },
+   {
+    "label": "El Financiero — Oaxaca–Puerto Escondido highway opens, 4 February 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.elfinanciero.com.mx/estados/2024/02/04/autopista-oaxaca-puerto-escondido-el-sueno-de-mas-de-15-anos-se-consolida-en-la-4t/"
+   },
+   {
+    "label": "Oaxaca health services — Hospital Aurelio Valdivieso, 5 May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.oaxaca.gob.mx/salud/wp-content/uploads/sites/32/2023/05/5-de-mayo-de-2023-Hospital-Aurelio-Valdivieso-cumple-58-a%C3%B1os-al-servicio-de-la-poblaci%C3%B3n-m%C3%A1s-vulnerable.pdf"
+   },
+   {
+    "label": "Hospital Regional de Alta Especialidad de Oaxaca — 2022 report (search result)",
+    "kind": "other",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/843535/12_PI_HRAEO_AyR22.pdf"
+   },
+   {
+    "label": "Mexico News Daily — Oaxaca’s mayor on the city’s water plan (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/mexico-living/oaxaca-mayor-raymundo-chagoya-people-power"
+   },
+   {
+    "label": "Milenio — Oaxaca’s drinking-water system in crisis (search result)",
+    "kind": "other",
+    "url": "https://www.milenio.com/estados/crisis-hidrica-afecta-oaxaca-colapsa-sistema-agua-potable"
+   },
+   {
+    "label": "Meteored — What the canícula is and how it affects Mexico (search result)",
+    "kind": "other",
+    "url": "https://www.meteored.mx/noticias/actualidad/canicula-sequia-intraestival-o-veranillo-como-afecta-en-mexico.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Aspecto de Monte Albán, Oaxaca.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Aspecto_de_Monte_Alb%C3%A1n,_Oaxaca.jpg"
+   },
+   {
+    "label": "Grupo Animal — Forest fire at San Lucas Quiaviní, 2024 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/estados/incendio-forestal-en-san-lucas-quiavini-oaxaca"
    }
   ],
-  "confidenceNotes": "SMN station coverage at Oaxaca is strong; WorldClim downscaling agrees with station means.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Oaxaca station (GHCN-Daily MXM00076775, 2.8 km away, 17 overlapping years in broken runs). The weather service’s own station 20079, about 3 km north-northeast at 1,594 m, is wetter and has warmer nights: about 853 mm and a 14.2 °C mean low in its 1991–2020 normals, against about 724 mm and 12.3 °C here. Different years, instruments and a built-up station site may explain that; the cause has not been tested. On either set of figures the climate sits near the boundary between tropical savanna, semi-arid and dry-winter subtropical types; INEGI maps about two-fifths of the municipality as semi-dry. The 1 km figures used here work out as tropical savanna (Aw), the code shown and the type Wikipedia also gives. Heat differs too: about 15 days a year above 35 °C on the grid, about 39 at the station. Station extremes and day counts come from the raw daily file; 2011 and 2018 are left out of the average because they are incomplete or missing. Distances are straight lines from the city centre. The hardiness zone is inferred from the coldest night of an average year (about 4 °C), and the soil pH range is an editor’s estimate. Fire, flood, landslide, hail, smoke, water-supply, housing and hospital details rest on search results, not opened pages, and in the second check only the San Lucas Quiaviní fire could be confirmed again.",
   "climateChange": {
-   "outlook2050": "Warmer, with heat stress especially in the pre-monsoon May–June window. Monsoon timing increasingly variable; some projections show later onset.",
-   "outlook2100": "Significant drying in some scenarios threatens milpa-scale agriculture. Coffee on the sierras under pressure from warming.",
+   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The city’s station already shows a rise. Its mean afternoon high was 28.4 °C in the 1961–1990 normals and is 30.8 °C in those for 1991–2020, though a growing city around the station may account for part of that.",
+   "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest rainfall changes in summer in the south. Summer is when the Valley of Oaxaca gets most of its water. The range is wide, and none of it is specific to this valley.",
    "keyShifts": [
     {
-     "variable": "Pre-monsoon heat",
-     "direction": "up"
+     "variable": "Afternoon heat",
+     "direction": "up",
+     "note": "Station 20079’s mean high rose 2.4 °C between the 1961–1990 and 1991–2020 normals."
     },
     {
-     "variable": "Monsoon timing",
-     "direction": "mixed"
+     "variable": "Night temperatures",
+     "direction": "up",
+     "note": "The same station’s mean low rose 1.5 °C, from 12.7 °C to 14.2 °C."
     },
     {
-     "variable": "Dry-season dryness",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The station’s normal rose from about 728 mm to 853 mm, while national projections point to less rain; the driest recent year, 2023, gave 532 mm, and 2017 gave 1,469 mm."
     },
     {
-     "variable": "Mountain cloud base",
-     "direction": "up"
+     "variable": "Summer rain reliability",
+     "direction": "mixed",
+     "note": "Models vary widely but point to more variable and more intense rain across Mexico."
     }
    ],
-   "resilienceNote": "Elevation buffers extreme heat well by North American standards; water availability is the primary vulnerability."
+   "resilienceNote": "Water is the weak point. Supply already falls short in dry years, part of it is reported lost to leaks, and a run like 2023, followed by the hot May of 2024, shows how little slack there is. Height keeps nights cool, which softens hot spells, but in the editor’s reading it does nothing for the wells."
   },
   "deepSections": [
    {
     "id": "oaxaca-dry-wet-rhythm",
-    "title": "Dry season vs wet season — how the year actually feels",
+    "title": "Two halves of the year",
     "paragraphs": [
-     "From November into May the valleys sit under dry, stable air most afternoons. Rain is rare; dust picks up on windier days; irrigation and municipal water planning dominate conversation. This is when outdoor markets, rooftop dining, and festival calendars concentrate — the city feels like perpetual spring because humidity is moderate and skies are reliably clear.",
-     "June opens the monsoon gate: convection builds over the sierras first, then cells drift across the valles. Rain tends to arrive mid-afternoon to evening, often intense but short; mornings can still be bright. June and September are usually the wettest months, and September the hardest emotionally as well as hydrologically — roads cut by arroyos, hillside communities watch for debris flows. If you are looking at property, find out where the stormwater goes."
+     "About 93% of the year’s rain falls from May to October. The station-corrected record gives about 724 mm a year, with peaks in June, about 162 mm, and September, about 154 mm, and a lull between them in July at about 106 mm. That midsummer lull is known in Mexico as the canícula. For farmers who depend on rain it is the risky part of the season, because crops sown with the first rains are still growing.",
+     "From November to March only about 29 mm falls in all, and the longest dry spell of an average year runs about 90 days. Then the switch is quick: the city’s station normally records rain on about 4 days in March, 14 in May and 20 in each month from June to August (1991–2020). The station’s rain days thin out again just as fast, to about 12 in October and 4 in November.",
+     "The two records do not match exactly. The weather service’s station in the city averages about 853 mm a year (1991–2020), some 18% more than the grid figure used here, and its totals swing widely: 2017 gave about 1,469 mm, and 2023 only 532 mm. Plan drains for the first number and a cistern for the second."
     ]
    },
    {
-    "id": "oaxaca-valley-wind-light",
-    "title": "Valley breezes, smoke, and air you can plan around",
+    "id": "oaxaca-high-valley-heat",
+    "title": "A tropical latitude with cool nights",
     "paragraphs": [
-     "East–west valley orientation channels easterly flow in some regimes and blocks it in others, so micro-variation block-to-block is real: a courtyard with tall walls may feel still while a rooftop two streets over catches a steady draft.",
-     "Late dry season agricultural burns and occasional forest-fire smoke can degrade air quality for days at a time — less a surprise than a calendar item for sensitive households. Treat smoke as a seasonal risk, at its worst late in the dry season."
+     "“Endless spring” would undersell the heat here. Afternoons average at least 28 °C in every month and about 33 °C in April and May, and about 15 days a year pass 35 °C. The city’s weather service station runs hotter, averaging about 39 such days in 1996–2025. There, May 2024 averaged 38.4 °C in the afternoon, with a peak of 40.5 °C, and 89 days that year went above 35 °C.",
+     "What makes it liveable is the drop after dark. Nights average about 8 °C in January and about 15 °C in June, and the 1 km record has no nights above 20 °C in an average year. That relief can fail: in May 2024 the city’s station averaged 20.8 °C at night. Winter has a day–night swing of about 20 °C; the cloudier wet season narrows it by a quarter. In the editor’s reading, thick walls and windows that open at night matter more here than air conditioning.",
+     "Location inside the valley matters too. Villa de Etla, about 17 km up the northwestern arm at an elevation of about 1,660 m, averages afternoons about 3 °C cooler than the city’s station and gets about 598 mm of rain instead of 853 mm (1991–2020). How far any one street differs from the station has not been measured here."
     ]
    },
    {
-    "id": "oaxaca-elevation-pocket",
-    "title": "Why this valley elevation reads cooler than the map latitude suggests",
+    "id": "oaxaca-water",
+    "title": "Where the water comes from",
     "paragraphs": [
-     "Free-air lapse rates mean each ~100 m of lift knocks roughly 0.6°C off afternoon potential temperature — stack that across 1500 m above sea level and tropical latitude stops meaning tropical heat. Add valley shelter from the hottest maritime air masses and you get a climate tourists describe as 'perfect' and agronomists describe as 'carefully scheduled around the rains'.",
-     "Small elevation differences within the valles (ridge toes vs basin floor) can separate frost pockets from frost-free gardens. If you are buying land for trees or citrus, walk the parcel at dawn in January, not only at noon in April."
+     "The city drinks from wells in the valley and from streams off the Cerro San Felipe, where Benito Juárez National Park protects pine and oak forest up to 3,050 m. Both depend on the summer rains, and the network has not kept up with a metropolitan area of about 714,000 people. Press reports blame leaks and ageing works as well as drought.",
+     "After the dry year of 2023 the gap became a crisis. On 21 March 2024 Grupo Animal reported shortages across 90% of the area served by the utility, SOAPA, with some neighbourhoods waiting 50 days for water, and hospitals and restaurants affected. Before renting or buying, ask how often the street receives water, how large the cistern is and which tanker company the neighbours use."
+    ]
+   },
+   {
+    "id": "oaxaca-earthquakes",
+    "title": "Living above the Cocos plate",
+    "paragraphs": [
+     "Off the Pacific coast the Cocos plate slides beneath the North American plate at about 6.4 cm a year, and Oaxaca state lies above that boundary. On 14 January 1931 a magnitude 8.0 earthquake broke within the sinking plate, with its epicentre about 115 km south of the city. About 70% of Oaxaca’s buildings were destroyed or badly damaged, and 114 deaths were recorded across the affected area.",
+     "Another large shock, magnitude 7.5, struck close to the same place on 30 September 1999. The city’s history shows in its buildings: the present cathedral, begun in 1702, is the third, because earthquakes in the 16th and 18th centuries brought down the first two. For anyone settling here, the age, structure and repairs of a building deserve as much attention as its roof and water tank."
     ]
    }
   ]
  },
  "history": {
-  "why": "Seventeen degrees north would read as tropical heat if the Valles Centrales sat near sea level. At about 1555 m the lapse rate holds afternoon highs to the high 20s °C for most months (low 30s in the dry spring before the rains), while the Sierra Madre de Oaxaca and Sierra Madre del Sur blunt Gulf and Pacific moisture except when summer monsoon convection builds on the ridges. East–west valley axes still funnel Isthmus air; orographic lift then dumps short, hard afternoon storms. Dry-season light is hard and clear. Wet-season evenings usually recover after the cells collapse.",
+  "why": "At 17° north and near sea level, Oaxaca would be hot day and night. At about 1,555 m its afternoons are still warm, near 28 °C in January and 33 °C in April, but nights fall to about 8 °C in winter and 15 °C in summer. The Sierra Madre de Oaxaca stands to the north and east and catches moist wind from the Gulf of Mexico on its far slopes, and the Sierra Madre del Sur separates the valley from the Pacific, so the valley floor lies in a rain shadow. Nearly all of its roughly 724 mm of rain comes between May and October. That short wet season has fed farming here for thousands of years, and the long dry season that follows is why water, more than warmth, sets the limits today.",
   "seasons": {
-   "summer": "The green, rainy season — afternoons near 29°C, nights around 14°C, and clouds that build over the mountains by midday and break into heavy afternoon thunderstorms, washing the streets and turning the dry hills of the valley green. Mornings are usually sunny and fresh. In July the city celebrates the Guelaguetza, when dancers from the state's many Indigenous communities fill the auditorium on the Cerro del Fortín."
+   "summer": "The green, rainy season: afternoons near 30 °C, nights near 15 °C, and rain on about two days in three. In July the city holds the Guelaguetza, when dancers from Indigenous communities across the state fill the auditorium on the Cerro del Fortín."
   },
   "history": [
-   "In January 1932 the Mexican archaeologist Alfonso Caso and his team were excavating the ancient hilltop city of Monte Albán, overlooking Oaxaca, when they opened a tomb that had been sealed for centuries. Tomb 7, as it was called, had originally been built by the Zapotecs, but it had later been reused by the Mixtecs for the burial of a noble, and it was packed with treasures: gold jewellery and pectorals, pearls, turquoise, jade, rock crystal goblets and bones carved with delicate scenes. It was one of the richest burials ever found in the Americas, and the discovery made headlines around the world. Its treasures are now displayed in the museum in the former convent of Santo Domingo in Oaxaca.",
-   "The Zapotecs built Monte Albán about 500 BCE, levelling the top of a mountain above the three valleys of Oaxaca to create a great plaza surrounded by temples, palaces and a ball court. For more than a thousand years it was one of the great cities of ancient Mexico, until it declined around 800 CE. The Mixtecs later moved into the valleys, and in the fifteenth century the Aztecs conquered them and built a fort at a place called Huaxyacac. In 1521 Spanish conquistadors arrived, and in 1529 they laid out a new town on a grid, which became Antequera and later Oaxaca. Dominican friars built churches and monasteries, including the magnificent Santo Domingo, with its gilded interior.",
-   "Oaxaca's most famous son was Benito Juárez, a Zapotec boy from the mountain village of Guelatao who was orphaned young, worked as a shepherd and came to Oaxaca at twelve speaking only Zapotec. He became a lawyer, governor of Oaxaca and, in 1858, the first Indigenous president of Mexico, leading the country through civil war and the French invasion. The city added his name, becoming Oaxaca de Juárez, in 1872. Today Oaxaca is one of the most culturally rich cities in Mexico, famous for its food — mole, mezcal, chocolate and chapulines, or toasted grasshoppers — its crafts and its many Indigenous languages."
+   "People were farming near this valley very early. In Guilá Naquitz cave, near Mitla at the eastern end of the valley, squash remains about 10,000 years old are among the earliest evidence of domesticated plants in the Americas. Around 500 BCE Zapotec builders founded a new city, Monte Albán, on a ridge where the three arms of the valley meet, in ground that earlier rival centres had left empty. They levelled the top for a great plaza, and by about 100 BCE some 17,000 people lived there. Its political power faded after about 750 CE and most of the city was abandoned.",
+   "The Aztecs entered the valley in the 15th century and set a garrison at the foot of the Cerro del Fortín, calling the place Huaxyacac, after its huaje trees. Francisco de Orozco’s Spanish expedition arrived late in 1521. After years of quarrels with Hernán Cortés, who wanted the valley for himself, the settlers refounded their town as Antequera in 1529 and won city status from Charles V in 1532. After independence it took the name Oaxaca. Local green stone still colours many of its buildings, hence the nickname “la Verde Antequera”.",
+   "Benito Juárez, a Zapotec from the mountain village of Guelatao, was orphaned at three, worked as a shepherd and came to Oaxaca City at twelve speaking only Zapotec. He became a lawyer, governor of the state from 1847 to 1852 and, in 1858, Mexico’s first Indigenous president. The city added “de Juárez” to its name in 1872, the year he died. In 2006 a teachers’ occupation of the main square, attacked by state police on 14 June, grew into a months-long uprising that ended with federal forces retaking the city; the collectives of printmakers and muralists that formed afterwards still shape its walls and workshops."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Tombs, quakes, festivals",
   "deep": [
-   "Monte Albán was one of the first cities in Mesoamerica, and one of the earliest to use writing and a calendar. Among its most mysterious monuments are the Danzantes, stone slabs carved with figures in contorted poses, once thought to be dancers but now believed to depict captured and sacrificed enemies. The site was declared a UNESCO World Heritage Site, together with the historic centre of Oaxaca, in 1987.",
-   "Every year on 23 December, Oaxaca celebrates the Night of the Radishes, a festival that began in 1897, in which local farmers and artists carve giant radishes into elaborate scenes of nativities, saints, dancers and animals. The radishes, specially grown for the event, can be very large and oddly shaped. Thousands of people line up in the main square to see them before they wilt.",
-   "The Guelaguetza, held on two Mondays in July, has its roots in Indigenous traditions of giving and reciprocity, and in Catholic celebrations of the Virgin of Carmen. Today dancers from the eight regions of Oaxaca perform their traditional dances in colourful costumes, and at the end they throw gifts of fruit, bread and crafts to the audience. The festival draws visitors from across Mexico and abroad.",
-   "Oaxaca is the most ethnically diverse state in Mexico, home to sixteen officially recognised Indigenous peoples, including the Zapotecs, Mixtecs, Mazatecs and Mixes, who speak dozens of languages. Many villages around the city specialise in a particular craft: black pottery in San Bartolo Coyotepec, woven rugs in Teotitlán del Valle and brightly painted wooden figures called alebrijes in San Martín Tilcajete."
+   "In 1932 the archaeologist Alfonso Caso opened Tomb 7 at Monte Albán. The Zapotecs had built it in the Classic period, and Mixtecs later reused it to bury people of high rank with hundreds of pieces of gold and silver jewellery. The collection is now in the museum at Santo Domingo. Elsewhere on the site more than 300 carved slabs, the Danzantes, show contorted figures once taken for dancers and now read as sacrificed captives. The ruins and the city’s historic centre became a World Heritage Site together in 1987.",
+   "The earthquake of 14 January 1931 emptied streets as well as breaking walls. Many people left the city, property prices collapsed, and a small number of families were able to buy up much of it. The film-maker Sergei Eisenstein, then working in Mexico, flew in to film the damage. The modern Guelaguetza is also traced to the years after a ruinous earthquake, when leaders turned an older hill festival into a statewide event to lift people’s spirits.",
+   "The Guelaguetza takes its name from a Zapotec word for the exchange of gifts and services. It mixes older ceremonies for maize with the feast of the Virgin of Carmen, and its two Mondays on the hill are argued over as well as enjoyed: in 2005 plans for extra performances for paying visitors drew protests, and in 2006 the popular assembly known as APPO held a free “popular” Guelaguetza in place of the official one.",
+   "On 23 December carvers fill the main square with scenes cut from giant radishes: nativities, dancers, saints and beasts. The city made it a formal contest in 1897, building on a trick farmers used to draw shoppers at the Christmas market. The radishes are grown specially, can reach 50 cm in length and wilt within hours, so the queues are long and the show is short."
   ]
  },
  "hero": {
   "file": "Aspecto de Monte Albán, Oaxaca.jpg",
-  "alt": "Monte Albán's highland ruins above Oaxaca de Juárez"
+  "alt": "Stone platforms and ruins at Monte Albán, Oaxaca, photographed on 21 December 2021"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "April afternoons about 33 °C; January about 28 °C and 8 °C; June 162 mm, September 154 mm, 724 mm a year; dry spell about 90 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April highC 33.3; January highC 28.4, lowC 8.1; June precipMm 161.8; September 154.1; annual 723.5; longestDrySpellDays 89.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "365 frost-free days, about 4,070 growing degree days, about 29 mm from November to March",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 4069; November–March precipMm 8.9, 1.3, 1.1, 3.3, 14.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 6 mm, 28.9 °C and 8.6 °C; summer 396 mm, 29.7 °C and 14.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 28.9, meanLowC 8.6, precipMm 5.7; summer meanHighC 29.7, meanLowC 14.7, precipMm 396",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about 4 °C; frost on fewer than one day a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 4; frostDays 0.3; nightsAbove20C 0; daysAbove35C 14.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Puerto Escondido afternoons 33 to 35 °C, January nights near 18 °C, about 974 mm a year; June–August 33.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "puerto-escondido-mx sheet: June, July, August highC 33.7, 33.9, 33.9; January lowC 18.1; monthly rain sums to 973.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Station 20079 1991–2020: 853 mm, high 30.8 °C, low 14.2 °C, 128 rain days",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20079.txt",
+    "quote": "ANUAL: máxima NORMAL 30.8; mínima NORMAL 14.2; precipitación NORMAL 853.3; días con lluvia 128",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1961–1990 normals: high 28.4 °C, low 12.7 °C, rain 728 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20079.txt",
+    "quote": "ANUAL: máxima NORMAL 28.4; mínima NORMAL 12.7; precipitación NORMAL 728.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Etla 1991–2020: about 598 mm, afternoons 27.4 °C, about 3 °C cooler than the city station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20034.txt",
+    "quote": "ETLA, ALTITUD 1671 msnm: máxima NORMAL anual 27.4; precipitación NORMAL anual 597.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought / flood",
+    "claim": "2023 total 532 mm; June 2017 549.8 mm; 2017 total about 1,469 mm; May 2024 high 38.4 °C and low 20.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/oax/mes20079.txt",
+    "quote": "2023 ACUM 532; 2017 JUN 549.8, ACUM 1468.64; 2024 MAY máxima promedio 38.4, mínima promedio 20.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold / storm",
+    "claim": "43 °C on 6 and 7 May 1998; 0 °C on 30 December 1942; 117 mm on 4 October 2005; 89 days above 35 °C and 36 nights above 20 °C in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20079.txt",
+    "quote": "TMAX 43 on 1998-05-06 and 1998-05-07; TMIN 0 on 1942-12-30; PRECIP 117 on 2005-10-04; 2024 counts made from the daily rows",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Cambisol, then Regosol and Leptosol; two-fifths semi-dry climate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20067.pdf",
+    "quote": "Cambisol (33.57%), Regosol (9.07%), Leptosol (4.36%), Phaeozem (0.46%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Sierra Madre de Oaxaca catches Gulf moisture and leaves the valley in its rain shadow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Madre_de_Oaxaca",
+    "quote": "The eastern slopes of the range are wetter, intercepting moisture-laden winds from the Gulf of Mexico.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cerro San Felipe is 3,111 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Ju%C3%A1rez_National_Park",
+    "quote": "including the 3,111 meter high Cerro San Felipe, part of the Sierra Madre de Oaxaca",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Park streams help supply the city; pine and oak forest higher up",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Ju%C3%A1rez_National_Park",
+    "quote": "Most of their water is piped to supply the city of Oaxaca.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 258,913, metropolitan area 713,925, elevation 1,555 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oaxaca_City",
+    "quote": "Due to its altitude of 1,555 m (5,102 ft), the climate of Oaxaca is cooler than lowland areas at the same latitude",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Town refounded in 1529 as Antequera",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oaxaca_City",
+    "quote": "they reestablished the town in 1529, naming it Antequera, in honor of Nuño de Guzmán's hometown",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "The present cathedral, begun in 1702, is the third",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oaxaca_City",
+    "quote": "is the third to be built as the first two were destroyed by large earthquakes in the 16th and 18th centuries",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Printmaking and mural collectives formed after 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oaxaca_City",
+    "quote": "Several art collectives making political work in printmaking, muralism, and street art formed after the 2006 crisis.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Monte Albán at about 1,940 m, some 400 m above the valley; plaza about 300 m by 150 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n",
+    "quote": "It has an elevation of about 1,940 m (6,400 ft) above mean sea level and rises some 400 m (1,300 ft) from the valley floor",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Tomb 7: a Zapotec tomb reused by Mixtecs, found by Alfonso Caso in 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n",
+    "quote": "discovered in 1932 by Alfonso Caso in Monte Albán's Tomb 7, a Classic period Zapotec tomb that was opportunistically reused in Postclassic times",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture / profile.deepSections[3]",
+    "claim": "1931 earthquake destroyed or badly damaged 70% of the buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1931_Oaxaca_earthquake",
+    "quote": "Seventy per cent of its buildings were either completely destroyed or badly damaged.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "People left, prices fell, a few families bought much of the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1931_Oaxaca_earthquake",
+    "quote": "low property prices meant that a small number of families were able to gain ownership of most of the city",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Mitla is 44 km from the city; Lyobaa means place of rest; stones fitted without mortar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mitla",
+    "quote": "Its Zapotec name is Lyobaa, which means “place of rest”.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Árbol del Tule girth about 42 m in 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81rbol_del_Tule",
+    "quote": "In 2005, its trunk had a circumference of 42.0 m (137.8 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Guelaguetza on the two Mondays after 16 July, a week later if the first is 18 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guelaguetza",
+    "quote": "celebrated on the two Mondays immediately following July 16, except when the first Monday falls on July 18",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Formal radish contest since 1897; the radishes wilt within hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+    "quote": "In 1897, the city instituted the formal competition.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "About 150 weaving families in Teotitlán del Valle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teotitl%C3%A1n_del_Valle",
+    "quote": "About 150 families are involved in the craft, as well as several families that specialize in candle-making.",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "New highway cut the journey from Oaxaca",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "This road reduces the motor vehicle travel time from Oaxaca to around two and a half hours.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,864,967 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xoxocotl%C3%A1n_International_Airport",
+    "quote": "It served 1,787,428 passengers in 2024, and 1,864,967 passengers in 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050 / outlook2100",
+    "claim": "Mexico 1.1–3.0 °C warmer by 2060 and 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The Ethnobotanical Garden grows sapodilla, soursop, mamey, guava and mango",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jard%C3%ADn_Etnobot%C3%A1nico_de_Oaxaca",
+    "quote": "The garden also includes a variety of fruit trees, such as sapodilla, Manilkara zapota, soursop",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Five community members died fighting a fire at San Lucas Quiaviní around the end of February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://grupoanimal.mx/estados/incendio-forestal-en-san-lucas-quiavini-oaxaca",
+    "quote": "lleva seis días y suma cinco comuneros fallecidos mientras realizaban labores de control del fuego",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.extremeHeat.note / profile.deepSections[1]",
+    "was": "About 15 days a year above 35 °C, “Nights stay cool”",
+    "now": "Adds the station’s average of about 39 days and its 36 nights above 20 °C in 2024",
+    "why": "The SMN daily file shows more than twice the grid’s heat days and a May 2024 mean low of 20.8 °C, which the text omitted"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate “near the boundary” between types",
+    "now": "Says the record works out as Aw, not the Cwb code shown",
+    "why": "Coldest-month mean 18.25 °C, April mean 23.3 °C and 724 mm against a 703 mm dryness threshold give Aw; Wikipedia also gives Aw"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Drive cut to roughly three hours",
+    "now": "Seven hours by bus before, about two and a half hours by car now",
+    "why": "The opened Puerto Escondido article gives these figures"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Guilá Naquitz about 45 km east-southeast, in the hills beyond Mitla",
+    "now": "Near Mitla, at the eastern end of the valley",
+    "why": "The article’s text puts the cave 5 km northwest of Mitla, while its coordinates fall to the east; the distance could not be settled"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "More than 160 firefighters; fire spread to three other communities",
+    "now": "Crews fought another fire about 12 km east of the city",
+    "why": "The cited page could not be opened or found by search; only the event in its title is kept"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Rents up about 6% in 2025 figures from Propiedades.com",
+    "now": "One press report put annual rises at 6–7%",
+    "why": "Matches the cited headline; the year and listings source could not be checked"
+   },
+   {
+    "field": "place.soil",
+    "was": "Brown soils and alluvium on the valley floor",
+    "now": "Cambisols, Regosols, Leptosols and some alluvium, for the municipality only",
+    "why": "INEGI’s table supports this; the valley-floor description could not be checked"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Oaxaca is often sold as a city of endless spring",
+    "now": "“Endless spring” would undersell the heat here",
+    "why": "No source for how the city is marketed"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Low-yielding wells, leaks and old pipes; cafés and museums closing toilets",
+    "now": "Leaks and ageing works; hospitals and restaurants affected",
+    "why": "Cut back to what the cited headlines state; the pages could not be opened"
+   },
+   {
+    "field": "third-pass audit",
+    "was": "Villa de Etla, about 18 km up",
+    "now": "Villa de Etla, about 17 km up",
+    "why": "Recomputed: 16.8 km"
+   },
+   {
+    "field": "third-pass audit",
+    "was": "About 18 km north-northwest",
+    "now": "About 17 km north-northwest",
+    "why": "Recomputed: 16.8 km"
+   },
+   {
+    "field": "third-pass audit",
+    "was": "the type Wikipedia also gives, not the Cwb code shown",
+    "now": "the code shown and the type Wikipedia also gives",
+    "why": "Köppen code changed"
+   },
+   {
+    "field": "place.koppen",
+    "was": "\"Cwb\"",
+    "now": "\"Aw\"",
+    "why": "The displayed record works out as Aw; Cwb needs every month below 22 °C"
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"eternal-spring-highland\", \"monsoon-edge\", \"volcanic-upland\"]",
+    "now": "[\"monsoon-edge\", \"rain-shadow-sanctuary\"]",
+    "why": "No volcanic rock mapped; April afternoons near 33 °C are not an eternal spring; the Sierra Madre rain shadow is documented"
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Hail of about an hour and a half on 14 April 2023, called the most significant since 1990",
+    "why": "Not checkable, and a second cited headline says it had not happened for 20 years"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Foreign residents in the state more than quadrupled since 2000",
+    "why": "The cited study could not be opened or found by search"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "A 1967 field study found brown soils with very low humus and judged water-holding capacity what matters most to farmers",
+    "why": "The cited report could not be opened or found by search"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "A 400th-anniversary dance festival in 1932 was the forerunner of the Guelaguetza",
+    "why": "The cited Guelaguetza article does not mention 1932 or the anniversary"
+   },
+   {
+    "field": "profile.deepSections[0] / experience.feel",
+    "claim": "A June 2025 state forecast describes afternoon storms as the usual pattern",
+    "why": "The bulletin could not be opened, and one day’s forecast does not show a usual pattern"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Geological Society of America abstract, Schoenwetter report, June 2025 weather bulletin, Expansión Política",
+    "why": "Nothing in the text rests on them any longer"
+   }
+  ]
  }
 }

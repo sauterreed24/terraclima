@@ -11,22 +11,22 @@
   "lat": 36.606,
   "lon": -118.0629,
   "elevationM": 1130,
-  "reliefContext": "Owens Valley floor between the Sierra Nevada and Inyo/White mountains; one of the deepest continental basins in North America.",
-  "biome": "Saltbush desert scrub and alluvial fans",
+  "reliefContext": "Lone Pine sits on the floor of the Owens Valley, a block that has dropped between faults, with the Sierra Nevada to the west and the Inyo Mountains to the east. Mount Whitney’s summit, about 21 km west, stands about 3,300 m above the town. The Alabama Hills, a low range of rounded granite, lie between the town and the Sierra, and the mostly dry bed of Owens Lake begins about 8 km south.",
+  "biome": "Mojave and Great Basin desert scrub: saltbush, shadscale and creosote bush on the valley floor and fans, with cottonwoods and willows along the Owens River",
   "koppen": "BWk",
   "archetypes": [
-   "basin-inversion",
    "gap-wind-corridor",
-   "high-desert-escape"
+   "high-desert-escape",
+   "rain-shadow-sanctuary"
   ],
   "drivers": [
-   "inversion",
+   "rain-shadow",
    "gap-winds",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "Sierra front-row seats — howling easterlies, blazing sun, and the tallest escarpment in the Lower 48 looming west.",
-  "summaryImmersive": "Lone Pine lies on the floor of the Owens Valley at 1130 m, directly below Mount Whitney and the highest part of the Sierra Nevada. The range takes nearly all the moisture from Pacific storms, and the valley floor is desert. Summer is hot, with afternoons near 36°C and nights near 19°C. Winter days are sunny and mild, near 14°C, with nights around freezing. The road to Whitney Portal climbs about 1400 m in 20 km, into air about 10°C cooler. Wind is frequent, and it raises dust from the dry bed of Owens Lake. Drought, summer heat and wildfire smoke are the main risks.",
-  "whyDistinct": "Extreme rain shadow plus basin geometry yields persistent inversions and frequent gap winds through passes.",
+  "summaryShort": "A small highway town on the Owens Valley floor, where Mount Whitney’s range wrings out Pacific storms and leaves desert heat, wind and a mostly dry lake.",
+  "summaryImmersive": "Drive 21 km up the road from Lone Pine to Whitney Portal and you climb about 1,400 m, from saltbush desert to a mountain trailhead. The town itself lies in the rain shadow at the foot of that wall. The climate record gives about 186 mm of precipitation a year, more than half of it between December and February, and the nearest long-running gauge, at Independence, averages less. July afternoons reach about 37 °C, and about 69 days a year pass 35 °C. Winter afternoons are near 14 °C, with frost on many nights. Strong winds run up and down the valley and can lift dust from the bed of Owens Lake, which dried after Los Angeles diverted the river in 1913. The setting also carries hazards: the 1872 earthquake levelled most of the town, and storm water in August 2023 closed the road to Whitney.",
+  "whyDistinct": "Pacific storms drop most of their water on the Sierra crest, and Lone Pine sits immediately below the highest part of it, so the valley floor stays desert while snow gathers in sight of town. The valley also steers the wind: a study of its high-wind events found that strong winds usually blow along the axis, north or south, and that strong westerly winds straight off the mountains are rarer. Add a lake bed that was dried by the export of its river, and drought, wind and dust become parts of one local system.",
   "climate": {
    "tempHighC": [
     12,
@@ -75,60 +75,79 @@
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Sandy alkaline alluvium",
+   "texture": "Sandy alluvium from mostly granitic rock on fans and terraces, with windblown sand in places (Lubkin and Inyo series)",
    "drainage": "excessive",
    "phRange": [
-    7.5,
+    6.8,
     8.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Lubkin series is very deep and well drained, in alluvium mainly from granite on fans and terraces; the Inyo series is very deep and excessively drained, in mixed alluvium and windblown sand. The pH range is a general one for local soils, so test any lot, especially near the salty lake bed."
   },
   "growability": {
    "score": 42,
+   "hardinessZone": "8a",
    "growsWell": [
-    "Native desert perennials with drip"
+    "Apples",
+    "Pears",
+    "Peaches",
+    "Small fruits with regular irrigation",
+    "Tomatoes and other summer vegetables with water, compost and wind protection",
+    "Saltbush and other native desert shrubs"
    ],
    "tricky": [
-    "Most fruit without heavy amendment"
+    "Early-blossoming fruit in years with a late frost",
+    "Iron-sensitive plants in alkaline soil",
+    "Anything unirrigated through a dry spell that averages about 120 days"
    ],
-   "homeGarden": "Windbreaks essential; alkaline water common."
+   "orchard": "The valley has grown fruit at scale. About 16 km north-northwest, the settlement of Manzanar, whose name is Spanish for apple orchard, planted about 20,000 fruit trees after 1910, and by 1920 nearly 2,000 ha of apples, pears and peaches were under cultivation there. It ended when Los Angeles took the water, so water and spring frost are the two things to settle before planting an orchard.",
+   "homeGarden": "Plan for irrigation, because June to August brings only about 9 mm of rain. At the Independence station the median last spring freeze is 31 March and the median first autumn freeze is 9 November (1991–2020), so half of all years freeze later in spring than that. The season is shorter than the 247 frost-free days in the climate record. High winds can come in any season, so young plants need shelter."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Horseshoe Fire started on 30 October 2024 southwest of town and burned about 1,840 ha. A run downslope in strong west winds on 23 November destroyed two homes and six outbuildings, and the Alabama Hills were put under an evacuation warning. Official updates listed the cause as undetermined."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In August 2023 the remnants of Hurricane Hilary dropped nearly 125 mm of rain on the Alabama Hills area on the 20th, by the Bureau of Land Management’s account. Floodwater from Lone Pine Creek destroyed parts of Whitney Portal Road, and drivers were still being sent round by Tuttle Creek Road and Lubken Canyon Road at the end of September."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 186 mm a year and a longest dry spell of about 120 days. The U.S. Geological Survey says Los Angeles diverts most of the valley’s surface water into its aqueduct and pumps groundwater as well."
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 69 days a year pass 35 °C in the climate record. The Independence station, about 25 km north-northwest, averages about 50 days at 37.8 °C or more (1991–2020) and reached 46.1 °C on 18 June 2017."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "Winter afternoons average near 14 °C and freezing nights are usually shallow. Independence averages about 80 nights a year at or below freezing (1991–2020), and its record low is −20.6 °C, on 9 January 1937."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Horseshoe Fire southwest of town started on 30 October 2024, flared again in late November and was contained on 12 December, and west winds can carry smoke from Sierra fires towards the valley. Windblown dust from the bed of Owens Lake is a separate problem: controls have reduced it since the early 2000s without ending it."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Wind is the main storm hazard. Gusts of more than 105 km/h were reported during the Horseshoe Fire in November 2024, and the National Park Service says high winds are common in any season at Manzanar, about 16 km north-northwest. Heavy snow on the valley floor is uncommon."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The town stands on a gentle valley floor, but the canyons above it do not. A magnitude 5.8 earthquake on 24 June 2020 shook loose a rockfall at Whitney Portal that buried 85 m of trail and destroyed several campsites."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Lone Pine is inland, on the far side of the Sierra Nevada from the Pacific, with no coastal exposure."
    }
   },
   "scores": {
@@ -140,106 +159,955 @@
    "tradeoff": 68
   },
   "relocationFit": [
-   "climbers",
-   "desert photographers"
+   "climbers and hikers",
+   "dark-sky observers",
+   "landscape photographers",
+   "people used to remote small towns"
   ],
   "travelFit": [
-   "Alabama Hills",
-   "Whitney"
+   "Alabama Hills arches and film sites",
+   "Mount Whitney trailhead",
+   "Manzanar National Historic Site",
+   "Death Valley and Eastern Sierra road trips"
   ],
-  "whoWouldLove": "High-desert aesthetes and peak baggers.",
-  "whoMightNot": "Humidity seekers; noise-sensitive — freight trains run the valley.",
+  "whoWouldLove": "People who want a high desert town with big granite on the horizon, trailheads and climbing close by, dark skies and mild winter afternoons, and who do not mind driving a long way for a specialist or a large shop.",
+  "whoMightNot": "Anyone who struggles with long runs of days above 35 °C, wind or dusty and smoky air, anyone who needs a full-service hospital in town, and anyone hoping for a wide choice of housing.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 48,
-   "accessFriction": 42,
+   "accessFriction": 62,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Lone Pine",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Lone Pine, California (2020 census housing, transport, hospital)",
+     "url": "https://en.wikipedia.org/wiki/Lone_Pine,_California"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "National Park Service — Manzanar directions (Eastern Sierra Transit buses, nearest large airports)",
+     "url": "https://www.nps.gov/manz/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Wikipedia — Eastern Sierra Transit Authority (Highway 395 routes)",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Sierra_Transit_Authority"
     }
-   ]
-  }
+   ],
+   "note": "The 2020 census counted 997 housing units in Lone Pine, 862 of them occupied and 44% of those rented, so choice is limited at any one time. Southern Inyo Hospital, in town, offers standby emergency care. No road crosses the Sierra here, so Bakersfield, the closest large city by road, is about 270 km away; buses run to Bishop, Reno and Lancaster. The nearest large airports, in the Los Angeles area, Las Vegas and Reno, are each at least 360 km from Manzanar, up the road."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "bishop-ca",
+    "label": "Bishop, CA",
+    "note": "About 89 km north-northwest in the same valley at an elevation of about 1,250 m: summer afternoons are the same, near 36 °C, but the atlas record gives summer nights near 13 °C against 19 °C here, and 171 frost-free days against 247. Bishop’s figures are corrected to its airport station and Lone Pine’s nights are not, so the real gap is probably smaller."
+   },
+   {
+    "placeId": "death-valley-ca",
+    "label": "Death Valley (Furnace Creek)",
+    "note": "About 108 km east and below sea level: July afternoons near 47 °C against 37 °C at Lone Pine, about 54 mm of precipitation a year against 186 mm, and only about six frosty nights."
+   },
+   {
+    "label": "Whitney Portal",
+    "note": "About 16 km west in a straight line and 1,400 m higher, at an elevation of about 2,550 m. Ordinary cooling with height would make afternoons there roughly 9 °C cooler than in town; that is an estimate, since no climate record for the Portal is used here."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Lone Pine",
+    "role": "hub",
+    "population": "2,014 (2020)",
+    "note": "A census-designated place strung along U.S. Route 395, with a post office since 1870, a small hospital, a high school and an airstrip."
+   },
+   {
+    "name": "Lone Pine Paiute-Shoshone Reservation",
+    "role": "tribal",
+    "population": "212 (2010)",
+    "note": "Home of a federally recognized tribe of Nüümü (Paiute) and Timbisha Shoshone people, on both sides of the highway at the south end of town; it was established in 1939 through a land exchange with Los Angeles."
+   },
+   {
+    "name": "Independence",
+    "role": "town",
+    "population": "593 (2020)",
+    "note": "The Inyo County seat, about 25 km north-northwest, with the Eastern California Museum and a weather record that begins in 1893."
+   },
+   {
+    "name": "Keeler",
+    "role": "village",
+    "population": "71 (2020)",
+    "note": "A former mill and railway town about 21 km southeast on the shore of Owens Lake; dust from the dry bed drove many residents away."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Mobius Arch in the Alabama Hills",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "Short trails reach natural arches among rounded granite boulders a few kilometres west of town. Congress made the hills a National Scenic Area in 2019, and the Bureau of Land Management asks campers to use designated sites with a permit."
+   },
+   {
+    "label": "Drive Whitney Portal Road",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The road climbs about 1,400 m in about 21 km to the Mount Whitney trailhead. Flooding in August 2023 closed it and forced long detours, so check Inyo County’s road report first."
+   },
+   {
+    "label": "Hike the Mount Whitney Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "About 35 km there and back with more than 1,850 m of climbing to a summit elevation of 4,421 m. A permit is required all year, and the Forest Service uses a lottery for the main season."
+   },
+   {
+    "label": "Visit Manzanar National Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 16 km north-northwest. The visitor center, the rebuilt Block 14 and a self-guided road through the camp and its cemetery tell the story of the Japanese Americans confined here from 1942 to 1945."
+   },
+   {
+    "label": "Museum of Western Film History",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Posters, props and vehicles from films shot around Lone Pine, including a graboid from Tremors and the car Humphrey Bogart drove in High Sierra. The Lone Pine Film Festival is held each October."
+   },
+   {
+    "label": "Watch birds at Owens Lake",
+    "kind": "wildlife",
+    "season": "spring and autumn migration",
+    "note": "Shallow flooding for dust control has brought birds back to the lake bed. A survey on 19 April 2008 counted 112 species and 45,650 birds."
+   },
+   {
+    "label": "Fish at Diaz Lake",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A lake of about 32 ha about 5 km south of town, formed when the ground dropped in the 1872 earthquake, and named for a ranching family from Chile."
+   }
+  ]
  },
  "experience": {
-  "feel": "Lone Pine feels like living at the foot of a granite wall. Mount Whitney and the High Sierra rise some 3,300 m above the valley floor beyond the Alabama Hills and strip the Pacific storms dry, leaving the Owens Valley floor sunny, gusty and parched — July afternoons near 37°C, crisp winter days in the low teens, and snow on the crest that glows pink at dawn.",
+  "feel": "Dry, bright and often windy, with a day that swings hard between sun and shade. July afternoons reach about 37 °C with humidity near 24%, January afternoons about 13 °C, and the year’s 186 mm or so of precipitation comes mostly between November and March, while snow whitens the granite above town.",
   "seasons": {
-   "winter": "Crisp, sunny days near 14°C and nights near 1°C. Nearly all the year's moisture arrives now, as rain or a little snow on the valley floor and deep snow on the crest above.",
-   "spring": "Afternoons warm to about 23°C and the wind picks up, raising dust from the dry bed of Owens Lake. Snowmelt fills the creeks that cross the Alabama Hills.",
-   "summer": "Hot and bone dry, about 36°C by day, with only about 12 mm of rain all season. Nights cool to 19°C, and the high Sierra trailheads above are far milder.",
-   "autumn": "The finest season on the valley floor. Afternoons average 25°C, the air is still, and cottonwoods along the creeks turn yellow in late October."
+   "winter": "Afternoons near 14 °C and nights near 1 °C in the climate record, with colder nights measured at Independence. About 107 mm of precipitation falls from December to February, the wettest part of the year. It is mostly rain in town, where snow rarely lies, and deep snow on the crest.",
+   "spring": "Afternoons climb from about 19 °C in March to 28 °C in May. High winds are most frequent in spring and early autumn, and most often in the afternoon. Wildflowers can cover parts of the Alabama Hills, while frost is still possible into April.",
+   "summer": "Afternoons near 36 °C and nights near 19 °C, with only about 9 mm of rain from June to August. The mountains are the escape. Thunderstorms and the rare tropical remnant matter more for flash floods than for the yearly total.",
+   "autumn": "September is still hot, near 32 °C, but November afternoons ease to about 18 °C and nights to about 4 °C. Rain stays scarce until November. The Horseshoe Fire of 2024 began in late October, when the brush was still dry enough to carry fire in wind."
   },
-  "travelerFit": "Climbers and hikers come for Mount Whitney; photographers and film fans come for the Alabama Hills. Death Valley is a couple of hours east.",
-  "residentFit": "A small highway town with few services. It fits climbers, photographers and retirees who want desert light and can drive a long way for most things.",
-  "texture": "Heat and aridity are the baseline, and the valley's water has been exported to Los Angeles for a century. Dust off the Owens Lake bed and wildfire smoke both affect the air."
+  "travelerFit": "Travellers use Lone Pine as a base for Mount Whitney, the arches and film sites of the Alabama Hills, Manzanar and the road east to Death Valley. Summer visitors should plan the valley floor for early morning and the mountains for the afternoon.",
+  "residentFit": "It suits people who value open desert, climbing and quiet over choice. The town has a school district, a small hospital with standby emergency care and buses to Bishop and Reno, but housing is limited and big-city services are hours away by road.",
+  "texture": "The view has a cost that locals live with: the water below the mountains mostly goes to Los Angeles, and the lake it once filled can blow as dust. Dust control has reduced the problem, but wind, heat, smoke and the odd flash flood still shape the year."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Lone Pine 8 SW",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Independence (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation scaled to GHCN-Daily USC00044232 (Independence, 24.8 km, 24 overlapping years); temperature is uncorrected grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Independence (USC00044232)",
+    "kind": "noaa",
+    "note": "July normal high about 38.9 °C, December normal low about −1.8 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00044232.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Independence (USC00044232)",
+    "kind": "noaa",
+    "note": "About 138 mm of precipitation a year; about 80 nights at or below freezing and 50 days at 37.8 °C or more; median last spring freeze 31 March, first autumn freeze 9 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00044232.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Independence, 1893–2018",
+    "kind": "noaa",
+    "note": "Record high 46.1 °C (18 June 2017), record low −20.6 °C (9 January 1937), wettest day 145.3 mm (6 December 1966); lowest reading of the year averages about −9.2 °C over 20 complete years in 1991–2020.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00044232.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, southern California",
+    "kind": "usda",
+    "note": "Owens Valley floor near Lone Pine shaded 8a, with warmer 8b and 9a bands on the fans to the west.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (EPA 430-F-16-007, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "National Park Service — Manzanar weather",
+    "kind": "other",
+    "note": "High winds in any season; nights about 17–22 °C cooler than days.",
+    "url": "https://www.nps.gov/manz/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Manzanar, things to do",
+    "kind": "other",
+    "url": "https://www.nps.gov/manz/planyourvisit/things2do.htm"
+   },
+   {
+    "label": "National Park Service — Owens Valley Paiute",
+    "kind": "other",
+    "url": "https://www.nps.gov/manz/learn/historyculture/owens-valley-paiute.htm"
+   },
+   {
+    "label": "USGS — CSI: Rockfall Forensics (Whitney Portal, 24 June 2020)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/science/csi-rockfall-forensics"
+   },
+   {
+    "label": "Bureau of Land Management — Alabama Hills",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/alabama-hills"
+   },
+   {
+    "label": "Bureau of Land Management — Limited access to Alabama Hills after Hurricane Hilary, 29 September 2023",
+    "kind": "other",
+    "url": "https://www.blm.gov/press-release/blm-bishop-field-office-advises-public-limited-access-alabama-hills"
+   },
+   {
+    "label": "Wikipedia — Lone Pine, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lone_Pine,_California"
+   },
+   {
+    "label": "Wikipedia — 1872 Owens Valley earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1872_Owens_Valley_earthquake"
+   },
+   {
+    "label": "Wikipedia — Owens Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Valley"
+   },
+   {
+    "label": "Wikipedia — Owens Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Lake"
+   },
+   {
+    "label": "Wikipedia — Alabama Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alabama_Hills"
+   },
+   {
+    "label": "Wikipedia — Mount Whitney",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Whitney"
+   },
+   {
+    "label": "Wikipedia — Whitney Portal, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitney_Portal,_California"
+   },
+   {
+    "label": "Wikipedia — California water wars",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_water_wars"
+   },
+   {
+    "label": "Wikipedia — Manzanar",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manzanar"
+   },
+   {
+    "label": "Wikipedia — Owens Valley Indian War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War"
+   },
+   {
+    "label": "Wikipedia — Lone Pine Paiute-Shoshone Tribe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lone_Pine_Paiute-Shoshone_Tribe"
+   },
+   {
+    "label": "Wikipedia — Lone Pine Film Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lone_Pine_Film_Festival"
+   },
+   {
+    "label": "Wikipedia — Independence, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Independence,_California"
+   },
+   {
+    "label": "Wikipedia — Keeler, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Keeler,_California"
+   },
+   {
+    "label": "Wikipedia — Diaz Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diaz_Lake"
+   },
+   {
+    "label": "Wikipedia — Cerro Gordo Mines",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_Gordo_Mines"
+   },
+   {
+    "label": "Zhong et al. 2008 — Climatology of High Wind Events in the Owens Valley, Monthly Weather Review 136 (search result)",
+    "kind": "academic",
+    "url": "https://www.eol.ucar.edu/publications/zhong-shiyuan-ju-li-c-david-whiteman-xindi-bian-wenqing-yao-2008-climatology-high-wind"
+   },
+   {
+    "label": "Zhong et al. 2006 — High wind events in the lee of the Sierra Nevada: are they downslope windstorms? (AMS abstract) (search result)",
+    "kind": "academic",
+    "url": "https://ams.confex.com/ams/SantaFe2006/webprogram/Paper114624.html"
+   },
+   {
+    "label": "CAL FIRE — Horseshoe Fire, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.fire.ca.gov/incidents/2024/10/30/horseshoe-fire"
+   },
+   {
+    "label": "InciWeb — Horseshoe Fire, Inyo National Forest (search result)",
+    "kind": "other",
+    "url": "https://inciweb.fs2c.usda.gov/cainf-horseshoe-fire-2024"
+   },
+   {
+    "label": "UC Master Gardeners of Inyo and Mono Counties — soil questions (search result)",
+    "kind": "other",
+    "url": "https://www.ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/article/es-soil-faqs"
+   },
+   {
+    "label": "USDA NRCS — Lubkin official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LUBKIN.html"
+   },
+   {
+    "label": "USDA NRCS — Inyo official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/INYO.html"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo and its talk page",
+    "kind": "other",
+    "note": "The file page carries a dispute note, and a commenter argues that the peak shown is Lone Pine Peak.",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Mt._Whitney_from_Lone_Pine,_CA.jpg"
+   },
+   {
+    "label": "National Park Service — Manzanar directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/manz/planyourvisit/directions.htm"
+   },
+   {
+    "label": "USGS — Owens Valley hydrogeology",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/california-water-science-center/science/owens-valley-hydrogeology"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hilary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hilary"
+   },
+   {
+    "label": "Wikipedia — 2024 California wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_California_wildfires"
+   },
+   {
+    "label": "Wikipedia — Los Angeles Aqueduct",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct"
+   },
+   {
+    "label": "Wikipedia — Carson and Colorado Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carson_and_Colorado_Railway"
+   },
+   {
+    "label": "Wikipedia — Mono people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mono_people"
+   },
+   {
+    "label": "Wikipedia — Fort Tejon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Tejon"
+   },
+   {
+    "label": "Serafin, Strauss and Grubišić — Climatology of westerly wind events in the lee of the Sierra Nevada (search result)",
+    "kind": "other",
+    "url": "https://data.ucar.edu/dataset/6428af1c-6949-4d37-98a4-aaa1ed0b71de"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Only precipitation is corrected, to the Independence gauge (24.8 km away, 24 overlapping years), because Lone Pine has no long temperature or rain record of its own. The corrected total, about 186 mm a year, is still about a third above the station’s 1991–2020 normal of 138 mm: the two sites and periods differ, and the station record used here ends in 2018. Nights are uncorrected and probably too mild: the grid gives about 41 frosty nights a year and Independence measures about 80. The precipitation total also matters for the climate class: at 186 mm the usual Köppen formula puts Lone Pine just on the steppe side of the line, at 138 mm well inside desert. Valley-wide wind findings come from search excerpts of published studies, not a Lone Pine anemometer. The soil series descriptions, the pH range and the note on iron in alkaline soil rest on search excerpts that the final check could not read again. The hardiness zone is read from the 2023 USDA map, near the edge between 8a and the warmer bands to the west. Risk levels and scores are editorial. Sources marked as search results were read as excerpts, not opened in full.",
   "climateChange": {
-   "outlook2050": "Hotter summers; dust events may increase with playa dynamics.",
-   "outlook2100": "Water stress absolute.",
+   "outlook2050": "EPA reports that southern California has warmed by about 1.7 °C over the past century and that snow is melting earlier. It expects drier soils, longer spells without rain and more severe droughts in the coming decades. For Lone Pine that bears first on the creeks that leave the Sierra. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA expects heat and drought to make California’s wildfires more severe, frequent and extensive, and says warmer, drier conditions would generally widen the state’s deserts. Lone Pine is already desert, so the changes to watch are heat, smoke and mountain runoff.",
    "keyShifts": [
     {
-     "variable": "Heat",
-     "direction": "up"
+     "variable": "Sierra snowpack",
+     "direction": "down",
+     "note": "EPA reports that California’s snowpack has declined since the 1950s and has been melting earlier, leaving less water in undammed streams during droughts."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects greater severity, frequency and extent, with smoke affecting air quality and health."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "In the grid record, January nights in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Dust from Owens Lake",
+     "direction": "down",
+     "note": "Dust controls in the early twenty-first century reduced the storms that blew through Keeler, on the lake shore. That is management rather than climate, and it depends on water."
     }
    ],
-   "resilienceNote": "Tourism to public lands is economically dominant."
-  }
- },
- "history": {
-  "why": "Lone Pine’s climate is extreme rain shadow plus a basin deep enough to invert. The Sierra wrings Pacific storms; the valley floor gets about 255 mm of precipitation, howling gap winds, and summer heat near 37°C while Whitney’s summit holds snow. Cold air pools in winter. Dust from the desiccated Owens Lake and smoke from Sierra fires ride the same trapped air. Neighboring west-slope Sequoia country is a rainforest by comparison. The Alabama Hills sit on the same fault that broke in 1872. Nowhere else in the Lower 48 stacks a 4,000-metre wall, a saltbush floor, and a city aqueduct in one view.",
-  "immersive": "Morning in Lone Pine often starts with wind already working the saltbush and a wall of granite so close it distorts scale. Mount Whitney hangs nine thousand feet above the Alabama Hills, which themselves are only the tips of a buried scarp. Summer afternoons on the floor push past 37°C; a short drive to Whitney Portal drops the temperature as if someone opened a cellar door. Winter nights pool cold in the basin while the peaks stay brighter. About 255 mm of rain and snow fall in a year. Dust from Owens Lake and smoke from somewhere over the crest are the haze that makes sunsets red and lungs cautious. This is desert in the hydraulic shadow of the highest Sierra.",
-  "feel": "Lone Pine feels like the front row of the most dramatic stage in America. The Sierra Nevada rises almost 3,300 m straight up from the town's back yard to the summit of Mount Whitney, catching the Pacific's storms and leaving the Owens Valley sunny, windy and dry. Summers are desert-hot, winters brisk and brilliant, and the light on the granite at dawn turns the whole escarpment pink. Across the valley, the dried bed of Owens Lake is a reminder of where the water went.",
-  "seasons": {
-   "winter": "Crisp, sunny and windy — afternoons near 14°C, nights just above freezing, and the Sierra crest above town buried in snow. Strong winds can whip through the valley ahead of storms, and occasionally a light snow dusts the Alabama Hills. Most days are cloudless, and the snowy peaks glow pink at sunrise.",
-   "spring": "Warm and gusty — afternoons climbing from about 19°C in March to 28°C by late May, the desert blooming with wildflowers in good years, and strong winds that can raise great clouds of dust from the dry bed of Owens Lake. Snow still caps the high peaks, and climbers start their attempts on Mount Whitney.",
-   "summer": "Hot, dry and blazing — afternoons near 36°C, nights cooling to about 19°C, and very little rain, though thunderstorms can build over the Sierra and the White Mountains on monsoon afternoons. Hikers flock to Whitney Portal, 2,500 m up, to escape the heat and begin the climb to the highest summit in the lower forty-eight.",
-   "autumn": "Warm, clear and golden — September afternoons near 32°C easing to about 18°C by November, cool nights and very little rain. Aspens turn gold in the canyons below the Sierra crest in October, the air is still and clear, and it is one of the best seasons for climbing Mount Whitney before the first snows close the high trails."
+   "resilienceNote": "Dust has improved because it was managed, which shows what sustained control can do. Water is harder. The valley’s streams depend on Sierra snow, and most of what they carry is exported to Los Angeles, while the road to Whitney Portal has already been cut once by flood."
   },
-  "travelerFit": "Visitors come for the Alabama Hills, where hundreds of westerns were filmed, the trailhead to Mount Whitney, the highest peak in the lower forty-eight, and the Manzanar National Historic Site just up the road.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mount Whitney summit (≈20 km W, ≈3,300 m higher)",
-    "note": "The highest peak in the lower forty-eight is an arctic world above town, with freezing nights even in July and snow most of the year."
+    "id": "below-the-highest-wall",
+    "title": "Below the Sierra wall",
+    "paragraphs": [
+     "The Owens Valley is a graben, a block of crust that has sunk between faults while the mountains on either side rose. Peaks to the west pass 4,200 m and the floor lies near 1,200 m, and the fill hides more: gravity surveys suggest that about 3,000 m of sediment lies beneath the valley, with a steep buried scarp under its western side. The Alabama Hills are the exposed top of that scarp.",
+     "Storms from the Pacific climb the long western slope of the Sierra, cool and drop their moisture there, then sink and dry on the short eastern face. The climate record gives Lone Pine about 186 mm a year; the Independence gauge, about 25 km north-northwest, has a 1991–2020 normal of about 138 mm. The gap reflects different sites and years, and either figure is desert or very close to it.",
+     "The average hides the way rain arrives. June to August brings about 9 mm in total, while a single winter storm can bring months of rain: on 6 December 1966 Independence measured 145 mm, more than its present yearly normal. In the climate record snow lies on the valley floor on fewer than one day in an average year, even when the crest is white for months."
+    ]
    },
    {
-    "label": "Death Valley (≈100 km E, ≈1,200 m lower)",
-    "note": "Over the Inyo Mountains and down in the sub-sea-level basin, summer afternoons run about 10°C hotter."
+    "id": "wind-along-the-trough",
+    "title": "Wind along the trough",
+    "paragraphs": [
+     "It is easy to assume that strong wind here falls straight off the Sierra. A study of high-wind events by Zhong and colleagues, published in 2008, found something else: strong winds mostly blow along the valley, up it or down it, and strong westerlies are rare by comparison. High winds are most frequent in spring and early autumn and peak in the afternoon, when heating of the valley helps the up-valley flow.",
+     "Westerly storms still matter where they do break through. A later study by Serafin and colleagues suggests that mountain waves drive them by bringing fast air down to the valley floor, and found that the strongest can come at any hour and in any season. In November 2024 strong west winds pushed the Horseshoe Fire downslope towards the valley, with gusts reported above 105 km/h.",
+     "Wind also changes the nights. Cold air can settle on the floor when it is calm, and the federal hardiness map hints at it: the valley floor near Lone Pine is shaded a colder zone, 8a, than the fans to the west. How often that happens in town is less certain. The climate record gives about 41 frosty nights a year, while Independence measures about 80, so gardeners should trust the station."
+    ]
+   },
+   {
+    "id": "a-lake-turned-to-dust",
+    "title": "A lake turned to dust",
+    "paragraphs": [
+     "Owens Lake, called Patsiata in the Mono language, covered about 280 km² in the late nineteenth century and carried a steam barge, launched in 1872, that shortened the haul of ore from Cerro Gordo. Los Angeles began diverting the Owens River in 1913 and the lake was dry by 1926. Its salty bed became the country’s largest single source of dust pollution, a rank it still held in 2013, with fine particles that carried arsenic, nickel and cadmium.",
+     "The city’s water department now holds much of the bed down under a pollution settlement. About 70 km² is flooded to a shallow depth, about 9 km² is planted with saltgrass, a native that tolerates the brine, and gravel covers other parts. In Keeler, on the eastern shore, dust drove many residents away in the last century; the controls have since reduced it, but few people remain.",
+     "The flooding has had a second effect. Shorebirds, ducks and snowy plovers use the treated ground, and a single-day survey in April 2008 counted more than 45,000 birds. Wet years test the system: storms in early 2023 breached the aqueduct in March and enlarged the lake about tenfold by volume, and the remains of Hurricane Hilary drowned dust controls that August."
+    ]
+   },
+   {
+    "id": "quake-fire-and-flood",
+    "title": "Quake, fire and flood",
+    "paragraphs": [
+     "Lone Pine’s grandest scenery is also its record of hazard. The fault that broke in 1872 runs past the town, and researchers estimate that this particular strand repeats such an earthquake only every 3,000 to 4,000 years, though it is one of many on two parallel systems. The magnitude 5.8 shock of 24 June 2020, centred about 28 km southeast of Whitney Portal, was enough to drop boulders at Whitney Portal.",
+     "Water comes down the same canyons as people go up. On 20 August 2023 the remnants of Hurricane Hilary sent Lone Pine Creek through Whitney Portal Road, and at the end of September visitors to the Alabama Hills were still being told to expect detours, loose sand and roads that were close to impassable. Damage across Inyo County was put at about half a billion dollars. Anyone choosing a lot near a creek or on a fan should ask how it fared that week."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lone Pine’s climate starts with its position directly under the highest part of the Sierra Nevada. Pacific storms lose most of their moisture on the way over, so the valley floor receives about 186 mm a year in the climate record, and less at the nearest long-term gauge, while snow piles up on the crest. Dry air and a sunken floor give afternoons near 37 °C in July. The valley’s shape then steers the wind along its length, north or south. Where that wind crosses the bed of Owens Lake, dried by the diversion of its river in 1913, it can carry dust, a problem that costly controls have reduced but not ended.",
+  "immersive": "Stand on Main Street and look west. First come the rounded, rust-coloured Alabama Hills, then the grey granite of the Sierra, whose crest stands about 3,300 m above the street. Look the other way and the drier Inyo Mountains close the valley. The contrast is about water: the western wall catches the snow, the eastern one gets little, and the town between them is desert. South along the highway, the flat brightness of Owens Lake shows where the river used to end.",
+  "feel": "Granite to the west, the dry Inyo Mountains to the east and a highway town of about 2,000 people between them. The changes come from the sky: hard sun by midday, wind in the afternoon, and shade early in the evening once the sun drops behind the Sierra.",
+  "seasons": {
+   "winter": "The clearest season for seeing snow on the crest from dry ground. January afternoons average about 13 °C and nights hover near freezing, colder at the Independence station. Storms that bring rain to town bring snow to the high country.",
+   "spring": "Warm days and restless air. Afternoons go from about 19 °C in March to 28 °C in May, the Alabama Hills can bloom after a wet winter, and afternoon winds may raise dust from the lake bed.",
+   "summer": "Hot and almost rainless. July averages about 37 °C in the afternoon and about 21 °C at night in the climate record. The high country is the relief, and the Mount Whitney permit lottery is aimed at these months.",
+   "autumn": "September afternoons near 32 °C fall to about 18 °C in November. October brings about 8 mm of rain and the film festival, and it is a comfortable month for walking among the boulders."
+  },
+  "travelerFit": "Visitors come for the Alabama Hills and their film history, for the Mount Whitney trailhead, and for Manzanar National Historic Site about 16 km up the highway.",
+  "contrasts": [
+   {
+    "label": "Mount Whitney summit (about 21 km west, about 3,300 m higher)",
+    "note": "The highest peak in the contiguous United States is above the tree line and has an alpine climate; summer temperatures there can still fall below freezing while the valley floor bakes."
+   },
+   {
+    "label": "Death Valley, Furnace Creek (about 108 km east, about 1,200 m lower)",
+    "note": "Beyond the Inyo and Panamint mountains, July afternoons run about 10 °C hotter than in Lone Pine."
    }
   ],
   "history": [
-   "At 2:30 in the morning on 26 March 1872, one of the largest earthquakes in California's history tore along the base of the Sierra Nevada and dropped the Owens Valley floor several metres in seconds. Lone Pine's adobe buildings collapsed, and 27 of the town's roughly 250 people were killed; many of them were buried together in a mass grave that can still be seen north of town. In Yosemite Valley, more than 150 km away, the naturalist John Muir was thrown from his bed in his cabin, ran outside and shouted, by his own account, A noble earthquake! The fault scarp it left is still visible along the edge of the Alabama Hills.",
-   "The Owens Valley Paiute, who call themselves Nüümü and their land Payahuunadü, the land of flowing water, had diverted streams from the Sierra for centuries to irrigate fields of wild seed plants and roots. Settlers came in the 1860s, using the Paiute ditches for their own ranches, and conflict led to the army marching about a thousand Paiute out of the valley in 1863. Many later returned. In 1873, a year after the earthquake, three fishermen from Lone Pine made the first recorded ascent of the highest mountain in the United States, which surveyors had named for the geologist Josiah Whitney; the fishermen, unimpressed, called it Fisherman's Peak.",
-   "In the early 1900s Los Angeles quietly bought up land and water rights in the Owens Valley and built an aqueduct to carry the water 375 km south; when it opened in 1913 its engineer, William Mulholland, told the crowd: There it is. Take it. Owens Lake dried up within a decade, and in 1924 angry ranchers seized the aqueduct's spillway near Lone Pine and released the water back into the valley. Los Angeles won. During the Second World War, more than ten thousand Japanese Americans were held at the Manzanar camp a few kilometres north. Meanwhile Hollywood had discovered the Alabama Hills, and since 1920 hundreds of films have been shot among their rounded boulders."
+   "The Owens Valley Paiute, who call themselves Nüümü, know the valley as Payahuunadü, the land of flowing water. They led streams from the mountains onto wild food plants long before ranchers arrived in 1861. Cattle ate those plants, war followed in 1862, and in July 1863 soldiers marched the survivors, between 850 and 1,000 people by different accounts, to Fort Tejon, in the mountains south of Bakersfield. Many later left the fort and came home. The Lone Pine reservation was set up in 1939 in an exchange of land with Los Angeles.",
+   "A cabin went up at Lone Pine in the winter of 1861–62, and the post office opened in 1870. At about 2:30 in the morning on 26 March 1872, one of the most powerful earthquakes in California’s recorded history struck. It wrecked 52 of the town’s 59 houses, many of them adobe, and killed 27 of its 250 to 300 people. Some of the dead lie in a common grave north of town that is now a state landmark.",
+   "On 18 August 1873 three Lone Pine men on a fishing trip, Charles Begole, A. H. Johnson and John Lucas, made the first recorded ascent of the mountain that state surveyors had named after the geologist Josiah Whitney in 1864. They called it Fisherman’s Peak. The official name stayed, but the town paid for a trail to the summit, finished in July 1904.",
+   "Silver from Cerro Gordo, high in the Inyo Mountains, made Lone Pine a supply town in the 1870s, and a narrow-gauge railway reached Keeler in 1883. It outlived the silver by decades: trains stopped in 1960 and the track was lifted the next year."
   ],
-  "deepTitle": "Quake, water, film",
+  "deepTitle": "Water, war and westerns",
   "deep": [
-   "The 1872 earthquake was so powerful that it was felt across most of California and Nevada. Along the fault, the ground dropped and shifted sideways by several metres, and a fence near Lone Pine was offset by about 5 m. The same fault system has lifted the Sierra Nevada and dropped the Owens Valley over millions of years, which is why the escarpment above Lone Pine is the steepest and tallest mountain front in the lower forty-eight.",
-   "The California water wars were among the bitterest conflicts in western history. Los Angeles agents posed as ranchers to buy water rights in the valley, and once the aqueduct was built, the city pumped more and more groundwater. Ranchers dynamited the aqueduct repeatedly in the 1920s. Owens Lake, once a large salt lake that supported steamboats, became one of the biggest sources of dust pollution in the country; since the 2000s, Los Angeles has spent billions spreading water and gravel over the lake bed to control the dust.",
-   "The Manzanar War Relocation Center held Japanese Americans from 1942 to 1945 in rows of tarpaper barracks under the Sierra. The photographer Ansel Adams documented life in the camp, and the site is now a national historic site with a reconstructed mess hall and barracks. A white memorial obelisk, built by internees in 1943, stands in the camp cemetery and is the site of an annual pilgrimage.",
-   "The Alabama Hills, named by Confederate sympathisers after a Confederate warship, became Hollywood's favourite backdrop for westerns. Gunga Din, How the West Was Won and countless Hopalong Cassidy films were shot here, as were scenes from Tremors, Iron Man and Django Unchained. The Museum of Western Film History in Lone Pine tells the story, and each autumn a film festival brings back fans of the old westerns."
+   "Los Angeles began buying land and water rights in the valley in 1905 and opened its aqueduct in November 1913. In 1923 farmers formed an irrigation cooperative led by Wilfred and Mark Watterson, who owned the county’s bank. As farms lost their water, protest turned to sabotage: the aqueduct was dynamited more than once, and armed ranchers seized the Alabama Gates and let the water run back to the Owens River. The bank collapsed in August 1927, the brothers were convicted over missing money, and organised resistance went with them.",
+   "The fruit-growing settlement of Manzanar, founded in 1910 between Lone Pine and Independence, was empty by 1929 after the city took its water. In March 1942 the Army leased the site and it became the first of ten camps for Japanese Americans removed from the West Coast. It held 10,046 people at its peak and 11,070 in all, behind barbed wire and guard towers. The cemetery’s obelisk was built by camp masons in August 1943, and an organised annual pilgrimage began in 1969.",
+   "Film crews arrived at about the same time as the water fight. The Round-Up, released in 1920, is the oldest surviving film shot in the Alabama Hills, and Gunga Din, High Sierra, How the West Was Won, Tremors, Iron Man and Django Unchained followed. The hills got their name from Confederate sympathisers, who honoured the warship Alabama; Union supporters answered with Kearsarge, after the ship that sank her."
   ]
  },
  "hero": {
   "file": "View of Mt. Whitney from Lone Pine, CA.jpg",
-  "alt": "Mount Whitney rising above Lone Pine and the Owens Valley",
+  "alt": "Sierra Nevada peaks above Lone Pine, California, photographed from the town in March 2016",
   "focusY": 35
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 186 mm a year; July afternoons about 37 °C; about 69 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 186.3; warmestMonthHighC 37.1; daysAbove35C 69.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal means: winter 13.6/1, summer 35.7/19 °C; summer rain 9 mm; winter 107.4 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 13.6, meanLowC 1, precipMm 107.4; summer meanHighC 35.7, meanLowC 19, precipMm 9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Bishop: summer nights near 13 °C and 171 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "bishop-ca summer meanHighC 36, meanLowC 12.5; frostFreeDays 171",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Death Valley: July afternoons near 47 °C, about 54 mm a year, about six frosty nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "death-valley-ca July highC 47; annual precipMm 53.9; frostDays 5.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Independence averages about 80 nights at or below freezing and 138 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00044232.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 80.3; ANN-PRCP-NORMAL 5.42; ANN-TMAX-AVGNDS-GRTH100 49.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 31 March, first 9 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00044232.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 03/31; ANN-TMIN-PRBFST-T32FP50 11/09",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note / extremeCold.note / deepSections[0]",
+    "claim": "Independence records: 46.1 °C, −20.6 °C and 145.3 mm in a day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00044232.csv",
+    "quote": "TMAX 461 on 2017-06-18; TMIN -206 on 1937-01-09; PRCP 1453 on 1966-12-06",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "2020 rockfall buried 85 m of trail and destroyed campsites",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/programs/landslide-hazards/science/csi-rockfall-forensics",
+    "quote": "The rockfall buried an 85 m (280 ft) section of the hiking trail at the base of the talus slope, destroyed 190 trees and several campground sites",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Nearly 125 mm of rain on 20 August 2023 and road damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/press-release/blm-bishop-field-office-advises-public-limited-access-alabama-hills",
+    "quote": "On August 20, Hurricane Hilary dropped nearly five inches of rain in the Alabama Hills area.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Lone Pine Creek destroyed parts of Whitney Portal Road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+    "quote": "floodwaters from Lone Pine Creek destroyed portions of Whitney Portal Road, which provides access to Mount Whitney",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fire size, dates and losses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_California_wildfires",
+    "quote": "Was declared contained on November 14 before reigniting under strong winds late November 22. Destroyed two homes and six outbuildings.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Gusts above 105 km/h during the Horseshoe Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fire.ca.gov/incidents/2024/10/30/horseshoe-fire",
+    "quote": "erratic and strong winds, sometimes gusting more than 65 miles per hour",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct / profile.deepSections[1]",
+    "claim": "Strong winds blow along the valley; strong westerlies are rare",
+    "verdict": "supported",
+    "sourceUrl": "https://ams.confex.com/ams/SantaFe2006/webprogram/Paper114624.html",
+    "quote": "strong winds are highly bi-directional, blowing either up (northward) or down (southward) the valley axis",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "High winds most frequent in spring and early autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.eol.ucar.edu/publications/zhong-shiyuan-ju-li-c-david-whiteman-xindi-bian-wenqing-yao-2008-climatology-high-wind",
+    "quote": "High wind events are most frequent in spring and early fall",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "High winds in any season at Manzanar",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/manz/planyourvisit/weather.htm",
+    "quote": "High winds are common in any season.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Los Angeles diverts most of the valley’s surface water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/california-water-science-center/science/owens-valley-hydrogeology",
+    "quote": "The city diverts most of the surface water in the valley into the Owens River-Los Angeles Aqueduct system",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1872 earthquake losses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1872_Owens_Valley_earthquake",
+    "quote": "27 are known to have perished and 52 of the 59 houses were destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Recurrence of 3,000 to 4,000 years on the Lone Pine fault",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1872_Owens_Valley_earthquake",
+    "quote": "similar earthquakes occur on the Lone Pine fault every 3,000–4,000 years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Graben, buried scarp and about 3,000 m of fill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Valley",
+    "quote": "gravity studies suggest that 10,000 feet (3,048 m) of sedimentary rock mostly fills the graben",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Lake about 280 km², dry by 1926",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Lake",
+    "quote": "diverted into the Los Angeles Aqueduct, causing the lake to desiccate by 1926",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "2008 bird survey",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Lake",
+    "quote": "Volunteers recorded a total of 112 avian species and 45,650 individual birds",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Trail to the summit finished in July 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Whitney",
+    "quote": "Lone Pine residents financed a trail to the summit, engineered by Gustave Marsh, and completed on July 22, 1904.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Manzanar held 10,046 at peak and 11,070 in all",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manzanar",
+    "quote": "Manzanar held 10,046 adults and children at its peak, and a total of 11,070 were incarcerated there.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Housing units and share rented",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lone_Pine,_California",
+    "quote": "There were 997 housing units at an average density of 52.4 units per square mile (20.2 units/km2), of which 862 (86.5%) were occupied.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "Reservation set up in 1939 by land exchange",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lone_Pine_Paiute-Shoshone_Tribe",
+    "quote": "The reservation was established on April 20, 1939, through a land exchange negotiated between the Department of the Interior and the City of Los Angeles.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Southern California has warmed about 1.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Southern California has warmed about three degrees (F) in the last century",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "About 20,000 fruit trees; nearly 2,000 ha of orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manzanar",
+    "quote": "nearly 5,000 acres (2,000 ha) of apple, pear, and peach trees were under cultivation",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest large airports at least 360 km from Manzanar",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/manz/planyourvisit/directions.htm",
+    "quote": "All are 225-250 miles from Manzanar.",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.orchard",
+    "was": "Frost, more than winter cold, is what limits fruit on this side of the Sierra, according to the UC Master Gardeners, who favour apples, pears and quinces and note that pomegranates do better in the southern Owens Valley than in the north. The valley has grown fruit at scale: about 15 km north-northwest, the settlement of Manzanar, whose name is Spanish for apple orchard, planted about 20,000 fruit trees after 1910, until Los Angeles took the water.",
+    "now": "The valley has grown fruit at scale. About 16 km north-northwest, the settlement of Manzanar, whose name is Spanish for apple orchard, planted about 20,000 fruit trees after 1910, and by 1920 nearly 2,000 ha of apples, pears and peaches were under cultivation there. It ended when Los Angeles took the water, so water and spring frost are the two things to settle before planting an orchard.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The Master Gardener advice was replaced with the documented orchards; Manzanar is 15.9 km away, not 15."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Plan for irrigation, because June to August brings only about 9 mm of rain. The Master Gardeners give an average last frost in late April and a first in late October for Lone Pine, a shorter season than the 247 frost-free days in the climate record. Local soils tend to be alkaline, which can lock up iron, and wind is a problem for tomatoes.",
+    "now": "Plan for irrigation, because June to August brings only about 9 mm of rain. At the Independence station the median last spring freeze is 31 March and the median first autumn freeze is 9 November (1991–2020), so half of all years freeze later in spring than that. The season is shorter than the 247 frost-free days in the climate record. High winds can come in any season, so young plants need shelter.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The late-April and late-October frost dates were replaced with the station’s published medians."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Apples, pears and quinces, which local Master Gardeners rate as the most reliable tree fruits",
+    "now": "Apples; Pears; Peaches",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. Replaced with crops the Manzanar article documents."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Apricots, peaches and other early bloomers in spring frost",
+    "now": "Early-blossoming fruit in years with a late frost",
+    "why": "Peaches were a commercial crop at Manzanar, so listing them as tricky needed a source this check could read."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Lubkin series, named for a creek in the Benton–Owens Valley survey area, is very deep and well drained, in alluvium mainly from granite on fans and terraces; the Inyo series is very deep and excessively drained, in mixed alluvium and windblown sand. The pH range is the one the UC Master Gardeners of Inyo and Mono Counties give for local soils generally, so test any lot, especially near the salty lake bed.",
+    "now": "The Lubkin series is very deep and well drained, in alluvium mainly from granite on fans and terraces; the Inyo series is very deep and excessively drained, in mixed alluvium and windblown sand. The pH range is a general one for local soils, so test any lot, especially near the salty lake bed.",
+    "why": "Trimmed to the soil descriptions; the naming detail and the attribution could not be re-read."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Horseshoe Fire started on 30 October 2024 about 8 km southwest of town and burned about 1,840 ha. A run downslope in strong west winds on 23 November destroyed two homes and six outbuildings, and the Alabama Hills were put under an evacuation warning. No cause was determined.",
+    "now": "The Horseshoe Fire started on 30 October 2024 southwest of town and burned about 1,840 ha. A run downslope in strong west winds on 23 November destroyed two homes and six outbuildings, and the Alabama Hills were put under an evacuation warning. Official updates listed the cause as undetermined.",
+    "why": "The 8 km figure was not found; updates list the cause as undetermined or under investigation."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Lone Pine Creek flooded Whitney Portal Road, the area north of it was ordered to evacuate, and 24 county roads were damaged.",
+    "now": "Floodwater from Lone Pine Creek destroyed parts of Whitney Portal Road, and drivers were still being sent round by Tuttle Creek Road and Lubken Canyon Road at the end of September.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. Evacuation and the count of roads replaced with details from Wikipedia and the BLM."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Most of the valley’s river water is exported to Los Angeles, and in 2022 the city’s water department planned a reduced irrigation allotment for its Owens Valley ranch leases.",
+    "now": "The U.S. Geological Survey says Los Angeles diverts most of the valley’s surface water into its aqueduct and pumps groundwater as well.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The 2022 allotment was replaced with a USGS statement."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Sierra fires send smoke into the valley: in early September 2020, during the SQF Complex, fire managers reported unhealthy or worse air in the Owens Valley. Windblown dust is a separate problem, though days over the federal dust limit near Owens Lake fell from 49 in 2002 to 8 in 2018.",
+    "now": "The Horseshoe Fire southwest of town started on 30 October 2024, flared again in late November and was contained on 12 December, and west winds can carry smoke from Sierra fires towards the valley. Windblown dust from the bed of Owens Lake is a separate problem: controls have reduced it since the early 2000s without ending it.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The 2020 air-quality report and the counts of dust days could not be confirmed."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": ", and Weather Service warnings for Highway 395 have noted that even weaker gusts can overturn tall vehicles",
+    "now": ", and the National Park Service says high winds are common in any season at Manzanar, about 16 km north-northwest",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. Replaced with the Park Service statement."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The 2020 census counted 997 housing units in Lone Pine, 862 of them occupied and 44% of those rented; the county’s housing element blames a shortage of private land for part of the regional housing shortage. Southern Inyo Hospital, in town, offers standby emergency care and reported about eight days of cash on hand in September 2025. No road crosses the Sierra here, so Bakersfield, the closest large city by road, is about 270 km away.",
+    "now": "The 2020 census counted 997 housing units in Lone Pine, 862 of them occupied and 44% of those rented, so choice is limited at any one time. Southern Inyo Hospital, in town, offers standby emergency care. No road crosses the Sierra here, so Bakersfield, the closest large city by road, is about 270 km away; buses run to Bishop, Reno and Lancaster.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The hospital’s cash position and the housing-element statement were taken out."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "About 15 km west",
+    "now": "About 16 km west",
+    "why": "Great-circle distance recomputed: 16.0 km."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.note",
+    "was": "about 20 km southeast",
+    "now": "about 21 km southeast",
+    "why": "Great-circle distance recomputed: 21.4 km."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "about 5 km west of town",
+    "now": "a few kilometres west of town",
+    "why": "The arch’s coordinates and distance were not found on an opened page; BLM gives road directions only."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "including a graboid from Tremors; the museum also offers a map for a self-guided tour of Movie Road.",
+    "now": "including a graboid from Tremors and the car Humphrey Bogart drove in High Sierra.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The map was replaced with a documented exhibit."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "frost is still possible into late April",
+    "now": "frost is still possible into April",
+    "why": "The late-April date could not be confirmed; Independence’s median last freeze is 31 March."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a small hospital with fragile finances and buses to Bishop and Reno",
+    "now": "a small hospital with standby emergency care and buses to Bishop and Reno",
+    "why": "Financial statement not confirmed by this check."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Dust control has cut the worst days sharply, but",
+    "now": "Dust control has reduced the problem, but",
+    "why": "The day counts behind “sharply” could not be confirmed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.3.note",
+    "was": "Days over the federal dust limit at near-lake monitors fell from 49 in 2002 to 8 in 2018, because of dust control rather than climate.",
+    "now": "Dust controls in the early twenty-first century reduced the storms that blew through Keeler, on the lake shore. That is management rather than climate, and it depends on water.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. Day counts for 2002 and 2018 replaced."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The town’s supply and the valley’s greenery depend on Sierra snow and on decisions made partly in Los Angeles, while the main highway and mountain road have both proved exposed to flood and wind.",
+    "now": "The valley’s streams depend on Sierra snow, and most of what they carry is exported to Los Angeles, while the road to Whitney Portal has already been cut once by flood.",
+    "why": "The town-supply and main-highway statements had no source."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Westerly storms still matter where they do break through. The same mountain front has drawn two research campaigns, in 2004 and 2006, to study waves and rotors, the turbulent rolls of air that form in the lee of the range.",
+    "now": "Westerly storms still matter where they do break through. A later study by Serafin and colleagues suggests that mountain waves drive them by bringing fast air down to the valley floor, and found that the strongest can come at any hour and in any season.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The two campaigns were replaced with a study found by search."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Wind also changes the nights. Cold air can settle on the floor when it is calm, but balloon soundings from the 2006 campaign found the night-time inversion weak compared with other deep valleys, because down-valley wind keeps stirring the air. Lone Pine should not be read as a classic frost hollow, though low ground can still freeze when the fans above it do not.",
+    "now": "Wind also changes the nights. Cold air can settle on the floor when it is calm, and the federal hardiness map hints at it: the valley floor near Lone Pine is shaded a colder zone, 8a, than the fans to the west. How often that happens in town is less certain. The climate record gives about 41 frosty nights a year, while Independence measures about 80, so gardeners should trust the station.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The balloon-sounding result was replaced with the hardiness map and station counts."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "carried steamers between the mines and the freight roads",
+    "now": "carried a steam barge, launched in 1872, that shortened the haul of ore from Cerro Gordo",
+    "why": "The source describes one steam-powered barge, the Bessie Brady."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "became the country’s largest single source of dust pollution, with fine particles",
+    "now": "became the country’s largest single source of dust pollution, a rank it still held in 2013, with fine particles",
+    "why": "The source dates the ranking to 2013."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "The city’s water department now holds much of the bed down with shallow flooding, managed saltgrass and gravel, on about 126 km² of controls by its own count. Near-lake monitors that exceeded the federal dust limit on 49 days in 2002 did so on 8 days in 2018. A 2025 National Academies report adds that dunes and fans outside the old shoreline remain a large source.",
+    "now": "The city’s water department now holds much of the bed down under a pollution settlement. About 70 km² is flooded to a shallow depth, about 9 km² is planted with saltgrass, a native that tolerates the brine, and gravel covers other parts. In Keeler, on the eastern shore, dust drove many residents away in the last century; the controls have since reduced it, but few people remain.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The 126 km² total, the 49 and 8 day counts and the 2025 National Academies finding were replaced with figures from an opened page."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "storms in March 2023 undermined the aqueduct near Olancha and enlarged the lake",
+    "now": "storms in early 2023 breached the aqueduct in March and enlarged the lake about tenfold by volume",
+    "why": "The opened page gives the breach and the lake’s volumes but not the place."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "flooded Lone Pine Creek, damaged 24 county roads and closed Whitney Portal Road, and visitors were still being sent around the damage in 2024. Anyone choosing a lot near a creek or on a fan should ask how it fared that week.",
+    "now": "sent Lone Pine Creek through Whitney Portal Road, and at the end of September visitors to the Alabama Hills were still being told to expect detours, loose sand and roads that were close to impassable. Damage across Inyo County was put at about half a billion dollars. Anyone choosing a lot near a creek or on a fan should ask how it fared that week.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The road count and the 2024 detours were replaced with details from the BLM and Wikipedia."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "centred under Owens Lake,",
+    "now": "centred about 28 km southeast of Whitney Portal,",
+    "why": "The USGS page gives distance and direction, not the lake."
+   },
+   {
+    "field": "history.history.0",
+    "was": "and in July 1863 soldiers marched more than 900 people to Fort Tejon, in the mountains south of Bakersfield. Many died or were left hungry there, and many survivors came home. The Lone Pine reservation was set up in 1939 in an exchange of land with Los Angeles.",
+    "now": "and in July 1863 soldiers marched the survivors, between 850 and 1,000 people by different accounts, to Fort Tejon, in the mountains south of Bakersfield. Many later left the fort and came home. The Lone Pine reservation was set up in 1939 in an exchange of land with Los Angeles.",
+    "why": "The opened sources give 850 and 1,000; deaths and hunger at the fort were not on them."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "Los Angeles began buying land and water rights in the valley in 1905 and opened its aqueduct in November 1913. As farms lost their water, protest turned to sabotage. The aqueduct was dynamited near Lone Pine in May 1924, and on 16 November that year ranchers and townspeople led by the banker Mark Watterson seized the Alabama Gates, north of town, and turned the water back towards the river. Families joined them and they held on for four days. The buying went on.",
+    "now": "Los Angeles began buying land and water rights in the valley in 1905 and opened its aqueduct in November 1913. In 1923 farmers formed an irrigation cooperative led by Wilfred and Mark Watterson, who owned the county’s bank. As farms lost their water, protest turned to sabotage: the aqueduct was dynamited more than once, and armed ranchers seized the Alabama Gates and let the water run back to the Owens River. The bank collapsed in August 1927, the brothers were convicted over missing money, and organised resistance went with them.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. The date, length and leadership of the occupation were replaced with details from the water-wars article."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "and an organised pilgrimage has been held each year since 1969",
+    "now": "and an organised annual pilgrimage began in 1969",
+    "why": "The source supports the start and annual pattern; an unbroken run is not stated."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Valley-wide wind findings come from a published study’s abstract, not a Lone Pine anemometer.",
+    "now": "The precipitation total also matters for the climate class: at 186 mm the usual Köppen formula puts Lone Pine just on the steppe side of the line, at 138 mm well inside desert. Valley-wide wind findings come from search excerpts of published studies, not a Lone Pine anemometer. The soil series descriptions, the pH range and the note on iron in alkaline soil rest on search excerpts that the final check could not read again.",
+    "why": "Köppen boundary and unverified soil statements disclosed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "near the edge between 8a and 8b",
+    "now": "near the edge between 8a and the warmer bands to the west",
+    "why": "The map shades the ground west of the town floor 8b and 9a."
+   },
+   {
+    "field": "place.liveSignals.accessFriction",
+    "was": "42",
+    "now": "62",
+    "why": "A town of about 2,000 with only standby emergency care, no road over the Sierra and large airports at least 360 km away is harder to reach than 42 implies. An editorial estimate on the brief’s scale."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"basin-inversion\", \"gap-wind-corridor\", \"high-desert-escape\"]",
+    "now": "[\"gap-wind-corridor\", \"high-desert-escape\", \"rain-shadow-sanctuary\"]",
+    "why": "Soundings found the valley inversion weak; the Sierra rain shadow is documented"
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"inversion\", \"gap-winds\", \"elevation-lapse-rate\"]",
+    "now": "[\"rain-shadow\", \"gap-winds\", \"elevation-lapse-rate\"]",
+    "why": "As above"
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "How much colder one part of town is than another has not been measured.",
+    "why": "An absence no source states."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Burned slopes from 2024 added a debris-flow risk.",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched."
+   },
+   {
+    "field": "place.liveSignals.note / experience.residentFit",
+    "claim": "Southern Inyo Hospital reported about eight days of cash on hand in September 2025; fragile finances",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched. It is a damaging, time-bound statement about a named institution."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "claim": ", and the water department has built public trails",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "A 2025 National Academies report adds that dunes and fans outside the old shoreline remain a large source",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Aqueduct dynamited near Lone Pine in May 1924; Alabama Gates seized on 16 November 1924, led by Mark Watterson, held four days, joined by families",
+    "why": "Not on any page this check could open, and the web-search budget was used up before the cited source could be searched."
+   }
+  ]
  }
 }

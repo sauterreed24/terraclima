@@ -36,6 +36,7 @@ PHRASE = re.compile(r"(?:about |roughly |some |nearly |around )?(\d+(?:\.\d+)?)\
 
 cache = json.load(io.open(CACHE, encoding="utf8")) if os.path.exists(CACHE) else {}
 last = [0.0]
+os.makedirs(os.path.dirname(CACHE), exist_ok=True)
 
 
 def coords(title):

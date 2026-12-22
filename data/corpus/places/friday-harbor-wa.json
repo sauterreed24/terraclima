@@ -10,9 +10,9 @@
   "name": "Friday Harbor (San Juan Islands)",
   "lat": 48.5353,
   "lon": -123.0174,
-  "elevationM": 20,
-  "reliefContext": "East side of San Juan Island; rain-shadowed from Olympic moisture by the Strait geometry and island wake.",
-  "biome": "Dry Garry oak meadow and coastal prairie",
+  "elevationM": 35,
+  "reliefContext": "Friday Harbor stands on the east side of San Juan Island, facing San Juan Channel. The island’s high point, Mount Dallas, reaches an elevation of only 329 m, so the larger barriers are off the island: the Vancouver Island ranges to the west across Haro Strait and the Olympic Mountains to the southwest across the Strait of Juan de Fuca.",
+  "biome": "Remnant coastal prairie and Garry oak woodland among mixed conifer forest, farmland and rocky, madrone-edged shore",
   "koppen": "Csb",
   "archetypes": [
    "cool-summer-maritime",
@@ -23,9 +23,9 @@
    "sea-breeze",
    "marine-layer"
   ],
-  "summaryShort": "A drier, sunnier maritime pocket than Seattle — cool summers, mild wet winters, and half the gloom of the mainland sound.",
-  "summaryImmersive": "Friday Harbor is the main town of San Juan Island, in the sheltered water between Vancouver Island and the Washington mainland. The Olympic Mountains and Vancouver Island take most of the rain from Pacific storms before they arrive, so the island gets about 460 mm of precipitation a year, less than half of Seattle's. Summers are dry, with afternoons near 21°C and a breeze off cold water. Winters are mild and grey, with afternoons near 8°C, and frost is light near the shore. Garry oak meadows and dry grassland cover the south-facing slopes. Fresh water is limited on the island, and everything arrives by ferry or small plane.",
-  "whyDistinct": "Island wake and Olympic lee combine for a measurable precipitation and cloud-frequency deficit versus Everett or Bellingham at similar latitude.",
+  "summaryShort": "San Juan Island’s harbour town sits in a rain shadow that keeps it to less than half of Seattle’s rain, with cool, dry summers and scarce fresh water.",
+  "summaryImmersive": "In August the grass above Griffin Bay is straw-coloured, and weeks can pass without rain. Mountains explain it: the Olympics to the southwest and the Vancouver Island ranges to the west take much of the moisture from Pacific storms, and Friday Harbor averages about 459 mm of precipitation a year, about 41 mm of it from June to August. Cold sea on every side keeps those summer afternoons near 21 °C and holds winter afternoons near 8 °C. The same dryness sets the limits. The town drinks from one rain-fed reservoir, and wells elsewhere in the county can turn salty. People and most goods come by ferry or small plane, sailings get cancelled, and homes are expensive against local wages. What remains around the harbour is a small county seat with a hospital, a marine laboratory, and prairie and oak slopes that have become rare in the region.",
+  "whyDistinct": "Moist air from the Pacific meets the Olympic Mountains and the Vancouver Island ranges before it reaches San Juan Island, and it arrives with much of its rain already dropped. The airport’s 1991–2020 normals give about 469 mm a year, against about 741 mm at Olga on Orcas Island, about 18 km east-northeast, and about 999 mm at Seattle–Tacoma airport. The surrounding water does the rest: strong tidal currents stir cold, deep water to the surface, so sea breezes cap summer afternoons near 22 °C even in August.",
   "climate": {
    "tempHighC": [
     7,
@@ -88,62 +88,76 @@
    "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Glacial till and loam over bedrock",
-   "drainage": "moderate",
+   "texture": "Gravelly sandy loam over dense glacial and marine deposits (Mitchellbay series)",
+   "drainage": "imperfect",
    "phRange": [
     5.8,
     6.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Mitchellbay series, whose type location is in San Juan County, is moderately deep and somewhat poorly drained, formed in glacial drift over dense glaciomarine deposits, so low ground can stay wet in winter and still dry out in summer. Ground varies across the island: the National Park Service describes dunes, rocky headlands and wetlands within the park alone. No published pH range was found; 5.8–6.8 is an editor’s estimate, and a soil test should settle any lot."
   },
   "growability": {
    "score": 72,
    "growsWell": [
-    "Apples",
-    "Lavender",
-    "Cool greens"
+    "Cherries, once shipped from the island with apples, pears and strawberries",
+    "Lavender on well-drained slopes",
+    "Pears, apricots, apples and plums, the fruits the Park Service replanted at the old Sandwith orchard",
+    "Salad greens, peas and brassicas through a cool, long season"
    ],
    "tricky": [
-    "Peaches without wall"
+    "Tomatoes, peppers and melons, with only about 867 growing degree days (base 10 °C)",
+    "Anything unwatered through a dry spell that averages about 38 days",
+    "Large irrigated gardens, where well or town water is limited"
    ],
-   "homeGarden": "Salt spray limits some evergreens on west shores; east island is gentler."
+   "orchard": "Apples, pears and cherries were once shipped from the island, until the Depression, the Second World War and competition from eastern Washington growers shrank the trade. At English Camp the National Park Service has restored the Sandwith orchard, parts of which were planted as early as 1875, with pears, apricots, apples and plums grafted from old trees or added to match them.",
+   "homeGarden": "The season is long but cool: the grid shows about 269 frost-free days, while the airport’s median frost-free run is about 230 days, from 26 March to 10 November. The 2023 USDA map appears to shade the island 9a, but the coldest nights at the airport fit zone 8b, the safer guide for tender plants. Mulch and stored winter rain help through July and August."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 15 July 2018 a historic artillery demonstration set the dry prairie at American Camp alight; local reports put the burn at about 2.7 ha before crews stopped it. The U.S. Fish and Wildlife Service calls the islands a dry, fire-adapted savanna where fuels have built up."
    },
    "flood": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "There are no large rivers, but heavy winter rain fills the valleys: in the storm at the start of February 2020 Bailer Hill Road was closed under water. The airport’s wettest day on record brought about 64 mm, on 21 December 2020."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town’s Trout Lake reservoir refills only from precipitation on its own basin. In January 2022 the town lifted its last limits on water use but still asked customers to be careful while it rebuilt its reserve."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about one day every two years at 32.2 °C or more (1991–2020). Its record is 38.3 °C, on 28 June 2021 during the Northwest heat dome; the next afternoon reached only 23.3 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −5.7 °C on the grid. Arctic outbreaks go lower: the airport fell to −13.2 °C on 20 December 2008 and again on 21 December 2022, when the afternoon stayed at −5.5 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The smoke comes from distant fires. In August 2018, with British Columbia burning, San Juan Airlines cancelled almost all flights from 20 to 22 August, and Friday Harbor High School moved football practice indoors."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The islands’ power arrives through lines on the mainland: in freezing weather on 22 December 2022 a fault there cut off 99.99% of 14,729 customers in the islands, and a second county-wide outage followed on 24 December after equipment failed on the same pole."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Much of the island is rocky and its high point is only 329 m. The exceptions are eroding shore bluffs: by 2010 erosion threatened the Cattle Point lighthouse, about 10 km south-southeast, and the Coast Guard planned to reinforce it."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In the storm tides of 27 December 2022 the Friday Harbor tide gauge, in use since 1934, set its record: about 1.1 m above the average daily high tide. A 2014 study for Friends of the San Juans mapped about 31 km of roads and more than 1,300 structures as vulnerable to rising seas and bluff erosion."
    }
   },
   "scores": {
@@ -157,108 +171,1071 @@
   "liveSignals": {
    "costPressure": 68,
    "accessFriction": 50,
-   "note": "San Juan ferry schedules and limited inventory keep housing expensive; Anacortes/Bellingham are the usual mainland anchors for flights and specialists.",
+   "note": "Washington State Ferries links Friday Harbor with Anacortes, with other islands on the same route, so one failure can cascade: more than 1,100 sailings were cancelled system-wide between mid-June and late September 2023, more than a third of them on San Juan routes. The county’s housing assessment puts income per person second in the state but average wages well below the state average. PeaceHealth runs a hospital in town.",
    "sources": [
     {
-     "label": "NOAA — Friday Harbor station",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Washington State Ferries",
+     "url": "https://en.wikipedia.org/wiki/Washington_State_Ferries"
     },
     {
-     "label": "Washington State Ferries",
-     "url": "https://wsdot.wa.gov/travel/washington-state-ferries"
+     "label": "KNKX — Ferry cancellations in summer 2023 (search result)",
+     "url": "https://www.knkx.org/government/2023-10-17/washington-state-ferries-canceled-sailings-2023-summer-the-san-juans-islands"
+    },
+    {
+     "label": "San Juan County — Housing Needs Assessment, Comprehensive Plan Appendix 5 (search result)",
+     "url": "https://www.sanjuancountywa.gov/DocumentCenter/View/34728/Appendix-5---Housing-Needs-Assessment"
+    },
+    {
+     "label": "Wikipedia — Friday Harbor, Washington (transport)",
+     "url": "https://en.wikipedia.org/wiki/Friday_Harbor,_Washington"
     }
    ]
   },
   "relocationFit": [
-   "sailors",
-   "remote creatives"
+   "mild, dry-summer marine climate",
+   "boating and sailing",
+   "marine science",
+   "remote workers",
+   "retirees comfortable with ferries"
   ],
   "travelFit": [
-   "orca watching",
-   "island hopping"
+   "shore-based whale watching",
+   "national park history",
+   "sea kayaking",
+   "cycling",
+   "car-free harbour stay"
   ],
-  "whoWouldLove": "Maritime-climate fans who want fewer dreary winters than Seattle proper.",
-  "whoMightNot": "Budget shoppers — island cost of living is steep.",
-  "confidence": "high"
+  "whoWouldLove": "People who want cool, dry summers and mild winters, a walkable harbour town, boats and shoreline close by, and who can arrange work and medical visits around a ferry timetable.",
+  "whoMightNot": "Anyone who needs specialist hospital care or a dependable commute to the mainland, anyone looking for warm summer evenings, and anyone living on local wages without housing already arranged.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 28 km west-southwest, across Haro Strait and the border: the atlas record gives about 755 mm of precipitation a year against 459 mm here, with nearly the same summer afternoons, near 21 °C. Victoria is a provincial capital with a city’s services; here the comparable services are a ferry or flight away."
+   },
+   {
+    "placeId": "port-townsend-wa",
+    "label": "Port Townsend, WA",
+    "note": "About 50 km south-southeast, on the Olympic Peninsula: almost the same rainfall, about 471 mm, but slightly colder winter nights, near 2 °C, and about 29 frost nights a year against 19 on the same grid. It can also be reached by road."
+   },
+   {
+    "label": "Seattle, WA",
+    "note": "About 115 km south-southeast. The airport there averages about 999 mm of precipitation a year (1991–2020), more than twice Friday Harbor’s 469 mm, and its August afternoons are about 2 °C warmer."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Friday Harbor",
+    "role": "hub",
+    "population": "2,613 (2020)",
+    "note": "County seat of San Juan County and the only incorporated town in the islands, with the ferry landing, the hospital and an airport just southwest of the centre."
+   },
+   {
+    "name": "Roche Harbor",
+    "role": "village",
+    "population": "662 (2020)",
+    "note": "About 12 km northwest on a sheltered bay facing Haro Strait; a lime-company town from 1886, now a resort community with a marina and airstrip."
+   },
+   {
+    "name": "Eastsound",
+    "role": "village",
+    "note": "About 20 km north-northeast on Orcas Island, the second-largest population centre in the county; reached from Friday Harbor by inter-island ferry to Orcas Landing or by small plane."
+   },
+   {
+    "name": "Lopez Island",
+    "role": "village",
+    "population": "3,156 (2020, whole island)",
+    "note": "About 11 km southeast across San Juan Channel: flatter and more rural than the other large islands."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch for whales from Lime Kiln Point State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A 17 ha shore park about 10 km west-southwest on Haro Strait, with a lighthouse tower lit in 1919, on a point named for its 1860s lime kilns. The Whale Museum has kept a research station here since 1983; no sighting is guaranteed."
+   },
+   {
+    "label": "Walk the prairie at American Camp",
+    "kind": "trail",
+    "season": "spring",
+    "note": "About 8 km south, on the open end of the island: grassland, lagoons and Robert’s Redoubt of 1859. Camas grows here, and the endangered island marble butterfly, known only from the San Juan Islands, flies here in spring."
+   },
+   {
+    "label": "Visit English Camp and climb Young Hill",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 11 km west-northwest on Garrison Bay, with a blockhouse, barracks and formal garden from the Royal Marines’ stay. A steeper trail passes their cemetery on the way to views over the strait to Canada."
+   },
+   {
+    "label": "Spend an hour in The Whale Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1979 in the town centre, with whale skeletons, life-sized models and displays on the Southern Resident pods; the museum has kept a database of public whale sightings since 1976."
+   },
+   {
+    "label": "See Roche Harbor and the sculpture park",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "Old lime kilns, the Hotel de Haro and a harbour full of boats, about 12 km northwest; the San Juan Islands Sculpture Park nearby spreads about 150 works over about 8 ha of meadow, woods and shore."
+   },
+   {
+    "label": "Climb Mount Grant",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A preserve of about 100 ha run by the San Juan County Land Bank, on a ridge once planned as a subdivision. On a clear day the summit looks out to Mount Baker, Lopez Island and Canada’s Gulf Islands."
+   },
+   {
+    "label": "Paddle or take a boat into the channels",
+    "kind": "water",
+    "season": "summer",
+    "note": "Kayak and wildlife trips leave from Friday Harbor. Since January 2025 state law has required vessels to stay about 900 m from Southern Resident orcas, and tidal currents are strong, so novices should go with a guide."
+   }
+  ]
  },
  "experience": {
-  "feel": "Friday Harbor feels like a sunny gap in the Northwest's clouds. In the rain shadow of the Olympic Mountains and Vancouver Island, San Juan Island gets only about 460 mm of rain a year, most of it in winter, so July and August bring dry, breezy afternoons near 22°C over golden grass and Garry oaks; winters are grey and damp but mild, with nights near 3°C and the surrounding sea keeping hard frost rare.",
+  "feel": "Dry grass, cold water and a steady breeze in summer; low cloud and damp in winter. August afternoons reach only about 22 °C and nights fall to about 12 °C, about 459 mm of rain falls in a year, and the sea is rarely far enough away to stop steering the temperature.",
   "seasons": {
-   "winter": "Mild, gray and damp, with afternoons near 8°C and nights near 3°C. Most of the year's rain falls now, though far less than on the mainland.",
-   "spring": "The rain fades early. Afternoons average 14°C, camas and other wildflowers bloom on the rocky prairies, and the days turn long.",
-   "summer": "Dry and cool, around 21°C by day and 11°C at night, with only about 40 mm of rain all season. Cold water in Haro Strait keeps real heat away.",
-   "autumn": "September is often still dry and golden. By November the storms return, afternoons drop to about 10°C, and the ferries run in wind and rain."
+   "winter": "Afternoons near 8 °C, nights near 3 °C and about 175 mm of rain from December to February under frequent low cloud. The grid shows snow on the ground on about two days a year, though an Arctic outbreak can freeze the island hard, as in December 2022.",
+   "spring": "Rain fades early, from about 38 mm in March to 24 mm in May, while afternoons climb from about 11 °C to 17 °C. Camas flowers on the prairies, and the airport’s median last frost falls on 26 March.",
+   "summer": "Afternoons near 21 °C, nights near 11 °C and only about 41 mm of rain in three months, less than 9 mm of it in July. Cold currents bring cool breezes and, on some mornings, fog, while the fields turn gold and visitor numbers peak.",
+   "autumn": "September afternoons still average about 19 °C with about 26 mm of rain. The change comes in October, with about 57 mm, and November is the wettest month, with about 71 mm and afternoons near 10 °C."
   },
-  "travelerFit": "Visitors come by ferry or floatplane for whale watching, kayaking, cycling and the two camps of San Juan Island National Historical Park.",
-  "residentFit": "Island life here means the ferry schedule, high housing costs and limited medical care. In exchange you get a walkable harbor town and one of the driest climates in western Washington.",
-  "texture": "The limits here are practical ones more than hazards: summer water supply on a dry island, dependence on ferries, and prices."
+  "travelerFit": "Visitors arrive by state ferry from Anacortes, by seasonal passenger boat or by floatplane, and come for whale watching, kayaking, cycling and the two camps of San Juan Island National Historical Park. Vehicle space on summer sailings is limited, so plan crossings before beds.",
+  "residentFit": "Daily life is compact: schools, a hospital, shops and the ferry landing sit in one small town. The price is a housing market out of step with local wages, mainland trips for specialists, and sailings that do not always run.",
+  "texture": "The dry weather people enjoy is also the constraint they live with. Demand for water peaks when visitors arrive, in the months with the least rain, and the ferry that makes the town workable is the same thing that strands it when a vessel or crew is missing."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Friday Harbor station",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Friday Harbor airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation corrected to GHCN-Daily USW00094276 (Friday Harbor AP, 1.8 km, 28 overlapping years); temperature is the uncorrected grid.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Friday Harbor AP (USW00094276)",
+    "kind": "noaa",
+    "note": "About 469 mm of precipitation a year; August normal high about 22.9 °C, July and August normal lows about 10.0 °C. No snowfall normal.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094276.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Friday Harbor AP (USW00094276)",
+    "kind": "noaa",
+    "note": "About 40 nights a year at or below freezing; median last freeze 26 March, first 10 November; about 0.5 days a year at 32.2 °C or more; 144 days with measurable precipitation.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094276.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily observations, Friday Harbor AP (USW00094276), 1998 onward",
+    "kind": "noaa",
+    "note": "Highest 38.3 °C on 28 June 2021; lowest −13.2 °C on 20 December 2008 and 21 December 2022; wettest day 63.5 mm on 21 December 2020.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094276.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Olga 2 SE (USC00456096)",
+    "kind": "noaa",
+    "note": "About 741 mm of precipitation and about 15 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00456096.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Anacortes (USC00450176)",
+    "kind": "noaa",
+    "note": "About 736 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00450176.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bellingham Intl AP (USW00024217)",
+    "kind": "noaa",
+    "note": "About 882 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024217.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Seattle–Tacoma Intl AP (USW00024233)",
+    "kind": "noaa",
+    "note": "About 999 mm of precipitation a year; August normal high about 25.3 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "San Juan Island’s shading matches the 9a legend colour at statewide scale.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (EPA 430-F-16-049, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "National Park Service — Prairies and grasslands of San Juan Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/sajh/learn/nature/prairies-and-grasslands-of-san-juan-island.htm"
+   },
+   {
+    "label": "National Park Service — Nature, San Juan Island National Historical Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/sajh/learn/nature/index.htm"
+   },
+   {
+    "label": "National Park Service — English Camp",
+    "kind": "other",
+    "url": "https://www.nps.gov/sajh/planyourvisit/english-camp.htm"
+   },
+   {
+    "label": "National Park Service — Po‘alima, also known as Peter Friday",
+    "kind": "other",
+    "url": "https://www.nps.gov/people/po-alima-peter-friday.htm"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Island marble butterfly",
+    "kind": "other",
+    "url": "https://www.fws.gov/species/island-marble-butterfly-euchloe-ausonides-insulanus"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Reducing fuel loads in the San Juan archipelago, March 2026",
+    "kind": "other",
+    "url": "https://www.fws.gov/story/2026-03/reducing-fuel-loads-and-creating-fire-breaks-makes-room-rare-species-san-juan"
+   },
+   {
+    "label": "Wikipedia — Friday Harbor, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Friday_Harbor,_Washington"
+   },
+   {
+    "label": "Wikipedia — San Juan Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Juan_Island"
+   },
+   {
+    "label": "Wikipedia — San Juan Islands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Juan_Islands"
+   },
+   {
+    "label": "Wikipedia — Pig War (1859)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+   },
+   {
+    "label": "Wikipedia — San Juan Island National Historical Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Juan_Island_National_Historical_Park"
+   },
+   {
+    "label": "Wikipedia — Roche Harbor, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roche_Harbor,_Washington"
+   },
+   {
+    "label": "Wikipedia — Friday Harbor Laboratories",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Friday_Harbor_Laboratories"
+   },
+   {
+    "label": "Wikipedia — The Whale Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Whale_Museum"
+   },
+   {
+    "label": "Wikipedia — Southern resident orcas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_resident_orcas"
+   },
+   {
+    "label": "Wikipedia — Lime Kiln Point State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lime_Kiln_Point_State_Park"
+   },
+   {
+    "label": "Wikipedia — Lime Kiln Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lime_Kiln_Light"
+   },
+   {
+    "label": "Wikipedia — Cattle Point Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cattle_Point_Light"
+   },
+   {
+    "label": "Wikipedia — Euchloe ausonides insulana (island marble)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Island_marble"
+   },
+   {
+    "label": "Wikipedia — Lopez Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lopez_Island"
+   },
+   {
+    "label": "Wikipedia — Orcas Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orcas_Island"
+   },
+   {
+    "label": "Wikipedia — Friday Harbor Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Friday_Harbor_Airport"
+   },
+   {
+    "label": "Wikipedia — Washington State Ferries",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_State_Ferries"
+   },
+   {
+    "label": "Wikipedia — San Juan County, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Juan_County,_Washington"
+   },
+   {
+    "label": "Wikipedia — Osamu Shimomura",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Osamu_Shimomura"
+   },
+   {
+    "label": "Wikipedia — PeaceHealth",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/PeaceHealth"
+   },
+   {
+    "label": "USGS — Groundwater recharge and water-budget assessment, San Juan County",
+    "kind": "other",
+    "url": "https://www.usgs.gov/publications/groundwater-recharge-and-water-budget-assessment-san-juan-county-washington"
+   },
+   {
+    "label": "USGS — Fact Sheet 057-00, seawater intrusion on Lopez Island (search result)",
+    "kind": "other",
+    "url": "https://pubs.usgs.gov/fs/old.2000/fs-057-00"
+   },
+   {
+    "label": "Town of Friday Harbor — Consumer Confidence Report 2024, Trout Lake Reservoir (search result)",
+    "kind": "other",
+    "url": "https://www.fridayharbor.org/DocumentCenter/View/7682/Consumer-Confidence-Report-2024-PDF"
+   },
+   {
+    "label": "Town of Friday Harbor — Water conservation plan (search result)",
+    "kind": "other",
+    "url": "https://www.fridayharbor.org/DocumentCenter/View/145/Conservation-Plan-PDF"
+   },
+   {
+    "label": "San Juan Journal — Town lifts water restrictions, January 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.sanjuanjournal.com/?p=43824"
+   },
+   {
+    "label": "NOAA Ocean Service — December 2022 record water levels (search result)",
+    "kind": "noaa",
+    "url": "https://oceanservice.noaa.gov/news/jan23/december-2022-record-water-levels.html"
+   },
+   {
+    "label": "NOAA Tides and Currents — Linear relative sea-level trends, U.S. stations (9449880 Friday Harbor) (search result)",
+    "kind": "noaa",
+    "note": "About 1.2 mm a year over 1934–2024.",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "Western CEDAR — Sea level rise vulnerability of San Juan County (search result)",
+    "kind": "other",
+    "url": "https://cedar.wwu.edu/ssec/2016ssec/people/34"
+   },
+   {
+    "label": "National Park Service — American Camp wildfire, July 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.nps.gov/sajh/learn/news/american-camp-wildfire.htm"
+   },
+   {
+    "label": "San Juan Update — More on the American Camp fire, July 2018 (search result)",
+    "kind": "other",
+    "url": "https://sanjuanupdate.com/2018/07/more-on-the-american-camp-fire"
+   },
+   {
+    "label": "San Juan Journal — Wildfire smoke in the islands, August 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.sanjuanjournal.com/?p=28593"
+   },
+   {
+    "label": "San Juan Journal — Flooding results in county road closures, February 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.sanjuanjournal.com/?p=36098"
+   },
+   {
+    "label": "The Columbian — San Juan Islands residents without power, December 2022 (search result)",
+    "kind": "other",
+    "url": "https://columbian.com/news/2022/dec/23/99-99-of-san-juan-islands-residents-without-power"
+   },
+   {
+    "label": "San Juan Update — Christmas Eve outage in the same location, December 2022 (search result)",
+    "kind": "other",
+    "url": "https://sanjuanupdate.com/2022/12/christmas-eve-power-outage-occurred-in-the-same-location-as-two-days-prior-opalco-says"
+   },
+   {
+    "label": "UW Friday Harbor Laboratories — Tide Bites 98, fog and upwelling (search result)",
+    "kind": "other",
+    "url": "https://depts.washington.edu/fhl/tidebites/Vol98/index.html"
+   },
+   {
+    "label": "USDA NRCS — Mitchellbay official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MITCHELLBAY.html"
+   },
+   {
+    "label": "National Park Service — Sandwith orchard",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/sandwith-orchard.htm"
+   },
+   {
+    "label": "San Juan County — Housing Needs Assessment, Comprehensive Plan Appendix 5 (search result)",
+    "kind": "other",
+    "url": "https://www.sanjuancountywa.gov/DocumentCenter/View/34728/Appendix-5---Housing-Needs-Assessment"
+   },
+   {
+    "label": "KNKX — Ferry cancellations in summer 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.knkx.org/government/2023-10-17/washington-state-ferries-canceled-sailings-2023-summer-the-san-juans-islands"
+   },
+   {
+    "label": "San Juan Preservation Trust — Mount Grant Preserve (search result)",
+    "kind": "other",
+    "url": "https://sjpt.org/preserves-easements/mount-grant/"
+   },
+   {
+    "label": "National Park Service — San Juan Islands Sculpture Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/san-juan-islands-sculpture-park.htm"
+   },
+   {
+    "label": "U.S. Attorney, Western District of Washington — San Juan Island arson charge, 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.justice.gov/usao-wdwa/pr/whidbey-island-man-charged-federally-connection-san-juan-island-arson"
+   },
+   {
+    "label": "Wikimedia Commons — File:Aerial Friday Harbor Washington August 2009.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_Friday_Harbor_Washington_August_2009.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to Friday Harbor airport (GHCN-Daily USW00094276, 1.8 km away, 28 overlapping years); temperature is the uncorrected grid. The two agree on rain (about 459 mm against a 1991–2020 normal of about 469 mm) and on afternoon highs, but not on night cold: the airport counts about 40 nights a year at or below freezing and the grid about 19. The airport stands back from the shore on open ground, the likely reason, though this was not tested. Its temperature normals rest on 17 to 22 years of data. The hardiness zone is on a boundary: the USDA map appears to show 9a and the airport’s coldest nights fit 8b. Soil pH is an editor’s estimate, risk levels and scores are editorial, and sources marked as search results were read as extracts, not opened pages. The independent check could not reopen several National Park Service pages or confirm every local report, and details it could not trace were taken out.",
   "climateChange": {
-   "outlook2050": "Warmer nights; summer fog may decline.",
-   "outlook2100": "Salinity intrusion in shallow island wells.",
+   "outlook2050": "EPA reports that most of Washington warmed by about 0.6 to 1.1 °C over the past century and expects higher temperatures to raise evaporation, so less water drains from the ground into streams. On an island that depends on its own rain, drier soils would tighten summer supply. No downscaled projection for Friday Harbor is used here.",
+   "outlook2100": "EPA expects the area burned in the Northwest in an average year to more than double by the end of the century, which points to more smoke reaching the islands. It also warns that rising seas will erode shore property and could threaten ferry terminals; higher tides would reach roads already mapped as vulnerable.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Relative sea level",
+     "direction": "up",
+     "note": "The Friday Harbor gauge shows a rise of about 1.2 mm a year over 1934–2024 (NOAA)."
     },
     {
-     "variable": "Fog",
-     "direction": "down"
+     "variable": "Area burned by wildfire in the Northwest",
+     "direction": "up",
+     "note": "EPA expects the average year’s total to more than double by 2100, sending smoke well beyond the fires."
+    },
+    {
+     "variable": "Summer water security",
+     "direction": "down",
+     "note": "EPA expects more evaporation; a reservoir fed only by rain and snow has no river to make up the loss."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "On the grid, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Water supply is the limiting factor for growth."
-  }
- },
- "history": {
-  "why": "Friday Harbor sits in a double lee: Olympics to the south-southwest and Vancouver Island to the west, with the island itself shedding cloud in its wake. The result is a measurable drop in precipitation and overcast relative to Everett or Bellingham at similar latitude, while sea breezes still cap summer heat. Garry oak and rain-shadow prairie appear here; they do not appear on the wet west sound. Winters stay mild because the water never lets go. The place is not dry like eastern Washington. It is the maritime Northwest with a dimmer switch on gloom, which is a small difference on a map and a large one in a January week.",
-  "immersive": "August afternoons at Friday Harbor often feel borrowed from a drier latitude: 22°C, a sea breeze off the strait, Garry oaks throwing hard shadows on yellowed grass. Winter is still the Northwest, just a shorter version, with about 650 mm of rain instead of Seattle’s heavier tally and fewer weeks of unbroken gray. Frost rarely bites the shoreline gardens. On the west side of the island, salt spray sculpts the evergreens; the east harbor, in the island’s wake, is kinder to apples and lavender. Orcas use the same channels the ferries do. The climate is cool-summer maritime with a rain-shadow edit, not a different seasonality, and that edit is why people pay island prices to stay.",
-  "feel": "Friday Harbor feels like the Pacific Northwest with the clouds pulled back. Tucked in the rain shadow of the Olympic Mountains and Vancouver Island, San Juan Island gets far less rain than Seattle and plenty more sunshine, so its summers are bright, breezy and cool, with madrone trees and golden grass on the hills. Winters are grey and damp but mild, and on any day of the year the ferry horn, the harbour seals and the chance of a passing orca set the rhythm.",
-  "seasons": {
-   "winter": "Mild, grey and damp — afternoons near 8°C, nights just above freezing, and steady rain from Pacific storms, though less of it than on the mainland. Snow is rare and brief. Winter storms can churn the straits and disrupt the ferries, and the island quiets to its year-round residents.",
-   "spring": "Soft and slowly brightening — afternoons warming from about 11°C in March to 17°C by late May, wildflowers carpeting the prairies and rocky bluffs, and rain showers giving way to longer sunny spells. Bald eagles nest, and the first orca sightings of the season bring whale-watchers to the west side.",
-   "summer": "Cool, dry and luminous — afternoons near 22°C, nights around 12°C, and very little rain from June through September. Sea breezes keep the island comfortable even when the mainland swelters. Long evenings stretch past ten o'clock, kayakers paddle the shoreline, and the harbour fills with sailboats.",
-   "autumn": "Mellow then stormy — September afternoons near 19°C with crisp, clear air, then the return of the rains by late October. The salmon runs bring orcas close to shore, the madrones shed their bark, and the first gales arrive with November."
+   "resilienceNote": "Fresh water is the tightest limit. USGS estimates that only about 15% of the county’s precipitation recharges its groundwater, and low recharge leaves coastal wells open to seawater. The town relies on one reservoir, one ferry route carries most traffic, and mainland equipment feeds the power supply, so storage and back-up matter more here than the mild averages suggest."
   },
-  "travelerFit": "Visitors come by ferry for orca and whale watching, kayaking among the islands, the lavender farm and sculpture park, and the slow pace of an island town in the rain shadow of the Olympics.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Seattle (≈100 km SE)",
-    "note": "Outside the strongest part of the rain shadow, Seattle gets roughly half again as much rain, with more cloudy days and warmer summers."
+    "id": "behind-two-ranges",
+    "title": "Rain behind two mountain ranges",
+    "paragraphs": [
+     "The dry pocket shows up plainly in a line of rain gauges. NOAA’s 1991–2020 normals give about 469 mm a year at Friday Harbor airport, 741 mm at Olga on Orcas Island, 736 mm at Anacortes, 882 mm at Bellingham and 999 mm at Seattle–Tacoma. Olga is only about 18 km from the harbour, so the driest part of the rain shadow does not cover the whole archipelago.",
+     "The Olympic Mountains stand to the southwest and the Vancouver Island ranges to the west, on the side most winter storms come from. Air descending beyond them warms and dries. Low cloud and drizzle still get through: the airport averages about 144 days a year with measurable precipitation, so the island has less rain rather than few wet days.",
+     "The yearly rhythm is sharp. November averages about 71 mm on the station-corrected record and July less than 9 mm, and the longest dry spell of a typical year lasts about 38 days. Heavy bursts are modest by western Washington standards, with the wettest five days of an average year bringing about 49 mm."
+    ]
    },
    {
-    "label": "Victoria, BC (≈40 km W across Haro Strait)",
-    "note": "Victoria sits in the same rain shadow, with a similar mild, dry-summer climate — the islands and the city share the sunny gap in the clouds."
+    "id": "cold-water-thermostat",
+    "title": "Cold water, cool summers, uneven frost",
+    "paragraphs": [
+     "Strong tides pour through the channels and over shallow sills, lifting colder deep water to the surface. University of Washington work at Friday Harbor links that upwelling, and rising tides bringing water in from the Strait of Juan de Fuca, with fog. The sea’s effect on land is simple to read: no month averages above about 22 °C in the afternoon.",
+     "Heat does break through. On 28 June 2021 the airport reached 38.3 °C, its highest reading since records there began in 1998; the next day stopped at 23.3 °C as marine air returned. In winter the danger is an outbreak of Arctic air from the interior: the airport fell to −13.2 °C on 21 December 2022.",
+     "Frost depends on where a thermometer stands. The 1 km grid shows about 19 nights a year at or below freezing and 269 frost-free days; the airport, on open ground about 2 km from the harbour, averages about 40 such nights and a median of about 230 frost-free days. A garden near the shore and a field inland may behave like different places."
+    ]
+   },
+   {
+    "id": "living-on-rain",
+    "title": "An island that lives on its own rain",
+    "paragraphs": [
+     "Friday Harbor’s treated supply comes from Trout Lake, a reservoir about 9 km west of town that no river feeds. Its level depends on rain and snow falling on its basin, most of which the town owns. The timing is awkward: visitors swell the population in the same months that bring the least rain.",
+     "Outside the town, most of the question is wells. USGS estimates that recharge across San Juan County is about 114 mm a year, about 15% of precipitation, and describes the islands as susceptible to seawater intrusion. In an earlier USGS study focused on Lopez Island, 46% of 185 samples had chloride levels that pointed to seawater. A well report belongs in any house purchase."
+    ]
+   },
+   {
+    "id": "prairie-oak-and-orca",
+    "title": "Prairie, oak and orca",
+    "paragraphs": [
+     "Dry summers and thin or sandy soils suit grassland and Garry oak, and for millennia Coast Salish people kept the prairies open and tended their food plants. Little survives, and Douglas fir has crowded many of the old oaks; crews now clear it, which also cuts fire risk. The Park Service counts about 280 ha of grassland at American Camp but only about 12 ha of true native prairie in the park, including a remnant near Young Hill at English Camp.",
+     "The island marble, a white butterfly with a green-marbled underwing, was thought extinct after 1908 until a survey found it in the park in 1998. It was listed as endangered in 2020, and perhaps as few as 300 remain. Offshore, the fish-eating Southern Resident orcas numbered 76 in July 2026; a shortage of Chinook salmon, noise and pollution hold them back."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Friday Harbor sits behind two walls. Pacific storms cross the Olympic Mountains or the Vancouver Island ranges before they reach San Juan Island, and they leave much of their rain on the far slopes. The town receives about 459 mm a year, less than half of Seattle’s total, and only about 41 mm of it falls from June to August. The sea supplies the second half of the pattern. Tides mix cold water up from depth, so August afternoons average only about 22 °C, and in January the same water keeps average nights near 3 °C. Together they make a cool, dry-summer climate in which Garry oak and prairie can hold ground among the conifers. It is still the maritime Northwest, with grey, damp winters; it is simply drier. That dryness explains the golden fields in August, and the careful accounting for water.",
   "history": [
-   "On 15 June 1859, an American farmer named Lyman Cutlar looked out at his potato patch on San Juan Island and saw a pig rooting through it — again. He shot it. The pig belonged to the Hudson's Bay Company, and its manager demanded payment and threatened to have Cutlar arrested by British authorities. The trouble was that both Britain and the United States claimed the island. Within weeks, an American captain named George Pickett landed with a company of soldiers, and the British sent warships. By August, more than four hundred American soldiers with fourteen cannon faced five British warships carrying some two thousand men. The British admiral refused to start a war between two great nations over a pig. Instead, the two countries agreed to occupy the island jointly — for twelve years. The only casualty of the Pig War was the pig.",
-   "For thousands of years, the islands had been the home of Coast Salish peoples, including the Lummi, Songhees and others, who fished for salmon in the rich waters around the islands and gathered camas bulbs on the prairies. Smallpox devastated their communities in the late eighteenth century. In 1853 the Hudson's Bay Company set up a sheep farm on the island to strengthen British claims, and hired Hawaiian shepherds to run it. One of them, Peter Friday, was a Hawaiian whose name in his own language was Poalima; the harbour where he kept his sheep became Friday Harbor.",
-   "In 1872 Kaiser Wilhelm I of Germany, asked to settle the dispute, awarded the islands to the United States. Friday Harbor grew into a small port with a salmon cannery, and lime kilns on the island's north end burned limestone for cement. Ferries replaced the steamers, and summer homes, tourists and artists replaced farms. The island's resident orcas became world-famous, and the town now lives on tourism, marine research and a growing population of retirees and remote workers."
+   "People have lived in the San Juan Islands since the ice sheet began to withdraw about 11,000 years ago, and the ancestors of several Coast Salish peoples, among them the Lummi, Saanich, Samish and Songhees, had villages here. At Pe'pi'ow'elh, now English Camp, evidence points to occupation from about 500 AD. Smallpox had reached the region by the 1770s and another epidemic struck in 1862. The Treaty of Point Elliott of 1855 opened land to newcomers, while First Peoples kept certain resource rights; Lummi and Saanich representatives dedicated a reef-net captain totem pole at English Camp in 2016.",
+   "The Hudson’s Bay Company set up the Belle Vue Sheep Farm in December 1853 to strengthen Britain’s claim, and employed Hawaiian shepherds. One of them, Po‘alima, whose name means Friday and who is also recorded as Peter Friday, kept sheep by the harbour from 1854. The National Park Service names him as the town’s namesake; other accounts give the shepherd’s name as Joseph Poalie Friday. The islands became a county in 1873 with Friday Harbor as its seat, and the town incorporated on 10 February 1909.",
+   "Steamers of the Mosquito Fleet carried away apples, pears, cherries, peas, cream, salmon and lime. The Depression, the war, the pea weevil and competition from eastern Washington wore that trade down, and from the 1970s tourism, retirement and construction replaced it. In April 2022 an arson fire that began on the back deck of a kayaking business on Spring Street damaged six buildings downtown, three of them beyond saving. The town counted 2,613 people in 2020, up by about a fifth in ten years."
   ],
   "deepTitle": "The Pig War",
   "deep": [
-   "The Pig War was caused by an ambiguous line in the 1846 treaty that divided the Oregon Country between Britain and the United States. The treaty set the border along the middle of the channel separating Vancouver Island from the mainland, but there are two main channels, Haro Strait and Rosario Strait, with the San Juan Islands in between. Both sides claimed the islands. During the joint occupation, the British built a comfortable camp with gardens on the north end, and the Americans built theirs on the windswept south end; the two garrisons held sports days and attended each other's celebrations.",
-   "George Pickett, the American captain, later became a Confederate general, famous for leading the doomed charge at Gettysburg in 1863. The British commander who calmed the crisis, Rear Admiral Robert Baynes, ordered his captains not to fire on the Americans. Today American Camp and English Camp are preserved as San Juan Island National Historical Park, and the British flag still flies over English Camp, one of the few places in the United States where a foreign flag is raised daily by the National Park Service.",
-   "The University of Washington opened a marine laboratory in Friday Harbor in 1904, and it has become one of the most important marine research stations on the Pacific coast. The Whale Museum, which opened in the town in 1979, was the first museum in the United States devoted to a species living in the wild. Its researchers have followed the Southern Resident killer whales, whose numbers have fallen as salmon runs have declined.",
-   "On the island's north end, the lime works at Roche Harbor, run by John McMillin from the 1880s, became one of the largest lime operations on the West Coast. The company built kilns, a hotel and a village for its workers, many of them Japanese immigrants. The kilns closed in 1956, and Roche Harbor became a resort, but the old hotel, the chapel and the ruins of the kilns still stand by the water."
+   "The Oregon Treaty of 1846 ran the border through “the middle of the channel” between the mainland and Vancouver Island, but there are two channels, Haro Strait and Rosario Strait, with the San Juans between them. Both countries claimed the islands. On 15 June 1859 Lyman Cutlar, an American settler, shot a pig that was rooting in his garden. It belonged to Charles Griffin, who ran the Hudson’s Bay Company farm; Cutlar offered to pay, Griffin asked for ten times as much, and talk of arresting Cutlar brought in the U.S. Army.",
+   "Captain George Pickett landed with 66 soldiers. By 10 August 1859 there were 461 Americans with 14 cannon ashore, facing five British warships with 70 guns and 2,140 men. Rear Admiral Robert Baynes declined to start a war between two great nations “over a squabble about a pig”. General Winfield Scott then negotiated a joint occupation: Americans on the windy southern end, Royal Marines on a sheltered bay in the north. For about 12 years the garrisons celebrated each other’s holidays and competed at sports, until arbitrators for Kaiser Wilhelm I awarded the islands to the United States on 21 October 1872.",
+   "At Roche Harbor, the Coast Salish community of whelaalk had ten large longhouses in the mid-1800s. John McMillin and his partners founded the Tacoma and Roche Harbor Lime Company there in 1886 and built a company town with a hotel, church, school and store. Its lime went to farms and builders down the coast, including San Francisco after the 1906 earthquake, and its workers included people of Coast Salish, British, Irish, Italian and Japanese descent. The family sold the property in 1956, and the new owners turned it into a boating resort.",
+   "The University of Washington zoologist Trevor Kincaid founded the marine station at Friday Harbor in 1904. Osamu Shimomura collected jellyfish there over many summers and isolated the proteins behind their glow; green fluorescent protein, discovered there in 1962, is now a standard marker in biology. The laboratories lie about 1 km north of the harbour and still teach marine science to students from around the world."
   ]
  },
  "hero": {
   "file": "Aerial Friday Harbor Washington August 2009.jpg",
-  "alt": "Aerial view of Friday Harbor marina and San Juan Island's rain-shadow inland sea"
+  "alt": "Aerial view looking east over Friday Harbor, its marina and San Juan Channel, photographed on 3 August 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 459 mm a year, about 41 mm June to August; summer afternoons near 21 °C, winter near 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 458.6; summer precipMm 40.8, meanHighC 21.3; winter meanHighC 8.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "August afternoons about 22 °C, nights about 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 22.3, lowC 11.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Nights near 3 °C, about 175 mm December to February, snow on the ground about two days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanLowC 2.7, precipMm 175; snowpackDays 1.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September near 19 °C and 26 mm; October 57 mm; November wettest at 71 mm and near 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September highC 19.4, precipMm 25.7; October 56.5; November 71.1, highC 10.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "867 growing degree days, 269 frost-free days, 38-day dry spell",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 867; frostFreeDays 269; longestDrySpellDays 38.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Port Townsend about 471 mm and 29 frost nights; Victoria about 755 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "port-townsend-wa precipMm 470.5, frostDays 28.8; victoria-bc precipMm 755.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Friday Harbor airport normal about 469 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094276.csv",
+    "quote": "MLY-PRCP-NORMAL, FRIDAY HARBOR AP, 12 months sum to 469.1 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Olga normal about 741 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00456096.csv",
+    "quote": "MLY-PRCP-NORMAL, OLGA 2 SE, 12 months sum to 741.2 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Seattle–Tacoma normal about 999 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv",
+    "quote": "MLY-PRCP-NORMAL, SEATTLE TACOMA INTL AP, 12 months sum to 999.2 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Anacortes normal about 736 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00450176.csv",
+    "quote": "MLY-PRCP-NORMAL, ANACORTES, 12 months sum to 735.6 mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Bellingham normal about 882 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024217.csv",
+    "quote": "MLY-PRCP-NORMAL, BELLINGHAM INTL AP, 12 months sum to 881.6 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median frost-free run about 230 days, 26 March to 10 November; about 40 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094276.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 230.0; PRBLST 03/26; PRBFST 11/10; ANN-TMIN-AVGNDS-LSTH032 40.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38.3 °C on 28 June 2021 and 23.3 °C the next afternoon",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094276.csv",
+    "quote": "2021-06-28 TMAX 383; 2021-06-29 TMAX 233",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−13.2 °C on 20 December 2008 and 21 December 2022, when the high was −5.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094276.csv",
+    "quote": "2008-12-20 TMIN -132; 2022-12-21 TMAX -55, TMIN -132",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest day about 64 mm on 21 December 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094276.csv",
+    "quote": "2020-12-21 PRCP 635, highest unflagged value 1998–2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Bailer Hill Road closed under water in the storm at the start of February 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sanjuanjournal.com/?p=36098",
+    "quote": "islanders woke up on Feb. 1 to find severe flooding had occurred throughout the county",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Artillery demonstration on 15 July 2018 burned about 2.7 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://sanjuanupdate.com/2018/07/more-on-the-american-camp-fire",
+    "quote": "Sunday's 6.7-acre grass fire on the parade ground",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fish and Wildlife Service describes the islands as a dry, fire-adapted savanna",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/2026-03/reducing-fuel-loads-and-creating-fire-breaks-makes-room-rare-species-san-juan",
+    "quote": "more accurately described as a dryland, fire-adapted savanna ecosystem in the rain shadow of the Olympic Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Town lifted its last water limits in January 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sanjuanjournal.com/?p=43824",
+    "quote": "asks customers to be mindful of their water use over the next several weeks as the Town rebuilds its reserve",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Trout Lake depends only on precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fridayharbor.org/DocumentCenter/View/145/Conservation-Plan-PDF",
+    "quote": "Trout Lake Reservoir depends solely upon precipitation for recharge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Flights cancelled 20–22 August 2018 and football practice moved indoors",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sanjuanjournal.com/?p=28593",
+    "quote": "San Juan Airlines had to cancel almost all of their flights from Monday, Aug. 20, through Wednesday, Aug. 22",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "99.99% of 14,729 customers lost power on 22 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://columbian.com/news/2022/dec/23/99-99-of-san-juan-islands-residents-without-power",
+    "quote": "99.99 percent of 14,729 San Juan Islands customers were without power Thursday evening",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Coast Guard planned to reinforce the Cattle Point lighthouse against erosion in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cattle_Point_Light",
+    "quote": "in danger of collapse from the forces of erosion, during the summer of 2010",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Tide gauge record about 1.1 m above mean higher high water, December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://oceanservice.noaa.gov/news/jan23/december-2022-record-water-levels.html",
+    "quote": "water levels reached 3.60 feet above Mean Higher High Water",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "About 31 km of roads and more than 1,300 structures vulnerable",
+    "verdict": "supported",
+    "sourceUrl": "https://cedar.wwu.edu/ssec/2016ssec/people/34",
+    "quote": "19 miles of vulnerable roads (11.1 miles of which were county roads) and over 1,300 vulnerable structures",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mitchellbay series: moderately deep, somewhat poorly drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MITCHELLBAY.html",
+    "quote": "moderately deep, somewhat poorly drained soils formed in glacial drift over dense glaciomarine deposits",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "More than 1,100 sailings cancelled in summer 2023, over a third on San Juan routes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.knkx.org/government/2023-10-17/washington-state-ferries-canceled-sailings-2023-summer-the-san-juans-islands",
+    "quote": "accounted for more than a third of the 1,145 cancellations statewide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Income per person second in the state, wages below the state average",
+    "verdict": "supported",
+    "sourceUrl": "https://www.sanjuancountywa.gov/DocumentCenter/View/34728/Appendix-5---Housing-Needs-Assessment",
+    "quote": "the average annual wage is well below the State average",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Dallas, 329 m, is the island’s high point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Juan_Island",
+    "quote": "Highest elevation 1,080 ft (329 m) Highest point Mount Dallas",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Sandwith orchard planted in part as early as 1875",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/sandwith-orchard.htm",
+    "quote": "parts of which were planted as early as 1875",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Vessels must stay about 900 m from Southern Residents since January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southern_resident_orcas",
+    "quote": "boaters are supposed to stay 1000 yards away from the orcas",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sculpture park of about 8 ha with about 150 works",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/san-juan-islands-sculpture-park.htm",
+    "quote": "The 150 plus works of art housed here come from both local creators and artists",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Mount Grant once planned as a subdivision; now a preserve",
+    "verdict": "supported",
+    "sourceUrl": "https://sjpt.org/preserves-easements/mount-grant/",
+    "quote": "once-planned-for and partially developed subdivision of 12 lots",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Tides over sills lift cold water and favour fog",
+    "verdict": "supported",
+    "sourceUrl": "https://depts.washington.edu/fhl/tidebites/Vol98/index.html",
+    "quote": "through strong currents over narrow sills, generate upwelling of colder water from below",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Recharge about 114 mm a year, about 15% of precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/groundwater-recharge-and-water-budget-assessment-san-juan-county-washington",
+    "quote": "4.48 inches per year, which is about 15 percent of the county-wide precipitation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "46% of 185 Lopez samples pointed to seawater",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.usgs.gov/fs/old.2000/fs-057-00",
+    "quote": "46 percent of 185 freshwater samples had chloride concentrations indicating seawater intrusion",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "About 280 ha of grassland, about 12 ha of true native prairie",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sajh/learn/nature/prairies-and-grasslands-of-san-juan-island.htm",
+    "quote": "Only about 30 acres of these grasslands can be considered a true native prairie",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Island marble perhaps as few as 300",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/species/island-marble-butterfly-euchloe-ausonides-insulanus",
+    "quote": "so few of these butterflies left, possibly as low as 300 individuals",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "76 Southern Residents in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southern_resident_orcas",
+    "quote": "there were 76 southern resident orcas as of July 1, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Sea level at the gauge rising about 1.2 mm a year, 1934–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "relative sea level trend of 1.2 mm/yr, with a 95% confidence interval of ±0.24 mm/yr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Area burned in the Northwest expected to more than double",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "more than double the area in the Northwest burned by forest fires during an average year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Washington warmed about 0.6 to 1.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "most of the state has warmed one to two degrees (F)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Town incorporated 10 February 1909; county seat from 1873",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Friday_Harbor,_Washington",
+    "quote": "Friday Harbor was officially incorporated on February 10, 1909",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Po‘alima kept sheep by the harbour from 1854 and gave the town its name",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/people/po-alima-peter-friday.htm",
+    "quote": "told the Americans his English name, which is how Friday Harbor got its name",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Fire damaged six downtown buildings in April 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.justice.gov/usao-wdwa/pr/whidbey-island-man-charged-federally-connection-san-juan-island-arson",
+    "quote": "fire that destroyed or damaged multiple businesses on San Juan Island",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "461 Americans with 14 cannon faced five warships with 70 guns and 2,140 men",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+    "quote": "five British Royal Navy warships mounting 70 guns and carrying 2,140 men",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Border awarded to the United States on 21 October 1872",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+    "quote": "on October 21, 1872, the commission decided in favor of the United States",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Whelaalk had ten longhouses; lime company founded 1886",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roche_Harbor,_Washington",
+    "quote": "in the mid-1800s had 10 large longhouses",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Trevor Kincaid founded the laboratories in 1904; GFP discovered there in 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Friday_Harbor_Laboratories",
+    "quote": "The green fluorescent protein was discovered at FHL in 1962",
+    "via": "opened"
+   },
+   {
+    "field": "hero.alt",
+    "claim": "Aerial view looking east, 3 August 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_Friday_Harbor_Washington_August_2009.jpg",
+    "quote": "Shot from about 400' AGL, looking east",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.storm.note",
+    "was": "Wind is the usual cause of trouble, but the grid also depends on the mainland: on 22 December 2022 a transmission fault there cut power to 99.99% of 14,729 customers in the islands, and a second county-wide outage followed on 24 December.",
+    "now": "The islands’ power arrives through lines on the mainland: in freezing weather on 22 December 2022 a fault there cut off 99.99% of 14,729 customers in the islands, and a second county-wide outage followed on 24 December after equipment failed on the same pole.",
+    "why": "No source was found that wind is the usual cause; both December 2022 outages came from mainland line equipment failing in freezing weather."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The town’s Trout Lake reservoir refills only from rain and snow on its own basin. In June 2021 the town asked residents to take shorter showers and water less, and it lifted its last restrictions on 7 January 2022.",
+    "now": "The town’s Trout Lake reservoir refills only from precipitation on its own basin. In January 2022 the town lifted its last limits on water use but still asked customers to be careful while it rebuilt its reserve.",
+    "why": "The January 2022 lifting was confirmed; the June 2021 shower request could not be."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "On 15 July 2018 a historic artillery demonstration set the dry prairie at American Camp alight; local reports put the burn at about 2.7 ha before crews stopped it. Recorded fires here have been small, but the U.S. Fish and Wildlife Service calls the islands a fire-adapted dryland where fuels have built up.",
+    "now": "On 15 July 2018 a historic artillery demonstration set the dry prairie at American Camp alight; local reports put the burn at about 2.7 ha before crews stopped it. The U.S. Fish and Wildlife Service calls the islands a dry, fire-adapted savanna where fuels have built up.",
+    "why": "“Recorded fires here have been small” had no source; the Service’s own phrase is a dryland, fire-adapted savanna."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "On 27 December 2022 the Friday Harbor tide gauge, in use since 1934, set its record: about 1.1 m above the average daily high tide. A 2014 study for Friends of the San Juans mapped about 31 km of roads and more than 1,300 structures as vulnerable to rising seas, and NOAA modelling has a Cascadia tsunami peaking on the islands’ south coast more than 75 minutes after the earthquake.",
+    "now": "In the storm tides of 27 December 2022 the Friday Harbor tide gauge, in use since 1934, set its record: about 1.1 m above the average daily high tide. A 2014 study for Friends of the San Juans mapped about 31 km of roads and more than 1,300 structures as vulnerable to rising seas and bluff erosion.",
+    "why": "The tsunami timing could not be confirmed; the study also covers bluff recession."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Apples, pears and cherries were once shipped from the island, and planting peaked about 1910 before irrigated orchards east of the Cascades took the market. At English Camp the National Park Service is restoring the Sandwith orchard, whose oldest tree, a Flemish Beauty pear, dates to 1875.",
+    "now": "Apples, pears and cherries were once shipped from the island, until the Depression, the Second World War and competition from eastern Washington growers shrank the trade. At English Camp the National Park Service has restored the Sandwith orchard, parts of which were planted as early as 1875, with pears, apricots, apples and plums grafted from old trees or added to match them.",
+    "why": "The 1910 planting peak and the 1875 Flemish Beauty tree could not be confirmed; the Park Service page says parts were planted as early as 1875 and describes a completed restoration."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Washington State Ferries links Friday Harbor with Anacortes, with other islands on the same route, so one failure can cascade: more than 1,100 sailings were cancelled system-wide between mid-June and late September 2023, the largest share in the San Juans. The county’s 2025 housing assessment finds income per person among the highest in the state but average wages well below the state average. A 10-bed hospital is in town; serious cases are flown to the mainland.",
+    "now": "Washington State Ferries links Friday Harbor with Anacortes, with other islands on the same route, so one failure can cascade: more than 1,100 sailings were cancelled system-wide between mid-June and late September 2023, more than a third of them on San Juan routes. The county’s housing assessment puts income per person second in the state but average wages well below the state average. PeaceHealth runs a hospital in town.",
+    "why": "KNKX gives more than a third on San Juan routes; the assessment ranks income second; bed count and air transfers could not be confirmed."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 28 km southwest, across Haro Strait and the border: the atlas record gives about 755 mm of precipitation a year against 459 mm here, with nearly the same summer afternoons, near 21 °C. Victoria is a provincial capital with a city’s services; here the comparable services are a ferry or flight away.",
+    "now": "About 28 km west-southwest, across Haro Strait and the border: the atlas record gives about 755 mm of precipitation a year against 459 mm here, with nearly the same summer afternoons, near 21 °C. Victoria is a provincial capital with a city’s services; here the comparable services are a ferry or flight away.",
+    "why": "Computed bearing is 245°, west-southwest."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "A 17 ha shore park about 10 km west on Haro Strait, with a lighthouse tower lit in 1919 and a restored lime kiln. The Whale Museum has kept a research station here since 1983; no sighting is guaranteed.",
+    "now": "A 17 ha shore park about 10 km west-southwest on Haro Strait, with a lighthouse tower lit in 1919, on a point named for its 1860s lime kilns. The Whale Museum has kept a research station here since 1983; no sighting is guaranteed.",
+    "why": "Computed bearing is 258°; the lighthouse article says kilns were built in the 1860s, and no source was found for a restored kiln."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "About 9 km south, on the open end of the island: grassland, lagoons and Robert’s Redoubt of 1859. Camas grows here, and this is the last known home of the endangered island marble butterfly, which flies only in spring.",
+    "now": "About 8 km south, on the open end of the island: grassland, lagoons and Robert’s Redoubt of 1859. Camas grows here, and the endangered island marble butterfly, known only from the San Juan Islands, flies here in spring.",
+    "why": "American Camp is 8 km by coordinates; the Fish and Wildlife Service ties the butterfly to the San Juan Islands, not to this prairie alone."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "Old lime kilns, the Hotel de Haro and a harbour full of boats, about 12 km northwest; the San Juan Islands Sculpture Park nearby spreads more than 100 works over about 8 ha of meadow, woods and shore.",
+    "now": "Old lime kilns, the Hotel de Haro and a harbour full of boats, about 12 km northwest; the San Juan Islands Sculpture Park nearby spreads about 150 works over about 8 ha of meadow, woods and shore.",
+    "why": "The Park Service page counts more than 150 works."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "A preserve of about 100 ha run by the San Juan County Land Bank, on a ridge once planned for houses. On a clear day the summit looks out to Mount Baker, the Olympics and the Gulf Islands.",
+    "now": "A preserve of about 100 ha run by the San Juan County Land Bank, on a ridge once planned as a subdivision. On a clear day the summit looks out to Mount Baker, Lopez Island and Canada’s Gulf Islands.",
+    "why": "The view description found names Lopez Island and the Gulf Islands, not the Olympics."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September afternoons still average about 19 °C with about 26 mm of rain. The change comes in October, and November is the wettest month, with about 71 mm and afternoons near 10 °C, while wind begins to trouble boats and power lines.",
+    "now": "September afternoons still average about 19 °C with about 26 mm of rain. The change comes in October, with about 57 mm, and November is the wettest month, with about 71 mm and afternoons near 10 °C.",
+    "why": "The line about wind troubling boats and power lines had no source; replaced with the October figure."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA reports that most of Washington warmed by about 0.6 to 1.1 °C over the past century and expects higher temperatures to raise evaporation, leaving less water to drain into the ground. On an island that depends on rain alone, that would tighten summer supply. No downscaled projection for Friday Harbor is used here.",
+    "now": "EPA reports that most of Washington warmed by about 0.6 to 1.1 °C over the past century and expects higher temperatures to raise evaporation, so less water drains from the ground into streams. On an island that depends on its own rain, drier soils would tighten summer supply. No downscaled projection for Friday Harbor is used here.",
+    "why": "EPA says less water will drain from the ground into rivers and streams, not into the ground."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "More evaporation leaves less water to recharge aquifers and a reservoir fed only by rain and snow.",
+    "now": "EPA expects more evaporation; a reservoir fed only by rain and snow has no river to make up the loss.",
+    "why": "EPA does not make a claim about aquifer recharge."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The Hudson’s Bay Company set up the Belle Vue Sheep Farm in December 1853 to strengthen Britain’s claim, and employed Hawaiian shepherds. One of them, Po‘alima, whose name means Friday and who is also recorded as Peter Friday, kept sheep by the harbour from 1854. The National Park Service names him as the town’s namesake; other accounts credit his son Joe, who was then a child. The islands became a county in 1873 with Friday Harbor as its seat, and the town incorporated on 10 February 1909.",
+    "now": "The Hudson’s Bay Company set up the Belle Vue Sheep Farm in December 1853 to strengthen Britain’s claim, and employed Hawaiian shepherds. One of them, Po‘alima, whose name means Friday and who is also recorded as Peter Friday, kept sheep by the harbour from 1854. The National Park Service names him as the town’s namesake; other accounts give the shepherd’s name as Joseph Poalie Friday. The islands became a county in 1873 with Friday Harbor as its seat, and the town incorporated on 10 February 1909.",
+    "why": "The alternative account names the shepherd himself Joseph Poalie Friday, not a child."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The University of Washington zoologist Trevor Kincaid founded the marine station at Friday Harbor in 1904. Osamu Shimomura harvested jellyfish from the town’s docks and isolated the proteins behind their glow; green fluorescent protein, discovered at the laboratories in 1962, is now a standard marker in biology. The laboratories lie about 1 km north of the harbour and still teach marine science to students from around the world.",
+    "now": "The University of Washington zoologist Trevor Kincaid founded the marine station at Friday Harbor in 1904. Osamu Shimomura collected jellyfish there over many summers and isolated the proteins behind their glow; green fluorescent protein, discovered there in 1962, is now a standard marker in biology. The laboratories lie about 1 km north of the harbour and still teach marine science to students from around the world.",
+    "why": "The source has the jellyfish collected at the laboratories over many summers, not from the town’s docks."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "How rain and fog differ from one bay to the next has not been measured",
+    "why": "An absence claim with no source."
+   },
+   {
+    "field": "place.soil",
+    "claim": "San Juan series: wind-blown sand over outwash, somewhat excessively drained, on the southern prairies",
+    "why": "Series page could not be opened and no search result showed it."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Madeleine Angevine and Siegerrebe grapes",
+    "why": "No source could be confirmed for these varieties."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Cascadia tsunami peaks on the south coast more than 75 minutes after the earthquake",
+    "why": "Could not be confirmed in this check."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A 10-bed hospital; serious cases are flown to the mainland",
+    "why": "Could not be confirmed; the existence of the hospital was."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Northeasterly winds sometimes bring brief freezes",
+    "why": "The page it came from could not be opened."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Village on the west side of Lopez Island",
+    "why": "No source opened states it."
+   }
+  ]
  }
 }

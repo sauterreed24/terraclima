@@ -32,7 +32,15 @@ somebody opened, and a reader can say what makes this place unlike the country a
    and a level that fits it. A risk that is low says why.
 6. **Six or more citations with specific page URLs** (not home pages). Two or more specific
    `liveSignals.sources`. Label a source known only from a search result "(search result)".
-7. **Snowfall.** The Daymet sheet has no snowfall. If the place has `climate.snowCm`, set it from the
+7. **Access.** `liveSignals.accessFriction` (0 easy – 100 very remote) must follow the facts in
+   `liveSignals.note`: size of the town, nearest full hospital, nearest scheduled airport, ferry or
+   seasonal-road dependence. A metropolis with an international airport is about 5–20; a county-seat
+   town an hour from a regional hospital about 45–55; a fly-in community 85+. Many older entries carry
+   a default that contradicts reality. Same for `costPressure` outside the USA: an editor's estimate
+   within the country, with the reason in the note.
+8. **Crops and hardiness.** `growability.growsWell` is searched by readers: name real crops in plain
+   words ("Peaches", "Olives"), only those a source or the frost record supports.
+9. **Snowfall.** The Daymet sheet has no snowfall. If the place has `climate.snowCm`, set it from the
    station's monthly normals and make the text agree; if no monthly normal exists, leave it and flag it.
 
 ### Never
@@ -55,6 +63,15 @@ somebody opened, and a reader can say what makes this place unlike the country a
 - Mexico and Canada: describe local institutions, not US ones (no FEMA, USDA county programmes,
   or US ZIP-based hardiness claims; say when a hardiness zone is an estimate). No exoticising.
 
+### Tags and codes
+Correct these yourself when the profile's own evidence settles them, and say why in the report
+(the checker records it under `corrected`): `koppen` is a code only (compute it from the data sheet;
+name a boundary in `confidenceNotes`), `archetypes` and `drivers` must be things the text shows
+(no "eternal spring" where April reaches 33 °C, no "lake-moderated" where the text says the lake
+does nothing), risk `level` and `trend` must fit the note, and `confidence` may not be "high" when the
+sheet's climate confidence is not. Allowed values are in `src/types.ts`. `scores` are editorial: change
+one only when the evidence plainly contradicts it.
+
 ### Report
 Flags needing an owner decision: point or elevation doubts, Köppen or hardiness on a boundary,
 archetype or driver tags the evidence contradicts, grid-vs-station conflicts, `koppen` strings
@@ -76,7 +93,7 @@ You did not write this and you do not trust it. Work from the file, not the writ
    `claim`, `verdict: "supported"`, a specific `sourceUrl`, a verbatim `quote` of 4+ words, and `via`:
    `opened` | `search-snippet` | `datasheet`), `corrected` (`field`, `was`, `now`, `why`) and
    `removed` (`field`, `claim`, `why`). Never list a claim as supported from memory.
-6. Run the gate, `python3 -I scripts/corpus/check-bearings.py <id>`,
+6. Run the gate, `python3 scripts/corpus/check-cross-figures.py <id>`, `python3 -I scripts/corpus/check-bearings.py <id>`,
    `python3 scripts/corpus/check-snowfall-series.py <id>` and
    `python3 scripts/corpus/check-citation-units.py`.
 
