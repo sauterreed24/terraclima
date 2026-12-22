@@ -69,6 +69,17 @@ export function primeProfileExtras(fieldsById: Record<string, ProfileFields>): v
   }
 }
 
+/**
+ * 110 shorter entries carry one stock note that credits "published normals
+ * (NOAA / ECCC / SMN)" and "PRISM / WorldClim grids" for figures that come from
+ * Daymet. Readers get the true source; a note written for one place is kept.
+ */
+export function readerSourceNote(note: string): string {
+  return note.startsWith("Tier C entry — editorial screening grounded in published normals")
+    ? "Climate figures come from a daily climate grid (Daymet, 1996–2025), corrected to a weather station where one is close enough. The local detail is an editor’s reading of the place, not a measurement."
+    : note;
+}
+
 /** The place with its profile-only fields if they have arrived; otherwise the place as given. */
 export function withProfileExtras(place: Place): Place {
   if (hasFields(place)) return place;
@@ -78,6 +89,7 @@ export function withProfileExtras(place: Place): Place {
   let out = merged.get(place);
   if (!out) {
     const { placeNotes, ...rest } = fields;
+    if (rest.confidenceNotes) rest.confidenceNotes = readerSourceNote(rest.confidenceNotes);
     out = applyPlaceNotes({ ...place, ...rest }, placeNotes);
     merged.set(place, out);
   }

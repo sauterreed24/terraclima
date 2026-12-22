@@ -6,6 +6,7 @@ import { comparisonLensLabel, type ComparisonLensId } from "./compare-workbench"
 import { possessive } from "./place-name";
 import { chapterCountLabel, researchedChapterCount } from "./research-chapters";
 import { httpsCitationCount } from "./profile-stats";
+import { livedFiguresFact } from "./research/lived-indicators";
 
 export type CompareCoachLaneId = "lens" | "climate-contrast" | "risk" | "evidence";
 export type CompareCandidateSwapTone = "upgrade" | "contrast" | "risk" | "garden" | "evidence" | "steady";
@@ -126,8 +127,7 @@ function evidenceScore(place: Place): number {
 
 function evidenceDetail(place: Place): string {
   const citations = httpsCitationCount(place);
-  const sourceBacked = place.liveSignals ? "sourced cost and access data" : "little cost and access data";
-  return `${place.confidence} confidence, ${citations} web source${citations === 1 ? "" : "s"}, ${chapterCountLabel(researchedChapterCount(place))}, ${sourceBacked}.`;
+  return `Written sources: ${place.confidence}, ${citations} web source${citations === 1 ? "" : "s"}, ${chapterCountLabel(researchedChapterCount(place))}, ${livedFiguresFact(place.liveSignals)}.`;
 }
 
 /**

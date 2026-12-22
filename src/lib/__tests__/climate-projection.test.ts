@@ -77,8 +77,8 @@ describe("climate projection — scenario engine", () => {
   });
 
   it("recomputes frost-free days from projected lows", () => {
-    expect(estimateFrostFreeDays(month(10))).toBe(365);
-    expect(estimateFrostFreeDays(month(-10))).toBe(0);
+    expect(estimateFrostFreeDays(month(20))).toBeGreaterThan(360);
+    expect(estimateFrostFreeDays(month(-10))).toBeLessThan(5);
     const warmed = projectClimateProfile(
       makeClimate({ tempLowC: month(-1) }),
       { deltaJJAHighC: 4, deltaJANLowC: 4, deltaPrecipPct: 0 },

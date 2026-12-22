@@ -5,7 +5,8 @@
 import type { Place } from "../types";
 import { ARCHETYPE_LABELS, DRIVER_LABELS } from "../types";
 import { applyClimateV2Overlay } from "../lib/climate-v2/overlay";
-import { sanitizeLivedSignals } from "../lib/research/lived-indicators";
+import { dropUnsourcedAccess, effectiveAccessRemoteness, sanitizeLivedSignals } from "../lib/research/lived-indicators";
+import { placeTextClues } from "../lib/place-text-clues";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "./generated/climate-v2";
 import housingPressureJson from "./generated/research/housing-pressure-by-id.json";
 import usHousingJson from "./generated/research/us-housing-by-id.json";
@@ -41,20 +42,21 @@ function applyClimateV2(p: Place): Place {
  * Strip socialStress and attach housing/access indices. US places use Census
  * survey figures (home value against income, ranked among US atlas places);
  * elsewhere, and for access everywhere, the index is an editor's estimate and
- * the profile says so.
+ * the profile says so. An access default nobody wrote a note for is left out.
  */
 function applyLivedIndicators(p: Place): Place {
-  const ls = sanitizeLivedSignals(p.liveSignals);
-  if (!ls) return p;
+  const authored = sanitizeLivedSignals(p.liveSignals);
+  if (!authored) return p;
+  const ls = dropUnsourcedAccess(authored, p.country, Boolean(placeTextClues(p).livedNote));
   const census = US_HOUSING.byId[p.id];
   const housingPressureIndex = census?.index ?? HOUSING_PRESSURE_BY_ID[p.id] ?? ls.housingPressureIndex ?? ls.costPressure;
-  const accessRemotenessIndex = ls.accessRemotenessIndex ?? ls.accessFriction;
+  const accessRemotenessIndex = effectiveAccessRemoteness(ls);
   return {
     ...p,
     liveSignals: {
       ...ls,
       housingPressureIndex,
-      accessRemotenessIndex,
+      ...(accessRemotenessIndex != null ? { accessRemotenessIndex } : {}),
       ...(census ? {
         housingBasis: "census-acs" as const,
         housingGeography: census.geography,

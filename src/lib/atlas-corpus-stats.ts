@@ -8,7 +8,7 @@ import type { Place } from "../types";
 import { PLACES, PLACES_BY_ID, PLACE_ANNUAL_PRECIP } from "../data/places";
 import { projectPlace, projectPool } from "./climate-projection";
 import { getAnnualPrecipMm, meanSummerHigh, meanJanLow, summerDiurnalC } from "./climate-metrics";
-import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS } from "./bioclim";
+import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimResult } from "./bioclim";
 import { gddForUnit, type TempUnit } from "./units";
 
 function sortAsc(a: number[]): number[] {
@@ -414,6 +414,21 @@ function bioclimTone(cls: string | null, conrad: number): BioclimCardSignal["ton
   return "glacier";
 }
 
+/** Under 500 mm a year at a mean below 2°C: too cold for De Martonne's wet bands to mean wet. */
+export function isColdAndDry({ deMartonne, breakdown }: BioclimResult): boolean {
+  return deMartonne.value !== null && breakdown.matC < 2 && breakdown.mapMm < 500;
+}
+
+/**
+ * Moisture wording for the card chip and Compare. De Martonne divides rain by
+ * mean temperature + 10°C, so near −10°C the index soars and a polar desert
+ * reads "very wet". There the plain fact is used instead.
+ */
+export function moistureLabel(b: BioclimResult): string {
+  if (b.deMartonne.value === null) return "Frozen year";
+  return isColdAndDry(b) ? "Cold, little rain or snow" : b.deMartonne.classLabel;
+}
+
 /** Short bioclimatic signature for dense card surfaces. */
 export function getBioclimCardSignal(place: Place): BioclimCardSignal | null {
   if (PLACE_BIOCLIM_CARD_SIGNAL_CACHE.has(place)) return PLACE_BIOCLIM_CARD_SIGNAL_CACHE.get(place)!;
@@ -427,10 +442,10 @@ export function getBioclimCardSignal(place: Place): BioclimCardSignal | null {
   // is how wet the climate is, the second how far temperature swings through
   // the year. The published index names and values stay in the hover title.
   const swingLabel = b.conrad.classLabel.toLowerCase().replace(/ swing$/, " seasonal swing");
-  const waterLabel = b.deMartonne.value !== null ? b.deMartonne.classLabel : "Frozen year";
+  const waterLabel = moistureLabel(b);
   const titleParts = [
     b.deMartonne.value !== null
-      ? `Moisture: ${b.deMartonne.classLabel.toLowerCase()} (De Martonne aridity index ${b.deMartonne.value.toFixed(1)}). ${DE_MARTONNE_GLOSS}`
+      ? `Moisture: ${waterLabel.toLowerCase()} (De Martonne aridity index ${b.deMartonne.value.toFixed(1)}). ${DE_MARTONNE_GLOSS}`
       : "Moisture: not defined (De Martonne aridity index needs a mean annual temperature above −10°C).",
     `Seasonal temperature swing: ${b.conrad.classLabel.toLowerCase().replace(/ swing$/, "")} (Conrad continentality index ${b.conrad.value.toFixed(1)}). ${CONRAD_GLOSS}`,
     "This describes rain and temperature, not how humid the air feels.",

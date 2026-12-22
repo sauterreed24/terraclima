@@ -306,7 +306,7 @@ function buildScoutNextStep(
     return {
       label: "Visit next",
       place: leader.place,
-      action: `Visit ${leader.place.name} in its ${firstWindow.label.toLowerCase()} months: ${firstWindow.range}.`,
+      action: `Visit ${leader.place.name} in its ${firstWindow.label.toLowerCase().replace(/ months$/, "")} months: ${firstWindow.range}.`,
       detail: `${firstWindow.label}: ${trimTerminalPunctuation(firstWindow.note ?? "the best first window, from monthly averages")}. ${watch} ${compare}`,
     };
   }

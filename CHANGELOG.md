@@ -4,6 +4,16 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Comfort, months and confidence figures that match the place
+
+- **No more “easy” 100°F months:** a month now counts as easy, pleasant or comfortable only if its average high is 32 °C (90°F) or lower. Tucson goes from 12 easy months to 7 and Mérida from 12 to 4; 64 places change. The profile, cards and Compare all show the same count.
+- **Better month windows:** the outdoor months on a card now use the same score as “Best this month”. Duluth reads June to September instead of October, and Key West November to April instead of January. The gardening window no longer leaves out summer.
+- **Housing and remoteness:** places with the same housing estimate now get the same number (it used to follow the alphabet), and the label says it is a rank. For 40 places in Canada and Mexico the remoteness figure was a default nobody had checked, so it now says there is no estimate yet.
+- **Honest confidence:** “Data confidence” is now the lower of the sources and climate ratings, so a place with no station check no longer reads “High”. Humidity is described as estimated, which it is everywhere.
+- **2050 frost-free days** now lengthen at every place that still has frost, and no longer jump by four months at Juneau.
+- **Smaller fixes:** place feel shows one score per page, growability cards name the hardiness zone and frost-free days, and dry Arctic places are no longer called “Very wet”.
+- **Visit plan and Compare:** the downloaded visit plan recommends the same visit months as the card (it used to give the gardening months), and Compare and the plan say when a place has no access data.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.

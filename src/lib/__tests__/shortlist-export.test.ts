@@ -173,7 +173,7 @@ describe("exportShortlistAsCSV", () => {
     expect(Number(records[0]!.annual_precip_in)).toBeLessThan(25);
     expect(Number(records[0]!.annual_snow_in)).toBeGreaterThan(0);
     expect(records[1]!.annual_snow_in).toBe("");
-    expect(records[1]!.best_months).toBe("Nov–Feb");
+    expect(records[1]!.best_months).toBe("Jul–Mar");
   });
 
   it("marks estimated sunshine, leaves unrecorded values blank and never formats numbers", () => {
@@ -486,7 +486,7 @@ describe("exportShortlistAsMarkdown", () => {
     expect(file.body).toContain("## How well sourced");
     expect(file.body).toContain("Least well-sourced places first.");
     expect(file.body).toContain("### Alpha Valley - Thinly sourced");
-    expect(file.body).toContain("- Sources: high confidence; 0 web sources; 1 researched chapter; no cost or access data; humidity figures; no sunshine figure.");
+    expect(file.body).toContain("- Sources: high confidence in the written sources; 0 web sources; 1 researched chapter; no cost or access data; humidity figures; no sunshine figure.");
     expect(file.body).toContain("- Gaps: finding a second web source; the thin in-depth text; missing cost and access data; missing sunshine figure.");
     expect(file.body).toContain("- Next step: Start with finding a second web source. Check it before planning a trip or a move.");
     expect(file.body).toContain("## Compare next");

@@ -17,6 +17,7 @@ import {
   dewPointC,
   winterSunshineIsMeasured,
   coolSummer,
+  visitMonthScore,
 } from "./climate-metrics";
 import { assessLiveFit, liveFitFilterPass, meanWinterSunshinePct, winterSunshineScore, type LiveFitPresetId } from "./live-fit";
 import {
@@ -177,6 +178,13 @@ export const RANKING_PARAMS = {
   sleepSwingCeilingC: 18,
   sleepMuggyDewPointC: 16,
   sleepMuggyPerDegC: 4,
+  /**
+   * "best-for-remote-work" and "best-retirement" promise reachable services.
+   * With no access estimate that is unconfirmed, so a place gives up a few
+   * points; at zero, Iqaluit rose 113 places when its default was dropped.
+   */
+  remoteWorkAccessUnknown: 7,
+  retirementAccessUnknown: 4,
   /** "mediterranean-like": class match 34 (Csb) / 24 (Csa), mild winter 33, dry summer after a wet winter 33. */
   mediterraneanCsbBonus: 34,
   mediterraneanCsaBonus: 24,
@@ -318,7 +326,10 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         return { place: p, score: s, note: `Mean humidity ~${hum.toFixed(0)}%${noteSuffix}`, tiebreak: -hum };
       }
       case "best-growability":
-        return { place: p, score: p.scores.growability, note: p.growability.hardinessZone };
+        return { place: p, score: p.scores.growability, note: [
+          p.climate.hardinessZone && `Hardiness zone ${p.climate.hardinessZone}`,
+          p.climate.frostFreeDays != null && `${p.climate.frostFreeDays} frost-free days`,
+        ].filter(Boolean).join(" · ") || undefined };
       case "hidden-gems":
         return { place: p, score: p.scores.hiddenGem, note: `Uniqueness ${p.scores.microclimateUniqueness}` };
       case "most-unique":
@@ -452,20 +463,8 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
       case "best-this-month": {
         const MONTH_NAMES = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] as const;
         const mi = now.getMonth();
-        const monthHigh = p.climate.tempHighC[mi];
-        const monthLow = p.climate.tempLowC[mi];
-        const monthPrecip = p.climate.precipMm[mi];
-        const monthSnow = p.climate.snowCm?.[mi] ?? 0;
-        // Research: comfort band is 18–28°C (64–82°F) highs; nights 13–19°C (55–67°F) for sleep
-        // Penalty above/below band; reward for nights in sleep-ideal zone
-        const highScore = monthHigh >= 18 && monthHigh <= 28
-          ? 45
-          : Math.max(0, 45 - Math.min(Math.abs(monthHigh - 18), Math.abs(monthHigh - 28)) * 3.5);
-        const nightScore = monthLow >= 13 && monthLow <= 19 ? 18 : Math.max(0, 18 - Math.min(Math.abs(monthLow - 13), Math.abs(monthLow - 19)) * 2.5);
-        const precipScore = Math.max(0, 22 - Math.max(0, monthPrecip - 55) * 0.16);
-        const snowScore = Math.max(0, 15 - Math.min(15, monthSnow * 0.5));
-        const s = Math.min(100, highScore + nightScore + precipScore + snowScore);
-        return { place: p, score: s, note: `${MONTH_NAMES[mi]}: ${noteF(monthHigh)} day · ${noteF(monthLow)} night · ${noteIn(monthPrecip)}` };
+        const s = visitMonthScore(p, mi);
+        return { place: p, score: s, note: `${MONTH_NAMES[mi]}: ${noteF(p.climate.tempHighC[mi])} day · ${noteF(p.climate.tempLowC[mi])} night · ${noteIn(p.climate.precipMm[mi])}` };
       }
       case "best-for-remote-work": {
         // Cool productive summers + mild winters + low fire + low smoke +
@@ -482,7 +481,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         const livedBonus = (livedFrictionScore(p) - 50) * 0.22;
         const feelBonus = (placeFeelScore(p) - 60) * 0.18;
         const access = p.liveSignals?.accessFriction;
-        const accessPenalty = access != null ? Math.max(0, (access - 40)) * 0.32 : 0;
+        const accessPenalty = access != null ? Math.max(0, (access - 40)) * 0.32 : k.remoteWorkAccessUnknown;
         const s = Math.max(0, Math.min(100, coolSummer + mildWinter + fireScore + smokeScore + sunBonus + livedBonus + feelBonus - accessPenalty));
         return { place: p, score: s, note: `${noteF(summerHigh)} summers · fire ${p.risks.wildfire.level} · smoke ${p.risks.smoke.level}` };
       }
@@ -501,7 +500,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         const cost = p.liveSignals?.costPressure;
         const access = p.liveSignals?.accessFriction;
         const costPenalty = cost != null ? Math.max(0, (cost - 50)) * 0.18 : 0;
-        const accessPenalty = access != null ? Math.max(0, (access - 45)) * 0.24 : 0;
+        const accessPenalty = access != null ? Math.max(0, (access - 45)) * 0.24 : k.retirementAccessUnknown;
         const s = Math.max(0, Math.min(100, winterScore + summerScore + riskScore + growScore + sunBonus + livedBonus + feelBonus - costPenalty - accessPenalty));
         return { place: p, score: s, note: `Mild all-year · grow ${p.scores.growability}/100 · overall risk ${Math.round(avgRisk(p) * 20)}/100` };
       }

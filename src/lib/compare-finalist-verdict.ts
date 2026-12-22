@@ -12,6 +12,7 @@ import {
 import { possessive } from "./place-name";
 import { hasThinChapterDepth } from "./research-chapters";
 import { httpsCitationCount } from "./profile-stats";
+import { missingLivedFigures } from "./research/lived-indicators";
 
 export interface CompareDecisionProfile {
   place: Place;
@@ -242,14 +243,14 @@ function caveatRead(profile: CompareDecisionProfile): string {
 
 function sourceGapLabels(place: Place): string[] {
   const httpsCitations = httpsCitationCount(place);
-  const hasLiveSignals = Boolean(place.liveSignals && Object.values(place.liveSignals).some(value => typeof value === "number"));
+  const missingLived = missingLivedFigures(place.liveSignals);
   const hasHumidity = Boolean(place.climate.humidity?.length);
   const hasSunshine = hasSourcedSkySeries(place);
   return [
-    ...(place.confidence === "low" ? ["low-confidence entry"] : place.confidence === "moderate" ? ["moderate-confidence entry"] : []),
+    ...(place.confidence === "low" ? ["low-rated written sources"] : place.confidence === "moderate" ? ["moderately rated written sources"] : []),
     ...(httpsCitations < 2 ? ["second web source"] : []),
     ...(hasThinChapterDepth(place) ? ["in-depth text"] : []),
-    ...(!hasLiveSignals ? ["cost and access data"] : []),
+    ...(missingLived ? [`${missingLived.replace(" or ", " and ")} data`] : []),
     ...(!hasHumidity ? ["humidity figures"] : []),
     ...(!hasSunshine ? ["a sunshine figure"] : []),
   ];

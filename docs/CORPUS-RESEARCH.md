@@ -24,9 +24,12 @@ This overhaul started from `origin/main` at
 The profile section is titled **Cost and access**; the code calls these fields
 lived indicators (`liveSignals`, `lived-indicators.ts`). `socialStress` is
 removed from UI, ranking, and published data. Lived reality
-uses housing pressure (within-country percentile) and access remoteness, with
+uses housing pressure (within-country percentile; equal estimates share the
+middle rank of their group) and access remoteness, with
 optional dated fields for housing-cost burden, hospital/airport minutes,
-service-hub class, and transport constraints. Missing data is not imputed.
+service-hub class, and transport constraints. Missing data is not imputed. Outside
+the US an `accessFriction` value without a `liveSignals.note` is a default for the
+kind of place and is treated as missing (`dropUnsourcedAccess`).
 
 ## Verification scripts
 

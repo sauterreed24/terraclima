@@ -524,7 +524,7 @@ describe("CompareView", () => {
     const readiness = screen.getByLabelText("How well sourced");
     expect(readiness).toHaveTextContent("Thin Evidence Test: Thinly sourced");
     expect(readiness).toHaveTextContent("0 web sources");
-    expect(readiness).toHaveTextContent("Low-confidence entry");
+    expect(readiness).toHaveTextContent("Low confidence in the written sources");
     expect(readiness).toHaveTextContent("Fewer than two web sources");
     expect(readiness).toHaveTextContent("No cost or access data");
 
@@ -532,6 +532,14 @@ describe("CompareView", () => {
     expect(evidenceButton).toHaveAttribute("title", "Open the Thin Evidence Test profile");
     fireEvent.click(evidenceButton);
     expect(onOpenPlace).toHaveBeenCalledWith("thin-evidence-test", { trigger: evidenceButton });
+  });
+
+  it("says when a place has a housing figure but no access figure", () => {
+    renderCompare({ places: [PLACES.find(p => p.id === "toluca-mx")!, PLACES[0]!], onOpenPlace: vi.fn() });
+
+    const readiness = screen.getByLabelText("How well sourced");
+    expect(readiness).toHaveTextContent("housing figure, no access data");
+    expect(readiness).toHaveTextContent("No access data");
   });
 
   it("renders one finalist decision table row per compared place", () => {
