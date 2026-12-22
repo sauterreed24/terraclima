@@ -775,16 +775,15 @@
       "name": "Tug Hill Plateau",
       "country": "USA",
       "tier": "B",
-      "lat": 43.545,
-      "lon": -75.892,
-      "elevationM": 540,
+      "lat": 43.5756,
+      "lon": -75.8336,
+      "elevationM": 347,
       "region": "New York",
       "climateAnchor": {
-        "lat": 43.545,
-        "lon": -75.892,
-        "elevationM": 540,
-        "note": "Represents the Tug Hill Plateau lake-effect snowbelt settlement zone.",
-        "overrideReason": "Retain authored plateau coordinate despite Daymet grid elevation −252 m; grid may sample a lower lee slope. Lake-effect snowfall remains station-sourced separately from Daymet SWE."
+        "lat": 43.5756,
+        "lon": -75.8336,
+        "elevationM": 347,
+        "note": "Redfield hamlet (GNIS 347 m, grid cell 329 m); moved from the Salmon River Reservoir"
       }
     },
     {
@@ -2360,15 +2359,15 @@
       "name": "Salt Spring Island",
       "country": "Canada",
       "tier": "C",
-      "lat": 48.8088,
-      "lon": -123.496,
-      "elevationM": 40,
+      "lat": 48.8545,
+      "lon": -123.503,
+      "elevationM": 24,
       "region": "British Columbia",
       "climateAnchor": {
-        "lat": 48.8088,
-        "lon": -123.496,
-        "elevationM": 40,
-        "note": "default place coordinate"
+        "lat": 48.8545,
+        "lon": -123.503,
+        "elevationM": 24,
+        "note": "Ganges village (grid cell 24 m); moved from a hillside cell at 259 m"
       }
     },
     {
@@ -2554,13 +2553,13 @@
       "tier": "C",
       "lat": 49.6506,
       "lon": -109.484,
-      "elevationM": 1460,
+      "elevationM": 1238,
       "region": "Saskatchewan",
       "climateAnchor": {
         "lat": 49.6506,
         "lon": -109.484,
-        "elevationM": 1460,
-        "note": "default place coordinate"
+        "elevationM": 1238,
+        "note": "Centre Block park core; the former 1,460 m is the summit in Alberta"
       }
     },
     {
@@ -3224,15 +3223,15 @@
       "name": "Puerto Escondido",
       "country": "Mexico",
       "tier": "C",
-      "lat": 15.8718,
-      "lon": -97.0768,
-      "elevationM": 10,
+      "lat": 15.8619,
+      "lon": -97.0717,
+      "elevationM": 52,
       "region": "Oaxaca",
       "climateAnchor": {
-        "lat": 15.8718,
-        "lon": -97.0768,
-        "elevationM": 10,
-        "note": "default place coordinate"
+        "lat": 15.8619,
+        "lon": -97.0717,
+        "elevationM": 52,
+        "note": "town centre (grid cell 52 m); moved from a hill cell at 85 m"
       }
     },
     {

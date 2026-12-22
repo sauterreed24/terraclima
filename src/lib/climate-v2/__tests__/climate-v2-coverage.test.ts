@@ -73,10 +73,11 @@ describe("Climate Data V2 coverage", () => {
     expect(sequim.periods["wmo-1991-2020"].isWmoStandardNormal).toBe(true);
     expect(sequim.provenance.length).toBeGreaterThan(0);
     expect(sequim.sources["daymet-v4r1"]).toBeTruthy();
-    // Redfield's plateau has no representative station: still a documented elevation exception.
+    // Redfield has no representative station: still a documented exception. Its anchor was a point in the
+    // Salmon River Reservoir, 252 m off the grid's elevation; since round 31 it is the hamlet itself.
     const redfield = byId["redfield-ny"]!;
-    expect(Math.abs(redfield.elevationDeltaM)).toBeGreaterThan(250);
-    expect(redfield.anchor.overrideReason).toBeTruthy();
+    expect(Math.abs(redfield.elevationDeltaM)).toBeLessThan(50);
+    expect(redfield.anchor.note).toBeTruthy();
     expect(redfield.validation.status).toBe("reviewed-exception");
     // The east-Gorge entry was a hillside point ~340 m up the wall; since round 23 it sits in Lyle,
     // Washington (108 m), within 100 m of its grid cell, corrected to Dallesport airport.
