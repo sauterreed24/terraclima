@@ -612,7 +612,7 @@
     "url": "https://www.pa.gov/agencies/phmc/newsroom/u-s--brig-niagara-returns-to-erie-"
    }
   ],
-  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025. They were checked against the Erie airport station, about 9.5 km away, and needed no correction; yearly precipitation is about 1,146 mm in the grid against 1,092 mm in the airport’s 1991–2020 normals. Snowfall, freeze dates and extremes are the airport’s. For Christmas 2017 the widely quoted two-day total, about 135 cm, is higher than the roughly 109 cm now in NOAA’s daily file, and the reported season total, about 504 cm, is higher than the file’s 423 cm. This profile gives both sets. Köppen Dfa is a boundary case: the grid’s July mean is only just above 22 °C, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb. The soil pH range, risk levels and scores are editorial. Bluff retreat rates, the 2023 smoke alert, the 2025 drought watch, the housing plan and the brig’s 2026 return rest on search results, not opened pages.",
+  "confidenceNotes": "Temperature, precipitation and frost-free days are Daymet 1 km grid means for 1996–2025. They were checked against the Erie airport station, about 9.5 km away, and needed no correction; yearly precipitation is about 1,146 mm in the grid against 1,092 mm in the airport’s 1991–2020 normals. Snowfall, freeze dates and extremes are the airport’s. For Christmas 2017 the widely quoted two-day total, about 135 cm, is higher than the roughly 109 cm now in NOAA’s daily file, and the reported season total, about 504 cm, is higher than the file’s 423 cm. This profile gives both sets. Köppen Dfa is a boundary case: the grid’s July mean only just passes the hot-summer limit, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb. The soil pH range, risk levels and scores are editorial. Bluff retreat rates, the 2023 smoke alert, the 2025 drought watch, the housing plan and the brig’s 2026 return rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "EPA reported in 2016 that Pennsylvania had warmed by at least 0.3 °C over the past century. Shorter ice cover lengthened the Great Lakes shipping season by eight days between 1994 and 2011. For Erie, less ice means the lake can go on feeding snow later into winter whenever the air is cold enough, though how much more snow that would bring is not projected here.",
    "outlook2100": "In 2016 EPA expected the Great Lakes to warm by another 1.7 to 3.9 °C in about 70 years, with more frequent downpours, wetter winters and springs, and drier soil in summer and autumn. Warmer water favours algal blooms. One study predicts more lake-effect snow; eventually milder air could turn part of it to rain, in the editor’s reading.",
@@ -976,7 +976,7 @@
    {
     "field": "profile.confidenceNotes",
     "was": "The airport’s normals make July warm enough for Köppen Dfa, on the boundary with the Dfb shown here.",
-    "now": "Köppen Dfa is a boundary case: the grid’s July mean is only just above 22 °C, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb.",
+    "now": "Köppen Dfa is a boundary case: the grid’s July mean only just passes the hot-summer limit, the airport’s is about 22.6 °C, and most of the county behind the city is Dfb.",
     "why": "Follows the corrected code."
    },
    {
