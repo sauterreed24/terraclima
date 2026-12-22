@@ -63,6 +63,10 @@ somebody opened, and a reader can say what makes this place unlike the country a
 - Mexico and Canada: describe local institutions, not US ones (no FEMA, USDA county programmes,
   or US ZIP-based hardiness claims; say when a hardiness zone is an estimate). No exoticising.
 
+### Limits the tests enforce
+`history.deepTitle` is a tab-sized label of 4–22 characters ("Bats, springs, granite"); every
+`history.history` and `history.deep` paragraph runs past 80 characters.
+
 ### Tags and codes
 Correct these yourself when the profile's own evidence settles them, and say why in the report
 (the checker records it under `corrected`): `koppen` is a code only (compute it from the data sheet;
