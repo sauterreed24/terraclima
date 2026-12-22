@@ -1,15 +1,7 @@
-import type { RiskLevel } from "../types";
 import { buildShortlistDecisionRows, type ShortlistDecisionRow } from "./decision-matrix";
-import { rankLiveFit, type LiveFitPresetId } from "./live-fit";
+import { liveFitLimits, rankLiveFit, type LiveFitLimits, type LiveFitPresetId } from "./live-fit";
 import { applyFilters, rankPlaces, type FilterState, type RankingProfile, type RankingResult } from "./scoring";
 import type { Place } from "../types";
-
-type LiveConstraintKey =
-  | "maxSummerHighC"
-  | "minWinterLowC"
-  | "minGrowability"
-  | "maxFireRisk"
-  | "maxOverallRisk";
 
 export type ContextScenarioId =
   | "comfort-first"
@@ -21,7 +13,7 @@ export type ContextScenarioId =
   | "quiet-small-town"
   | "coastal-buffer";
 
-export interface ContextScenario {
+export interface ContextScenario extends LiveFitLimits {
   id: ContextScenarioId;
   label: string;
   shortLabel: string;
@@ -29,11 +21,6 @@ export interface ContextScenario {
   ranking: RankingProfile;
   rankingLabel: string;
   fitPresets: readonly LiveFitPresetId[];
-  maxSummerHighC?: number;
-  minWinterLowC?: number;
-  minGrowability?: number;
-  maxFireRisk?: RiskLevel;
-  maxOverallRisk?: RiskLevel;
 }
 
 export const CONTEXT_SCENARIOS = [
@@ -80,7 +67,7 @@ export const CONTEXT_SCENARIOS = [
     id: "low-fire-smoke",
     label: "Low fire / smoke",
     shortLabel: "Low fire",
-    description: "Screen for easier wildfire, smoke, and aggregate risk exposure.",
+    description: "Fire and smoke risk both moderate or lower, and no hazard rated high.",
     ranking: "live-fit",
     rankingLabel: "Live-here fit",
     fitPresets: ["low-fire-smoke"],
@@ -148,34 +135,15 @@ export interface ContextLeaderSummary {
   summary: string;
 }
 
-const LIVE_CONSTRAINT_KEYS: readonly LiveConstraintKey[] = [
-  "maxSummerHighC",
-  "minWinterLowC",
-  "minGrowability",
-  "maxFireRisk",
-  "maxOverallRisk",
-];
-
 export function clearLiveScenarioFilters(filters: FilterState): FilterState {
-  const cleared: FilterState = {
-    ...filters,
-    fitPresets: new Set(),
-  };
-  for (const key of LIVE_CONSTRAINT_KEYS) {
-    cleared[key] = undefined;
-  }
-  return cleared;
+  return { ...filters, fitPresets: new Set(), ...liveFitLimits() };
 }
 
 export function filtersForContextScenario(filters: FilterState, scenario: ContextScenario): FilterState {
   return {
     ...clearLiveScenarioFilters(filters),
     fitPresets: new Set(scenario.fitPresets),
-    maxSummerHighC: scenario.maxSummerHighC,
-    minWinterLowC: scenario.minWinterLowC,
-    minGrowability: scenario.minGrowability,
-    maxFireRisk: scenario.maxFireRisk,
-    maxOverallRisk: scenario.maxOverallRisk,
+    ...liveFitLimits(scenario),
   };
 }
 

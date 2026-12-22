@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { Search } from "lucide-react";
 import { PLACE_COUNTS } from "../../data/places";
-import { buildExplorerRecoveryActions } from "../../lib/explorer-recovery";
+import { buildExplorerRecoveryActions, type SingleRemoval } from "../../lib/explorer-recovery";
 import { hasNonSearchExplorerFilters, type FilterState } from "../../lib/scoring";
 
 export const EmptyResults = memo(function EmptyResults({
@@ -11,6 +11,8 @@ export const EmptyResults = memo(function EmptyResults({
   onRelaxLiveFinder,
   onClearGeography,
   searchTerm,
+  bestRemoval,
+  onRemoveOne,
 }: {
   filters: FilterState;
   onClearAll: () => void;
@@ -18,6 +20,8 @@ export const EmptyResults = memo(function EmptyResults({
   onRelaxLiveFinder: () => void;
   onClearGeography: () => void;
   searchTerm: string;
+  bestRemoval: SingleRemoval | null;
+  onRemoveOne: (remove: SingleRemoval["remove"]) => void;
 }) {
   // Tailor the message to what is actually narrowing the set so the guidance
   // points at the right control instead of always blaming "filters".
@@ -43,6 +47,8 @@ export const EmptyResults = memo(function EmptyResults({
     onRelaxLiveFinder,
     onClearGeography,
     onClearAll,
+    bestRemoval,
+    onRemoveOne,
   });
 
   return (

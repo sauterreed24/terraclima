@@ -4,7 +4,7 @@
  * reader is in an explicit fit or Live Finder path.
  */
 import type { RankingProfile } from "./scoring";
-import type { LiveFitFilters } from "./live-fit";
+import { countLiveFitLimits, type LiveFitFilters } from "./live-fit";
 
 /** Rankings that are explicitly about living comfort / fit screening. */
 export const PLACE_CARD_SCREENING_RANKINGS = new Set<RankingProfile>([
@@ -17,13 +17,7 @@ export const PLACE_CARD_SCREENING_RANKINGS = new Set<RankingProfile>([
 export function liveFitFiltersActive(filters: LiveFitFilters | null | undefined): boolean {
   if (!filters) return false;
   if ((filters.fitPresets?.size ?? 0) > 0) return true;
-  return (
-    filters.maxSummerHighC != null
-    || filters.minWinterLowC != null
-    || filters.minGrowability != null
-    || filters.maxFireRisk != null
-    || filters.maxOverallRisk != null
-  );
+  return countLiveFitLimits(filters) > 0;
 }
 
 export function shouldShowPlaceCardScreeningScores(

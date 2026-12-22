@@ -12,7 +12,7 @@ import { ArrowLeftRight, Calendar, ShieldAlert } from "lucide-react";
 import type { Place } from "../../types";
 import type { BestWindow } from "../../lib/best-months";
 import { formatVisitWindow, pickVisitWindow } from "../../lib/best-months";
-import { LIVE_FIT_PRESETS, type LiveFitAssessment, type LiveFitFilters } from "../../lib/live-fit";
+import { describeUnitFreeLimits, LIVE_FIT_PRESETS, type LiveFitAssessment, type LiveFitFilters } from "../../lib/live-fit";
 import { SCORE_DEFINITIONS, type LivabilityResult } from "../../lib/livability-score";
 import type { PlaceVisualSignature } from "../../lib/place-visual-signature";
 import { fmtTemp, useProse, useUnits, type TempUnit } from "../../lib/units";
@@ -55,6 +55,7 @@ function buildFitContextRead(
     filters?.minGrowability != null ? `growability ≥ ${filters.minGrowability}` : null,
     filters?.maxFireRisk != null ? `fire risk ≤ ${riskLabel(filters.maxFireRisk)}` : null,
     filters?.maxOverallRisk != null ? `overall risk ≤ ${riskLabel(filters.maxOverallRisk)}` : null,
+    ...describeUnitFreeLimits(filters ?? {}).map(limit => limit.text),
   ].filter(Boolean);
 
   const hasLiveFinderSignals = presetLabels.length > 0 || constraints.length > 0;

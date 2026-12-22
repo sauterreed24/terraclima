@@ -12002,6 +12002,7 @@ html[data-theme="dark"] .atlas-filter-dock {
   box-shadow: var(--tc-shadow-elevated);
 }
 
+html[data-theme="dark"] .live-select-row__select,
 html[data-theme="dark"] .rank-menu__select {
   color-scheme: dark;
   border-color: rgba(94, 196, 220, 0.34);
@@ -12013,6 +12014,7 @@ html[data-theme="dark"] .rank-menu__select {
     0 1px 0 rgba(255, 255, 255, 0.08) inset,
     0 12px 28px -20px rgba(0, 0, 0, 0.72);
 }
+html[data-theme="dark"] .live-select-row__select option,
 html[data-theme="dark"] .rank-menu__select option {
   background: var(--tc-surface-elevated);
   color: var(--color-ice);

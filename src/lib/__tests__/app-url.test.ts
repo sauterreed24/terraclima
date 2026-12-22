@@ -39,6 +39,21 @@ describe("parseAppSearch", () => {
       maxOverallRisk: "elevated",
     });
   });
+  it("round-trips the smoke, zone, housing, remoteness and warmer summer limits", () => {
+    const query = "?r=live-fit&sh=32&smoke=low&zone=9&house=35&remote=60";
+    const parsed = parseAppSearch(query);
+    expect(parsed).toEqual({
+      ranking: "live-fit",
+      maxSummerHighC: 32,
+      maxSmokeRisk: "low",
+      minHardinessZone: 9,
+      maxHousingPressure: 35,
+      maxRemoteness: 60,
+    });
+    expect(formatAppRelativeUrl({ view: "explorer", placeId: null, collectionId: null, ...parsed, collectionExists: () => false }))
+      .toBe(`/${query}`);
+    expect(parseAppSearch("?wl=&sh=30&smoke=high&zone=6&house=50&remote=x")).toEqual({});
+  });
   it("ignores unit params from older links: the atlas is US units only", () => {
     expect(parseAppSearch("?temp=C&dist=metric")).toEqual({});
     expect(parseAppSearch("?temp=K&dist=nautical")).toEqual({});

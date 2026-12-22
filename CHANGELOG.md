@@ -23,6 +23,16 @@ All notable changes to Terraclima are tracked here.
 - **The map goes back:** closing a place you opened from a card or search returns the map to where it was, unless you moved it.
 - The Compare summary no longer says “priority score score”, and a trip’s intro stays in inches when shown on the map.
 
+### Goals and Must-haves that mean what they say
+
+- **New must-haves:** Max smoke risk, Hardiness zone (7 to 10 or warmer), Housing pressure, Max remoteness, and summer caps of 84°F and 90°F. A place with no figure for a limit is left out, and the control says so.
+- **Low fire / smoke** now needs both wildfire and smoke at moderate or lower. Before, a low rating on one hid a high rating on the other: Tucson and Thunder Bay passed.
+- **Max overall risk** is usable and honest: Low matches 48 places instead of 1, and Low and Moderate no longer let through a place with a hazard rated high.
+- **Choosing a Goal keeps your country and climate type.** Before, it silently removed them.
+- **When nothing matches,** the app names the one filter to remove and how many places that brings back.
+- **Dark theme:** the must-have menus are readable; they were white text on a white field.
+- **Clearer words:** cards say “Housing pressure 98/100” and “Remoteness 40/100”; the Remote Work goal no longer promises mild winters; places with elevated smoke are no longer described as easy on smoke.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.

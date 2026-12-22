@@ -28,10 +28,10 @@ import {
 } from "./lib/lifestyle-bundles";
 import { explorerResultsPending } from "./lib/explorer-pending";
 import { buildCompareCandidates } from "./lib/compare-workbench";
-import { buildExplorerRecoveryActions } from "./lib/explorer-recovery";
+import { buildExplorerRecoveryActions, findBestSingleRemoval, type SingleRemoval } from "./lib/explorer-recovery";
 import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
 import { pickSurprisePlaceId } from "./lib/surprise-pick";
-import { LIVE_FIT_PRESET_BY_ID, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
+import { LIVE_FIT_PRESET_BY_ID, nullableLiveFitLimits, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
 import { loadHomeBaseId, persistHomeBaseId } from "./lib/home-base";
 import { placeForCompareSlot, projectPlace, projectPool, scenarioMeta } from "./lib/climate-projection";
 import { runScenarioRanking } from "./lib/climate-processor";
@@ -50,7 +50,7 @@ import { buildShortlistPacketCue } from "./lib/shortlist-packet";
 import { buildShortlistReadiness } from "./lib/shortlist-readiness";
 import { buildScenarioReshuffleSummary } from "./lib/scenario-reshuffle";
 import { getPlaceVisualSignature, type PlaceVisualSignature } from "./lib/place-visual-signature";
-import { buildContextStressRows, CONTEXT_SCENARIO_BY_ID, filtersForContextScenario,  type ContextScenarioId, type ContextStressRow } from "./lib/context-scenarios";
+import { buildContextStressRows, clearLiveScenarioFilters, CONTEXT_SCENARIO_BY_ID, filtersForContextScenario,  type ContextScenarioId, type ContextStressRow } from "./lib/context-scenarios";
 import { climateStoryOf, getClimateTourismProfile, type ClimateTourismProfile } from "./lib/climate-tourism";
 import { motionPolicy, prefersReducedMotion, useRichVisualEffects } from "./lib/device-profile";
 import { placeDocumentTitle } from "./lib/site-metadata";
@@ -539,12 +539,7 @@ export default function App() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const hasLiveFitState = (filters.fitPresets?.size ?? 0) > 0 ||
-      filters.maxSummerHighC != null ||
-      filters.minWinterLowC != null ||
-      filters.minGrowability != null ||
-      filters.maxFireRisk != null ||
-      filters.maxOverallRisk != null;
+    const hasLiveFitState = countLiveFinderConstraintSignals(filters) > 0;
     const shouldSuppressPersistedRanking = suppressPersistedRankingInUrl &&
       !rankingExplicitInUrl &&
       !hasLiveFitState;
@@ -565,11 +560,7 @@ export default function App() {
       // The current calendar month is the default and stays out of the URL.
       month: rankingReferenceMonth === calendarMonth ? null : rankingReferenceMonth,
       fitPresets: [...(filters.fitPresets ?? new Set())],
-      maxSummerHighC: filters.maxSummerHighC ?? null,
-      minWinterLowC: filters.minWinterLowC ?? null,
-      minGrowability: filters.minGrowability ?? null,
-      maxFireRisk: filters.maxFireRisk ?? null,
-      maxOverallRisk: filters.maxOverallRisk ?? null,
+      ...nullableLiveFitLimits(filters),
       theme: themePreference === "auto" ? null : themePreference,
       scenario: climateScenario === "now" ? null : climateScenario,
       comparisonLens,
@@ -948,6 +939,10 @@ export default function App() {
     minGrowability: liveFitMinGrowability,
     maxFireRisk: liveFitMaxFireRisk,
     maxOverallRisk: liveFitMaxOverallRisk,
+    maxSmokeRisk,
+    minHardinessZone,
+    maxHousingPressure,
+    maxRemoteness,
   } = deferredFilters;
   const liveFitFilters = useMemo(
     (): LiveFitFilters => pickLiveFitFilters({
@@ -957,6 +952,10 @@ export default function App() {
       minGrowability: liveFitMinGrowability,
       maxFireRisk: liveFitMaxFireRisk,
       maxOverallRisk: liveFitMaxOverallRisk,
+      maxSmokeRisk,
+      minHardinessZone,
+      maxHousingPressure,
+      maxRemoteness,
     }),
     [
       liveFitPresets,
@@ -965,6 +964,10 @@ export default function App() {
       liveFitMinGrowability,
       liveFitMaxFireRisk,
       liveFitMaxOverallRisk,
+      maxSmokeRisk,
+      minHardinessZone,
+      maxHousingPressure,
+      maxRemoteness,
     ],
   );
   // Sources, outlooks and In depth chapters load as soon as a search is entered,
@@ -1053,6 +1056,12 @@ export default function App() {
     }
     return out;
   }, [processor.rows, placesById]);
+  // Zero results: which single filter, removed, brings back the most places.
+  const bestRemoval = useMemo(
+    () => ranked.length === 0 ? findBestSingleRemoval(pool, deferredFilters) : null,
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- searchEpoch: same filters, new search text
+    [ranked.length, pool, deferredFilters, searchEpoch],
+  );
   // Present-day ranking for the scenario reshuffle strip only. At current corpus
   // size (~226) this second pass is cheap (~1 ms); keep it local rather than
   // complicating the climate-processor until the pool grows enough to matter.
@@ -1599,18 +1608,13 @@ export default function App() {
       }
     }
   }, [ranking]);
+  // The pressed button goes away with the empty state, so hand keyboard focus to the list area.
+  const removeOneFilter = useCallback((remove: SingleRemoval["remove"]) => {
+    setFilters(remove);
+    focusMainContentNextFrame();
+  }, [focusMainContentNextFrame]);
   const relaxLiveFinderFilters = useCallback(() => {
-    setFilters(f => {
-      const {
-        maxSummerHighC: _maxSummerHighC,
-        minWinterLowC: _minWinterLowC,
-        minGrowability: _minGrowability,
-        maxFireRisk: _maxFireRisk,
-        maxOverallRisk: _maxOverallRisk,
-        ...rest
-      } = f;
-      return { ...rest, fitPresets: new Set() };
-    });
+    setFilters(clearLiveScenarioFilters);
   }, []);
   const clearGeographyFilters = useCallback(() => {
     setFilters(f => ({ ...f, countries: new Set(), archetypes: new Set() }));
@@ -2020,6 +2024,8 @@ export default function App() {
                   onClearSearch={clearSearch}
                   onRelaxLiveFinder={relaxLiveFinderFilters}
                   onClearGeography={clearGeographyFilters}
+                  bestRemoval={bestRemoval}
+                  onRemoveOne={removeOneFilter}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
                   activeTripRows={activeTripRows}
@@ -2310,6 +2316,8 @@ export default function App() {
                       onClearSearch={clearSearch}
                       onRelaxLiveFinder={relaxLiveFinderFilters}
                       onClearGeography={clearGeographyFilters}
+                      bestRemoval={bestRemoval}
+                      onRemoveOne={removeOneFilter}
                       searchTerm={(filters.search ?? "").trim()}
                     />
                   </div>
@@ -3106,6 +3114,8 @@ const HeroCard = memo(function HeroCard({
   onClearSearch,
   onRelaxLiveFinder,
   onClearGeography,
+  bestRemoval,
+  onRemoveOne,
   activeCollection,
   activeTripTheme,
   activeTripRows,
@@ -3155,6 +3165,8 @@ const HeroCard = memo(function HeroCard({
   onClearSearch: () => void;
   onRelaxLiveFinder: () => void;
   onClearGeography: () => void;
+  bestRemoval: SingleRemoval | null;
+  onRemoveOne: (remove: SingleRemoval["remove"]) => void;
   activeCollection: string | null;
   activeTripTheme: ClimateTripTheme | null;
   activeTripRows: TripRouteRow[];
@@ -3211,13 +3223,7 @@ const HeroCard = memo(function HeroCard({
   const prose = useProse();
   const active = activeCollection ? CURATED_SET_BY_ID[activeCollection] ?? null : null;
   const compareHeroLabel = `Open Compare (${compareCount} ${compareCount === 1 ? "place" : "places"})`;
-  const liveSignalCount = (filters.fitPresets?.size ?? 0) + [
-    filters.maxSummerHighC,
-    filters.minWinterLowC,
-    filters.minGrowability,
-    filters.maxFireRisk,
-    filters.maxOverallRisk,
-  ].filter(v => v != null).length;
+  const liveSignalCount = countLiveFinderConstraintSignals(filters);
   const activeFitBundle = active ? null : LIFESTYLE_BUNDLES.find(bundle => isBundleActive(bundle, ranking, filters)) ?? null;
   const comfortLensActive = !active && ranking === "most-comfortable";
   const comfortLensFullAtlas = comfortLensActive && !hasActiveExplorerFilters(filters);
@@ -3561,6 +3567,8 @@ const HeroCard = memo(function HeroCard({
               onRelaxLiveFinder,
               onClearGeography,
               onClearAll,
+              bestRemoval,
+              onRemoveOne,
             }).map(action => (
               <button
                 key={action.key}

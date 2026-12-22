@@ -94,5 +94,7 @@ describe("theme-tokens", () => {
     expect(styles).toContain('html[data-theme="dark"] .tc-bookmark-chip:focus-visible');
     expect(styles).toContain('html[data-theme="dark"] .tc-bookmark-chip--pinned:hover');
     expect(styles).toContain('html[data-theme="dark"] .tc-bookmark-chip--pinned:focus-visible');
+    // Must-have limits share the dark field: near-white text on their light base field was unreadable.
+    expect(styles).toMatch(/html\[data-theme="dark"\] \.live-select-row__select,\nhtml\[data-theme="dark"\] \.rank-menu__select \{/);
   });
 });
