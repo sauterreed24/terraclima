@@ -17,7 +17,11 @@ import type { AuthoredProfileExtras, PlaceNotes } from "./types";
  */
 export function applyPlaceNotes(place: Place, notes: PlaceNotes | undefined): Place {
   if (!notes) return place;
-  const out: Place = { ...place };
+  // The texts answer for themselves once back, so the build-time clues are dropped.
+  const { textClues: _textClues, ...out }: Place = place;
+  if (notes.immersive !== undefined) out.summaryImmersive = notes.immersive;
+  if (notes.distinct !== undefined) out.whyDistinct = notes.distinct;
+  if (notes.relief !== undefined) out.reliefContext = notes.relief;
   if (notes.risks) {
     const risks = { ...place.risks };
     for (const [key, note] of Object.entries(notes.risks) as Array<[keyof Place["risks"], string]>) {
@@ -37,17 +41,25 @@ export function applyPlaceNotes(place: Place, notes: PlaceNotes | undefined): Pl
       ...(notes.homeGarden !== undefined ? { homeGarden: notes.homeGarden } : {}),
     };
   }
-  if (notes.liveSources !== undefined && place.liveSignals) out.liveSignals = { ...place.liveSignals, sources: notes.liveSources };
-  if (notes.settlementNotes && place.settlementsWithinZone) {
+  if (place.liveSignals && (notes.liveSources !== undefined || notes.livedNote !== undefined)) {
+    out.liveSignals = {
+      ...place.liveSignals,
+      ...(notes.livedNote !== undefined ? { note: notes.livedNote } : {}),
+      ...(notes.liveSources !== undefined ? { sources: notes.liveSources } : {}),
+    };
+  }
+  if ((notes.settlementNotes || notes.settlementPopulations) && place.settlementsWithinZone) {
     out.settlementsWithinZone = place.settlementsWithinZone.map((s, i) => {
-      const note = notes.settlementNotes![i];
-      return note == null ? s : { ...s, note };
+      const note = notes.settlementNotes?.[i];
+      const population = notes.settlementPopulations?.[i];
+      return { ...s, ...(population == null ? {} : { population }), ...(note == null ? {} : { note }) };
     });
   }
-  if (notes.activityNotes && place.thingsToDo) {
+  if ((notes.activityNotes || notes.activitySeasons) && place.thingsToDo) {
     out.thingsToDo = place.thingsToDo.map((a, i) => {
-      const note = notes.activityNotes![i];
-      return note == null ? a : { ...a, note };
+      const note = notes.activityNotes?.[i];
+      const season = notes.activitySeasons?.[i];
+      return { ...a, ...(season == null ? {} : { season }), ...(note == null ? {} : { note }) };
     });
   }
   if (notes.contrastNotes && place.nearbyContrasts) {
@@ -70,8 +82,14 @@ export function placeNotesOf(place: Place): PlaceNotes | undefined {
   if (place.growability?.tricky !== undefined) notes.tricky = place.growability.tricky;
   if (place.growability?.orchard !== undefined) notes.orchard = place.growability.orchard;
   if (place.liveSignals?.sources !== undefined) notes.liveSources = place.liveSignals.sources;
+  if (place.summaryImmersive !== undefined) notes.immersive = place.summaryImmersive;
+  if (place.whyDistinct !== undefined) notes.distinct = place.whyDistinct;
+  if (place.reliefContext !== undefined) notes.relief = place.reliefContext;
+  if (place.liveSignals?.note !== undefined) notes.livedNote = place.liveSignals.note;
   if (place.settlementsWithinZone?.some(s => s.note !== undefined)) notes.settlementNotes = place.settlementsWithinZone.map(s => s.note ?? null);
   if (place.thingsToDo?.some(a => a.note !== undefined)) notes.activityNotes = place.thingsToDo.map(a => a.note ?? null);
+  if (place.settlementsWithinZone?.some(s => s.population !== undefined)) notes.settlementPopulations = place.settlementsWithinZone.map(s => s.population ?? null);
+  if (place.thingsToDo?.some(a => a.season !== undefined)) notes.activitySeasons = place.thingsToDo.map(a => a.season ?? null);
   if (place.nearbyContrasts?.length) notes.contrastNotes = place.nearbyContrasts.map(c => c.note);
   return Object.keys(notes).length ? notes : undefined;
 }

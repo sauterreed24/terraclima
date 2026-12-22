@@ -72,6 +72,7 @@ import {
   summerDiurnalC,
 } from "./climate-metrics";
 import { countLivedSourceEvidence } from "./lived-sources";
+import { placeTextClues } from "./place-text-clues";
 import { dominantPlaceFeelDrag, placeFeelScore } from "./place-feel";
 import { toFixedClean } from "./units";
 
@@ -747,7 +748,7 @@ export function livedRealityCoverage(p: Place): LivedRealityCoverage {
   const access = ls.accessRemotenessIndex ?? ls.accessFriction ?? ls.hospitalRouteMinutes;
   const axes = [housing, access].filter(v => v != null).length;
   const sourceCount = ls.sources ? countLivedSourceEvidence(ls.sources) : (p.livedSourceCount ?? 0);
-  if (axes >= 2 && sourceCount > 0 && ls.note?.trim()) {
+  if (axes >= 2 && sourceCount > 0 && placeTextClues(p).livedNote) {
     return { axes, sourceCount, confidence: "source-backed" };
   }
   return { axes, sourceCount, confidence: "partial" };

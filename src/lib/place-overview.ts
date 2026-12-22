@@ -632,7 +632,7 @@ function enrichImmersive(place: Place, base: string): string {
     extra.push(next);
   };
 
-  const why = firstSentence(place.whyDistinct);
+  const why = firstSentence(place.whyDistinct ?? "");
   if (why.length > 72 && /[a-z]\s+[a-z]/i.test(why) && !why.includes(";")) add(why);
   if (wordCount(extra.join(" ")) < 80) add(landUseParagraph(place, { allowCrops: false }));
   if (wordCount(extra.join(" ")) < 85) {
@@ -734,7 +734,7 @@ function deriveContrastItems(place: Place): PlaceContrastItem[] {
       push(c.label, c.note);
     }
   }
-  if (items.length === 0) {
+  if (items.length === 0 && place.reliefContext) {
     push(
       "The surrounding country",
       `${place.reliefContext.replace(/\.$/, "")} — that difference from the surrounding country is why this place belongs in the atlas.`,
@@ -765,7 +765,7 @@ function deepHistoryParagraphs(place: Place): string[] {
     .filter(row => row.score > 0)
     .sort((a, b) => b.score - a.score);
 
-  const whyHead = firstSentence(place.whyDistinct).slice(0, 48).toLowerCase();
+  const whyHead = firstSentence(place.whyDistinct ?? "").slice(0, 48).toLowerCase();
   const out: string[] = [];
   for (const row of ranked) {
     for (const para of row.sec.paragraphs) {
@@ -821,9 +821,11 @@ function historicActivityParagraph(place: Place): string | null {
 }
 
 function landscapeHistoryLead(place: Place): string {
-  const relief = place.reliefContext.replace(/\.$/, "");
+  const relief = (place.reliefContext ?? "").replace(/\.$/, "");
   const center = namedCenter(place);
   const country = countryPhrase(place);
+  // The relief sentence loads with the profile file; without it (a failed download) the place still has a lead.
+  if (!relief) return `${center} sits in ${place.region}, ${country}.`;
   return hashPick(place.id, [
       `${place.name} sits in ${place.region}, ${country}, on this ground: ${relief}.`,
       `${center} grew up where the land does this: ${relief}.`,
@@ -937,7 +939,7 @@ export function composePlaceExperience(place: Place): PlaceExperienceReading {
   const authoredHistory = Boolean(authoredHistoryParagraphs(place));
   const overlayHistory = Boolean(overlayHistoryParagraphs(place));
   const historyParagraphs = deriveHistoryParagraphs(place);
-  const immersiveBase = overlay?.immersive?.trim() || place.summaryImmersive;
+  const immersiveBase = overlay?.immersive?.trim() || (place.summaryImmersive ?? "");
 
   const result: PlaceExperienceReading = {
     lede: dequote(place.summaryShort),
@@ -948,7 +950,7 @@ export function composePlaceExperience(place: Place): PlaceExperienceReading {
     residentFit: overlay?.residentFit?.trim() || (authoredResident ?? deriveResidentFit(place)),
     wouldNotFit: place.whoMightNot,
     texture: authoredTexture ?? deriveTexture(place),
-    whyDifferent: authoredWhy || overlayWhy || place.whyDistinct,
+    whyDifferent: authoredWhy || overlayWhy || (place.whyDistinct ?? ""),
     whyDrivers: deriveWhyDrivers(place),
     contrastItems: deriveContrastItems(place),
     historyParagraphs,

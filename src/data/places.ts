@@ -11,8 +11,9 @@ import housingPressureJson from "./generated/research/housing-pressure-by-id.jso
 import usHousingJson from "./generated/research/us-housing-by-id.json";
 // One file per place lives in data/corpus/places; `npm run corpus:build` writes
 // these per-country lists (everything the atlas list, map, rankings and search
-// tiers need). Experience copy, sources and In depth chapters are profile-only
-// and load with a profile (src/data/profile-extras).
+// tiers need before the deferred text arrives). Experience copy, sources, In depth
+// chapters and the long texts (`summaryImmersive`, `whyDistinct`, `reliefContext`)
+// load with a profile (src/data/profile-extras).
 import atlasUsaJson from "./generated/corpus/atlas-usa.json";
 import atlasCanadaJson from "./generated/corpus/atlas-canada.json";
 import atlasMexicoJson from "./generated/corpus/atlas-mexico.json";
@@ -241,13 +242,17 @@ function searchField(parts: readonly string[]): string {
 interface DeferredSearchProse {
   experience: readonly string[];
   chapters: readonly string[];
-  /** One-line notes of settlements, things to do and nearby contrasts, index by index (round 19). */
+  /** One-line notes (index by index, round 19) and the long texts (round 31). */
   notes?: DeferredSearchNotes;
 }
 export interface DeferredSearchNotes {
   settlement?: readonly (string | null)[];
   activity?: readonly (string | null)[];
   contrast?: readonly string[];
+  /** `summaryImmersive`, `whyDistinct` and `reliefContext`: each joins the tier it has always had. */
+  immersive?: string;
+  distinct?: string;
+  relief?: string;
 }
 const DEFERRED_SEARCH_PROSE = new Map<string, DeferredSearchProse>();
 let deferredProseVersion = 0;
@@ -261,7 +266,10 @@ export function addDeferredSearchProse(
   chapters: readonly string[],
   notes?: DeferredSearchNotes,
 ): void {
-  const hasNotes = Boolean(notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length);
+  const hasNotes = Boolean(
+    notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length
+    || notes?.immersive || notes?.distinct || notes?.relief,
+  );
   if ((experience.length === 0 && chapters.length === 0 && !hasNotes) || DEFERRED_SEARCH_PROSE.has(id)) return;
   DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, ...(hasNotes ? { notes } : {}) });
   deferredProseVersion++;
@@ -316,10 +324,10 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       place.biome,
       place.koppen,
     ]),
-    headline: searchField([place.summaryShort ?? "", place.whyDistinct]),
-    summary: normalizeSearchText(place.summaryImmersive),
+    headline: searchField([place.summaryShort ?? "", place.whyDistinct ?? deferred?.notes?.distinct ?? ""]),
+    summary: normalizeSearchText(place.summaryImmersive ?? deferred?.notes?.immersive ?? ""),
     prose: searchField([
-      place.reliefContext,
+      place.reliefContext ?? deferred?.notes?.relief ?? "",
       ...place.relocationFit,
       ...place.travelFit,
       place.whoWouldLove,

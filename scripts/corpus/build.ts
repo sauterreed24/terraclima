@@ -3,6 +3,7 @@
  *
  *   data/corpus/places/<id>.json   everything authored about one place
  *   data/corpus/order.json         atlas order per country
+ *   data/corpus/groups.json        places moved to another download group (overrides a file's "group")
  *
  *   npm run corpus:build           (after editing or adding a place file)
  *
@@ -20,6 +21,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { fileURLToPath } from "node:url";
 import { countLivedSourceEvidence } from "../../src/lib/lived-sources";
 import { growabilityCluesFrom } from "../../src/lib/growability-clues";
+import { fitQuotesLivedNote, placeTextCluesFrom } from "../../src/lib/place-text-clues";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const SRC = `${ROOT}data/corpus/places/`;
@@ -69,11 +71,27 @@ for (const [country, ids] of Object.entries(order)) {
 }
 for (const id of byId.keys()) if (!ordered.has(id)) fail(`${id} is not listed in data/corpus/order.json`);
 
+/**
+ * Download groups. A place's own file names its group; `groups.json` ({ group: [place ids] }) overrides it,
+ * so a group that has grown too big to download with one profile can be split without touching place files.
+ */
+const groupOverrides = new Map<string, string>();
+const groupsPath = `${ROOT}data/corpus/groups.json`;
+if (existsSync(groupsPath)) {
+  for (const [group, ids] of Object.entries(JSON.parse(readFileSync(groupsPath, "utf8")) as Record<string, string[]>)) {
+    for (const id of ids) {
+      if (!byId.has(id)) fail(`groups.json lists ${id}, which has no place file`);
+      if (groupOverrides.has(id)) fail(`groups.json lists ${id} twice`);
+      groupOverrides.set(id, group);
+    }
+  }
+}
+
 const groupOrder: string[] = [];
 const groupIds = new Map<string, string[]>();
 for (const country of ["usa", "canada", "mexico"] as const) {
   for (const id of order[country]) {
-    const group = byId.get(id)!.group;
+    const group = groupOverrides.get(id) ?? byId.get(id)!.group;
     if (!new RegExp(`^${country}-\\d+$`).test(group)) fail(`${id}: group "${group}" must look like ${country}-N`);
     if (!groupIds.has(group)) { groupIds.set(group, []); groupOrder.push(group); }
     groupIds.get(group)!.push(id);
@@ -87,14 +105,34 @@ mkdirSync(OUT, { recursive: true });
 const write = (name: string, value: unknown) => writeFileSync(OUT + name, `${JSON.stringify(value)}\n`);
 
 /**
- * Risk notes, soil notes, the home-garden note and the housing source list are read only by the profile, Climate Trips
+ * The long texts, risk notes, soil notes, the home-garden note and the housing source list are read only by the profile, Climate Trips
  * and exports, so they travel with the profile fields (`PlaceNotes`), not in the first-load atlas
  * file. The source count stays, for the livability and place-feel scores.
  */
 type AnyJson = Record<string, any>;
+const researchById = (name: string) =>
+  (JSON.parse(readFileSync(`${ROOT}src/data/generated/research/${name}`, "utf8")) as { byId: Record<string, any> }).byId;
+const CENSUS_HOUSING = researchById("us-housing-by-id.json");
+const HOUSING_PRESSURE = researchById("housing-pressure-by-id.json");
+/** The housing index the app shows (`applyLivedIndicators` in src/data/places.ts). */
+const housingPressure = (place: AnyJson): number | undefined =>
+  CENSUS_HOUSING[place.id]?.index ?? HOUSING_PRESSURE[place.id] ?? place.liveSignals.housingPressureIndex ?? place.liveSignals.costPressure;
 function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | undefined } {
   const atlas: AnyJson = { ...place };
   const notes: AnyJson = {};
+  // The long texts load with the profile and join search when their group arrives (round 31); first load
+  // keeps the few answers its scores read from them.
+  atlas.textClues = placeTextCluesFrom(place as never);
+  for (const [field, key] of [["summaryImmersive", "immersive"], ["whyDistinct", "distinct"], ["reliefContext", "relief"]] as const) {
+    if (place[field] === undefined) continue;
+    notes[key] = place[field];
+    delete atlas[field];
+  }
+  if (place.liveSignals?.note !== undefined && !fitQuotesLivedNote(housingPressure(place), place.liveSignals.accessRemotenessIndex ?? place.liveSignals.accessFriction)) {
+    const { note, ...liveSignals } = place.liveSignals;
+    atlas.liveSignals = liveSignals;
+    notes.livedNote = note;
+  }
   const risks: AnyJson = {};
   atlas.risks = Object.fromEntries(Object.entries(place.risks as AnyJson).map(([key, risk]) => {
     const { note, ...rest } = risk as AnyJson;
@@ -119,21 +157,25 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
     if (orchard !== undefined) notes.orchard = orchard;
   }
   if (place.liveSignals?.sources !== undefined) {
-    const { sources, ...liveSignals } = place.liveSignals;
+    const { sources, ...liveSignals } = atlas.liveSignals;
     atlas.liveSignals = liveSignals;
     // Counted as the livability score counts them (entries with neither a label nor a safe link drop out).
     atlas.livedSourceCount = countLivedSourceEvidence(sources);
     notes.liveSources = sources;
   }
-  // One-line notes of settlements, things to do and nearby contrasts: the lists stay (counts, chips,
-  // names for search); the notes load with the profile and join search when their group arrives.
-  if (Array.isArray(place.settlementsWithinZone) && place.settlementsWithinZone.some((s: AnyJson) => s.note !== undefined)) {
-    notes.settlementNotes = place.settlementsWithinZone.map((s: AnyJson) => s.note ?? null);
-    atlas.settlementsWithinZone = place.settlementsWithinZone.map(({ note: _note, ...rest }: AnyJson) => rest);
+  // Notes of settlements, things to do and nearby contrasts, settlement populations and activity seasons:
+  // the lists stay (counts, chips, names for search); the rest loads with the profile, and the notes join
+  // search when their group arrives.
+  const column = (list: AnyJson[], field: string) => (list.some(x => x[field] !== undefined) ? list.map(x => x[field] ?? null) : undefined);
+  if (Array.isArray(place.settlementsWithinZone)) {
+    notes.settlementNotes = column(place.settlementsWithinZone, "note");
+    notes.settlementPopulations = column(place.settlementsWithinZone, "population");
+    atlas.settlementsWithinZone = place.settlementsWithinZone.map(({ note: _note, population: _population, ...rest }: AnyJson) => rest);
   }
-  if (Array.isArray(place.thingsToDo) && place.thingsToDo.some((a: AnyJson) => a.note !== undefined)) {
-    notes.activityNotes = place.thingsToDo.map((a: AnyJson) => a.note ?? null);
-    atlas.thingsToDo = place.thingsToDo.map(({ note: _note, ...rest }: AnyJson) => rest);
+  if (Array.isArray(place.thingsToDo)) {
+    notes.activityNotes = column(place.thingsToDo, "note");
+    notes.activitySeasons = column(place.thingsToDo, "season");
+    atlas.thingsToDo = place.thingsToDo.map(({ note: _note, season: _season, ...rest }: AnyJson) => rest);
   }
   if (Array.isArray(place.nearbyContrasts) && place.nearbyContrasts.length) {
     notes.contrastNotes = place.nearbyContrasts.map((c: AnyJson) => c.note);
