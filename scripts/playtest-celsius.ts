@@ -230,6 +230,16 @@ for (const p of PLACES) {
 // which are shown as written (round 22, Codex review of Felton).
 let bareDegrees = 0;
 let imperialInText = 0;
+// Conversion faults seen in a review of every converted sentence: a year taken for a length
+// ("9.4 in on 2 January 79"), a number split at its comma ("1,7 in"), a metric unit nobody converts.
+let lostYears = 0;
+let splitNumbers = 0;
+let metricLeft = 0;
+const DATED_YEAR = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|in|since|during) ((?:1[5-9]|20)\d\d)(?![\d,.]*\d|\+?[\s-]?(?:[ckm]?m\b|ha\b|(?:kilo|centi|milli)?met(?:er|re)|hectare|square|vertical))/gi;
+const SPLIT_NUMBER = /\d,\d{1,2}(?:\.\d+)?\s?(?:in|inch(?:es)?|ft|feet|mi|miles?|mph|°F)\b/;
+const METRIC_LEFT = /(?<![A-Za-z])(?:km|mm|cm|kg|kph)\b|\bm\/s\b|(?:\d|[mb]illion) ?ha\b|[²³]|\b(?:[Kk]ilo|[Cc]enti|[Mm]illi)met(?:er|re)s?\b|\b[Mm]etres?\b|\b[Hh]ectares?\b|\b[Tt]onnes?\b|\b[Ll]it(?:er|re)s?\b/;
+// Air quality is quoted in µg/m³, a road marker is a name, and a note may say how a figure was converted.
+const METRIC_ALLOWED = /[µμ]g\/m³|\bat km \d+|\bkilometre \d+ of Highway|\binches to cm\b/gi;
 const IMPERIAL = /°F|\b\d[\d,.]*\s?(?:ft|feet|miles?|inches|gallons?)\b|\bacre-?f(?:ee|oo)t\b/i;
 {
   const { readdirSync, readFileSync } = await import("node:fs");
@@ -248,8 +258,18 @@ const IMPERIAL = /°F|\b\d[\d,.]*\s?(?:ft|feet|miles?|inches|gallons?)\b|\bacre-
     const strings: Array<[string, string]> = [];
     walk(JSON.parse(readFileSync(`data/corpus/places/${file}`, "utf8")), file.replace(/\.json$/, ""), strings);
     for (const [where, text] of strings) {
-      const m = BARE.exec(text);
+      // Labels and addresses of sources are shown as written, a headline's "2 to 4 degrees" included.
+      const asWritten = /\.(?:label|url)$/.test(where);
+      const m = asWritten ? null : BARE.exec(text);
       if (m) { bareDegrees++; console.log(`BARE-DEGREES ${where}: …${text.slice(Math.max(0, m.index - 60), m.index + 50)}…`); }
+      const shown = localizeProse(text, "F", "imperial");
+      for (const [, year] of text.matchAll(DATED_YEAR)) {
+        if (shown.split(year!).length < text.split(year!).length) { lostYears++; console.log(`LOST-YEAR ${where} ${year}: ${shown.slice(0, 220)}`); break; }
+      }
+      const split = SPLIT_NUMBER.exec(shown);
+      if (split) { splitNumbers++; console.log(`SPLIT-NUMBER ${where}: …${shown.slice(Math.max(0, split.index - 60), split.index + 40)}…`); }
+      const left = asWritten ? null : METRIC_LEFT.exec(shown.replace(METRIC_ALLOWED, ""));
+      if (left) { metricLeft++; console.log(`METRIC-LEFT ${where}: …${left[0]}… ${shown.slice(0, 220)}`); }
       // Place text is metric only; the app converts. An imperial figure beside a metric one shows twice
       // (or, for a °F difference, as a wrong absolute) in Fahrenheit mode (round 25).
       if (!/\.(?:hero|citations)\b/.test(where)) {
@@ -265,6 +285,9 @@ console.log(
     `imperial-distance: ${metricLeaks === 0 ? "OK" : "FAIL"} ${metricLeaks} leak${metricLeaks === 1 ? "" : "s"} · ` +
     `C-mode: ${mismatches === 0 ? "OK" : "FAIL"} ${mismatches} mismatch${mismatches === 1 ? "" : "es"} · ` +
     `bare-degrees: ${bareDegrees === 0 ? "OK" : "FAIL"} ${bareDegrees} · ` +
-    `imperial-in-text: ${imperialInText === 0 ? "OK" : "FAIL"} ${imperialInText}`,
+    `imperial-in-text: ${imperialInText === 0 ? "OK" : "FAIL"} ${imperialInText} · ` +
+    `lost-years: ${lostYears === 0 ? "OK" : "FAIL"} ${lostYears} · ` +
+    `split-numbers: ${splitNumbers === 0 ? "OK" : "FAIL"} ${splitNumbers} · ` +
+    `metric-left: ${metricLeft === 0 ? "OK" : "FAIL"} ${metricLeft}`,
 );
-process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 || bareDegrees > 0 || imperialInText > 0 ? 1 : 0);
+process.exit(leaks > 0 || metricLeaks > 0 || mismatches > 0 || bareDegrees > 0 || imperialInText > 0 || lostYears > 0 || splitNumbers > 0 || metricLeft > 0 ? 1 : 0);

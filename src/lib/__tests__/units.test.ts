@@ -204,7 +204,8 @@ describe("localizeProse — distances", () => {
     expect(f("2.83 m, just past the 2.80 m of 6 March 1962")).toBe("9.3 ft, just past the 9.2 ft of 6 March 1962");
     expect(f("a base about 300 by 315 m")).toBe("a base about 984 by 1,033 ft");
     expect(f("in 2018 and 50 mm in 2019")).toBe("in 2018 and 2 inches in 2019");
-    expect(f("winds of 5 m/s over 20 m² for $5 m")).toBe("winds of 5 m/s over 20 m² for $5 m");
+    // Metres per second and square metres once stayed metric; only the money must.
+    expect(f("winds of 5 m/s over 20 m² for $5 m")).toBe("winds of 11 mph over 220 square feet for $5 m");
   });
 
   it("converts kilometres in a clearly distance context", () => {
@@ -627,4 +628,143 @@ describe("localizeProse: small figures keep enough digits (round 31)", () => {
   ])("%s", (c, f) => {
     expect(localizeProse(c, "F", "imperial")).toBe(f);
   });
+});
+
+// Each pair is a sentence (or part of one) from the atlas; the wrong reading is in the group's comment.
+describe("localizeProse: faults found by reading every converted sentence", () => {
+  const check = (name: string, pairs: Array<[string, string]>) =>
+    describe(name, () => {
+      it.each(pairs)("%s", (source, shown) => {
+        expect(localizeProse(source, "F", "imperial")).toBe(shown);
+        expect(localizeProse(source, "C", "metric")).toBe(source);
+      });
+    });
+
+  // "on 2 January 79 and 9 in", "10 January 3675 to −18°F"
+  check("a year is not a length, a speed or a temperature", [
+    ["measured 240 mm on 2 January 2008 and 230 mm on 20 October 2013", "measured 9.4 in on 2 January 2008 and 9.1 in on 20 October 2013"],
+    ["fell from 3 °C on 10 January 2024 to −27.5 °C on 13 January", "fell from 37°F on 10 January 2024 to −17°F on 13 January"],
+    ["over 130 km/h in November 2014 and 188 km/h at Clark", "over 81 mph in November 2014 and 117 mph at Clark"],
+    ["about 320 mm in 2002 and 2020 to 1,045 mm in 2005", "about 13 inches in 2002 and 2020 to 41 inches in 2005"],
+    ["436 mm a year for 1996–2025 and 388 mm for 1991–2020", "17 in a year for 1996–2025 and 15 in for 1991–2020"],
+    ["between 1500 and 2500 m", "between 4,900 and 8,200 ft"],
+    ["from 1500 to 2500 m", "from 4,900 to 8,200 ft"],
+  ]);
+
+  // "1,7 in a year"
+  check("a thousands comma and a decimal stay one number", [
+    ["1,178.5 mm a year", "46 in a year"],
+    ["2,811.6 mm of rain, 1,234.5 km away", "111 in of rain, 767 mi away"],
+  ]);
+
+  // "from 41°F down to −7°F", "a cool 29°F summer afternoon"
+  check("down to, up to and an adjective before the figure", [
+    ["January runs from about 5 °C down to −4 °C.", "January runs from about 41°F down to 25°F."],
+    ["the summer rains bring them down to about 27 °C", "the summer rains bring them down to about 81°F"],
+    ["Dry, bright and increasingly warm, up to about 27 °C in May.", "Dry, bright and increasingly warm, up to about 81°F in May."],
+    ["who like a cool 16 °C summer afternoon", "who like a cool 61°F summer afternoon"],
+    ["nights commonly about 3–4 °C colder, up to about 6 °C.", "nights commonly about 5–7°F colder, up to about 11°F."],
+    ["can cut sea-surface temperature by up to 5 °C in days", "can cut sea-surface temperature by up to 9°F in days"],
+    ["Their January nights are up to 1.2 °C warmer.", "Their January nights are up to 2.2°F warmer."],
+    ["nights cool about 15 °C below the afternoon high", "nights cool about 27°F below the afternoon high"],
+  ]);
+
+  // "September afternoons near 38°F make it warmer than June"
+  check("a comparative about something else leaves a reading alone", [
+    ["September afternoons near 21 °C make it warmer than June.", "September afternoons near 70°F make it warmer than June."],
+    ["May afternoons stay near 25 °C above a much hotter plain.", "May afternoons stay near 77°F above a much hotter plain."],
+    ["August afternoons near 25 °C are warmer than the open coast", "August afternoons near 77°F are warmer than the open coast"],
+    ["January mean of −25.5 °C is about 2.5 °C colder than Thompson’s", "January mean of −14°F is about 5°F colder than Thompson’s"],
+    ["recorded lows of −12.5 °C and −17.5 °C are far colder", "recorded lows of 10°F and 1°F are far colder"],
+    ["averaged 24 °C here and 26.5 °C at the dam above the city", "averaged 75°F here and 80°F at the dam above the city"],
+    ["with about 12 °C between the average afternoon of the coldest month and that of the warmest", "with about 22°F between the average afternoon of the coldest month and that of the warmest"],
+  ]);
+
+  // "the gap shrinks to about 43°F", "warming at about 34 to 37°F"
+  check("gaps, swings and amounts of warming are differences", [
+    ["In winter the gap shrinks to about 6 °C.", "In winter the gap shrinks to about 11°F."],
+    ["By July the gap has narrowed to about 1.9 °C.", "By July the gap has narrowed to about 3°F."],
+    ["the daily swing in winter is about 19 °C", "the daily swing in winter is about 34°F"],
+    ["a difference of well under 1 °C in the mean", "a difference of well under 2°F in the mean"],
+    ["put Mexico’s warming at about 1.1 to 3.0 °C by 2060", "put Mexico’s warming at about 2 to 5°F by 2060"],
+    ["put warming at 1.1 °C to 3.0 °C by 2060", "put warming at 2°F to 5°F by 2060"],
+    ["Minnesota warmed by between about 0.6 °C and 1.7 °C", "Minnesota warmed by between about 1.1°F and 3°F"],
+    ["warmed by between 0.6 and 1.7 °C", "warmed by between 1 and 3°F"],
+    ["puts the rise at Inuvik at 2.3 °C", "puts the rise at Inuvik at 4°F"],
+    ["rose 1.7 °C on average between 1948 and 2016, and winters rose more, 3.3 °C.", "rose 3°F on average between 1948 and 2016, and winters rose more, 6°F."],
+    ["winters warmed about 3.3 °C between 1948 and 2016 and summers about 1.5 °C.", "winters warmed about 6°F between 1948 and 2016 and summers about 2.7°F."],
+    ["Rose about 2.5 °C between 1979 and 2007, against about 1.5 °C in the surrounding air.", "Rose about 5°F between 1979 and 2007, against about 2.7°F in the surrounding air."],
+    ["about 1.2 to 1.4 °C of extra warmth", "about 2 to 3°F of extra warmth"],
+    ["the station’s nights fell about 3 °C after 2000", "the station’s nights fell about 5°F after 2000"],
+    ["The raw 1 km grid ran 2–4 °C too warm at night", "The raw 0.6 mi grid ran 4–7°F too warm at night"],
+    ["turned about 3 °C too warm by day and 2 °C by night", "turned about 5°F too warm by day and 4°F by night"],
+    ["the airport fell to −27.8 °C", "the airport fell to −18°F"],
+    ["the valley floor swings from about −28 °C to about 23 °C", "the valley floor swings from about −18°F to about 73°F"],
+  ]);
+
+  // "1,970 growing degree days …, compared with 1,077 at Emerson"
+  check("every total in a growing-degree-day comparison converts", [
+    ["about 1,096 growing degree days above 10 °C, compared with 1,077 at Emerson, 1,026 at Portage la Prairie, 1,016 at Winnipeg and 845 at Brandon.", "about 1,970 growing degree days above 50°F, compared with 1,940 at Emerson, 1,850 at Portage la Prairie, 1,830 at Winnipeg and 1,520 at Brandon."],
+    ["only about 16 growing degree days a year (base 10 °C) in the grid record, and about 31 at the airport", "only about 30 growing degree days a year (base 50°F) in the grid record, and about 60 at the airport"],
+    ["about 900 growing degree-days above 10°C and about 164 frost-free days", "about 1,620 growing degree-days above 50°F and about 164 frost-free days"],
+  ]);
+
+  // "12 mi³ of water", "4–6 m³/s", "two to 4 centimetres"
+  check("volumes, flows, floor areas, speeds and unit words convert", [
+    ["a store of 19 km³ of water", "a store of 4.6 cubic miles of water"],
+    ["about 64 cubic kilometres of some of the purest water", "about 15 cubic miles of some of the purest water"],
+    ["usually carries 4–6 m³/s, ran above 140 m³/s", "usually carries 140–210 cubic feet per second, ran above 4,900 cubic feet per second"],
+    ["a flow of about 21,200 m³ per second", "a flow of about 749,000 cubic feet per second"],
+    ["dropped about 99,000 m³ of sediment into Reeder Reservoir", "dropped about 129,000 cubic yards of sediment into Reeder Reservoir"],
+    ["uses up to about 38,000 m³ of water a day", "uses up to about 10 million gallons of water a day"],
+    ["about 490 million m³ of water", "about 129 billion gallons of water"],
+    ["about 2,000 m² of floor space", "about 22,000 square feet of floor space"],
+    ["about 2.5 m/s at night to about 8 m/s", "about 6 mph at night to about 18 mph"],
+    ["2.84 million ha, and three million hectares", "7 million acres, and 7.4 million acres"],
+    ["only about half a hectare lies inside", "only about an acre lies inside"],
+    ["about 0.4 people per km²", "about 1 person per square mile"],
+    ["drops by about 15 mm for every kilometre east", "drops by about 1 in for every mile east"],
+    ["heavier with every kilometre up the valleys", "heavier with every mile up the valleys"],
+    ["about two to three metres of peat", "about 7 to 10 feet of peat"],
+    ["two to four centimetres across", "0.8 to 1.6 inches across"],
+    ["8 km inland, another metre of rain", "5 mi inland, another three feet of rain"],
+    ["only a centimetre or two is left", "only an inch or less is left"],
+    ["stand only metres above the sea", "stand only yards above the sea"],
+    ["roughly a dozen kilometres to the northeast", "roughly 7.5 miles to the northeast"],
+    ["617.8 µg/m³ of fine particles; the county’s water-meter list; a court ordered meters on its wells", "617.8 µg/m³ of fine particles; the county’s water-meter list; a court ordered meters on its wells"],
+  ]);
+
+  // "logged 229, 432, 332, 10 and 12 inches", "at 21.0 and 71°F"
+  check("figures sharing one unit all convert", [
+    ["logged 229, 432, 332, 246 and 310 mm in 2020 to 2024", "logged 9, 17, 13, 10 and 12 inches in 2020 to 2024"],
+    ["24.0, 96.0 and 37.6 mm of rain on 4, 5 and 6 December", "0.9, 3.8 and 1.5 in of rain on 4, 5 and 6 December"],
+    ["much alike, at 21.0 and 21.4 °C", "much alike, at 70 and 71°F"],
+    ["−23.3 °C at 15:00 and 2.2 °C at 16:00", "−10°F at 15:00 and 36°F at 16:00"],
+    ["July 12.7 to 28.5 °C", "July 55 to 83°F"],
+  ]);
+
+  // 60 mm as "2 in", 90 mm as "4 in"
+  check("a round figure keeps a decimal when a whole inch would be far off", [
+    ["60 mm in November", "2.4 inches in November"],
+    ["less than 90 mm", "less than 3.5 in"],
+    ["100 mm, 200 mm and 10 km", "4 in, 8 in and 6 mi"],
+    ["0.1 mm of rain", "0.004 in of rain"],
+  ]);
+
+  // "80 mph (about 81 mph)"
+  check("a metric aside after a US figure is dropped", [
+    ["gusts over 80 mph (about 130 km/h) in the Cody area", "gusts over 80 mph in the Cody area"],
+    ["one to four feet (0.3–1.2 m) higher", "one to four feet higher"],
+    ["over nine inches (about 23 cm) since 1935", "over nine inches since 1935"],
+    ["a gap wind of about 25 m/s (about 90 km/h)", "a gap wind of about 56 mph"],
+    ["Tunnel Mountain (1,690 m) rises", "Tunnel Mountain (5,545 ft) rises"],
+  ]);
+
+  // "50°F on the grid, just short of the 50°F that would make it Dfb"
+  check("two readings compared in one sentence do not print alike", [
+    ["averages 22.1 °C, just above the 22 °C line.", "averages 71.8°F, just above the 71.6°F line."],
+    ["July afternoons average 25.6 °C, a shade below Winnipeg airport’s 25.8 °C.", "July afternoons average 78.1°F, a shade below Winnipeg airport’s 78.4°F."],
+    ["near 22 °C in June. Later it is 22.1 °C.", "near 72°F in June. Later it is 72°F."],
+    ["afternoons 1.5 °C cooler and nights 1.8 °C milder", "afternoons 2.7°F cooler and nights 3°F milder"],
+  ]);
 });
