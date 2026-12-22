@@ -269,6 +269,7 @@ npm run climate:data:verify
 npm run corpus:research:verify
 npm run corpus:voice:check
 npm run corpus:consistency:check
+npm run corpus:cross:check
 npm run build
 npm run check:performance-budget
 ```

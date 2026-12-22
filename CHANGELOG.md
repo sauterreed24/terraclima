@@ -4,6 +4,36 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Every place finished
+
+- **All 275 places are at full depth:** 187 in the United States, 44 in Canada and 44 in Mexico. Each has what makes its climate different, its risks with sources, season-by-season weather, the 2050 outlook, history, things to do, housing and access notes, and nearby contrasts. Before this release 127 places were at that depth.
+- **Checked more than once:** one pass wrote each place from opened sources, a second checked it claim by claim, a third audited samples, and a last pass rechecked the places again. The last pass still found mistakes in about 8 to 12 statements in 100 in the later batches, and all of them are fixed. Each profile lists what was corrected and what stays uncertain.
+- **Points moved to where people live:** Mount Charleston, Norfolk (Connecticut) and Palenque now sit at their town or village, with climate figures for that spot. Revelstoke is now labelled “Revelstoke (Columbia Mountains)”.
+
+### Climate records corrected in Mexico and Canada
+
+- **Rain that was missing:** the public files for many Mexican weather stations stop around 2012, and the climate grid that reads them then showed far too little rain. Records for 47 places are now corrected with full station data. Xilitla goes from about 1,517 to 2,571 mm of rain a year, Cuernavaca from 972 to 1,413, Monterrey from 475 to 710 and Morelia from 651 to 839.
+- **Too wet or too dry in Canada:** Haida Gwaii (2,025 to 1,427 mm), the Sunshine Coast (1,330 to 1,078), Atlin (457 to 372) and Churchill (348 to 454) now follow their stations.
+- **Humidity in the Mexican highlands:** twelve places read 20–30% because no humidity correction had been made; they have one now.
+- **Climate types follow:** Morelia and Guanajuato are Cwa, Xilitla is Am, Xalapa is Cfb, Atlin is Dfc and the Sunshine Coast is Csb. Texts, comparisons and collections now use the corrected figures.
+- **Said when unsure:** Puerto Escondido, Real de Catorce, Creel and Qualicum have no station good enough to correct them, so they are marked low confidence. A large rainfall correction now means moderate confidence, not high.
+- **Snowfall charts** use official station averages at more places.
+
+### Canadian hardiness zones, and zones that name their scale
+
+- **The official zone for every Canadian place,** from the federal 1991–2020 map. 22 changed: Tofino is 7b, Kelowna 7a and Churchill 0b. Canada’s scale differs from the US one, so these zones say “(Canadian scale)” wherever they appear.
+- **Searching a zone:** “zone 8b” finds places in both countries, “USDA zone 8b” only places on the US scale, and “Canadian zone 8b” only Canadian ones.
+
+### Units: every figure converted, and read in context
+
+- **Nothing left in metric:** heights in metres, growing degree days, river flows, volumes and areas now convert everywhere.
+- **Readings and differences:** every one of the 7,225 sentences with a temperature was read by a reviewer, and the 29 slips found are fixed. Years are no longer mistaken for lengths, and lists such as “229, 432 and 332 mm” convert as a whole.
+
+### Search: towns inside a place’s area
+
+- **Small towns lead to their place:** searching for a town with its state now finds the right place first for all 969 towns listed in the profiles, and for 887 of the 893 distinct town names on their own. Half-typed names such as “suttons ba” no longer come up empty.
+- **“Mount Desert Island” and “Acadia”** lead to Bar Harbor.
+
 ### Comfort, months and confidence figures that match the place
 
 - **No more “easy” 100°F months:** a month now counts as easy, pleasant or comfortable only if its average high is 32 °C (90°F) or lower. Tucson goes from 12 easy months to 7 and Mérida from 12 to 4; 64 places change. The profile, cards and Compare all show the same count.
