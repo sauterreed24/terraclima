@@ -1,6 +1,6 @@
 # Climate Data V2 Audit Report
 
-Generated: 2026-12-22T18:34:44.369Z
+Generated: 2026-12-22T21:51:12.206Z
 
 ## Coverage
 - Authored places: 275
@@ -8,8 +8,8 @@ Generated: 2026-12-22T18:34:44.369Z
 - Missing: none
 
 ## Validation status
-- validated: 208
-- grid-only: 49
+- validated: 209
+- grid-only: 48
 - reviewed-exception: 18
 
 ## Shadow diff (authored vs Daymet 1996–2025)

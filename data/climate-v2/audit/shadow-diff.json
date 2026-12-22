@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:34:44.369Z",
+  "generatedAt": "2026-12-22T21:51:12.206Z",
   "placeCount": 275,
   "generatedCount": 275,
   "missing": [],
@@ -764,13 +764,13 @@
       "id": "palenque-mx",
       "name": "Palenque (Lacandon Jungle Edge)",
       "country": "Mexico",
-      "dHigh": 2.67,
-      "dLow": 1.4,
+      "dHigh": 3.4,
+      "dLow": 2.33,
       "authoredHigh": 30.67,
-      "daymetHigh": 33.33,
+      "daymetHigh": 34.07,
       "authoredLow": 16.67,
-      "daymetLow": 18.07,
-      "validation": "grid-only"
+      "daymetLow": 19,
+      "validation": "validated"
     },
     {
       "id": "taxco-mx",
@@ -952,8 +952,8 @@
   "exactSolarArrayDupGroups": 0,
   "unexplained": [],
   "validationCounts": {
-    "validated": 208,
-    "gridOnly": 49,
+    "validated": 209,
+    "gridOnly": 48,
     "reviewedException": 18
   }
 }

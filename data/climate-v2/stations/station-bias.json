@@ -4,7 +4,7 @@
   "Reviewed station corrections for the Daymet grid, applied by scripts/climate-data/generate.ts.",
   "Each delta is the mean station-minus-grid difference for that calendar month over every day both reported, 1991–2025 (scripts/climate-data/station-bias.ts); the precipitation ratio is station total ÷ grid total over the same days and scales every month alike.",
   "Selection: a GHCN-Daily station within 15 km and 100 m of elevation of the climate anchor with at least 15 usable years (11 for Marfa), a material gap (mean |ΔT| ≥ 1.2°C, a month ≥ 2°C, or rainfall off by more than 20%), and no disagreeing nearby station. Mexican and other places where nearby stations disagree keep the uncorrected grid.",
-  "precipFromYear limits the precipitation ratio to the years after a grid lost the station it tracked: Whitehorse matched Whitehorse A until 2012, then drifted half again too wet against its successor gauge, Whitehorse Auto (per-year paired totals in the diagnostics).",
+  "precipFromYear limits the precipitation ratio to the years after a grid lost the station it tracked: Whitehorse matched Whitehorse A until 2012, then drifted half again too wet against its successor gauge, Whitehorse Auto (per-year paired totals in the diagnostics). Palenque (from 2012) is the second case: its grid cell lost the town’s SMN gauge and fell to about half its former rain.",
   "Lone Pine is a reviewed regional stand-in (regionalStandIn): it has no long-record gauge of its own, and Independence, 25 km up the same Owens Valley floor, is the nearest. A stand-in may sit up to 30 km away, must be within 100 m of elevation, and corrects precipitation only. Independence measures 139 mm a year and Bishop Airport, farther up the valley, 133 mm; the uncorrected grid gave Lone Pine 255 mm.",
   "Night-only corrections (tmaxDeltaC all zero) are used where the frost season is wrong but afternoons agree with the grid or two stations disagree about them: Ojai, Jackson, Prescott and Port Townsend. A monthly mean shift cannot reproduce the coldest still nights, so the frost-free season still runs longer than the station’s own where cold air pools (Ojai 267 against 235 days, Jackson 77 against about 46)."
  ],
@@ -2772,6 +2772,22 @@
     -2.1,
     -2.1
    ]
+  },
+  "palenque-mx": {
+   "station": {
+    "network": "SMN",
+    "stationId": "MXN00007085",
+    "name": "PALENQUE (SMN)",
+    "lat": 17.5092,
+    "lon": -91.9822,
+    "elevationM": 60,
+    "distanceKm": 0,
+    "elevationDeltaM": 0,
+    "usableYears": 20
+   },
+   "reason": "The town's own station, from the SMN daily file (to 2021). The grid stayed within about 10 % of it until 2011, then lost it and fell to half its former rain, while Chacamax, 29 km east, stayed as wet as before (×2.42 against this cell over 2012–2025). Ratio from 1,676 paired days of 2012–2014 and 2019–2021, without December 2013, whose readings repeat October's. One ratio cannot restore lost winter rain: June to September read too wet and November to March too dry. Temperatures stay on the grid: afternoons agree, and the station's nights fell about 3 °C after 2000 with no such change at Emiliano Zapata.",
+   "precipRatio": 2.23,
+   "precipFromYear": 2012
   }
  }
 }
