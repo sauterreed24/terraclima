@@ -192,13 +192,17 @@ const APPROX_TAIL_PAT = /\s*(?:only|just|about|roughly|nearly|around|approximate
 const DELTA_BEFORE_PAT = /\b(by(?: only)?|gains?|gained|buys?|swing(?:s|ing)?|plummet(?:s|ed|ing)?|contrasts? of|(?:temperatures?|highs|lows) (?:up|rising)|swings? (?:the mercury|temperatures?)|(?:often|can|may) warm|spik(?:e|es|ed|ing)(?:\s+temperatures?)?|swing of|range of|spread of|delta|differential|diurnal|amplitude|gradient|shift(?:ed|s)? (?:of|by)|lift(?:ed|s)? (?:of|by)|drop(?:ped|s)? (?:of|by)|rise(?:s)? (?:of|by)|fall(?:s)? (?:of|by)|jump(?:s|ed)? (?:of|by)|climb(?:s|ed)? (?:of|by)|plunge(?:s|d)? (?:of|by)|lift|strip(?:s|ped)?|boost(?:s|ed)? (?:by|of)|warm(?:s|ed|ing)? (?:by|up by)|cool(?:s|ed|ing)? (?:by|down by)|moderat\w+ (?:by)|up to|down to|averag(?:es|ing)? (?:\d+°?\s*[CF] )?(?:warmer|cooler|colder)|drop(?:s|ped)?|plunge(?:s|d)?|rise(?:s)?|jump(?:s|ed)?|climb(?:s|ed)?|add(?:s|ed)?|shav(?:e|es|ed|ing)|knock(?:s|ed)?|trim(?:s|med)?|spans?(?: only)?|spanning(?: only)?|warming|cooling|warm(?:s|ed)?|cool(?:s|ed)?|(?:a\s+)?further|another|rose|risen|(?:agree(?:s|d)?\s+)?(?:to\s+)?within|(?:^|[.;:]\s*)up|gaps?\s+(?:averag\w+|of|is|was)|(?:drop|lift|rais|push|knock|send|bump)\w*\s+(?:the\s+)?(?:temperatures?|mercury|readings?))\s*$/;
 
 /** "the day–night swing is only about 7 °C", "a difference of 3 °C", "a smaller gap (1.6 °C)". */
-const DIFFERENCE_NOUN_LEAD_PAT = /(?:\b(?:swing|difference|gap|spread|contrast)s?(?:(?: between [\w ]+?)?(?: (?:of|is|are|was|near|averag\w+|(?:can )?exceeds?|close to|as much as))+| \()|\branges? (?:is|exceeds?)|\bdiffer(?:s|ed)? by|\bper)\s*$/;
+const DIFFERENCE_NOUN_LEAD_PAT = /(?:\b(?:swing|difference|gap|spread|contrast)s?(?:(?: between [\w ]+?)?(?: (?:of|is|are|was|near|averag\w+|(?:can )?exceeds?|close to|as much as))+| \()|\branges? exceeds?|\bdiffer(?:s|ed)? by|\bper)\s*$/;
 /** "an 18 °C swing", "the 1.5 °C rise in the air", "5 °C of that gap", "2.6 °C warm on July afternoons". */
-const DIFFERENCE_NOUN_AFTER_PAT = /^\s*(?:of (?:that|the) |(?!and |with |to |in |as |or )[\w\u2013-]+ |that the standard )?(?:swing|gap|contrast|rise|spread|lapse)\b|^\s*(?:warm|cool (?:and|all)|more than the|of \w+ relief)\b/;
-/** The second half of a compared pair: "a swing of 18 °C, against 9 °C in winter", "37 °C apart, against 12 °C at Sitka". */
-const DIFFERENCE_PAIR_PAT = /(?:\b(?:swing|difference|gap|range of|spread|differ|warmed)s?\b[^\u00b0;:,]*\u00b0[CF]|\u00b0[CF] (?:apart|warmer))[^\u00b0;]{0,40}\b(?:and|(?:against|than)(?: the(?: grid)?)?)\s*\(?$/;
+const DIFFERENCE_NOUN_AFTER_PAT = /^\s*(?:of (?:that|the) |(?!and |with |to |in |as |or )[\w\u2013-]+ |that the standard )?(?:swing|gap|contrast|(?:rise|spread)(?! (?:to|across|over))|lapse)\b|^\s*(?:more than the|of \w+ relief|(?:\([^)]*\) )?of (?:warming|cooling))\b/;
+/** "the grid ran summer afternoons about 2 °C warm": only after "run", so "38 °C warm springs" stays a reading. */
+const RUNS_WARM_PAT = /\b(?:ran|runs?|running)\b[^,;:]*$/;
+/** The second half of a compared pair: "a swing of 18 °C, against 9 °C in winter", "37 °C apart, against 12 °C at Sitka". Never a figure below zero or "9 °C nights". */
+const DIFFERENCE_PAIR_PAT = /(?:\b(?:swing|difference|gap|range of|spread|differ|warmed)s?\b[^\u00b0;:,]*\u00b0[CF]|\u00b0[CF] (?:apart|warmer by))[^\u00b0;]{0,40}\b(?:and|(?:against|than)(?: the(?: grid)?)?)\s*\(?$/;
 /** "34 °C below the Huachuca Mountains" is where the reading was taken, not a difference. */
-const BELOW_LANDFORM_PAT = /^\s*(?:above|below) the (?:[A-Z][\w\u2019]+ )+(?:Mountains|Range|Hills)\b/;
+const BELOW_LANDFORM_PAT = /^\s*(?:above|below) the (?:[A-Z][\w\u2019]+ )+(?:Mountains|Range|Hills)\s*(?:[.,;:)]|$)/;
+/** "up to 5 °C cooler", "temperatures of 3 °C above normal": differences, whatever leads in. */
+const COMPARED_AFTER_PAT = /^\s*(?:(?:warm|cool|cold|hott|mild)er|(?:above|below)(?! (?:\d|the [A-Z])))\b/;
 
 /** Characters that terminate a clause for the purposes of delta detection. */
 const CLAUSE_TERMINATORS = /[.;:,\u2014\u2013|\n]/;
@@ -268,14 +272,21 @@ function isDeltaContext(text: string, idx: number, len: number): boolean {
   const afterFull = afterClauseWindow(text, idx + len, 24);
   const stop = afterFull.match(AFTER_CLAUSE_STOP_PAT);
   const after = stop ? afterFull.slice(0, stop.index) : afterFull;
-  if (isAbsoluteTemperatureCeilingContext(lead)) return false;
-  // A rate ("0.9 °C per century") is always a difference. (round 28)
-  if (/^\s*(?:(?:per|a) (?:decade|century|year)|for every)\b/.test(afterFull) && !/\b(?:above|below) $/.test(before)) return true;
   const rest = text.substring(idx + len, idx + len + 60);
-  if (BELOW_LANDFORM_PAT.test(rest)) return false;
+  if (isAbsoluteTemperatureCeilingContext(lead) && !COMPARED_AFTER_PAT.test(rest)) return false;
+  const figure = parseSigned(text.substring(idx).match(/^[-+\u2212]?\d+(?:\.\d+)?/)?.[0] ?? "0");
+  // A rate ("0.9 °C per century") is always a difference, and a small one:
+  // "days above 35 °C a year" counts days. (round 28)
+  if (/^\s*for every\b/.test(rest)) return true;
+  if (Math.abs(figure) <= 10 && /^\s*(?:(?:per|a) (?:decade|century|year)(?! (?:ago|earlier|later|before)))\b/.test(rest) && !/\b(?:above|below|under)\s*$/.test(lead)) return true;
+  if (figure >= 20 && BELOW_LANDFORM_PAT.test(rest)) return false;
   // These look back over a whole sentence, past the narrow windows above.
   const sentence = stripApproxTail(text.substring(Math.max(0, idx - 170), idx).replace(/^.*[.;] /s, ""));
-  if (DIFFERENCE_NOUN_AFTER_PAT.test(rest) || DIFFERENCE_NOUN_LEAD_PAT.test(sentence) || DIFFERENCE_PAIR_PAT.test(sentence)) return true;
+  if (DIFFERENCE_NOUN_AFTER_PAT.test(rest) && !/\b(?:near|from|at)\s*$/.test(lead)) return true;
+  if (/^\s*(?:warm|cool)\b/.test(rest) && RUNS_WARM_PAT.test(sentence)) return true;
+  // "gap (1.6 °C)", but not "swing (30 °C by day, 8 °C at night)".
+  if (DIFFERENCE_NOUN_LEAD_PAT.test(sentence) && !(/\($/.test(sentence) && !/^\s*\)/.test(rest))) return true;
+  if (figure > 0 && DIFFERENCE_PAIR_PAT.test(sentence) && !/^\s*(?:nights?|days?|mornings?|afternoons?|highs?|lows?)\b/.test(rest)) return true;
   if (DELTA_BEFORE_PAT.test(before) || DELTA_BEFORE_PAT.test(lead)) return true;
   // An absolute lead ("near", "at", "to" …) wins over a "diurnal swing" that
   // merely shares the clause: "diurnal swings (summer highs near 27–29°C)".
@@ -461,11 +472,11 @@ export function localizeProse(text: string | null | undefined, unit: TempUnit, d
   // --- Temperature (°C → °F) ---
   if (unit === "F") {
     // Lapse-rate shorthand is a temperature delta per vertical distance, not
-    // an absolute reading. Convert common °C/km and °C per 1000 m forms to
+    // an absolute reading. Convert common °C/km, °C per 1000 m and °C per 100 m forms to
     // the familiar °F per 1,000 ft expression.
-    const lapseRatePat = /(?:([-+\u2212]?\d+(?:\.\d+)?)\s*([\u2013\u2014-])\s*)?([-+\u2212]?\d+(?:\.\d+)?)\s*\u00b0\s*C\s*(?:\/\s*km|per\s+(?:km|1,?000\s*m))\b/gi;
-    text = text.replace(lapseRatePat, (_m, n1: string | undefined, dash: string | undefined, n2: string) => {
-      const per1000Ft = (n: string) => formatLocalizedDecimal((parseSigned(n) * 9) / 5 / 3.28084, n.startsWith("+"));
+    const lapseRatePat = /(?:([-+\u2212]?\d+(?:\.\d+)?)\s*([\u2013\u2014-])\s*)?([-+\u2212]?\d+(?:\.\d+)?)\s*\u00b0\s*C\s*(?:\/\s*km|per\s+(?:km|kilomet(?:er|re)|1,?000\s*m|(100)\s*m))\b/gi;
+    text = text.replace(lapseRatePat, (_m, n1: string | undefined, dash: string | undefined, n2: string, hundred?: string) => {
+      const per1000Ft = (n: string) => formatLocalizedDecimal((parseSigned(n) * (hundred ? 18 : 1.8)) / 3.28084, n.startsWith("+"));
       return `${n1 ? `${per1000Ft(n1)}${dash}` : ""}${per1000Ft(n2)}\u00b0F per 1,000 ft`;
     });
 
@@ -1050,7 +1061,7 @@ function localizeDistanceProse(text: string): string {
   // "16 in in December" → "16 inches in December".
   text = text.replace(/(\d) in in\b/g, "$1 inches in");
   // "1 inches" → "1 inch"; "0.5–1 inches" keeps its plural.
-  text = text.replace(/(?<![\d.,\u2013-])1 (inch|acre|mile|square mile)e?s\b/g, "1 $1");
+  text = text.replace(/(?<![\d.,\u2013-]|\d (?:to|or|and) )1 (inch|acre|mile|square mile)e?s\b/g, "1 $1");
 
   return text;
 }

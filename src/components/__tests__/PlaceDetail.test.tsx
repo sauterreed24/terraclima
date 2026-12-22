@@ -891,6 +891,16 @@ describe("PlaceDetail evidence hierarchy", () => {
     expect(toggle).toHaveAttribute("aria-expanded", "true");
     expect(evidence).toHaveTextContent(/Confidence vs completeness/);
     expect(evidence).toHaveTextContent(/Sources by type/);
+    // A citation dated on the reader's calendar, not the UTC one (a day ahead on a US evening).
+    const year = vi.spyOn(Date.prototype, "getFullYear").mockReturnValue(2031);
+    const month = vi.spyOn(Date.prototype, "getMonth").mockReturnValue(0);
+    const day = vi.spyOn(Date.prototype, "getDate").mockReturnValue(5);
+    fireEvent.click(toggle);
+    fireEvent.click(toggle);
+    [year, month, day].forEach(spy => spy.mockRestore());
+    const cite = within(evidence).getByText(/^Terraclima, “Sequim/);
+    expect(cite).toHaveTextContent(/doi\.org\/10\.3334\/ORNLDAAC\/2129 \(station-checked\)/);
+    expect(cite).toHaveTextContent(/\?p=sequim-wa, accessed 2031-01-05\.$/);
 
     expect(screen.getAllByText("Editorial score").length).toBeGreaterThanOrEqual(2);
     expect(screen.getAllByText("Derived").length).toBeGreaterThanOrEqual(1);

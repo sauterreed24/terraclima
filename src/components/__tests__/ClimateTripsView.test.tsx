@@ -123,6 +123,16 @@ describe("ClimateTripsView", () => {
     expect(container.querySelector(".climate-trip-card__month li")).toHaveTextContent(/: \d+°F days, \d+°F nights, [\d.]+ in rain/);
   });
 
+  it("shows the rain for every pleasant stop, since a wet month can still count", () => {
+    const { container } = renderClimateTripsView();
+    fireEvent.change(screen.getByRole("combobox", { name: "When are you going?" }), { target: { value: "5" } });
+    const card = Array.from(container.querySelectorAll(".climate-trip-card")).find(el => /Appalachian/.test(el.textContent!))!;
+    const { precipMm } = PLACES_BY_ID["highlands-nc"]!.climate;
+    expect(card).toHaveTextContent(new RegExp(`Highlands [^;]*\\(${(precipMm[5]! / 25.4).toFixed(1)} in rain\\)`));
+    expect(container).not.toHaveTextContent(/little rain/);
+    expect(container).toHaveTextContent(/A wet month can still count, so check the rain/);
+  });
+
   it("names the active trip action as a clear action", () => {
     const firstTheme = CLIMATE_TRIP_THEMES[0];
     const { onPickTripTheme } = renderClimateTripsView(firstTheme.id);

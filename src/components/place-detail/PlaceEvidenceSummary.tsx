@@ -19,12 +19,15 @@ import { fmtDelta, toFixedClean, useProse, useUnits } from "../../lib/units";
 
 /** One line a reader can paste into a report: what the figures are, where they come from, when they were read. */
 function citationText(place: Place, reviewedOn: string | null | undefined): string {
+  // The reader's own date: in the evening the UTC day is already tomorrow.
+  const now = new Date();
+  const accessed = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(n => String(n).padStart(2, "0")).join("-");
   const url = `${window.location.origin}${window.location.pathname}?p=${encodeURIComponent(place.id)}`;
   return [
     `Terraclima, “${[place.name, place.region].filter(Boolean).join(", ")}”, climate averages ${CLIMATE_NORMALS_PERIOD}`,
     `Daymet V4 R1 daily weather, 1 km grid, https://doi.org/10.3334/ORNLDAAC/2129 (${climateDataBasis(place).label})`,
     ...(reviewedOn ? [`Reviewed ${reviewedOn}`] : []),
-    `${url}, accessed ${new Date().toISOString().slice(0, 10)}`,
+    `${url}, accessed ${accessed}`,
   ].join(". ") + ".";
 }
 

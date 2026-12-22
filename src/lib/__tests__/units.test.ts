@@ -561,6 +561,36 @@ describe("localizeProse: swings, gaps and rates are differences; readings are no
   });
 });
 
+// The independent review found these: right before round 31, wrong after its
+// first version, or plausible in the next batch of prose.
+describe("localizeProse: the wider difference rules do not catch readings, or lose differences (round 31 review)", () => {
+  it.each([
+    ["nights are up to 5 °C colder than at the airport", "nights are up to 9°F colder than at the airport"],
+    ["temperatures up to about 8 °C warmer than the valley", "temperatures up to about 14°F warmer than the valley"],
+    ["temperatures of 5 °C above normal", "temperatures of 9°F above normal"],
+    ["an average low of 2 °C above freezing", "an average low of 4°F above freezing"],
+    ["about 5 °C below the Blue Mountains average", "about 9°F below the Blue Mountains average"],
+    ["The valley runs 5 °C above the Black Hills.", "The valley runs 9°F above the Black Hills."],
+    ["a large day-night swing (30 °C by day, 8 °C at night)", "a large day-night swing (86°F by day, 46°F at night)"],
+    ["a wider night gap (1.6 °C) than the grid", "a wider night gap (2.9°F) than the grid"],
+    ["soak in the 38 °C warm springs", "soak in the 100°F warm springs"],
+    ["a 25 °C warm spell in January", "a 77°F warm spell in January"],
+    ["a swing of 16 °C in July and −9 °C nights in January", "a swing of 29°F in July and 16°F nights in January"],
+    ["mornings are 3 °C warmer than at the airport and 12 °C in July", "mornings are 5°F warmer than at the airport and 54°F in July"],
+    ["exceeds 35 °C a year on average", "exceeds 95°F a year on average"],
+    ["it was 35 °C a decade ago", "it was 95°F a decade ago"],
+    ["winter highs near 5 °C rise to 25 °C by June", "winter highs near 41°F rise to 77°F by June"],
+    ["highs from 10 °C spread across the basin", "highs from 50°F spread across the basin"],
+    ["the usual range is 20 °C", "the usual range is 68°F"],
+    ["about 3.4–5.9 °C (6.1–10.6 °F) of warming", "about 6–11°F (6.1–10.6 °F) of warming"],
+    ["a lapse rate of 6.5 °C per kilometre", "a lapse rate of 3.6°F per 1,000 ft"],
+    ["cooling of 1 °C per 100 m climbed", "cooling of 5.5°F per 1,000 ft climbed"],
+    ["rain eases from 0.5 to 1 inches", "rain eases from 0.5 to 1 inches"],
+  ])("%s", (c, f) => {
+    expect(localizeProse(c, "F", "imperial")).toBe(f);
+  });
+});
+
 describe("localizeProse: small figures keep enough digits (round 31)", () => {
   it.each([
     ["About 0.3–0.6 °C of warming", "About 0.5–1.1°F of warming"],

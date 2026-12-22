@@ -40,7 +40,7 @@ function rowsForTheme(theme: ClimateTripTheme, rowsById: Map<string, ProfileRow>
     .sort((a, b) => b.profile.scores.tourismAppeal - a.profile.scores.tourismAppeal);
 }
 
-/** "Best this month" score from which a stop counts as pleasant: mild days, no more than modest rain, little snow. */
+/** "Best this month" score from which a stop counts as pleasant: mild or warm days, little snow. Rain only lowers it: Highlands, NC passes in June with 7 in. */
 const PLEASANT_MONTH_SCORE = 80;
 
 /** Stops with pleasant weather in a month (0–11), best first, on the same score as the Atlas's "Best in February". */
@@ -184,7 +184,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
             All places, best in {monthName}
           </a>
           <p className="text-xs text-stone-readable">
-            Trips with the most pleasant stops in {monthName} come first. Pleasant means mild or warm days and little rain or snow in an average {monthName}. It is not a forecast.
+            Trips with the most pleasant stops in {monthName} come first. Pleasant means mild or warm days and little or no snow in an average {monthName}. A wet month can still count, so check the rain. It is not a forecast.
           </p>
         </div>
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
@@ -327,7 +327,7 @@ function MonthRead({ stops, total, month }: { stops: Place[]; total: number; mon
               {name}: {fmtTemp(climate.tempHighC[month], temp)} days, {fmtTemp(climate.tempLowC[month], temp)} nights, {fmtPrecip(climate.precipMm[month]!, dist)} rain
             </li>
           ))}
-          {stops.length > 3 ? <li>Also {stops.slice(3).map(place => place.name).join("; ")}</li> : null}
+          {stops.length > 3 ? <li>Also {stops.slice(3).map(({ name, climate }) => `${name} (${fmtPrecip(climate.precipMm[month]!, dist)} rain)`).join("; ")}</li> : null}
         </ul>
       ) : null}
     </div>
