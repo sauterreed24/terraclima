@@ -25,6 +25,14 @@ describe("crops", () => {
     expect(ids("peach")[0]).toBe("palisade-co");
   });
 
+  it("keeps a half-typed town the crop word begins, behind every grower", () => {
+    // Cornwall, beside Charlottetown.
+    expect(ids("corn")).toContain("charlottetown-pei");
+    expect(ids("corn")[0]).toBe("des-moines-ia");
+    const rank = searchPlaces(PLACES, "corn").rankByPlace.get(PLACES_BY_ID["charlottetown-pei"]!)!;
+    expect(searchTierOfRank(rank)).toBeGreaterThanOrEqual(SEARCH_TIER.summary);
+  });
+
   it("reads the crop, not the comparison beside it", () => {
     expect(cropWordsOf(["Wine grapes"])).toEqual(expect.arrayContaining(["wine", "grape", "grapes"]));
     expect(cropWordsOf(["Pears, which bloom before apples", "Sweet cherries"])).toEqual(["pear", "pears", "cherry", "cherries"]);

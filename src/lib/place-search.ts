@@ -40,8 +40,8 @@
 //
 // Crops. A word some place lists as growing well ("olive", "wine") matches
 // those lists (headline tier; classification when the headline names it too),
-// and everything else only as a whole word, singular or plural: not Oliver, not
-// Brandywine.
+// and everything else only as a whole word, singular or plural: not the Oliver
+// Mansion, not Brandywine. A town it begins (Cornwall, half typed) comes last.
 //
 // "zone 9b" is a filter on the USDA hardiness zone, not two words.
 //
@@ -227,7 +227,9 @@ function cropTier(fields: PlaceSearchFields, crop: string): number {
   if (grown || headline) return SEARCH_TIER.headline;
   if (has(fields.summary)) return SEARCH_TIER.summary;
   if (has(fields.prose)) return SEARCH_TIER.prose;
-  return has(fields.crossReference) ? SEARCH_TIER.crossReference : NO_MATCH;
+  // "corn" may be a half-typed Cornwall: kept, last.
+  const startsName = fieldHas(fields.name, { text: crop, phrase: false }, false) || fieldHas(fields.locality, { text: crop, phrase: false }, false);
+  return startsName || has(fields.crossReference) ? SEARCH_TIER.crossReference : NO_MATCH;
 }
 
 function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number {
