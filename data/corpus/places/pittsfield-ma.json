@@ -11,23 +11,21 @@
   "lat": 42.4501,
   "lon": -73.2455,
   "elevationM": 317,
-  "reliefContext": "Hudson/Housatonic watershed uplands between the Taconic Range and Green Mountains — interior New England with continentality.",
-  "biome": "Northern hardwoods and hemlock",
+  "reliefContext": "Pittsfield stands at about 317 m where the east and west branches of the Housatonic River meet, on a valley floor between the Berkshire Hills to the east and the Taconic Range to the west. The river drains south to Long Island Sound. Mount Greylock, 1,063 m and the highest point in Massachusetts, rises about 22 km north-northeast.",
+  "biome": "Northern hardwood forest on the lower and middle slopes, with balsam fir and red spruce high on Mount Greylock",
   "koppen": "Dfb",
   "archetypes": [
-   "cold-air-pool",
-   "piedmont-transition",
-   "lake-effect-snowbelt"
+   "cold-air-pool"
   ],
   "drivers": [
-   "polar-jet-exposure",
-   "lake-effect",
+   "continentality",
+   "elevation-lapse-rate",
    "orographic-lift",
    "cold-air-drainage"
   ],
-  "summaryShort": "Cool summers and crisp winters west of Boston’s marine bubble — elevation and inland position create a continental Berkshires climate.",
-  "summaryImmersive": "Pittsfield lies at about 320 m in the Housatonic valley of the Berkshires, between the Taconic Range and the Berkshire plateau. It is well inland and well above sea level, so winter is colder and snowier than in eastern Massachusetts. Afternoons average about 1°C and nights about −9°C, and about 190 cm of snow falls. Summer is mild, with afternoons near 26°C and cool nights near 13°C. About 1280 mm of precipitation falls in a year, with the most in June and July, when thunderstorms follow the valleys. Autumn colour peaks in early October. Spring is slow and muddy, and the frost-free season is about five months.",
-  "whyDistinct": "Inland elevation + New England storm-track dynamics = stronger seasonality than coastal Massachusetts, with occasional lake-enhanced snow on northwesterly flow.",
+  "summaryShort": "A small upland city in the Housatonic valley of western Massachusetts, with about 1,280 mm of precipitation, long snowy winters, and hills on both sides.",
+  "summaryImmersive": "At breakfast in January the streets of Pittsfield are often near −10 °C, while Boston, about 180 km to the east, is some 5 °C milder. The city lies at about 317 m where two branches of the Housatonic River meet, with the Taconic Range on one side and the Berkshire Hills on the other. Winter afternoons average about 1 °C and nights about −9 °C, and snow can lie from December into March. Summer is the reward: afternoons near 26 °C, nights near 13 °C, and only two or three days a year at 32 °C or more at the airport. Rain and snow come in every month, about 1,280 mm a year. The city has its own hospital, a passenger railway station and a large arts season around it. It also carries the cost of its factory years: PCB pollution that still limits fishing on the Housatonic.",
+  "whyDistinct": "Three things separate Pittsfield from the coast in the same state. It is far inland, so the sea does little to soften January. It is high, with even the valley floor above 300 m. And it sits between two lines of hills that lift passing air: in January 2025 the Weather Service credited persistent upslope flow, not lake snow bands, for snow on the northern Berkshires. The valleys add a twist. North Adams airport is about 165 m lower than Pittsfield’s, and its afternoons are about 1 °C warmer in the 1991–2020 normals, yet its nights are no warmer on average. That is what cold air settling on low ground would produce, though the cause is inferred here, not measured.",
   "climate": {
    "tempHighC": [
     0,
@@ -90,63 +88,78 @@
    "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Stony loam on schist",
+   "texture": "Loam over glacial till with lime in it (Pittsfield series)",
    "drainage": "good",
    "phRange": [
-    5.2,
-    6.5
+    4.5,
+    7.3
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Pittsfield soil series is described as very deep and well drained, formed in calcareous till on uplands. The pH range shown is for the topsoil of a Pittsfield map unit in neighbouring Bennington County, Vermont; the subsoil there is more limy. River flats and city lots will differ, so test before planting."
   },
   "growability": {
    "score": 58,
    "hardinessZone": "5b",
    "growsWell": [
-    "Apples",
-    "Berries",
-    "Cool greens",
-    "Hay"
+    "Apples, on ground where cold air can drain away",
+    "Hardy berries",
+    "Lettuce, peas, kale and other cool-season greens",
+    "Hay and pasture"
    ],
    "tricky": [
-    "Heat-loving crops"
-   ]
+    "Peaches and other tender tree fruit, with nights near −23 °C in an average winter",
+    "Tomatoes, peppers and melons without an indoor start",
+    "Anything tender set out before late May",
+    "Growing food on the Housatonic floodplain without checking the PCB cleanup records"
+   ],
+   "orchard": "Late frost is the main hazard for apples. On 18 May 2023 the airport fell to −2.7 °C, nearly two weeks after its median last freeze of 5 May, so sloping ground that drains cold air is the safer site.",
+   "homeGarden": "Expect about 154 frost-free days. At the airport the median last freeze is 5 May and the first is 5 October (1991–2020), but one year in ten freezes after 21 May. Warmth is modest, about 1,260 growing degree days (base 10 °C), so choose early-ripening tomatoes and lean on greens and roots."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Large fires are uncommon in these damp woods, but not unknown: the Butternut Fire of November 2024 burned roughly 500 to 700 ha, by differing counts, around Great Barrington, about 30 km south-southwest. EPA expects drier soils in summer and fall."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport recorded about 184 mm of rain on 8 October 2005 and 269 mm in July 2021, when flash flooding on the 18th closed roads in Pittsfield and nearby towns. On 13 July 2023 water closed Bradford, Center and Union streets."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The wet average hides dry summers. Pittsfield made outdoor watering limits mandatory in September 2020, as its main reservoir fell, and again in August 2022. The longest dry spell of an average year is only about 15 days."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages no days above 35 °C, and the airport averages only two or three days a year at 32 °C or more (1991–2020). Its highest reading since 2000 is 35 °C, on 6 July 2010."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −23 °C. On 4 February 2023 the airport fell to −27.1 °C with a wind chill near −41 °C; its record is −32.2 °C, in February 1943. January nights have warmed about 0.4 °C against 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In November 2024 a wind shift carried thick smoke from the Butternut Fire north over Lenox, Lee and Pittsfield. No multi-year count of smoke days was found for the city, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The storm of 13–15 March 2023 left about 58 cm of snow in Pittsfield. Ice up to about 2.5 cm thick brought down trees and lines across parts of the Berkshires in December 2008, and the October 2020 derecho gusted to about 97 km/h at the airport."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city lies on a broad valley floor. The steep ground is elsewhere: Mount Greylock’s eastern slope, about 22 km north-northeast, carries visible landslide scars above Adams."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Pittsfield is about 180 km west of Boston and above 300 m in elevation, so it has no exposure to surge or sea-level rise."
    }
   },
   "scores": {
@@ -158,106 +171,903 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "culture seekers",
-   "second homes"
+   "small-city services",
+   "four-season climate",
+   "arts and culture",
+   "cool summers"
   ],
   "travelFit": [
-   "Tanglewood",
-   "ski areas"
+   "Tanglewood concerts",
+   "Herman Melville’s Arrowhead",
+   "Mount Greylock",
+   "fall colour",
+   "small ski areas"
   ],
-  "whoWouldLove": "New England culture without Boston housing costs.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "People who want a real winter and a mild summer, with a hospital, a train station, theatres and a museum in a city of about 44,000, and lakes and state forest inside the city limits.",
+  "whoMightNot": "Anyone tired of shovelling, anyone who needs a big airport close by, tender-crop growers, and buyers who do not want to read PCB cleanup records before choosing a lot near the river.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
-   "accessFriction": 56,
+   "accessFriction": 38,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Pittsfield",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Pittsfield, Massachusetts (transport, population, cleanup)",
+     "url": "https://en.wikipedia.org/wiki/Pittsfield,_Massachusetts"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Berkshire Medical Center",
+     "url": "https://en.wikipedia.org/wiki/Berkshire_Medical_Center"
+    },
+    {
+     "label": "Commonwealth of Massachusetts — Berkshire County Housing Snapshot (search result)",
+     "url": "https://www.mass.gov/info-details/berkshire-county-housing-snapshot"
+    },
+    {
+     "label": "EPA — Cleaning up the Housatonic",
+     "url": "https://www.epa.gov/ge-housatonic/cleaning-housatonic"
     }
-   ]
-  }
+   ],
+   "note": "Pittsfield is the service centre of Berkshire County, with 43,927 people in 2020. Berkshire Medical Center, a Level III trauma centre with 198 staffed beds reported in 2022, is in the city. Amtrak’s Lake Shore Limited stops downtown. The city airport has no airline service; the nearest with national flights is Albany International, about 56 km northwest in a straight line. Interstate 90 is about 16 km south, in Lee. The state’s housing snapshot counts one in four county renters as severely cost-burdened."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "norfolk-ct",
+    "label": "Norfolk, CT",
+    "note": "About 56 km south, in the Connecticut highlands and about 110 m higher. Winter nights are nearly the same, about −9 °C, but Norfolk is wetter, with about 1,470 mm a year against 1,280 mm, and its July afternoons are about 1 °C cooler."
+   },
+   {
+    "label": "Albany, NY",
+    "note": "About 48 km west-northwest, down in the Hudson valley. At its airport July afternoons average 28.8 °C against 26.3 °C at Pittsfield’s, July nights are about 2.5 °C warmer, and snowfall is about 150 cm a year (1991–2020)."
+   },
+   {
+    "label": "Boston, MA",
+    "note": "About 180 km east, on the coast. Logan airport’s January nights average −4.9 °C against −10.1 °C at Pittsfield’s, but its July nights stay near 19 °C against 14 °C. Snowfall there is about 125 cm a year (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Pittsfield",
+    "role": "hub",
+    "population": "43,927 (2020)",
+    "note": "County seat since 1868, when the title passed from Lenox, and home of the regional hospital, the Amtrak stop and the bus hub."
+   },
+   {
+    "name": "Dalton",
+    "role": "town",
+    "population": "6,330 (2020)",
+    "note": "About 7 km east-northeast on the East Branch of the Housatonic. Crane & Co., rooted in a paper mill of 1801, has supplied paper for United States banknotes since the nineteenth century."
+   },
+   {
+    "name": "Lanesborough",
+    "role": "town",
+    "population": "3,038 (2020)",
+    "note": "About 8 km north, sharing Pontoosuc Lake with Pittsfield. The road up Mount Greylock and its visitors’ centre begin here."
+   },
+   {
+    "name": "Lenox",
+    "role": "town",
+    "population": "5,095 (2020)",
+    "note": "About 11 km south-southwest. It was county seat until 1868, then a Gilded Age resort, and now draws summer crowds to Tanglewood and Shakespeare & Company."
+   },
+   {
+    "name": "Hinsdale",
+    "role": "town",
+    "population": "1,919 (2020)",
+    "note": "About 10 km east, on the Appalachian Trail and near the headwaters of the Housatonic’s East Branch."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Herman Melville’s Arrowhead",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The farmhouse about 4 km south of downtown where Melville lived from 1850 to 1863 and finished Moby-Dick. His porch faced Mount Greylock on purpose. It is a museum in the warmer months."
+   },
+   {
+    "label": "Walk through Hancock Shaker Village",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 8 km west-southwest. The Shakers organized this village in 1790 and closed it in 1960; the Round Stone Barn of 1826 could hold up to 70 cows in a ring."
+   },
+   {
+    "label": "Ride the Ashuwillticook Rail Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "About 22.6 km from Pittsfield through Lanesborough and Cheshire to Adams, on an old railway line between Mount Greylock and the Hoosac hills. The Pittsfield end was lengthened in 2022 and 2024."
+   },
+   {
+    "label": "Climb to Berry Pond in Pittsfield State Forest",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "About 48 km of trails cross this 4,500 ha forest. Berry Pond, at an elevation of about 660 m, is the highest natural body of water in the state."
+   },
+   {
+    "label": "Go to the top of Mount Greylock",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The state’s highest point, 1,063 m, about 22 km north-northeast. A seasonal road and the Appalachian Trail both reach the summit, and views can run up to 116 km."
+   },
+   {
+    "label": "Swim or paddle on Onota Lake",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A city-owned lake of about 2.5 km², about 3 km north-northwest of downtown, used for swimming, fishing and sailing."
+   },
+   {
+    "label": "Ski Bousquet Mountain",
+    "kind": "nature",
+    "season": "winter",
+    "note": "About 5 km southwest, open since 1932 and the oldest surviving ski area in the Berkshires. Its lights for night skiing went up in 1936 with help from General Electric."
+   },
+   {
+    "label": "Hear music at Tanglewood",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Summer home of the Boston Symphony Orchestra since 1937, about 12 km south-southwest in Lenox and Stockbridge."
+   },
+   {
+    "label": "Visit the Berkshire Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Zenas Crane, a paper maker, founded it in 1903. The collection runs from fossils and an Egyptian mummy to Matthew Henson’s fur suit from the 1908–09 polar expedition."
+   }
+  ]
  },
  "experience": {
-  "feel": "Pittsfield feels like New England's interior at full strength. It sits in the upper Housatonic valley between the Taconic Range and the Berkshire plateau, far enough from the Atlantic to lose the coast's moderation, so January nights average about −10°C and snow lingers. Summers are the payoff: green hills, cool nights, and afternoons near 27°C in July.",
+  "feel": "Cool, damp and green for half the year, white or brown for much of the rest. July afternoons average about 27 °C with nights near 14 °C, so most evenings call for a sleeve. January nights average about −10 °C, and frost comes on about 153 nights a year.",
   "seasons": {
-   "winter": "Cold and snowy, with afternoons near 1°C and nights near −9°C. Storms that bring rain to Boston usually bring snow here.",
-   "spring": "Mud first, then green in May. Afternoons average 13°C, and frost on the valley floor is common until late in the season.",
-   "summer": "The Berkshires' music and theater season runs through warm days near 26°C and cool nights near 13°C, with a thunderstorm now and then.",
-   "autumn": "Across the hills the foliage peaks in early October. Afternoons average 15°C, and frost returns to the valley by late September."
+   "winter": "Afternoons average about 1 °C and nights about −9 °C. On about 52 days a year the airport never gets above freezing (1991–2020). Coastal storms, clippers and air forced up the hills all bring snow, and thaws leave ice behind.",
+   "spring": "Slow. Afternoons climb from about 6 °C in March to 20 °C in May, while nights stay below freezing on average until April. The airport’s median last freeze is 5 May (1991–2020), so gardens wait after the hills turn green.",
+   "summer": "Afternoons near 26 °C and nights near 13 °C, with about 129 mm of rain in July, the wettest month. Thunderstorms can turn rough: on 13 July 2023 they brought down trees and flooded several city streets.",
+   "autumn": "September afternoons average about 22 °C, October’s about 15 °C. The airport’s median first freeze is 5 October (1991–2020). It is also a wet season, with about 125 mm in October; the airport’s wettest day since 1999 was 8 October 2005."
   },
-  "travelerFit": "Visitors come for Tanglewood, Jacob's Pillow and the museums in summer, autumn color, Mount Greylock, and small ski areas in winter.",
-  "residentFit": "A former mill city that is now the county's working center, with arts institutions all around. It suits people who want four full seasons at prices that are reasonable for New England.",
-  "texture": "Winter is long, and ice storms cause outages. Summer thunderstorms can be severe, and the Housatonic still carries industrial contamination from the city's manufacturing era."
+  "travelerFit": "Good for a summer trip built around Tanglewood, Jacob’s Pillow, the city’s theatres and Melville’s house, or for autumn walking. Winter visitors get small local ski hills. Amtrak stops downtown, with a seasonal weekend train from New York.",
+  "residentFit": "It suits people who want a small city with a hospital, shops and arts, and who accept long winters. It is less good for those who fly often, or who need a wide choice of employers now that General Electric’s big plant has closed.",
+  "texture": "Lakes and forest sit inside the city limits, and so does a long industrial cleanup. PCBs from General Electric’s plant spread down the Housatonic; the riverbanks in town have been cleaned, but a ban on fishing or eating fish from parts of it remains, and work downstream continues."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Pittsfield Airport",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against Pittsfield airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00014763 (Pittsfield Muni AP, 4.4 km, 27 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Pittsfield Muni AP (USW00014763)",
+    "kind": "noaa",
+    "note": "January night −10.1 °C, July afternoon 26.3 °C; about 1,120 mm of precipitation a year; no snowfall normal.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014763.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Pittsfield Muni AP (USW00014763)",
+    "kind": "noaa",
+    "note": "Median last freeze 5 May, first freeze 5 October; 52 days a year that stay below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014763.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Pittsfield Muni AP (USW00014763)",
+    "kind": "noaa",
+    "note": "Daily records; snowfall 1948–1967 averages about 195 cm a year when the monthly means are added up.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014763.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Worthington (USC00199972)",
+    "kind": "noaa",
+    "note": "Snowfall normal of about 196 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00199972.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, North Adams Harriman AP (USW00054768)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00054768.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Albany AP (USW00014735)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014735.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Boston Logan (USW00014739)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014739.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Massachusetts",
+    "kind": "usda",
+    "note": "Pittsfield shaded 5b, with patches of 6a to the southwest.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Massachusetts (EPA 430-F-16-023, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf"
+   },
+   {
+    "label": "EPA — Cleaning up the Housatonic",
+    "kind": "epa",
+    "url": "https://www.epa.gov/ge-housatonic/cleaning-housatonic"
+   },
+   {
+    "label": "National Weather Service Albany — July 2021 heavy rain and flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/July_2021_Heavy_Rain_Flooding"
+   },
+   {
+    "label": "National Weather Service Albany — July 2023 severe weather and flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/July2023_SevereFlooding"
+   },
+   {
+    "label": "National Weather Service Albany — Arctic cold of 3–4 February 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/February_3-4_2023_Arctic_Cold"
+   },
+   {
+    "label": "National Weather Service Albany — Nor’easter of 13–15 March 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/March_13-15_2023_Noreaster"
+   },
+   {
+    "label": "National Weather Service Albany — Derecho of 7 October 2020",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/High-End_Severe_Weather_Event_October_7_2020"
+   },
+   {
+    "label": "National Weather Service Albany — Lake-effect and upslope snow, 1–5 January 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/Jan1-5_2025_LakeEffectSnow"
+   },
+   {
+    "label": "National Weather Service Albany — Past weather events (floods of 1977 and 1987, ice storm of December 2008)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/aly/PastEvents"
+   },
+   {
+    "label": "Wikipedia — Pittsfield, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pittsfield,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Housatonic River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Housatonic_River"
+   },
+   {
+    "label": "Wikipedia — Mount Greylock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Greylock"
+   },
+   {
+    "label": "Wikipedia — Taconic Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taconic_Mountains"
+   },
+   {
+    "label": "Wikipedia — Arrowhead (Herman Melville House)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arrowhead_(Herman_Melville_House)"
+   },
+   {
+    "label": "Wikipedia — Monument Mountain (Berkshire County, Massachusetts)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monument_Mountain_(Berkshire_County,_Massachusetts)"
+   },
+   {
+    "label": "Wikipedia — Moby-Dick",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moby-Dick"
+   },
+   {
+    "label": "Wikipedia — Hancock Shaker Village",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hancock_Shaker_Village"
+   },
+   {
+    "label": "Wikipedia — Wahconah Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wahconah_Park"
+   },
+   {
+    "label": "Wikipedia — Origins of baseball",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Origins_of_baseball"
+   },
+   {
+    "label": "Wikipedia — Mohicans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mohicans"
+   },
+   {
+    "label": "Wikipedia — William Stanley Jr.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Stanley_Jr."
+   },
+   {
+    "label": "Wikipedia — Berkshire Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berkshire_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — Albany, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Albany,_New_York"
+   },
+   {
+    "label": "Wikipedia — Dalton, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dalton,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Lanesborough, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lanesborough,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Lenox, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lenox,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Hinsdale, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hinsdale,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Pittsfield State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pittsfield_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Ashuwillticook Rail Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ashuwillticook_Rail_Trail"
+   },
+   {
+    "label": "Wikipedia — Onota Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onota_Lake"
+   },
+   {
+    "label": "Wikipedia — Bousquet Ski Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bousquet_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Tanglewood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tanglewood"
+   },
+   {
+    "label": "Wikipedia — Berkshire Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berkshire_Museum"
+   },
+   {
+    "label": "Wikipedia — Berkshire Flyer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berkshire_Flyer"
+   },
+   {
+    "label": "WAMC — Great Barrington wildfire expands, heavy smoke blankets the Berkshires, 20 November 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.wamc.org/news/2024-11-20/defying-expectations-great-barrington-wildfire-expands-tenfold-to-1-100-acres-heavy-smoke-blankets-the-berkshires"
+   },
+   {
+    "label": "WAMC — Butternut Fire declared controlled, 2 December 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.wamc.org/news/2024-12-02/great-barrington-fire-department-declares-butternut-fire-controlled-after-almost-two-weeks-1-700-acres-of-burning"
+   },
+   {
+    "label": "iBerkshires — Pittsfield implementing mandatory water restrictions, 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.iberkshires.com/story/63036/Pittsfield-Implementing-Mandatory-Water-Restrictions.html"
+   },
+   {
+    "label": "iBerkshires — City of Pittsfield enacts water usage restrictions, 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.iberkshires.com/story/69101/City-of-Pittsfield-Enacts-Water-Usage-Restrictions.html"
+   },
+   {
+    "label": "USDA NRCS — Pittsfield official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PITTSFIELD.html"
+   },
+   {
+    "label": "Vermont Agency of Natural Resources — Soil fact sheet, Pittsfield fine sandy loam, Bennington County (search result)",
+    "kind": "other",
+    "note": "Topsoil reaction about pH 4.5 to 7.3.",
+    "url": "https://anrmaps.vermont.gov/websites/SOILS/003/93B.pdf"
+   },
+   {
+    "label": "Commonwealth of Massachusetts — Berkshire County Housing Snapshot (search result)",
+    "kind": "other",
+    "url": "https://www.mass.gov/info-details/berkshire-county-housing-snapshot"
+   },
+   {
+    "label": "Wikipedia — Albany International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Albany_International_Airport"
+   },
+   {
+    "label": "Wikimedia Commons — File:Saddle Ball Mountain from Pittsfield.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Saddle_Ball_Mountain_from_Pittsfield.JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Pittsfield airport (GHCN-Daily USW00014763, 4.4 km away and about 50 m higher, 27 overlapping years); temperatures agree within 0.4 °C on average and no correction was applied. The grid is about 14 % wetter than the airport’s 1991–2020 normal of about 1,120 mm. The airport has no 1991–2020 snowfall normal: its 1948–1967 readings and the Worthington station’s current normal both come to roughly 195 cm a year, and the monthly snowfall series here is an older estimate close to that. The hardiness zone, 5b, is read from the 2023 USDA map at the city; patches of 6a lie just to the southwest, and the grid’s coldest night of −23.1 °C sits almost on the line between them. Cold-air pooling is inferred from station comparisons and terrain. Risk levels, scores and access are editorial. Water limits, the 2024 fire, housing and soil details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "More freeze–thaw; maple sap windows shift.",
-   "outlook2100": "Species composition shifts upslope.",
+   "outlook2050": "EPA reports that Massachusetts has warmed by more than 1.1 °C in the last century and that rain in the heaviest Northeast storms has increased 70 % since 1958. It expects heavier downpours, earlier snowmelt and more winter and spring rain. For Pittsfield that points to more pressure on small streams and drains. No local projection is used here.",
+   "outlook2100": "EPA expects annual precipitation and heavy storms to keep rising through the next century while warmer summers dry the soil faster. A wetter place can still run short of water in late summer. How fast the snow season here will shrink is not projected in this profile.",
    "keyShifts": [
     {
-     "variable": "Winter freeze–thaw",
-     "direction": "up"
+     "variable": "Rain in the heaviest storms (Northeast)",
+     "direction": "up",
+     "note": "Up 70 % since 1958, according to EPA (2016)."
+    },
+    {
+     "variable": "Summer and fall soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation and earlier snowmelt to dry soils, making droughts worse."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the local record, 1996–2025 nights ran about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "up",
+     "note": "In the local record, 1996–2025 was about 3 % wetter than 1991–2020."
     }
    ],
-   "resilienceNote": "Forest-based economies need adaptive management."
-  }
- },
- "history": {
-  "why": "Pittsfield sits in a Housatonic valley between Taconic and Berkshire slopes, inland enough to lose Boston’s marine bubble. Winter cold pools in the valley; summer storms follow fronts along the same trenches. Lake-enhanced snow on northwest flow is occasional, not Buffalo-grade. Seasonality is the point: mud, peak color, a real freeze. Cape Cod is the same state and a different climate. Elevation plus storm-track position, not a single mountain, make the difference.",
-  "immersive": "Pittsfield’s downtown brick holds winter longer than it should. Wind slides off Greylock and down the Housatonic, and a January night in the valley can feel scooped out, dry-cold and still. Summer thunderstorms announce themselves on the western ridges before they hit North Street. In September the same ridges go bronze while the mills’ ghost parking lots radiate leftover heat. Tanglewood is a short drive into a greener town; coming home is a return to a small city that still smells faintly of industry on wet days. Mud season is not a joke. Neither is the first honest snow.",
-  "feel": "Pittsfield feels like a working town in the hills of a postcard. The Berkshires roll around it in forested waves, with Mount Greylock, the highest peak in Massachusetts, filling the northern skyline. Far from the ocean's influence, it has real New England winters, with deep snow and sharp cold, and summers that are mild and green, cooled by mountain evenings. Autumn sets the hills on fire with colour, and the region's music, theatre and literary history give it a cultural life far beyond its size.",
-  "seasons": {
-   "winter": "Cold, snowy and long — afternoons near 1°C, nights near −9°C, and more than a metre of snow over the season, from nor'easters and clipper storms. Cold air settles into the valleys on clear nights, and the ski slopes of the Berkshires fill on weekends. Snow often stays on the ground from December to March.",
-   "spring": "Late and muddy — afternoons warming from about 6°C in March to 20°C by late May, with snow possible into April and a muddy thaw. Maple sugaring fills March, and the hills turn green in May, weeks after eastern Massachusetts.",
-   "summer": "Mild and pleasant — afternoons near 26°C, nights cooling to about 13°C, and the occasional thunderstorm. Cool evenings make it the season of outdoor music at Tanglewood, dance at Jacob's Pillow and theatre across the region, and the lakes fill with swimmers and paddlers.",
-   "autumn": "The great show — September afternoons near 21°C, crisp nights with early frosts, and the hills ablaze with red and orange maple leaves by early October. Apples ripen in the orchards, and the first snow falls on Greylock by late October."
+   "resilienceNote": "Pittsfield is cool, far from the sea and short of extreme heat, which helps. Its weak points are street flooding, ice and wet snow on power lines, and reservoirs that have needed mandatory limits at least twice since 2020. River work downstream will also last for years."
   },
-  "travelerFit": "Visitors come for Tanglewood and the summer music, dance and theatre of the Berkshires, Hancock Shaker Village, the hiking and fall colour of the Taconic hills and skiing at Jiminy Peak and Bousquet.",
-  "residentFit": "It suits culture lovers, second-home owners and families priced out of Boston who want New England seasons, the Berkshires' arts scene and lower housing costs, and who accept long, snowy winters.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mount Greylock (≈20 km N, ≈750 m higher)",
-    "note": "The highest point in Massachusetts runs about 5°C cooler, wears rime and snow through much of the winter, and catches clouds that pass over the city."
+    "id": "cold-in-the-valley",
+    "title": "A high valley, and cold that settles",
+    "paragraphs": [
+     "Height explains part of Pittsfield’s cold. Even the valley floor is above 300 m, and the hills rise well beyond that, to 1,063 m on Mount Greylock. Distance from the sea explains more. In the 1991–2020 normals January nights average −10.1 °C at Pittsfield airport and −4.9 °C at Boston’s, a gap of about 5 °C within one state.",
+     "Low ground is not always warmer ground here. North Adams airport, about 28 km north, lies about 165 m below Pittsfield’s. Its afternoons are about 1 °C warmer, as you would expect. Its nights are not: averaged over the year they are the same, and from April to September most months are level or slightly colder. That pattern fits cold air draining off the hills and collecting in valleys on still nights.",
+     "The extremes are real. The airport fell to −27.1 °C on 4 February 2023, when the Weather Service listed a wind chill there near −41 °C, and its record of −32.2 °C dates from February 1943. In an average year, 1991–2020, the airport has about nine nights at −17.8 °C or below. No street-by-street measurements were found, so treat low lots with caution."
+    ]
    },
    {
-    "label": "Albany, NY (≈55 km W, in the Hudson valley)",
-    "note": "Down in the Hudson valley, summers run a couple of degrees warmer and winters bring somewhat less snow."
+    "id": "snow-ice-and-rain",
+    "title": "Snow, ice and hard rain",
+    "paragraphs": [
+     "Storms sort themselves by height here. In the storm of 13–15 March 2023 the Weather Service reported that most valleys got 18 to 38 cm of snow and most higher places 38 to 76 cm. Observers measured about 58 cm in Pittsfield and about 81 cm in Windsor, up on the plateau to the east. It described the Berkshire snow as heavy and upslope: air was being pushed up the hills.",
+     "How much falls in a normal winter is harder to state. The airport has no current snowfall normal. Its daily readings from 1948 to 1967 average about 195 cm a year, and the Worthington station, about 28 km east-southeast and at a similar height to the airport, has a 1991–2020 normal of about 196 cm. The modelled record keeps some snow on the ground on about 137 days a year.",
+     "Rain does more damage to streets and basements. The airport measured about 184 mm on 8 October 2005 and 269 mm in July 2021. Older floods were wider: 500 people left their homes in the Berkshires in April 1987, and in March 1977 water threatened to run over the Pontoosuc Dam in Pittsfield, which held."
+    ]
+   },
+   {
+    "id": "river-and-cleanup",
+    "title": "The river, the plant and the cleanup",
+    "paragraphs": [
+     "From 1932 to 1977 General Electric built and repaired transformers containing PCBs in Pittsfield, and the chemicals reached the soil and the whole length of the Housatonic. A consent decree entered in October 2000 set out the cleanup. Work on the river’s first half-mile stretch beside the plant finished in 2002, and the next stretch, to Fred Garner Park, in 2007.",
+     "The job is not over. Plans for the river south of the city include a disposal site in Lee, which was reported as under construction in 2026, while the most contaminated material is to be sent out of state. Since 1977 there has been a ban on fishing in, or eating fish from, parts of the river, and EPA says the restrictions will stay until PCB levels fall. Anyone buying near the water should read EPA’s cleanup records first.",
+     "Clean water for the city comes from somewhere else. Reports in 2020 described Cleveland Brook Reservoir, in the hills to the east, as the source of about two-thirds of the supply. Outdoor watering limits became mandatory on 16 September 2020 and on 8 August 2022, both in dry summers, so a wet climate on paper does not mean an unlimited tap."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Pittsfield is cold for Massachusetts because it is high and far inland. The city sits at about 317 m on the floor of the Housatonic valley, with the Taconic Range to the west and the Berkshire Hills to the east. January nights average about −10 °C, roughly 5 °C colder than at Boston’s airport. The hills lift passing air and wring out extra snow, while on still nights cold air can settle on low ground. Summer stays mild, near 26 °C by day, and rain falls in every month. The same streams that water the valley powered its mills and still flood its streets.",
   "history": [
-   "On 5 August 1850, a group of writers went on a picnic hike up Monument Mountain, south of Pittsfield. Among them were Nathaniel Hawthorne, the celebrated author of The Scarlet Letter, and a younger writer named Herman Melville, who was summering in Pittsfield and would buy a farm there six weeks later. A thunderstorm drove them into a rock shelter, where they drank champagne and talked. Melville was smitten with Hawthorne's genius, and over the next year he wrote his masterpiece at the farm, which he called Arrowhead. From his study window he could see Mount Greylock, whose long, humped profile, it is often said, reminded him of a great whale. The book, Moby-Dick, published in 1851, was dedicated to Hawthorne. It sold poorly, and it took decades for the world to recognise it as one of the greatest American novels.",
-   "The Mohican people lived along the Housatonic River, calling the place Pontoosuc, a haven where deer wintered. After the colonial wars, settlers moved in, and the town incorporated in 1761, named for the British statesman William Pitt. A town bylaw of 1791, forbidding anyone to play baseball within 80 yards of the new meeting house to protect its windows, is the earliest known written reference to the game in America. In the nineteenth century Pittsfield became a mill town, making woollen cloth from the fleece of merino sheep, and Shakers at nearby Hancock built a famous round stone barn in 1826.",
-   "In 1886 an engineer named William Stanley used his new electrical transformer to light the streets of Great Barrington, south of Pittsfield, a key step toward the alternating-current power systems used around the world today. He soon set up a factory in Pittsfield, which General Electric took over in 1903. GE's plant became the city's biggest employer, making transformers, and later plastics and weapons systems. When GE wound down its operations from the 1980s, Pittsfield lost thousands of jobs and was left with contamination from chemicals called PCBs in the Housatonic River. Today the city is reinventing itself as an arts and services centre for the Berkshires."
+   "This was Mohican country, centred on the upper Hudson and Housatonic rivers. European epidemics and war with the Mohawk hit them hard in the seventeenth century, and many moved east into what is now Berkshire County, around Stockbridge to the south. After the Revolution they were pushed west, first to Oneida land in New York and later to Wisconsin, where their descendants belong to the Stockbridge-Munsee Community. The colonial name Pontoosuck comes from a Mohican word given as “falls on the brooks”.",
+   "Jacob Wendell of Boston bought the land in 1738 to resell. Settlement began in 1743, stalled in wartime, and resumed; the town was incorporated in 1761 and named for the British statesman William Pitt. Mills followed the streams. Merino sheep arrived in 1807 and wool led the local economy for most of a century. Pittsfield took the county seat from Lenox in 1868 and became a city in 1891.",
+   "In 1886 William Stanley lit shops and offices in Great Barrington with alternating current, using transformers to carry the power. He founded an electrical company in Pittsfield in 1890, and General Electric took control in 1903. The city had nearly 50,000 people by 1930 and peaked at 57,879 in 1960, and the company’s workforce once topped 13,000. Its transformer and aerospace work later closed or moved away. The census counted 43,927 people in 2020."
   ],
-  "deepTitle": "Melville's whale",
+  "deepTitle": "Melville and baseball",
   "deep": [
-   "Melville lived at Arrowhead from 1850 to 1863, writing Moby-Dick, Pierre, The Piazza Tales and other works there while running the farm. He struggled to support his family on his writing and eventually moved back to New York, where he worked as a customs inspector for nearly twenty years. Arrowhead is now a museum, and visitors can stand in his study and look out at Greylock.",
-   "The Hancock Shaker Village, a few kilometres west of Pittsfield, was home to a community of the Shakers, a religious sect known for their celibacy, simple living and beautifully crafted furniture. Their round stone barn allowed one farmer standing in the centre to feed dozens of cows arranged in a circle. The village was active from about 1790 to 1960 and is now a museum.",
-   "Pittsfield's 1791 baseball bylaw was found in 2004 by a historian searching the town archives. Its discovery made headlines, since it predated the game's supposed invention by Abner Doubleday in Cooperstown in 1839 by nearly half a century. Pittsfield's minor-league ballpark, Wahconah Park, built in 1919, is famous for facing west, so that games are sometimes halted while the setting sun blinds the batters.",
-   "General Electric's legacy in Pittsfield is mixed. For decades the company provided good jobs and made the city prosperous; at its peak, GE employed about thirteen thousand people in Pittsfield. But it also dumped PCBs, chemicals used in transformers, into the Housatonic and into landfills around the city. A major cleanup has been underway for years, and the city and region have been working to rebuild a more diverse economy."
+   "On 5 August 1850 Herman Melville, on holiday in Pittsfield, joined a picnic on Monument Mountain, about 23 km to the south-southwest, and met Nathaniel Hawthorne. The two became friends at once. Within weeks Melville had borrowed money and bought a farm next to his uncle’s. He named it Arrowhead, after the points turned up at planting time, finished Moby-Dick there, and dedicated the book to Hawthorne. Money trouble sent the family back to New York in 1863.",
+   "A town bylaw of 1791 banned ball games, “baseball” among them, within about 73 m of the new meeting house, to save its windows. The historian John Thorn came across a reference to it in 2004, and a librarian found the original in the Berkshire Athenaeum. If it means a recognizable form of the modern game, it was then the earliest known mention in America. In 1859 Amherst beat Williams here, 73–32, in the first college baseball game.",
+   "Wahconah Park, the city’s ballpark, was built in 1919, before field lighting, so nobody minded that its diamond faces due west. Umpires have been known to stop play while the sun sets in the batters’ eyes. Lights came in 1946, and a dike was put up in 1927 to hold back the Housatonic. The later grandstand did not last: it was judged unsound, and in July 2025 the parks commission voted to demolish it and rebuild.",
+   "The Hancock Shakers organized their village just west of the city in 1790 and lived mainly by farming; garden seeds were their most profitable early trade. In the 1830s about 300 of them owned some 12 km² of land. In the Round Stone Barn of 1826, wagons entered on an upper level, unloaded hay into the centre and drove out without backing up. The Shakers closed the village in 1960, and it is now a museum."
   ]
  },
  "hero": {
   "file": "Saddle Ball Mountain from Pittsfield.JPG",
-  "alt": "Saddle Ball Mountain and Mount Greylock over the Berkshire hills from Pittsfield"
+  "alt": "Saddle Ball Mountain, left, and Mount Greylock, right, seen across Pontoosuc Lake in Pittsfield, July 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter about 1 / −9 °C, summer near 26 / 13 °C, about 1,280 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.4, meanLowC -8.5; summer meanHighC 25.8, meanLowC 13.3; annual precipMm 1281.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "154 frost-free days, about 1,260 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 154; growingDegreeDaysBase10C 1257; coldestNightOfAnAverageYearC -23.1; longestDrySpellDays 14.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July 27 / 14 °C, January nights −10 °C, 153 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.1, lowC 14.5; January lowC -10.1; frostDays 152.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: January mean below −3 °C, July mean below 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC -0.3, lowC -10.1; July highC 27.1, lowC 14.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "January nights +0.4 °C, precipitation about 3 % higher than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "janLowDeltaC 0.4; annualPrecipDeltaPct 2.8; jjaHighDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Norfolk wetter, about 1,470 mm, July afternoon 1 °C cooler, similar winter nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "norfolk-ct sheet: annual precipMm 1472; July highC 25.9; winter meanLowC -8.6; authoredM 427",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Airport January night −10.1 °C, July afternoon 26.3 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014763.csv",
+    "quote": "PITTSFIELD MUNI AP, MA US: MLY-TMIN-NORMAL month 01, MLY-TMAX-NORMAL month 07 (values converted to °C)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "North Adams afternoons about 1 °C warmer, nights equal on average",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00054768.csv",
+    "quote": "NORTH ADAMS HARRIMAN AP, MA US: MLY-TMAX-NORMAL and MLY-TMIN-NORMAL, elevation 199.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Boston January nights −4.9 °C, July 18.9 °C, snowfall about 125 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014739.csv",
+    "quote": "BOSTON LOGAN INTL AP, MA US: MLY-TMIN-NORMAL, MLY-SNOW-NORMAL (values converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Albany July 28.8 °C, snowfall about 150 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014735.csv",
+    "quote": "ALBANY AP, NY US: MLY-TMAX-NORMAL month 07, MLY-SNOW-NORMAL (values converted)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Worthington snowfall normal about 196 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00199972.csv",
+    "quote": "WORTHINGTON, MA US: MLY-SNOW-NORMAL, twelve months added and converted",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Median last freeze 5 May, first 5 October; one in ten after 21 May; 52 days staying below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014763.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/05; ANN-TMIN-PRBFST-T32FP50 10/05; ANN-TMIN-PRBLST-T32FP10 05/21; ANN-TMAX-AVGNDS-LSTH032 52.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks",
+    "claim": "183.6 mm on 8 Oct 2005; 269 mm in July 2021; −27.1 °C on 4 Feb 2023; record −32.2 °C Feb 1943; −2.7 °C on 18 May 2023; snowfall 1948–1967 about 195 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014763.csv",
+    "quote": "2005-10-08 PRCP 1836; 2023-02-04 TMIN -271; 1943-02-15 TMIN -322; 2023-05-18 TMIN -27",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flash flooding of 18 July 2021 closed roads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/July_2021_Heavy_Rain_Flooding",
+    "quote": "Widespread flash flooding occurred on July 18. Numerous roadways were closed in Lenox, Richmond, Lee, Otis, Becket and Pittsfield.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "13 July 2023: Bradford, Center and Union streets flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/July2023_SevereFlooding",
+    "quote": "Bradford Street, Center Street and Union Street all",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport wind chill near −41 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/February_3-4_2023_Arctic_Cold",
+    "quote": "PITTSFIELD MUNICIPAL AIRPORT -41 F 0154 AM 02/04 ASOS",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "March 2023: about 58 cm in Pittsfield, 81 cm in Windsor",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/March_13-15_2023_Noreaster",
+    "quote": "Pittsfield 23.0 727 AM 3/15 WeatherNet6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "October 2020 gust of about 97 km/h at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/High-End_Severe_Weather_Event_October_7_2020",
+    "quote": "TSTM WND GST PITTSFIELD MUNICIPAL AP",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "December 2008 ice up to about 2.5 cm; 1977 dam and 1987 evacuations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/PastEvents",
+    "quote": "The Pontoosuc Dam in Pittsfield, MA was threatened by overtopping but held.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January 2025 upslope snow on the northern Berkshires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/aly/Jan1-5_2025_LakeEffectSnow",
+    "quote": "Outside of the lake-effect snow, persistent upslope flow brought",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "PCB transformers built and serviced 1932–1977",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/ge-housatonic/cleaning-housatonic",
+    "quote": "From 1932 through 1977, General Electric manufactured and serviced electrical transformers containing PCBs.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Ban on fishing or eating fish since 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/ge-housatonic/cleaning-housatonic",
+    "quote": "Since 1977 there has been a ban on fishing / consumption of fish from areas of the Housatonic River.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lee disposal site under construction in 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Housatonic_River",
+    "quote": "the disposal facility in Lee is under construction",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heaviest-storm rain up 70 % since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Branches of the Housatonic meet in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pittsfield,_Massachusetts",
+    "quote": "Pittsfield lies at the confluence of the east and west branches of the Housatonic River",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Amherst beat Williams 73–32 in 1859",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pittsfield,_Massachusetts",
+    "quote": "In 1859, the first intercollegiate baseball game was played in Pittsfield.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Melville met Hawthorne on 5 August 1850",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arrowhead_(Herman_Melville_House)",
+    "quote": "On August 5, 1850, Melville met Nathaniel Hawthorne for the first time",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Grandstand voted for demolition, July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wahconah_Park",
+    "quote": "In July 2025, the Pittsfield Parks Commission voted to have the grandstand demolished.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "300 Shakers, 12 km² by the 1830s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hancock_Shaker_Village",
+    "quote": "by the 1830s some 300 Hancock Shakers owned about 3,000 acres",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Stanley founded his company in Pittsfield in 1890",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_Stanley_Jr.",
+    "quote": "In 1890, Stanley founded the Stanley Electric Manufacturing Company in Pittsfield, Massachusetts.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital with 198 staffed beds in 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berkshire_Medical_Center",
+    "quote": "In 2022, the hospital reported 198 staffed beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslide scars above Adams",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Greylock",
+    "quote": "landslide scars above the city of Adams",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Berry Pond at about 660 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pittsfield_State_Forest",
+    "quote": "is the highest natural body of water in the state",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "City point shaded 5b, 6a patches to the southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MA300_HS.png",
+    "quote": "map image: Pittsfield marker in the 5b shade",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Butternut Fire smoke reached Lenox, Lee and Pittsfield",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wamc.org/news/2024-11-20/defying-expectations-great-barrington-wildfire-expands-tenfold-to-1-100-acres-heavy-smoke-blankets-the-berkshires",
+    "quote": "heavy smoke blankets the berkshires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "One in four county renters severely cost-burdened",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mass.gov/info-details/berkshire-county-housing-snapshot",
+    "quote": "one in four renters is severely cost-burdened",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Mandatory limits in September 2020 and August 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iberkshires.com/story/63036/Pittsfield-Implementing-Mandatory-Water-Restrictions.html",
+    "quote": "Pittsfield Implementing Mandatory Water Restrictions",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.history[2]",
+    "was": "The city passed 50,000 people by 1930, and the company’s workforce once topped 13,000.",
+    "now": "The city had nearly 50,000 people by 1930 and peaked at 57,879 in 1960, and the company’s workforce once topped 13,000.",
+    "why": "The census table gives 49,677 in 1930 and 57,879 in 1960; the article's prose rounds up."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "War and disease had cut the population sharply by the early eighteenth century, and many Mohicans gathered at Stockbridge, to the south.",
+    "now": "European epidemics and war with the Mohawk hit them hard in the seventeenth century, and many moved east into what is now Berkshire County, around Stockbridge to the south.",
+    "why": "The page describes epidemics, Mohawk wars and an eastward move, not a dated measure of population loss."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Melville, bats and barns",
+    "now": "Melville and baseball",
+    "why": "Label must be 4–22 characters."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Wahconah Park, a city ballpark with a wooden grandstand, was built in 1919, before anyone planned for night games. Its diamond faces due west, so umpires have been known to stop play while the sun sets in the batters’ eyes. Lights came in 1946. The Housatonic is close enough that a dike was put up in 1927 to hold back its floods.",
+    "now": "Wahconah Park, the city’s ballpark, was built in 1919, before field lighting, so nobody minded that its diamond faces due west. Umpires have been known to stop play while the sun sets in the batters’ eyes. Lights came in 1946, and a dike was put up in 1927 to hold back the Housatonic. The later grandstand did not last: it was judged unsound, and in July 2025 the parks commission voted to demolish it and rebuild.",
+    "why": "The page says the grandstand dates from 1950, is unsound and was voted for demolition in July 2025; the text presented it as standing since 1919."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Since 1977 there have been limits on fishing or eating fish from parts of the river, and EPA says they will stay until PCB levels fall.",
+    "now": "Since 1977 there has been a ban on fishing in, or eating fish from, parts of the river, and EPA says the restrictions will stay until PCB levels fall.",
+    "why": "EPA calls it a ban; the softer wording understated a health restriction."
+   },
+   {
+    "field": "experience.texture",
+    "was": "but limits on eating fish from it remain",
+    "now": "but a ban on fishing or eating fish from parts of it remains",
+    "why": "EPA calls it a ban."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "in the hills at Dalton, as",
+    "now": "in the hills to the east, as",
+    "why": "Wikipedia lists the reservoir within Hinsdale, not Dalton."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "needed mandatory limits twice since 2020",
+    "now": "needed mandatory limits at least twice since 2020",
+    "why": "The sources show two rounds but do not rule out others."
+   },
+   {
+    "field": "place.soil",
+    "was": "texture \"Stony, loamy glacial till with lime in it, from schist and weathered limestone (Pittsfield series)\"; pH 5.5–7.4; The Pittsfield soil series is described as very deep and well drained, formed in calcareous till on uplands beside limestone valleys; its type location is in Great Barrington, in the same county. The pH range shown comes from a New York site description that lists Pittsfield among its soils, not from the series page. River flats and city lots will differ, so test before planting.",
+    "now": "Loam over calcareous till; pH 4.5–7.3, attributed to a Vermont map-unit sheet",
+    "why": "A repeated search confirmed the calcareous till, loam and drainage; the old pH came from a page only thought to list this soil."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "On 18 May 2023 the airport fell to −2.7 °C, and one report said some Berkshire orchards could not offer pick-your-own that year because the whole crop was lost.",
+    "now": "On 18 May 2023 the airport fell to −2.7 °C, nearly two weeks after its median last freeze of 5 May, so sloping ground that drains cold air is the safer site.",
+    "why": "The crop-loss report was never opened, and its headline names Brookfield Orchards, outside Berkshire County; the airport figures come from the opened daily record."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "July nights are about 2 °C warmer",
+    "now": "July nights are about 2.5 °C warmer",
+    "why": "1991–2020 July lows are 16.9 °C at Albany and 14.4 °C at Pittsfield airport."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Pittsfield soil series, established in Berkshire County in 1923, is described",
+    "now": "The Pittsfield soil series is described",
+    "why": "The date rested on a page nobody opened."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the 2024 fire, the orchard losses, housing",
+    "now": "the 2024 fire, housing",
+    "why": "The orchard-loss statement was removed."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Type location of the series is in Great Barrington; parent rock schist and weathered limestone",
+    "why": "Not found in the opened pages or in the repeated search."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Present-day ballpark \"with a wooden grandstand\"",
+    "why": "The grandstand was voted for demolition in July 2025."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Some Berkshire orchards lost the whole 2023 crop",
+    "why": "Known only from a search result about an orchard outside the county."
+   }
+  ]
  }
 }

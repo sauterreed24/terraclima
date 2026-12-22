@@ -11,22 +11,20 @@
   "lat": 38.9072,
   "lon": -77.0369,
   "elevationM": 15,
-  "reliefContext": "Potomac River fall-line city on the Atlantic coastal plain — heat island + Chesapeake moisture.",
-  "biome": "Humid subtropical urban forest",
+  "reliefContext": "Washington lies on the Atlantic Seaboard fall line, where the Potomac drops off the hard rock of the Piedmont at Little Falls and becomes a tidal river on the coastal plain. The centre sits low between the Potomac and Anacostia, inside a bowl of river terraces; the ground runs from sea level to an elevation of 125 m at Fort Reno.",
+  "biome": "City streets and parkland, with urban forest along Rock Creek and tidal freshwater marsh on the Anacostia",
   "koppen": "Cfa",
   "archetypes": [
    "urban-heat-contrast",
-   "river-valley-moderation",
-   "hurricane-coast"
+   "piedmont-transition"
   ],
   "drivers": [
    "continentality",
-   "river-moderation",
    "hurricane-track"
   ],
-  "summaryShort": "Mid-Atlantic humid subtropical capital — sultry summers, irregular Arctic outbreaks, and remnant tropical moisture.",
-  "summaryImmersive": "Washington lies on the Potomac River where the Piedmont meets the coastal plain. Summer is hot and humid, with afternoons near 30°C and nights near 19°C, and the built-up centre stays several degrees warmer after dark than the suburbs. Humidity often makes it feel hotter than the thermometer reads. Winter is cool and changeable, with afternoons near 8°C and nights just below freezing, and snow varies greatly from year to year. About 1190 mm of precipitation falls evenly through the year. Spring and autumn are the comfortable seasons, and the cherry trees bloom around the end of March. Summer heat, severe thunderstorms and flooding along the rivers are the main risks.",
-  "whyDistinct": "Urban core on a humidity-rich latitude with Chesapeake–Atlantic moisture pathways.",
+  "summaryShort": "A low-built capital where the Potomac turns tidal: sticky summers with warm nights downtown, changeable winters, cherry blossoms around late March, and water that can arrive from three directions.",
+  "summaryImmersive": "Washington stands where the Potomac leaves the rocky Piedmont and becomes a tidal river. July afternoons average about 31 °C and nights about 21 °C, with enough humidity to make both feel warmer. Beside the river at Reagan National Airport, nights average about 3 °C warmer than at Dulles Airport out to the west. Winter is changeable: afternoons near 8 °C, nights a little below freezing, and snowfall that swung from about 142 cm in one season to about 1 cm in another. Around 1,190 mm of precipitation falls in a year, spread through every month. The Tidal Basin’s cherry trees usually peak between late March and early April. Museums, monuments, a large rail network and long woodland trails sit close together. The costs are summer heat, expensive housing, and floods that can come from upriver, from the tide or from a single cloudburst.",
+  "whyDistinct": "Three things meet here. The fall line puts a tidal river, low filled ground and higher terraces inside one city, so flood risk and summer air can change over a short distance. The built-up core holds heat after sunset: in the 1991–2020 normals the riverside airport has a median 241 days between freezes, the National Arboretum 224 and Dulles, at a higher elevation to the west, 194. And the city lies far enough inland for hot continental summers, yet storm surge still climbs the Potomac to its waterfront. The airport comparison mixes the effects of pavement, water and elevation, which cannot be separated here.",
   "climate": {
    "tempHighC": [
     6,
@@ -72,65 +70,95 @@
    ],
    "annualPrecipMm": 1115,
    "frostFreeDays": 220,
-   "hardinessZone": "7b"
+   "hardinessZone": "8a",
+   "snowCm": [
+    12,
+    6,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
   },
   "soil": {
-   "texture": "Silty coastal plain and urban fill",
+   "texture": "Coastal-plain soils mapped largely as urban-land complexes, with filled ground near the rivers",
    "drainage": "imperfect",
    "phRange": [
     5.5,
     7.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The city’s soil map pairs the Beltsville, Chillum and Christiana series with paved “urban land”, and parts of the National Mall and Foggy Bottom are former marsh or river that was filled in. Yard soil can therefore change from lot to lot. The pH range is an editor’s estimate; test a bed before planting food in it."
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
-    "Cherry trees",
-    "Dogwood",
-    "Warm-season turf"
+    "Tomatoes and peppers",
+    "Sweet potatoes and okra",
+    "Flowering cherries",
+    "Azaleas",
+    "Lotus and water lilies in ponds"
    ],
    "tricky": [
-    "Cool-climate small fruit"
-   ]
+    "Early blossom in March, when a late frost can still strike",
+    "Lettuce, spinach and peas once the hot nights of June arrive",
+    "Anything needing full sun or deep soil on a small, shaded city lot"
+   ],
+   "orchard": "The best-known trees are ornamental: 3,020 cherries arrived from Tokyo in 1912. Early bloom is the weak point, for a frost on 14–16 March 2017 destroyed roughly half of that year’s Yoshino blossom.",
+   "homeGarden": "About 223 frost-free days and some 2,300 growing degree days (base 10 °C) suit tomatoes, peppers, okra and sweet potatoes. Median last freeze falls on 24 March at the riverside airport and 29 March at the National Arboretum. The 2023 USDA map shades the centre zone 8a and the higher neighbourhoods 7b."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "A built-up city with rain in every month: the longest dry spell of an average year lasts about 20 days. Smoke from distant fires is the likelier problem."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Potomac flooded much of southwest Washington in October 1942. In June 2006 a cloudburst flooded federal buildings and museums around Federal Triangle and washed out parts of Beach Drive. EPA also names Watts Branch and Oxon Run as flood-prone neighbourhood streams."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Metropolitan Washington Council of Governments declared a drought watch on 3 June 2026, after the Potomac fell to a 130-year low for the time of year; an earlier watch ran from July 2024 to June 2025. Officials called supplies adequate and asked for voluntary savings. Check whether the 2026 watch is still in force."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Reagan National averages about 40 days a year at 32.2 °C or more (1991–2020), and the grid gives about 51 nights that stay above 20 °C. The city’s record is 41.1 °C, reached in 1918 and 1930; 7 July 2012 came close at 40.6 °C."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −12.8 °C, and Reagan National averages about 60 nights at or below freezing (1991–2020). The record low, −26 °C, dates from 11 February 1899."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke is usually an imported, short-lived problem. In early June 2023 smoke from Canadian wildfires fouled the city’s air, delayed flights and was among the region’s worst on the morning of 8 June."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Hurricane Isabel in September 2003 brought down about 1,600 trees and cut power to about 129,000 customers in the city. The derecho of 29 June 2012 cut power to about 68,000. A 2016 blizzard closed the entire Metro system for a weekend."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most streets are on gentle terraces. Slopes deserve a check mainly along the prominent escarpment east of the Anacostia River, where steep-sided ravines cut the upper terrace."
    },
    "coastal": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The tidal Potomac carries surge into the city: the National Weather Service puts the water level at Georgetown at about 2.7 m during Isabel in September 2003. The tide gauge has risen 344 mm since 1924, and sinking ground and high tides were flooding Tidal Basin walkways daily in places before a higher seawall was finished in December 2025."
    }
   },
   "scores": {
@@ -142,104 +170,936 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "policy workers",
-   "students"
+   "car-free living",
+   "public service and research careers",
+   "students",
+   "museum and theatre lovers"
   ],
   "travelFit": [
-   "monuments",
-   "museums"
+   "monuments and memorials",
+   "Smithsonian museums",
+   "cherry blossoms",
+   "city woodland walks"
   ],
-  "whoWouldLove": "East Coast urbanism with real seasons.",
-  "whoMightNot": "Dry-climate or cool-summer devotees.",
+  "whoWouldLove": "People who want a walkable, rail-served city with major museums, a real spring and autumn, woodland trails inside the city limits, and work in government, research or education.",
+  "whoMightNot": "Anyone who sleeps badly in warm, humid nights, needs a cheap home with a large garden, dislikes traffic and crowds, or wants dependable winter snow.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 76,
-   "accessFriction": 18,
+   "accessFriction": 6,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Washington",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Washington, D.C. (population, transport, building heights and housing)",
+     "url": "https://en.wikipedia.org/wiki/Washington,_D.C."
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — List of hospitals in Washington, D.C.",
+     "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Washington,_D.C."
+    },
+    {
+     "label": "Wikipedia — Ronald Reagan Washington National Airport",
+     "url": "https://en.wikipedia.org/wiki/Ronald_Reagan_Washington_National_Airport"
+    },
+    {
+     "label": "Wikipedia — Washington Metro",
+     "url": "https://en.wikipedia.org/wiki/Washington_Metro"
     }
-   ]
-  }
+   ],
+   "note": "Access is easy. The city has several major hospitals, among them MedStar Washington Hospital Center, George Washington University Hospital and Children’s National. Reagan National Airport is about 6 km south and Dulles about 37 km west, and Amtrak trains leave from Union Station. The Metro has 98 stations on six lines. Housing is the squeeze: city leaders have named the legal limit on building height as a main reason affordable homes are scarce. The cost score is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "big-meadows-va",
+    "label": "Big Meadows, Shenandoah",
+    "note": "About 129 km west-southwest on the Blue Ridge, at an elevation of 1,076 m. July afternoons average about 26 °C against Washington’s 31 °C, January nights about −6.5 °C against −2.9 °C, and only about three nights a year stay above 20 °C."
+   },
+   {
+    "placeId": "st-michaels-md",
+    "label": "St. Michaels, MD",
+    "note": "About 72 km east, across Chesapeake Bay. Summers are much the same, but surrounding water softens the cold: about 67 frost nights a year against Washington’s 78."
+   },
+   {
+    "placeId": "lewes-de",
+    "label": "Lewes, DE",
+    "note": "About 165 km east on Delaware Bay. July afternoons run about 1 °C cooler than in Washington, and only about two days a year pass 35 °C against about six."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Washington",
+    "role": "hub",
+    "population": "689,545 (2020)",
+    "note": "The commuter tide lifts the daytime population past one million; the metropolitan area holds about 6.3 million."
+   },
+   {
+    "name": "Arlington, VA",
+    "role": "town",
+    "population": "238,643 (2020)",
+    "note": "Directly across the Potomac, its centre about 7 km west-southwest, with dense urban corridors planned around its Metrorail lines."
+   },
+   {
+    "name": "Alexandria, VA",
+    "role": "town",
+    "population": "159,467 (2020)",
+    "note": "About 10 km south on the tidal Potomac. Old Town was partly evacuated in September 1996, when Hurricane Fran’s rain flooded its streets."
+   },
+   {
+    "name": "Silver Spring, MD",
+    "role": "town",
+    "population": "81,015 (2020)",
+    "note": "About 10 km north, just over the Maryland line; a large unincorporated community with its own business district."
+   },
+   {
+    "name": "Bethesda, MD",
+    "role": "town",
+    "population": "68,056 (2020)",
+    "note": "About 11 km northwest, on the Piedmont side; a business centre and a national centre for medical research."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the National Mall and its museums",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Smithsonian museums and the National Gallery line the core between the Capitol and the Washington Monument, so an indoor stop is close when heat or a thunderstorm builds."
+   },
+   {
+    "label": "See the cherry trees at the Tidal Basin",
+    "kind": "nature",
+    "season": "spring",
+    "note": "Peak bloom is likeliest from the last week of March to the first week of April; follow the Park Service bloom watch, and expect some newly planted trees along the rebuilt seawall."
+   },
+   {
+    "label": "Hike or ride in Rock Creek Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 7 km² of wooded valley through Northwest Washington, with footpaths, bridle trails and Peirce Mill. Stay out of the creek, which has high bacteria levels."
+   },
+   {
+    "label": "Visit the National Arboretum",
+    "kind": "nature",
+    "season": "spring",
+    "note": "About 180 ha in the northeast of the city, with azalea collections and the old columns of the Capitol’s East Portico."
+   },
+   {
+    "label": "See lotus at Kenilworth Aquatic Gardens",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Ponds of lotus and water lilies bloom in the hottest months beside the Anacostia’s tidal marsh, about 8 km east of downtown."
+   },
+   {
+    "label": "Cross to Theodore Roosevelt Island",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "A wooded island in the Potomac, reached by a footbridge from the Arlington side and closed to bicycles and cars."
+   },
+   {
+    "label": "Look over Great Falls",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "About 21 km west-northwest, the Potomac drops about 23 m in less than 2 km through a rocky channel, with Virginia on one bank and Maryland on the other."
+   }
+  ]
  },
  "experience": {
-  "feel": "Washington feels like a marble-and-brick heat sink on the banks of the Potomac. Where the river drops off the Piedmont onto the coastal plain, humid southerly air settles in for summer and the pavement holds the heat, so July afternoons near 31°C give way to sticky nights and thunderstorms; winters swing between raw rain and the occasional snowstorm, with January nights near −3°C, and about 1,190 mm of precipitation falls a year.",
+  "feel": "Marble, brick, big trees and heavy air. In July afternoons average about 31 °C, nights only fall to about 21 °C, and the paved centre gives back heat after dark. Winter moves between raw rain, mild thaws and the odd snowstorm, with January nights near −3 °C.",
   "seasons": {
-   "winter": "Changeable. Afternoons average 8°C and nights −2°C, most storms bring rain or a wintry mix, and a major snowfall every few years shuts the city down.",
-   "spring": "Cherry blossoms peak around the end of March or early April. Afternoons average 19°C, and pollen and sudden warm spells are part of the season.",
-   "summer": "Sticky heat, about 30°C by day and 19°C at night, and the paved city core holds the heat after dark. Late-day thunderstorms are common.",
-   "autumn": "The most comfortable season. Humidity breaks in September, afternoons average 20°C, and color peaks in late October and early November."
+   "winter": "Afternoons average about 8 °C and nights just under −1.5 °C. Reagan National averages about 35 cm of snowfall a year (1991–2020), mostly in January and February, but the total is erratic and many storms bring rain instead.",
+   "spring": "Afternoons rise from about 14 °C in March to 24 °C in May. Cherry blossom usually peaks between late March and early April, and a wet, windy day can end the show at once.",
+   "summer": "Afternoons near 30 °C, nights near 19 °C across the season and warmer in July, with frequent thunderstorms. July is the wettest month at about 128 mm.",
+   "autumn": "September still reaches about 27 °C, October about 20 °C and November about 14 °C. The nights cool quickly, though the remains of a tropical storm can still bring a very wet day."
   },
-  "travelerFit": "Visitors come for the monuments, the Smithsonian museums and the cherry blossoms. Spring and autumn are far kinder than July.",
-  "residentFit": "A capital city of government, law and policy work, with good transit and high housing costs. It suits people whose careers are here.",
-  "texture": "The yearly cost is summer heat and humidity, heavier in the paved core. Flooding is the hazard, from the Potomac and from intense downpours that overwhelm low streets."
+  "travelerFit": "Come for the monuments, the Smithsonian museums and spring blossom. April and October are easier for walking than July, when an early start and a museum in the afternoon make a better day.",
+  "residentFit": "It suits people who value transit, culture and walking over space. Work is centred on government, research, education and services; the price is costly housing, summer humidity and traffic for those who drive.",
+  "texture": "The choice of address matters. Low ground by the rivers and buried streams has the flood worry, and heat varies widely between neighbourhoods: on one August afternoon in 2018 they differed by about 9 °C. Ask about basements, drains and shade as well as the rent."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Reagan National AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against the National Arboretum station (GHCN-Daily USC00186350, 5.8 km); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Washington Reagan National Airport",
+    "kind": "noaa",
+    "note": "About 1,062 mm of precipitation and 35 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013743.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Washington Reagan National Airport",
+    "kind": "noaa",
+    "note": "Median last freeze 24 March, first 18 November; about 40 days at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013743.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, National Arboretum",
+    "kind": "noaa",
+    "note": "Median last freeze 29 March; median 224 days between freezes.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00186350.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Washington Dulles Airport",
+    "kind": "noaa",
+    "note": "Nights average about 3 °C cooler than at Reagan National; about 53 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093738.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Washington Dulles Airport",
+    "kind": "noaa",
+    "note": "Median 194 days between freezes.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00093738.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Baltimore/Washington International Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093721.csv"
+   },
+   {
+    "label": "National Weather Service — Washington, D.C. seasonal snowfall since 1887",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/lwx/climate/dcasnow.pdf"
+   },
+   {
+    "label": "National Weather Service — Hurricane history for the Washington and Baltimore region",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lwx/hurricane_history"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maryland and District of Columbia",
+    "kind": "usda",
+    "note": "City centre shaded 8a, higher neighbourhoods 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for the District of Columbia (November 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-11/documents/climate-change-dc.pdf"
+   },
+   {
+    "label": "National Park Service — Sea level rise in the DC area",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/sea-level-rise-in-the-dc-area.htm"
+   },
+   {
+    "label": "National Park Service — Tidal Basin seawall work finished early (December 2025)",
+    "kind": "other",
+    "url": "https://www.nps.gov/nama/learn/news/seawallcomplete.htm"
+   },
+   {
+    "label": "National Park Service — Cherry blossom bloom watch",
+    "kind": "other",
+    "url": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm"
+   },
+   {
+    "label": "National Park Service — History of the cherry trees",
+    "kind": "other",
+    "url": "https://www.nps.gov/subjects/cherryblossom/history-of-the-cherry-trees.htm"
+   },
+   {
+    "label": "National Park Service — Kenilworth Park and Aquatic Gardens",
+    "kind": "other",
+    "url": "https://www.nps.gov/keaq/index.htm"
+   },
+   {
+    "label": "Wikipedia — Washington, D.C.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington,_D.C."
+   },
+   {
+    "label": "Wikipedia — Geography of Washington, D.C.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_Washington,_D.C."
+   },
+   {
+    "label": "Wikipedia — History of Washington, D.C.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Washington,_D.C."
+   },
+   {
+    "label": "Wikipedia — Atlantic Seaboard Fall Line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_Seaboard_Fall_Line"
+   },
+   {
+    "label": "Wikipedia — Potomac River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Potomac_River"
+   },
+   {
+    "label": "Wikipedia — Anacostia River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anacostia_River"
+   },
+   {
+    "label": "Wikipedia — Rock Creek (Potomac River tributary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rock_Creek_(Potomac_River_tributary)"
+   },
+   {
+    "label": "Wikipedia — Rock Creek Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rock_Creek_Park"
+   },
+   {
+    "label": "Wikipedia — Tidal Basin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tidal_Basin"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Isabel in Maryland and Washington, D.C.",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Isabel_in_Maryland_and_Washington,_D.C."
+   },
+   {
+    "label": "Wikipedia — June 2012 North American derecho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho"
+   },
+   {
+    "label": "Wikipedia — January 2016 United States blizzard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_2016_United_States_blizzard"
+   },
+   {
+    "label": "Wikipedia — Mid-Atlantic United States flood of 2006",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mid-Atlantic_United_States_flood_of_2006"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Knickerbocker storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Knickerbocker_storm"
+   },
+   {
+    "label": "Wikipedia — Nacotchtank",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nacotchtank"
+   },
+   {
+    "label": "Wikipedia — Burning of Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burning_of_Washington"
+   },
+   {
+    "label": "Wikipedia — White House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_House"
+   },
+   {
+    "label": "Wikipedia — Washington Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_Monument"
+   },
+   {
+    "label": "Wikipedia — Marian Anderson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marian_Anderson"
+   },
+   {
+    "label": "Wikipedia — National Cherry Blossom Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Cherry_Blossom_Festival"
+   },
+   {
+    "label": "Wikipedia — Georgetown",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Georgetown_(Washington,_D.C.)"
+   },
+   {
+    "label": "Wikipedia — National Mall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Mall"
+   },
+   {
+    "label": "Wikipedia — United States National Arboretum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/United_States_National_Arboretum"
+   },
+   {
+    "label": "Wikipedia — Theodore Roosevelt Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_Island"
+   },
+   {
+    "label": "Wikipedia — Great Falls (Potomac River)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Falls_(Potomac_River)"
+   },
+   {
+    "label": "Wikipedia — Washington Metro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_Metro"
+   },
+   {
+    "label": "Wikipedia — Washington Dulles International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dulles_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Arlington County, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arlington,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Alexandria, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alexandria,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Silver Spring, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Silver_Spring,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Bethesda, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bethesda,_Maryland"
+   },
+   {
+    "label": "NOAA Climate.gov — Detailed maps of urban heat island effects in Washington, DC, and Baltimore (search result)",
+    "kind": "noaa",
+    "url": "https://www.climate.gov/news-features/features/detailed-maps-urban-heat-island-effects-washington-dc-and-baltimore"
+   },
+   {
+    "label": "Metropolitan Washington Council of Governments — Regional drought watch, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.mwcog.org/newsroom/2026/06/02/cog-declares-regional-drought-watch-encourages-wise-water-use/"
+   },
+   {
+    "label": "Metropolitan Washington Council of Governments — Regional drought watch lifted, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.mwcog.org/newsroom/2025/06/20/cog-lifts-regional-drought-watch-/"
+   },
+   {
+    "label": "DC Water — Regional drought watch declared, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.dcwater.com/about-dc-water/media/news/dc-water-urges-customers-conserve-water-regional-drought-watch-declared"
+   },
+   {
+    "label": "Interstate Commission on the Potomac River Basin — Drought watch declared (search result)",
+    "kind": "other",
+    "url": "https://www.potomacriver.org/news/press-release-drought-watch-declared-for-metropolitan-washington-region/"
+   },
+   {
+    "label": "DC GIS — Soil type map layer (search result)",
+    "kind": "other",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Environment_Land/MapServer/17"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025; the grid agrees with the National Arboretum station within 0.4 °C and 4 % for precipitation. Snowfall, freeze dates and heat-day counts are 1991–2020 NOAA normals for the stations named. Reagan National is warmer at night and about 11 % drier than the grid cell. The coldest night of an average year on the grid (−12.8 °C) falls in hardiness zone 7b, just short of the 8a that the 2023 USDA map shows for the city centre. The heat-map neighbourhood results, the drought watches and the soil series rest on search results rather than opened pages. The pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "More dangerous heat indices; wetter extremes.",
-   "outlook2100": "Potomac flooding risk rises.",
+   "outlook2050": "EPA reported in 2016 that the region had warmed by more than 1.1 °C in a century and that five of the six hottest summers on record had come since 2010. It expects more hot days and warm nights, more frequent heavy downpours, wetter winters and springs, and drier soil in summer and autumn. No downscaled projection for the city is used here.",
+   "outlook2100": "EPA’s 2016 estimate was that sea level in the District is likely to rise by about 40 cm to 1.2 m over the following century if warming continues. Few homes stand low enough to be permanently covered, but a higher river gives floods and surges a higher starting point and slows storm drains.",
    "keyShifts": [
     {
-     "variable": "Humid heat",
-     "direction": "up"
+     "variable": "Tidal Potomac level",
+     "direction": "up",
+     "note": "The gauge in Southwest Washington has risen 344 mm over about a century (National Park Service)."
+    },
+    {
+     "variable": "Hot days and warm nights",
+     "direction": "up",
+     "note": "EPA expects both to increase, with the city already warmer than its surroundings."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation from the heaviest storms has increased by more than 25% across the eastern United States since 1958 (EPA)."
+    },
+    {
+     "variable": "Cherry blossom date",
+     "direction": "down",
+     "note": "Peak bloom came about five days earlier than in 1921 when EPA reported in 2016."
     }
    ],
-   "resilienceNote": "Tree canopy is equity and health policy."
-  }
+   "resilienceNote": "Storage tunnels are cutting the sewer overflows that follow heavy rain, and a taller Tidal Basin seawall was completed in December 2025. For a household, shade, reliable cooling and a dry basement matter most; so does knowing whether the street lies near a buried or flood-prone stream."
+  },
+  "deepSections": [
+   {
+    "id": "where-the-river-turns-tidal",
+    "title": "Where the river turns tidal",
+    "paragraphs": [
+     "Upstream of the city the Potomac is a rocky river. It drops about 23 m at Great Falls, then leaves the Piedmont at Little Falls and meets the tide close to the District line. Ships could go no farther than Georgetown, which made it a port before there was a capital. Below that point the river widens slowly toward Chesapeake Bay.",
+     "The land follows the same divide. The White House and the Capitol stand in the bottom of a bowl, with river terraces rising around it, a prominent escarpment east of the Anacostia and an elevation of 125 m at Fort Reno in the northwest. Parts of the Mall and Foggy Bottom were once marsh or open river, and Tiber Creek was put underground in the 1870s.",
+     "The Potomac also supplies the taps, through an aqueduct whose full pipeline from Great Falls opened in 1864. Low flow is therefore a city matter. Regional officials declared a drought watch in June 2026, a year after the last one ended, though they described supplies as adequate and asked only for voluntary savings."
+    ]
+   },
+   {
+    "id": "warm-nights-and-shaded-streets",
+    "title": "Warm nights and shaded streets",
+    "paragraphs": [
+     "July nights average about 22 °C at both Reagan National and the National Arboretum, and about 19 °C at Dulles (1991–2020). Averaged over the year, the gap between the two airports is about 3 °C. Dulles lies about 85 m higher and is less built-up, so pavement is only part of the reason.",
+     "Differences inside the city can be larger for a few hours. When volunteers measured air temperatures on 28 August 2018, neighbourhoods ranged from about 29 °C to 39 °C that afternoon. NOAA named Bloomingdale, Michigan Park and Queens Chapel among the hot spots. That is one hot day, not an average, but it shows how much the choice of neighbourhood can matter."
+    ]
+   },
+   {
+    "id": "three-ways-to-flood",
+    "title": "Three ways to flood",
+    "paragraphs": [
+     "Rain in the mountains can send a flood down the Potomac. In October 1942 about 137 mm fell on the city in three days while heavier rain fell upstream, and much of southwest Washington went under. Hurricane Agnes brought another major river flood in June 1972, cresting at Wisconsin Avenue about 0.7 m below the 1942 record.",
+     "Water can come from the sea as well. The 1933 Chesapeake–Potomac hurricane and Isabel in 2003 both pushed a surge up the estuary, and Isabel flooded the Washington Navy Yard. On an ordinary day the effect is smaller but more frequent. Where the old Tidal Basin seawall had sunk, high tides came over the walkways daily, so the Park Service rebuilt the south-side wall on deeper foundations, to a plan that made it about 1.45 m taller, and announced its completion in December 2025.",
+     "The third route is a cloudburst. In June 2006 rain flooded the National Archives, other federal buildings and some Smithsonian museums. About one third of the city has old combined sewers, and heavy rain can send sewage into the rivers and Rock Creek. A home far from the waterfront can still have a vulnerable basement or a flood-prone street."
+    ]
+   },
+   {
+    "id": "reading-the-cherry-calendar",
+    "title": "Reading the cherry calendar",
+    "paragraphs": [
+     "Tokyo sent 3,020 cherry trees in 1912, after a first shipment arrived infested in 1910. The Park Service calls peak bloom the day when 70% of the Yoshino blossoms around the Tidal Basin are open. The last week of March and the first week of April are the likeliest, but the date follows the weather: it came on 15 March in 1990 and 18 April in 1958.",
+     "Between 2004 and 2026 the recorded peak ranged from 17 March, in 2024, to 10 April, in 2014 and 2015. The Park Service says a firm forecast is almost impossible more than ten days ahead. For a trip built around the flowers, flexible dates are worth more than an early guess, and cool, calm weather makes the show last longer."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Washington sits at the Atlantic fall line on the Potomac, where Piedmont rock meets coastal-plain tidewater. Chesapeake moisture and continental air masses take turns; summers are sultry, winters irregularly cold. The urban heat island lifts night minima above the surrounding suburbs. Remnant tropical systems and nor’easters both find the rivers. It is a humid-subtropical capital with a mid-Atlantic storm track, not a New England city and not the Deep South, though summer can feel like a vote for the latter.",
-  "immersive": "July in the District is a damp wool suit: 31 °C afternoons, nights that barely drop, and a sweet-rot smell of the Tidal Basin when the air stalls. Magnolias and brick hold heat after dark. January can be a gray thaw or a brief Arctic event that ices the Mall. You hear helicopters, sirens, and, after a summer storm, the roar of Rock Creek. Cherry bloom is a climate festival with a frost risk. Flooding on the Potomac and in basement apartments is the unglamorous hydrology under the monuments. The city feels important and swampy in the same hour.",
-  "feel": "Washington feels like a grand stage built on a humid river plain. Its broad avenues, white marble monuments and green open spaces sit where the Potomac drops off the Piedmont onto the coastal plain, and its climate is properly Southern in summer — hot, sticky and thundery — while winters bring raw cold and the occasional heavy snow. Spring, when the cherry blossoms bloom around the Tidal Basin, and autumn are the city's finest seasons.",
+  "why": "Washington sits at the fall line, where the Potomac leaves Piedmont rock for the soft sediments of the coastal plain and starts to feel the tide. Hot, humid summers and short cold spells reflect a position on the eastern side of the continent, with Atlantic moisture close enough to feed storms in every season. The low centre lies in a bowl of terraces, and its paving and masonry hold warmth after sunset. At Reagan National Airport the average night is about 3 °C warmer than at Dulles, which is both less built-up and higher. Water shapes the risks: river floods come down from the mountains, storm surge comes up the estuary, and cloudbursts fill the lowest streets.",
+  "immersive": "On a still July evening the day’s heat lingers in the brick and stone, and a thunderstorm may be the first relief. January can bring a grey thaw or a brief freeze. In late March the Tidal Basin is ringed with pale blossom, while the river lifts and drops with the tide beside it. A few kilometres north, Rock Creek runs through a wooded valley with the city on both banks.",
+  "feel": "A formal city on a natural river edge. Broad avenues and low rooflines leave a great deal of sky, and woods, marsh and tidal water begin a short way from the monuments. Summer air is thick, winter is unsettled, and spring and autumn draw people outdoors.",
   "seasons": {
-   "winter": "Cold, grey and changeable — afternoons near 8°C, nights just below freezing, and storms that can bring rain, sleet or snow. Most winters bring only a few modest snowfalls, but occasional big storms bury the city and shut down the federal government. Arctic blasts are short-lived.",
-   "spring": "The cherry blossom season — afternoons warming from about 14°C in March to 25°C by late May, the famous Japanese cherry trees around the Tidal Basin bursting into bloom in late March or early April, followed by dogwoods and azaleas. Frequent showers and the occasional late frost keep things changeable.",
-   "summer": "Hot and steamy — afternoons near 31°C and often above 35°C, nights around 21°C, and humidity that hangs heavy over the city. Afternoon thunderstorms are common. Many residents escape to the beaches or mountains, and the monuments are best visited early in the morning or at night.",
-   "autumn": "Mild and pleasant — September stays warm, but by October afternoons ease to about 21°C, the humidity drops, and the trees in Rock Creek Park and along the Potomac turn colour by late October. It is many residents' favourite season."
+   "winter": "Afternoons near 8 °C and nights a little below freezing. Snow is unpredictable: about 142 cm fell in the 2009–10 season and only about 1 cm in 2022–23.",
+   "spring": "Afternoons climb from about 14 °C in March to 24 °C in May. Cherries bloom first around the Tidal Basin, and azaleas follow at the National Arboretum.",
+   "summer": "July afternoons average about 31 °C and nights about 21 °C. About six days a year pass 35 °C, and humidity makes many more feel that hot.",
+   "autumn": "Afternoons ease from about 27 °C in September to 14 °C in November, and nights drop to about 9 °C by October. Dry, clear spells alternate with the remains of tropical storms."
   },
   "contrasts": [
    {
-    "label": "Baltimore (≈60 km NE)",
-    "note": "Up the coast on the Chesapeake, Baltimore has a similar climate, slightly cooler in summer and a little snowier in winter."
+    "label": "Baltimore (about 56 km NE)",
+    "note": "A similar climate with cooler nights and more snow outside the centre: Baltimore/Washington airport averages about 49 cm of snowfall a year against about 35 cm at Reagan National (1991–2020)."
    },
    {
-    "label": "Shenandoah & the Blue Ridge (≈100 km W, ≈900 m higher)",
-    "note": "Up on Skyline Drive, summer afternoons run about 6°C cooler, and winter brings far more snow and ice."
+    "label": "Big Meadows, on the Blue Ridge (about 129 km WSW)",
+    "note": "At an elevation of 1,076 m, summer afternoons average about 25 °C against Washington’s 30 °C, and winter nights about −5 °C."
    }
   ],
   "history": [
-   "On the evening of 24 August 1814, British troops marched into Washington after routing the American army at Bladensburg. Hours earlier, the First Lady, Dolley Madison, had refused to flee the President's House until a large portrait of George Washington was cut from its frame and carried to safety. The British officers ate the dinner left on the table, then set the house on fire, along with the Capitol and other public buildings. The next day a violent storm, possibly with a tornado, swept through the city, putting out some of the fires and killing British soldiers. The British withdrew. The burned shell was rebuilt and freshly painted white, and the nickname it had already begun to carry, the White House, stuck for good.",
-   "The Nacotchtank people farmed and fished along the Anacostia River, and the Piscataway and other Algonquian peoples lived along the Potomac when the English explorer John Smith sailed up the river in 1608. By the eighteenth century, tobacco planters and the port of Georgetown had taken over the region. In 1790 Congress chose a site on the Potomac for the new national capital, and George Washington hired a French engineer, Pierre L'Enfant, to plan it; Benjamin Banneker, a free Black astronomer, helped survey its boundaries. L'Enfant designed a city of grand avenues radiating from the Capitol and the President's House, and the government moved here in 1800.",
-   "Much of the early city was built by enslaved labourers, and Washington was a major slave market until 1850. In April 1862, eight months before the Emancipation Proclamation, Congress freed the enslaved people of the District. During the Civil War, Washington became an armed camp ringed by forts. The city grew into a world capital in the twentieth century, with the National Mall becoming the nation's stage for protest and celebration: Marian Anderson sang at the Lincoln Memorial in 1939, and Martin Luther King Jr. delivered his I Have a Dream speech there in 1963. In 1912 the mayor of Tokyo gave the city more than three thousand cherry trees, which now bloom each spring."
+   "The Nacotchtank, who spoke Piscataway, lived where the Anacostia meets the Potomac, on good fishing ground and a busy trade route. Their name is linked to a word for “a town of traders”, and it survives in altered form as Anacostia. When the English captain John Smith came in 1608 he noted how well supplied they were. As Maryland’s tobacco farms spread, they were pushed from their land; late in the 1600s they were recorded on the island now named for Theodore Roosevelt, and survivors joined the Piscataway.",
+   "Georgetown, founded in 1751, stood as far up the Potomac as ships from the sea could go. Congress chose the river for a national capital in 1790, and Pierre L’Enfant drew a plan of broad avenues across it the next year. Andrew Ellicott’s team, which included the African American astronomer Benjamin Banneker, surveyed the borders. The government moved in during 1800. Enslaved people were a significant part of the workforce that built it, and the city was a centre of the slave trade until 1850. Slavery itself ended here in April 1862, about eight months before the Emancipation Proclamation.",
+   "On 24 August 1814 British troops won a battle at Bladensburg and marched into Washington that evening, burning the President’s House, the Capitol and other public buildings. Less than a day later a violent thunderstorm, possibly part of a hurricane, put out fires, and a tornado crossed the centre of the city. The occupation lasted about 26 hours. The President’s House was rebuilt, but its familiar name is older than the fire: people were calling it the White House by 1811.",
+   "The Civil War ringed the city with forts and filled it with newcomers. The present face of the centre came later. The McMillan plan of 1901–02 set out the Mall as one long open space, and a 1910 law tied building heights to street width, which is why the skyline is still low. Tokyo’s cherry trees were first planted in 1912. The Metro opened in 1976 and shaped growth across the river as well as in the city."
   ],
-  "deepTitle": "Capital on the river",
+  "deepTitle": "Stone, snow and song",
   "deep": [
-   "The Washington Monument was begun in 1848, but construction stopped in 1854 for lack of money and then for the Civil War. When work resumed in the late 1870s, the builders could not get marble from the same quarry, and a visible change in the colour of the stone still marks the height, about a quarter of the way up, where the work had paused. When it was completed in 1884, it was the tallest structure in the world.",
-   "Washington is often said to have been built on a swamp, but historians point out that most of the city stood on dry ground above the rivers; only some low-lying areas near the Potomac and the tidal flats were marshy. The real problem was the heat and humidity of the summers, which drove Congress and many residents out of the city until air conditioning arrived in the twentieth century.",
-   "In January 1922 a huge snowstorm, later called the Knickerbocker Storm, dropped some 70 cm of snow on Washington. The weight of the snow on the flat roof of the Knickerbocker Theatre caused it to collapse during a film showing, killing 98 people. It remains one of the worst disasters in the city's history.",
-   "Marian Anderson, one of the greatest singers of her time, was refused permission to sing at Constitution Hall in 1939 because she was Black. Eleanor Roosevelt resigned from the organisation that owned the hall, and the government arranged for Anderson to sing on the steps of the Lincoln Memorial on Easter Sunday. About 75,000 people came to hear her, and the concert became a landmark of the civil rights movement."
+   "The Washington Monument changes colour partway up. Work began in 1848 and stopped in 1854, with the shaft at about 46 m, because money ran out, control of the project was disputed and war followed. Building resumed in 1879 with marble from other quarries. When it was finished in 1884 the monument was the tallest structure in the world, a title it held until the Eiffel Tower in 1889.",
+   "On 27–28 January 1922 a slow storm buried Washington under about 71 cm of snow, still the largest fall since official records began in 1885. During a film show on the second evening the flat roof of the Knickerbocker Theatre split under the weight and brought down the balcony. Ninety-eight people died and 133 were injured. An observer in Rock Creek Park measured about 84 cm.",
+   "In 1939 the Daughters of the American Revolution refused to let the contralto Marian Anderson, a Black singer, perform at Constitution Hall. Eleanor Roosevelt resigned from the organisation, and with her help and the president’s an open-air concert was arranged at the Lincoln Memorial instead. Anderson did later sing at Constitution Hall, first in 1943.",
+   "The Tidal Basin is a machine as well as a view. Conceived in the 1870s and built by army engineers, it was meant to flush the Washington Channel. Gates on the Potomac side let the rising tide in; as the tide falls, they close and a second set opens, sending water through the channel to sweep away silt."
   ]
  },
  "hero": {
   "file": "Lincoln Memorial Reflecting Pool 20240601.jpg",
   "alt": "Lincoln Memorial and the Reflecting Pool on the National Mall"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 31/21 °C, winter afternoons near 8 °C, about 1,190 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 31.3, lowC 20.6; winter meanHighC 8.1, meanLowC -1.7; annual precipMm 1191.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note / extremeHeat.note / extremeCold.note",
+    "claim": "Longest dry spell about 20 days; 51 nights above 20 °C; coldest night about −12.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 19.9; nightsAbove20C 51; coldestNightOfAnAverageYearC -12.8; daysAbove35C 5.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The city lies in a bowl of river terraces",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_Washington,_D.C.",
+    "quote": "Washington, D.C. is situated in a topographic bowl.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Little Falls marks the fall line on the Potomac",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Falls_(Potomac_River)",
+    "quote": "Descending from the harder and older rocks of the Piedmont Plateau to the softer sediments of the Atlantic coastal plain",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Reagan National has a median 241 days between freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013743.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 03/24; ANN-TMIN-PRBGSL-T32FP50 241.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "National Arboretum has a median 224 days between freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00186350.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 03/29; ANN-TMIN-PRBGSL-T32FP50 224.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Dulles has a median 194 days between freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00093738.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/15; ANN-TMIN-PRBGSL-T32FP50 194.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Frost in March 2017 destroyed about half the Yoshino blossom",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+    "quote": "Approximately half of the Yoshino blossoms were lost due to a late frost that occurred March 14-16, 2017.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Peak bloom has ranged from 15 March (1990) to 18 April (1958)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+    "quote": "as early as March 15 (1990) and as late as April 18 (1958)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "June 2006 flood around Federal Triangle",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-11/documents/climate-change-dc.pdf",
+    "quote": "During June 2006, a severe rainstorm flooded several",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "October 1942 flood covered much of southwest Washington",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/sea-level-rise-in-the-dc-area.htm",
+    "quote": "a large part of the southwest of the city was flooded, including much of Navy Yard",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Tide gauge has risen 344 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/sea-level-rise-in-the-dc-area.htm",
+    "quote": "sea level has risen 344mm (13.5 inches)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note / profile.deepSections[2]",
+    "claim": "The old Tidal Basin seawall let tides flood walkways daily; rebuilt",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/nama/learn/news/seawallcomplete.htm",
+    "quote": "causing daily flooding on walkways and repeated damage to trees and historic landscapes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Agnes crested about 0.7 m below the 1942 record at Wisconsin Avenue",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lwx/hurricane_history",
+    "quote": "2.3 feet below the record flood of 1942",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Fran’s flood led to partial evacuation of Old Town Alexandria",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lwx/hurricane_history",
+    "quote": "Old Town Alexandria was partially evacuated as the river rose",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Isabel downed about 1,600 trees and cut power to 129,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Isabel_in_Maryland_and_Washington,_D.C.",
+    "quote": "Moderate winds blew down about 1,600 trees in the district",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "2012 derecho left about 68,000 customers without power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho",
+    "quote": "Approximately 68,000 customers were without power in Washington, D.C.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke was at its worst regionally on 8 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "On the morning of June 8, air quality was worst throughout the area surrounding Pennsylvania, Washington, D.C., and Trenton, New Jersey",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Drought watch declared 3 June 2026 with record-low seasonal flow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.potomacriver.org/news/press-release-drought-watch-declared-for-metropolitan-washington-region/",
+    "quote": "130-year lows for that time of year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Previous watch ran from July 2024 to June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mwcog.org/newsroom/2025/06/20/cog-lifts-regional-drought-watch-/",
+    "quote": "in place since July 29, 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Neighbourhoods ranged from about 29 to 39 °C on 28 August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.climate.gov/news-features/features/detailed-maps-urban-heat-island-effects-washington-dc-and-baltimore",
+    "quote": "On August 28, 2018, Washington, D.C. temperatures ranged from 85°F to 102°F.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Beltsville, Chillum and Christiana series are mapped with urban land",
+    "verdict": "supported",
+    "sourceUrl": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Environment_Land/MapServer/17",
+    "quote": "Beltsville-urban land, Chillum-urban land, and Christiana-urban land",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Building-height limits are blamed for scarce affordable housing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+    "quote": "City leaders have cited the height restriction as a primary reason that the district has limited affordable housing",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Metro has 98 stations on six lines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washington_Metro",
+    "quote": "the network now includes six lines, 98 stations",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Rock Creek has dangerously high bacteria levels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rock_Creek_(Potomac_River_tributary)",
+    "quote": "the public has been warned not to wade into the creek",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The Nacotchtank were displaced for tobacco plantations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nacotchtank",
+    "quote": "the Nacotchtank were encroached upon and forcibly removed from their land",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The British occupation lasted about 26 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burning_of_Washington",
+    "quote": "the British occupation of Washington lasted only about 26 hours",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The Knickerbocker storm killed 98 and injured 133",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Knickerbocker_storm",
+    "quote": "A total of 98 people died and 133 were injured.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Work on the Washington Monument stopped at about 46 m in 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washington_Monument",
+    "quote": "Construction continued until 1854, when donations ran out and the monument had reached a height of 152 feet",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Sea level likely to rise about 40 cm to 1.2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-11/documents/climate-change-dc.pdf",
+    "quote": "sea level in the District is likely to rise",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Water reached about 2.7 m at Georgetown during Isabel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lwx/hurricane_history",
+    "quote": "the water level reached 8.72 feet",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "with the Potomac at its lowest for the time of year in at least 130 years; an earlier watch ran from July 2024 to June 2025. Reservoirs were nearly full and cuts were voluntary.",
+    "now": "after the Potomac fell to a 130-year low for the time of year; an earlier watch ran from July 2024 to June 2025. Officials called supplies adequate and asked for voluntary savings. Check whether the 2026 watch is still in force.",
+    "why": "Repeat search supports the 3 June 2026 declaration, “130-year lows for that time of year” and “adequate” supplies, but not “nearly full”; no notice that the watch had ended was found."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The city’s record is 41 °C, reached in 1918 and 1930 and again on 7 July 2012.",
+    "now": "The city’s record is 41.1 °C, reached in 1918 and 1930; 7 July 2012 came close at 40.6 °C.",
+    "why": "The source gives 106 °F for 1918 and 1930 but 105 °F for 2012, so the record was not equalled."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "and paths at the Tidal Basin now flood regularly at high tide.",
+    "now": "and sinking ground and high tides were flooding Tidal Basin walkways daily in places before a higher seawall was finished in December 2025.",
+    "why": "The National Park Service announced completion of the Tidal Basin seawall; the note described the situation before it."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "follow the Park Service bloom watch, and expect seawall construction.",
+    "now": "follow the Park Service bloom watch, and expect some newly planted trees along the rebuilt seawall.",
+    "why": "The seawall work finished in December 2025, with replanting planned for spring 2026."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "and the Tidal Basin’s seawall is being rebuilt higher.",
+    "now": "and a taller Tidal Basin seawall was completed in December 2025.",
+    "why": "The work is finished, not under way."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "On an ordinary day the effect is smaller but more frequent: high tides already cover some Tidal Basin paths, so the Park Service is rebuilding the seawall about 1.45 m taller.",
+    "now": "On an ordinary day the effect is smaller but more frequent. Where the old Tidal Basin seawall had sunk, high tides came over the walkways daily, so the Park Service rebuilt the south-side wall on deeper foundations, to a plan that made it about 1.45 m taller, and announced its completion in December 2025.",
+    "why": "The work is finished, not under way."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "The level reached on 17 October is the highest the city’s tide gauge has recorded. Hurricane Agnes brought another major river flood in June 1972.",
+    "now": "Hurricane Agnes brought another major river flood in June 1972, cresting at Wisconsin Avenue about 0.7 m below the 1942 record.",
+    "why": "No opened page gives a 17 October tide-gauge record; the NWS hurricane history gives the 1942 flood as the record at Wisconsin Avenue and Agnes 2.3 feet lower."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Bloomingdale and Michigan Park were among the hot spots, while Rock Creek Park anchored the cool side. That is one hot day, not an average, but it shows what tree cover is worth.",
+    "now": "NOAA named Bloomingdale, Michigan Park and Queens Chapel among the hot spots. That is one hot day, not an average, but it shows how much the choice of neighbourhood can matter.",
+    "why": "The repeat search confirms the date, range and hot spots, but nothing on Rock Creek Park or a measured value for tree cover."
+   },
+   {
+    "field": "experience.texture",
+    "was": "bare paved blocks have the hottest evenings, and the leafier northwest is cooler.",
+    "now": "and heat varies widely between neighbourhoods: on one August afternoon in 2018 they differed by about 9 °C.",
+    "why": "“Leafier northwest is cooler” had no source; replaced with the measured neighbourhood spread."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "It expects more hot days and warm nights, heavier downpours in winter and spring, and drier soil in summer and autumn.",
+    "now": "It expects more hot days and warm nights, more frequent heavy downpours, wetter winters and springs, and drier soil in summer and autumn.",
+    "why": "EPA does not confine heavier downpours to winter and spring; it expects average precipitation to rise in those seasons."
+   },
+   {
+    "field": "history.history.3",
+    "was": "A plan completed in 1901 cleared and landscaped the Mall, and a 1910 law",
+    "now": "The McMillan plan of 1901–02 set out the Mall as one long open space, and a 1910 law",
+    "why": "The plan was drawn up in 1901–02 and proposed the redesign; it did not itself clear the Mall."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "about 4 km southwest, with",
+    "now": "its centre about 7 km west-southwest, with",
+    "why": "Recomputed from coordinates: 6.9 km, bearing 244°."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "About 11 km south",
+    "now": "About 10 km south",
+    "why": "Recomputed from published coordinates: 9.7 km."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.note",
+    "was": "About 9 km north",
+    "now": "About 10 km north",
+    "why": "Recomputed from published coordinates: 9.9 km."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.note",
+    "was": "About 10 km northwest",
+    "now": "About 11 km northwest",
+    "why": "Recomputed from published coordinates: 10.9 km."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Regional drought watch, 2 June 2026",
+    "now": "Regional drought watch, June 2026",
+    "why": "The declaration is dated 3 June by the river-basin commission; only the page address carries 2 June."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "a Georgetown gauge recorded about 3.4 m during Isabel in September 2003",
+    "now": "the National Weather Service puts the water level at Georgetown at about 2.7 m during Isabel in September 2003",
+    "why": "The 3.4 m figure (Wikipedia, called a storm surge) conflicts with the National Weather Service, which gives a 2.66 m (8.72 ft) peak water level at the foot of Wisconsin Avenue and a surge of 1.8 to 2.4 m above normal; the official figure is used."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "several general hospitals",
+    "now": "several major hospitals",
+    "why": "Children’s National is a children’s hospital, not a general one."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 7 km south and Dulles",
+    "now": "about 6 km south and Dulles",
+    "why": "Recomputed from published coordinates: 6.1 km, bearing 181°."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "about 3,020 cherries",
+    "now": "3,020 cherries",
+    "why": "The Park Service gives an exact total of 3,020 trees."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "about 3,020 cherry trees",
+    "now": "3,020 cherry trees",
+    "why": "The Park Service gives an exact total of 3,020 trees."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "through rock on the Maryland–Virginia line",
+    "now": "through a rocky channel, with Virginia on one bank and Maryland on the other",
+    "why": "The state boundary follows the low-water line on the Virginia side, so the falls lie in Maryland, not on the line."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "so the Park Service rebuilt it on deeper foundations, about 1.45 m taller, and announced its completion in December 2025",
+    "now": "so the Park Service rebuilt the south-side wall on deeper foundations, to a plan that made it about 1.45 m taller, and announced its completion in December 2025",
+    "why": "The Park Service release covers the south side of the basin only, and the height comes from the published plan, not an as-built figure."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[12, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0, 3]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00186350 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "Wikipedia — Climate of Washington, D.C.",
+    "why": "The address redirects to the climate section of the Washington, D.C. article, already cited."
+   }
+  ]
  }
 }

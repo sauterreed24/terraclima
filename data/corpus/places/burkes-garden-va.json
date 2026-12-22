@@ -11,8 +11,8 @@
   "lat": 37.0921,
   "lon": -81.3548,
   "elevationM": 920,
-  "reliefContext": "Large limestone sinkhole-like valley (the ‘God’s Garden’) surrounded by ridges — one of the best-known cold-air pools in the eastern US.",
-  "biome": "Pasture and hay in a high-elevation basin",
+  "reliefContext": "Burke’s Garden is an oval limestone bowl about 13.7 km long and 6.4 km wide, with a floor near 920 m, ringed by Garden Mountain. On the south side the crest reaches about 1,240 m in the Garden Mountain Wilderness, more than 300 m above the fields, and Chestnut Knob on the rim is higher still. Wolf Creek drains the bowl and leaves it toward the northeast. The valley is the eroded top of a rock dome, not a sinkhole or a crater.",
+  "biome": "Pasture and hay on the valley floor, with oak, hickory and tulip poplar forest on the surrounding ridges",
   "koppen": "Dfb",
   "archetypes": [
    "frost-hollow",
@@ -22,11 +22,11 @@
   "drivers": [
    "cold-air-drainage",
    "inversion",
-   "aspect-slope"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "A meteorological celebrity: a nearly circular basin that traps cold air so effectively it can rival much higher Appalachians for frost timing.",
-  "summaryImmersive": "Burkes Garden is an oval basin at about 920 m in the mountains of southwest Virginia, enclosed by one continuous ridge with a single gap. On clear, calm nights cold air drains off the ridge and fills the bowl, so the valley floor is colder at dawn than the slopes around it and frost comes later in spring and earlier in autumn. Summer is cool for Virginia, with afternoons near 26°C and nights near 14°C. Winter afternoons average about 6°C and nights about −5°C, with about 150 cm of snow. The basin is pasture and hay land with few services, and about 1270 mm of precipitation falls in a year.",
-  "whyDistinct": "Basin geometry + radiative cooling + limited ventilation = extreme nocturnal stratification — a documented natural laboratory for cold-pool processes in humid eastern terrain.",
+  "summaryShort": "A ring of mountains in southwest Virginia holds cold night air over limestone pasture, bringing freezes into May and back again by early October.",
+  "summaryImmersive": "By afternoon Burke’s Garden is an ordinary cool mountain valley, near 26 °C in July. After sunset it becomes a different place. The oval bowl of pasture lies at about 920 m inside a ring of ridges, and on clear, still nights cold air settles on the floor. At the valley’s weather station the typical last freeze falls on 9 May and the first on 6 October; at the Bluefield airport, about 26 km away and slightly lower, those dates are 21 April and 22 October. Summer nights average near 14 °C and winter nights near −5 °C. About 1,267 mm of rain and melted snow falls in a year, spread through every month. About 300 people live here, among them an Amish community, with one paved road over the mountain to the shops and hospital in Tazewell.",
+  "whyDistinct": "The contrast here is between night and day. In NOAA’s 1991–2020 normals, July afternoons at Burke’s Garden and at the Bluefield airport, about 26 km north-northeast, are the same to within 0.1 °C. October nights are not: they average about 3 °C in the bowl and 7 °C at the airport, although the bowl station is only about 60 m higher. Height alone does not explain that gap. On clear, calm nights the ground loses heat, and the ring of ridges leaves the chilled air few ways out, so it stays on the farmland. No station on the rim was found, so the difference between floor and ridge top has not been measured here.",
   "climate": {
    "tempHighC": [
     4,
@@ -71,18 +71,18 @@
     80
    ],
    "snowCm": [
-    40,
-    35,
-    25,
-    8,
+    33.5,
+    29.0,
+    23.1,
+    3.3,
     0,
     0,
     0,
     0,
     0,
-    0,
-    12,
-    30
+    1.5,
+    5.6,
+    23.1
    ],
    "sunshinePct": [
     38,
@@ -114,73 +114,90 @@
    ],
    "annualPrecipMm": 1125,
    "frostFreeDays": 150,
-   "hardinessZone": "5b"
+   "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Deep limestone-derived loams on pasture floor",
+   "texture": "Loams and clay loams weathered from limestone on the floor; thinner, stonier soils from sandstone and shale on the ridges",
    "drainage": "moderate",
    "phRange": [
     6,
     7.2
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The floor is cut into limestone of Ordovician age, and the ridges are younger Silurian sandstone, so sweeter farm soils lie below more acid forest soils. The texture, drainage and 6.0–7.2 pH range are estimates from the bedrock, not survey results, so test the soil of any field before planning around it."
   },
   "growability": {
    "score": 66,
-   "hardinessZone": "5b",
+   "hardinessZone": "6b",
    "growsWell": [
     "Hay and pasture",
-    "Apples (with site selection)",
-    "Potatoes"
+    "Broccoli",
+    "Lettuce and other cool-season greens",
+    "Potatoes, planted for a short season"
    ],
    "tricky": [
-    "Early spring crops on basin floor without frost protection"
-   ]
+    "Early-blooming fruit trees on the floor: half of springs bring a freeze after 9 May",
+    "Tomatoes, peppers and melons, with a typical 150 days between freezes and cool nights all summer",
+    "Any tender crop in September, when the station froze in 13 of the 30 years from 1996 to 2025"
+   ],
+   "orchard": "Apples and other tree fruit are a gamble on the valley floor, because half of years bring a freeze after 9 May at the station and one year in ten after 26 May. A slope where cold air can drain away would be the safer site, but by how much has not been measured here.",
+   "homeGarden": "Plan on about 150 days between freezes, the 1991–2020 station median, and choose quick varieties. Growing warmth is modest, about 1,440 degree days (base 10 °C), and July nights average near 15 °C. Broccoli and lettuce, which grow poorly in hot weather, suit those temperatures better than tomatoes do. Keep row covers ready into early June: the station touched freezing on 2 June 2025."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Rain falls in every month, and the floor is mostly grazed or cut. The ridges are forest, and after damaging winds on 1 April 2023 downed power lines started several small brush fires in the wider region, where conditions were dry."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station’s three daily readings of 26–28 September 2024, as Hurricane Helene approached and passed, add up to about 253 mm. On 17 February 2023 the valley’s weather observer reported several streams out of their banks, some running over roads and bridges, and flash flooding followed about 65–90 mm of rain on 12 July 2022. Wolf Creek is the bowl’s surface outlet."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Severe drought covered northeast Tazewell County from 1 to 22 October 2019, after the station caught only about 7 mm of rain that September. In May 2026 extreme drought spread into the county, then eased to moderate by late June."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The corrected record shows no days above 35 °C in an average year. The station’s record high is 36.1 °C, on 28 July 1930, and its 1991–2020 normals give fewer than one day a year at 32.2 °C or more. EPA expects hotter summers in Virginia."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The station’s record low is −32.8 °C, on 30 December 1917, and it read −24.4 °C on 2 February 2026. In December 2022 wind chill fell to about −37 °C. The coldest night of the year averaged about −19 °C in 2016–2025, against about −22 °C in 1996–2005."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke mostly arrives from distant fires. On 2 June 2023 smoke from wildfires in Nova Scotia affected air quality in Virginia. How often it reaches the valley is not known."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The station measured about 53 cm of new snow on 28 January 1998. A gust of about 103 km/h was recorded in the valley on 10 January 2024, and on 1 July 2012 falling trees struck a house and a car. An avalanche closed Route 623 near the valley for several hours on 21 February 2015."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The floor is broad and gently sloping, but roads out cross steep ground: in April 2020 a landslide elsewhere in Tazewell County washed out part of Highway 16 between Thompson Valley and Tannersville."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland mountain basin at about 920 m, with no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 3,
-    "winterLowDeltaC": -6,
-    "growingSeasonDeltaDays": -14,
-    "note": "vs rim — floor remains colder on radiative nights; growing season shorter on floor."
+    "radiusKm": 26,
+    "summerHighDeltaC": -0.2,
+    "winterLowDeltaC": -2,
+    "precipDeltaPct": 15,
+    "growingSeasonDeltaDays": -32,
+    "note": "Burke’s Garden station against the Bluefield airport, about 26 km north-northeast (NOAA 1991–2020 normals): nearly equal summer afternoons, colder nights, and a typical 150 days between freezes against 182."
    }
   ],
   "scores": {
@@ -193,115 +210,933 @@
   },
   "liveSignals": {
    "costPressure": 34,
-   "accessFriction": 55,
-   "note": "Burkes Garden is a single-road agricultural bowl with almost no commercial core; Tazewell County services and Bluefield-or-Roanoke specialty care are the lived-friction story behind the cold-pool microclimate fame.",
+   "accessFriction": 60,
+   "note": "Burke’s Garden is a hamlet of about 300 people. The one paved road, Route 623, crosses Rich Mountain to Route 61 at Gratton; the southern crossing, over Garden Mountain, is gravel. The hospital and county offices are in Tazewell, about 15 km west-northwest in a straight line. The Bluefield airport lost its scheduled flights in 2007. Beckley, about 80 km north-northeast, has one subsidised airline, and Roanoke–Blacksburg Regional is about 125 km east-northeast.",
    "sources": [
     {
-     "label": "Tazewell County — community profile",
-     "url": "https://tazewellcounty.org/"
+     "label": "Wikipedia — Virginia State Route 61 (Route 623 junction at Gratton)",
+     "url": "https://en.wikipedia.org/wiki/Virginia_State_Route_61"
     },
     {
-     "label": "Virginia Cooperative Extension — southwest Virginia agriculture",
-     "url": "https://ext.vt.edu/"
+     "label": "Wikipedia — Tazewell, Virginia (hospital, population)",
+     "url": "https://en.wikipedia.org/wiki/Tazewell,_Virginia"
     },
     {
-     "label": "NOAA NCEI — U.S. Climate Normals",
-     "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+     "label": "Wikipedia — Mercer County Airport (end of scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Mercer_County_Airport_(West_Virginia)"
+    },
+    {
+     "label": "Wikipedia — Raleigh County Memorial Airport, Beckley",
+     "url": "https://en.wikipedia.org/wiki/Raleigh_County_Memorial_Airport"
     }
    ]
   },
   "relocationFit": [
-   "ranching families",
-   "remote workers"
+   "livestock and hay farming",
+   "cool summers",
+   "rural quiet"
   ],
   "travelFit": [
-   "ridge vistas",
-   "spring frost photography"
+   "Appalachian Trail views",
+   "country driving",
+   "rural history"
   ],
-  "whoWouldLove": "Atmospheric science nerds and pastoral landscapes.",
-  "whoMightNot": "Frost-sensitive orchardists on the basin floor.",
-  "confidence": "high"
+  "whoWouldLove": "Farmers and gardeners who can work around a short season, people who sleep better in cool summer nights, and hikers who want the Appalachian Trail on the skyline and do not mind crossing a mountain for groceries.",
+  "whoMightNot": "Anyone who needs a hospital, a choice of shops or a scheduled flight close by, anyone hoping to grow peaches or long-season tomatoes, and anyone uneasy about a mountain road in snow.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "label": "Bluefield airport (Mercer County), WV",
+    "note": "About 26 km north-northeast at an elevation of about 871 m. Afternoons match Burke’s Garden closely, but its 1991–2020 normals give about 92 nights a year at or below freezing against 141 in the bowl, and about 88 cm of snowfall against 119 cm."
+   },
+   {
+    "placeId": "boone-nc",
+    "label": "Boone, NC",
+    "note": "About 101 km south-southwest on the Blue Ridge, at a comparable height: similar summer afternoons and slightly milder nights, about 183 frost-free days against 169 on the same grid, and more rain, about 1,528 mm a year."
+   },
+   {
+    "placeId": "canaan-valley-wv",
+    "label": "Canaan Valley, WV",
+    "note": "About 274 km northeast, another high basin with cold nights, at an elevation of about 980 m. It is cooler all year, with about 146 frost-free days and winter nights near −7 °C, and has bogs on its floor where Burke’s Garden has pasture."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Burke’s Garden",
+    "role": "hamlet",
+    "population": "about 300 (undated)",
+    "note": "The unincorporated farming community on the valley floor. Its Amish population was put at about 100 in 2021, and Amish families run a school in the community centre."
+   },
+   {
+    "name": "Tazewell",
+    "role": "hub",
+    "population": "4,486 (2020)",
+    "note": "The county seat, about 15 km west-northwest and outside the bowl. Its hospital is the 56-bed Carilion Tazewell Community Hospital."
+   },
+   {
+    "name": "Bluefield, Virginia",
+    "role": "town",
+    "population": "5,096 (2020)",
+    "note": "A Tazewell County town about 18 km north-northeast and outside the bowl, with a large supermarket, strip malls and a medical centre along Route 460."
+   },
+   {
+    "name": "Bland",
+    "role": "village",
+    "population": "383 (2020)",
+    "note": "The seat of Bland County, about 21 km east beyond Garden Mountain. It lies lower, and its station’s normals show freeze dates only a few days kinder than Burke’s Garden."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Appalachian Trail on Garden Mountain",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The trail follows the crest through old forest, with an open view across the bowl in places. The section beside Garden Mountain Wilderness runs about 7.9 km between Route 623 and Walker Gap."
+   },
+   {
+    "label": "Hike to Chestnut Knob",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "An open summit near 1,344 m with a stone fire warden’s cabin, now a trail shelter, and views over Burke’s Garden. The walk from Walker Gap is about 2 km each way, reached by a gravel road; carry water, as there is none at the shelter."
+   },
+   {
+    "label": "See the Central Lutheran Church and cemetery",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A plain frame church of 1875 beside a cemetery founded in 1827, known for its Germanic sandstone gravestones. Both have been on the National Register of Historic Places since 1979."
+   },
+   {
+    "label": "Follow Lick Creek in Garden Mountain Wilderness",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "A trail of about 6 km along an old grade south of the bowl, past beaver ponds that shelter the endangered Tennessee dace. Motor vehicles and bicycles are not allowed."
+   },
+   {
+    "label": "Meet the Varmint at the Crab Orchard Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The museum in Tazewell displays the stuffed coyote blamed for killing at least 410 of the valley’s sheep in 1952 and early 1953."
+   },
+   {
+    "label": "Swim or paddle at Hungry Mother State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 28 km southwest, a lake of about 44 ha with a sandy beach, in one of Virginia’s six original state parks, opened in June 1936."
+   }
+  ]
  },
  "experience": {
-  "feel": "Burkes Garden feels like a meteorological sinkhole — a nearly circular Appalachian basin where katabatic drainage fills the bowl with dense cold air on clear nights, making the floor systematically colder than the rim at the same elevation and turning agronomists into microclimate cartographers.",
+  "feel": "Mild afternoons and cold nights. In July the thermometer climbs to about 26 °C and drops to about 15 °C; in January it runs from about 4 °C down to −6 °C. Some rain or snow falls in every month, and still, clear nights are the ones that bring frost.",
   "seasons": {
-   "winter": "Cold-pool season — afternoons near 4°C, nights near −5°C on the floor but often colder as radiative cooling traps dense air, with frost timing that can rival much higher Appalachians.",
-   "spring": "Late on the floor, early on the rim — orchardists and hay farmers treating basin floor and ridge as different climates, bloom staggered by the cold pool's persistence.",
-   "summer": "Warm enough for pasture — highs near 27°C on the rim, slightly cooler on the floor, and a green bowl of hay and cattle surrounded by continuous ridges.",
-   "autumn": "Frost photography season — the first hard frosts arriving early on the floor, hardwood color on the surrounding ridges, and atmospheric scientists treating the basin as an eastern cold-pool laboratory."
+   "winter": "Afternoons average near 6 °C and nights near −5 °C, with harder cold on some nights: the coldest of an average year is about −19 °C. The station’s 1991–2020 normals give about 119 cm of snowfall a year, though the ten winters to 2024–25 averaged only about 67 cm. The next one, 2025–26, brought about 107 cm.",
+   "spring": "Afternoons rise from about 11 °C in March to 21 °C in May, but the nights lag. The station’s typical last freeze is 9 May, and in 19 of the 30 years from 1996 to 2025 it froze after 10 May.",
+   "summer": "Afternoons near 26 °C and nights near 14 °C, with July the wettest month at about 142 mm. The station dips to 10 °C or lower on about four July mornings in an average year, and a day above 32 °C is rare.",
+   "autumn": "September afternoons are still near 23 °C, but in half of years the first freeze has come by 6 October. It came on 8 September in 2024. Late autumn is the driest part of the year, with about 81 mm in November."
   },
-  "travelerFit": "Visitors come for ridge vistas, spring frost photography, and one of the best-documented cold-air pools in the eastern United States.",
-  "residentFit": "It rewards ranching families and remote workers who accept a single-road agricultural bowl with almost no commercial core and treat floor-vs-rim as different farms.",
-  "texture": "A meteorological celebrity in a pastoral bowl — the main things to weigh are extreme nocturnal cold on the floor, a 14-day-shorter growing season than the rim, and Tazewell County remoteness."
+  "travelerFit": "Come for the ridge-top views from the Appalachian Trail, a church and cemetery that record German settlement, and a slow drive among farms. There is little in the way of services, so stay and stock up in Tazewell or Bluefield.",
+  "residentFit": "It suits people who farm, garden or work from home and like cool summers and few neighbours. Health care, most shopping and every scheduled flight lie on the far side of a mountain.",
+  "texture": "The ring of ridges gives the valley its beauty, its quiet and its cold. The same shelter that makes it feel apart also shortens the growing season and leaves one paved road, which snow, fallen trees or, once in 2015, an avalanche can close."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — nearby Tazewell County stations",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00441209 (Burkes Garden, 1.6 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Journal of Applied Meteorology — Appalachian cold pools (regional synthesis)",
-    "kind": "academic"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Burkes Garden (USC00441209)",
+    "kind": "noaa",
+    "note": "Snowfall normals by month, about 119 cm a year; October mean low about 3.2 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00441209.csv"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Burkes Garden (USC00441209)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "Median last freeze 9 May, first freeze 6 October, 150 days between; about 141 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00441209.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Burkes Garden (USC00441209), 1896 to 2026",
+    "kind": "noaa",
+    "note": "Records, freeze dates, snow seasons and Helene rainfall counted from the daily readings, skipping values that failed quality checks.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bluefield Mercer County Airport (USW00003859)",
+    "kind": "noaa",
+    "note": "October mean low about 7 °C; July mean high about 26.1 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003859.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bluefield Mercer County Airport (USW00003859)",
+    "kind": "noaa",
+    "note": "Median last freeze 21 April, first freeze 22 October, 182 days between; about 92 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003859.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Bluefield Mercer County Airport (USW00003859)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003859.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bland (USC00440792)",
+    "kind": "noaa",
+    "note": "Median last freeze 6 May, first freeze 10 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00440792.csv"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2012 (trees on a house and car, 1 July)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2015 (avalanche on Route 623, 21 February)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2019 (drought, October)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2020 (Highway 16 landslide, 13 April)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2022 (July flash flood, December wind chill)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2023 (brush fires after wind, 1 April)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2024 (January gust, Helene)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2026 (spring drought)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Virginia",
+    "kind": "usda",
+    "note": "Eastern Tazewell County shaded mostly 6b, −20.6 to −17.8 °C.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Virginia (EPA 430-F-16-048, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-va.pdf"
+   },
+   {
+    "label": "Wikipedia — Burke’s Garden, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Varmint of Burke’s Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Varmint_of_Burke%27s_Garden"
+   },
+   {
+    "label": "Wikipedia — Burke’s Garden Central Church and Cemetery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burke%27s_Garden_Central_Church_and_Cemetery"
+   },
+   {
+    "label": "Wikipedia — Garden Mountain Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garden_Mountain_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Hunting Camp Creek Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hunting_Camp_Creek_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Tazewell County, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tazewell_County,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Tazewell, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tazewell,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Bluefield, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bluefield,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Bland, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bland,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Virginia State Route 61",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Virginia_State_Route_61"
+   },
+   {
+    "label": "Wikipedia — Mercer County Airport (West Virginia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mercer_County_Airport_(West_Virginia)"
+   },
+   {
+    "label": "Wikipedia — Raleigh County Memorial Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Raleigh_County_Memorial_Airport"
+   },
+   {
+    "label": "Wikipedia — Roanoke–Blacksburg Regional Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roanoke%E2%80%93Blacksburg_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Wolf Creek (New River tributary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wolf_Creek_(New_River_tributary)"
+   },
+   {
+    "label": "Wikipedia — Hungry Mother State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hungry_Mother_State_Park"
+   },
+   {
+    "label": "Wikipedia — James Patton (Virginia colonist)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/James_Patton_(Virginia_colonist)"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (smoke in Virginia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Virginia DHR — Burke’s Garden Rural Historic District, 092-0020 (search result)",
+    "kind": "other",
+    "url": "https://www.dhr.virginia.gov/historic-registers/092-0020/"
+   },
+   {
+    "label": "Appalachian Trail Conservancy — Chestnut Knob (search result)",
+    "kind": "other",
+    "url": "https://appalachiantrail.org/hikes/chestnut-knob/"
+   },
+   {
+    "label": "Go Hike Virginia — Chestnut Knob hike (search result)",
+    "kind": "other",
+    "url": "https://gohikevirginia.com/chestnut-knob-hike/"
+   },
+   {
+    "label": "Islands — Burke’s Garden, one of Virginia’s natural wonders (search result: access roads and population)",
+    "kind": "other",
+    "url": "https://www.islands.com/1962024/burkes-garden-one-ten-natural-wonders-virginia-sweeping-picturesque-valley-called-gods-thumbprint"
+   },
+   {
+    "label": "Wikipedia — Broccoli (temperature range)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Broccoli"
+   },
+   {
+    "label": "Wikipedia — Lettuce (temperature range)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lettuce"
+   },
+   {
+    "label": "Wikipedia — National Register of Historic Places listings in Tazewell County, Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Tazewell_County,_Virginia"
+   },
+   {
+    "label": "Wikimedia Commons — File:Panorama of Burkes Garden - panoramio.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Burkes_Garden_-_panoramio.jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the valley’s own station (USC00441209, 1.6 km away) within about 0.8 °C on average. The grid smooths the coldest nights: it gives about 169 frost-free days, while the station’s 1991–2020 median is 150, so freeze dates in the text come from the station. Snowfall is also the station’s. The night comparison with Bluefield airport pairs each morning reading in the valley with the lower of the airport’s minimums for that date and the day before, because the two stations read at different hours. No thermometer on the rim was found, so cold-air drainage is inferred from the terrain and from that comparison. The grid’s coldest month averages about −1 °C, which makes the climate Dfb on the 0 °C boundary used here and Cfb on the −3 °C boundary that Wikipedia follows. The 2023 USDA map shows zone 6b, and the station’s mean yearly low, −20.6 °C, sits on the 6a line. Soil properties, risk levels and scores are editorial. The population of about 300 is an undated figure from Wikipedia. Road surfaces, Chestnut Knob details and early Native occupation rest on search results, not opened pages. No downscaled climate projection for the valley was used.",
   "climateChange": {
-   "outlook2050": "Earlier spring warming alters pool frequency.",
-   "outlook2100": "Cold-pool intensity may weaken with fewer clear, calm nights.",
+   "outlook2050": "EPA reports that most of Virginia has warmed by about 0.6 °C over the past century, the west less than the east, and expects hotter summers and heavier rainstorms. In Burke’s Garden the grid shows no change in summer afternoons between 1991–2020 and 1996–2025. A statewide outlook like this one says little about a single basin’s nights.",
+   "outlook2100": "EPA expects heat to reduce livestock productivity and droughts to cut crop yields where water is scarce. The valley’s height gives it some room before heat becomes a serious problem. How often still, clear nights will bring late freezes by then is not projected here.",
    "keyShifts": [
     {
-     "variable": "Frost-free season",
-     "direction": "up"
+     "variable": "Snowfall",
+     "direction": "down",
+     "note": "About 67 cm a season in the ten winters to 2025 at the station, against a 1991–2020 normal of about 119 cm. The 2025–26 winter brought about 107 cm."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain in very heavy storms rose 27% in the Southeast between 1958 and 2012 (EPA); the station’s largest daily reading since 1896, about 122 mm, came just ahead of Helene in September 2024."
+    },
+    {
+     "variable": "Coldest night of the year",
+     "direction": "up",
+     "note": "Averaged about −19 °C in 2016–2025 at the station, against about −22 °C in 1996–2005."
     }
    ],
-   "resilienceNote": "Agricultural calendars must track floor vs rim separately."
+   "resilienceNote": "Cool summers and rain in every month are real advantages. The weak points are late freezes, which the shape of the land will keep producing, downpours that send creeks over roads, and dependence on one paved route out."
   },
   "deepSections": [
    {
-    "id": "burkes-pool-dynamics",
-    "title": "Ventilation, pooling, and humidity",
+    "id": "night-and-day-in-the-bowl",
+    "title": "Same afternoons, different nights",
     "paragraphs": [
-     "Cold-air pools in humid eastern climates differ from intermountain-west basins: longwave cooling still drives surface stratification, but soil moisture and cloud feedbacks can either reinforce or erode the pool depending on synoptic wind.",
-     "Burkes Garden’s nearly closed geometry limits horizontal ventilation until pressure gradients strengthen — a situation where a few meters of elevation change can mean the difference between liquid dew and rime on crops."
+     "Two weather stations about 26 km apart show what the bowl does. In NOAA’s 1991–2020 normals the July mean high is about 26.0 °C at Burke’s Garden and 26.1 °C at the Bluefield airport, and October afternoons match just as closely. October nights average about 3.2 °C in the bowl and 7.0 °C at the airport. Over a year the valley has about 141 nights at or below freezing, and the airport about 92.",
+     "The gap depends on the weather. In the daily readings for 1996–2025, mornings after a day without rain were on average about 3.5 °C colder in Burke’s Garden than at the airport; when rain or snow had fallen, the difference shrank to about 1 °C. That is the pattern expected where clear skies let the ground cool and the surrounding ridges hold the chilled air in place. Cloud and wind break it up.",
+     "The floor is not all alike either, but here the record runs out. No thermometer on Garden Mountain or its lower slopes was found, so nobody buying land should assume a figure for how much milder a hillside is. A few weeks of cheap thermometers on a field and the slope above it in April or May would say more than any map."
     ]
    },
    {
-    "id": "burkes-agriculture",
-    "title": "Floor vs rim farming",
+    "id": "a-short-season",
+    "title": "A short season, written in freeze dates",
     "paragraphs": [
-     "Hay and pasture dominate the floor because risk management is simpler at scale than tree fruit with late-spring radiation freezes. Rim sites catch earlier spring sun and avoid the deepest pools — classic thermal-belt logic transposed onto a sinkhole landform.",
-     "Climate change does not remove the pool; it changes the frequency of destructive freeze events relative to phenological advance — the central problem of eastern orchardists everywhere."
+     "The station’s median season between freezes is 150 days, from 9 May to 6 October, against 182 at the Bluefield airport. One spring in ten brings a freeze after 26 May. In 2024 the first came on 8 September, and in 2025 the last came on 2 June, when the reading touched 0 °C. A freeze in September occurred in 13 of the 30 years from 1996 to 2025.",
+     "Summer has frozen too. The daily record, which begins in 1896, holds a reading of −0.6 °C on 16 July 1926 and another of −1.1 °C on 15 August 1924. Neither is a planning figure, but they show how far a still night can fall here. Hay and grazing suit the place because grass shrugs off a frost that would ruin blossom.",
+     "Cool weather is useful to some crops. Broccoli grows best where the day and night together average about 12–20 °C, and lettuce tends to bolt in heat; June here averages about 19 °C and July about 21 °C. The grid gives about 1,440 growing degree days (base 10 °C) and no day above 35 °C in an average year, conditions that favour greens over melons."
+    ]
+   },
+   {
+    "id": "snow-rain-and-the-road",
+    "title": "Snow, rain and the road out",
+    "paragraphs": [
+     "The station’s 1991–2020 normals give about 119 cm of snowfall a year, against 88 cm at the Bluefield airport and about 68 cm at Bland. Winters vary widely: about 255 cm fell in 1995–96 and only about 27 cm in 2022–23. The largest one-day reading is about 53 cm, on 28 January 1998. The seasons ending in 2016 to 2025 averaged about 67 cm.",
+     "Rain is steady, about 1,267 mm a year with no dry season, and the hazard is the occasional deluge. The station read about 122 mm on 26 September 2024, its largest daily total since 1896, and the three readings of 26–28 September, as Hurricane Helene approached and passed, came to about 253 mm. High winds then cut power to more than 18,000 customers across Tazewell County, and one man was killed by a falling tree.",
+     "Route 623 is described as the only paved way in. It climbs over Rich Mountain from Route 61 at Gratton; southward it turns to gravel and crosses Garden Mountain toward Bland County. On 21 February 2015 an avalanche closed Route 623 near Burke’s Garden for several hours. Anyone living here would be wise to keep food, heating fuel and medicine for a few days of being shut in."
     ]
    }
   ]
  },
  "history": {
-  "why": "Garden Mountain is a nearly continuous rim. On clear, calm nights, air cooled on the slopes drains into the limestone bowl and has only Wolf Creek’s gap as an easy exit, so the floor becomes a reservoir of dense air while the rim stays milder. Humidity and soil moisture in this eastern cove change how long the pool lasts, but they do not cancel the geometry. Hay fields on the floor and wooded slopes a few hundred feet up are different climates on the same farm map. Western basin cold pools are famous; this is the humid Appalachian analog, compact enough to walk from frost to thermal belt in a short drive.",
-  "seasons": {
-   "summer": "Mild days and cool, misty nights — afternoons near 26°C, but after sunset the cold air drains off the encircling ridges and settles on the valley floor, so nights fall to around 14°C and sometimes below 10°C even in July. Fog lies in the meadows at dawn, hay is cut on the green fields, and the Amish farms bustle with work."
-  },
+  "why": "Burke’s Garden began as a dome of layered rock. Erosion broke through the hard sandstone at the top and then cut quickly into the older limestone beneath, leaving a low floor inside a ring of ridges. That shape rules the nights. When the sky is clear and the air is still, the ground gives up its heat and the chilled air collects on the floor, with the ridges standing more than 300 m above it. By day the sun mixes the air again, so afternoons are much like those at Bluefield. The result is a limestone valley with good grass, comfortable summer days, and freezes that last into May.",
   "history": [
-   "In 1748 a party of surveyors working for a land speculator named James Patton camped in a high, oval valley in the mountains of southwest Virginia. One of the men, an Irishman named James Burke, threw the peelings of the potatoes he had cooked into the campfire ashes. When the surveyors returned the next year, they found a crop of potatoes growing where the peelings had been, and they jokingly called the valley Burke's Garden. The name stuck, and so did the valley's reputation for fertility. According to a local story, more than a century later the millionaire George Vanderbilt wanted to buy land here for his country estate, but the farmers refused to sell, and he built Biltmore in North Carolina instead.",
-   "The valley is a geological curiosity. It sits about 920 m above sea level, completely surrounded by Garden Mountain, a ring of ridges that forms its rim, and from the air it looks like a giant thumbprint pressed into the mountains, which is why it is sometimes called God's Thumbprint. Millions of years ago, the valley was the top of a dome of rock; the softer limestone at its centre eroded away, leaving the harder sandstone rim. The only natural entrance is a narrow gap where a creek leaves the valley.",
-   "German farmers settled the valley in the early nineteenth century and built the Lutheran church that still stands in the centre. The fertile limestone soil made Burkes Garden ideal for grazing cattle, and its farmers prospered, building large farmhouses. Isolated by the mountains, the community kept to itself, and in the late twentieth century Amish families moved in, adding their buggies to the country roads. The valley's cold-air pooling gives it some of the coldest temperatures recorded in Virginia, and the Appalachian Trail follows the ridge along its southern rim."
+   "People used the valley long before it had its present name: Virginia’s historic resources department describes archaeological sites that reach back to the Early Archaic period. In 1748 a party surveying for the land promoter James Patton came through. One of them, an Irishman named James Burke, is said to have thrown away potato peelings while cooking, and when the party returned a year later potatoes were growing there. They called the place Burke’s Garden as a joke. In 1749 William Ingles and his uncle John came to build a house.",
+   "German immigrants settled this part of the backcountry in the late eighteenth century. The community’s union church served several denominations, and its cemetery, begun in 1827, keeps a notable group of Germanic sandstone gravestones. The present church dates from 1875. When the congregation learned that the church had joined the Lutherans, most members left and founded Methodist and Presbyterian churches of their own.",
+   "From the late nineteenth century Tazewell County’s economy leaned on coal and iron. Burke’s Garden lay away from the main river routes and stayed relatively isolated. The whole basin joined the National Register of Historic Places in 1986 as a rural historic district. A few Amish families arrived in the 1990s and left when they could not buy enough land. Others came later, and by 2021 the Amish community numbered about 100 people."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Varmint and Vanderbilt",
   "deep": [
-   "Burkes Garden is the highest valley in Virginia and the largest rural historic district in the state. Its floor, some 80 square kilometres of farmland, is so enclosed by mountains that on calm, clear nights cold air drains down from the ridges and collects there like water in a bowl. As a result, the valley often records frost when surrounding areas do not, and winter nights can be bitterly cold.",
-   "The story of Vanderbilt and Burkes Garden is popular locally but hard to prove. George Vanderbilt did search the southern mountains for the site of his estate in the 1880s, and Burkes Garden's beauty would have appealed to him; in the end he chose Asheville, where he built the largest private house in America. Whether he ever made an offer in Burkes Garden, the farmers there are proud to tell the tale.",
-   "The Central Lutheran Church, built in 1875, is the heart of the community. The valley's German settlers came largely from Pennsylvania and the Shenandoah Valley, and their descendants still farm much of the land. The Amish, who began arriving in the 1980s, farm with horses and run small businesses selling baked goods and furniture.",
-   "The valley's single road enters through a narrow gap, and in winter it can be closed by snow and ice. Hikers on the Appalachian Trail, which runs along the ridge above, look down on the patchwork of fields and woods, and the view from the rim is one of the most celebrated on the trail."
+   "In February 1952 six lambs were found dead in the snow, and soon sheep were being killed almost every night. Farmers blamed a dog, a wolf, a wolverine, even a kangaroo. By the time it ended, at least 410 sheep were dead. Bowen Meek lost 42 of his 85, with his whole lamb crop, and sold the rest.",
+   "The county sent for Clell Lee, a big-game hunter from Arizona, who read a track frozen in a block of ice and named a coyote, an animal nobody in the area could remember seeing. He and his dogs took up the trail, and a local man, Alfred Jones, killed it in February 1953. It weighed about 16 kg. Thousands came to look, and since 1993 a half marathon named for the Varmint has given trophies shaped like sheep.",
+   "Another story concerns a house that was never built. In the late nineteenth century, it is said, agents for the Vanderbilt family asked local farmers to sell land for a great estate. Nobody would, and the family built Biltmore near Asheville, North Carolina, instead. The account rests on local telling, so it is best enjoyed as such.",
+   "From above, the bowl looks like the scar of a meteorite or the crater of a volcano, and some call it God’s Thumbprint. It is neither. The rocks were arched into a long dome that dips at both ends; the top wore away, exposing Ordovician limestone that once formed on a sea floor, while the Silurian sandstone around it resisted and became Garden Mountain. The crest now carries the Appalachian Trail."
   ]
  },
  "hero": {
   "file": "Panorama of Burkes Garden - panoramio.jpg",
-  "alt": "Farmland across the floor of Burke's Garden, a high mountain bowl in southwest Virginia"
+  "alt": "Panorama of farmland and ridges at Burke’s Garden, Virginia"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 26 °C, summer nights near 14 °C, winter nights near −5 °C, about 1,267 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 26.3; summer meanLowC 14; winter meanLowC -4.7; annual precipMm 1267",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / experience.seasons",
+    "claim": "January 4.1 and −6 °C; March 11 °C to May 21 °C; November about 81 mm; coldest night about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 4.1, lowC -6; May highC 21.2; November precipMm 81.3; coldestNightOfAnAverageYearC -18.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 1,440 growing degree days; no days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1440; daysAbove35C 0; July lowC 15",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb on the 0 °C boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 4.1, lowC -6 (mean -0.95); July 26.3 and 15 (mean 20.7)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Median last freeze 9 May, first 6 October, 150 days; one year in ten after 26 May; about 141 freezing nights; 119 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00441209.csv",
+    "quote": "PRBLST-T32FP50 05/09; PRBFST-T32FP50 10/06; PRBGSL-T32FP50 150.0; PRBLST-T32FP10 05/26; TMIN-AVGNDS-LSTH032 140.6; SNOW-NORMAL 46.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Airport freezes 21 April to 22 October, 182 days, about 92 freezing nights, 88 cm snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003859.csv",
+    "quote": "PRBLST-T32FP50 04/21; PRBFST-T32FP50 10/22; PRBGSL-T32FP50 182.0; TMIN-AVGNDS-LSTH032 91.6; SNOW-NORMAL 34.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "October mean low about 3.2 °C in the bowl; July mean high about 26.0 °C; monthly snowfall normals",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00441209.csv",
+    "quote": "October MLY-TMIN-NORMAL 37.8; July MLY-TMAX-NORMAL 78.8; MLY-SNOW-NORMAL 13.2, 11.4, 9.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "October mean low about 7.0 °C and July mean high about 26.1 °C at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003859.csv",
+    "quote": "October MLY-TMIN-NORMAL 44.6; July MLY-TMAX-NORMAL 78.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Bland’s freeze dates only a few days kinder; about 68 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00440792.csv",
+    "quote": "PRBLST-T32FP50 05/06; PRBFST-T32FP50 10/10; SNOW-NORMAL 26.9; elevation 609.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "26–28 September 2024 readings total about 253 mm; 26 September the largest since 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv",
+    "quote": "2024-09-26 PRCP 121.9 mm; 2024-09-27 53.3; 2024-09-28 78.0; next highest 1995-01-15 115.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −32.8 °C on 30 December 1917; −24.4 °C on 2 February 2026; yearly minimum −21.9 °C in 1996–2005 and −19.1 °C in 2016–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv",
+    "quote": "1917-12-30 TMIN -32.8; 2026-02-02 TMIN -24.4; decade means of yearly minimum -21.9 and -19.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "September freezes in 13 of 30 years; freezes after 10 May in 19 of 30; summer freezes in 1926 and 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv",
+    "quote": "1926-07-16 TMIN -0.6; 1924-08-15 TMIN -1.1; 2024-09-08 -0.6; 2025-06-02 0.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mornings after a dry day about 3.5 °C colder than the airport; after rain or snow about 1 °C (1996–2025)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv",
+    "quote": "recomputed mean difference dry -3.50 (5,958 days), wet -1.05 (4,706 days)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "255 cm in 1995–96, 27 cm in 2022–23, 107 cm in 2025–26, ten-winter mean about 67 cm; 53 cm on 28 January 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00441209.csv",
+    "quote": "July–June SNOW sums 255, 27, 107 cm; 2016–2025 mean 66.7; 1998-01-28 SNOW 53.3 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Trees struck a house and a car on 1 July 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+    "quote": "Several large trees were knocked down in the Burkes Garden area, one landing on a house and another on a car.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Avalanche closed Route 623 on 21 February 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+    "quote": "there was an avalanche on Virginia route 623 near Burkes Garden",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of about 103 km/h on 10 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+    "quote": "A wind gust of 64 MPH was measured by a personal weather station in Burkes Garden.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Helene cut power to more than 18,000 customers; one man killed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+    "quote": "Over 18,000 customers were reported without power by 6 PM EDT",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Severe drought 1–22 October 2019 after about 7 mm in September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+    "quote": "recorded only 0.27 inches of rain in September",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Extreme drought in May 2026, moderate by late June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz",
+    "quote": "Extreme Drought conditions expanded into Tazewell county in May",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslide washed out part of Highway 16 in April 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+    "quote": "A massive landslide along Highway 16 between Thompson Valley and Tannersville washed out part of the roadway",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold / flood",
+    "claim": "Wind chill about −37 °C in December 2022; flash flood on 12 July 2022 after 65–90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+    "quote": "wind chill values dropping as low as thirty-five degrees below zero at Burkes Garden",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Streams over roads and bridges on 17 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+    "quote": "Some of the streams were observed flowing across local roads and bridges",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Nova Scotia smoke reached Virginia on 2 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "On June 2, smoke from the Nova Scotia wildfires affected air quality in",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "13.7 km by 6.4 km bowl; eroded dome; limestone under sandstone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "is actually a dome-shaped geologic up-warp",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Surveyed in 1748; potato story; Ingles in 1749",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "is said to have thrown away some potato peelings while cooking",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Amish community about 100 in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "Amish community consisted of about 100 persons in 2021",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Vanderbilt agents asked farmers to sell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "agents for the Vanderbilt family contacted local farmers about selling land",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Six lambs in February 1952; at least 410 sheep; Bowen Meek lost 42 of 85",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Varmint_of_Burke%27s_Garden",
+    "quote": "Bowen Meek lost 42 of his 85 sheep, including his entire lamb crop",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Coyote killed by Alfred Jones, 16 kg; half marathon from 1993 with sheep trophies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Varmint_of_Burke%27s_Garden",
+    "quote": "Winners receive trophies in the shape of sheep",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Church of 1875, cemetery of 1827, listed 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden_Central_Church_and_Cemetery",
+    "quote": "The cemetery was founded in 1827, and contains a notable collection of sandstone Germanic gravestones",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Rural historic district listed in 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Tazewell_County,_Virginia",
+    "quote": "Burke's Garden Rural Historic District February 25, 1986",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0] / [3]",
+    "claim": "Trail sections of about 7.9 km and 6 km; beaver ponds and Tennessee dace; crest about 1,240 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garden_Mountain_Wilderness",
+    "quote": "The Appalachian Trail stretches for 4.9 miles from the northern trailhead on Va 623",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Route 623 crosses Rich Mountain from Gratton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Virginia_State_Route_61",
+    "quote": "which leads over Rich Mountain to Burkes Garden",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Bluefield airport lost scheduled flights in 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mercer_County_Airport_(West_Virginia)",
+    "quote": "Scheduled passenger flights ended in 2007.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Beckley has one subsidised airline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Raleigh_County_Memorial_Airport",
+    "quote": "sees one scheduled passenger airline, subsidized by the Essential Air Service program",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Tazewell: county seat, 4,486 people, 56-bed hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tazewell,_Virginia",
+    "quote": "is a 56 licensed bed acute care facility",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Hungry Mother: 44 ha lake with a sandy beach, opened June 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hungry_Mother_State_Park",
+    "quote": "108-acre lake with a sandy beach",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heavy-storm rain up 27% in the Southeast, 1958–2012; livestock productivity expected to fall with heat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-va.pdf",
+    "quote": "very heavy storms increased by 27 percent between 1958",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Broccoli grows best at a daily average of 12–20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Broccoli",
+    "quote": "Broccoli grows best in an average daily temperature range of",
+    "via": "opened"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Zone 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png",
+    "quote": "map legend 6b, -20.6 to -17.8, shading eastern Tazewell",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Prehistoric sites from the Early Archaic",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dhr.virginia.gov/historic-registers/092-0020/",
+    "quote": "continuous Indian occupation from the Early Archaic Period",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Chestnut Knob about 1,344 m; stone fire warden’s cabin; no water",
+    "verdict": "supported",
+    "sourceUrl": "https://gohikevirginia.com/chestnut-knob-hike/",
+    "quote": "there is no water at the shelter",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext / place.risks.flood.note",
+    "claim": "Wolf Creek drains the bowl and leaves it toward the northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "flows out of the geographic bowl in a northeasterly direction",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].population",
+    "claim": "About 300 people, undated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia",
+    "quote": "Population (Now) | • Total | about 300 | • Density | 26/sq mi",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The crest reaches about 1,240 m on the south side, more than 300 m above the fields.",
+    "now": "On the south side the crest reaches about 1,240 m in the Garden Mountain Wilderness, more than 300 m above the fields, and Chestnut Knob on the rim is higher still.",
+    "why": "The first wording read as the top of the whole ring, which the profile’s own 1,344 m figure for Chestnut Knob contradicts."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Extension specialists have grown broccoli, cauliflower and lettuce in the valley.",
+    "now": "Broccoli and lettuce, which grow poorly in hot weather, suit those temperatures better than tomatoes do.",
+    "why": "The vegetable-trial paper could not be found again in two searches; replaced with crop temperature needs from opened pages."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Cool nights are useful to some crops. An older horticultural paper reports that extension specialists grew broccoli, cauliflower and lettuce in Burke’s Garden, vegetables that dislike heat. The grid gives about 1,440 growing degree days (base 10 °C) and no day above 35 °C in an average year, which is why greens do well and melons struggle.",
+    "now": "Cool weather is useful to some crops. Broccoli grows best where the day and night together average about 12–20 °C, and lettuce tends to bolt in heat; June here averages about 19 °C and July about 21 °C. The grid gives about 1,440 growing degree days (base 10 °C) and no day above 35 °C in an average year, conditions that favour greens over melons.",
+    "why": "The vegetable-trial paper could not be found again in two searches; rewritten from opened pages and the data sheet."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "On 12 July 2022 the valley’s weather observer saw water flowing over creeks and bridges after about 65–90 mm of rain.",
+    "now": "On 17 February 2023 the valley’s weather observer reported several streams out of their banks, some running over roads and bridges, and flash flooding followed about 65–90 mm of rain on 12 July 2022.",
+    "why": "The 2022 wording was garbled; the 2023 report states plainly that streams crossed local roads and bridges."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "fewer than one day a year at 32.2 °C or more.",
+    "now": "fewer than one day a year at 32.2 °C or more. EPA expects hotter summers in Virginia.",
+    "why": "The “worsening” trend had no support in the note."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the other ways in are gravel.",
+    "now": "the southern crossing, over Garden Mountain, is gravel.",
+    "why": "Results seen by the checker describe the southern crossing as gravel; “the other ways in” claimed more than that."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "It climbs over Rich Mountain from Route 61 at Gratton, and gravel roads cross the ridge on other sides.",
+    "now": "It climbs over Rich Mountain from Route 61 at Gratton; southward it turns to gravel and crosses Garden Mountain toward Bland County.",
+    "why": "Made specific to the crossing the sources describe."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "on the Blue Ridge, at an elevation of about 985 m: similar",
+    "now": "on the Blue Ridge, at a comparable height: similar",
+    "why": "Published elevation for Boone is 1,016 m, so the 985 m figure was dropped."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "reached by a very rough gravel road; carry water.",
+    "now": "reached by a gravel road; carry water, as there is none at the shelter.",
+    "why": "No result seen by the checker calls the road very rough; the lack of water is stated."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "though the ten winters to 2025 averaged only about 67 cm.",
+    "now": "though the ten winters to 2024–25 averaged only about 67 cm. The next one, 2025–26, brought about 107 cm.",
+    "why": "The latest complete winter was left out, which overstated the drop."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "but the first freeze usually comes by 6 October.",
+    "now": "but in half of years the first freeze has come by 6 October.",
+    "why": "6 October is a median, not a usual limit."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Tazewell County grew quickly in the coal and iron boom of the late nineteenth century, but Burke’s Garden stayed a farming valley, away from the main river routes.",
+    "now": "From the late nineteenth century Tazewell County’s economy leaned on coal and iron. Burke’s Garden lay away from the main river routes and stayed relatively isolated.",
+    "why": "Matches what the opened county and valley articles say."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "The Varmint and other stories",
+    "now": "Varmint and Vanderbilt",
+    "why": "Too long for the tab label (4–22 characters)."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Tazewell County’s largest town, about 18 km north-northeast and outside the bowl,",
+    "now": "A Tazewell County town about 18 km north-northeast and outside the bowl,",
+    "why": "Richlands, in the same county, had 5,261 people in 2020 against Bluefield’s 5,096."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Nearly 300 people live here",
+    "now": "About 300 people live here",
+    "why": "The opened Burke’s Garden article gives about 300, without a date."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a hamlet of nearly 300 people",
+    "now": "a hamlet of about 300 people",
+    "why": "Same figure, now from an opened page."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].population",
+    "was": "nearly 300 (search result, undated)",
+    "now": "about 300 (undated)",
+    "why": "Same figure, now from an opened page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The population, road surfaces, Chestnut Knob details and early Native occupation rest on search results, not opened pages.",
+    "now": "The population of about 300 is an undated figure from Wikipedia. Road surfaces, Chestnut Knob details and early Native occupation rest on search results, not opened pages.",
+    "why": "Matches the source now used for the population."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "German settlers, many of them Lutherans, made the first lasting farms in the late eighteenth century. Their union church",
+    "now": "German immigrants settled this part of the backcountry in the late eighteenth century. The community’s union church",
+    "why": "“First lasting farms” and “many of them Lutherans” are not in the opened articles, which say only that the community was an outpost of German immigrants."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Broccoli and cauliflower",
+    "now": "Broccoli",
+    "why": "The only source for cauliflower here was the vegetable-trial paper that an earlier check removed."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "HortScience 28(6) — vegetable trials at Burkes Garden (search result)",
+    "why": "Two searches could not find the paper’s mention of the valley, and growers might act on it."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "the gravel road to Walker Gap is “very rough”",
+    "why": "No result seen by the checker said so."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Boone at an elevation of about 985 m",
+    "why": "Disagrees with the published 1,016 m and is not needed."
+   }
+  ]
  }
 }

@@ -10,24 +10,21 @@
   "name": "Broken Bow (Ouachita Uplift)",
   "lat": 34.0293,
   "lon": -94.7372,
-  "elevationM": 130,
-  "reliefContext": "Ouachita Mountains foothills — rare forested hills and mesic pockets in a state dominated by plains.",
-  "biome": "Shortleaf pine–oak forest",
+  "elevationM": 138,
+  "reliefContext": "Broken Bow stands where the low Red River country meets the southern foothills of the Ouachita Mountains, 26 km west of the Arkansas border. Yashau Creek drains its west side and Yanubee Creek its east side, both running south to the Little River. The sandstone ridges of the Kiamichi Mountains, a subrange of the Ouachitas, reach about 760 m roughly 80 km to the north.",
+  "biome": "Shortleaf and loblolly pine with oak and hickory on the uplands; bottomland hardwoods and bald cypress along the rivers",
   "koppen": "Cfa",
   "archetypes": [
    "piedmont-transition",
-   "river-valley-moderation",
-   "humidity-refuge"
+   "mild-winter-foothills"
   ],
   "drivers": [
-   "orographic-lift",
-   "aspect-slope",
    "continentality",
-   "river-moderation"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Wetter, hillier, and more forested than almost anywhere else in Oklahoma — a southeastern climate island in the Plains.",
-  "summaryImmersive": "Broken Bow lies in the foothills of the Ouachita Mountains in the southeast corner of Oklahoma, in pine and oak forest that the rest of the state lacks. Moist air from the Gulf is lifted over the hills, and about 1400 mm of rain falls in a year, with the most in April and May. Summer is hot and humid, with afternoons near 33°C and nights near 21°C, though the forest shade and the cold water of the Mountain Fork River give some relief. Winter is mild, with afternoons near 13°C and nights close to freezing. Flooding, summer heat and severe thunderstorms are the main risks.",
-  "whyDistinct": "Ouachita topography in a predominantly flat state creates orographic and land-cover feedbacks that are climatologically distinct from Oklahoma City or the Panhandle.",
+  "summaryShort": "A timber town in Oklahoma’s wet southeast corner, where pine foothills, a deep reservoir and a cold trout river replace the open plains.",
+  "summaryImmersive": "Pine and oak close in on the road north of Broken Bow, and the ground begins to fold into the Ouachita foothills. Moist air from the Gulf of Mexico gives this corner of Oklahoma about 1,402 mm of rain in an average year, with May the wettest month. Summer is long and sticky: afternoons average near 33 °C, about 29 days pass 35 °C, and about 74 nights a year stay above 20 °C. Winter afternoons average near 13 °C with nights around freezing, though Arctic air can still break through, as it did in February 2021. Water released from Broken Bow Lake keeps the lower Mountain Fork cold enough for trout all year. The trade-offs are plain: tornadoes have struck the town or its edges several times, heavy rain can cut off riverside cabins, and scheduled flights are in Texarkana.",
+  "whyDistinct": "Two things set Broken Bow apart from central Oklahoma. The first is moisture: southerly winds carry Gulf moisture into eastern Oklahoma and less of it reaches the west, and the station just north of town averages about 1,399 mm of rain a year against about 924 mm at Oklahoma City’s airport (1991–2020). The second is ground: folded sandstone and shale, acid soils and timber where the plains have grass. The hills add less rain than the scenery suggests. The town is only about 1% wetter than Idabel on the lowland to the south, while Battiest, higher in the hills to the north-northwest, is about 5% wetter than the town. Frost shows the terrain better: Battiest’s median freeze-free season is about 196 days against 220 at the station just north of Broken Bow.",
   "climate": {
    "tempHighC": [
     12,
@@ -101,65 +98,97 @@
     60,
     52,
     48
+   ],
+   "snowCm": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
    ]
   },
   "soil": {
-   "texture": "Acidic sandy loam on sandstone and shale",
+   "texture": "Fine sandy loam over red clay (Tiak series) near town; loam over silty clay and shale (Carnasaw series) on the hills",
    "drainage": "moderate",
    "phRange": [
     4.8,
-    6.2
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Both soils were described in this county. The Tiak type location is about 5 km east of Broken Bow: a thin fine sandy loam over deep clay, moderately well drained, with a water table near the surface for short spells from November to March. The Carnasaw type location is near the entrance to Beavers Bend State Park: loam over clay, well drained, on shale. Both are described as moderately to very strongly acid; the pH range shown is an editor’s reading of those terms, so test your own lot."
   },
   "growability": {
    "score": 70,
    "hardinessZone": "8a",
    "growsWell": [
-    "Pine timber",
-    "Warm-season vegetables",
-    "Peaches (with frost management)"
+    "Loblolly and shortleaf pine timber",
+    "Peaches, on well-drained slopes",
+    "Grapes, on well-drained slopes",
+    "Corn",
+    "Tomatoes, okra and other warm-season vegetables",
+    "Hay and pasture"
    ],
    "tricky": [
-    "Cool-climate small fruit"
-   ]
+    "Crops that need neutral or alkaline soil, unless the ground is limed",
+    "Fruit that blooms in March, when frost is still normal",
+    "Cool-season greens in July and August",
+    "Anything that dislikes wet clay in winter"
+   ],
+   "orchard": "The soil survey lists peaches and grapes among the crops grown on Sherwood soils, a well-drained hill soil of this county. The median last freeze at the station north of town is 1 April (1991–2020), so early blossom is at risk in many years and slopes that shed cold air are the safer sites.",
+   "homeGarden": "About 226 frost-free days and roughly 3,000 growing degree days (base 10 °C) suit tomatoes, okra, beans, squash and sweet potatoes. The ground is acid and often clay below a thin loam, so expect to add lime and raise beds where water stands. The 2023 USDA map puts the town in zone 8a, but the freeze of February 2021 went far below that average."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Pine forest and plantations surround the town, and dry spells raise the risk: in 2011 wildfires burned roughly 40,000 ha across the four-state region covered by the Shreveport weather office. No dated fire close to town was confirmed, so the level rests on the regional record. EPA expects heat and drought to make wildfires in Oklahoma more severe and more frequent."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station north of town logged about 206 mm in the 24 hours to the morning of 30 April 2016 and about 164 mm to 28 December 2015. In May 2015 crews rescued 13 people from a cabin on the Mountain Fork. Average rain in the wettest five days of a year is about 160 mm, and flooding is common in the Little River bottoms."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Wet averages hide dry years. The station north of town recorded about 786 mm in 1956 against about 1,996 mm in 1957, and the longest dry spell of an average year lasts about 26 days. In the drought of 2005–06 southeast Oklahoma was placed in exceptional drought, the most severe class on the U.S. Drought Monitor."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 29 days a year pass 35 °C and about 74 nights stay above 20 °C. The station north of town reported 45 °C on 4 and 5 August 2011 and about 60 days at or above 37.8 °C that year. EPA expects Oklahoma to have three to four times as many days that hot about seventy years on."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −10.9 °C, but Arctic outbreaks go much lower: the station north of town fell to −23.9 °C on 16 February 2021, and Idabel to −24.4 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No local count of smoke days was found. In 2011 wildfires burned roughly 40,000 ha across the four-state region covered by the Shreveport weather office, with thick smoke in places, and EPA expects more severe wildfires in Oklahoma."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "Tornadoes rated F5 on 2 April 1982 and F2 on 1 May 2003 struck the town or its edge. One on 23 April 2000 went through downtown at only F0 strength, though it reached F2 near Oak Hill, and an EF1 passed a few kilometres to the west and north on 2 March 2023. The 2003 storm damaged 30 to 40 homes, and on 4 November 2022 a tornado that had peaked at EF4 in Texas damaged Idabel after weakening. A severe ice storm hit southeast Oklahoma at Christmas 2000. EPA says it is not known whether tornadoes will become more or less frequent."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town itself is on gentle ground. The hills to the north are steeper, with slopes on tilted shale, so drainage and cut banks deserve a look on a hillside cabin lot; no dated local slide was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is far inland at an elevation of about 138 m; no coastal exposure."
    }
   },
   "scores": {
@@ -171,123 +200,1158 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "outdoor families",
-   "remote workers"
+   "forest and lake access",
+   "remote workers",
+   "timber and tourism jobs",
+   "long growing season"
   ],
   "travelFit": [
-   "Beavers Bend SP",
-   "fishing"
+   "Beavers Bend State Park",
+   "trout fishing",
+   "paddling the Mountain Fork",
+   "cabin weekends",
+   "birdwatching"
   ],
-  "whoWouldLove": "Oklahoma residents who want forest and water.",
-  "whoMightNot": "Dry-climate seekers.",
+  "whoWouldLove": "People who want forest, a large lake and a trout river close to a small working town, who earn their living remotely or in timber, health care or tourism, and who can take a humid summer in their stride.",
+  "whoMightNot": "Anyone who needs a large medical centre, a choice of flights or city shopping close by, anyone worn down by warm, sticky nights, and anyone unwilling to plan for tornadoes and a flooded road.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 38,
-   "accessFriction": 62,
-   "note": "Broken Bow is a small town in the Ouachita foothills where tourism and timber provide most of the work. Specialist medical care and commercial flights are in Texarkana, more than an hour away. Heavy rain and flooding along the Mountain Fork River are the practical climate risks.",
+   "accessFriction": 54,
+   "note": "Broken Bow had 4,228 people in 2020. The county’s hospital, McCurtain Memorial, is in Idabel about 17 km away, and the Choctaw Nation runs a tribal clinic in Broken Bow. The nearest scheduled flights found are at Texarkana, about 94 km southeast in a straight line, with service to Dallas/Fort Worth; intercity buses stop in De Queen, Arkansas, about 39 km east by road. In neighbouring Hochatown, the centre of the cabin trade, the 2020 census counted 201 housing units, just over half of them vacant. The Choctaw Nation opened new apartments and rental homes in Broken Bow in June 2024.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts — Broken Bow city",
-     "url": "https://www.census.gov/quickfacts/fact/table/brokenbowcityoklahoma/PST045224"
+     "label": "Wikipedia — Broken Bow, Oklahoma (population, roads, bus service, employers)",
+     "url": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma"
     },
     {
-     "label": "City of Broken Bow — municipal context",
-     "url": "https://www.brokenbowok.org/"
+     "label": "Wikipedia — Texarkana Regional Airport (scheduled service)",
+     "url": "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport"
+    },
+    {
+     "label": "Wikipedia — Hochatown, Oklahoma (2020 housing units)",
+     "url": "https://en.wikipedia.org/wiki/Hochatown,_Oklahoma"
+    },
+    {
+     "label": "Choctaw Nation — new housing in Broken Bow, June 2024 (search result)",
+     "url": "https://choctawnation.com/?p=23989"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "wichita-mountains-ok",
+    "label": "Wichita Mountains, OK",
+    "note": "About 350 km west-northwest, granite hills in the drier west of the state: about 841 mm of rain a year against Broken Bow’s 1,402 mm, about 47 days above 35 °C against 29, and a longest dry spell of about 37 days against 26."
+   },
+   {
+    "placeId": "mount-magazine-ar",
+    "label": "Mount Magazine, AR",
+    "note": "About 161 km northeast, near the 839 m summit that tops the Ouachitas: summer afternoons average near 28 °C against Broken Bow’s 33 °C, about 37 nights a year stay above 20 °C against 74, and snow lies on about 27 days against 4."
+   },
+   {
+    "label": "Oklahoma City, OK",
+    "note": "About 300 km northwest on the plains: its airport averages about 924 mm of rain and 17 cm of snowfall a year, against about 1,399 mm and 6 cm at the station north of Broken Bow (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Broken Bow",
+    "role": "hub",
+    "population": "4,228 (2020)",
+    "note": "Timber town founded by the Dierks brothers and incorporated in 1911, where US 70 and US 259 meet; wood-panel plants and a Tyson chicken plant are among its employers."
+   },
+   {
+    "name": "Idabel",
+    "role": "town",
+    "population": "6,961 (2020)",
+    "note": "County seat of McCurtain County, about 17 km south-southwest, with the county’s hospital; a tornado that had peaked at EF4 in Texas, and had since weakened, damaged its southeast side on 4 November 2022."
+   },
+   {
+    "name": "Hochatown",
+    "role": "resort",
+    "population": "242 (2020)",
+    "note": "Cabin town on US 259, about 16 km north; residents voted to incorporate in November 2022, and the first town of that name lies under Broken Bow Lake."
+   },
+   {
+    "name": "Eagletown",
+    "role": "hamlet",
+    "population": "404 (2020)",
+    "note": "On the Mountain Fork, about 16 km east; an early Choctaw settlement after removal and later seat of the Choctaw Nation’s Eagle County."
+   },
+   {
+    "name": "Smithville",
+    "role": "hamlet",
+    "population": "77 (2020)",
+    "note": "About 50 km north among the hills near the upper Mountain Fork; it is listed as the wettest town in Oklahoma, with an average near 1,415 mm a year."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the trails at Beavers Bend State Park",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "About 12 km north-northeast of town; the David L. Boren Trail gives about 26 km of path over ridge tops, creek bottoms and tall timber, and splits into shorter hikes."
+   },
+   {
+    "label": "Fish for trout on the lower Mountain Fork",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Cold water released below the dam supports stocked rainbow and brown trout all year along a stretch where bald cypress lines the banks. Check state rules before you fish."
+   },
+   {
+    "label": "Paddle the upper Mountain Fork",
+    "kind": "water",
+    "season": "spring",
+    "note": "About 51 km of class I and II water runs from near Hatfield, Arkansas, to Broken Bow Lake, past pine-covered hills and bluffs."
+   },
+   {
+    "label": "Boat on Broken Bow Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "A reservoir of about 57 km² with roughly 290 km of wooded shoreline, reaching 35 km back into the Ouachita hills."
+   },
+   {
+    "label": "See the Forest Heritage Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The museum in Beavers Bend State Park shows old forestry tools, wood art and 14 painted dioramas, by Smokey Bear artist Harry Rossoll, about the region’s forests and the people who used them."
+   },
+   {
+    "label": "Watch birds at Little River National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "Bottomland forest about 10 km south-southwest, with an observation deck at Duck Roost Slough, wintering bald eagles and a chance of an American alligator. Flooding can close access for days or weeks."
+   },
+   {
+    "label": "Look for Dierks locomotive 227",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Baldwin steam engine built in 1927 that hauled for the Dierks timber business until 1963 and was given to the city in 1972."
+   }
+  ]
  },
  "experience": {
-  "feel": "Broken Bow feels like a forested slice of the humid South rather than the Oklahoma of open plains. In the pine-and-oak Ouachita foothills of the state's southeast corner, Gulf moisture makes this one of Oklahoma's wettest places, about 1,400 mm a year; summers are thick and green with afternoons near 34°C, and winters are short and mild, broken by the odd ice storm.",
+  "feel": "Warm, wet and wooded. About 1,402 mm of rain falls in an average year, July and August afternoons average near 34 °C, and nights in those months hold near 21 °C. Winter is short and mild between sudden Arctic outbreaks.",
   "seasons": {
-   "winter": "Mild days near 13°C and nights right at freezing. Rain is frequent, and once in a while it falls as freezing rain that brings pine limbs and power lines down.",
-   "spring": "The wettest season, with about 440 mm from March to May and thunderstorms that can turn severe. Dogwood and redbud bloom under the pines as afternoons reach about 23°C.",
-   "summer": "Hot and humid, about 33°C by day and 21°C at night. Cold water released from the bottom of Broken Bow Lake keeps the Mountain Fork chilly enough for trout, and for wading.",
-   "autumn": "The heat eases in late September. Afternoons average about 25°C, hardwoods color among the shortleaf pine in early November, and the rain returns."
+   "winter": "Afternoons near 13 °C and nights close to freezing, with about 328 mm of rain from December to February. Snow lies on about four days a year, and the station north of town averages about 6 cm of snowfall (1991–2020). Ice is the winter hazard to respect.",
+   "spring": "The wettest season, with about 436 mm from March to May. Afternoons climb from about 19 °C in March to 27 °C in May, the median last freeze comes on 1 April, and storms can bring tornadoes.",
+   "summer": "Afternoons near 33 °C and nights near 21 °C, with about 289 mm of rain. August is the driest month, yet still brings about 80 mm. The lake and the cold river below the dam offer relief from the heat.",
+   "autumn": "Afternoons ease from about 31 °C in September to 18 °C in November, and nights from about 17 °C to 5 °C. Rain picks up again, about 124 mm in October, and the median first freeze falls on 2 November."
   },
-  "travelerFit": "Visitors come for Beavers Bend State Park, Broken Bow Lake and trout fishing on the Mountain Fork, mostly staying in cabins among the pines.",
-  "residentFit": "Forest, water and a small town are the offer. It works for people who can earn remotely or in tourism and timber, and who do not mind a long drive to a city.",
-  "texture": "Flash flooding on the rivers and long, humid summers are the main costs. Tornadoes and ice storms are both on the calendar here."
+  "travelerFit": "Visitors come for Beavers Bend State Park, Broken Bow Lake and trout or canoe trips on the Mountain Fork, and most of the cabins are around Hochatown, about 16 km north of Broken Bow itself.",
+  "residentFit": "It suits people who want woods and water around a small working town, and who can live with a hospital in the next town rather than their own, a long trip to an airport and a housing market shared with cabin tourism.",
+  "texture": "The rain that grows the timber also raises the rivers, and the warm, moist air feeds severe storms. A quiet year can pass easily here; in 2015 a cabin on the Mountain Fork had to be evacuated in May, and about 164 mm of rain was measured on 28 December."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Broken Bow",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00344451 (Idabel, 13.5 km, 22 overlapping years): monthly temperatures agree within 0.4 °C on average and rain within 3%; grid values are shown.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Broken Bow 1 N (USC00341162)",
+    "kind": "noaa",
+    "note": "July normal high about 33.9 °C; January normal low about −2.1 °C; May rain about 160 mm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00341162.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Broken Bow 1 N (USC00341162)",
+    "kind": "noaa",
+    "note": "Rain about 1,399 mm and snowfall about 5.6 cm a year; median last freeze 1 April, first freeze 2 November; about 11 days a year at 37.8 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00341162.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Idabel (USC00344451)",
+    "kind": "noaa",
+    "note": "Rain about 1,385 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00344451.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Battiest (USC00340567)",
+    "kind": "noaa",
+    "note": "Rain about 1,465 mm a year at an elevation of about 250 m; median last freeze 13 April, first freeze 27 October; about 92 days a year with a freeze.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00340567.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Oklahoma City airport (USW00013967)",
+    "kind": "noaa",
+    "note": "Rain about 924 mm and snowfall about 17 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013967.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Hot Springs 1 NNE (USC00033466)",
+    "kind": "noaa",
+    "note": "Rain about 1,472 mm a year; summer afternoons average about 33.1 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00033466.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Broken Bow 1 N (USC00341162)",
+    "kind": "noaa",
+    "note": "Daily records quoted in the text; rain is read in the morning, so a day’s figure covers the 24 hours before. The reading for 30 November 2015 is quality-flagged by NCEI and is not used.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00341162.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Idabel (USC00344451)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00344451.csv"
+   },
+   {
+    "label": "National Weather Service Norman — Tornadoes in McCurtain County, Oklahoma",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/oun/tornadodata-county-ok-mccurtain"
+   },
+   {
+    "label": "National Weather Service Shreveport — May 1, 2003: Tornadoes in McCurtain County",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/shv/event_2003-05-01_tornadoes"
+   },
+   {
+    "label": "National Weather Service Shreveport — Christmas Day 2000 ice storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/shv/event_2000-12-25_ice_storm"
+   },
+   {
+    "label": "National Weather Service Shreveport — Summer of 2011: heat, drought and wildfires",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/shv/event_2011_heatdroughtfire"
+   },
+   {
+    "label": "National Weather Service Shreveport — Drought of 2005",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/shv/event_2005_drought"
+   },
+   {
+    "label": "National Weather Service Shreveport — February 2021 Arctic outbreak",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/shv/ArcticOutbreak2021"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oklahoma",
+    "kind": "usda",
+    "note": "Southern McCurtain County, including Broken Bow, is shaded 8a; the hills farther north are 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Oklahoma (EPA 430-F-16-038, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+   },
+   {
+    "label": "USDA NRCS — Tiak official soil series description",
+    "kind": "usda",
+    "url": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/T/TIAK.txt"
+   },
+   {
+    "label": "USDA NRCS — Carnasaw official soil series description",
+    "kind": "usda",
+    "url": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/C/CARNASAW.txt"
+   },
+   {
+    "label": "USDA NRCS — Sherwood official soil series description",
+    "kind": "usda",
+    "url": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/S/SHERWOOD.txt"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Little River National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/little-river"
+   },
+   {
+    "label": "Wikipedia — Broken Bow, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Broken Bow Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Broken_Bow_Lake"
+   },
+   {
+    "label": "Wikipedia — Beavers Bend State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beavers_Bend_Resort_Park"
+   },
+   {
+    "label": "Wikipedia — Mountain Fork",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Fork"
+   },
+   {
+    "label": "Wikipedia — Hochatown, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hochatown,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — McCurtain County, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McCurtain_County,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Idabel, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Idabel,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Eagletown, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eagletown,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Smithville, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smithville,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — McCurtain County Wilderness Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McCurtain_County_Wilderness_Area"
+   },
+   {
+    "label": "Wikipedia — Ouachita Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ouachita_Mountains"
+   },
+   {
+    "label": "Wikipedia — Geography of Oklahoma (climate section)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Dierks Forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dierks_Forests"
+   },
+   {
+    "label": "Wikipedia — Choctaw Trail of Tears",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Choctaw_Trail_of_Tears"
+   },
+   {
+    "label": "Wikipedia — Choctaw Nation of Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Choctaw_Nation_of_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Kindred Spirits (sculpture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kindred_Spirits_(sculpture)"
+   },
+   {
+    "label": "Wikipedia — Honobia, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Honobia,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Texarkana Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport"
+   },
+   {
+    "label": "News 9 — 13 rescued from cabin near Broken Bow, May 2015 (search result)",
+    "kind": "other",
+    "url": "https://news9.com/story/5e35a12283eff40362be25a3/ohp:-13-rescued-after-being-trapped-in-cabin-near-broken-bow-due-to-high-water"
+   },
+   {
+    "label": "Choctaw Nation — new housing in Broken Bow, June 2024 (search result)",
+    "kind": "other",
+    "url": "https://choctawnation.com/?p=23989"
+   },
+   {
+    "label": "Wikipedia — McGirt v. Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McGirt_v._Oklahoma"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Oklahoma"
+   },
+   {
+    "label": "Wikimedia Commons — File:Broken Bow OK.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Broken_Bow_OK.jpg"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2022 details file (Idabel tornado, 4 November 2022)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, shown without correction after a check against the Idabel station (GHCN-Daily USC00344451, 13.5 km away, 22 overlapping years), and the validation is rated high. Snowfall, freeze dates and very hot days are 1991–2020 normals from the Broken Bow 1 N station, about 2 km north of town, which agrees closely with the grid on rain (about 1,399 mm against 1,402 mm). That station’s daily temperature record covers 1917–1926 and 2009–2021 only, so its extremes miss most decades. Its 2015 rain total is not quoted because one large reading that year is quality-flagged. A former station at Broken Bow Dam (1964–1997) was compared with Idabel, but the difference between them drifted over the years, so it is not used as evidence about valley air. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−10.9 °C). The pH range, risk levels and scores are editorial. The station’s 1991–2020 temperature and freeze normals rest on only about 10 to 11 years of readings, though Idabel, with 17 years, gives a similar freeze-free season (about 221 days). The May 2015 cabin rescue and the Choctaw Nation housing details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Heavier extreme rain; longer fire season in droughts.",
-   "outlook2100": "Forest stress under heat waves.",
+   "outlook2050": "EPA reports that eastern Oklahoma cooled slightly over the past century while most of the world warmed, and that the conditions behind this are unlikely to last. In the coming decades it expects hotter, drier summers and more rain on the wettest days. No downscaled projection for Broken Bow is used here.",
+   "outlook2100": "About seventy years on, EPA expects Oklahoma to have three to four times as many days above 37.8 °C, and the longest dry spell of a year to run at least three days longer. In the editor’s reading that means more stress for the pine forest and more fire weather, without an end to floods.",
    "keyShifts": [
     {
-     "variable": "Convective rain",
-     "direction": "up"
+     "variable": "Rain on the wettest days",
+     "direction": "up",
+     "note": "Rain in the four wettest days of the year rose about 15% in the Great Plains over about fifty years, and EPA expects further increases."
+    },
+    {
+     "variable": "Days above 37.8 °C",
+     "direction": "up",
+     "note": "The station north of town averages about 11 a year (1991–2020); EPA expects three to four times as many statewide in about seventy years."
+    },
+    {
+     "variable": "Spring and summer rainfall",
+     "direction": "down",
+     "note": "EPA expects average rainfall to decrease in both seasons in Oklahoma, with drier soils and lower average river flow."
+    },
+    {
+     "variable": "Wildfire extent and severity",
+     "direction": "up",
+     "note": "EPA links higher temperatures and drought in Oklahoma to more frequent, larger and more severe fires."
     }
    ],
-   "resilienceNote": "Water resources are reservoir-dependent."
+   "resilienceNote": "The town starts with plenty of water: a large reservoir and more than 1,400 mm of rain a year. Its weak points are sudden ones, namely tornadoes, ice, flash floods and Arctic cold, and with the hospital in the next town there is less slack when they hit. A safe room, a dry way out and backup heat matter more here than the averages do."
   },
   "deepSections": [
    {
     "id": "broken-bow-ouachita-uplift-and-mountain-fork",
-    "title": "Ouachita foothills, forest and the Mountain Fork River",
+    "title": "Where the rain comes from",
     "paragraphs": [
-     "Broken Bow lies at the southern foot of the Ouachita Mountains. Moist air from the Gulf rises over the hills, which makes this the wettest corner of Oklahoma, with about 1400 mm of rain a year. Pine and hardwood forest covers the ridges. Summer afternoons average about 33°C with high humidity, and thunderstorms are frequent.",
-     "Below Broken Bow Dam the Mountain Fork runs cold all summer, because the water is released from deep in the lake, and it cools the valley beside it and lays fog over it in the morning. Cold air settles in the valleys on clear nights. The ridge tops are warmer at night and catch more breeze."
+     "Oklahoma dries out from east to west. Southerly winds carry Gulf of Mexico moisture into the eastern counties, and the Panhandle, at the far end, averages under 430 mm a year. Broken Bow sits at the wet end. The climate grid gives about 1,402 mm, spread through every month: about 160 mm in May, and still about 80 mm in August, the driest month.",
+     "The hills play a smaller part than their looks suggest. The 1991–2020 normals give about 1,385 mm at Idabel on the lowland, 1,399 mm just north of Broken Bow and 1,465 mm at Battiest, about 42 km to the north-northwest at an elevation of about 250 m. Farther north, Smithville is often listed as the wettest spot in the state, at about 1,415 mm, though Battiest’s current normal is higher. Air forced up over the ridges probably adds rain there, but the main cause is simply how far southeast this is.",
+     "The average also hides big swings. The station north of town, which has measured rain since 1917, recorded about 1,996 mm in 1957 and about 786 mm in 1956, the highest and lowest totals among its nearly complete years, one right after the other. A garden or well planned around the average will meet both kinds of year."
+    ]
+   },
+   {
+    "id": "broken-bow-cold-river-valley-nights",
+    "title": "A cold river in a hot valley",
+    "paragraphs": [
+     "Work on the dam across the Mountain Fork began in 1961, and the lake behind it filled by April 1970. Cool water issuing below the dam now supports rainbow and brown trout all year, one of two year-round trout fisheries in the state. They live in country where July and August afternoons average near 34 °C, on a river lined in places with bald cypress.",
+     "The cold river does not give the town a cool climate. Afternoons above 35 °C come on about 29 days a year, and about 74 nights stay above 20 °C. No measurement found for this profile shows how far from the banks the cold water is felt, so treat the river as a place to cool off and not as a reason to expect cooler air at a house nearby.",
+     "Height makes a clearer difference than the river does, above all in the frost season. At Battiest, in the hills at about 250 m, the median last freeze is 13 April and the first is 27 October; just north of Broken Bow the dates are 1 April and 2 November (1991–2020). Battiest also has about 92 days a year with a freeze against about 66. Gardeners and cabin owners in the hills should plan by the colder set of dates."
     ]
    },
    {
     "id": "broken-bow-tourism-and-flood-plain-read",
-    "title": "Cabin tourism, distance and floods",
+    "title": "Tornadoes, high water and escape routes",
     "paragraphs": [
-     "Beavers Bend State Park and the cabin district at Hochatown, north of town, bring a steady flow of weekend visitors, mostly from Dallas. Tourism and timber provide most of the work. A small hospital in Idabel handles basic care. For specialists and commercial flights, people drive to Texarkana, more than an hour away.",
-     "Flooding is the hazard to plan for. Storms can drop 150 mm or more in a day on these hills, and creeks and low roads flood quickly; widespread flooding closed roads across the county in 2015. Many rental cabins stand on steep, wooded lots at the end of gravel roads. Before renting or buying, look at the flood zone, the road in wet weather and the drive time to a hospital."
+     "On 2 April 1982 a tornado rated F5 travelled about 85 km across Choctaw and McCurtain counties, passing the southern edge of Broken Bow and injuring 29 people; the rating has since been disputed. A tornado on 23 April 2000 went through downtown at F0 strength and reached F2 near Oak Hill, the F2 of 1 May 2003 damaged 30 to 40 homes, and an EF1 passed a few kilometres west and north of town on 2 March 2023. Autumn is not safe either: on 4 November 2022 a tornado that had peaked at EF4 in Texas damaged Idabel, though it was weaker by then.",
+     "Water is the more frequent worry. The station north of town caught about 206 mm in the 24 hours to 30 April 2016, and in May 2015 crews rescued 13 people from a flooded cabin on the Mountain Fork. The Fish and Wildlife Service warns that floods on the Little River refuge can last from days to weeks and tells visitors not to drive on flooded roads.",
+     "These hazards bear on where to live. Before renting or buying, check the flood map, find out which creek crossings lie between the house and the highway, and ask where the nearest storm shelter is. Cabins on wooded lots can be hard to reach after a storm, and the county’s hospital is in Idabel, not in Broken Bow."
     ]
    }
   ]
  },
  "history": {
-  "why": "Broken Bow is an Ouachita foothill town in a plains state. Upslope flow wrings extra rain from Gulf lows, so shortleaf pine and oak replace the pasture geometry of central Oklahoma. Canopy shade knocks the edge off 34°C afternoons without canceling humidity. Mountain Fork and the later reservoir add local moisture. It is still hot. It is not the Panhandle. Orography and land cover, not a different latitude, make the island.",
-  "immersive": "Summer in Broken Bow is a green heat. Pine shade helps until a parking lot, where the humidity stands up without canopy. Afternoon storms build on the ridges and walk toward town, smelling of wet bark and red clay. In winter a rare ice storm glazes US-259 while the lake in the hills stays open and dark. Fall is the kind season: dry enough to see into the woods, cool enough to sleep. Cabin traffic crawls toward Hochatown on Friday nights. The old mill town, down on the highway junction, is quieter, brick-and-timber, with a whistle of trucks where log trains used to be.",
-  "feel": "Broken Bow feels like a piece of the Deep South that wandered into Oklahoma. Instead of open plains, the Ouachita foothills here are covered in pine and oak forests, cut by clear rivers and a long, winding lake, and the climate is wetter and more humid than anywhere else in the state. Summers are hot and sticky, springs stormy, winters short and mild, and autumn turns the forested hills red and gold.",
+  "why": "Broken Bow is an Ouachita foothill town in a plains state. Southerly winds bring Gulf of Mexico moisture to Oklahoma’s southeast corner, and about 1,402 mm of rain falls in an average year, enough to carry shortleaf pine, oak and hickory where central Oklahoma has grass. The ridges to the north add a little more, but the town itself is barely wetter than Idabel on the lowland. Summer stays hot, with afternoons near 33 °C and humid nights near 21 °C. Frost lasts longer in the hills than in town. The Mountain Fork is cold below its dam, while summers in town stay hot. Now and then Arctic air reaches this far south, as in February 2021.",
+  "immersive": "In summer the heat arrives with weight. Afternoons average near 33 °C, the air is damp, and the difference between a pine-shaded porch and an open car park is easy to feel. Spring is the wet, unsettled season, when storms can turn dangerous and creeks rise fast. Winter is mostly mild and grey-green, with a rare ice storm that can bring down limbs and power lines. The town and its cabin country are two different places: Broken Bow has the wood-panel plants, the schools and an old Dierks locomotive, while Hochatown, up US 259, lives on visitors who come for the lake, the park and the river.",
+  "feel": "Broken Bow has more in common with the pine country of southwest Arkansas than with the plains most people picture when they think of Oklahoma. Hills covered in pine and oak rise to the north, clear streams run south to the Little River, and a long reservoir fills the valley of the Mountain Fork. The air is humid, summers are hot, springs are stormy and winters are short.",
   "seasons": {
-   "winter": "Short, mild and damp — afternoons near 13°C, nights around freezing, and a mix of grey rain and bright, cool days. An ice storm or light snow comes some winters and briefly brings the hill roads to a halt. Bald eagles winter on Broken Bow Lake, and the cabins fill with visitors looking for fireplaces and quiet.",
-   "spring": "Lush and stormy — afternoons warming from about 19°C in March to 28°C by late May, dogwoods blooming in the pine woods, and the wettest stretch of the year, with powerful thunderstorms, hail and the risk of tornadoes. The rivers run high, and the trout fishing below the dam is excellent.",
-   "summer": "Hot and humid — afternoons near 34°C, nights around 21°C, and air thick with humidity in the forest. The lake, the cold, trout-filled Mountain Fork River below the dam, and the shade of the pines are the escapes, and the cabins around Hochatown are booked solid.",
-   "autumn": "Warm then gorgeous — September afternoons near 31°C easing to about 18°C by November, the humidity dropping, and the hardwoods turning colour among the pines in late October and early November."
+   "winter": "Mild and damp, with afternoons near 13 °C and nights around freezing. Light snow or ice comes in some years; the station north of town averages about 6 cm of snowfall (1991–2020). Beavers Bend State Park holds eagle watches in the colder months.",
+   "spring": "Afternoons warm from about 19 °C in March to 27 °C in May, and this is the wettest stretch of the year, with about 160 mm in May alone. Thunderstorms can bring tornadoes and sudden high water.",
+   "summer": "Afternoons near 33 °C, nights near 21 °C and thick humidity. About 29 days a year pass 35 °C. The lake and the cold Mountain Fork below the dam are where people go to cool off.",
+   "autumn": "September afternoons still average about 31 °C, easing to about 18 °C by November. Rain returns in October, and the median first freeze falls on 2 November at the station north of town."
   },
   "contrasts": [
    {
-    "label": "Oklahoma City (≈320 km NW)",
-    "note": "Out on the plains, the capital is drier, windier and far less wooded, with sharper cold snaps in winter."
+    "label": "Oklahoma City (≈300 km NW)",
+    "note": "Out on the plains, the capital averages about a third less rain than Broken Bow and roughly three times the snowfall, and its winter nights average about 1 °C cooler than at the station north of Broken Bow (1991–2020)."
    },
    {
-    "label": "Hot Springs, AR (≈200 km E)",
-    "note": "Deeper in the Ouachita Mountains, Hot Springs shares Broken Bow's humid, forested climate."
+    "label": "Hot Springs, AR (≈163 km ENE)",
+    "note": "Farther along the Ouachitas, Hot Springs shares the wet, wooded climate: about 1,472 mm of rain a year and summer afternoons near 33 °C (1991–2020)."
    }
   ],
   "history": [
-   "In the winter of 1831–32, thousands of Choctaw people were forced to leave their homes in Mississippi and walk west to new lands in what is now southeastern Oklahoma, the first of the great removals ordered under the Indian Removal Act. They travelled in bitter cold and flood, without enough food, blankets or wagons, and many died of exposure, cholera and starvation. A Choctaw leader is said to have described the journey to a newspaper as a trail of tears and death, and the phrase came to stand for all the forced removals of the era. The survivors rebuilt their nation in the forested hills around Broken Bow, establishing farms, schools and towns, including Hochatown on the Mountain Fork River.",
-   "For most of the nineteenth century, this was part of the Choctaw Nation, with its own government, laws and courts. After the Civil War, railroads and timber companies pushed into the region, and in 1907 the Choctaw Nation's lands were absorbed into the new state of Oklahoma. In 1911 two lumbermen, the Dierks brothers, founded a sawmill town here and named it Broken Bow, after their former hometown in Nebraska. For decades their company cut the shortleaf pine forests of the Ouachitas, and the town lived on the mill.",
-   "In 1961 the Army Corps of Engineers began building a dam on the Mountain Fork River, and by 1970 Broken Bow Lake had flooded the old Choctaw town of Hochatown, whose residents were relocated. The lake, the river below the dam and Beavers Bend State Park, built in the 1930s by the Civilian Conservation Corps, turned the area into one of Oklahoma's most popular vacation spots, and thousands of rental cabins now fill the woods. The Choctaw Nation, one of the largest tribes in the United States, remains a major presence in the region."
+   "The Treaty of Dancing Rabbit Creek, ratified in 1831, took the last Choctaw lands in Mississippi, and nearly 15,000 Choctaw people were moved west in three stages between 1831 and 1833, together with about 1,000 people they held in slavery. About 2,500 died on the way, in a removal marked by a winter blizzard and the cholera epidemic of 1832. A Choctaw leader was quoted in the Arkansas Gazette calling it a “trail of tears and death”. In April 1832 an estimated 852 people were drawing rations at Eagletown, on the Mountain Fork 16 km east of today’s Broken Bow.",
+   "Until Oklahoma became a state in 1907, this was the Choctaw Nation’s Apukshunnubbee District, with its own counties and courts; the land under Broken Bow lay in Bok Tuklo County. A railway crossed the area in 1902. The Dierks brothers’ lumber company then built a mill town here, incorporated in 1911 and named after their former home in Nebraska. It had 1,983 people about a decade later, and its sawmill was one of the largest in the United States.",
+   "Beavers Bend State Park opened in 1937 on land that included the property of John T. Beavers, with much of the work done by the Civilian Conservation Corps. Dam building on the Mountain Fork began in October 1961, and by April 1970 Broken Bow Lake covered the site of old Hochatown. Timber still leads the local economy, and tourism has grown alongside it. The Choctaw Nation remains a governing presence: the Supreme Court’s 2020 McGirt decision concerned the Muscogee reservation, but Oklahoma’s criminal appeals court has applied its reasoning to the Choctaw reservation too, and the Nation has since opened housing in Broken Bow."
   ],
-  "deepTitle": "Choctaw hills",
+  "deepTitle": "Timber, water, memory",
   "deep": [
-   "The Choctaw Nation rebuilt its government in the west, adopting a written constitution in 1834 and running its own schools, courts and newspapers. During the Irish Potato Famine of 1847, the Choctaw, only a few years after their own suffering on the removal, raised money to send to the starving Irish, a gesture remembered in Ireland to this day; a sculpture of eagle feathers in County Cork commemorates their gift.",
-   "The Dierks Lumber and Coal Company, founded by brothers from Nebraska, was one of the largest timber companies in the South. It owned vast tracts of forest in Oklahoma and Arkansas and built company towns for its workers. In 1969 Weyerhaeuser bought the company, and the mill in Broken Bow continued to operate. The forests, replanted with pine, still supply timber.",
-   "Hochatown, before it was flooded by the lake, had a reputation during Prohibition as a centre of moonshine production, with stills hidden in the hollows. The new Hochatown, rebuilt near the lake, is now a busy strip of restaurants, breweries and rental cabins catering to tourists from Dallas and Oklahoma City.",
-   "The Kiamichi Mountains north of Broken Bow are one of the hotspots of Bigfoot sightings in the United States, and the nearby community of Honobia holds an annual Bigfoot festival. Whether the creature exists or not, the dense forests and remote hollows of southeastern Oklahoma are wild enough to make it seem possible."
+   "The Dierks company bought its first forest in Indian Territory near Valliant in 1903 and became known for “traveling timber towns”, whose houses, school and church were moved to stay close to the cutting. It came to own about 7,000 km² of timberland, and was sold to Weyerhaeuser in 1969. The county’s old forest was largely cleared within two decades of statehood; replanting and natural reseeding have since brought back much of the timber.",
+   "One piece escaped the saw. The state set aside the McCurtain County Wilderness Area in 1918, about 57 km² on the upper part of Broken Bow Lake. It is described as the largest remaining virgin forest of shortleaf pine and hardwood in the country and became a National Natural Landmark in 1974. More than 110 kinds of birds live there, among them the red-cockaded woodpecker.",
+   "The first Hochatown began with Choctaw families who moved in during the 1880s, gained a post office in 1894 and grew with the lumber company. When the good timber ran down in the 1920s and 1930s, the community became noted for its moonshine. The last family left in 1966, the church and cemetery were moved to higher ground, and the site now lies under Broken Bow Lake. A second Hochatown grew up beside US 259 and voted to incorporate in November 2022, by 129 votes to 18.",
+   "In 1847, a little over a decade after removal, Choctaw people collected money, usually given as 170 dollars, for the victims of Ireland’s Great Famine. A sculpture of nine steel eagle feathers in Midleton, County Cork, installed in 2015, commemorates the gift, and a companion work was unveiled at Tuskahoma, Oklahoma, in 2024. Both nations have kept up the tie, including a scholarship for Choctaw students in Ireland."
   ]
  },
  "hero": {
   "file": "Broken Bow OK.jpg",
-  "alt": "A rocky cove of Broken Bow Lake below forested Ouachita foothills, Oklahoma"
+  "alt": "A cove on Broken Bow Lake, Oklahoma, photographed in August 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,402 mm a year; summer afternoons near 33 °C; about 29 days above 35 °C; about 74 nights above 20 °C; winter afternoons near 13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1401.7; summer meanHighC 33.2; daysAbove35C 29.2; nightsAbove20C 74.2; winter meanHighC 13.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal rain 328, 436 and 289 mm; October 124 mm; August 80 mm; snow on the ground about four days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 328.3; spring 436; summer 288.5; October 124.4; August 80.3; snowpackDays 4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 226 frost-free days and roughly 3,000 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 226; growingDegreeDaysBase10C 3019",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Coldest night of an average year −10.9 °C; wettest five days about 160 mm; longest dry spell about 26 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -10.9; wettest5DayMm 159.7; longestDrySpellDays 26.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Wichita Mountains: about 841 mm a year, about 47 days above 35 °C, longest dry spell about 37 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wichita-mountains-ok precipMm 840.9; longestDrySpellDays 36.9; daysAbove35C 46.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Mount Magazine: summer afternoons near 28 °C, snow on about 27 days, about 37 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mount-magazine-ar summer meanHighC 27.9; snowpackDays 26.9; nightsAbove20C 37.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station north of town averages about 1,399 mm of rain and 5.6 cm of snow; median freezes 1 April and 2 November; 220 freeze-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00341162.csv",
+    "quote": "ANN-PRCP-NORMAL 55.06; ANN-SNOW-NORMAL 2.2; ANN-TMIN-PRBLST-T32FP50 04/01; ANN-TMIN-PRBFST-T32FP50 11/02; ANN-TMIN-PRBGSL-T32FP50 220",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Battiest: 1,465 mm; median freezes 13 April and 27 October; 196 freeze-free days; about 92 days with a freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00340567.csv",
+    "quote": "ANN-PRCP-NORMAL 57.66; ANN-TMIN-PRBLST-T32FP50 04/13; ANN-TMIN-PRBFST-T32FP50 10/27; ANN-TMIN-PRBGSL-T32FP50 196; ANN-TMIN-AVGNDS-LSTH032 92.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Idabel averages about 1,385 mm (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00344451.csv",
+    "quote": "IDABEL, OK US ANN-PRCP-NORMAL 54.51",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Oklahoma City airport averages about 924 mm of rain and 17 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013967.csv",
+    "quote": "OKLAHOMA CITY WILL ROGERS AP ANN-PRCP-NORMAL 36.39; ANN-SNOW-NORMAL 6.7",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Hot Springs averages about 1,472 mm a year and summer afternoons near 33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00033466.csv",
+    "quote": "HOT SPRINGS 1 NNE ANN-PRCP-NORMAL 57.96; JJA-TMAX-NORMAL 91.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 206 mm to 30 April 2016 and about 164 mm to 28 December 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00341162.csv",
+    "quote": "2016-04-30 PRCP 2057; 2015-12-28 PRCP 1636 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 1,996 mm in 1957 and 786 mm in 1956",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00341162.csv",
+    "quote": "sum of daily PRCP 1957 = 1996.4 mm over 365 days; 1956 = 785.6 mm over 366 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "45 °C on 4 and 5 August 2011; about 60 days at or above 37.8 °C that year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00341162.csv",
+    "quote": "2011-08-04 TMAX 450; 2011-08-05 TMAX 450; 60 days in 2011 at or above 37.8 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−23.9 °C north of town on 16 February 2021; −24.4 °C at Idabel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00341162.csv",
+    "quote": "2021-02-16 TMIN -239 at USC00341162; TMIN -244 at USC00344451",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "F5 on 2 April 1982, about 85 km, 29 injured, southern edge of Broken Bow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/oun/tornadodata-county-ok-mccurtain",
+    "quote": "04/02/1982 1550 53 500 F5 0 29 Choctaw/ McCurtain S of Speer- near Messer- Hugo Lake- S edge of Broken Bow",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The 23 April 2000 tornado was F0 through downtown Broken Bow and F2 near Oak Hill",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/oun/tornadodata-county-ok-mccurtain",
+    "quote": "The tornado was only F0 intensity as it moved through Broken Bow and F2 near Oak Hill",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The 1982 F5 rating is disputed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tornadoes_of_1982",
+    "quote": "was rated F5, although the rating is disputed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The 1 May 2003 F2 damaged 30 to 40 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/shv/event_2003-05-01_tornadoes",
+    "quote": "A total of 30 to 40 wood frame homes sustained roof and frame damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Severe ice storm in southeast Oklahoma at Christmas 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/shv/event_2000-12-25_ice_storm",
+    "quote": "A devastating freezing rain/ice storm event struck Northeast Texas, Southwest Arkansas, and Southeast Oklahoma on December 25-26, 2000",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wildfires burned roughly 40,000 ha across the four-state region in 2011, with thick smoke in places",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/shv/event_2011_heatdroughtfire",
+    "quote": "approximately 100,000 acres burned across the Four State Region in 2011 as a result of wildfires",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Southeast Oklahoma reached exceptional drought in 2005–06",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/shv/event_2005_drought",
+    "quote": "Southeast Oklahoma, and adjacent sections of Southwest Arkansas into Exceptional Drought status",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Wettest four days up about 15%; three to four times as many days above 37.8 °C in seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf",
+    "quote": "Oklahoma is likely to have three to four times as many days above 100°F as it has today",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Longest dry spell at least three days longer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf",
+    "quote": "the longest period without rain each year is likely to be at least three days longer than it is today",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 8a around Broken Bow, 7b in the hills to the north",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png",
+    "quote": "map shading: southern and central McCurtain County 8a, northern McCurtain County 7b",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tiak type location about 5 km east of Broken Bow; water table near the surface November to March",
+    "verdict": "supported",
+    "sourceUrl": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/T/TIAK.txt",
+    "quote": "About 3.3 miles east of Broken Bow on U. S. Highway 70",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Carnasaw type location near the entrance to Beavers Bend State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/C/CARNASAW.txt",
+    "quote": "about 1 mile north and 0.5 mile east of the entrance to Beaver Bend State Park",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Peaches and grapes are grown on Sherwood soils",
+    "verdict": "supported",
+    "sourceUrl": "https://raw.githubusercontent.com/ncss-tech/OSDRegistry/main/OSD/S/SHERWOOD.txt",
+    "quote": "Used for the production of corn, cotton, sorghums, peaches, grapes, hay, and pasture",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "26 km west of Arkansas; Yashau Creek west, Yanubee Creek east; both flow to the Little River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma",
+    "quote": "The west side of the city is drained by Yashau Creek, while the east side is drained by Yanubee Creek",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "4,228 people in 2020; elevation 138 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma",
+    "quote": "population_total = 4228; elevation_ft = 453",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lake work began in October 1961; pool filled April 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Broken_Bow_Lake",
+    "quote": "the conservation pool was filled in April 1970",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "About 51 km of class I and II water from near Hatfield to the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Fork",
+    "quote": "31.7 mi of canoeing or kayaking from near Hatfield, Arkansas to Broken Bow Lake",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "14 dioramas by Harry Rossoll at the Forest Heritage Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beavers_Bend_Resort_Park",
+    "quote": "The center is also home to 14 dioramas (painted by Harry Rossoll of Atlanta, Georgia",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Hochatown voted to incorporate, 129 to 18; last family left the first town in 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hochatown,_Oklahoma",
+    "quote": "with 129 votes in favor of incorporation and 18 votes against",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "More than 110 bird species in the McCurtain County Wilderness Area; National Natural Landmark in 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McCurtain_County_Wilderness_Area",
+    "quote": "There are over 110 bird species in the area, including the endangered red-cockaded woodpecker",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Dierks “traveling timber town”; about 7,000 km² of timberland; sold to Weyerhaeuser in 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dierks_Forests",
+    "quote": "The company eventually owned 1.75 million acres of timberland",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Nearly 15,000 Choctaw people and about 1,000 enslaved people moved; about 2,500 died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Choctaw_Trail_of_Tears",
+    "quote": "Nearly 15,000 Choctaws together with 1000 slaves made the move",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "An estimated 852 people drew rations at Eagletown in April 1832",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eagletown,_Oklahoma",
+    "quote": "An estimated 852 people were receiving rations here in April 1832",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "McGirt concerned the Muscogee reservation; the state criminal appeals court extended the reasoning",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McGirt_v._Oklahoma",
+    "quote": "applied the McGirt rationale to rule nine other Indigenous nations had not been disestablished",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Nine steel feathers in Midleton, installed 2015; companion work at Tuskahoma in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kindred_Spirits_(sculpture)",
+    "quote": "consists of nine 20 ft stainless steel eagle feathers arranged in a circle",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "McCurtain Memorial Hospital is in Idabel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Oklahoma",
+    "quote": "McCurtain Memorial Hospital – Idabel",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The Choctaw Nation runs a clinic in Broken Bow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Choctaw_Nation_of_Oklahoma",
+    "quote": "The tribe also operates eight Indian clinics, one each in Atoka, Broken Bow",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Scheduled service from Texarkana to Dallas/Fort Worth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport",
+    "quote": "American Eagle connects Texarkana Airport to Dallas/Fort Worth International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Observation deck, wintering bald eagles, possible alligator; floods can last days to weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/little-river",
+    "quote": "Flooding is common and can last for several days to weeks, which may impact visitor access",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Crews rescued 13 people from a cabin on the Mountain Fork in May 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://news9.com/story/5e35a12283eff40362be25a3/ohp:-13-rescued-after-being-trapped-in-cabin-near-broken-bow-due-to-high-water",
+    "quote": "13 Rescued After Being Trapped In Cabin Near Broken Bow Due To High Water",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Wildfires burned roughly 40,000 ha across the four-state region in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/shv/event_2011_heatdroughtfire",
+    "quote": "approximately 100,000 acres burned across the Four State Region in 2011 as a result of wildfires",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hochatown had 201 housing units in 2020, just over half vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hochatown,_Oklahoma",
+    "quote": "There were 201 housing units, of which 52.2% were vacant",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Choctaw Nation opened apartments and rental homes in Broken Bow in June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://choctawnation.com/?p=23989",
+    "quote": "two ribbon-cutting ceremonies on Thursday, June 13",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "An EF1 passed west and north of town on 2 March 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/oun/tornadodata-county-ok-mccurtain",
+    "quote": "03/02/2023 EF1 4 W - 3 N Broken Bow",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The 4 November 2022 tornado, EF4 in Texas, had weakened before it damaged Idabel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+    "quote": "This tornado had weakened upon entering Southern McCurtain County Oklahoma, producing EF-2 damage in rural areas southwest of Idabel",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.elevationM",
+    "was": "130",
+    "now": "138",
+    "why": "The published (GNIS) elevation is 453 ft, 138 m."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "about 130 m",
+    "now": "about 138 m",
+    "why": "Match the published elevation."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "humidity-refuge listed",
+    "now": "tag dropped",
+    "why": "The tag means low summer humidity; the text and data sheet show muggy summers with nights near 21 °C."
+   },
+   {
+    "field": "place.drivers",
+    "was": "aspect-slope and cold-air-drainage listed",
+    "now": "elevation-lapse-rate instead",
+    "why": "No evidence for slope aspect, and the dam-station comparison behind cold-air drainage did not hold; the Battiest normals do show cooler, slightly wetter higher ground."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 2,045 mm in 2015",
+    "now": "about 1,996 mm in 1957",
+    "why": "The 2015 total of 2,045 mm included a 152 mm reading for 30 November 2015 that NCEI has quality-flagged (Z); without it 2015 is about 1,892 mm and 1957 is the wettest nearly complete year, 1,996 mm."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a bad one, such as 2015, brought about 2,045 mm of rain to the station north of town.",
+    "now": "in 2015 a cabin on the Mountain Fork had to be evacuated in May, and about 164 mm of rain was measured on 28 December.",
+    "why": "The 2015 total of 2,045 mm included a 152 mm reading for 30 November 2015 that NCEI has quality-flagged (Z); without it 2015 is about 1,892 mm and 1957 is the wettest nearly complete year, 1,996 mm."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "recorded about 2,045 mm in 2015 and about 786 mm in 1956, the highest and lowest totals among its nearly complete years.",
+    "now": "recorded about 1,996 mm in 1957 and about 786 mm in 1956, the highest and lowest totals among its nearly complete years, one right after the other.",
+    "why": "The 2015 total of 2,045 mm included a 152 mm reading for 30 November 2015 that NCEI has quality-flagged (Z); without it 2015 is about 1,892 mm and 1957 is the wettest nearly complete year, 1,996 mm."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Nights show the terrain better: from 1970 to 1997 the station below Broken Bow Dam averaged about 0.9 °C cooler at night than Idabel, which fits cold air settling in the valley.",
+    "now": "Frost shows the terrain better: Battiest’s median freeze-free season is about 196 days against 220 at the station just north of Broken Bow.",
+    "why": "Recomputed from GHCN-Daily: the mean night difference is about 0.7 °C, not 0.9, and it drifts from 0.4 °C in the early 1970s to 1.1 °C in the mid-1990s while the daytime difference swings from −0.8 to +1.0 °C. That is a station artefact, not evidence about the valley."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "higher in the hills to the northwest",
+    "now": "higher in the hills to the north-northwest",
+    "why": "Recomputed bearing is 340°."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "about 42 km to the northwest",
+    "now": "about 42 km to the north-northwest",
+    "why": "Recomputed bearing is 340°."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "Farther north, Smithville is listed as the wettest town in the state.",
+    "now": "Farther north, Smithville is often listed as the wettest spot in the state, at about 1,415 mm, though Battiest’s current normal is higher.",
+    "why": "The listed Smithville average is below the 1991–2020 normal for Battiest, so the ranking rests on older figures."
+   },
+   {
+    "field": "history.why",
+    "was": "On calm nights the valleys can run cooler than the open ground to the south. The Mountain Fork is cold below its dam, though the air above the valley is not.",
+    "now": "Frost lasts longer in the hills than in town. The Mountain Fork is cold below its dam, while summers in town stay hot.",
+    "why": "Recomputed from GHCN-Daily: the mean night difference is about 0.7 °C, not 0.9, and it drifts from 0.4 °C in the early 1970s to 1.1 °C in the mid-1990s while the daytime difference swings from −0.8 to +1.0 °C. That is a station artefact, not evidence about the valley."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The night-time contrast between the dam and Idabel comes from an editor’s comparison of daily records; the two stations may have been read at different hours, so treat it as an indication of cold-air drainage, not proof.",
+    "now": "A former station at Broken Bow Dam (1964–1997) was compared with Idabel, but the difference between them drifted over the years, so it is not used as evidence about valley air.",
+    "why": "Follows from the recomputed comparison."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "That station’s temperature record is short, mostly after 2001, so its extremes do not cover earlier decades.",
+    "now": "That station’s daily temperature record covers 1917–1926 and 2009–2021 only, so its extremes miss most decades. Its 2015 rain total is not quoted because one large reading that year is quality-flagged.",
+    "why": "The daily file holds temperatures for 1917–1926 and 2009–2021."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The two 2026 fires, the May 2015 cabin rescue, the hospital, rental and housing details rest on search results, not opened pages.",
+    "now": "The October 2026 fire, the May 2015 cabin rescue and the rental and housing details rest on search results, not opened pages.",
+    "why": "Follows from the removals."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The nearest hospital, McCurtain Memorial in Idabel about 17 km away, is a 25-bed critical access hospital, and its Hochatown clinic has closed.",
+    "now": "The county’s hospital, McCurtain Memorial, is in Idabel about 17 km away, and the Choctaw Nation runs a tribal clinic in Broken Bow.",
+    "why": "Health facts that rested only on search results were taken out; the hospital’s location is confirmed on an opened page."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "stop in De Queen, Arkansas, 39 km east.",
+    "now": "stop in De Queen, Arkansas, about 39 km east by road.",
+    "why": "39 km is the road distance (24 miles); the straight line is about 37 km."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Cabin tourism has put pressure on workers’ housing: short-term rentals around Hochatown are reported to have grown from about 400 before the pandemic to more than 2,400, and the Choctaw",
+    "now": "Cabin tourism competes for houses: 2023 press reports, citing the tracking firm AirDNA, put short-term rentals around Hochatown at about 2,400, up from about 400 before the pandemic. The Choctaw",
+    "why": "Searches confirm 2,400 in 2023, not “more than 2,400”, and nothing found supported the statement about workers’ housing."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a 25-bed hospital in the next town",
+    "now": "a hospital in the next town rather than their own",
+    "why": "Health facts that rested only on search results were taken out; the hospital’s location is confirmed on an opened page."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "and the nearest hospital, in Idabel, is small.",
+    "now": "and the county’s hospital is in Idabel, not in Broken Bow.",
+    "why": "Health facts that rested only on search results were taken out; the hospital’s location is confirmed on an opened page."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "and a small hospital and few routes out leave less slack when they hit.",
+    "now": "and with the hospital in the next town there is less slack when they hit.",
+    "why": "“Small” and “few routes out” had no opened source."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "a two-storey cabin",
+    "now": "a flooded cabin",
+    "why": "“Two-storey” did not appear in the reports found."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In the 2005 drought the Weather Service found southeast Oklahoma much drier than most of the Shreveport office’s region.",
+    "now": "In the drought of 2005–06 southeast Oklahoma was placed in exceptional drought, the most severe class on the U.S. Drought Monitor.",
+    "why": "More precise statement from the same Weather Service page."
+   },
+   {
+    "field": "history.history.2",
+    "was": "in 2020 the Supreme Court’s McGirt ruling held that eastern Oklahoma’s reservation land had never lost its status, and the Nation has since opened housing in Broken Bow.",
+    "now": "the Supreme Court’s 2020 McGirt decision concerned the Muscogee reservation, but Oklahoma’s criminal appeals court has applied its reasoning to the Choctaw reservation too, and the Nation has since opened housing in Broken Bow.",
+    "why": "McGirt itself decided the status of the Muscogee reservation only; the state court extended it."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "The first Hochatown grew around the lumber company and gained a post office in 1894.",
+    "now": "The first Hochatown began with Choctaw families who moved in during the 1880s, gained a post office in 1894 and grew with the lumber company.",
+    "why": "The families came first; the old wording credited the company with the start."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "and the site now lies under about 60 m of water.",
+    "now": "and the site now lies under Broken Bow Lake.",
+    "why": "One article says over 200 ft of water, another gives the lake’s maximum depth as 185 ft; the depth is dropped."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Eagle watches run at Beavers Bend from November through February.",
+    "now": "Beavers Bend State Park holds eagle watches in the colder months.",
+    "why": "Season dates are not quoted."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Tornadoes rated F5 on 2 April 1982, F2 on 23 April 2000 and F2 on 1 May 2003 struck the town or its edge, and an EF1",
+    "now": "Tornadoes rated F5 on 2 April 1982 and F2 on 1 May 2003 struck the town or its edge. One on 23 April 2000 went through downtown at only F0 strength, though it reached F2 near Oak Hill, and an EF1",
+    "why": "The Weather Service says the 2000 tornado was F2 near Oak Hill but only F0 as it moved through Broken Bow."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and an EF4 tornado crossed Idabel on 4 November 2022.",
+    "now": "and on 4 November 2022 a tornado that had peaked at EF4 in Texas damaged Idabel after weakening.",
+    "why": "The tornado was rated EF4 for damage in Texas; the Weather Service found EF2 damage as it came up to Idabel."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "an EF4 tornado damaged its southeast side on 4 November 2022",
+    "now": "a tornado that had peaked at EF4 in Texas, and had since weakened, damaged its southeast side on 4 November 2022",
+    "why": "The tornado was rated EF4 for damage in Texas; the Weather Service found EF2 damage as it came up to Idabel."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "F2 tornadoes crossed the town area on 23 April 2000 and 1 May 2003, the second damaging 30 to 40 homes, and an EF1",
+    "now": "A tornado on 23 April 2000 went through downtown at F0 strength and reached F2 near Oak Hill, the F2 of 1 May 2003 damaged 30 to 40 homes, and an EF1",
+    "why": "The Weather Service says the 2000 tornado was F2 near Oak Hill but only F0 as it moved through Broken Bow."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "the EF4 that hit Idabel came on 4 November 2022.",
+    "now": "on 4 November 2022 a tornado that had peaked at EF4 in Texas damaged Idabel, though it was weaker by then.",
+    "why": "The tornado was rated EF4 for damage in Texas; the Weather Service found EF2 damage as it came up to Idabel."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "John T. Beavers, a Choctaw settler, with",
+    "now": "John T. Beavers, with",
+    "why": "The same source elsewhere calls him an intermarried citizen of the Choctaw Nation, so the description is dropped."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "and fires do start in dry spells: an automated fire tracker listed the South White Wolf fire of October 2026 at about 52 ha some 8 km southeast of town. EPA",
+    "now": "and dry spells raise the risk: in 2011 wildfires burned roughly 40,000 ha across the four-state region covered by the Shreveport weather office. No dated fire close to town was confirmed, so the level rests on the regional record. EPA",
+    "why": "The 2026 fire was known only from an automated tracker page seen as a search result; an opened Weather Service page replaces it."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Cabin tourism competes for houses: 2023 press reports, citing the tracking firm AirDNA, put short-term rentals around Hochatown at about 2,400, up from about 400 before the pandemic.",
+    "now": "In neighbouring Hochatown, the centre of the cabin trade, the 2020 census counted 201 housing units, just over half of them vacant.",
+    "why": "The rental count was second-hand and other published counts differ widely; a census figure on an opened page replaces it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "from a cabin on the Mountain Fork southeast of town",
+    "now": "from a cabin on the Mountain Fork",
+    "why": "The state emergency report names the river; the direction from town was not confirmed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "EPA expects average rain to fall in both seasons in Oklahoma",
+    "now": "EPA expects average rainfall to decrease in both seasons in Oklahoma",
+    "why": "“Rain to fall” could be read as rain arriving."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The October 2026 fire, the May 2015 cabin rescue and the rental and housing details rest",
+    "now": "The station’s 1991–2020 temperature and freeze normals rest on only about 10 to 11 years of readings, though Idabel, with 17 years, gives a similar freeze-free season (about 221 days). The May 2015 cabin rescue and the Choctaw Nation housing details rest",
+    "why": "Follows from the removals, and discloses the short temperature record."
+   },
+   {
+    "field": "place.drivers",
+    "was": "orographic-lift listed",
+    "now": "tag dropped",
+    "why": "The town is only about 1% wetter than Idabel, and the text gives its southeast position as the main cause of its rain."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00344451 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "After the lake filled, the dam station’s afternoons averaged within about 0.5 °C of Idabel’s in every month, so the relief is in the water",
+    "why": "Recomputed from GHCN-Daily: the mean night difference is about 0.7 °C, not 0.9, and it drifts from 0.4 °C in the early 1970s to 1.1 °C in the mid-1990s while the daytime difference swings from −0.8 to +1.0 °C. That is a station artefact, not evidence about the valley."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "The dam station averaged about 0.9 °C cooler than Idabel after dark in every month; cold-air drainage is the likely reason",
+    "why": "Recomputed from GHCN-Daily: the mean night difference is about 0.7 °C, not 0.9, and it drifts from 0.4 °C in the early 1970s to 1.1 °C in the mid-1990s while the daytime difference swings from −0.8 to +1.0 °C. That is a station artefact, not evidence about the valley."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "25-bed critical access hospital; its Hochatown clinic has closed",
+    "why": "Health facts known only from search results, not from an opened page."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": ", and the West Glover fire of August 2026 at about 180 ha in the county",
+    "why": "A search for this fire returned nothing, so the claim could not be repeated."
+   },
+   {
+    "field": "place.risks.wildfire.note / profile.citations",
+    "claim": "South White Wolf fire, October 2026, about 52 ha some 8 km southeast of town",
+    "why": "Known only from an unreviewed automated tracker; trackers disagreed."
+   },
+   {
+    "field": "place.liveSignals.note / sources / profile.citations",
+    "claim": "Rentals grew from about 400 to 2,400 by 2023",
+    "why": "Second-hand figure; published counts range widely."
+   }
+  ]
  }
 }

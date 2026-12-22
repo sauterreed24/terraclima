@@ -11,22 +11,22 @@
   "lat": 36.2958,
   "lon": -115.5931,
   "elevationM": 2300,
-  "reliefContext": "Sky-island crest above the Las Vegas basin — mixed conifer and bristlecone parkland with >3000 m summits nearby.",
-  "biome": "Pine–fir mixed montane forest",
-  "koppen": "Dsb",
+  "reliefContext": "The village lies at an elevation of about 2,289 m in Kyle Canyon, on the east side of the Spring Mountains, about 45 km west-northwest of Las Vegas. Charleston Peak, 3,632 m and the highest point in Clark County, stands about 6 km to the west-northwest. The map point and its grid cell sit higher, at 2,384 m, nearly 6 km northeast of the village.",
+  "biome": "Ponderosa pine and white fir forest, with aspen, limber pine and bristlecone pine higher up and pinyon and juniper below",
+  "koppen": "Csb",
   "archetypes": [
    "sky-island-refuge",
    "high-desert-escape",
-   "basin-inversion"
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "inversion",
-   "rain-shadow"
+   "orographic-lift",
+   "monsoon-lift"
   ],
-  "summaryShort": "A dramatic summer swing away from the Las Vegas heat island — conifer forest and snow at Mojave Desert latitudes.",
-  "summaryImmersive": "Mount Charleston is a small community at about 2300 m in the Spring Mountains, less than an hour's drive from Las Vegas. The range rises straight from the Mojave Desert to peaks above 3000 m, and its upper slopes carry pine, fir and ancient bristlecone pine. Summer afternoons average about 25°C, about 15°C cooler than the city below. Winter brings about 255 cm of snow, with afternoons near 6°C and nights near −5°C. About 520 mm of precipitation falls in a year, most of it in winter, with thunderstorms in July and August. Wildfire is the main risk, and flash floods have damaged the canyon roads.",
-  "whyDistinct": "Extreme vertical climate gradient across a short horizontal distance: Mojave desert basins to subalpine forest in tens of kilometres — one of the steepest usable lapse-rate transects in the US.",
+  "summaryShort": "A forest village in a limestone canyon above Las Vegas, about 14 °C cooler on July afternoons, with deep winter snow and a flood-prone canyon road down.",
+  "summaryImmersive": "Kyle Canyon Road leaves the desert at the edge of Las Vegas and climbs to pine forest in about 35 km. The village of Mount Charleston, home to 314 people in 2020, sits near the top at about 2,289 m. July afternoons average near 26 °C, about 14 °C cooler than at the Las Vegas airport, and nights drop to about 12 °C. Winter is long: the fire station averages about 254 cm of snow a year, and January nights run near −5 °C. About 662 mm of precipitation falls a year in the station-corrected record, mostly as winter storms, with a second burst of thunderstorms in July and August. The same slopes carry the risks. Lightning started the Carpenter 1 Fire in 2013, and the remnants of Hurricane Hilary cut the road and power in August 2023.",
+  "whyDistinct": "The Spring Mountains stand alone, ringed by the Mojave Desert, and rise about 3,000 m above the Las Vegas Valley. Height does two things here. It thins and cools the air, so the village fire station runs about 14 °C cooler than the airport on July afternoons (1991–2020 normals). It also forces passing storms upward: the same two stations average about 671 mm and 106 mm of precipitation a year. The result is an island of fir, ponderosa and bristlecone pine cut off by desert, with plants and animals found nowhere else.",
   "climate": {
    "tempHighC": [
     -1,
@@ -71,18 +71,18 @@
     40
    ],
    "snowCm": [
-    55,
-    50,
-    40,
-    25,
-    5,
+    52.1,
+    74.4,
+    43.7,
+    15.7,
+    4.1,
+    0.8,
     0,
     0,
     0,
-    0,
-    5,
-    25,
-    50
+    2.5,
+    19.6,
+    41.4
    ],
    "sunshinePct": [
     68,
@@ -114,80 +114,106 @@
    ],
    "annualPrecipMm": 377,
    "frostFreeDays": 90,
-   "hardinessZone": "6a",
+   "hardinessZone": "7a",
    "diurnalSummerC": 18,
    "diurnalWinterC": 12
   },
   "soil": {
-   "texture": "Thin stony inceptisols on limestone and volcanic debris",
-   "drainage": "excessive",
+   "texture": "Very gravelly silt loam in alluvium and colluvium from limestone and dolomite",
+   "drainage": "good",
    "phRange": [
-    6,
-    7.5
+    7.0,
+    8.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Two federal soil series are named for features of these canyons. The Maryjane series is very deep and well drained, in gravelly alluvium and slope debris from limestone and dolomite; the Kylecanyon series, on old fan remnants at 1,680 to 2,200 m, is moderately deep over a layer cemented by lime. No published pH was found: the 7.0–8.4 range is an editor’s estimate for limestone ground, and a soil test should settle any lot."
   },
   "growability": {
    "score": 42,
-   "hardinessZone": "6a",
+   "hardinessZone": "7a",
    "growsWell": [
-    "Native conifer regeneration",
-    "Cool-season greens (short season)",
-    "Haskap trials"
+    "Lettuce, spinach and kale through the mild summer",
+    "Peas",
+    "Potatoes",
+    "Native ponderosa pine, white fir and aspen"
    ],
    "tricky": [
-    "Any warm-season crop"
-   ]
+    "Tomatoes, peppers and melons, with only about 1,006 growing degree days (base 10 °C) a year",
+    "Tender plants set out before June, when the median last freeze at the fire station falls on 31 May",
+    "Stony limestone ground that dries fast in the rainless weeks of early summer"
+   ],
+   "orchard": "This is forest and cabin country, and no source consulted describes orchards or vineyards here. A hardy apple would survive a zone 7a winter, but a median last freeze of 31 May would threaten the blossom in many years.",
+   "homeGarden": "Expect a short, cool season: about 138 frost-free days in the grid record, and a median of 124 days between freezes at the village fire station. Greens, peas and potatoes suit the cool nights; tomatoes need a wall, a cover or a greenhouse. June is the driest month, with about 9 mm of rain, so beds need watering until the July storms."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Lightning started the Carpenter 1 Fire on 1 July 2013; it burned about 11,000 ha, destroyed six structures and forced residents out. The Mahogany Fire of June 2020, thought to be human-caused, burned about 1,116 ha a few kilometres north of the village and closed all three mountain highways."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The remnants of Hurricane Hilary dropped 206 mm on the village fire station in two days of readings, 20 and 21 August 2023. Flash floods washed away about 8 km of roads across the recreation area, damaged houses, the school and the fire station, and cut off power and access."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Between 1991 and 2020 the fire station’s yearly totals swung from about 320 mm in 2002 and 2020 to 1,045 mm in 2005 and 2010, and the longest dry spell of an average year lasts about 72 days. EPA expects drier soils and longer rainless periods in Nevada."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day in an average year passes 35 °C in the grid record. The fire station’s highest reading is 36.7 °C, on 22 July 1988, in a record that covers 1949–51 and the years since 1980."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −16.5 °C, and the fire station fell to −27.8 °C on 22 December 1990. January nights in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke is tied to nearby fire: Carpenter 1 burned from 1 July to 18 August 2013, and the Mahogany Fire of 2020 worsened the air down in the Las Vegas Valley too."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The fire station averages about 254 cm of snow a year (1991–2020 normals), and 56 cm fell in the reading of 8 January 2005. The next day an avalanche at the Lee Canyon ski area killed a teenager on a chairlift."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Steep canyon walls shed snow, rock and mud. A landslide damaged part of the Lee Canyon resort in August 2023, the village fire station was filled with mud, and avalanche danger led to evacuation calls in January 2005."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland desert mountain range with no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 30,
-    "summerHighDeltaC": -12,
-    "note": "vs Las Vegas basin floor — largest single-gradient contrast in the region."
+    "radiusKm": 50,
+    "summerHighDeltaC": -14,
+    "winterLowDeltaC": -10,
+    "note": "Village fire station against the Las Vegas airport, about 48 km away, July highs and January lows in the 1991–2020 normals."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Las Vegas valley floor",
-    "note": "Subtropical desert heat island; frequent strong inversions under winter high pressure."
+    "label": "Las Vegas Valley floor",
+    "note": "The airport, about 1,600 m lower, averages 40.3 °C on July afternoons and 27.8 °C on July nights, against 26.1 °C and 11.2 °C at the village fire station, and gets about 106 mm of precipitation a year (1991–2020 normals)."
+   },
+   {
+    "placeId": "death-valley-ca",
+    "label": "Death Valley, CA",
+    "note": "About 115 km west, below sea level at Furnace Creek: July afternoons average about 47 °C and about 54 mm of rain falls a year, against about 26 °C and 662 mm on this mountain."
+   },
+   {
+    "placeId": "idyllwild-ca",
+    "label": "Idyllwild, CA",
+    "note": "Another pine village above a desert, but at a lower elevation of about 1,650 m: July afternoons reach about 31 °C, summer rain is slight, and snow lies on the ground on about 4 days a year, against about 76 here."
    }
   ],
   "scores": {
@@ -200,116 +226,745 @@
   },
   "liveSignals": {
    "costPressure": 62,
-   "accessFriction": 28,
-   "note": "Mount Charleston Village sits 45 minutes from Las Vegas services, but wildfire evacuation, winter road closures on NV-156/157, and second-home pricing from heat-island refugees are the live-here filter behind the sky-island comfort.",
+   "accessFriction": 45,
+   "note": "Las Vegas supplies almost everything, including hospital care and a major airport about 48 km away in a straight line. The Bureau of Land Management puts the mountain about 45 minutes from the city, and Kyle Canyon Road runs about 35 km down to the interstate. Deer Creek Road leaves it east of the village and gives a second way out through Lee Canyon. The drive is easy on a dry day. Snow, fire and flood change it: after August 2023 the recreation area stayed closed until 26 October. The village has 314 residents and few services.",
    "sources": [
     {
-     "label": "USFS Spring Mountains National Recreation Area",
-     "url": "https://www.fs.usda.gov/detail/htnf/specialplaces/?cid=stelprdb5270088"
+     "label": "Wikipedia — Nevada State Route 157 (Kyle Canyon Road)",
+     "url": "https://en.wikipedia.org/wiki/Nevada_State_Route_157"
     },
     {
-     "label": "Clark County — emergency management",
-     "url": "https://www.clarkcountynv.gov/government/departments/fire_department/emergency_management/"
+     "label": "Wikipedia — Hurricane Hilary (Spring Mountains damage and closure)",
+     "url": "https://en.wikipedia.org/wiki/Hurricane_Hilary"
     },
     {
-     "label": "NWS Las Vegas — Spring Mountains forecast",
-     "url": "https://www.weather.gov/vef/"
+     "label": "Bureau of Land Management — Mt. Charleston Wilderness fact sheet",
+     "url": "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf"
     }
    ]
   },
   "relocationFit": [
-   "hikers",
-   "remote workers"
+   "remote workers",
+   "hikers and skiers",
+   "Las Vegas commuters who can drive in snow"
   ],
   "travelFit": [
+   "summer heat escape",
    "bristlecone trails",
-   "summer heat escape"
+   "skiing at Lee Canyon",
+   "scenic drives"
   ],
-  "whoWouldLove": "Desert-city residents who need forest weekends.",
-  "whoMightNot": "Those needing mild winters at elevation.",
-  "confidence": "high"
+  "whoWouldLove": "People who want pine forest, cool summer nights and snow outside the door, can work remotely or drive to Las Vegas, and are ready to clear snow and keep supplies for a closed road.",
+  "whoMightNot": "Anyone who needs a hospital, shops or school choice close by, who cannot leave quickly in fire season, or who dislikes long snowy winters and a steep canyon road.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Mount Charleston",
+    "role": "hub",
+    "population": "314 (2020)",
+    "note": "An unincorporated town in Kyle Canyon made up of four subdivisions, Echo, Cathedral, Old Town and Rainbow, with a hotel, a library branch and a two-classroom elementary school."
+   },
+   {
+    "name": "Lee Canyon",
+    "role": "resort",
+    "note": "The next canyon north, reached by Deer Creek Road or Lee Canyon Road. It holds the ski area, campgrounds and a Nevada forestry fire station, higher than the village at about 2,590 m."
+   },
+   {
+    "name": "Cold Creek",
+    "role": "hamlet",
+    "note": "About 20 km north-northwest of the village and roughly 400 m lower, at an elevation of about 1,850 m: an off-grid community of second homes that runs on solar panels and has no shops."
+   },
+   {
+    "name": "Mountain Springs",
+    "role": "hamlet",
+    "note": "About 29 km south-southeast of the village on a pass over the range, at about 1,649 m, where Highway 160 crosses between Las Vegas and Pahrump. It has a fire house and a saloon."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb Charleston Peak",
+    "kind": "trail",
+    "season": "summer to autumn",
+    "note": "The South Loop and North Loop trails both reach the 3,632 m summit. Either is a hard full day, more than 25 km there and back with over 1,200 m of climbing; the southern route passes burned forest from 2013. Check trail status with the Forest Service."
+   },
+   {
+    "label": "Ski or snowboard at Lee Canyon",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Four chairlifts on north-facing slopes, with a base at about 2,590 m. People have skied here since the early 1930s, and the first chairlift went in in 1968."
+   },
+   {
+    "label": "Walk the Bristlecone Trail",
+    "kind": "trail",
+    "season": "summer to autumn",
+    "note": "A loop in Lee Canyon, also used by mountain bikers. The surrounding wilderness holds more than 7,000 ha of bristlecone pine, the most extensive stand in the Intermountain West according to the Bureau of Land Management."
+   },
+   {
+    "label": "Drive the Deer Creek Road byway",
+    "kind": "vista",
+    "season": "summer to autumn",
+    "note": "State Route 158, about 14 km long, links Kyle and Lee canyons and tops out at about 2,570 m. It is a Nevada Scenic Byway."
+   },
+   {
+    "label": "See the Silent Heroes of the Cold War memorial",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "At the Spring Mountains Visitor Gateway in Kyle Canyon, installed in 2015: a propeller from the military transport that crashed near the summit in November 1955, killing all 14 aboard."
+   },
+   {
+    "label": "Look for Palmer’s chipmunk",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "This chipmunk lives in the Spring Mountains and nowhere else, mostly between 2,100 and 3,000 m among fir, pine and cliffs, and is often seen around campsites and trails."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mount Charleston feels like an impossible cool island floating above Las Vegas. Drive 45 minutes and 2,000 m up from the Mojave furnace and you reach conifer forest, bristlecones, and snow — summer afternoons near 25°C while the basin below bakes past 40°C.",
+  "feel": "Cool, dry and high. A July afternoon near 26 °C feels like relief when the airport below averages about 40 °C, and nights fall to about 12 °C. January afternoons reach about 6.5 °C and nights fall near −5 °C, and snow on the ground on about 76 days a year.",
   "seasons": {
-   "winter": "Genuinely alpine — afternoons only a few degrees above freezing, nights near −5°C, and real snowpack stacking up for skiing while the desert below stays warm and dry.",
-   "spring": "Slow to melt out — snow lingering on the high country, afternoons climbing through the teens, and the forest greening weeks behind the basin.",
-   "summer": "The whole point — afternoons near 26°C with cool nights near 12°C, a startling escape from Las Vegas heat, and occasional upslope thunderstorms building on the crest.",
-   "autumn": "Crisp and quiet — aspens turning, frosty mornings returning early, and the first snows reclaiming the summits while the valley stays warm."
+   "winter": "Afternoons sit near 6.5 °C and nights near −5 °C, and this is the wettest season, with about 271 mm from December to February. The fire station’s snowfall peaks in February, at about 74 cm.",
+   "spring": "Slow and uneven. March still brings about 44 cm of snow at the fire station, May afternoons reach about 17 °C, and the median last freeze there waits until 31 May.",
+   "summer": "June is dry, with about 9 mm of rain and afternoons near 23 °C. Moist air then feeds thunderstorms, and July brings about 70 mm, while afternoons hold near 26 °C and nights near 12 °C.",
+   "autumn": "September afternoons reach about 21 °C and aspens colour the high trails. The first freeze at the fire station has a median date of 2 October, and by November nights average about −1.5 °C."
   },
-  "travelerFit": "Visitors come for a summer cool-down from Las Vegas, winter skiing and snow play, and bristlecone-pine high country.",
-  "residentFit": "It rewards a small mountain community and second-home owners who want forest and snow within reach of a major city.",
-  "texture": "A dramatic sky-island life: the main things to weigh are a short, snowy season and a tiny service base, wildfire in the forest, and the steep road down to everything else."
+  "travelerFit": "Most visitors come up from Las Vegas for the day: to walk in the shade in summer, ski at Lee Canyon in winter, or take the long climb to Charleston Peak while the trail is free of snow.",
+  "residentFit": "It suits a few hundred people who accept snow, fire season and one main road in exchange for forest and quiet within reach of a big city’s jobs, shops, hospitals and airport.",
+  "texture": "The mountain gives cool air and water in a desert, and it takes some of it back in bursts. Fire in 2013 and 2020 and flood in 2023 each closed roads here, so a household needs an evacuation plan and a stock of food as much as a snow shovel."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Mount Charleston cooperative summaries",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Mt Charleston Fire Stn (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation scaled by 1.28 to GHCN-Daily USC00265400, 6.2 km away, 34 overlapping years; the grid cell is at 2,384 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USFS — Spring Mountains NRA",
-    "kind": "other"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Mt Charleston Fire Stn (USC00265400)",
+    "kind": "noaa",
+    "note": "Station at 2,268 m. July normal high 26.1 °C and low 11.2 °C; about 671 mm of precipitation and 254 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00265400.csv"
    },
    {
-    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Mt Charleston Fire Stn (USC00265400)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "About 193 nights a year at or below freezing; median last freeze 31 May, first freeze 2 October, 124 days between.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00265400.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Mt Charleston Fire Stn (USC00265400), from 1949",
+    "kind": "noaa",
+    "note": "Daily extremes, yearly totals and the August 2023 readings of 66.5 mm and 139.7 mm.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00265400.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Las Vegas McCarran airport (USW00023169)",
+    "kind": "noaa",
+    "note": "Station at 663 m. July normal high 40.3 °C and low 27.8 °C; about 106 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023169.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nevada",
+    "kind": "usda",
+    "note": "Statewide map; too coarse to read a single canyon, and consistent with zone 7a here.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NV300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Nevada (EPA 430-F-16-030, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf"
+   },
+   {
+    "label": "Bureau of Land Management — Mt. Charleston Wilderness fact sheet",
+    "kind": "other",
+    "note": "Bristlecone stand, plant zones, about 45 minutes from Las Vegas.",
+    "url": "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Critical habitat for the Mount Charleston blue butterfly",
+    "kind": "other",
+    "note": "About 2,110 ha designated in the Spring Mountains.",
+    "url": "https://www.fws.gov/species-publication-action/designation-critical-habitat-mount-charleston-blue-butterfly-icaricia"
+   },
+   {
+    "label": "Wikipedia — Mount Charleston, Nevada (village, elevation, population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Charleston,_Nevada"
+   },
+   {
+    "label": "Wikipedia — Mount Charleston (peak, names, 1955 crash, trails)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Charleston"
+   },
+   {
+    "label": "Wikipedia — Spring Mountains (range, plant zones, endemic species)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spring_Mountains"
+   },
+   {
+    "label": "Wikipedia — Spring Mountains National Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spring_Mountains_National_Recreation_Area"
+   },
+   {
+    "label": "Wikipedia — Mount Charleston Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Charleston_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Carpenter 1 Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carpenter_1_Fire"
+   },
+   {
+    "label": "Wikipedia — Mahogany Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mahogany_Fire"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hilary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hilary"
+   },
+   {
+    "label": "Wikipedia — Nevada State Route 157",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nevada_State_Route_157"
+   },
+   {
+    "label": "Wikipedia — Nevada State Route 158",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nevada_State_Route_158"
+   },
+   {
+    "label": "Wikipedia — Lee Canyon (ski resort)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lee_Canyon_(ski_resort)"
+   },
+   {
+    "label": "Wikipedia — Lee Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lee_Canyon"
+   },
+   {
+    "label": "Wikipedia — Cold Creek, Nevada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cold_Creek,_Nevada"
+   },
+   {
+    "label": "Cold Creek community website — elevation (search result)",
+    "kind": "other",
+    "url": "https://coldcreeknv.org/"
+   },
+   {
+    "label": "Wikipedia — Mountain Springs, Nevada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Springs,_Nevada"
+   },
+   {
+    "label": "Wikipedia — Palmer’s chipmunk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Neotamias_palmeri"
+   },
+   {
+    "label": "Wikipedia — Pinus longaeva (Great Basin bristlecone pine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinus_longaeva"
+   },
+   {
+    "label": "Wikipedia — Southern Paiute people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_Paiute_people"
+   },
+   {
+    "label": "Wikipedia — TWA Flight 3",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/TWA_Flight_3"
+   },
+   {
+    "label": "Wikipedia — Las Vegas Valley (air quality)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Las_Vegas_Valley"
+   },
+   {
+    "label": "Wikipedia — Pahrump, Nevada (summer moisture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pahrump,_Nevada"
+   },
+   {
+    "label": "USDA NRCS — Maryjane official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARYJANE.html"
+   },
+   {
+    "label": "USDA NRCS — Kylecanyon official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KYLECANYON.html"
+   },
+   {
+    "label": "Las Vegas Sun — Avalanche kills teenager at ski resort, 10 January 2005 (search result)",
+    "kind": "other",
+    "url": "https://m.lasvegassun.com/news/2005/jan/10/avalanche-kills-lv-teen-at-ski-resort/"
+   },
+   {
+    "label": "Las Vegas Sun — Avalanche threat forces evacuation, 12 January 2005 (search result)",
+    "kind": "other",
+    "url": "https://lasvegassun.com/news/2005/jan/12/avalanche-threat-forces-evacuation-of-mount-charle/"
+   },
+   {
+    "label": "Living New Deal — Toiyabe National Forest improvements, Mount Charleston (search result)",
+    "kind": "other",
+    "url": "https://livingnewdeal.org/sites/toiyabe-national-forest-improvements-mount-charleston-nv/"
+   },
+   {
+    "label": "Las Vegas Review-Journal — Civilian Conservation Corps in the Spring Mountains (search result)",
+    "kind": "other",
+    "url": "https://www.reviewjournal.com/local/local-las-vegas/downtown/civilian-conservation-corps-helped-shape-recreation-in-spring-mountains"
+   },
+   {
+    "label": "Federal Register, September 2013 — endangered listing of the Mount Charleston blue butterfly (search result)",
+    "kind": "other",
+    "url": "https://www.govinfo.gov/link/fr/78/57775"
+   },
+   {
+    "label": "Wikimedia Commons — File:Mount Charleston Las Vegas, Nevada (23128828613).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Charleston_Las_Vegas,_Nevada_(23128828613).jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "confidenceNotes": "Three heights are in play. The village’s published elevation is about 2,289 m, and the profile lists 2,300 m. The fire station whose normals, snowfall, freeze dates and extremes are quoted stands at 2,268 m, about 1 km from the village. The monthly climate record describes a 1 km grid cell at 2,384 m, 84 m above the listed elevation and nearly 6 km northeast of the village. That record is Daymet for 1996–2025, with precipitation scaled by 1.28 to the fire station (34 overlapping years, 6.2 km away) because the raw grid was too dry; its validation is rated high. The two agree on yearly precipitation (662 mm in the grid, 671 mm in the 1991–2020 normals) and on summer afternoons. The station is colder at night: about 193 freezing nights a year against about 150 in the grid. The climate code is Csb with the coldest month averaging about 0.7 °C, so it lies close to the Dsb boundary at 0 °C. Zone 7a follows from the grid’s coldest night of an average year (−16.5 °C) and fits the statewide 2023 USDA map. Risk levels, scores and the soil pH range are editorial. The soil series, the 2005 avalanche, the details of the 1930s camp work and the butterfly’s 2013 listing rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Earlier snowmelt; longer fire season upslope.",
-   "outlook2100": "Desert encroachment on lower elevations.",
+   "outlook2050": "EPA reports that Nevada has warmed by about 1.1 °C in the last century and that snowpack has declined since the 1950s. It expects less precipitation to fall as snow and more winter melt, which can shorten ski seasons. No downscaled projection for the Spring Mountains is used here.",
+   "outlook2100": "EPA expects wildfires in Nevada to become more severe, frequent and extensive, and says the tree line may shift upward. On an isolated range there is only so much higher ground, so in the editor’s reading the bristlecone and alpine zones have the least room to move.",
    "keyShifts": [
     {
      "variable": "Snowpack",
-     "direction": "down"
+     "direction": "down",
+     "note": "Declining in Nevada since the 1950s; EPA expects less snow and more melt during winter."
     },
     {
      "variable": "Wildfire",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive fires with heat and drought."
+    },
+    {
+     "variable": "January night temperature",
+     "direction": "up",
+     "note": "January nights in the 1996–2025 grid record ran about 0.8 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain."
     }
    ],
-   "resilienceNote": "Water supply for Las Vegas is downstream; forest stress is upslope."
+   "resilienceNote": "Height keeps summer heat mild even as the valley warms, and that is a real advantage. The weak points are fire in the forest, floods in steep canyons and a village that depends on one main road."
   },
   "deepSections": [
    {
-    "id": "charleston-inversion",
-    "title": "Basin inversion and the mountain island",
+    "id": "two-climates-one-road",
+    "title": "Two climates at the ends of one road",
     "paragraphs": [
-     "Las Vegas Valley’s frequent clear, stable nights create strong nocturnal inversions that pool cool air near the surface — paradoxically trapping heat and pollutants in the same layer. Above the inversion cap, the Spring Mountains intercept moisture and radiate freely to space under clear skies.",
-     "That vertical separation is why a morning drive can traverse from basin smog and searing afternoon heat in the valley to pine-scented air and crisp dew points near treeline in one hour."
+     "Kyle Canyon Road covers about 35 km from the interstate to its end above the village. In that distance creosote bush gives way to Joshua trees, then pinyon and juniper, then ponderosa pine and white fir. The 1991–2020 normals show why. July afternoons average 40.3 °C at the Las Vegas airport, at 663 m, and 26.1 °C at the village fire station, at 2,268 m.",
+     "Nights differ even more. The airport averages 27.8 °C on July nights and the fire station 11.2 °C, about 17 °C cooler, because the city holds its heat while thin, dry mountain air loses it quickly. In winter the airport freezes on only about 10 nights a year and the fire station on about 193. Winter inversions can also form over the Las Vegas Valley and hold smog there, well below the village.",
+     "Which figure applies depends on the height. The grid record used for the charts describes ground at 2,384 m on the slope northeast of the village and counts about 150 frost nights. The fire station lies lower yet is colder at night, which fits cold air draining down the canyon, though that is inferred from the terrain and not measured here."
     ]
    },
    {
-    "id": "charleston-hydrology",
-    "title": "Snowpack, springs, and desert demand",
+    "id": "water-from-winter-and-summer",
+    "title": "Winter snow, summer thunder",
     "paragraphs": [
-     "Winter snowpack is the primary natural reservoir for high-elevation springs that feed lower desert ecosystems and human supply. Warming shifts the snow–rain ratio and advances melt timing — a hydrologic stressor for species adapted to late-summer streamflow.",
-     "Management tension here is not hypothetical: recreation, municipal water, and wildfire risk all scale with how snow and rain partition across the narrow elevation bands."
+     "Just over half of the year’s water comes between December and March, when the station-corrected record gives about 342 mm. February is the wettest month, at about 104 mm. The range lifts that moist air, and the fire station averages about 671 mm a year in the 1991–2020 normals, more than six times the airport’s 106 mm.",
+     "Then the pattern flips. June brings only about 9 mm, and the longest dry spell of an average year lasts about 72 days. In July moist air arrives, thunderstorms build over the ridges, and July and August together bring about 127 mm. Short, hard rain on steep, stony ground is what sends water and mud down the canyons.",
+     "Snow varies enormously from one winter to the next. The fire station averages about 254 cm a year, yet its daily record adds up to about 540 cm for the winter of 2004–05 and only about 43 cm for 2017–18. Its deepest measured snow was about 157 cm, reached in February 1949 and again on 24 February 1998, in a record that skips the years from 1951 to 1980."
+    ]
+   },
+   {
+    "id": "fire-then-flood",
+    "title": "Fire, flood and the way out",
+    "paragraphs": [
+     "The Carpenter 1 Fire began with lightning near Pahrump on 1 July 2013 and crossed the range. By the time it was contained on 18 August it had burned about 11,000 ha between about 1,500 and 3,400 m, and six structures were gone. Residents were evacuated. Burned trunks still line parts of the South Loop Trail to Charleston Peak.",
+     "Seven years later the Mahogany Fire, which the Forest Service thought was likely human-caused, broke out near the Mahogany Grove campground on 28 June 2020 and burned about 1,116 ha. It closed Kyle Canyon, Lee Canyon and Deer Creek roads and led to a power cut for 450 customers. Lee Canyon and the Spring Mountain Youth Camp were evacuated, and air quality suffered in the Las Vegas Valley.",
+     "In August 2023 the danger was water. The remnants of Hurricane Hilary left 234 mm in Lee Canyon, a Nevada record for a tropical system, and 206 mm at the village fire station. Floods took out about 8 km of roads, damaged buried pipes, and left people sheltering in place without power or road access. The recreation area stayed closed until 26 October."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Spring Mountains are a sky island on the Mojave’s shoulder. A short drive from Las Vegas climbs through inversion smog and heat into ponderosa, then bristlecone, with summits above 3,000 m. Upslope storms and winter snowpack have no analog on the basin floor. The same inversion that traps the city’s winter pollution isolates the high country as a climatic refuge. Lapse rate is the whole story, stacked in tens of kilometres horizontally and a vertical climate zonation that is among the steepest people actually use in the Southwest.",
+  "why": "The Spring Mountains rise straight out of the Mojave Desert, and height changes everything. The Las Vegas airport, at 663 m, averages 40.3 °C on July afternoons; the fire station in Kyle Canyon, at 2,268 m, averages 26.1 °C (1991–2020 normals). The range also lifts passing storms and wrings rain and snow from them, so about 662 mm of precipitation falls a year on the mapped slope, much of it as snow from December to March. July and August add thunderstorms. Forest grows where that cooler air and extra water allow it, and desert closes in again on every side.",
   "history": [
-   "On the evening of 16 January 1942, the film star Carole Lombard boarded a TWA airliner in Las Vegas, heading home to Los Angeles and her husband, Clark Gable, after a tour selling war bonds. Shortly after take-off, the plane flew straight into the side of Potosi Mountain, at the southern end of the Spring Mountains, and all 22 people on board were killed. Gable flew to Las Vegas and waited at the foot of the mountain while search parties climbed through the snow to the wreckage. Thirteen years later, in November 1955, an air force transport carrying workers to a secret base in the Nevada desert, where the U-2 spy plane was being developed, crashed in a snowstorm near the summit of Mount Charleston itself. The wreckage of that flight still lies on the mountain.",
-   "The Southern Paiute call the Spring Mountains Nuvagantu, where snow sits, and consider them the place of their creation; the mountains remain sacred to them and to neighbouring peoples. The high country gave them pine nuts, game and water in summer, while the valley below was a desert. In the nineteenth century, American surveyors named the highest summit Charleston Peak, apparently after Charleston in South Carolina, and ranchers and timber cutters began using the canyons. Lumber from these forests built early Las Vegas.",
-   "As Las Vegas grew in the twentieth century, the mountain became its summer escape. In the 1930s Civilian Conservation Corps crews built campgrounds, trails and roads in Kyle Canyon; skiers soon followed to Lee Canyon, where a lift-served ski area opened in the 1960s. Today the mountain, protected as the Spring Mountains National Recreation Area since 1993, draws millions of visitors from the city, who can drive from the desert floor at more than 40°C to a cool pine forest in less than an hour. The small community of Mount Charleston lies in Kyle Canyon, surrounded by the Mount Charleston Wilderness."
+   "In Southern Paiute the high peak is Nuvagantu, “where snow sits”. It is a holy place, and the people hold that they were created there. A Las Vegas band’s own name, Nuvagantucimi, means people of Charleston Peak. The later name came from settlers: according to the Federal Writers’ Project, Southerners named the mountain for Charleston, South Carolina.",
+   "Conrad Keil, also recorded as Kyle, built a sawmill and cabin in Kyle Canyon between about 1870 and 1880, according to the historian Stanley Paher. Edmund Griffith opened a campground around 1905 and a lodge around 1915. Kyle Canyon Road existed by 1933 as a county road, and by 1935 it was paved and numbered as a state highway. The Civilian Conservation Corps had a camp in the canyon from 1933. Its crews worked on the Kyle Canyon Campground, on water systems, and on the road linking Kyle and Lee canyons. Skiers were already using the north-facing slopes of Lee Canyon; a rope tow ran there in the 1940s, the Forest Service permitted a ski area in 1964, and the first chairlift followed in 1968.",
+   "Congress created the Mount Charleston Wilderness in 1989 and the Spring Mountains National Recreation Area in 1993. The village stayed small beside them, with 285 people in 2000, 357 in 2010 and 314 in 2020. Fire forced its residents out in 2013, and a flood cut them off in 2023."
   ],
   "deepTitle": "Island in the sky",
   "deep": [
-   "The Spring Mountains rise from the Mojave Desert like an island, their summits reaching 3,633 m, almost 3,000 m above the Las Vegas valley. Because the climate changes so dramatically with altitude, the mountain holds a sequence of life zones, from creosote and Joshua trees at the bottom to pinyon and juniper, ponderosa pine, fir and finally bristlecone pines near the top. More than two dozen plants and animals live here and nowhere else.",
-   "Bristlecone pines are among the oldest living things on earth, and some on Mount Charleston are thought to be several thousand years old. They grow slowly in the harsh, windy conditions near the treeline, twisting into contorted shapes. The bristlecones survive on the mountain as relics of the ice ages, when cooler conditions allowed forests to grow at lower elevations across the region.",
-   "The Mount Charleston blue butterfly, a tiny insect found only in the high meadows of the Spring Mountains, is one of the rarest butterflies in North America, listed as endangered in 2013. Its survival depends largely on a single small plant, a milkvetch, that grows in open areas created by fires and avalanches; scientists now work to protect its habitat.",
-   "The Carpenter 1 Fire of 2013, started by lightning, burned more than 11,000 hectares of the mountain, forcing evacuations of the community. Ten years later, in 2023, the remnants of Hurricane Hilary dumped torrential rain on the mountain, washing out the roads into Kyle and Lee canyons and cutting the community off for weeks."
+   "Two air crashes, one in wartime and one early in the Cold War, are part of the range’s story. On 16 January 1942 a TWA airliner hit Potosi Mountain, toward the southern end of the Spring Mountains, minutes after leaving Las Vegas. All 22 people aboard died, among them the film star Carole Lombard, on her way home from selling war bonds. On 17 November 1955 a military transport bound for Groom Lake, where the secret U-2 spy plane was being developed, crashed in a blizzard near the summit of Charleston Peak. None of the 14 men survived. A propeller from it now stands in the memorial at the visitor centre, and wreckage remains near the southern trail.",
+   "Isolation has made the mountain a place of its own species. More than 20 kinds of plants and animals are native only to the Spring Mountains, including eight butterflies and Palmer’s chipmunk, which keeps mostly to the forest between 2,100 and 3,000 m. The Mount Charleston blue butterfly was listed as endangered in 2013, and about 2,110 ha of the range is designated as its critical habitat.",
+   "Great Basin bristlecone pines grow along the ridges, in open stands on limestone and dolomite where few other trees can compete. The Bureau of Land Management says at least one tree here is nearly 3,000 years old, and that the stand is the most extensive in the Intermountain West. Even a mild fire can damage a tree this resinous, although the species is a pioneer that is thought able to seed itself again on burned ground."
   ]
  },
  "hero": {
   "file": "Mount Charleston Las Vegas, Nevada (23128828613).jpg",
-  "alt": "Cabins among the pines below the limestone cliffs of Kyle Canyon on Mount Charleston, Nevada"
+  "alt": "Cabins at Mt. Charleston Lodge in Kyle Canyon, Nevada, photographed in December 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 662 mm of precipitation a year in the station-corrected record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 661.7; validation status validated",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January afternoons near 6.5 °C, nights near −5 °C, snow on the ground about 76 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 6.5, lowC -5; snowpackDays 76.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 138 frost-free days and 1,006 growing degree days in the grid record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 138; growingDegreeDaysBase10C 1006",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell at 2,384 m, 84 m above the listed elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "authoredM 2300; gridCellM 2384; differenceM 84",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July highs 26.1 °C at the fire station; 671 mm of precipitation and 254 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00265400.csv",
+    "quote": "MT CHARLESTON FIRE STN, NV US; MLY-TMAX-NORMAL July 79.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Las Vegas airport July high 40.3 °C and low 27.8 °C; about 106 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023169.csv",
+    "quote": "LAS VEGAS MCCARRAN AP, NV US",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 31 May, first 2 October, 124 days between",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00265400.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/31; ANN-TMIN-PRBFST-T32FP50 10/02; ANN-TMIN-PRBGSL-T32FP50 124.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "206 mm at the fire station in two readings, 20 and 21 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00265400.csv",
+    "quote": "MOUNT CHARLESTON FIRE STATION, NV US; 2023-08-20 PRCP 665; 2023-08-21 PRCP 1397",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−27.8 °C on 22 December 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00265400.csv",
+    "quote": "MOUNT CHARLESTON FIRE STATION, NV US; 1990-12-22 TMIN -278",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 8 km of roads washed away; school and fire station damaged",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+    "quote": "the rains produced flash flooding, which washed away about 5 mi (8.0 km) worth of roads",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A landslide damaged part of the Lee Canyon resort in August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+    "quote": "A landslide also damaged part of Lee Canyon Ski and Snowboard Resort",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Recreation area closed until 26 October 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+    "quote": "closed the recreation area until October 26",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Carpenter 1 burned about 11,000 ha from 1 July to 18 August 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carpenter_1_Fire",
+    "quote": "Carpenter 1 was fully contained on August 18, 2013",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Mahogany Fire burned about 1,116 ha and cut power to 450 customers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mahogany_Fire",
+    "quote": "Power lines on Mount Charleston were de-energized by NV Energy, impacting 450 customers",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Charleston Peak, 3,632 m, is the highest point in Clark County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Charleston,_Nevada",
+    "quote": "is the highest point in Clark County",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Paved and numbered as a state highway by 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nevada_State_Route_157",
+    "quote": "the entire 21 miles (34 km) of the highway had been paved",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Conrad Keil (Kyle) built a sawmill and cabin about 1870–1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Charleston,_Nevada",
+    "quote": "built a sawmill and cabin in Kyle Canyon circa 1870–1880",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Lee Canyon ski area permitted in 1964, first chairlift in 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lee_Canyon_(ski_resort)",
+    "quote": "In 1968 the first chairlift was installed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Nuvagantu is a holy place where the Southern Paiute hold they were created",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southern_Paiute_people",
+    "quote": "is a holy landmark that the Southern Paiute people believe was where they were created",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "TWA Flight 3 struck Potosi Mountain on 16 January 1942; all 22 aboard died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/TWA_Flight_3",
+    "quote": "All 22 people on board, including movie star Carole Lombard",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "More than 20 endemic species, including eight butterflies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spring_Mountains",
+    "quote": "over 20 endemic species native to the Spring Mountains, including eight species of butterflies",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "About 2,110 ha designated as critical habitat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/species-publication-action/designation-critical-habitat-mount-charleston-blue-butterfly-icaricia",
+    "quote": "approximately 5,214 acres (2,110 hectares) in the Spring Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "At least one bristlecone is nearly 3,000 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf",
+    "quote": "at least one tree known to be nearly 3,000 years old",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Nevada snowpack has declined since the 1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf",
+    "quote": "Since the 1950s, snowpack has declined in Nevada",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "An avalanche killed a teenager on a chairlift at Lee Canyon on 9 January 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://m.lasvegassun.com/news/2005/jan/10/avalanche-kills-lv-teen-at-ski-resort/",
+    "quote": "avalanche kills lv teen at ski resort",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Kylecanyon series is moderately deep over a lime-cemented layer",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KYLECANYON.html",
+    "quote": "moderately deep to a petrocalcic",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.tricky",
+    "was": "Thin, stony limestone ground",
+    "now": "Stony limestone ground",
+    "why": "The soil note describes a very deep gravelly soil; “thin” contradicted it."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The human-caused Mahogany Fire of June 2020",
+    "now": "The Mahogany Fire of June 2020, thought to be human-caused,",
+    "why": "The article says the cause was under investigation and likely human."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The fire station’s highest reading since 1949 is 36.7 °C, on 22 July 1988.",
+    "now": "The fire station’s highest reading is 36.7 °C, on 22 July 1988, in a record that covers 1949–51 and the years since 1980.",
+    "why": "The daily file has no readings between 1951 and 1980, so “since 1949” overstated it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The fire station’s yearly totals swing from about 320 mm in 2002 and 2020",
+    "now": "Between 1991 and 2020 the fire station’s yearly totals swung from about 320 mm in 2002 and 2020",
+    "why": "1950 was drier (about 228 mm on 361 days), so the range needs its period."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "Its deepest measured snow since 1949 was about 157 cm, reached in February 1949 and again on 24 February 1998.",
+    "now": "Its deepest measured snow was about 157 cm, reached in February 1949 and again on 24 February 1998, in a record that skips the years from 1951 to 1980.",
+    "why": "The record has a gap of almost thirty years."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "which was human-caused, burned about 1,116 ha near Angel Peak from 28 June 2020",
+    "now": "which the Forest Service thought was likely human-caused, broke out near the Mahogany Grove campground on 28 June 2020 and burned about 1,116 ha",
+    "why": "Cause was reported as likely, and the article gives the campground as the place of origin."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "a power cut for 450 residents",
+    "now": "a power cut for 450 customers",
+    "why": "The source counts utility customers, not residents."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "grow along the high ridges, in open stands",
+    "now": "grow along the ridges, in open stands",
+    "why": "BLM says the stand covers the lower ridges."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Two wartime and Cold War crashes are part of the range’s story.",
+    "now": "Two air crashes, one in wartime and one early in the Cold War, are part of the range’s story.",
+    "why": "Clearer wording: one crash belongs to each period."
+   },
+   {
+    "field": "experience.feel",
+    "was": "In January the thaw is brief: afternoons near 6.5 °C, nights near −5 °C,",
+    "now": "January afternoons reach about 6.5 °C and nights fall near −5 °C,",
+    "why": "An average January afternoon is well above freezing, so “brief thaw” did not fit the record."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "a village that depends on mountain wells and one main road",
+    "now": "a village that depends on one main road",
+    "why": "The wells rest on a search result about water supply."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "That is easy on a dry day.",
+    "now": "Deer Creek Road leaves it east of the village and gives a second way out through Lee Canyon. The drive is easy on a dry day.",
+    "why": "Adds the alternative road, which matters for evacuation; State Routes 157 and 158 were checked."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Cabins among the pines below the limestone cliffs of Kyle Canyon on Mount Charleston, Nevada",
+    "now": "View of Mount Charleston, Nevada, photographed in December 2015",
+    "why": "The image host is out of reach here and the file page describes no cabins or cliffs; the alt text now states only what the page confirms."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the 1930s camp work, the wells and the butterfly",
+    "now": "the details of the 1930s camp work and the butterfly",
+    "why": "Wells claim removed; the camp itself is on an opened page."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Kyle Canyon Road existed by 1933",
+    "now": "Conrad Keil, also recorded as Kyle, built a sawmill and cabin in Kyle Canyon between about 1870 and 1880, according to the historian Stanley Paher. Edmund Griffith opened a campground around 1905 and a lodge around 1915. Kyle Canyon Road existed by 1933",
+    "why": "Settlement before the road was missing; added from the village article."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "In the same decade the Civilian Conservation Corps had a camp in the canyon.",
+    "now": "The Civilian Conservation Corps had a camp in the canyon from 1933.",
+    "why": "The opened village article gives the year."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "and much lower, at about 1,464 m: an off-grid",
+    "now": "and roughly 400 m lower, at an elevation of about 1,850 m: an off-grid",
+    "why": "The Wikipedia infobox contradicts itself (1,464 m but 6,213 ft); the community site gives about 6,000 ft."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "On the pass at the southern end of the range, about 1,649 m,",
+    "now": "About 29 km south-southeast of the village on a pass over the range, at about 1,649 m,",
+    "why": "The range runs on south past Potosi Mountain towards California, so the pass is not its southern end."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "a lower elevation of 1,654 m",
+    "now": "a lower elevation of about 1,650 m",
+    "why": "The published elevation is 5,413 ft, or 1,650 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "rise nearly 3,000 m above",
+    "now": "rise about 3,000 m above",
+    "why": "The 3,632 m summit stands slightly more than 3,000 m above the valley floor at about 610 m."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "although the species has recovered from fires before.",
+    "now": "although the species is a pioneer that is thought able to seed itself again on burned ground.",
+    "why": "The source says stands are believed able to re-establish after fire; it does not report past recoveries."
+   },
+   {
+    "field": "hero.alt",
+    "was": "View of Mount Charleston, Nevada, photographed in December 2015",
+    "now": "Cabins at Mt. Charleston Lodge in Kyle Canyon, Nevada, photographed in December 2015",
+    "why": "The village article captions this same photograph as cabins at the lodge."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.history[2]",
+    "claim": "Old Town faced the longest wait for safe tap water after the 2023 flood",
+    "why": "A water-safety statement resting only on search results; no opened page covers it."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note / profile.citations",
+    "claim": "Four wells supply the water district",
+    "why": "A water-supply fact resting only on a search result; replaced with services named on an opened page."
+   }
+  ]
  }
 }

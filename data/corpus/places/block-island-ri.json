@@ -11,22 +11,20 @@
   "lat": 41.1717,
   "lon": -71.5778,
   "elevationM": 20,
-  "reliefContext": "Outer-island microclimate in Block Island Sound; persistent maritime influence and limited landmass.",
-  "biome": "Maritime heath and moors",
-  "koppen": "Cfb",
+  "reliefContext": "A glacial moraine island of about 25 km² in the open Atlantic, about 14 km south of mainland Rhode Island and 23 km east of Montauk Point. The Mohegan Bluffs stand about 45 m high on the south shore, the airport sits at about 33 m, and the low neck carrying Corn Neck Road joins the town to the northern end.",
+  "biome": "Coastal shrub thickets with shadbush, open grassland, dunes and freshwater ponds",
+  "koppen": "Cfa",
   "archetypes": [
-   "hyper-maritime",
    "cool-summer-maritime",
    "hurricane-coast"
   ],
   "drivers": [
    "marine-layer",
-   "sea-breeze",
    "hurricane-track"
   ],
-  "summaryShort": "Narrow annual temperature range for the latitude — fog, wind, and moderate summers that feel more maritime than mainland Rhode Island.",
-  "summaryImmersive": "Block Island lies about 15 km off the Rhode Island coast, and no part of it is far from the sea. The ocean holds summer afternoons to about 25°C when the mainland is several degrees hotter, and keeps winter nights near −3°C. Summer air is humid and often foggy. Winter storms arrive with strong wind. About 1230 mm of precipitation falls fairly evenly through the year. Much of the island is protected land: open moors, shrub thickets and coastal grassland shaped by wind and salt spray. Coastal storms and erosion of the bluffs are the main hazards, and everything arrives by ferry or small plane.",
-  "whyDistinct": "Complete island exposure + low relief = maximized maritime moderation within southern New England — a classic case study in coastal boundary-layer climate.",
+  "summaryShort": "A bluff-edged island 14 km off Rhode Island, where the sea trims summer heat and winter cold, fog peaks in June, and life runs by the ferry.",
+  "summaryImmersive": "On the south shore of Block Island, clay cliffs about 45 m high drop to the open Atlantic, and the sea keeps taking them. The island lies about 14 km off mainland Rhode Island, with water on every side to slow the seasons. Summer afternoons average near 25 °C and nights near 17 °C, May afternoons reach only about 18 °C, and October still reaches 17 °C. Winter afternoons sit near 6 °C and nights near −3 °C, with wind that regularly passes 90 km/h in storms. About 1,230 mm of rain and melted snow falls in a year, spread through every month. About 1,410 people were counted here in 2020, and about 40 per cent of the land is protected. The price of living here is exposure: hurricanes, nor’easters, eroding bluffs, fog, scarce housing, and a mainland reached by boat or small plane.",
+  "whyDistinct": "No part of Block Island is far from salt water, and that water warms and cools more slowly than land. It holds back spring, trims summer afternoons and keeps autumn mild. The airport’s 2005–2024 daily summaries give July afternoons near 26 °C, against a 1991–2020 normal of about 29 °C at Providence’s airport, and January nights about 3 °C warmer. Warm, humid air crossing water that is still cool also feeds the fog, which the airport logs on about five days in June but hardly at all in November. The same position leaves no shelter from ocean storms: Hurricane Carol gusted to 217 km/h here in 1954.",
   "climate": {
    "tempHighC": [
     4,
@@ -86,7 +84,7 @@
    ],
    "annualPrecipMm": 1180,
    "frostFreeDays": 200,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "sunshinePct": [
     48,
     52,
@@ -103,62 +101,77 @@
    ]
   },
   "soil": {
-   "texture": "Thin, sandy and peaty island soils",
-   "drainage": "excessive",
+   "texture": "Glacial moraine soils on till and meltwater deposits, with buried blocks of older sediment",
+   "drainage": "good",
    "phRange": [
     4.8,
     6
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "USGS describes the island as a Pleistocene moraine of till, meltwater deposits and transported blocks of older sediment, with tight layers that slow water moving down. With material that mixed, texture is likely to change from one field to the next. The pH range is an editor’s estimate; test before planting."
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
     "Beach plum",
-    "Salt-tolerant natives",
-    "Cool greens"
+    "Shadbush and other salt-tolerant shrubs",
+    "Corn, beans and squash, grown here by the Manisses",
+    "Lettuce, kale and peas"
    ],
    "tricky": [
-    "Tree crops in wind exposure"
-   ]
+    "Fruit trees without a windbreak",
+    "Melons and other crops that need long heat",
+    "Anything planted early into a slow, cold spring"
+   ],
+   "orchard": "No commercial orchard was found in the sources used. Beach plum is the natural fruit for this shore: it tolerates salt, likes sun and good drainage, blooms from mid-May into June and ripens in August and early September. Apples or pears would need shelter from wind and salt spray, in the editor’s judgement.",
+   "homeGarden": "The record gives about 205 frost-free days but only about 1,525 growing degree days (base 10 °C), so the season is long and cool. Lettuce, kale and peas suit it, and corn, beans and squash were island crops before English settlement. Tomatoes need a warm, sheltered spot. The 2023 USDA map puts the whole island in zone 7b."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Humid sea air and rain in every month keep this low, but not nil: during the severe drought of April 2012, NOAA’s storm record noted periods of very high fire danger across southern New England."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 13 September 2022 flooding along a warm front left 15 to 30 cm of water on Corn Neck Road, the main road north from town. EPA reports that rain falling in the heaviest storms rose 70% in the Northeast after 1958. Storm-tide flooding is covered under coastal risk."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The island was in severe drought in April 2012 and again from 13 September through October 2016. Its groundwater is a lens of fresh water resting on salt water, and EPA expects drier soils in summer and autumn."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 0.1 days a year above 35 °C, and the island station’s record is 35 °C, set in August 1948 and reached again in the airport summary for 6 July 2010, when the heat index was about 38 to 40 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −15 °C. The airport’s record low is −21.7 °C, from 16 January 1994, and it came close again with −21 °C on 14 February 2016."
    },
    "smoke": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "NOAA’s storm-event files for 2006–2026 hold no smoke entry for the island. No local air-quality record was checked, and smoke from distant fires can reach any part of the Northeast."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Carol gusted to 217 km/h here in 1954, and Hurricane Bob to 169 km/h as it crossed the island on 19 August 1991. A nor’easter on 27 October 2021 reached 137 km/h, and the blizzard of 22–23 February 2026 left about 74 to 79 cm of snow."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The clay bluffs fail in pieces: researchers measured average retreat of about 0.23 m a year from 1886 to 2018 and 0.49 m a year from 2011 to 2018, and erosion closed the foot of the Mohegan Bluffs stairs in June 2024 (search results)."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 29 October 2012 surf from Sandy made several roads impassable, with Corn Neck Road and Spring Street hit hardest, and damaged the Old Harbor dock. On 23 December 2022 about 60 cm of water covered Coast Guard Road."
    }
   },
   "scores": {
@@ -170,124 +183,777 @@
    "tradeoff": 58
   },
   "liveSignals": {
-   "costPressure": 78,
+   "costPressure": 90,
    "accessFriction": 74,
-   "note": "Ferry-only / small-plane access; year-round population ~1,400 with a tight, expensive housing market and limited specialty services.",
+   "note": "A town of 1,410 people (2020) reached by a year-round ferry of about an hour from Point Judith or a 12-minute flight from Westerly. The island has a medical centre but no hospital was found in the sources used; the nearest one identified is South County Hospital in Wakefield, across the water. Census estimates for 2020–2024 put the typical home at about 15.6 times the typical household income, with wide margins in so small a town, and a state housing presentation counted about 19% of homes as short-term rentals against 1% statewide (search result).",
    "sources": [
     {
-     "label": "Niche — Block Island RI",
-     "url": "https://www.niche.com/places-to-live/new-shoreham-washington-ri/"
+     "label": "Wikipedia — Block Island (population, transport, housing units)",
+     "url": "https://en.wikipedia.org/wiki/Block_Island"
     },
     {
-     "label": "NOAA — Block Island climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Block Island State Airport",
+     "url": "https://en.wikipedia.org/wiki/Block_Island_State_Airport"
+    },
+    {
+     "label": "US Census Bureau — American Community Survey 2020–2024 tables, New Shoreham town",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25077.dat"
+    },
+    {
+     "label": "Rhode Island Department of Housing — short-term rental presentation, 5 February 2025 (search result)",
+     "url": "https://www.rilegislature.gov/commissions/STRC/commdocs/02-05-2025--RI%20Department%20of%20Housing.pdf"
     }
    ]
   },
   "relocationFit": [
-   "seasonal residents",
-   "fishermen"
+   "small year-round community",
+   "remote or seasonal work",
+   "boating and fishing"
   ],
   "travelFit": [
-   "bluffs",
-   "biking"
+   "bluff and beach walks",
+   "cycling",
+   "autumn birding",
+   "lighthouses"
   ],
-  "whoWouldLove": "Cool-summer island people who tolerate ferry logistics.",
-  "whoMightNot": "Heat seekers; budget shoppers; anyone unwilling to plan groceries and care around the ferry schedule.",
-  "confidence": "high"
+  "whoWouldLove": "People who want cool summers, walking country and a town of about 1,400 where the boat timetable shapes the week, and who already have housing and work lined up.",
+  "whoMightNot": "Anyone who needs a hospital close by, a wide choice of homes, or a commute that never gets cancelled, and anyone worn down by wind, damp and quiet winters.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "mystic-ct",
+    "label": "Mystic, Connecticut",
+    "note": "About 38 km northwest on the mainland shore: July afternoons average 27.4 °C against 26.3 °C on the island, January nights −5 °C against −3.8 °C, and snow lies on about 46 days a year rather than 32. The coast itself is already moderated, so the gap is modest."
+   },
+   {
+    "placeId": "nantucket-ma",
+    "label": "Nantucket, Massachusetts",
+    "note": "About 124 km east, another open-ocean island: July afternoons average 24.8 °C and May afternoons 16.4 °C against 17.8 °C here, with about 1,075 mm of precipitation a year and 208 frost-free days."
+   },
+   {
+    "label": "Montauk, New York",
+    "note": "About 34 km west-southwest at the end of Long Island, and visible on clear days from the island’s southern and western shores. It faces the same ocean but has a road to the rest of Long Island; a seasonal ferry links the two in summer."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "New Shoreham",
+    "role": "hub",
+    "population": "1,410 (2020)",
+    "note": "The town that covers the whole island, incorporated in 1672; it is Rhode Island’s least populous municipality."
+   },
+   {
+    "name": "Old Harbor",
+    "role": "village",
+    "note": "The ferry landing from Point Judith and the main village, on the east side behind breakwaters built in 1870; its historic district was listed on the National Register in 1974."
+   },
+   {
+    "name": "New Harbor",
+    "role": "village",
+    "note": "The boating harbour on Great Salt Pond, opened in 1895 when a channel was dug through the northwestern shore to the sea."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Look over the Mohegan Bluffs",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "Clay cliffs about 45 m high on the south shore. A stair of 141 steps leads towards the beach, but erosion closed its lower end in June 2024 (search result), and no reopening notice was found, so check with the state before planning a descent."
+   },
+   {
+    "label": "Visit Southeast Light",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A brick lighthouse first lit on 1 February 1875 and moved about 90 m back from the cliff in 1993; it has a small museum and is a National Historic Landmark."
+   },
+   {
+    "label": "Walk to North Light at Sandy Point",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "A granite lighthouse of 1867 beside the national wildlife refuge, reached along the shore. Parts of the refuge close to protect nesting birds."
+   },
+   {
+    "label": "Walk Rodman’s Hollow",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A glacial basin of about 93 ha near the south shore with several paths; The Nature Conservancy says its shadbush turns the hollow white in May (search result)."
+   },
+   {
+    "label": "Swim at Crescent Beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "A run of linked beaches along Corn Neck Road, including Fred Benson Town Beach, Scotch Beach and Mansion Beach."
+   },
+   {
+    "label": "Watch the autumn migration",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "The refuge is recognised as habitat for more than 70 species of migratory songbirds, and hundreds of birders come each autumn."
+   },
+   {
+    "label": "Cycle the island roads",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Bicycles are a common way around, and cars are generally discouraged. Mopeds share the roads and accidents with them are a recurring local problem."
+   }
+  ]
  },
  "experience": {
-  "feel": "Block Island feels like a scrap of moorland anchored in the open Atlantic, about 14 km off the Rhode Island coast. The sea wins every argument here: summer afternoons stay near 26°C with a steady breeze while the mainland swelters, winters are windy and damp rather than bitter, and fog, salt and gales shape the low moors, stone walls and clay bluffs.",
+  "feel": "Cool, damp and windswept, with the sea in sight or earshot from most roads. July afternoons average about 26 °C and nights about 18 °C, with humidity near 79% and wind averaging about 16 km/h at the airport. In winter the wind averages nearer 20 km/h, which makes a 5 °C afternoon feel much colder.",
   "seasons": {
-   "winter": "Windy, damp and nearly empty of visitors. Afternoons average about 6°C and nights −3°C, and gales cancel the ferry several times a season.",
-   "spring": "The ocean is slow to warm, so spring comes late: afternoons near 13°C, frequent fog, and shadbush blooming white across the moors in May.",
-   "summer": "Sea breeze all day, afternoons near 25°C, nights near 17°C. Fog still drifts in whenever humid air crosses the cool water offshore.",
-   "autumn": "The warmest water of the year keeps September mild, and autumn afternoons average 17°C. Migrating songbirds pile up on the island after northwest winds, and the crowds thin fast."
+   "winter": "Afternoons average near 6 °C and nights near −3 °C. Snow lies on about 32 days a year in the grid record, but totals swing widely, and most restaurants close once the visitors leave. Storm winds above 90 km/h come in most winters.",
+   "spring": "The cold sea sets the pace. Afternoons rise from about 8 °C in March to 18 °C in May, some way behind the inland mainland, and fog becomes more frequent as humid air meets cool water. Shadbush whitens Rodman’s Hollow in May.",
+   "summer": "Afternoons near 25 °C and nights near 17 °C, with 35 °C almost unknown. Fog is likeliest from May to July; on 2 July 2008 a ferry carrying more than 250 people struck a Coast Guard cutter in thick fog to the north.",
+   "autumn": "The sea gives back its summer heat: September afternoons average about 23 °C, October about 17 °C. Songbirds stop over on migration. It is also hurricane season, and October is one of the wetter months, with about 122 mm."
   },
-  "travelerFit": "Day-trippers and summer renters come by ferry for the Mohegan Bluffs, the beaches and roads better suited to bicycles than cars. September offers the same water with far fewer people.",
-  "residentFit": "Year-round life suits a small community comfortable with ferry schedules, high costs and a quiet winter. Most houses here are seasonal.",
-  "texture": "Storm surge and erosion are the real exposure on a low island with clay bluffs, and both hurricanes and nor'easters reach it. Everything from groceries to medical care depends on the boat or a small plane."
+  "travelerFit": "It suits visitors who like walking, cycling, lighthouses, beaches and birds, and who can absorb a change of plan. September keeps most of summer’s warmth; June carries more fog.",
+  "residentFit": "Year-round life suits people comfortable in a town of about 1,400 with few winter services. Everyone uses the same ferry and small airport, and patients who need hospital care leave by boat or aircraft (search result).",
+  "texture": "The island’s calm is also its isolation. Fog or wind can close the way off just when it is needed: in one 2016 medical case fog ruled out a helicopter and a Coast Guard boat made the crossing instead (search result). Homes are scarce, and many stand empty outside the season."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Block Island State Airport",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only; not yet validated against a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Town of New Shoreham — municipal context",
+    "label": "NOAA NCEI — Global Summary of the Day, Block Island State Airport, 2016 file",
+    "kind": "noaa",
+    "note": "Editor’s averages use the same station’s files for 2005–2024, months with at least 26 days.",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2016/72505894793.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Block Island State Airport (USW00094793)",
+    "kind": "noaa",
+    "note": "Record high and low; daily snowfall for 1949–1977 and January to March 1978.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094793.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Block Island cooperative station (USC00370897)",
+    "kind": "noaa",
+    "note": "Precipitation only, about 1,229 mm a year, estimated from few years of data.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00370897.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Providence T. F. Green Airport (USW00014765)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014765.csv"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, yearly detail files 2006–2026",
+    "kind": "noaa",
+    "note": "Event and episode notes for the Block Island zone and Washington County, Rhode Island.",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+   },
+   {
+    "label": "National Weather Service Boston — The Great New England Hurricane of 1938",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/box/1938hurricane"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Rhode Island (EPA 430-F-16-041, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ri.pdf"
+   },
+   {
+    "label": "USGS — Hydrogeology and water resources of Block Island, Rhode Island (1994)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/hydrogeology-and-water-resources-block-island-rhode-island"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Rhode Island",
+    "kind": "usda",
+    "note": "Whole island shaded 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/RI_phzm_300dpi.png"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Block Island National Wildlife Refuge",
     "kind": "other",
-    "url": "https://new-shoreham.com/"
+    "url": "https://www.fws.gov/refuge/block-island"
+   },
+   {
+    "label": "Wikipedia — Block Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island"
+   },
+   {
+    "label": "Wikipedia — Mohegan Bluffs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mohegan_Bluffs"
+   },
+   {
+    "label": "Wikipedia — Block Island Southeast Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island_Southeast_Light"
+   },
+   {
+    "label": "Wikipedia — Block Island North Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island_North_Light"
+   },
+   {
+    "label": "Wikipedia — Block Island National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Block Island Wind Farm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island_Wind_Farm"
+   },
+   {
+    "label": "Wikipedia — Block Island State Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Block_Island_State_Airport"
+   },
+   {
+    "label": "Wikipedia — Palatine Light (wreck of the Princess Augusta)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palatine_Light"
+   },
+   {
+    "label": "Wikipedia — Pequot War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pequot_War"
+   },
+   {
+    "label": "Wikipedia — Hurricane Carol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Carol"
+   },
+   {
+    "label": "Wikipedia — Hurricane Bob",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Bob"
+   },
+   {
+    "label": "Wikipedia — Nicrophorus americanus (American burying beetle)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nicrophorus_americanus"
+   },
+   {
+    "label": "Wikipedia — Prunus maritima (beach plum)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prunus_maritima"
+   },
+   {
+    "label": "Wikipedia — South County Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_County_Hospital"
+   },
+   {
+    "label": "Wikipedia — Montauk, New York (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montauk,_New_York"
+   },
+   {
+    "label": "Wikipedia — Point Judith, Rhode Island (ferry, Battle of Point Judith)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Point_Judith,_Rhode_Island"
+   },
+   {
+    "label": "Geological Society of America — 2023 abstract on Block Island bluff retreat (search result)",
+    "kind": "academic",
+    "url": "https://gsa.confex.com/gsa/2023AM/webprogram/Paper389749.html"
+   },
+   {
+    "label": "Rhode Island DEM — Mohegan Bluffs staircase closure (search result)",
+    "kind": "other",
+    "url": "https://dem.ri.gov/press-releases/bottom-mohegan-bluffs-staircase-block-island-closed-until-further-notice-due-erosion"
+   },
+   {
+    "label": "The Nature Conservancy — Rodman’s Hollow (search result)",
+    "kind": "other",
+    "url": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/rodmans-hollow/"
+   },
+   {
+    "label": "Rhode Island General Assembly — Block Island Health Services paper (search result)",
+    "kind": "other",
+    "url": "https://rilegislature.gov/Special/ARPASFSFRP/Block%20Island%20Health%20Services.pdf"
+   },
+   {
+    "label": "The Day — Coast Guard transports sick man from Block Island, 26 March 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.theday.com/state/20160326/u-s-coast-guard-transports-sick-man-from-block-island/"
+   },
+   {
+    "label": "Wikimedia Commons — Mohegan Bluff’s at Block Island IMG 1094.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohegan_Bluff%27s_at_Block_Island_IMG_1094.JPG"
+   },
+   {
+    "label": "US Census Bureau — American Community Survey 2020–2024, table B25004 (vacant homes by type), New Shoreham town",
+    "kind": "other",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25004.dat"
+   },
+   {
+    "label": "US Census Bureau — American Community Survey 2020–2024, table B25077 (median home value), New Shoreham town",
+    "kind": "other",
+    "note": "Compared with median household income in table B19013.",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25077.dat"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been validated against a station, so climate confidence is low. Averages the editor worked out from the airport’s 2005–2024 daily summaries match the grid’s summer afternoons but run warmer at night, by about 1.4 °C in January and 1.7 °C in September. No 1991–2020 temperature normal is published for the island; the cooperative station’s precipitation normal, about 1,229 mm, agrees with the grid but is an estimate from few years. The climate type sits on a line: July averages about 22.05 °C in the grid, just over the 22 °C limit between Cfa and Cfb, while the 1981–2010 station normals fall on the Cfb side. The hardiness zone is read from the 2023 USDA map; the grid’s coldest night of an average year, −15.3 °C, lies on the edge of 7a. Soil pH, risk levels and scores are editorial. Bluff-retreat rates, the stair closure, Rodman’s Hollow in bloom, medical transfers and the short-term-rental share rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Storm-surge and erosion accelerate.",
-   "outlook2100": "Habitat migration with sea-level rise.",
+   "outlook2050": "EPA expects storm surges in Rhode Island to become higher and shorelines to keep eroding as the sea rises, with more rain in winter and spring and drier soils in summer and autumn. On the island that bears first on low roads such as Corn Neck Road, the harbours and the bluffs. No downscaled projection for Block Island is used here.",
+   "outlook2100": "EPA expects average precipitation and heavy downpours to keep increasing over the century, and fisheries such as cod and lobster south of Cape Cod to decline. In the editor’s reading the sea will still trim the worst heat, but there is less room each decade between the bluffs, the roads and the water.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Sea level and storm surge",
+     "direction": "up",
+     "note": "EPA: rising seas erode beaches and raise damage from coastal storms in Rhode Island."
+    },
+    {
+     "variable": "Bluff retreat",
+     "direction": "up",
+     "note": "About 0.23 m a year for 1886–2018 but 0.49 m a year for 2011–2018 (search result)."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% from 1958 (EPA)."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation to dry soils in summer and autumn, when the island uses most water."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "January lows in the 1996–2025 grid record run about 0.2 °C warmer than in 1991–2020, a small shift."
     }
    ],
-   "resilienceNote": "Freshwater lens is finite."
+   "resilienceNote": "The limits are fresh water, road access and time. Groundwater floats on salt water beneath the island, summer visitors raise demand from May to October, and one low road serves the north. The cable laid with the wind farm has ended the island’s sole reliance on diesel power."
   },
   "deepSections": [
    {
-    "id": "block-island-block-island-sound-and-hurricane-read",
-    "title": "An island climate set by the sea",
+    "id": "block-island-sea-paced-seasons",
+    "title": "Seasons set by the sea",
     "paragraphs": [
-     "Block Island lies about 14 km off the Rhode Island coast, surrounded by open water. The sea warms slowly in spring and cools slowly in autumn, and the island follows it. Spring is late and foggy, summer afternoons are cooler than on the mainland, and the first frost comes weeks later than inland.",
-     "Wind is the island's defining weather. The Mohegan Bluffs on the south shore face the open Atlantic and take the strongest wind and surf. The shore of Great Salt Pond, on the west side, is more sheltered. Trees are few and low, and salt spray decides what will grow in a garden."
+     "Water warms and cools more slowly than land, and Block Island is wrapped in it. In the 1996–2025 grid record May afternoons average about 18 °C and July about 26 °C, while October still manages about 17 °C. The effect is strongest against inland places. Providence’s airport has a normal July high near 29 °C and January lows near −5.5 °C (1991–2020); Mystic, on the mainland shore, differs from the island by only about a degree.",
+     "Two local records frame the uncertainty. The grid gives January nights near −3.8 °C, but the airport’s daily summaries for 2005–2024 average closer to −2.4 °C, probably because a 1 km grid built partly from mainland stations misses some of the sea’s warmth. Summer afternoons agree within about 0.2 °C. Precipitation agrees too, at about 1,230 mm a year in both the grid and the cooperative station’s 1991–2020 estimate.",
+     "Fog follows the same water. The airport’s daily summaries for 2005–2025 flag it on about five days in June and four in July, but on fewer than one in November. The likely reason is humid summer air passing over a sea that is still cool. It matters for travel: on 2 July 2008 a ferry and a Coast Guard cutter collided in dense fog about 5 km north of the island, without serious injuries."
     ]
    },
    {
-    "id": "block-island-ferry-life-and-storm-exposure",
-    "title": "Ferries and storms",
+    "id": "block-island-wind-and-snow",
+    "title": "Hurricanes, nor’easters and snow",
     "paragraphs": [
-     "About a thousand people live on the island year-round. Nearly everything, including groceries, fuel and building materials, arrives on the ferry from Point Judith. A medical centre handles routine and urgent care, and serious cases go to the mainland by boat or air. In winter, rough seas cancel ferries often, sometimes for several days in a row.",
-     "Storms do the damage here. The hurricanes of 1938 and 1991 and Hurricane Sandy in 2012 all damaged the harbour and cut Corn Neck Road, the low road that links the north of the island to the town. The bluffs lose ground to the sea every year. A property's elevation, its exposure to wind and its distance from an eroding edge all need checking."
+     "The island takes ocean storms before the mainland does. In the hurricane of 21 September 1938 it reported sustained wind of 146 km/h with a gust to 195 km/h. Carol raised a gust of 217 km/h in 1954. Hurricane Bob passed directly over on 19 August 1991 with gusts to 169 km/h, close to the limit of the instruments, after about 2,000 people had left the island.",
+     "Winter storms are more routine. NOAA’s event files list 34 high-wind entries for the Block Island zone from 2006 into 2026. A nor’easter on 27 October 2021 gusted to 137 km/h at the harbour jetty. On 23 January 2016 wind-driven snow brought down poles across the island and cut power to most, perhaps all, of it.",
+     "Snow is erratic. The island weather station’s daily record for 1949–1977 averages about 53 cm a year, with about 101 cm in 1967, and January to March 1978 alone then brought about 129 cm; no current snowfall normal is published. The blizzard of 22–23 February 2026 then left about 74 to 79 cm in a single storm. In the grid record snow covers the ground on about 32 days a year."
+    ]
+   },
+   {
+    "id": "block-island-eroding-edge",
+    "title": "An island losing its edge",
+    "paragraphs": [
+     "Block Island is a heap of glacial debris: till, meltwater sand and gravel, and blocks of older sediment carried by ice. That leaves steep, soft cliffs. Researchers put average bluff retreat at about 0.23 m a year from 1886 to 2018, and roughly twice that from 2011 to 2018 (search result). Southeast Light had to be moved about 90 m inland in 1993, and in 2024 erosion closed the foot of the bluff stairs (search result).",
+     "The low ground is exposed in a different way. During Sandy on 29 October 2012, surf battered Corn Neck Road and Spring Street until they were impassable, spread sand inland and damaged the Old Harbor dock. High water returned on 23 December 2022, with about 60 cm over Coast Guard Road. Before buying, check a lot’s height, its distance from the cliff edge and whether its road stays open in a storm."
+    ]
+   },
+   {
+    "id": "block-island-water-power-housing",
+    "title": "Water, power and a place to live",
+    "paragraphs": [
+     "Drinking water comes from the island itself. USGS describes a lens of fresh groundwater lying on salt water, fed from the higher centre and flowing out to the shore. In its 1994 study, the water company’s summer demand was well above what its source, Sands Pond, could sustain in a drought year, and it examined Fresh Pond as an addition. Those supply figures are three decades old, so ask the town about current sources and limits.",
+     "Housing is the harder question. Census estimates for 2020–2024 count about 1,990 homes, of which about 1,490, three in four, are kept for seasonal or occasional use. They put the median home at about 15.6 times median household income, with wide margins. Medical care has the same edge to it: patients are treated at the island’s medical centre and then moved by boat or aircraft if they need a hospital (search result)."
     ]
    }
   ]
  },
  "history": {
-  "why": "Block Island is small enough that marine air wins every argument. Heat waves that roast Hartford stall in a windy Cfb. Winters are oceanic and hard rather than bitterly dry. Fog, salt, and a complete lack of inland thermal mass keep the annual range narrow for the latitude. The moor-and-heath vegetation is a salt-spray climax, not a lawn climate. It is southern New England’s clearest island boundary-layer case, and the ferry schedule is part of the meteorology of daily life.",
-  "immersive": "There is no inland on Block Island, only degrees of exposure. On the west, the Great Salt Pond smells of tidal mud and diesel; on the south, Mohegan Bluffs throw clay into a surf that never quite quiets. Summer fog can erase the harbor while the sun still burns exposed skin. Bicycles tick past stone walls and shingled hotels that look English until a tropical storm warning reminds visitors this is hurricane coast. Winter is a different island: fewer people, horizontal rain, and a grocery list planned around the boat. The moors stay low because the wind insists.",
-  "feel": "Block Island feels like a world apart, an hour's ferry ride from the mainland into the open Atlantic. Rolling green moors, stone walls, freshwater ponds and high clay bluffs make up an island that has resisted the overdevelopment of much of the New England coast. The surrounding ocean keeps the summers cool and breezy and the winters milder than the mainland, though fog and wind are constant companions, and storms can cut the island off for days.",
+  "why": "Block Island’s climate comes from the water around it. The sea is slow to warm, so May afternoons average about 18 °C, and slow to cool, so October still reaches about 17 °C. July afternoons average about 26 °C, roughly 2 °C below Providence’s airport, and January nights stay a few degrees milder than there. Fog is most frequent in June, when humid air crosses cool water. The same open position brings hurricanes and nor’easters at full strength, and because the island is made of loose glacial material, the sea cuts its bluffs back year after year.",
+  "immersive": "Stand on the south shore and the island’s whole situation is visible: clay cliffs, surf working at their base, turbines turning out to sea and, on a clear day, Montauk on the horizon. The ferry comes into Old Harbor on the other side, behind breakwaters built in 1870 because the island had no natural harbour. North of town the land narrows to beaches and a single road, then widens again towards Sandy Point and its granite lighthouse. In summer the roads fill with bicycles and mopeds. In winter most restaurants close, about 1,400 people have the place to themselves, and the wind decides who travels.",
+  "feel": "The island runs at two speeds: crowded and sociable in summer, quiet and weather-bound in winter. Bluffs, beaches, ponds and shrub-covered hollows lie within a short ride of each other. About 40 per cent of the land is protected. Fog and wind are ordinary facts of life here, and they decide whether the boat or the plane goes.",
   "seasons": {
-   "winter": "Mild, windy and lonely — afternoons near 6°C, nights just below freezing, and gales that whip across the island and sometimes cancel the ferries. Snow comes but rarely stays, thanks to the surrounding ocean. Only about 1,400 people live on the island year-round, and the quiet is profound.",
-   "spring": "Cool and foggy — afternoons warming from about 7°C in March to 17°C by late May, and fog banks rolling in from the cold sea. The shadbush and wildflowers bloom on the moors, migrating birds stop on the island, and the first summer visitors arrive by late May.",
-   "summer": "Mild and breezy — afternoons near 25°C, nights around 17°C, and sea breezes that keep the island several degrees cooler than the mainland. Fog can roll in on any day. The beaches, cycling roads and harbour are full of visitors, and ferries arrive packed from the mainland.",
-   "autumn": "Warm and golden — the ocean holds its heat, so September afternoons stay near 22°C, and autumn is one of the best times to visit, when the crowds are gone. Millions of migrating songbirds pass through, and the hurricane season brings an occasional storm."
+   "winter": "Afternoons near 6 °C, nights near −3 °C and a wind averaging close to 20 km/h. Most restaurants shut for the season. Snow comes in bursts: in January 2022 a blizzard left about 26 cm.",
+   "spring": "Late and often grey. March afternoons average about 8 °C, April about 13 °C and May about 18 °C, with fog more frequent as the season goes on. Shadbush flowers in May in Rodman’s Hollow.",
+   "summer": "Mild by mainland standards, with afternoons near 25 °C and nights near 17 °C. June has the most fog. Seasonal ferries from Connecticut, New York and Newport join the year-round boat from Point Judith.",
+   "autumn": "September afternoons near 23 °C, thinner crowds and migrating songbirds overhead. Tropical storms remain possible: Henri brought gusts of about 111 km/h in August 2021, and nor’easters take over from October."
   },
-  "travelerFit": "Visitors come by ferry for the Mohegan Bluffs and Southeast Light, quiet beaches, cycling the island's narrow roads, birding in autumn and a cool, breezy summer far from the crowds of the mainland.",
+  "travelerFit": "Come for the Mohegan Bluffs, two lighthouses, long beaches, shrubland paths and autumn birds. Leave slack in the plan, since fog or wind can hold up the crossing.",
   "contrasts": [
    {
-    "label": "Providence (≈70 km N, mainland)",
-    "note": "On the mainland, summer afternoons run a few degrees hotter and winter nights noticeably colder, with more snow."
+    "label": "Providence (≈74 km N, mainland)",
+    "note": "The airport’s 1991–2020 normals give July afternoons near 29 °C, January nights near −5.5 °C and about 93 cm of snow a year."
    },
    {
-    "label": "Newport (≈40 km NE)",
-    "note": "On Aquidneck Island at the mouth of Narragansett Bay, Newport shares Block Island's maritime climate, with slightly warmer summers."
+    "label": "Point Judith (≈23 km NNE, mainland)",
+    "note": "The mainland end of the year-round ferry, beside the fishing harbour of Galilee; from there the roads lead to shops, hospital and airport."
    }
   ],
   "history": [
-   "On a December night in 1738, a ship called the Princess Augusta, carrying German emigrants from the Palatinate region to Philadelphia, ran aground on Block Island after a nightmarish voyage in which disease had killed many of the passengers and much of the crew. The islanders took in the survivors. But a legend grew up that the islanders had lured the ship onto the rocks, looted it and set it on fire with passengers still aboard, and that the burning ship, the Palatine, returned every year as a ghostly light on the horizon. The poet John Greenleaf Whittier made the story famous in 1867. Historians have found no evidence of the crime, but the Palatine Light is still reported off the island.",
-   "The Manisses people, a branch of the Narragansett, called the island Manisses, the island of the little god, and lived by fishing and farming. In 1614 the Dutch explorer Adriaen Block charted it and left his name. In 1636 the murder of a trader named John Oldham off the island led Massachusetts to send an expedition that burned the Manisses' villages, an attack that helped start the Pequot War. In 1661 a group of English settlers arrived, and the island became the town of New Shoreham. Islanders farmed, fished, and salvaged the many ships wrecked on their shores.",
-   "In the nineteenth century, steamers brought summer visitors, and grand Victorian hotels rose above the harbour. Two lighthouses, North Light and Southeast Light, guarded the dangerous waters. The 1938 hurricane devastated the island, and the resort declined in the mid-twentieth century. Since the 1970s, islanders have worked to protect their land from development, and today more than 40 per cent of the island is preserved as open space. In 2016 the first offshore wind farm in the United States began turning just off its southern coast."
+   "The people of the island called it Manisses, usually translated as “Manitou’s Little Island”. They were Niantic, with ties to the Narragansett, and lived by hunting deer, fishing, gathering shellfish and growing corn, beans and squash. Adriaen Block charted the island in 1614 and it took his name. In July 1636 the trader John Oldham was killed on a voyage there. Massachusetts Bay sent John Endecott with about 90 men, who burned the villages and destroyed crops, one of the acts that opened the Pequot War.",
+   "Massachusetts claimed the island by conquest and sold it in 1658; a small party of English settlers arrived in 1661, and the town was incorporated as New Shoreham in 1672. The Indigenous population, put at 1,200 to 1,500 in 1664, had fallen to 51 by 1774. It did not vanish. Isaac Church, a Manissean who died in 1886 at the age of 100, left descendants who still live in Rhode Island, and in 2011 they helped dedicate an ancestral stone on the island.",
+   "Harbours made the modern town. Breakwaters built in 1870 formed Old Harbor, and in 1895 a channel cut into Great Salt Pond created New Harbor. The airport opened in 1950. The Block Island Conservancy was founded in 1972, and it and other groups have protected more than 40 per cent of the island from development. The resident count rose from 489 in 1970 to 1,410 in 2020."
   ],
-  "deepTitle": "Palatine light",
+  "deepTitle": "Wrecks and turbines",
   "deep": [
-   "The real story of the Princess Augusta was grim enough. The ship had left Rotterdam with about 340 passengers, but contaminated water and disease killed more than 200 of them, along with the captain. The surviving crew mistreated the passengers, and when the ship struck the island the islanders helped those who came ashore, some of whom stayed and married into island families. The legend may have grown out of the bad conscience of the crew or the jealousy of mainland neighbours.",
-   "Southeast Light, a brick lighthouse built in 1875 on the edge of the Mohegan Bluffs, was in danger of falling into the sea as the cliffs eroded. In 1993 it was moved back from the edge along a track about 75 m long, a delicate operation that took several weeks. The bluffs below are named for a legend that the Manisses drove a party of invading Mohegans over the cliffs to their deaths.",
-   "Block Island's conservation movement began in the 1970s, when islanders formed land trusts to buy and protect open land. The Nature Conservancy called the island one of the Last Great Places in the Western Hemisphere, and the island's moors, ponds and bluffs now shelter rare species such as the American burying beetle, which has vanished from most of its former range.",
-   "The Block Island Wind Farm, five turbines rising from the sea about 6 km off the island's southeast coast, began producing power in 2016. Before it, the island depended on diesel generators, and electricity was among the most expensive in the country. Now the island is connected to the mainland grid by an undersea cable, and the wind farm has become a model for the larger offshore wind projects being built along the East Coast."
+   "The Princess Augusta left Rotterdam in August 1738 with about 240 German Palatine emigrants. Bad water and disease killed about 200 of them, along with the captain and half the crew, before gales drove the ship ashore at Sandy Point in a snowstorm on 27 December. Depositions by the crew suggest that islanders helped the survivors and buried about 20 dead. Legend turned the story round and accused the islanders of wrecking her; John Greenleaf Whittier’s poem of 1867 spread it, and a burning ghost ship, the Palatine Light, is still reported.",
+   "Southeast Light was first lit on 1 February 1875, a Gothic Revival building in brick on the edge of the Mohegan Bluffs. By 1990 the cliff had come close enough for the Coast Guard to switch it off and use a steel tower. In 1993 the whole structure, about 1,800 tonnes, was moved about 90 m back. The bluffs take their name from an earlier fight, dated to the mid-1500s, in which the Niantic are said to have forced Mohegan attackers over the cliffs.",
+   "The American burying beetle once lived in 35 US states and has disappeared from most of them; Block Island holds a natural population that survived. The national wildlife refuge, a set of scattered units that includes dunes near Sandy Point, began in 1973 with land passed on by the Coast Guard and now covers about 54 ha, sheltering the beetle, piping plovers and Rhode Island’s largest gull colony.",
+   "Five turbines stand about 6 km off the southeast coast. The Block Island Wind Farm began commercial operation in December 2016 as the first commercial offshore wind farm in the United States, and its cable tied the island to the mainland grid for the first time; until then it ran on diesel generators. In a March 2017 storm the turbines shut themselves down when the wind reached about 89 km/h and restarted once it eased.",
+   "The war came close in May 1945. The German submarine U-853 sank the collier Black Point off Point Judith, killing 12 of its crew, and was itself destroyed the next day. The wreck lies about 12 km east-northeast of Block Island in about 40 m of water and is recognised as a war grave. Divers visit it, and at least three have died there."
   ]
  },
  "hero": {
   "file": "Mohegan Bluff's at Block Island IMG 1094.JPG",
-  "alt": "Mohegan Bluffs and Atlantic water off Block Island"
+  "alt": "Clay cliffs of the Mohegan Bluffs on Block Island, photographed on 26 July 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,410 people were counted in 2020; about 40% of the land is protected.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island",
+    "quote": "About 40 percent of the island is set aside for conservation",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "About 14 km south of mainland Rhode Island and 23 km east of Montauk Point.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island",
+    "quote": "14 miles (23 km) east of Long Island's Montauk Point",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Mohegan Bluffs stand about 45 m high on the south shore.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mohegan_Bluffs",
+    "quote": "located on the southern shore of Block Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hurricane Carol gusted to 217 km/h here in 1954.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Carol",
+    "quote": "The hurricane produced a record-high wind gust of 135 mph (217 km/h) at Block Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Bob gusted to 169 km/h as it crossed the island.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Bob",
+    "quote": "Stations on the island recorded gusts to 105 mph (169 km/h) near the upper end of their range",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The 27 October 2021 nor’easter reached 137 km/h.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+    "quote": "85 mph at 602 AM EDT at the Block Island Jetty",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The blizzard of 22–23 February 2026 left about 74 to 79 cm of snow.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz",
+    "quote": "Generally 29 to 31 inches of snow fell.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Sandy made roads impassable, with Corn Neck Road and Spring Street hit hardest.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+    "quote": "Corn Neck Road and Spring Street were the hardest hit.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "About 60 cm of water covered Coast Guard Road on 23 December 2022.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+    "quote": "two feet of water was observed over Coast Guard Road on Block Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "15 to 30 cm of water on Corn Neck Road on 13 September 2022.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+    "quote": "6 to 12 inches of street flooding was reported on Corn Neck Rd.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Severe drought from 13 September through October 2016.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz",
+    "quote": "expanded the Severe Drought (D2) designation into Block Island on September 13th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The April 2012 drought brought very high fire danger.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+    "quote": "periods of very high fire danger",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Groundwater is a lens of fresh water on salt water.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-water-resources-block-island-rhode-island",
+    "quote": "as a lens of freshwater that overlies saltwater",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −21.7 °C on 16 January 1994.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island",
+    "quote": "on January 16, 1994",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Bluffs retreated 0.23 m a year for 1886–2018 and 0.49 m for 2011–2018.",
+    "verdict": "supported",
+    "sourceUrl": "https://gsa.confex.com/gsa/2023AM/webprogram/Paper389749.html",
+    "quote": "The bluff crest retreated at an average of 0.23 m yr-1 between 1886 and 2018",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Erosion closed the foot of the bluff stairs in June 2024.",
+    "verdict": "supported",
+    "sourceUrl": "https://dem.ri.gov/press-releases/bottom-mohegan-bluffs-staircase-block-island-closed-until-further-notice-due-erosion",
+    "quote": "the path to the beach has been washed out",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections (water)",
+    "claim": "Demand from May to October exceeded what Sands Pond could sustain in drought years.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-water-resources-block-island-rhode-island",
+    "quote": "The sustainable yield of Sands Pond during the drought years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections (housing)",
+    "claim": "About 1,490 of 1,990 homes are seasonal.",
+    "verdict": "supported",
+    "sourceUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25004.dat",
+    "quote": "row 0600000US4400950500: B25004_E001 (vacant) 1577, B25004_E006 (seasonal, recreational or occasional use) 1490; all homes 1989 in table B25002",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections (storms)",
+    "claim": "In 1938 sustained wind of 146 km/h and a gust of 195 km/h.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/box/1938hurricane",
+    "quote": "Sustained winds of 91 mph with a gust to 121 mph was reported on Block Island.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "A ferry with more than 250 people struck a cutter in fog on 2 July 2008.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+    "quote": "collided with a U.S. Coast Guard cutter in dense fog about three miles north of Block Island",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "EPA expects higher surges and eroding shorelines.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ri.pdf",
+    "quote": "more vulnerable to storms in the coming century as sea level rises, shorelines erode, and storm surges become higher",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The Indigenous population fell from 1,200–1,500 in 1664 to 51 by 1774.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island",
+    "quote": "By 1774, that number had been reduced to fifty-one.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The Princess Augusta was wrecked at Sandy Point on 27 December 1738.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palatine_Light",
+    "quote": "They also buried about 20 who died after the wreck",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Southeast Light was first lit on 1 February 1875.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island_Southeast_Light",
+    "quote": "with the lamp first lit on February 1, 1875",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The refuge began in 1973 and covers about 54 ha.",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/block-island",
+    "quote": "Block Island National Wildlife Refuge has grown to 134 acres",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The turbines cut out when wind reached about 89 km/h in March 2017.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Block_Island_Wind_Farm",
+    "quote": "automatically cutting out when the wind speed reached 55 mph",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "The U-853 wreck is a war grave in about 40 m of water.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/German_submarine_U-853",
+    "quote": "Most of the 55 crew member bodies remain within the hull, which is a war grave.",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons average near 25 °C and about 1,230 mm falls in a year.",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet: summer meanHighC 25.1, annual precipMm 1232.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons average about 26 °C and nights about 18 °C.",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet: July highC 26.3, lowC 17.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow lies on about 32 days a year.",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet: annual snowpackDays value 32.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 205 frost-free days and 1,525 growing degree days.",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet: frostFreeDays 205, growingDegreeDaysBase10C 1525",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Wrecks, lights and turbines",
+    "now": "Wrecks and turbines",
+    "why": "Tab label ran past the 22-character limit."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the airport’s record is 35 °C, set in August 1948. Humidity can still bite: on 6 July 2010 the heat index at the airport reached about 38 to 40 °C.",
+    "now": "the island station’s record is 35 °C, set in August 1948 and reached again in the airport summary for 6 July 2010, when the heat index was about 38 to 40 °C.",
+    "why": "The airport opened in 1950, so an August 1948 record cannot be the airport’s; NCEI’s daily summary also shows 35 °C on 6 July 2010."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Fog is likeliest in June and July;",
+    "now": "Fog is likeliest from May to July;",
+    "why": "The airport summaries flag fog on about 4.5 days in May, 5.1 in June and 4.2 in July, so May belongs in the range."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 35 km west-southwest",
+    "now": "About 34 km west-southwest",
+    "why": "Great-circle distance between the two sets of coordinates is 33.8 km."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "heavy rain left 15 to 30 cm of water",
+    "now": "flooding along a warm front left 15 to 30 cm of water",
+    "why": "NOAA’s entry blames flooding from a warm front and does not describe the rainfall."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Since 2016 a cable to the mainland has replaced sole reliance on diesel power.",
+    "now": "The cable laid with the wind farm has ended the island’s sole reliance on diesel power.",
+    "why": "December 2016 is the date the turbines began commercial operation; the source gives no such date for the island’s grid link."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The national wildlife refuge around Sandy Point began in 1973",
+    "now": "The national wildlife refuge, a set of scattered units that includes dunes near Sandy Point, began in 1973",
+    "why": "The US Fish & Wildlife Service says the refuge is made of several fragmented units."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note; history.immersive; history.history[2]",
+    "was": "breakwaters begun in 1870",
+    "now": "breakwaters built in 1870",
+    "why": "The source says the breakwaters were constructed in 1870."
+   },
+   {
+    "field": "profile.deepSections (housing)",
+    "was": "Wikipedia lists 1,818 housing units but 393 households, a gap that points to a mostly seasonal stock, and 2020–2024 census estimates put the median home at about 15.6 times median household income, with wide margins.",
+    "now": "Census estimates for 2020–2024 count about 1,990 homes, of which about 1,490, three in four, are kept for seasonal or occasional use. They put the median home at about 15.6 times median household income, with wide margins.",
+    "why": "The census tables state the seasonal share directly, so the inference from two older counts is not needed."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Glacial moraine soils: till, meltwater sand and gravel, with silty and stony loams",
+    "now": "Glacial moraine soils on till and meltwater deposits, with buried blocks of older sediment",
+    "why": "The loam textures rested only on the unconfirmed soil-guide snippet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Bluff-retreat rates, soil names, medical transfers",
+    "now": "Bluff-retreat rates, the stair closure, Rodman’s Hollow in bloom, medical transfers",
+    "why": "Soil names are gone, and the stair closure and shadbush bloom also rest on search results."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "so check its state before planning a descent.",
+    "now": "and no reopening notice was found, so check with the state before planning a descent.",
+    "why": "A repeat search found the closure notice but nothing on reopening; readers should know."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "about 11 km east of Block Island",
+    "now": "about 12 km east-northeast of Block Island",
+    "why": "Recomputed from the published coordinates: 11.8 km, bearing 65°."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The airport’s daily record for 1949–1977, the last long complete run, averages about 53 cm a year, with about 101 cm in 1967; no current snowfall normal is published.",
+    "now": "The island weather station’s daily record for 1949–1977 averages about 53 cm a year, with about 101 cm in 1967, and January to March 1978 alone then brought about 129 cm; no current snowfall normal is published.",
+    "why": "Recomputed from GHCN-Daily. The airport opened in 1950, so it is called the island station; the snowy winter of 1978 falls just after the run and is now mentioned."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "hyper-maritime listed",
+    "now": "tag dropped",
+    "why": "The yearly range of monthly means is about 22 °C and the mainland shore differs by only about a degree."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "A Rhode Island soil guide associates Gloucester and Bridgehampton soils with the island.",
+    "why": "Rested on a search result that a repeat search did not confirm; growers might act on it."
+   }
+  ]
  }
 }

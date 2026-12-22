@@ -11,22 +11,21 @@
   "lat": 30.2672,
   "lon": -97.7431,
   "elevationM": 149,
-  "reliefContext": "Colorado River corridor at the Balcones Escarpment — hill country to the west, coastal plain humidity to the east.",
-  "biome": "Juniper–oak savanna margin",
+  "reliefContext": "Austin straddles the Balcones Escarpment on the Colorado River, and land in the city runs from about 130 m to about 305 m above sea level. To the west, thin soil covers the limestone hills of the Edwards Plateau; to the east, the ground flattens into clay prairie. Dams turn the river into a chain of lakes: Lady Bird Lake and Lake Austin in the city, and Lake Travis, whose lower end reaches the city limits.",
+  "biome": "Ashe juniper and live oak savanna on the limestone hills to the west, meeting former tallgrass blackland prairie on the clay to the east",
   "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "monsoon-edge",
+   "limestone-karst",
    "urban-heat-contrast"
   ],
   "drivers": [
-   "river-moderation",
-   "monsoon-lift",
+   "orographic-lift",
+   "karst-infiltration",
    "continentality"
   ],
-  "summaryShort": "Central Texas heat island wrapped around a river corridor — humid subtropical with violent convective peaks and increasingly long warm seasons.",
-  "summaryImmersive": "Austin lies on the Balcones Escarpment, where the limestone Hill Country meets the coastal plain and humid Gulf air meets dry air from the west. Summer is long and hot: afternoons average about 36°C from June to August and nights stay near 23°C. Winter is brief and mild, with afternoons near 18°C, broken every few weeks by a sharp cold front. About 880 mm of rain falls in a year, with peaks in May and October, and it often comes in bursts. Creeks along the escarpment can flood within hours, and multi-year droughts draw down the Highland Lakes. The spring-fed pool at Barton Springs stays cool all summer.",
-  "whyDistinct": "Escarpment proximity + river + fast-growing UHI — meteorologically busy summers and warming nights.",
+  "summaryShort": "Texas’s capital on the Balcones Escarpment, where limestone hills meet clay prairie: long hot summers, flash-flood creeks, and spring water that stays between about 20 and 23 °C all year.",
+  "summaryImmersive": "Step into Barton Springs in August and the water is little above 20 °C while the afternoon air is near 37 °C. The spring rises through faulted limestone where the Hill Country ends and the clay prairie begins, and Austin is built across that line. Summer runs long: afternoons average about 36 °C from June through August, nights stay near 23 °C, and about 73 days a year pass 35 °C. Winter is short, with afternoons near 18 °C and nights near 5 °C, though Arctic fronts can break it hard; on 16 February 2021 the Camp Mabry station fell to −13.8 °C. About 881 mm of rain falls in a year, heaviest in May and October, and it can come in a few violent hours. Thin soil over rock sheds that water into the creeks, and floods have cost lives here again and again.",
+  "whyDistinct": "Moist air moving in from the Gulf is pushed up over the Balcones Escarpment, which helps set off heavy rainstorms, and the steep limestone slopes behind it shed the water fast into creeks that cross the city. Some of that rain sinks through cracks in the limestone instead and returns at Barton Springs at a nearly constant 20 to 23 °C. The city also has two winters: the Camp Mabry station, on higher ground inside the built-up area, averages about 12 nights a year at or below freezing (1991–2020), while the airport, 17 km away on lower, more open land, averages about 33. How much of that gap is city warmth and how much is cold air settling on low ground has not been measured here.",
   "climate": {
    "tempHighC": [
     16,
@@ -103,62 +102,81 @@
    ]
   },
   "soil": {
-   "texture": "Clay over limestone",
+   "texture": "Shallow, gravelly clay loam over limestone in the west; deep clay, silty clay and fine sandy loam in the east",
    "drainage": "moderate",
    "phRange": [
     7,
     8.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soils split along the escarpment. The western outskirts have shallow, gravelly clay loams over limestone, while the east has deep sandy loams, silty clays and clays. Some of the clays swell when wet and shrink when dry, and many soils are slightly to moderately alkaline with free lime. The pH range of 7 to 8.4 and the single drainage class are an editor’s estimate for a city with two very different soils, so test each lot."
   },
   "growability": {
    "score": 74,
    "hardinessZone": "9a",
    "growsWell": [
-    "Live oak",
-    "Pecan",
-    "Vegetables (spring/fall)"
+    "Pecans",
+    "Figs",
+    "Pomegranates",
+    "Peaches of varieties that suit a mild winter",
+    "Live oak and other native trees",
+    "Tomatoes, peppers and okra started in spring",
+    "Leafy greens and broccoli through the mild winter"
    ],
    "tricky": [
-    "Cool-climate fruit"
-   ]
+    "Fruit that needs a long, cold winter",
+    "Tomatoes and leafy greens through the hottest months, with about 73 days a year above 35 °C",
+    "Citrus and other tender plants in a hard freeze like February 2021",
+    "Deep-rooted trees on thin soil over limestone in the western hills"
+   ],
+   "orchard": "Pecan is native along rivers and springs on the Edwards Plateau. The Travis County AgriLife office lists peaches, pears, plums, persimmons, jujubes, figs and pomegranates among fruits for the county, and rates varieties by the winter chill they need. Commercial peaches centre on Fredericksburg, about 109 km west, and the Texas Hill Country wine region begins west of the escarpment.",
+   "homeGarden": "The grid gives about 278 frost-free days, but the site matters: the median last freeze is 20 February at Camp Mabry and 12 March at the airport (1991–2020 normals). The record suggests two vegetable seasons, spring and autumn, on either side of the summer heat. The 2023 USDA map shows zone 9a, and February 2021 went far below what that zone implies."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 4 September 2011, in drought and strong wind, a fire at Steiner Ranch in the hills northwest of the city destroyed about 23 homes, according to local news reports. The same day a fire began near Bastrop, about 51 km east-southeast, that destroyed 1,696 structures. Along the western edge, houses stand among juniper and oak hills."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Onion Creek crested at about 12.2 m on 31 October 2013; more than 500 homes were damaged and five people died, and the city later bought out hundreds of homes. The Memorial Day flood of 24 May 1981 killed 13 people, and the July 2025 floods killed at least nine in Travis County."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "From October 2010 through September 2011 both Austin stations had their driest water year on record, with less than a third of normal rain. Lake Travis sank close to its record low in the 2010–2013 drought. On 2 September 2026 lakes Travis and Buchanan were above 95% full, yet part of Travis County was still in severe drought."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 73 days a year pass 35 °C in the climate record. Camp Mabry reached 37.8 °C or more on 90 days in 2011 and on 80 days in 2023, including 45 days in a row to 21 August 2023, against about 29 days in its 1991–2020 normals; its record is 44.4 °C."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Freezes are usually brief, with about 18 frost nights a year in the climate record. In February 2021 Camp Mabry fell to −13.8 °C with about 16 cm of snow, and at the peak an estimated 40% of Austin Energy homes lost power. An ice storm that began on 30 January 2023 cut power to about 170,000 customers."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives as occasional episodes, not a yearly season. The Crabapple Fire near Fredericksburg, about 100 km west, affected air quality in surrounding communities in March 2025, and state regulators listed 27 February 2024 in Travis County as a smoke event from fires in Mexico and Central America."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Two tornadoes on 4 May 1922 killed 13 people. An EF1 tornado crossed Interstate 35 near Braker Lane on 23 May 2015, another tore from Round Rock to Granger on 21 March 2022, and the Weather Service lists a microburst in Austin on 28 May 2025. The Weather Service calls the storm of 25 March 2009 the costliest hailstorm in Austin’s history."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is on firm or gentle ground, but bluffs above creeks can fail: on 4 May 2018 a slope above Shoal Creek gave way, sheared off the back gardens of four homes and closed part of a trail."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city lies well inland and at least 130 m above sea level, so it has no exposure to surge or shoreline erosion. Gulf moisture and the remains of tropical storms reach it as heavy rain."
    }
   },
   "scores": {
@@ -170,128 +188,1080 @@
    "tradeoff": 50
   },
   "relocationFit": [
-   "tech workers",
-   "students"
+   "technology and semiconductor workers",
+   "students and university staff",
+   "state government workers",
+   "people who tolerate long heat"
   ],
   "travelFit": [
    "live music",
-   "swimming holes"
+   "spring-fed swimming",
+   "bat watching",
+   "barbecue",
+   "spring wildflowers"
   ],
-  "whoWouldLove": "Those who embrace hot summers and mild winters.",
-  "whoMightNot": "Cool-summer seekers.",
+  "whoWouldLove": "People who want a large job market in technology, government and education, mild winters, spring-fed swimming, live music, and limestone trails that begin inside the city, and who can organise summer days around the heat.",
+  "whoMightNot": "Anyone who sleeps or works badly in heat, since nights stay near 23 °C all summer; anyone who needs inexpensive housing; and anyone unwilling to check flood maps before choosing a street.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 80,
-   "accessFriction": 18,
-   "note": "Growth in technology jobs and the university has kept housing expensive. Hospitals, everyday services and Austin-Bergstrom International Airport cover most needs. Hot summer nights in the built-up centre and flooding along Shoal, Walnut and Onion creeks are the practical climate risks.",
+   "accessFriction": 10,
+   "note": "Austin counted 961,855 people in 2020 and is served in the city by its own international airport, about 11 km southeast of downtown, and by Dell Seton Medical Center, a Level 1 trauma centre. Interstate 35 and a daily Amtrak train link it to Dallas and San Antonio. Housing is the pressure point: the city council loosened its zoning in December 2023 as prices rose, and only 41% of occupied homes were owner-occupied in the 2020 census.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts — Austin city",
-     "url": "https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045224"
+     "label": "Wikipedia — Austin, Texas (population, housing, zoning, transport)",
+     "url": "https://en.wikipedia.org/wiki/Austin,_Texas"
     },
     {
-     "label": "City of Austin — housing and planning",
-     "url": "https://www.austintexas.gov/department/housing-and-planning"
+     "label": "Wikipedia — Dell Seton Medical Center (Level 1 trauma centre)",
+     "url": "https://en.wikipedia.org/wiki/Dell_Seton_Medical_Center"
     },
     {
-     "label": "Central Texas hospitals — Ascension Seton",
-     "url": "https://healthcare.ascension.org/Locations/Texas/AUSTN/AUSTN/seton-medical-center-austin"
+     "label": "Wikipedia — Austin–Bergstrom International Airport",
+     "url": "https://en.wikipedia.org/wiki/Austin%E2%80%93Bergstrom_International_Airport"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Fredericksburg, TX",
+    "note": "About 109 km west, up on the Edwards Plateau at an elevation of about 525 m. Its 1991–2020 normals are cooler at night and drier: August nights near 21 °C against nearly 24 °C at Camp Mabry, about 42 nights a year at or below freezing against 12, and about 776 mm of precipitation against 921 mm."
+   },
+   {
+    "label": "Houston, TX",
+    "note": "About 236 km east-southeast on the flat coastal plain. Its intercontinental airport averages about 1,317 mm of precipitation a year against about 921 mm at Camp Mabry (1991–2020), but only about 7 days a year at 37.8 °C or more, against about 29."
+   },
+   {
+    "label": "Bastrop, TX",
+    "note": "About 44 km east-southeast, down the Colorado River, where the Lost Pines form the westernmost stand of the southern pine forest, a setting unlike Austin’s juniper hills or its prairie."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Austin",
+    "role": "hub",
+    "population": "961,855 (2020)",
+    "note": "State capital and seat of Travis County, with parts reaching into Hays and Williamson counties; the University of Texas and state government anchor it."
+   },
+   {
+    "name": "Round Rock",
+    "role": "town",
+    "population": "119,468 (2020)",
+    "note": "About 27 km north-northeast across the same escarpment, hills to the west and black prairie soil to the east; home of Dell’s headquarters."
+   },
+   {
+    "name": "Cedar Park",
+    "role": "town",
+    "population": "77,595 (2020)",
+    "note": "About 28 km north-northwest; a ranch and railway stop once called Running Brushy, struck by an F3 tornado on 27 May 1997."
+   },
+   {
+    "name": "Pflugerville",
+    "role": "town",
+    "population": "65,191 (2020)",
+    "note": "About 23 km north-northeast, on farmland settled by the German immigrant Henry Pfluger and his family around 1850."
+   },
+   {
+    "name": "West Lake Hills",
+    "role": "town",
+    "population": "3,444 (2020)",
+    "note": "About 7 km west-northwest in the limestone hills south of the river, incorporated in 1953."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Swim at Barton Springs Pool",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A dammed stretch of Barton Creek in Zilker Park, about 3 km west of downtown, filled by a spring that stays between about 20 and 23 °C. It closes for cleaning and after floods, so check before going."
+   },
+   {
+    "label": "Watch the bats leave Congress Avenue Bridge",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "Mexican free-tailed bats, between 750,000 and 1.5 million of them, roost under the bridge and fly out over Lady Bird Lake at dusk before wintering in Mexico."
+   },
+   {
+    "label": "Circle Lady Bird Lake on the Butler Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The Ann and Roy Butler Hike and Bike Trail makes a loop of about 16 km around the lake, completed in 2014 by a boardwalk section."
+   },
+   {
+    "label": "Climb Mount Bonnell",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "A limestone ridge beside Lake Austin, about 7 km north-northwest of downtown, that reaches an elevation of about 236 m; people have come up for the view since the 1850s."
+   },
+   {
+    "label": "See the falls at McKinney Falls State Park",
+    "kind": "nature",
+    "season": "spring",
+    "note": "About 10 km south of downtown, where Onion Creek drops over limestone ledges near its meeting with Williamson Creek; floods in 2013 and 2015 badly damaged the visitor centre."
+   },
+   {
+    "label": "Walk the Lady Bird Johnson Wildflower Center",
+    "kind": "nature",
+    "season": "spring",
+    "note": "The state botanical garden, about 15 km southwest of downtown, grows more than 900 kinds of native Texas plants on ground that joins plateau and prairie."
+   },
+   {
+    "label": "Tour the Texas State Capitol",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built from 1882 to 1888 and faced in red granite from Marble Falls, it stands about 92 m tall, higher than the United States Capitol."
+   }
+  ]
  },
  "experience": {
-  "feel": "Austin feels like the hinge between the Hill Country and the Gulf's humid plains. On the Balcones Escarpment, where limestone hills meet the coastal prairie, Gulf moisture and dry western air collide: August afternoons push toward 37°C, May and October bring the heaviest storms of a year that totals about 880 mm, and creeks can flash-flood within hours; winters are brief, with January nights near 4°C, and spring-fed Barton Springs stays cool all summer.",
+  "feel": "Heat is the main fact of the day for a third of the year. Afternoons average about 36 °C from June through August, nights stay near 23 °C, and the relief is limestone spring water at about 20 to 23 °C. Winter is mostly light-jacket weather, broken by a few raw days when an Arctic front arrives.",
   "seasons": {
-   "winter": "Short and mostly gentle, with afternoons near 18°C and nights near 5°C. Every few weeks a blue norther drops the temperature sharply within an hour or two, and the rare ice storm shuts the city down.",
-   "spring": "Bluebonnets line the Hill Country roads in March and April. By May afternoons average 31°C and the year's heaviest storms arrive, sometimes with hail and fast-rising creeks.",
-   "summer": "Long and hot. Afternoons average about 36°C from June through August, nights stay near 23°C, and the spring-fed pools along Barton Creek become the practical way to cool off.",
-   "autumn": "Heat lingers through September until the first true cold front arrives, usually in October. Afternoons settle near 28°C for the season, and October brings a second peak of heavy rain."
+   "winter": "Afternoons near 18 °C and nights near 5 °C, with about 169 mm of rain across the season. Blue northers, sudden cold fronts from the plains, bring short freezes, and every couple of years ice shuts the roads for a day or two. Juniper pollen sets off the allergy Texans call cedar fever.",
+   "spring": "Afternoons climb from about 23 °C in March to 31 °C in May, while bluebonnets and other wildflowers bloom. May is the wettest month, about 121 mm, and its thunderstorms can bring hail, damaging wind and fast-rising creeks.",
+   "summer": "Afternoons near 36 °C and nights near 23 °C, with August the hottest month at about 37 °C. An average year has a dry spell of about 41 days in it somewhere, and spring-fed pools at about 20 to 23 °C are the natural escape from the heat.",
+   "autumn": "September is still summer, near 33 °C, and November afternoons ease to about 22 °C. October brings a second rain peak, about 109 mm, and some of the worst floods, including Onion Creek on 31 October 2013 and again on 30 October 2015."
   },
-  "travelerFit": "People visit for live music, barbecue and swimming holes in the limestone creeks. March, April, October and November are the comfortable months; August is for the committed.",
-  "residentFit": "It suits tech workers, students and anyone who values a big-city job market with the Hill Country at the edge of town, and who can treat four months of serious heat as routine.",
-  "texture": "Two opposite water problems define the risk: flash floods along the Balcones Escarpment, where storms can stall, and multi-year droughts that draw down the Highland Lakes. Summer heat is the daily cost."
+  "travelerFit": "Visitors come for live music, barbecue, the bats at dusk and swimming in spring-fed pools. March, April, October and November have the easier temperatures, though South by Southwest fills the city in March and storms can interrupt spring and autumn plans.",
+  "residentFit": "It suits people who want a big university city with technology and government jobs, short winters and hill trails close by, and who can live with about 73 days a year above 35 °C, costly housing and a car for most trips.",
+  "texture": "Austin has too much water and too little of it. Storms on thin limestone soil can flood a creek within hours, yet the same city spends years watching its storage lakes fall. The choice of street matters: a creekside house, a western hill house and an eastern house on shifting clay carry different risks."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Camp Mabry",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily USW00013904 (Austin–Bergstrom airport, 11.1 km away, 31 overlapping years); no correction was needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Austin–Camp Mabry (USW00013958)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013958.csv",
+    "note": "August normal low about 23.9 °C; station elevation about 204 m."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Austin–Camp Mabry (USW00013958)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013958.csv",
+    "note": "About 12 nights a year at or below freezing, 29 days at 37.8 °C or more, 921 mm of precipitation; median last freeze 20 February."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Austin–Bergstrom airport (USW00013904)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013904.csv",
+    "note": "About 33 nights a year at or below freezing; median last freeze 12 March, first freeze 16 November."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Austin–Bergstrom airport (USW00013904)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013904.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Austin–Camp Mabry (USW00013958)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013958.csv",
+    "note": "Counts of days at 37.8 °C or more in 2011 and 2023, the February 2021 low, the record high and October 2015 rain."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Austin–Bergstrom airport (USW00013904)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013904.csv",
+    "note": "About 317 mm of rain on 30 October 2015."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fredericksburg, TX (USC00413329)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00413329.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Fredericksburg, TX (USC00413329)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00413329.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Houston Intercontinental airport (USW00012960)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012960.csv"
+   },
+   {
+    "label": "NWS Austin/San Antonio — Significant South Central Texas weather and climate events since 1899",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/wxevents/ewx-18992000.pdf"
+   },
+   {
+    "label": "NWS Austin/San Antonio — 30–31 October 2013 flash flood",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/wxevents/ewx-20131031.pdf"
+   },
+   {
+    "label": "NWS Austin/San Antonio — 30–31 October 2015 severe weather and flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/wxevents/ewx-20151031.pdf"
+   },
+   {
+    "label": "NWS Austin/San Antonio — 23–25 May 2015 tornadoes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/wxevents/ewx-20150525.pdf"
+   },
+   {
+    "label": "NWS Austin/San Antonio — February 2021 winter storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/wxevents/ewx-20210218.pdf"
+   },
+   {
+    "label": "NWS Austin/San Antonio — 21 March 2022 tornadoes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ewx/wxevent-20220321"
+   },
+   {
+    "label": "NWS Austin/San Antonio — Past weather events (28 May 2025 microburst)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ewx/wxevents"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, East Texas",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_E150_HS.png",
+    "note": "Austin shaded 9a."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "Wikipedia — Austin, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Austin,_Texas"
+   },
+   {
+    "label": "Wikipedia — Barton Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barton_Springs"
+   },
+   {
+    "label": "Wikipedia — Barton Springs Pool",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barton_Springs_Pool"
+   },
+   {
+    "label": "Wikipedia — Barton Springs salamander",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barton_Springs_salamander"
+   },
+   {
+    "label": "Wikipedia — Barton Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barton_Creek"
+   },
+   {
+    "label": "Wikipedia — Zilker Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zilker_Park"
+   },
+   {
+    "label": "Wikipedia — Edwards Plateau",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edwards_Plateau"
+   },
+   {
+    "label": "Wikipedia — Texas Hill Country",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Hill_Country"
+   },
+   {
+    "label": "Wikipedia — Texas Blackland Prairies",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Blackland_Prairies"
+   },
+   {
+    "label": "Wikipedia — July 2025 Central Texas floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/July_2025_Central_Texas_floods"
+   },
+   {
+    "label": "Wikipedia — Onion Creek (Texas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Onion_Creek_(Texas)"
+   },
+   {
+    "label": "Wikipedia — Bastrop County Complex Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bastrop_County_Complex_Fire"
+   },
+   {
+    "label": "Wikipedia — Lake Travis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Travis"
+   },
+   {
+    "label": "Wikipedia — Texas Highland Lakes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Highland_Lakes"
+   },
+   {
+    "label": "Wikipedia — Lake Austin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Austin"
+   },
+   {
+    "label": "Wikipedia — Lady Bird Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lady_Bird_Lake"
+   },
+   {
+    "label": "Wikipedia — Mount Bonnell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Bonnell"
+   },
+   {
+    "label": "Wikipedia — Ann W. Richards Congress Avenue Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ann_W._Richards_Congress_Avenue_Bridge"
+   },
+   {
+    "label": "Wikipedia — McKinney Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McKinney_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Lady Bird Johnson Wildflower Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lady_Bird_Johnson_Wildflower_Center"
+   },
+   {
+    "label": "Wikipedia — Texas State Capitol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_State_Capitol"
+   },
+   {
+    "label": "Wikipedia — Texas Archive War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Archive_War"
+   },
+   {
+    "label": "Wikipedia — Angelina Eberly",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Angelina_Eberly"
+   },
+   {
+    "label": "Wikipedia — XIT Ranch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/XIT_Ranch"
+   },
+   {
+    "label": "Wikipedia — Clarksville Historic District (Austin, Texas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clarksville_Historic_District_(Austin,_Texas)"
+   },
+   {
+    "label": "Wikipedia — Armadillo World Headquarters",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Armadillo_World_Headquarters"
+   },
+   {
+    "label": "Wikipedia — Austin City Limits",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Austin_City_Limits"
+   },
+   {
+    "label": "Wikipedia — South by Southwest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_by_Southwest"
+   },
+   {
+    "label": "Wikipedia — Keep Austin Weird",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Keep_Austin_Weird"
+   },
+   {
+    "label": "Wikipedia — Michael Dell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michael_Dell"
+   },
+   {
+    "label": "Wikipedia — Texas barbecue",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_barbecue"
+   },
+   {
+    "label": "Wikipedia — Ashe juniper (cedar fever)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juniperus_ashei"
+   },
+   {
+    "label": "Wikipedia — Texas Hill Country AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Hill_Country_AVA"
+   },
+   {
+    "label": "Wikipedia — Round Rock, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Round_Rock,_Texas"
+   },
+   {
+    "label": "Wikipedia — Cedar Park, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cedar_Park,_Texas"
+   },
+   {
+    "label": "Wikipedia — Pflugerville, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pflugerville,_Texas"
+   },
+   {
+    "label": "Wikipedia — West Lake Hills, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Lake_Hills,_Texas"
+   },
+   {
+    "label": "Wikipedia — Bastrop, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bastrop,_Texas"
+   },
+   {
+    "label": "Wikipedia — Fredericksburg, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fredericksburg,_Texas"
+   },
+   {
+    "label": "Wikipedia — Houston (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Houston"
+   },
+   {
+    "label": "KVUE — Steiner Ranch, a year after the fire (search result)",
+    "kind": "other",
+    "url": "https://kvue.com/article/news/steiner-ranch-a-year-after-the-fire/269-343609065"
+   },
+   {
+    "label": "City of Austin — Shoal Creek slope failure and trail detour (search result)",
+    "kind": "other",
+    "url": "https://www.austintexas.gov/department/shoal-creek-slope-failure-trail-detour"
+   },
+   {
+    "label": "NWS Austin/San Antonio — Drought Information Statement, 3 September 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/ewx/DGT/DGT_EWX_09032026.pdf",
+    "note": "Reservoir levels as of 2 September 2026; severe drought in parts of Travis County."
+   },
+   {
+    "label": "TCEQ — Summary of 2022–2024 fine-particle exceptional events, Travis County (search result)",
+    "kind": "other",
+    "url": "https://www.tceq.texas.gov/downloads/air-quality/air-monitoring/pm/summary_2022-2024_harrison-kleberg-travis_pm2-5_ee_4aug2025.pdf"
+   },
+   {
+    "label": "Wikipedia — Crabapple Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crabapple_Fire"
+   },
+   {
+    "label": "Texas A&M AgriLife, Travis County — Backyard fruit and nut production tips (search result)",
+    "kind": "other",
+    "url": "https://travis-tx.tamu.edu/about-2/horticulture/edible-gardens-for-austin/fruits-and-nuts-for-austin/backyard-fruit-and-nut-production-tips"
+   },
+   {
+    "label": "Wikimedia Commons — Downtown Austin Skyline, Lady Bird Lake (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Austin_Skyline_-_Lady_Bird_Lake_(54987239041).jpg"
+   },
+   {
+    "label": "Wikipedia — Balcones Fault",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Balcones_Fault"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport station 11.1 km away, where they agreed within about 0.4 °C and 1% for precipitation. Freeze, hot-day and snowfall details come from two NOAA stations for 1991–2020 or from their daily records, and are named where used. The gap between those stations is measured; its split between city warmth and cold-air drainage is not. Rain shed by limestone and lifted over the escarpment is documented, but its share of any one storm is not measured here. Hardiness zone 9a is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year, −5.5 °C. Soil pH and drainage, risk levels and scores are editorial. The Steiner Ranch fire, Shoal Creek slide, February 2024 smoke event and the AgriLife fruit list rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter nights; heavier extreme rain.",
-   "outlook2100": "Water stress in drought cycles.",
+   "outlook2050": "EPA expects Texas summers to become increasingly hot and dry and the rain on the wettest days of the year to keep increasing, which would worsen flooding. It also expects more evaporation to leave less water in rivers. No downscaled projection for Austin is used here.",
+   "outlook2100": "In its 2016 summary EPA said that in about seventy years Texas would likely have three or four times as many days above 37.8 °C, and that the longest rainless period of each year would be at least three days longer. For a city that already has about 29 such days a year at Camp Mabry, that would be a very different summer.",
    "keyShifts": [
     {
-     "variable": "Urban heat",
-     "direction": "up"
+     "variable": "Days of extreme heat",
+     "direction": "up",
+     "note": "EPA: three or four times as many days above 37.8 °C in Texas in about seventy years."
+    },
+    {
+     "variable": "Rain on the wettest days",
+     "direction": "up",
+     "note": "EPA: rain in the wettest four days of the year rose about 15% in the Great Plains over fifty years and is likely to keep increasing."
+    },
+    {
+     "variable": "River flow and stored water",
+     "direction": "down",
+     "note": "EPA expects more evaporation and less rain outside autumn to reduce average river flow."
+    },
+    {
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "In the climate record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Flash flood design is central to resilience."
+   "resilienceNote": "Buyouts have moved hundreds of homes out of the Onion Creek floodplain, and Lake Travis was built to catch floods upstream. The harder test, in the editor’s reading, is that heat, drought and growth all press on the same lakes while more intense rain presses on the same creeks."
   },
   "deepSections": [
    {
-    "id": "austin-river-corridor-and-balcones-escarpment",
-    "title": "The Balcones Escarpment and the city's heat",
+    "id": "austin-escarpment-floods",
+    "title": "Why the creeks rise so fast",
     "paragraphs": [
-     "Austin sits on the Balcones Escarpment, the line where the limestone Hill Country drops to the coastal prairie. Humid air from the Gulf is lifted along that line, and that lift is one reason storms here can stall and drop extreme rain. The city itself holds heat. Pavement and buildings keep summer nights warmer in the centre than in the hills to the west.",
-     "The two sides of town differ. West of the escarpment the ground is thin soil over limestone, with oak and juniper, cooler nights and a higher wildfire risk. East of Interstate 35 it is deep black clay prairie, flatter and more humid. The Colorado River and its lakes run between them, and the creeks that feed the river are where flash floods happen."
+     "West of the city the ground is limestone under a thin skin of soil, and the slopes are steep. Moist Gulf air pushed up over the Balcones Escarpment condenses into heavy rain, and little of it soaks in, so water runs off into creeks that pass through built-up Austin. The wider Hill Country is known as Flash Flood Alley for this reason.",
+     "The record is long. The Weather Service lists 35 deaths in floods at Austin in April 1915, ten in November 1974 and 13 on 24 May 1981. On 31 October 2013 about 230 to 250 mm of rain fell in some four hours on the Onion Creek watershed; the creek crested at about 12.2 m, five people died and more than 500 homes were damaged. In July 2025 floods killed at least nine people in Travis County, with the worst damage at Sandy Creek in the northwest.",
+     "Storms can also be very local. On 30 October 2015 the airport measured about 317 mm in one day while Camp Mabry, 17 km to the north-northwest, measured about 125 mm. Rain at your own house therefore says little about what is coming down the creek beside it, and a street’s flood history matters more than the city’s average rainfall of about 881 mm."
     ]
    },
    {
-    "id": "austin-growth-water-and-heat",
-    "title": "Water supply, flood and heat",
+    "id": "austin-two-thermometers",
+    "title": "Two stations, two kinds of night",
     "paragraphs": [
-     "Austin's water comes from the Highland Lakes on the Colorado River, managed by the Lower Colorado River Authority. In the drought of 2011, the driest year on record in Texas, the lakes fell far below normal and stayed low for years. How much more growth the lakes and the Edwards Aquifer can support is the region's long-term question.",
-     "The hazards come in more than one form. Floods on Onion Creek in 2013 and 2015 destroyed hundreds of homes, the freeze of February 2021 cut power and water for days, and the summer of 2023 brought weeks of afternoons above 38°C. When looking at a property, check its floodplain status, the wildfire risk on the western edge, and what it costs to cool."
+     "Austin has two long-running weather stations and they disagree after dark. Camp Mabry stands at about 204 m inside the built-up city; the airport lies at about 146 m on lower, open ground to the southeast. In the 1991–2020 normals their July afternoons are nearly the same, but January nights average about 5.4 °C at Camp Mabry and 3.2 °C at the airport.",
+     "For a gardener that gap is large. Camp Mabry averages about 12 nights a year at or below freezing and the airport about 33. The median last freeze is 20 February at one and 12 March at the other. City warmth is one likely cause, and cold air settling on low ground another; no source used here separates them.",
+     "Summer shows the same pattern in a smaller way, with August nights near 23.9 °C at Camp Mabry and 22.6 °C at the airport. In 2023 Camp Mabry reached 37.8 °C or more on 80 days, 45 of them in a row, and in 2011 on 90 days. A normal year, by the 1991–2020 figures, has about 29."
+    ]
+   },
+   {
+    "id": "austin-lakes-and-springs",
+    "title": "Lakes for the taps, springs for the heat",
+    "paragraphs": [
+     "Austin draws its main water supply from the Highland Lakes, a chain of reservoirs on the Colorado River. Lakes Buchanan and Travis hold the region’s reserve, and Travis, formed in 1942 behind Mansfield Dam, was also built to catch floods, so its level has ranged over nearly 30 m. In the 2010–2013 drought Travis fell to its third-lowest level on record. The Weather Service listed Travis at 95.4% full and Buchanan at 97.4% on 2 September 2026, after summer rain. Those figures move quickly, so look up the current levels.",
+     "Too much water can also stop the taps. In October 2018 floodwater from the Llano River carried so much silt into the lakes that the city told everyone to boil water from the 22nd to the 29th, because its treatment plants could not clear it fast enough. The February 2021 freeze burst pipes and brought another boil notice.",
+     "Barton Springs belongs to a separate system. Rain and creek water sink into fractured limestone southwest of the city, travel underground and rise in Zilker Park. The water stays between about 20 and 23 °C, and it shelters the endangered Barton Springs salamander, also known from other sites in Travis and Hays counties. Fear of polluted runoff led to the Save Our Springs initiative of 1992, which limited building in the watershed."
     ]
    }
   ]
  },
  "history": {
-  "why": "Austin sits on the Balcones Escarpment, where Edwards Plateau limestone and Hill Country relief meet Gulf moisture moving inland. The Colorado River corridor adds local humidity and flood routes; urban growth has raised nocturnal temperatures so that nights no longer reset as they did in a smaller town. Drylines and Gulf fetches collide here, which is why summers are both hot and stormy rather than merely one or the other. It is not coastal Texas and not dry west Texas. It is the hinge, with a strengthening heat island on top.",
-  "immersive": "Summer in Austin is a long argument between plateau dryness and Gulf steam. Afternoons commonly near 36 °C, nights that stay sticky, and a sky that builds towers over the hills when a dryline or front arrives. Barton Springs stays in the low 20s °C because it is aquifer water, not lake surface, which is why a swim can feel like a climate change in one body. Winter is brief and bright, then a rare Arctic plunge ices live oaks and pipes. Creeks rise fast on limestone. You smell cedar after rain and exhaust on I-35. The city feels youthful and overheated at once: music on a patio, heat stored in pavement, and a river that still organizes who floods.",
-  "feel": "Austin feels like a Texas city that marches to its own beat. It sits where the green, rocky Hill Country meets the flat coastal plains, with springs, lakes and limestone cliffs on its western edge and a river running through its heart. The climate is hot and humid for much of the year, with long, sultry summers and short, mild winters, broken by violent spring storms and sudden flash floods. Live music, tacos and the evening flight of a million bats are part of the rhythm.",
+  "why": "Austin sits where the limestone Edwards Plateau drops to the coastal plain along the Balcones Escarpment. Moist Gulf air rises over that edge and can release heavy rain, steep rock with little soil sends it quickly into the creeks, and the remainder sinks into the aquifer that feeds Barton Springs. Wind from the Gulf brings humid days; wind from the west brings dry air from the Chihuahuan Desert, so humidity can swing from one week to the next. Summer afternoons average about 36 °C and nights near 23 °C. In winter, Arctic air crosses the plains to the north and arrives as sudden blue northers.",
+  "immersive": "Summer in Austin begins before the calendar says so and stays through September. Afternoons average about 36 °C, nights hold near 23 °C, and a normal August day reaches about 37 °C. Barton Springs is the answer the limestone gives: water that has travelled underground and comes up at no more than about 23 °C in the hottest week of the year. Winter is brief, near 18 °C by day and 5 °C by night, until an Arctic front freezes the pipes, as in February 2021. In May and October storms build along the escarpment and the creeks rise quickly. Between the extremes come mild afternoons, wildflowers in spring and bats over the lake at dusk.",
+  "feel": "Austin is a government and university town that grew into a technology city without losing its springs. Limestone hills rise on its western side, clay prairie spreads to the east, and the dammed Colorado River runs through the middle. Summers are long and hot, winters short and mild, and both are interrupted: by thunderstorms and flash floods in spring and autumn, by sudden freezes in winter. On summer evenings people gather by the river to watch the bats leave the Congress Avenue Bridge.",
   "seasons": {
-   "winter": "Short, mild and changeable — afternoons near 18°C, nights around 5°C, and blue northers that can drop the temperature sharply for a day or two. Freezes come a few times a winter, and rare ice storms or snow can paralyse the city, as in February 2021. Many days are sunny and pleasant enough for patios.",
-   "spring": "Beautiful and stormy — afternoons warming from about 23°C in March to 31°C by late May, bluebonnets and other wildflowers carpeting the roadsides in March and April, and powerful thunderstorms that can bring hail and flash floods. The South by Southwest festival fills the city in March.",
-   "summer": "Long, hot and humid — afternoons near 36°C and often above 38°C, nights barely falling below 23°C, and heat that lasts from June into September. Barton Springs pool, fed by cool spring water, and the lakes are the escapes, and at dusk crowds gather on the Congress Avenue Bridge to watch the bats emerge.",
-   "autumn": "Warm and slowly cooling — September is still hot, but by November afternoons ease to about 23°C, and the city enjoys some of its most pleasant weather. Autumn is also the season of heavy rains from Gulf storms, which can bring dangerous floods."
+   "winter": "Short and changeable, with afternoons near 18 °C and nights around 5 °C. Blue northers drop the temperature fast. Snow is rare, averaging under 1 cm a year at Camp Mabry (1991–2020), but about 16 cm fell on 14 and 15 February 2021.",
+   "spring": "Warm and stormy. Afternoons rise from about 23 °C in March to 31 °C in May, bluebonnets bloom, and thunderstorms can bring hail and floods. South by Southwest takes over venues around downtown in March.",
+   "summer": "Afternoons near 36 °C, nights near 23 °C, and about 128 nights a year that never fall below 20 °C, most of them in this season. The lakes and spring-fed pools are the places to cool off; the bats leave the bridge at dusk.",
+   "autumn": "September still averages about 33 °C in the afternoon. By November it is about 22 °C and pleasant. October is the second-wettest month, about 109 mm, and heavy storms then have caused serious floods."
   },
-  "travelerFit": "Visitors come for live music on Sixth Street and South Congress, the South by Southwest festival, barbecue and tacos, swimming at Barton Springs, and the bats emerging from the Congress Avenue Bridge on summer evenings.",
+  "travelerFit": "Visitors come for live music, South by Southwest in March, Central Texas barbecue cooked over post oak or pecan, a swim at Barton Springs, and the bats that leave the Congress Avenue Bridge on summer evenings.",
   "contrasts": [
    {
-    "label": "Fredericksburg & the Hill Country (≈110 km W, ≈350 m higher)",
-    "note": "Up on the Edwards Plateau, the air is drier, nights are cooler, and winter frosts are more frequent."
+    "label": "Fredericksburg & the Hill Country (≈109 km W, ≈375 m higher)",
+    "note": "Up on the Edwards Plateau nights are cooler and frost is far more frequent: about 42 nights a year at or below freezing in the 1991–2020 normals, against about 12 at Camp Mabry."
    },
    {
-    "label": "Houston (≈240 km E)",
-    "note": "On the coastal plain, the air is more humid and the summer nights stickier, with more rain and a greater hurricane risk."
+    "label": "Houston (≈236 km ESE)",
+    "note": "On the flat coastal plain it is much wetter, about 1,317 mm a year at the intercontinental airport (1991–2020), with fewer days of extreme heat and direct exposure to Gulf hurricanes such as Harvey in 2017."
    }
   ],
   "history": [
-   "On 30 December 1842, a group of men sent by President Sam Houston of the Republic of Texas quietly began loading the government's archives onto wagons in Austin. Houston, who had always hated the frontier capital, wanted to move the government to his own namesake city. The people of Austin were determined to stop him, because they knew that whoever held the archives held the capital. A boarding-house keeper named Angelina Eberly saw what was happening and fired a cannon at the men, blowing a hole in the General Land Office building. The townspeople chased the wagons and recovered the archives. The Archive War, as it was called, kept Austin the capital, and a statue of Eberly firing her cannon now stands downtown.",
-   "Long before Texas became a republic, the Tonkawa, Lipan Apache and Comanche hunted along the Colorado River and drank from the springs at the foot of the Balcones Escarpment. In 1839 the Republic of Texas chose a tiny settlement called Waterloo as the site of its new capital and renamed it Austin, after Stephen F. Austin, the father of Texas. The city was laid out on a grid between two creeks. In 1888 a new capitol building was completed, built of pink granite and paid for by trading three million acres of land in the Panhandle to the builders; it is taller than the US Capitol in Washington.",
-   "The University of Texas opened in 1883, and Austin grew as a government and university town. In the 1970s it became a magnet for musicians, as Willie Nelson and other country rebels played at the Armadillo World Headquarters and the television show Austin City Limits began broadcasting in 1974. In 1984 a university student named Michael Dell started a computer company in his dorm room, and Austin became a tech hub. Its population has exploded since the 1990s, bringing traffic, high housing costs and fears that the city is losing the weirdness that made it famous."
+   "On the morning of 30 December 1842 a small party sent by Sam Houston, president of the Republic of Texas, was loading the national archives onto wagons in Austin. Houston wanted the government away from a frontier capital he opposed, and had ordered the papers taken to Washington-on-the-Brazos. Angelina Eberly, who kept a boarding house nearby, saw the men, went to a small cannon on Congress Avenue and fired it toward the General Land Office. No one was hurt. Townspeople chased the wagons north, and the next day the records were back in Austin. The episode is known as the Archive War, and a bronze statue of Eberly stands near the spot.",
+   "People have lived in this area since at least 9200 BC. Descendants of the Coahuiltecan peoples count Barton Springs among the four springs of their creation story, and when a Spanish expedition reached the Colorado River near here in 1709 it met Yojuan, Simomo and Tusonibi people. In 1839 the Republic chose the river site, briefly called Waterloo, as its capital and renamed it for Stephen F. Austin. Edwin Waller laid out a grid between Shoal Creek and what became Waller Creek. In 1860, 38% of the people of Travis County were enslaved. After emancipation freed families founded their own communities, among them Clarksville, begun by Charles Clark in 1871.",
+   "The railway came in 1871, the University of Texas held its first classes in 1883 and the present Capitol opened in 1888. A granite dam on the Colorado collapsed in the flood of 7 April 1900, and lasting flood control came only with the dams of the 1930s and 1940s. Segregation shaped the city as well: after 1935 most housing deeds barred African Americans from the land they covered. Electronics firms arrived in the 1960s, and in 1984 a student named Michael Dell registered a computer business. The city passed 790,000 people in 2010 and 961,000 in 2020."
   ],
-  "deepTitle": "Capital of weird",
+  "deepTitle": "Bats, springs, granite",
   "deep": [
-   "Every evening from spring to autumn, about 1.5 million Mexican free-tailed bats emerge from crevices under the Congress Avenue Bridge, forming a dark ribbon across the sky as they head out to feed on insects. The bats moved in after the bridge was rebuilt in 1980, and at first residents feared them, but they have become one of Austin's most popular attractions; it is the largest urban bat colony in North America.",
-   "Barton Springs, a natural spring-fed pool in Zilker Park, stays at about 20°C all year. It was sacred to Native peoples and became a municipal swimming pool in 1918. Its waters are home to the Barton Springs salamander, an endangered species found nowhere else, and battles over development that might pollute the springs have shaped Austin's politics for decades.",
-   "The Texas Capitol was built by convicts and stonemasons, including Scottish granite cutters brought over to work the stone. The builders were paid with land in the Texas Panhandle, which became the XIT Ranch, once the largest cattle ranch in the world under a single fence. The capitol's dome rises higher than the US Capitol's, a fact Texans like to point out.",
-   "South by Southwest, which began in 1987 as a small music conference, has grown into one of the world's largest festivals of music, film and technology. Austin City Limits, the longest-running music programme in American television history, has featured performers from Willie Nelson to Radiohead. The city's unofficial slogan, Keep Austin Weird, was coined in 2000 to support local businesses."
+   "Mexican free-tailed bats roost in the gaps beneath the deck of the Congress Avenue Bridge, which opened in 1910 and was rehabilitated in 1980. In the mid-1980s they were widely disliked and at risk of extermination. Merlin Tuttle, founder of Bat Conservation International, moved his organisation to Austin in 1986 and campaigned to show that the animals were not a threat. The colony, between 750,000 and 1.5 million bats each summer, is described as the largest urban bat colony in the world. It is a maternity colony: females raise their young under the road, then the bats winter in Mexico.",
+   "William Barton settled by the springs in 1837 and named three of them for his daughters, Parthenia, Eliza and Zenobia. Andrew Jackson Zilker, who used the cold water in his ice business, passed the land to the city in stages between 1917 and 1931, and the proceeds went into a trust for the public schools. The springs later changed local politics. When building in the watershed threatened the water, residents won the Save Our Springs initiative of 1992.",
+   "The Capitol was paid for in land. The builders, a Chicago syndicate led by the Farwell brothers, received more than 12,000 square kilometres of the Texas Panhandle, which became the XIT Ranch. Local limestone turned out to stain with rust, so the walls were faced in red granite given by the owners of Granite Mountain near Marble Falls. Convicts and migrant workers did much of the building, and 86 granite cutters came from Scotland.",
+   "In the 1970s the Armadillo World Headquarters, a music hall in an old National Guard armory, brought country and rock audiences into one room, with Willie Nelson among the acts. The pilot of the television series Austin City Limits, filmed on 17 October 1974, also starred Nelson. South by Southwest began in 1987 with 700 registrants. In 2000 Red Wassenich used the phrase “Keep Austin Weird” while pledging to a radio show, and local businesses made it their slogan."
   ]
  },
  "hero": {
   "file": "Downtown Austin Skyline - Lady Bird Lake (54987239041).jpg",
-  "alt": "Austin skyline across Lady Bird Lake"
+  "alt": "Downtown Austin skyline seen across Lady Bird Lake, December 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June–August afternoons about 36 °C, nights about 23 °C; winter about 18 and 5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 35.7, meanLowC 22.9; winter meanHighC 18.2, meanLowC 5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 73 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 73.1; nightsAbove20C 127.6; frostDays 18.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / experience.seasons",
+    "claim": "About 881 mm a year, May about 121 mm and October about 109 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 881.2; May 120.6; October 108.5; winter 168.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 278 frost-free days; coldest night of an average year −5.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 278; coldestNightOfAnAverageYearC -5.5; longestDrySpellDays 41.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Summer afternoons about 0.3 °C warmer in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3 (June–August highs)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 17.2, lowC 3.9; August highC 36.8; driest month precipMm 46",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Camp Mabry about 12 freezing nights a year, 29 days at 37.8 °C or more, 921 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013958.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 11.9; ANN-TMAX-AVGNDS-GRTH100 28.7; ANN-PRCP-NORMAL 36.25",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport about 33 freezing nights; median last freeze 12 March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013904.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 33.0; ANN-TMIN-PRBLST-T32FP50 03/12; ANN-TMIN-PRBFST-T32FP50 11/16",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January nights 5.4 °C at Camp Mabry; August nights 23.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013958.csv",
+    "quote": "MLY-TMIN-NORMAL 01 41.8; 07 75.0; 08 75.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January nights 3.2 °C and August nights 22.6 °C at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013904.csv",
+    "quote": "MLY-TMIN-NORMAL 01 37.7; 07 73.0; 08 72.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "90 days at 37.8 °C or more in 2011, 80 in 2023, 45 in a row to 21 August; record 44.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013958.csv",
+    "quote": "TMAX of 378 or more counted: 2011 = 90, 2023 = 80; TMAX 444 on 2000-09-05 and 2011-08-28",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Camp Mabry −13.8 °C on 16 February 2021; about 16 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013958.csv",
+    "quote": "2021-02-16 TMIN -138; SNOW 25 on 2021-02-14 and 137 on 2021-02-15",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 317 mm at the airport on 30 October 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013904.csv",
+    "quote": "2015-10-30 PRCP 3172 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Fredericksburg about 42 freezing nights and 776 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00413329.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 42.2; ANN-PRCP-NORMAL 30.56",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Houston Intercontinental about 1,317 mm and 7 days at 37.8 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012960.csv",
+    "quote": "ANN-PRCP-NORMAL 51.84; ANN-TMAX-AVGNDS-GRTH100 7.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct / history.why",
+    "claim": "Gulf air pushed up over the Balcones Escarpment produces heavy rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/July_2025_Central_Texas_floods",
+    "quote": "warm moist air from the Gulf, pushed up over the Balcones Escarpment, condenses and dumps water",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "At least nine deaths in Travis County in July 2025; Sandy Creek worst hit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/July_2025_Central_Texas_floods",
+    "quote": "A total of 9 people died in Travis County",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Onion Creek flood of 31 October 2013: five deaths, more than 500 homes damaged, buyouts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onion_Creek_(Texas)",
+    "quote": "In the end, five people died and more than 500 homes were damaged by flood waters.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Memorial Day flood of 24 May 1981 killed 13",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/wxevents/ewx-18992000.pdf",
+    "quote": "May 24, 1981 - Austin, Texas Memorial Day Flood.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "35 deaths in April 1915 and ten in November 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/wxevents/ewx-18992000.pdf",
+    "quote": "Devastating and deadly floods strike Austin, Texas with 35 fatalities.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "4 May 1922 tornadoes killed 13",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/wxevents/ewx-18992000.pdf",
+    "quote": "May 4, 1922 - Tornado strikes Austin",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF1 tornado crossed Interstate 35 near Braker Lane on 23 May 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/wxevents/ewx-20150525.pdf",
+    "quote": "Austin Tornado Near Braker Lane (Travis County)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Round Rock to Granger tornado, 21 March 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ewx/wxevent-20220321",
+    "quote": "the Round Rock/Granger tornado was the longest lived twister of the March 21 event",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Microburst on 28 May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ewx/wxevents",
+    "quote": "2025 May 28 Austin Microburst",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Driest water year on record at both stations, 2010–2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "had the least rainfall of a water year on record, receiving less than a third of normal precipitation",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought / profile.deepSections[2]",
+    "claim": "Lakes Travis 95.4% and Buchanan 97.4% full on 2 September 2026; severe drought in part of Travis County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/DGT/DGT_EWX_09032026.pdf",
+    "quote": "D2 (Severe Drought): Covers portions of Travis and Bastrop Counties.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lake Travis fell to its third-lowest level in the 2010–13 drought",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Travis",
+    "quote": "levels went as low as 618 feet, making it the third lowest level ever",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "An estimated 40% of Austin Energy homes without power at the peak in February 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "at the peak of the blackouts an estimated 40% of Austin Energy homes were without power",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Citywide boil-water notice, 22–29 October 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "From October 22 to October 29, 2018, the City of Austin issued a mandatory citywide boil-water advisory",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Bastrop fire began 4 September 2011 and destroyed 1,696 structures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bastrop_County_Complex_Fire",
+    "quote": "destroying 1,696 structures and causing an estimated $350 million in insured property damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "About 23 homes destroyed at Steiner Ranch in September 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://kvue.com/article/news/steiner-ranch-a-year-after-the-fire/269-343609065",
+    "quote": "23 homes were destroyed in the Steiner Ranch area",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Shoal Creek slope failure of May 2018 sheared off four back gardens",
+    "verdict": "supported",
+    "sourceUrl": "https://www.austintexas.gov/department/shoal-creek-slope-failure-trail-detour",
+    "quote": "The backyards of four homes in the Pemberton Heights neighborhood were sheared off",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke event of 27 February 2024 in Travis County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tceq.texas.gov/downloads/air-quality/air-monitoring/pm/summary_2022-2024_harrison-kleberg-travis_pm2-5_ee_4aug2025.pdf",
+    "quote": "February 27, 2024 Travis Smoke from fires in Mexico/Central America",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Crabapple Fire smoke, March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crabapple_Fire",
+    "quote": "Smoke from the fire affected air quality in surrounding communities",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Shallow gravelly clay loams in the west, deep loams and clays in the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "The soils of Austin range from shallow, gravelly clay loams over limestone in the western outskirts",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA zone 9a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_E150_HS.png",
+    "quote": "Map legend: 9a, -6.7 to -3.9 °C; Austin star lies in the 9a shade",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Barton Springs Pool stays between about 20 and 23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Barton_Springs_Pool",
+    "quote": "its temperature hovers between about 68 °F (20 °C) and 74 °F (23 °C) year-round",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1] / history.deep[0]",
+    "claim": "750,000 to 1.5 million Mexican free-tailed bats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ann_W._Richards_Congress_Avenue_Bridge",
+    "quote": "between 750,000 and 1.5 million bats reside underneath the bridge each summer",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Mount Bonnell about 236 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Bonnell",
+    "quote": "with the elevation at its peak about 775 feet (236 m) above mean sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Dell Seton is a Level 1 trauma centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dell_Seton_Medical_Center",
+    "quote": "the region's only adult Level 1 Trauma Center serving 11 counties in Central Texas",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "41% owner-occupied; zoning loosened December 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "Among occupied housing units, 41.2% were owner-occupied and 58.8% were renter-occupied.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Three or four times as many days above 37.8 °C in about seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Texas is likely to have three or four times as many days per year above 100°F as it has today",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Archive War, 30 December 1842",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Archive_War",
+    "quote": "Smith led over 20 men and 3 wagons into Austin the morning of December 30, 1842.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "38% of Travis County people enslaved in 1860",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "In 1860, 38% of Travis County residents were slaves.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Clarksville founded 1871 by Charles Clark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clarksville_Historic_District_(Austin,_Texas)",
+    "quote": "Founded by freedman Charles Clark in 1871",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Granite dam lost on 7 April 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "quote": "The first dam washed away in a flood on April 7, 1900.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Zilker sold the land in 1917, 1923 and 1931; proceeds to a schools trust",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zilker_Park",
+    "quote": "Zilker sold his land to the City of Austin in a series of sales in 1917, 1923 and 1931",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1] / profile.deepSections[2]",
+    "claim": "Save Our Springs initiative of 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Barton_Creek",
+    "quote": "spurred passage of the Save Our Springs Citizens' Initiative of 1992, which severely limited construction",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Capitol paid for with Panhandle land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_State_Capitol",
+    "quote": "were paid with more than three million acres (12,000 km2) of public land in the Texas Panhandle",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Austin City Limits pilot, 17 October 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Austin_City_Limits",
+    "quote": "The pilot was shot on October 17, 1974, and starred Willie Nelson.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Costliest hailstorm in Austin’s history, 25 March 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ewx/wxevents/ewx-18992000.pdf",
+    "quote": "March 25, 2009 - The costliest hailstorm in Austin history occurred during the evening rush",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Bats, springs, granite, song",
+    "now": "Bats, springs, granite",
+    "why": "The label limit is 22 characters."
+   },
+   {
+    "field": "place.summaryShort / place.summaryImmersive / experience / history.immersive / profile.deepSections[2]",
+    "was": "Barton Springs water “near 20 °C”",
+    "now": "Between about 20 and 23 °C",
+    "why": "The source gives a range of 20 to 23 °C, and the profile stated that range elsewhere."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Lakes at about 46% in August 2023, recovered in July 2025",
+    "now": "Lake levels and drought status on 2–3 September 2026 from the Weather Service, plus the 2010–2013 low",
+    "why": "The old water figures rested on a search snippet; the replacement comes from pages opened."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Lake Travis completed in 1942",
+    "now": "Lake Travis formed in 1942",
+    "why": "The source dates the reservoir, not the dam, to 1942; another page dates the dam to 1941."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "2025 Fredericksburg fire smoke reached toward the region, from a news snippet",
+    "now": "The Crabapple Fire affected air quality in surrounding communities",
+    "why": "Reworded to what the opened page says."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Townspeople brought the records home",
+    "now": "The next day the records were back in Austin",
+    "why": "The source says it is uncertain which side brought them back."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Hail and damaging wind come with spring storms",
+    "now": "The costliest hailstorm in Austin’s history was on 25 March 2009",
+    "why": "An unsourced general sentence replaced with a dated event from the Weather Service list."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Dams turn the river into three lakes within the city limits, Travis, Austin and Lady Bird.",
+    "now": "Dams turn the river into a chain of lakes: Lady Bird Lake and Lake Austin in the city, and Lake Travis, whose lower end reaches the city limits.",
+    "why": "The Austin article places only the foot of Lake Travis within the city limits."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "A limestone ridge about 7 km north-northwest of downtown, rising to about 236 m above Lake Austin, and a picnic lookout since the 1850s.",
+    "now": "A limestone ridge beside Lake Austin, about 7 km north-northwest of downtown, that reaches an elevation of about 236 m; people have come up for the view since the 1850s.",
+    "why": "The 236 m is the height above sea level, not above the lake."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "limestone-karst, urban-heat-contrast, mild-winter-foothills",
+    "now": "limestone-karst, urban-heat-contrast",
+    "why": "The city lies at the edge of a plateau, not in foothills, and its winters are broken by hard freezes such as February 2021."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Heavy rain in July 2025 largely refilled the two storage lakes",
+    "why": "A water-supply fact with only snippet support; later reports put the full refill in 2026."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "AgriLife warns that heavy clay and limited winter chill narrow the choice of varieties",
+    "why": "The warning about clay could not be found again."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The western hills carry most of the wildfire risk",
+    "why": "No source opened ranks the risk by district."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "Census QuickFacts page",
+    "why": "The page refused the request and nothing in the text rests on it."
+   }
+  ]
  }
 }

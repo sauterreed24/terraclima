@@ -11,22 +11,20 @@
   "lat": 47.6588,
   "lon": -117.426,
   "elevationM": 562,
-  "reliefContext": "Spokane River valley on the Columbia Plateau east of the Cascades; lee of the range with occasional chinook intrusions.",
-  "biome": "Ponderosa pine–steppe transition",
-  "koppen": "Dsb",
+  "reliefContext": "Spokane sits at about 562 m where the Spokane River leaves its broad valley and drops over basalt ledges downtown. The basalt plains of the Columbia Plateau and its Channeled Scablands lie to the west and southwest, the Palouse hills to the south, the Selkirk Mountains to the northeast, and the Coeur d’Alene Mountains rise about 40 km to the east in Idaho. Within the city limits the land runs from about 490 m on the river to about 790 m.",
+  "biome": "Transition from dry Columbia Basin grassland and scabland to ponderosa pine and Douglas-fir forest",
+  "koppen": "Dsa",
   "archetypes": [
-   "chinook-corridor",
-   "river-valley-moderation",
+   "rain-shadow-sanctuary",
    "piedmont-transition"
   ],
   "drivers": [
-   "chinook-foehn",
-   "river-moderation",
+   "rain-shadow",
    "continentality"
   ],
-  "summaryShort": "Inland Northwest hub where Cascade rain shadow meets occasional warm downslope winds — four sharp seasons and dry summer afternoons.",
-  "summaryImmersive": "Spokane lies at about 560 m on the Spokane River in eastern Washington, where the dry Columbia Basin meets the pine-covered foothills of the Rockies. The Cascades take most of the Pacific rain, and the city gets about 440 mm of precipitation a year, roughly half of Seattle's. Summer is dry and sunny, with afternoons near 29°C and cool nights near 12°C. Winter is cold and often grey, with afternoons near 4°C, nights near −3°C and about 135 cm of snow. Most of the year's moisture arrives between November and January. Wildfire smoke in August and September is the main drawback.",
-  "whyDistinct": "Mid-latitude interior position + rain-shadow dryness + episodic chinook warming produces larger winter temperature swings than coastal Washington at the same latitude.",
+  "summaryShort": "Eastern Washington’s hub, where dry basin grassland turns to pine forest: snowy grey winters, nearly rainless summers, and a wildfire edge that reached the city itself in 2026.",
+  "summaryImmersive": "In May the Spokane River runs high with Idaho snowmelt and drops over basalt ledges in the middle of downtown. By July the hills have gone dry. The Cascades take most of the Pacific’s rain, so Spokane gets about 435 mm of precipitation a year, and only about 8 mm of it in July. Summer afternoons average near 29 °C and nights near 13 °C. Winter is the opposite: grey, foggy and close to freezing, with about 115 cm of snowfall a year at the airport. The city sits where grassland meets ponderosa pine, and that edge burns. On 1 August 2026 wind drove three fires into and around Spokane; early counts put the loss at more than 800 homes and other buildings, and some 65,000 people were told to leave. Anyone weighing the lakes, hospitals and four seasons here has to weigh that too.",
+  "whyDistinct": "Two boundaries cross at Spokane. The first is rain: air that has crossed the Cascades arrives dry, then starts to give up more moisture as the land climbs toward the Rockies. The 1991–2020 normals run from about 418 mm a year at the airport on the plateau to about 441 mm at Felts Field in the valley and about 644 mm at Coeur d’Alene, roughly 55 km east of the airport. The second is vegetation, the change from basin grassland to pine forest that follows the rain. Distance from the ocean adds the wide seasonal range, from afternoons near 3 °C in January to 31 °C in July. The result is a city dry enough for grass fires and wet enough for forest at its back fence.",
   "climate": {
    "tempHighC": [
     1,
@@ -71,81 +69,98 @@
     65
    ],
    "snowCm": [
-    35,
-    25,
-    15,
-    5,
+    31.2,
+    19.8,
+    9.9,
+    1.8,
+    0.3,
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    20,
-    35
+    0.3,
+    1.3,
+    15.7,
+    35.1
    ],
    "annualPrecipMm": 530,
    "frostFreeDays": 165,
-   "hardinessZone": "6b"
+   "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Loess and glacial outwash over basalt",
+   "texture": "Gravelly glacial outwash topped with loess and volcanic ash on the valley floor; loess over basalt on the higher ground toward the Palouse",
    "drainage": "good",
    "phRange": [
     6,
     7.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The valley floor is gravel, cobbles and boulders left by the Ice Age Missoula Floods. The Garrison series, mapped on outwash terraces in eastern Washington and northern Idaho, is very deep and somewhat excessively drained, with loess and volcanic ash in its upper part, so valley gardens dry out fast. South of the city the soils pass into the deep loess of the Palouse, and bare basalt breaks through on the scablands and the South Hill. No published pH range was found: 6.0–7.4 is an editor’s estimate, and a soil test should settle any lot."
   },
   "growability": {
    "score": 68,
-   "hardinessZone": "6b",
+   "hardinessZone": "7a",
    "growsWell": [
     "Apples",
     "Cherries",
-    "Cool greens",
+    "Peaches, apricots and pears on farms such as Green Bluff",
+    "Strawberries and raspberries",
+    "Potatoes, carrots and cabbages",
+    "Pumpkins",
     "Lilacs"
    ],
    "tricky": [
-    "Citrus"
-   ]
+    "Citrus outdoors, with a coldest night near −17 °C in an average year",
+    "Anything unwatered on valley gravel through a dry spell that averages about 39 days",
+    "Tender crops set out before mid-May: the airport’s median last freeze is 26 April, so half of all years have one later"
+   ],
+   "orchard": "Green Bluff, a farming plateau about 22 km northeast of downtown at an elevation of about 704 m, grows apples, cherries, peaches, apricots, pears and berries and is known for dryland farming. It sits above the prairie to its south, and cold air tends to drain off ground like that on still spring nights, though no measurement of the effect there was found.",
+   "homeGarden": "The corrected record gives about 170 frost-free days and roughly 1,370 growing degree days (base 10 °C), enough for potatoes, brassicas, beans, squash and early tomatoes, but short on heat for long-season melons. The 2023 USDA map puts the river valley in zone 7a and the plateau to the west and south in 6b. Summer rain will not carry a garden: June to August brings about 51 mm in all, and the city restricts lawn watering in summer."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 1 August 2026 the Old Trails, Fairview and Autumn Lane fires burned about 4,200 ha in and around the city, damaged or destroyed an estimated 800 or more structures and forced some 65,000 people out. The Upriver Fire of June 2026 killed one person just outside the city, and the Gray Fire of 18 August 2023 destroyed about 260 structures at Medical Lake, 22 km west-southwest, and killed one person."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Latah (Hangman) Creek reached its highest recorded flow at Spokane on 1 January 1997, and the Spokane River went above flood stage from 20 May to 5 June 2008 on snowmelt. Low ground along the creek and the rivers is the part to check before buying or renting."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Washington was under a statewide drought emergency in 2026 because of poor snowpack, and the Weather Service listed severe drought over about 40% of its Spokane area on 6 August. The city reported that low flow in the Spokane River had triggered its Level 2 watering limits in July 2025, the third year running."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 11 days a year above 35 °C. The airport reached 42.8 °C on 29 June 2021, its hottest day on record, and reached 37.8 °C on 21 days in 2021–2024, though on none in 2025 or 2026, against a 1991–2020 normal of one day a year."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −17 °C in the corrected record. The airport fell to −23.2 °C on 13 January 2024, and its record low is −31.7 °C, on 30 December 1968."
    },
    "smoke": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The air quality index peaked at 511 on the morning of 20 August 2023, the worst air in the United States that day. In 2017 local records counted 18 days in the unhealthy range, 16 of them in August and September, and four days in September 2020 averaged hazardous."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Wind is the main storm hazard: a gust of 114 km/h hit the airport in the storm of 17 November 2015, and one of about 121 km/h was logged on 17 December 2025. The airport measured about 49 cm of snow in 24 hours on 17–18 December 2008, and an ice storm on 19 November 1996 cut power for days."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is on flat gravel or basalt. The exception is the lower Latah Creek valley, where the creek has cut through flood deposits and left steep, unstable gravel slopes; in July 1991 a storm set off a mudslide at Sunset Hill."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, about 370 km from Seattle and at an elevation of about 562 m; there is no coastal exposure."
    }
   },
   "scores": {
@@ -158,102 +173,1067 @@
   },
   "relocationFit": [
    "families",
+   "regional medical hub",
+   "four distinct seasons",
    "remote workers"
   ],
   "travelFit": [
-   "Riverfront Park",
-   "ski within 2 hrs"
+   "Riverfront Park and the falls",
+   "Spokane River Centennial Trail",
+   "skiing at Mount Spokane",
+   "Channeled Scablands wetlands"
   ],
-  "whoWouldLove": "Those wanting dry-summer four-season life without Seattle gloom.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "People who want a full-service city with real winters and dry summers, a river and pine woods in town, ski slopes within about 40 km and Idaho’s big lakes just beyond, without living on the coast.",
+  "whoMightNot": "Anyone with lung or heart trouble who cannot leave in a smoky August, anyone uneasy about living near grass and pine after the 2026 fires, and anyone who finds a grey, foggy winter hard to sit through.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 18,
+   "costPressure": 47,
+   "accessFriction": 14,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Spokane",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Spokane, Washington (health care, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/Spokane,_Washington"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Spokane International Airport (2024 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Spokane_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Providence Sacred Heart Medical Center and Children’s Hospital",
+     "url": "https://en.wikipedia.org/wiki/Providence_Sacred_Heart_Medical_Center_and_Children%27s_Hospital"
     }
-   ]
-  }
+   ],
+   "note": "Spokane had 228,989 people in 2020 and is the hospital and shopping centre for the Inland Northwest: Providence Sacred Heart alone has 648 beds, and four of the area’s six major hospitals are full-service. Spokane International Airport, about 9 km west-southwest, handled 4,264,875 passengers in 2024 with nonstop flights to more than 20 destinations. Interstate 90 and Amtrak’s Empire Builder also serve the city. Seattle is a mountain-pass drive away. The Census Bureau’s American Community Survey for 2020–2024 puts the city’s median home value at about 5.2 times median household income, a period before the loss of housing in the August 2026 fires."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Coeur d’Alene, ID",
+    "note": "About 49 km east on its lake, at an elevation of about 685 m: the 1991–2020 normals give about 644 mm of precipitation a year against 441 mm at Spokane’s Felts Field, with July afternoons near 28 °C rather than 31 °C and similar winters."
+   },
+   {
+    "placeId": "lewiston-id",
+    "label": "Lewiston, ID",
+    "note": "About 142 km south-southeast and roughly 335 m lower in the Snake River canyon: the same climate grid gives about 322 mm of precipitation, 198 frost-free days and 32 days a year above 35 °C, against 435 mm, 170 and 11 in Spokane."
+   },
+   {
+    "label": "Mount Spokane",
+    "note": "About 38 km northeast, rising to an elevation of about 1,794 m. The state park around it reports about 7.6 m of snowfall a year, against about 1.2 m at Spokane’s airport."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Spokane",
+    "role": "hub",
+    "population": "228,989 (2020)",
+    "note": "County seat, second-largest city in Washington, and the medical, rail and retail centre of the Inland Northwest."
+   },
+   {
+    "name": "Spokane Valley",
+    "role": "town",
+    "population": "102,976 (2020)",
+    "note": "About 13 km east along the river; farms and orchards irrigated from 1895, then postwar suburbs, incorporated as a city in 2003."
+   },
+   {
+    "name": "Cheney",
+    "role": "town",
+    "population": "13,255 (2020)",
+    "note": "About 22 km south-southwest at an elevation of about 717 m; home of Eastern Washington University."
+   },
+   {
+    "name": "Liberty Lake",
+    "role": "town",
+    "population": "12,003 (2020)",
+    "note": "About 24 km east, close to the Idaho line, a suburb of Spokane and a bedroom community for Coeur d’Alene."
+   },
+   {
+    "name": "Medical Lake",
+    "role": "town",
+    "population": "4,874 (2020)",
+    "note": "About 22 km west-southwest among scabland lakes; the Gray Fire of August 2023 destroyed part of the town."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the falls from Riverfront Park",
+    "kind": "water",
+    "season": "spring",
+    "note": "The old Expo ’74 fairground, about 40 ha in the middle of downtown, wraps around the Upper Falls; a gondola ride crosses the gorge, and snowmelt makes spring the loudest season."
+   },
+   {
+    "label": "Ride the Spokane River Centennial Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A paved path of about 63 km from Nine Mile Falls through Riverside State Park and downtown to the Idaho line, where Idaho’s own trail continues."
+   },
+   {
+    "label": "Walk the Bowl and Pitcher in Riverside State Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Basalt cliffs, rapids and a suspension bridge built by the Civilian Conservation Corps, in a park of about 3,700 ha about 13 km northwest of downtown. Check for closures: the 2026 fires burned on this side of the city."
+   },
+   {
+    "label": "Visit Manito Park’s gardens",
+    "kind": "urban",
+    "season": "summer",
+    "note": "About 36 ha on the South Hill, roughly 3 km south of downtown, with the formal Duncan Garden, a Japanese garden, a conservatory and native ponderosa pines among basalt outcrops."
+   },
+   {
+    "label": "Ski or hike Mount Spokane",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Washington’s largest state park, about 38 km northeast, with a non-profit ski area, Nordic and snowshoe routes, and about 160 km of trails for the summer."
+   },
+   {
+    "label": "Watch waterfowl at Turnbull National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "More than 130 marshes, wetlands and lakes set among basalt and ponderosa pine in the Channeled Scablands, about 10 km south of Cheney."
+   },
+   {
+    "label": "Pick fruit at Green Bluff",
+    "kind": "food-drink",
+    "season": "summer to autumn",
+    "note": "A farm plateau about 22 km northeast where growers sell berries, cherries, peaches, apples and pumpkins and hold harvest festivals."
+   }
+  ]
  },
  "experience": {
-  "feel": "Spokane feels like a pine-ringed river city on the dry side of the mountains. The Cascades wring most of the moisture out of Pacific storms, leaving about 435 mm a year, so July afternoons reach about 31°C under clear, nearly rainless skies before cooling off at night; winters are grey, with freezing fog and snow and January nights near −3°C, while the Spokane River crashes over its falls right downtown.",
+  "feel": "A river city on the dry side of the mountains, with pines on the skyline and grassland to the west. July afternoons reach about 31 °C under mostly rainless skies and cool to about 14 °C by morning; in January the thermometer moves only from about −3 °C to 3 °C, often under low cloud or fog.",
   "seasons": {
-   "winter": "Gray, with snow and freezing fog. Afternoons average 4°C and nights −3°C, and about 95 cm of snow falls over the three months.",
-   "spring": "Lilacs bloom in May, the falls roar with snowmelt, and afternoons average 15°C. Balsamroot covers the dry hillsides.",
-   "summer": "Sunny and nearly rainless, about 29°C by day and cooling to 13°C at night. Only about 50 mm of rain falls all season, and there are lakes within an hour's drive in most directions.",
-   "autumn": "Crisp and clear through October, with afternoons averaging 16°C. Rain and low cloud return in November."
+   "winter": "Afternoons average near 4 °C and nights near −3 °C, with little change between them. December to February brings about 86 cm of the airport’s 115 cm of yearly snowfall, and heavy fog is logged there on about 33 days from November to February.",
+   "spring": "The river climbs with snowmelt and the falls get loud. Afternoons rise from about 11 °C in March to 21 °C in May, when the lilacs flower and the Lilac Festival is held, but the airport’s median last freeze is still 26 April.",
+   "summer": "Afternoons average near 29 °C and nights near 13 °C, with about 51 mm of rain in three months and about 11 days a year above 35 °C. In bad fire years August and September bring days of smoke.",
+   "autumn": "September afternoons still reach about 25 °C on dry air, then the season turns quickly: about 16 °C in October and 7 °C in November, when rain, low cloud and the first real snow arrive. The airport’s median first freeze is 12 October."
   },
-  "travelerFit": "Visitors come for Riverfront Park and the falls, the Centennial Trail, and nearby lakes and ski hills in Idaho and Washington.",
-  "residentFit": "The largest city between Seattle and Minneapolis on the northern route, with hospitals and universities. It suits families who want four seasons and reasonable costs.",
-  "texture": "Wildfire smoke is the main recent change, with some late summers hazy for weeks. Fires at the city's edge, like those near Medical Lake in 2023, are the sharper risk."
+  "travelerFit": "Come for a city break built on the river: the falls, Riverfront Park, the Centennial Trail and the Davenport Hotel’s lobby. Ski hills, scabland wetlands and the lakes of northern Idaho make day trips. May and early June bring full falls, ahead of the usual smoke season.",
+  "residentFit": "It suits people who want big-city hospitals, universities and an airport at a smaller scale, plus snow in winter and dry summers. Homes cost about 5.2 times household income in Census figures, and any house hunt now has to include fire exposure and insurance.",
+  "texture": "The pines that make the city pleasant also carry fire into it. Smoke in late summer, grey fog in winter and a dry-season water supply that depends on one aquifer are the regular costs, and since August 2026 hundreds of homes in and around the city are gone."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Spokane Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Spokane Felts Field (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USW00094176 (8.4 km, 27 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Spokane Intl AP (USW00024157)",
+    "kind": "noaa",
+    "note": "Precipitation about 418 mm and snowfall about 115 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024157.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Spokane Intl AP (USW00024157)",
+    "kind": "noaa",
+    "note": "Median last freeze 26 April, first freeze 12 October; snow on the ground on about 48 days; about 132 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024157.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Spokane Felts Field (USW00094176)",
+    "kind": "noaa",
+    "note": "Precipitation about 441 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094176.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Coeur d’Alene (USC00101956)",
+    "kind": "noaa",
+    "note": "Precipitation about 644 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00101956.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Seattle–Tacoma Intl AP (USW00024233)",
+    "kind": "noaa",
+    "note": "Precipitation about 999 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Spokane Intl AP (USW00024157)",
+    "kind": "noaa",
+    "note": "Daily extremes, peak gusts and heavy-fog days counted by the editor.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024157.csv"
+   },
+   {
+    "label": "NWS Spokane — This day in weather history, November (2015 windstorm; aftermath of the 19 November 1996 ice storm)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/otx/November-WeatherHistory"
+   },
+   {
+    "label": "NWS Spokane — This day in weather history, October (1991 firestorm)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/otx/October-WeatherHistory"
+   },
+   {
+    "label": "NWS Spokane — This day in weather history, December (2008 snowstorm)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/otx/December-WeatherHistory"
+   },
+   {
+    "label": "NWS Spokane — This day in weather history, May (2008 Spokane River flood)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/otx/May-WeatherHistory"
+   },
+   {
+    "label": "NWS Spokane — This day in weather history, July (1991 mudslide at Sunset Hill)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/otx/July-WeatherHistory"
+   },
+   {
+    "label": "NWS Spokane — Drought Information Statement, 6 August 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/otx/DGT/DGT_OTX_08062026.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "River valley shaded 7a; plateau to the west and south 6b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (EPA 430-F-16-049, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "U.S. Census Bureau — American Community Survey 2020–2024, 5-year summary file, median home value and household income, Spokane city (from the atlas housing table)",
+    "kind": "other",
+    "note": "Home value about 5.2 times household income.",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF"
+   },
+   {
+    "label": "Wikipedia — Spokane area fires (August 2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_area_fires"
+   },
+   {
+    "label": "Wikipedia — 2026 Washington wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — Gray Fire (2023)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gray_Fire"
+   },
+   {
+    "label": "Wikipedia — Spokane, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane,_Washington"
+   },
+   {
+    "label": "Wikipedia — Spokane River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_River"
+   },
+   {
+    "label": "Wikipedia — Spokane Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_Falls"
+   },
+   {
+    "label": "Wikipedia — Latah Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Latah_Creek"
+   },
+   {
+    "label": "Wikipedia — Spokane Valley–Rathdrum Prairie Aquifer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_Valley%E2%80%93Rathdrum_Prairie_Aquifer"
+   },
+   {
+    "label": "Wikipedia — Channeled Scablands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Channeled_Scablands"
+   },
+   {
+    "label": "Wikipedia — Coeur d’Alene, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coeur_d%27Alene,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Spokane Valley, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_Valley,_Washington"
+   },
+   {
+    "label": "Wikipedia — Cheney, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cheney,_Washington"
+   },
+   {
+    "label": "Wikipedia — Liberty Lake, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Liberty_Lake,_Washington"
+   },
+   {
+    "label": "Wikipedia — Medical Lake, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medical_Lake,_Washington"
+   },
+   {
+    "label": "Wikipedia — Green Bluff, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Green_Bluff,_Washington"
+   },
+   {
+    "label": "Wikipedia — Riverfront Park (Spokane, Washington)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Riverfront_Park_(Spokane,_Washington)"
+   },
+   {
+    "label": "Wikipedia — Riverside State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Riverside_State_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Spokane State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Spokane_State_Park"
+   },
+   {
+    "label": "Wikipedia — Manito Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manito_Park"
+   },
+   {
+    "label": "Wikipedia — Spokane River Centennial Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_River_Centennial_Trail"
+   },
+   {
+    "label": "Wikipedia — Turnbull National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Turnbull_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Spokane people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_people"
+   },
+   {
+    "label": "Wikipedia — History of Spokane, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Spokane,_Washington"
+   },
+   {
+    "label": "Wikipedia — Father’s Day (United States)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Father%27s_Day_(United_States)"
+   },
+   {
+    "label": "Wikipedia — Spokane House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spokane_House"
+   },
+   {
+    "label": "Wikipedia — Battle of Spokane Plains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Spokane_Plains"
+   },
+   {
+    "label": "Wikipedia — George Wright (general)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_Wright_(general)"
+   },
+   {
+    "label": "Wikipedia — Great Spokane Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Spokane_Fire"
+   },
+   {
+    "label": "Wikipedia — Sonora Smart Dodd",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sonora_Smart_Dodd"
+   },
+   {
+    "label": "Wikipedia — Expo ’74",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Expo_%2774"
+   },
+   {
+    "label": "Wikipedia — The Davenport Hotel (Spokane, Washington)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Davenport_Hotel_(Spokane,_Washington)"
+   },
+   {
+    "label": "Wikipedia — Bing Crosby",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bing_Crosby"
+   },
+   {
+    "label": "InciWeb — Spokane area fires incident update, 12 August 2026 (search result)",
+    "kind": "other",
+    "note": "Estimated 833 structures damaged or destroyed.",
+    "url": "https://inciweb.wildfire.gov/incident-publication/wanes-spokane-area-fires/spokane-area-fires-incident-update-08-12-2026"
+   },
+   {
+    "label": "The Spokesman-Review — How to stay safe while “hazardous” levels of smoke and dust blanket Spokane, 20 August 2023 (search result)",
+    "kind": "other",
+    "url": "https://spokesman.com/stories/2023/aug/20/how-to-stay-safe-while-hazardous-levels-of-smoke-a"
+   },
+   {
+    "label": "The Spokesman-Review — Air quality could remain unhealthy until Friday, 7 August 2018 (search result: 18 unhealthy days in 2017)",
+    "kind": "other",
+    "url": "https://spokesman.com/stories/2018/aug/07/air-quality-could-remain-unhealthy-until-friday"
+   },
+   {
+    "label": "The Spokesman-Review — Gonzaga Climate Institute receives grant, 28 January 2024 (search result: smoke-day averages)",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2024/jan/28/gonzaga-climate-institute-receives-11-million-gran"
+   },
+   {
+    "label": "City of Spokane — Spokane River flows meet Level 2 drought response, 17 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://my.spokanecity.org/news/releases/2025/07/17/spokane-river-flows-meet-level-2-drought-response/"
+   },
+   {
+    "label": "USDA NRCS — Garrison official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GARRISON.html"
+   },
+   {
+    "label": "Wikipedia — Upriver Fire (June 2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Upriver_Fire"
+   },
+   {
+    "label": "Wikipedia — Mount Spokane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Spokane"
+   },
+   {
+    "label": "Wikimedia Commons — File:Spokane Washington Spokane River.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Spokane_Washington_Spokane_River.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to Felts Field in the river valley (GHCN-Daily USW00094176, 8.4 km away, 27 overlapping years); the validation is rated high. Snowfall, freeze dates and fog counts are from the airport, which stands about 155 m higher on the plateau, so downtown may see less of each. The Köppen code sits on two boundaries: the grid’s July mean of 22.4 °C gives Dsa, while both stations’ 1991–2020 July normals fall just under 22 °C, which is Dsb, and the grid’s January mean is only a fraction of a degree below the 0 °C line. The hardiness zone is also a boundary: downtown lies where the 2023 USDA map changes from 7a in the valley to 6b on the plateau. Fire losses are August 2026 figures and differ by source (833 from InciWeb on 12 August, about 846 in Wikipedia). Wikipedia also cites late-September reports of 649 primary residences destroyed in the whole state in 2026, so early counts of homes lost in Spokane may be too high. The 2017 and 2020 smoke-day counts, watering limits, InciWeb’s structure count and the Garrison soil description rest on search results rather than opened pages. The soil pH range is an editor’s estimate, and risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Hotter, drier late summers; longer fire season.",
-   "outlook2100": "Snowpack-dependent water stress rises.",
+   "outlook2050": "EPA reports that average snowpack in Washington has fallen by about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in rivers in summer. For Spokane that means a fuller river in late winter and a weaker one in August. No downscaled projection for Spokane is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and notes that forests east of the Cascades may be more vulnerable than those to the west. That points to more smoke and more fire weather around Spokane, though how much is not projected here.",
    "keyShifts": [
     {
-     "variable": "Wildfire smoke",
-     "direction": "up"
+     "variable": "Mountain snowpack and summer river flow",
+     "direction": "down",
+     "note": "Washington snowpack down about 20% since 1950, with melt three to four weeks earlier likely by 2050 (EPA)."
+    },
+    {
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average burned area to more than double by 2100."
+    },
+    {
+     "variable": "Wildfire smoke days",
+     "direction": "up",
+     "note": "The Spokesman-Review reported in 2024 that days unhealthy for at least some groups averaged 2.6 a year in 2000–2014 and 8.8 a year since 2015 (search result)."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the station-corrected record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "River supply buffers some drought years."
-  }
+   "resilienceNote": "Drinking water is the stronger side: the city draws on a large, fast-moving gravel aquifer rather than on the river directly, but the two exchange water, and the aquifer has no protective layer against pollution. Fire is the weaker side. A report on the April 2026 evacuation drill found that people were held up by too few exit routes and by congestion, and the city drew on that report in the August fires."
+  },
+  "deepSections": [
+   {
+    "id": "the-day-the-wind-came",
+    "title": "August 2026: fire inside the city",
+    "paragraphs": [
+     "On 1 August 2026 the Weather Service had the region under Washington’s first red flag warning marked “particularly dangerous situation”. Around midday a fire started near Airway Heights, west of Spokane. Driven by winds of up to about 64 km/h, the Old Trails Fire jumped the Spokane River and burned into the Indian Trail neighbourhood that afternoon. Two more fires, Fairview and Autumn Lane, ran at the same time on other edges of the city.",
+     "The three fires were reported fully contained by 19 August after burning about 4,200 ha. Counts of the loss vary: InciWeb’s estimate fell from 921 to 833 structures damaged or destroyed, and Wikipedia gives about 846. Some 65,000 people were evacuated, the veterans’ hospital was emptied, and early estimates put the damage above a billion dollars. In June the smaller Upriver Fire had killed one person just outside the city limits and destroyed 14 homes. Investigators called the Old Trails Fire arson, and a man was charged.",
+     "Wind, more than heat, made the day dangerous. A heat dome had sat over the West that week, but the airport’s high on the day was 30 °C, close to normal; its peak gust was about 74 km/h. The same pairing of dry fuel and wind had burned the area before. On 16 October 1991 downed power lines started a firestorm that burned about 17,800 ha in Washington, and on 18 August 2023 the Gray Fire destroyed about 260 structures around Medical Lake."
+    ]
+   },
+   {
+    "id": "plateau-and-valley",
+    "title": "Plateau and valley, two climates",
+    "paragraphs": [
+     "Spokane’s two airport weather stations do not agree. The airport stands on the open plateau at about 717 m, about 9 km west-southwest of downtown. Felts Field lies on the valley floor at about 595 m. In the 1991–2020 normals July afternoons average about 29.1 °C at the airport and 30.6 °C at Felts Field, as expected of lower ground.",
+     "Summer nights run the other way. The July low is about 14.2 °C on the plateau and 13.3 °C in the valley, about 120 m lower. That pattern fits cool air settling onto the valley floor on clear nights, although the cause is inferred here and not measured. In January the order flips again, and the valley is the slightly milder of the two, by about 0.6 °C at night.",
+     "Winter is defined less by deep cold than by grey sameness. The gap between day and night averages only about 7 °C from December to February, against about 16 °C in summer. The airport’s daily record logs heavy fog on about 41 days a year in 1991–2020, about 33 of them from November to February. Snow covers the ground there on about 48 days a year, and on about 37 in the valley grid record."
+    ]
+   },
+   {
+    "id": "river-gravel-and-water",
+    "title": "The river and the gravel beneath it",
+    "paragraphs": [
+     "The Spokane River leaves Lake Coeur d’Alene and runs about 179 km to the Columbia, dropping over the falls about a third of the way down. The gravel under the valley came from elsewhere: Ice Age floods, released when ice dams holding Glacial Lake Missoula gave way, scoured the basalt west and south of the city and left deep beds of cobble and boulders to the east.",
+     "That gravel holds the Spokane Valley–Rathdrum Prairie Aquifer, which spreads under about 960 km² of Washington and Idaho and supplies more than 500,000 people. River and aquifer trade water along the valley, one feeding the other by turns. In 1978 it became the second aquifer the EPA named a sole source, and because it lies open to the surface, spills are a standing concern.",
+     "The river itself is less clean. Metals from Idaho’s old mining district wash down through the lake, and signs along the banks warn that fish carry PCBs. Dams ended the salmon runs early in the 20th century; the Upper Columbia United Tribes are now working in stages to bring salmon back to these waters."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "East of the Cascades, Spokane receives Pacific storms in modified, rain-shadowed form and still takes Arctic punches that Seattle rarely feels at the same latitude. The Spokane River corridor adds a second layer: valley neighborhoods pool cold air at night while the urban fabric holds heat, so winter minima and summer nights diverge block by block. Occasional chinook intrusions swing winter days harder than a coastal catalog would suggest. Dry summers, a real freeze season, and river-organized drainage are the Inland Empire’s climate, not a milder copy of Puget Sound.",
-  "feel": "Spokane feels like the capital of a dry inland empire. Shielded from the Pacific's rain by the Cascades, it has four distinct seasons: hot, dry summers with clear skies and cool evenings, snowy winters with freezing fog, and short, lovely springs and autumns. The Spokane River runs through the middle of downtown, crashing over a series of waterfalls that gave the city its first purpose, and pine-covered hills and lakes surround it.",
+  "why": "Pacific storms reach Spokane second-hand. They lose most of their rain on the Cascades, cross the dry Columbia Basin, and begin to give up moisture again only as the ground rises toward the Rockies. Spokane stands at that turn, with about 435 mm a year in the station-corrected record, less than half of Seattle’s 999 mm. Far from the ocean’s steadying effect, it swings from January nights near −3 °C to July afternoons near 31 °C. The Rockies block some of the coldest Canadian air, though not all: the airport fell to −23.2 °C in January 2024. Summers are close to rainless, so grass cures by July and the forest edge dries behind it, which is why wind matters so much here in August.",
+  "feel": "Spokane is the big town for a very large, thinly settled country of wheat, forest and old mines. The river splits downtown and falls over basalt within sight of office windows, brick blocks from the rebuilding after 1889 stand along the older streets, and pines grow on the bluffs above.",
   "seasons": {
-   "winter": "Cold, grey and snowy — afternoons near 3°C, nights near −4°C, and long spells of freezing fog and low cloud trapped in the valley, broken by snowstorms and occasional ice storms. The ski areas in the surrounding mountains are a short drive away, and the falls downtown become curtains of ice on cold days.",
-   "spring": "Fresh and quickly greening — afternoons rising from about 10°C in March to 20°C by late May, frosty mornings into April, and passing showers between bright, breezy days. Lilacs bloom in May, when Spokane holds its Lilac Festival, and the river roars over the falls downtown with snowmelt.",
-   "summer": "Hot, dry and sunny — afternoons near 30°C in July and August, but nights cool to around 12°C in the dry air, and rain almost disappears. Wildfire smoke from the Cascades and Canada can fill the sky in bad years. The river, the lakes and the long evenings are the city's summer treasures.",
-   "autumn": "Crisp and golden — September afternoons near 24°C cooling to about 8°C by November, larches turning gold on the mountains and the first rains returning in October. The first snow usually falls in November."
+   "winter": "Low cloud and fog can sit over the city for days, with afternoons near 4 °C and nights near −3 °C. About 115 cm of snow falls in an average year at the airport, but it varies: the winter of 2008–2009 brought about 249 cm and 2014–2015 about 45 cm.",
+   "spring": "Snowmelt from Idaho fills the river, and the falls are at their strongest around May. Showers keep passing, about 41 mm in May, while the lilacs open; Bloomsday, a road race of about 12 km, is run on the first Sunday of the month.",
+   "summer": "July and August each bring only about 8 to 10 mm of rain. Afternoons of 30 °C or more give way to nights near 13 °C, and people head for the lakes. Smoke can end that for days at a time, and in August 2026 fire brought evacuation orders to the city itself.",
+   "autumn": "Dry September weather holds until rain returns in October, about 39 mm, and then about 57 mm in November. The ground often freezes at night by mid-October, and snow can come early: about 9 cm fell on the night of 8–9 October 2019 and broke trees across the South Hill."
   },
   "contrasts": [
    {
-    "label": "Coeur d'Alene, ID (≈50 km E)",
-    "note": "Closer to the mountains, Coeur d'Alene gets more rain and snow and is a little cooler in summer, beside its big lake."
+    "label": "Coeur d’Alene, ID (about 49 km east)",
+    "note": "Nearer the mountains and wetter, with about 644 mm of precipitation a year against 441 mm at Felts Field, and July afternoons about 2 °C cooler."
    },
    {
-    "label": "Seattle (≈370 km W, across the Cascades)",
-    "note": "On the wet side of the mountains, Seattle has milder, rainier winters and much cooler summers."
+    "label": "Seattle (about 368 km west, across the Cascades)",
+    "note": "More than twice the precipitation, about 999 mm a year, and a far gentler range: January nights near 3 °C and July afternoons near 25 °C, against −3 °C and 31 °C in Spokane."
    }
   ],
   "history": [
-   "In 1909 a woman named Sonora Smart Dodd sat in a Spokane church listening to a sermon on Mother's Day, then a new idea, and thought of her father, a Civil War veteran named William Smart, who had raised her and her five brothers alone after their mother died in childbirth. Why, she wondered, was there no day to honour fathers? She persuaded local churches and the YMCA to support the idea, and on 19 June 1910, Spokane celebrated the first Father's Day. The idea spread slowly across the country, and Father's Day finally became a national holiday in 1972.",
-   "For thousands of years the Spokane people, whose name is often translated as Children of the Sun, gathered at the falls of the Spokane River to catch salmon, joined each season by neighbouring nations. In 1810 the British fur trader David Thompson built Spokane House, one of the first trading posts in the region. In 1858, after a series of clashes, the US Army under Colonel George Wright defeated the Spokane and their allies, slaughtered some 800 of their horses and hanged several of their leaders. The tribes were pushed onto reservations, and settlers moved in. In 1873 James Glover bought a claim at the falls, betting the Northern Pacific Railway would come; it arrived in 1881.",
-   "On 4 August 1889 a fire destroyed about 32 blocks of downtown Spokane Falls. The city rebuilt in brick and stone, shortened its name to Spokane, and boomed as the centre of a rich region of wheat farms, timber and mines. The singer Bing Crosby grew up here and attended Gonzaga University. In 1974 Spokane, then a city of about 170,000, became the smallest city ever to host a world's fair, Expo '74, which had an environmental theme; railroads removed the tangle of tracks that had covered the riverfront, and the site became Riverfront Park, where the falls are once again the city's centrepiece."
+   "The Spokane people lived along the river for thousands of years, hunting and gathering through nine months of the year and wintering in permanent villages. Neighbouring peoples joined them at the falls for the salmon runs. In 1810 the North West Company, under David Thompson, set up Spokane House where the Little Spokane joins the main river; Jaco Finlay built it, and it traded until the mid-1820s. In September 1858 the US Army under Colonel George Wright defeated an alliance of Plateau nations at Four Lakes and Spokane Plains, then killed between 600 and 900 of their horses so that they could not hunt or fight that winter. The Spokane Tribe’s reservation lies along the river northwest of the city.",
+   "James Glover bought a sawmill claim at the falls in 1873 and waited for the Northern Pacific Railway, which arrived in 1881, the year Spokane Falls was incorporated. Silver and gold strikes in Idaho from 1883 made it a supply town. On 4 August 1889 fire destroyed 32 blocks of the centre when the hydrants had no pressure; one person died. The city rebuilt in brick, became plain Spokane in 1891, and by 1910 had about 104,000 people living off mines, timber, wheat and railroads.",
+   "Growth stalled after 1910. In the 1960s business leaders set out to clear the rail yards that hid the falls, and Expo ’74 was the means: Spokane was then the smallest city to have hosted a world’s fair, and the site became Riverfront Park. Mining and aluminium jobs shrank in the following decades, and health care, education and services took their place. In August 2026 three wildfires burned into and around the city, with an estimated 800 or more homes and other buildings damaged or destroyed."
   ],
-  "deepTitle": "Falls and fire",
+  "deepTitle": "Falls, fires, a fair",
   "deep": [
-   "Spokane Falls, a series of cascades in the heart of downtown, drop some 40 m over basalt ledges. The river was harnessed for hydroelectric power early in the city's history, and the Washington Water Power Company built dams right in the city. In spring, when the snowmelt swells the river, the falls roar, and a gondola carries visitors over them.",
-   "Colonel Wright's 1858 campaign was brutal. After defeating the tribes at the Battle of Four Lakes and the Battle of Spokane Plains, his men rounded up the Palouse and Spokane horse herds and shot them over two days, a calculated blow to the tribes' way of life. He then hanged several leaders at a creek south of the city, which became known as Hangman Creek. The site of the horse slaughter is marked by a monument east of Spokane.",
-   "The Davenport Hotel, opened in 1914 by the restaurateur Louis Davenport, was one of the most luxurious hotels in America, with a grand lobby, ballrooms and modern comforts that were the talk of the West. It closed in 1985 and was saved from demolition and restored in 2002. Bing Crosby, born in Tacoma in 1903, grew up in Spokane, and his childhood home now houses a museum at Gonzaga.",
-   "Expo '74 was opened by President Richard Nixon, and some 5.2 million visitors came. Its theme, celebrating the fresh new environment, was the first environmental theme for a world's fair. The US Pavilion, with its distinctive cable-supported roof, still stands in Riverfront Park, and a giant garbage-eating goat sculpture, built for the fair, still swallows trash in the park today."
+   "The Spokane name for the falls, Stluputqu, means “swift water”, and a large village stood beside them. The Monroe Street Dam, finished in 1890 at the Lower Falls, is the oldest dam on the river and still makes power; the Upper Falls Dam followed in 1920. Little Falls Dam, built downstream in 1910, blocked the salmon that had drawn people here, and Grand Coulee Dam on the Columbia later closed the route completely.",
+   "Latah Creek carries a second name, Hangman Creek, from the end of the 1858 war. Wright held the Yakama leader Owhi captive in his camp there and threatened to hang him unless his son Qualchan came in. Qualchan rode in on 24 September and was hanged within 15 minutes; other Palouse men were hanged along the creek in the days around it. An obelisk was placed at the site of the horse killings in 1946, and in 2020 Spokane renamed Fort George Wright Drive as Whistalks Way, for a Spokane woman who took part in the resistance.",
+   "Sonora Smart Dodd was 16 when her mother died in childbirth, leaving her father, a Civil War veteran, with six children on a farm west of Spokane. After hearing a Mother’s Day sermon in 1909 she asked the city’s ministers for a day for fathers. The first was held in Spokane on 19 June 1910. It faded in the 1920s, was revived with help from the makers of ties and tobacco pipes, and became a permanent national holiday in 1972.",
+   "Louis Davenport arrived in the spring of 1889 at the age of 20, salvaged what he could from the August fire, and reopened in a tent as Davenport’s Waffle Foundry. In 1914 a group of businessmen put his name on a grand hotel designed by Kirtland Cutter. It was close to demolition by the mid-1980s and reopened, restored, in July 2002. In the 1920s the radio station KHQ broadcast from the building, and one of the local bands it played, the Musicaladers, included a young Bing Crosby, who had grown up in the city.",
+   "Expo ’74 ran from 4 May to 3 November 1974 and drew about 5.6 million visitors. It was the first world’s fair with an environmental theme. President Nixon opened it in the middle of the Watergate investigation, with protesters and hecklers in the crowd. The vinyl skin of the US Pavilion, never meant to last, came off in early 1979, and the bare web of cables still stands over the park."
   ]
  },
  "hero": {
   "file": "Spokane Washington Spokane River.jpg",
-  "alt": "Sunset over the Spokane River and Monroe Street Bridge in inland Washington"
+  "alt": "The Spokane River at sunset beneath the gondola line in downtown Spokane, photographed on 2 October 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 435 mm a year, 8 mm in July; summer afternoons near 29 °C, nights near 13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 435.2; July precipMm 8.1; summer meanHighC 28.6, meanLowC 12.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "About 11 days a year above 35 °C; winter afternoons near 4 °C and nights near −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 11.1; winter meanHighC 3.7, meanLowC -3.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 170 frost-free days and 1,370 growing degree days; coldest night near −17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 170; growingDegreeDaysBase10C 1372; coldestNightOfAnAverageYearC -17.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "115 cm of snow a year at the airport, 86 cm of it December to February",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024157.csv",
+    "quote": "MLY-SNOW-NORMAL, converted and summed: 115.3 cm; December 35.1, January 31.2, February 19.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Median last freeze 26 April, first freeze 12 October; about 48 days with snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024157.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/26; ANN-TMIN-PRBFST-T32FP50 10/12; ANN-SNWD-AVGNDS-GE001WI 48.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Felts Field about 441 mm a year; July afternoons 30.6 °C, nights 13.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094176.csv",
+    "quote": "monthly normals, converted: precipitation sum 441 mm; July maximum 30.6, minimum 13.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Coeur d’Alene about 644 mm a year with July afternoons near 28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00101956.csv",
+    "quote": "monthly normals, converted: precipitation sum 644 mm; July maximum 28.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Seattle about 999 mm a year; January nights near 3 °C, July afternoons near 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024233.csv",
+    "quote": "monthly normals, converted: precipitation sum 999 mm; January minimum 3.2; July maximum 25.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "42.8 °C on 29 June 2021; −31.7 °C on 30 December 1968; −23.2 °C on 13 January 2024; 21 days at or above 37.8 °C in 2021–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024157.csv",
+    "quote": "2021-06-29 TMAX 42.8; 1968-12-30 TMIN -31.7; 2024-01-13 TMIN -23.2; daily count 6, 6, 2, 7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Heavy fog on about 41 days a year in 1991–2020, about 33 from November to February",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024157.csv",
+    "quote": "WT02 flags 1991–2020: 40.6 days a year; November to February 32.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "114 km/h gust at the airport on 17 November 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/November-WeatherHistory",
+    "quote": "Spokane International Airport gusted to 71 mph",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "49 cm of snow in 24 hours on 17–18 December 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/December-WeatherHistory",
+    "quote": "Spokane Airport measured 19.4 inches of snow, breaking the previous 24 hour record",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The ice storm of 19 November 1996 cut power for days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/November-WeatherHistory",
+    "quote": "crews were still trying to restore power after the ice storm on the 19th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Spokane River above flood stage 20 May to 5 June 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/May-WeatherHistory",
+    "quote": "The Spokane River at Spokane exceeded flood stage. It crested on the 23rd, and receded on June 5th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Latah Creek’s highest recorded flow was on 1 January 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Latah_Creek",
+    "quote": "The highest recorded peak flow at the creek's mouth in Spokane was",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Mudslide at Sunset Hill in July 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/July-WeatherHistory",
+    "quote": "a mudslide at Tumwater Canyon and at Sunset Hill",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "The 16 October 1991 firestorm followed downed power lines and burned about 17,800 ha in Washington",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/October-WeatherHistory",
+    "quote": "started a firestorm which destroyed 44 thousand acres of land in Washington State alone",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "About 9 cm of snow on 8–9 October 2019 broke trees across the South Hill",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/otx/October-WeatherHistory",
+    "quote": "3.7” of heavy, wet snow fell at the Spokane International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Statewide drought emergency; severe drought over 40% of the service area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/otx/DGT/DGT_OTX_08062026.pdf",
+    "quote": "Washington is in a statewide drought emergency",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Washington’s first “particularly dangerous situation” red flag warning",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane_area_fires",
+    "quote": "had issued a red flag warning with Washington state's first \"particularly dangerous situation\" flag",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Old Trails Fire began near Airway Heights around noon on 1 August 2026 and jumped the river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane_area_fires",
+    "quote": "the fire grew rapidly and jumped the Spokane River",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The Upriver Fire killed one person just outside the city in June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Washington_wildfires",
+    "quote": "The first fatality of the year was due to the Upriver Fire just outside Spokane city limits",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The Gray Fire burned about 260 structures and killed one person",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gray_Fire",
+    "quote": "In addition to burning 259 structures, the death of one person was determined to be connected to the fire",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air quality index of 511 on 20 August 2023, worst in the United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gray_Fire",
+    "quote": "Air quality index levels reached a peak level of 511 in Spokane in the morning of August 20",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "InciWeb estimate of 833 structures damaged or destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/wanes-spokane-area-fires/spokane-area-fires-incident-update-08-12-2026",
+    "quote": "833 structures damaged or destroyed (estimated)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "18 unhealthy days in 2017, 16 of them in August and September",
+    "verdict": "supported",
+    "sourceUrl": "https://spokesman.com/stories/2018/aug/07/air-quality-could-remain-unhealthy-until-friday",
+    "quote": "18 days of air quality in the unhealthy range",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Level 2 watering limits in July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://my.spokanecity.org/news/releases/2025/07/17/spokane-river-flows-meet-level-2-drought-response/",
+    "quote": "Spokane River Flows Meet Level 2 Drought Response",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Garrison soils: very deep, somewhat excessively drained outwash with loess and ash",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GARRISON.html",
+    "quote": "very deep, somewhat excessively drained soils formed in glacial outwash with a component of loess and volcanic ash in the upper part",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "River valley in zone 7a, plateau to the west and south in 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "map read: Spokane marker on the edge between 7a and 6b shading",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Green Bluff is known for dryland farming and grows cherries, peaches, apples and berries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Green_Bluff,_Washington",
+    "quote": "Green Bluff is known for dry land farming",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Washington snowpack down about 20% since 1950; melt three to four weeks earlier by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "winters have reduced average snowpack in Washington by 20 percent since 1950",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The aquifer became the second EPA sole-source aquifer in 1978 and is unprotected",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane_Valley%E2%80%93Rathdrum_Prairie_Aquifer",
+    "quote": "the SVRP Aquifer became the second aquifer designated as a \"sole source aquifer\" by the EPA",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "4,264,875 airport passengers in 2024; more than 20 nonstop destinations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane_International_Airport",
+    "quote": "At 4,264,875 total passengers served in 2024",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Sacred Heart has 648 beds; four of six major hospitals are full-service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane,_Washington",
+    "quote": "The Spokane area has six major hospitals, four of which are full-service facilities",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The 4 August 1889 fire destroyed 32 blocks and killed one person",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane,_Washington",
+    "quote": "32 blocks of Spokane's downtown core had been destroyed and one person was killed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wright’s troops killed between 600 and 900 horses in September 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Spokane_Plains",
+    "quote": "Numbers of horses killed vary between 600 and 900 animals",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Fort George Wright Drive became Whistalks Way in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/George_Wright_(general)",
+    "quote": "Fort George Wright Drive in Spokane was renamed Whistalks Way in 2020",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The first Father’s Day was held in Spokane on 19 June 1910",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sonora_Smart_Dodd",
+    "quote": "The first Father's Day was celebrated June 19, 1910, in Spokane, Washington",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The Davenport Hotel faced demolition by the mid-1980s and reopened on 15 July 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Davenport_Hotel_(Spokane,_Washington)",
+    "quote": "the property was facing demolition by the mid 1980s",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Expo ’74 ran 4 May to 3 November 1974, about 5.6 million visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Expo_%2774",
+    "quote": "attended by roughly 5.6 million people",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "The Upriver Fire destroyed 14 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Upriver_Fire",
+    "quote": "14 residential structures and four outbuildings have been destroyed by the Upriver Fire",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The three August 2026 fires burned about 4,200 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spokane_area_fires",
+    "quote": "area = {{convert|10,363|acre|sqmi km2|1}} cumulative (infobox)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "No day at 37.8 °C or more at the airport in 2025 or 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024157.csv",
+    "quote": "highest TMAX 2025: 37.2; highest TMAX 2026: 36.1 (tenths of °C in the file: 372 and 361)",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "more than 800 homes and other buildings were lost and some 65,000 people were told to leave",
+    "now": "early counts put the loss at more than 800 homes and other buildings, and some 65,000 people were told to leave",
+    "why": "The totals (833 damaged or destroyed; about 846) are estimates from the first two weeks."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "destroyed more than 800 homes and other structures and forced some 65,000 people out. The Gray Fire of 18 August 2023 had already destroyed",
+    "now": "damaged or destroyed an estimated 800 or more structures and forced some 65,000 people out. The Upriver Fire of June 2026 killed one person just outside the city, and the Gray Fire of 18 August 2023 destroyed",
+    "why": "InciWeb’s figure is damaged or destroyed, and estimated; the fatal June 2026 fire at the city’s edge was missing."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Most of the city stands well above both; low ground along the creek and the Little Spokane River is the part to check.",
+    "now": "Low ground along the creek and the rivers is the part to check before buying or renting.",
+    "why": "No source was found for most of the city standing well above flood level."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Low flow in the Spokane River triggered tighter city watering limits in July 2025, the third year running.",
+    "now": "The city reported that low flow in the Spokane River had triggered its Level 2 watering limits in July 2025, the third year running.",
+    "why": "Search-result fact now attributed; repeated by the checker."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "roughly 300 m lower in the Snake River canyon: the atlas record gives",
+    "now": "roughly 335 m lower in the Snake River canyon: the same climate grid gives",
+    "why": "562 m less Lewiston’s 227 m is 335 m; wording about the atlas itself dropped."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "bring days of smoke, and since 2026 wind on a dry day is taken seriously.",
+    "now": "bring days of smoke.",
+    "why": "Unsourced local opinion."
+   },
+   {
+    "field": "experience.texture",
+    "was": "hundreds of homes in the north of the city are gone",
+    "now": "hundreds of homes in and around the city are gone",
+    "why": "The fires burned on the west, north-west and north-east edges, partly outside the city."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Local monitoring shows a 353% increase since 2014 in days rated unhealthy for sensitive groups or worse (Gonzaga Climate Institute, search result).",
+    "now": "The Spokesman-Review reported in 2024 that days unhealthy for at least some groups averaged 2.6 a year in 2000–2014 and 8.8 a year since 2015 (search result).",
+    "why": "Gonzaga’s pages give different base years for 353%, and it does not match the published averages; the averages say more."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Evacuation drills in May 2025 and April 2026 found too few ways out of some neighbourhoods, and the lessons were used within months.",
+    "now": "A report on the April 2026 evacuation drill found that people were held up by too few exit routes and by congestion, and the city drew on that report in the August fires.",
+    "why": "The finding comes from the 2026 after-action report only, not from both drills."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "InciWeb estimated 833 homes and other structures damaged or destroyed, and Wikipedia gives about 846.",
+    "now": "InciWeb’s estimate fell from 921 to 833 structures damaged or destroyed, and Wikipedia gives about 846.",
+    "why": "The checker’s search showed the official estimate changed between 8 and 12 August."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Officials reported no confirmed deaths in the first days. Investigators called",
+    "now": "In June the smaller Upriver Fire had killed one person just outside the city limits and destroyed at least 15 homes. Investigators called",
+    "why": "No opened page supports the no-deaths statement; the fatal June fire is documented."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Smoke can end that for days at a time, and evacuation alerts are now part of the season.",
+    "now": "Smoke can end that for days at a time, and in August 2026 fire brought evacuation orders to the city itself.",
+    "why": "A generalisation replaced by the event behind it."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "and Expo ’74 paid for it: Spokane was then",
+    "now": "and Expo ’74 was the means: Spokane was then",
+    "why": "The fair did not pay for the clearance; local, state and federal money did."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "In August 2026 wildfires destroyed more than 800 homes and other buildings in and around the north of the city, the worst disaster in its history.",
+    "now": "In August 2026 three wildfires burned into and around the city, with an estimated 800 or more homes and other buildings damaged or destroyed.",
+    "why": "No source for a worst-disaster claim; the totals are estimates."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "in the middle of the Watergate investigation, to applause and some heckling. The vinyl skin of the US Pavilion wore out and came off in 1979, but residents wanted the frame kept, and its web of cables still stands over the park.",
+    "now": "in the middle of the Watergate investigation, with protesters and hecklers in the crowd. The vinyl skin of the US Pavilion, never meant to last, came off in early 1979, and the bare web of cables still stands over the park.",
+    "why": "Applause and residents’ wishes are not in the opened pages."
+   },
+   {
+    "field": "confidenceNotes",
+    "was": "while both stations’ 1991–2020 normals fall just under 22 °C, which is Dsb, and January is within a fraction of a degree of the 0 °C line.",
+    "now": "while both stations’ 1991–2020 July normals fall just under 22 °C, which is Dsb, and the grid’s January mean is only a fraction of a degree below the 0 °C line.",
+    "why": "The airport’s January mean is −1.3 °C, so the statement holds for the grid only."
+   },
+   {
+    "field": "confidenceNotes",
+    "was": "(833 from InciWeb, about 846 in Wikipedia); no later official count was found.",
+    "now": "(833 from InciWeb on 12 August, about 846 in Wikipedia). Wikipedia also cites late-September reports of 649 primary residences destroyed in the whole state in 2026, so early counts of homes lost in Spokane may be too high.",
+    "why": "A later figure exists and matters."
+   },
+   {
+    "field": "citations",
+    "was": "InciWeb — Spokane area fires incident update, 13 August 2026 (search result)",
+    "now": "InciWeb — Spokane area fires incident update, 12 August 2026 (search result)",
+    "why": "The 833 figure is in the 12 August update."
+   },
+   {
+    "field": "citations",
+    "was": "KREM — Wildfire smoke season in Spokane (search result)",
+    "now": "The Spokesman-Review — How to stay safe while “hazardous” levels of smoke and dust blanket Spokane, 20 August 2023 (search result)",
+    "why": "The 511 reading is on the opened Gray Fire page; the KREM page could not be confirmed."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "passed 37.8 °C on 21 days in 2021–2024 against a 1991–2020 normal of one day a year.",
+    "now": "reached 37.8 °C on 21 days in 2021–2024, though on none in 2025 or 2026, against a 1991–2020 normal of one day a year.",
+    "why": "The 2021–2024 count left out two later summers with no such day in the same station record."
+   },
+   {
+    "field": "place.risks.wildfire.note / profile.deepSections[0]",
+    "was": "burned about 4,000 ha in and around the city",
+    "now": "burned about 4,200 ha in and around the city",
+    "why": "The three fires covered 10,363 acres, about 4,194 ha."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "after burning about 4,000 ha",
+    "now": "after burning about 4,200 ha",
+    "why": "The three fires covered 10,363 acres, about 4,194 ha."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "destroyed at least 15 homes",
+    "now": "destroyed 14 homes",
+    "why": "The Upriver Fire article’s final count is 14 residential structures and four outbuildings; 15 was an early sheriff’s figure."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Spokane has two weather stations with full normals, and they do not agree.",
+    "now": "Spokane’s two airport weather stations do not agree.",
+    "why": "Felts Field has no snowfall normals, and no source says these are the only two stations."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "by about 0.7 °C at night",
+    "now": "by about 0.6 °C at night",
+    "why": "January lows are 25.8 °F and 24.7 °F in the 1991–2020 normals, a gap of 0.6 °C."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "an elevation of 1,793 m",
+    "now": "an elevation of about 1,794 m",
+    "why": "The published summit height is 5,887 ft, about 1,794 m."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Officials reported no confirmed deaths in the first days",
+    "why": "Not found on any opened page."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "the worst disaster in its history",
+    "why": "Superlative with no source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Most of the city stands well above both",
+    "why": "A safety statement with no source."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "since 2026 wind on a dry day is taken seriously",
+    "why": "Unsourced local opinion."
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Applause for Nixon, and residents wanting the pavilion frame kept",
+    "why": "Neither is in the Expo ’74 or Riverfront Park articles."
+   }
+  ]
  }
 }

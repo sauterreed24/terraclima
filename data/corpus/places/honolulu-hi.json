@@ -11,23 +11,22 @@
   "lat": 21.3069,
   "lon": -157.8583,
   "elevationM": 5,
-  "reliefContext": "South shore of Oʻahu — lee of the Koʻolau Range with trade-wind showers on windward coasts nearby.",
-  "biome": "Tropical dry–wet coastal",
-  "koppen": "As / Aw",
+  "reliefContext": "Honolulu fills the coastal plain and lower valleys of Oʻahu’s south shore, beneath the leeward slopes of the Koʻolau Range. The range’s tallest peak, Puʻu Kōnāhuanui, stands at an elevation of about 950 m. Ridges run down between narrow valleys such as Nuʻuanu, Mānoa and Pālolo, and young volcanic cones, among them Punchbowl and Diamond Head, stand on the plain.",
+  "biome": "Dry leeward tropical coast, mostly built over, grading within a few kilometres into wet green valleys at the foot of the Koʻolau Range",
+  "koppen": "BSh",
   "archetypes": [
+   "rain-shadow-sanctuary",
    "tropical-isothermal",
-   "urban-heat-contrast",
-   "rain-shadow-sanctuary"
+   "tropical-dry"
   ],
   "drivers": [
    "trade-wind",
    "orographic-lift",
-   "sea-breeze",
    "rain-shadow"
   ],
-  "summaryShort": "Trade-wind lee city — drier than windward Kaneʻohe, warmer nights downtown, hurricane rarity but tsunami vigilance.",
-  "summaryImmersive": "Honolulu lies on the south shore of Oʻahu, in the lee of the Koʻolau Range. Trade winds from the northeast drop their rain on the windward side of the mountains, and the city gets only about 510 mm a year while the valleys behind it get several times as much. Temperature barely changes: afternoons run from about 27°C in winter to 30°C in late summer, and nights from 19°C to 23°C. The trades keep the humidity bearable on most days. Most rain comes between November and March, when storms from the south interrupt the trades. Flash floods, high surf and rising seas along a low shore are the main risks.",
-  "whyDistinct": "Island chain windward/leeward asymmetry at trade latitude with strong UHI.",
+  "summaryShort": "A dry trade-wind city on Oʻahu’s sheltered south shore, where Waikīkī averages about 525 mm of rain a year and the head of Mānoa Valley about 3,830 mm.",
+  "summaryImmersive": "Honolulu is a semi-arid city with a rainforest at the back of its valleys. Northeast trade winds lift over the Koʻolau Range, drop most of their rain on the crest and valley heads, then descend toward the harbor. The record used here gives the city about 508 mm of rain a year; the station at Lyon Arboretum, about 6.5 km from downtown, averages about 3,830 mm. Temperature hardly takes part: afternoons run from about 27 °C in January to 30 °C in August, and nights from about 19 °C to 23 °C. Most of the coast’s rain comes from October to March, often in a few storms from the south. The same steep ground that waters the valleys also floods them. Mānoa Stream overflowed in March 2026 and rose to a record level that August, while a rising sea works on the low shore at Waikīkī.",
+  "whyDistinct": "One city holds two climates. Between the Waikīkī gauge and Lyon Arboretum, about 7 km apart, the 1991–2020 average rises sevenfold, from about 525 mm to 3,830 mm, because trade-wind cloud builds over the Koʻolau crest and thins as the air sinks to the shore. The season changes as well as the amount: July is one of the driest months at the airport and the wettest at the arboretum. Nor is the windward shore the wet extreme, since the gauges at Kāneʻohe and Waimānalo record less than half of what falls in upper Mānoa, inside the city. An address here therefore says little about the weather until you know how far up the valley it is.",
   "climate": {
    "tempHighC": [
     26,
@@ -76,62 +75,79 @@
    "hardinessZone": "12b"
   },
   "soil": {
-   "texture": "Andisols and reef limestone near shore",
+   "texture": "Dark shrink–swell clays and fertile leeward soils on the valley floors and lower slopes, with old coral reef and dredged fill near the shore and volcanic cinder and tuff around the cones",
    "drainage": "moderate",
    "phRange": [
     6,
     7.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "A University of Hawaiʻi soils poster describes Vertisols, clays that swell when wet and shrink when dry, as typical of poorly drained valleys, with Oʻahu’s Lualualei soil as its example, and a USGS report describes such clays in Honolulu’s valleys. Old reef once reached the foot of the Koʻolau, and builders raised Waikīkī with spoil from the Ala Wai Canal. The pH range is an editor’s estimate; test the lot."
   },
   "growability": {
    "score": 82,
    "hardinessZone": "12b",
    "growsWell": [
-    "Tropical fruit",
-    "Palms",
-    "Vegetables year-round"
+    "Bananas",
+    "Breadfruit",
+    "Palms, gingers and heliconias",
+    "Sweet potatoes",
+    "Taro where there is steady water",
+    "Warm-season vegetables all year with irrigation"
    ],
    "tricky": [
-    "Temperate bulbs"
-   ]
+    "Apples, cherries and other fruit that need winter chill",
+    "Tulips and other bulbs that need a cold season",
+    "Anything left unwatered on the dry coastal plain in summer"
+   ],
+   "orchard": "Tropical fruit has no frost to fear: the coldest night of an average year is about 14.4 °C. Water decides the rest. Bananas remain the main commercial crop at Kāneʻohe on the wetter windward side, and Mānoa Valley had a coffee plantation from 1825, but trees on the coastal plain need irrigation.",
+   "homeGarden": "The 2023 USDA map puts the Honolulu shore in zone 12b and the record shows no frost at all, so beds can be planted in any month. On the coastal plain, plan to water through dry spells that average about 26 days at their longest; at the back of Mānoa, where rain falls on about 282 days a year, drainage matters more."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The built-up shore and wet valleys carry little fuel, but dry slopes at the edges do burn: a fire in April 2019 burned about 6 ha above homes in Kalihi Valley without reaching them (search result). In October 2026 the Weather Service warned of possible out-of-season fires statewide after heavy rains added fuel ahead of an El Niño dry spell."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "Mānoa Stream flooded the University of Hawaiʻi campus on 30 October 2004, spread into parking lots, roads and a school on 23 March 2026, and reached the highest level in its Woodlawn Drive record during Hurricane Lala in August 2026. In December 2021 waist-deep water closed part of the H-1 freeway in Honolulu."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The coast averages only about 508 mm a year. The Weather Service reported no official drought in Hawaiʻi from the end of May to September 2026, but said that if its dry forecast holds, drought should develop in many areas in the second half of the winter. Hālawa Shaft, which gave urban Honolulu about 20% of its water, was shut on 2 December 2021 as a precaution after the Navy’s Red Hill fuel leak."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Heat here is steady, not fierce: the airport averages about 32 days a year at 32.2 °C or more (1991–2020), and its record is 35 °C. Relief at night is the limit, since about 263 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "There is no frost in the record; the coldest night of an average year is about 14.4 °C, and the city’s record low is 11 °C, set in 1902 and again in 1969."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Honolulu lies about 3,800 km from the nearest mainland coast, out of reach of most continental smoke, and the trades usually bring ocean air. The level is an estimate, not a count of smoky or hazy days."
    },
    "storm": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Direct hurricane strikes are rare, but two storms affected Oʻahu in 2026: flooding and landslides from Lala closed parts of the H-1 freeway and Pali Highway in August, and in September, during Lowell, a falling tree killed a man at Waimānalo, on the windward side. In 1992 Iniki gave Oʻahu gusts to 132 km/h at Waiʻanae."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The slow-moving Alani-Paty landslide in Mānoa, a clay slide under about 60 house lots, has damaged homes, streets and utilities, and USGS found that its main body moves in rainy periods. Flooding and landslides during Hurricane Lala in August 2026 closed roads across the islands, including portions of Pali Highway above the city."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 21 August 2017 the Honolulu Harbor gauge recorded its highest hourly water level since records began in 1905, according to USGS, in a year when king tides worsened erosion at Waikīkī. Waikīkī’s mostly man-made beach has needed repeated sand; a 2012 project widened about 520 m of it by about 11 m."
    }
   },
   "scores": {
@@ -143,105 +159,1135 @@
    "tradeoff": 50
   },
   "relocationFit": [
+   "medical and university work",
    "military families",
-   "tourism workers"
+   "tourism and airline work",
+   "car-light urban living"
   ],
   "travelFit": [
-   "surf",
-   "Pearl Harbor"
+   "Waikīkī surf",
+   "Pearl Harbor",
+   "Hawaiian history and museums",
+   "valley and crater walks"
   ],
-  "whoWouldLove": "Urban tropical with American infrastructure.",
-  "whoMightNot": "Affordable-housing seekers; tsunami-anxious.",
+  "whoWouldLove": "People who want warm sea air every month, city jobs, a major hospital and a large airport, and who like being able to choose their rainfall by choosing how far up a valley to live.",
+  "whoMightNot": "Anyone on a tight housing budget, anyone who needs cool nights or four seasons, and anyone uneasy about living hours by air from the mainland, on a low shore or beside a stream that can rise fast.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 85,
+   "accessFriction": 8,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Honolulu",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Daniel K. Inouye International Airport",
+     "url": "https://en.wikipedia.org/wiki/Daniel_K._Inouye_International_Airport"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — The Queen’s Medical Center",
+     "url": "https://en.wikipedia.org/wiki/The_Queen's_Medical_Center"
+    },
+    {
+     "label": "Wikipedia — Skyline (Honolulu)",
+     "url": "https://en.wikipedia.org/wiki/Skyline_(Honolulu)"
+    },
+    {
+     "label": "Honolulu Star-Advertiser — Oʻahu home sales median price hit record in June 2026 (search result)",
+     "url": "https://www.staradvertiser.com/2026/07/07/hawaii-news/oahu-home-sales-median-price-hit-record-1242500-in-june/"
     }
-   ]
-  }
+   ],
+   "note": "The state’s primary airport is about 7 km west-northwest of downtown and handled about 22 million passengers in 2025. The Queen’s Medical Center, downtown, has 575 acute-care beds and is the state’s only Level I trauma center. The Skyline rail line reached the airport and Middle Street in October 2025; the downtown extension is due in 2031. The catch is distance and cost: the nearest point of the mainland is about 3,800 km away, and the median price of a single-family house on Oʻahu set a record in June 2026 (search result)."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Lyon Arboretum, upper Mānoa",
+    "note": "About 6.5 km east-northeast of downtown at an elevation of about 152 m, still inside the city: about 3,830 mm of rain a year, rain on about 282 days, and August afternoons about 5 °C cooler than at the airport (1991–2020 normals)."
+   },
+   {
+    "label": "Kāneʻohe and the windward shore",
+    "note": "About 13 km north-northeast, across the Koʻolau crest: the Kāneʻohe station averages about 1,290 mm of rain a year (1991–2020), more than twice Waikīkī’s, with August afternoons near 29 °C."
+   },
+   {
+    "placeId": "hilo-hi",
+    "label": "Hilo, HI",
+    "note": "About 338 km east-southeast on Hawaiʻi Island’s windward shore: about 3,510 mm of rain a year in the atlas record, roughly seven times Honolulu’s, at similar temperatures."
+   },
+   {
+    "placeId": "kailua-kona-hi",
+    "label": "Kailua-Kona, HI",
+    "note": "About 268 km southeast, another dry lee shore: about 601 mm a year in the atlas record against Honolulu’s 508 mm, but Kona’s rain is spread almost evenly, with slightly more from May to October, while Honolulu’s falls mostly from October to March."
+   },
+   {
+    "placeId": "kula-hi",
+    "label": "Kula, HI",
+    "note": "About 169 km east-southeast on Maui, at an elevation of 719 m on Haleakalā’s dry slope: height, not only shelter, sets its climate, with the warmest month’s afternoons near 26 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Honolulu",
+    "role": "hub",
+    "population": "350,964 (2020)",
+    "note": "State capital, port and medical center. The count is for the Urban Honolulu census area; the consolidated city and county covers all of Oʻahu and had 1,016,508 people in 2020."
+   },
+   {
+    "name": "Waikīkī",
+    "role": "resort",
+    "note": "Resort district about 4.5 km southeast of downtown between the Ala Wai Canal and Diamond Head, on wetland drained in the 1920s. Its gauge averages about 525 mm of rain a year (1991–2020)."
+   },
+   {
+    "name": "Mānoa",
+    "role": "town",
+    "note": "Residential valley about 5 km east of downtown and home of the University of Hawaiʻi’s main campus. Rain rises from about 876 mm at the campus gauge to 3,830 mm at the valley head (1991–2020)."
+   },
+   {
+    "name": "Pearl City",
+    "role": "town",
+    "population": "45,295 (2020)",
+    "note": "Suburb on the north shore of Pearl Harbor, about 16 km northwest of downtown on the H-1 freeway."
+   },
+   {
+    "name": "Kapolei",
+    "role": "town",
+    "population": "21,411 (2020)",
+    "note": "Planned “second city” about 23 km west on former sugarcane and pineapple land, so designated in 1977; Skyline trains start nearby at East Kapolei."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb Diamond Head (Lēʻahi)",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A trail first built in 1908 for coastal defense rises about 170 m by paths, stairs and tunnels inside a tuff cone some 400,000 to 500,000 years old, about 7 km southeast of downtown. Visitors from out of state must reserve ahead."
+   },
+   {
+    "label": "Walk through ʻIolani Palace",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Completed in 1882 for King Kalākaua and restored for the public in 1978; the upstairs room where Queen Liliʻuokalani was confined in 1895 displays the quilt she made there."
+   },
+   {
+    "label": "Visit the USS Arizona Memorial",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A memorial above the sunken battleship at Pearl Harbor, about 11 km northwest of downtown, reached by Navy boat; it is the resting place of 1,102 of the 1,177 sailors and Marines killed aboard. Reserve well ahead."
+   },
+   {
+    "label": "See the rainforest at Lyon Arboretum",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "University of Hawaiʻi botanical garden of about 81 ha at the head of Mānoa Valley, planted from 1918 to restore a watershed, with palms, gingers and native Hawaiian plants. Bring rain gear."
+   },
+   {
+    "label": "Stand at the Nuʻuanu Pali lookout",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A gap in the Koʻolau about 9.5 km northeast of downtown, known for strong trade winds, with a view over the windward coast; the 1795 battle for Oʻahu ended at these cliffs."
+   },
+   {
+    "label": "Spend a day at Bishop Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1889 in memory of Princess Bernice Pauahi Bishop, about 3 km north-northwest of downtown; it holds the world’s largest collection of Polynesian cultural artifacts."
+   },
+   {
+    "label": "Surf or swim at Waikīkī",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The beach where Hawaiian royalty surfed in the 1800s and Duke Kahanamoku developed his surfing and swimming as a boy; today its sand is almost entirely placed by people and needs renewal."
+   }
+  ]
  },
  "experience": {
-  "feel": "Honolulu feels like a city on the dry, sunny side of a rain machine. Trade winds pile cloud against the green Koʻolau Range behind town and wring out their rain on the windward side and the crest, leaving the south shore only about 510 mm a year, most of it from October to March; afternoons barely shift from about 27°C in January to 30°C in August, and winter nights still average near 19°C.",
+  "feel": "Warm air that seldom changes, a steady breeze from behind the city, and cloud parked on the green ridges while the shore stays bright. Afternoons average about 27 °C in January and 30 °C in August; what changes from street to street is rain, which grows heavier with every kilometre up the valleys.",
   "seasons": {
-   "winter": "The rainier half of the year, which here means passing showers and the occasional kona storm from the south. Afternoons run near 27°C and nights near 19°C, and big surf arrives on the North Shore.",
-   "spring": "Trade winds settle back in and the showers thin. Afternoons hold near 28°C, and the difference from winter is mostly longer days.",
-   "summer": "Warm, dry and steady at about 30°C by day and 23°C at night. Comfort depends on the trades: when they drop, the humidity is suddenly noticeable.",
-   "autumn": "The ocean is at its warmest, and the air can feel stickier than in midsummer. Afternoons stay near 29°C, and the central Pacific hurricane season runs through November."
+   "winter": "Afternoons near 27 °C and nights near 19 °C, with about 156 mm of rain from December to February. The trades can fail for days or weeks, and storms from the south, called kona storms, bring the coast much of its yearly rain.",
+   "spring": "Afternoons near 28 °C and nights near 20 °C. March can still be stormy, as the floods of March 2026 showed; by May the coast gets only about 31 mm in the month, while the valley heads stay wet.",
+   "summer": "Afternoons near 30 °C and nights near 23 °C, with about 87 mm of rain in three months. The trades are at their most persistent, which makes the heat easier; at the head of Mānoa Valley, July is the wettest month of the year.",
+   "autumn": "Afternoons near 29 °C and nights near 22 °C. The sea is warmest in late September or early October, so September feels like summer; rain picks up from about 34 mm that month to 60 mm in November."
   },
-  "travelerFit": "Travelers come for Waikīkī and its surf, Pearl Harbor, Diamond Head and the short drive to rain-forest valleys and windward beaches.",
-  "residentFit": "The climate asks almost nothing of residents. The cost of living asks a great deal, with housing and groceries among the most expensive in the United States.",
-  "texture": "Rising seas and high-tide flooding threaten Waikīkī and the low coastal neighborhoods, and heavy kona rains flood the valleys. Hurricanes rarely strike Oʻahu directly, but a near miss is taken seriously."
+  "travelerFit": "Visitors can pair Waikīkī’s beach with ʻIolani Palace, Bishop Museum and Pearl Harbor, climb Diamond Head, and reach a dripping rainforest garden in Mānoa without leaving the city. Carry a rain jacket for the valleys even when the shore is dry.",
+  "residentFit": "It suits people who want full city services in a frost-free climate and can carry high housing costs. Choose the neighborhood by its rain, its stream and its height above the sea, not only by its view.",
+  "texture": "The island’s shelter has limits. Valley streams can rise and overflow within an afternoon, high tides already reach low streets, and the 2021 leak from the Navy’s Red Hill fuel store showed how exposed the city’s groundwater is. When the trades drop, the warm air turns humid and still."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Honolulu Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Waikiki 717.2 (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00519397, 5.8 km away, 26 overlapping years.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Honolulu Intl AP (USW00022521)",
+    "kind": "noaa",
+    "note": "About 417 mm of rain a year; August normal high about 31.6 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00022521.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Honolulu Intl AP (USW00022521)",
+    "kind": "noaa",
+    "note": "About 32 days a year at 32.2 °C or more; measurable rain on about 89 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00022521.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Waikiki 717.2 (USC00519397)",
+    "kind": "noaa",
+    "note": "About 525 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00519397.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Univ of Hawaii 713 (USC00518815)",
+    "kind": "noaa",
+    "note": "About 876 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00518815.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Manoa 712.1 (USC00516122)",
+    "kind": "noaa",
+    "note": "About 1,604 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00516122.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Manoa Lyon Arbo 785.2 (USC00516128)",
+    "kind": "noaa",
+    "note": "About 3,834 mm of rain a year; July is the wettest month.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00516128.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Manoa Lyon Arbo 785.2 (USC00516128)",
+    "kind": "noaa",
+    "note": "Measurable rain on about 282 days a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00516128.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Kaneohe 838.1 (USC00513117)",
+    "kind": "noaa",
+    "note": "About 1,293 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00513117.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Waimanalo Exp F 795.1 (USC00519523)",
+    "kind": "noaa",
+    "note": "About 1,078 mm of rain a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00519523.csv"
+   },
+   {
+    "label": "NWS Honolulu — Climate of Hawaiʻi",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/climate_summary"
+   },
+   {
+    "label": "NWS Honolulu — Mānoa flood of 30 October 2004",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/ManoaFlood20041030/"
+   },
+   {
+    "label": "NWS Honolulu — kona low of December 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/konaLowEventSummaryDec2021"
+   },
+   {
+    "label": "NWS Honolulu — kona storm of 11–15 March 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/marchSevere2026"
+   },
+   {
+    "label": "NWS Honolulu — flooding of 19–24 March 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/marchSevere2026_continued"
+   },
+   {
+    "label": "NWS Honolulu — August 2026 monthly summary (Hurricane Lala)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/august2026monthlysummary"
+   },
+   {
+    "label": "NWS Honolulu — Hurricane Lowell post-storm report, September 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026EP12_Lowell_Summary.pdf"
+   },
+   {
+    "label": "NWS Honolulu — 2026–2027 wet season outlook, 22 October 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/hfo/MediaAdvisory_2026-2027WetSeasonOutlook.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Hawaii (EPA 430-F-16-013, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+    "kind": "usda",
+    "note": "Honolulu’s shore shaded 12b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Honolulu (history, climate records, population, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Honolulu"
+   },
+   {
+    "label": "Wikipedia — Mānoa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manoa"
+   },
+   {
+    "label": "Wikipedia — Waikīkī",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waikiki"
+   },
+   {
+    "label": "Wikipedia — Ala Wai Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ala_Wai_Canal"
+   },
+   {
+    "label": "Wikipedia — Koʻolau Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ko%CA%BBolau_Range"
+   },
+   {
+    "label": "Wikipedia — Diamond Head, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Punchbowl Crater",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Punchbowl_Crater"
+   },
+   {
+    "label": "Wikipedia — Nuʻuanu Pali",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nu%CA%BBuanu_Pali"
+   },
+   {
+    "label": "Wikipedia — Battle of Nuʻuanu",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nu%CA%BBuanu"
+   },
+   {
+    "label": "Wikipedia — Liliʻuokalani",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lili%CA%BBuokalani"
+   },
+   {
+    "label": "Wikipedia — ʻIolani Palace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/%CA%BBIolani_Palace"
+   },
+   {
+    "label": "Wikipedia — Overthrow of the Hawaiian Kingdom",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+   },
+   {
+    "label": "Wikipedia — Attack on Pearl Harbor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+   },
+   {
+    "label": "Wikipedia — USS Arizona Memorial",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/USS_Arizona_Memorial"
+   },
+   {
+    "label": "Wikipedia — Duke Kahanamoku",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duke_Kahanamoku"
+   },
+   {
+    "label": "Wikipedia — Lyon Arboretum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lyon_Arboretum"
+   },
+   {
+    "label": "Wikipedia — Bishop Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bishop_Museum"
+   },
+   {
+    "label": "Wikipedia — Kāneʻohe, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaneohe,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Kapolei, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kapolei,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Pearl City, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pearl_City,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hurricane Iniki",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Iniki"
+   },
+   {
+    "label": "Wikipedia — Red Hill Underground Fuel Storage Facility",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Hill_Underground_Fuel_Storage_Facility"
+   },
+   {
+    "label": "USGS — Supporting sea-level rise preparedness in Hawaiian national parks (2017 harbor water-level record)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/casc-sc/science/supporting-sea-level-rise-preparedness-hawaiian-national-parks"
+   },
+   {
+    "label": "USGS Open-File Report 95-218 — slow-moving landslides, Honolulu District (search result)",
+    "kind": "usgs",
+    "url": "https://pubs.usgs.gov/of/1995/0218/report.pdf"
+   },
+   {
+    "label": "University of Hawaiʻi CTAHR — soils poster (Vertisols, Lualualei soil) (search result)",
+    "kind": "academic",
+    "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/soils_poster_3.pdf"
+   },
+   {
+    "label": "Wikipedia — Red Hill water crisis (Hālawa Shaft closure)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Hill_water_crisis"
+   },
+   {
+    "label": "Wikipedia — Honolulu Volcanics",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Honolulu_Volcanics"
+   },
+   {
+    "label": "Honolulu Star-Advertiser — Kalihi brush fire under control, April 2019 (search result)",
+    "kind": "other",
+    "url": "https://staradvertiser.com/2019/04/08/hawaii-news/kalihi-brush-fire-under-control"
+   },
+   {
+    "label": "USGS — Geology, hydrology and mechanics of a slow-moving, clay-rich landslide, Honolulu",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/geology-hydrology-and-mechanics-a-slow-moving-clay-rich-landslide-honolulu-hawaii"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rainfall scaled to the Waikīkī station (GHCN-Daily USC00519397, 5.8 km away, 26 overlapping years); temperature is the grid’s own, and its August afternoon runs about 1 °C below the airport’s normal. The city record of about 508 mm a year is close to Waikīkī’s 1991–2020 normal of 525 mm but about 22% above the airport’s 417 mm, and it spreads rain too evenly: it gives June about 27 mm where Waikīkī measures 15 mm. On these figures the climate code is hot semi-arid, though a few kilometres inland the rain is enough for a wet tropical one. The rainfall gradient is measured at gauges; the reasons for it come from the Weather Service. Soil pH, risk levels and scores are editorial. Sources give the highest Koʻolau peak as either 945 or 960 m, so the text says about 950 m. No downscaled climate projection is used, and no count of smoke or haze days was found. The soil classes, 2019 Kalihi fire and housing-price record rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Coastal inundation and reef stress.",
-   "outlook2100": "Trade-wind changes uncertain.",
+   "outlook2050": "EPA reports that sea level along Hawaiʻi’s shores rose about 5 to 20 cm from 1960 to 2016 and that a higher sea makes waves, hurricanes and extreme tides worse. For Honolulu that means more frequent flooding of low streets and pressure on Waikīkī’s beach.",
+   "outlook2100": "EPA expects the ocean’s acidity to rise a further 40 to 50 percent by 2100, and says up to 40 percent of reef fish could lose their habitat even with large emission cuts. Reefs help shield the shore, so their loss would add to the coastal risk. It calls projections of future rainfall uncertain.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Sea level and high-tide flooding",
+     "direction": "up",
+     "note": "Up about 5 to 20 cm from 1960 to 2016 (EPA); the harbor gauge set an hourly record in August 2017 (USGS)."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "January nights in 1996–2025 averaged about 0.3 °C warmer than in 1991–2020 in the record used here."
+    },
+    {
+     "variable": "Stream flow and fresh water",
+     "direction": "down",
+     "note": "EPA reports that Hawaiʻi’s average rainfall and stream flow fell over the last century; whether the rainfall trend will continue is not known."
+    },
+    {
+     "variable": "Coral reef health",
+     "direction": "down",
+     "note": "EPA reports more frequent mass bleaching; corals bleached in Kāneʻohe Bay in the fall of 2014."
     }
    ],
-   "resilienceNote": "Freshwater lenses are finite."
-  }
- },
- "history": {
-  "why": "Honolulu occupies Oʻahu’s south shore in the lee of the Koʻolau Range. Trades lift rain on the windward side and leave the city drier, while the Waiʻanae Range shadows the west even more. Urban heat raises nighttime minima downtown relative to valleys. The annual range is small; the spatial range across the island is large. Hurricanes are rarer than on Gulf coasts, tsunamis and surge are not theoretical. Trade-wind lee plus UHI is the mechanism, not a generic tropical beach.",
-  "immersive": "Trade clouds stack on the Koʻolau palis while Waikīkī stays brighter. Afternoons near 30 °C, nights near 19 °C, a range so tight that season is more about rain pulses than temperature. You smell plumeria, reef at low tide, and, in town, exhaust in the inversion. Showers can cross from the valleys in ten minutes. Winter surf on the north shore is another climate; the south shore is the lee calendar. Humidity is constant. The body stops expecting autumn. What it learns instead is windward versus leeward, valley versus asphalt, and the sound of an emergency siren test.",
-  "feel": "Honolulu feels like a big city that never forgets it is on a tropical island. Skyscrapers and hotels crowd the shore between Waikiki and the harbour, but the green, rain-streaked ridges of the Koʻolau Range rise directly behind them, and the steady trade winds carry the smell of the sea and plumeria through the streets. The weather barely changes all year: warm, breezy and bright, with brief showers drifting down from the mountains and rainbows over the valleys.",
-  "seasons": {
-   "winter": "The slightly cooler, wetter season — afternoons near 27°C, nights around 19°C, and occasional winter storms that bring heavy rain and, on the north shore, giant surf. The trade winds sometimes falter, letting cooler, damp air settle in for a few days. Humpback whales migrate into Hawaiian waters from December to April.",
-   "spring": "Warm and gentle — afternoons near 28°C, nights around 20°C, and steady trade winds with passing showers over the mountains. The flowers of the plumeria and shower trees bloom, and the waters off Waikiki are calm.",
-   "summer": "Warm, breezy and dry — afternoons near 30°C, nights around 23°C, and reliable trade winds that keep the heat comfortable. Rain is scarce on the south shore, surf builds on the south-facing beaches, and the city's festivals and outdoor concerts fill the long evenings.",
-   "autumn": "Warm and gradually wetter — afternoons near 30°C in September easing to about 28°C by November, nights around 22°C, and trade winds that occasionally falter, leaving the air muggy. Showers become more frequent by November, the first big winter swells reach the north shore, and the central Pacific hurricane season, though rarely felt, runs to the end of November."
+   "resilienceNote": "Fresh water and the shoreline are the tight points. The rain that feeds the city falls on the Koʻolau, so a drier century or a polluted well matters more here than the dry coast suggests. Moving uphill escapes the sea but not the streams or the slopes above them."
   },
-  "travelerFit": "Visitors come for Waikiki Beach and surfing, the USS Arizona Memorial at Pearl Harbor, hiking Diamond Head, Hawaiian culture and food, and the giant winter waves of the North Shore.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mānoa Valley (≈5 km NE)",
-    "note": "Tucked into the Koʻolau Range just behind the city, Mānoa gets several times as much rain as Waikiki, which keeps it lush, misty and rich in rainbows."
+    "id": "seven-kilometres-seven-times-the-rain",
+    "title": "Seven kilometres, seven times the rain",
+    "paragraphs": [
+     "Read the gauges from the beach inland and the city’s climate changes with each one. In the 1991–2020 normals the airport averages about 417 mm a year, Waikīkī 525 mm, the University of Hawaiʻi campus at the mouth of Mānoa Valley 876 mm, a gauge farther up the valley 1,604 mm, and Lyon Arboretum, near its head, 3,834 mm. Waikīkī and the arboretum are about 7 km apart.",
+     "The cause is the lift. Trade winds bring moist air from the northeast; the Koʻolau forces it up, cloud forms, and the heaviest rain falls on the upper slopes and crest. As the air descends on the leeward side it turns sunny and dry. The Weather Service puts the rainfall over the open sea nearby at roughly 640 to 760 mm a year, so the shore gets less than the ocean and the valley heads several times more.",
+     "The calendar flips with distance too. At the airport July averages about 13 mm, and most rain comes from winter storms. At the arboretum July averages about 390 mm, the most of any month, because the trades that keep the beach dry are the ones that water the ridge. Rain can be measured there on about 282 days a year, against 89 at the airport."
+    ]
    },
    {
-    "label": "Kapolei & the leeward coast (≈30 km W)",
-    "note": "Further into the rain shadow, the leeward side of Oʻahu is hotter and drier, with brown hills and only a fraction of the rain."
+    "id": "windward-is-not-always-wetter",
+    "title": "Windward is not always wetter",
+    "paragraphs": [
+     "Leeward means dry and windward means wet, but the rule needs a map. The windward shore is certainly wetter than Waikīkī: the Kāneʻohe station averages about 1,293 mm a year and Waimānalo about 1,078 mm (1991–2020). Yet both get less than half of what falls at the head of Mānoa Valley, which lies on the leeward side of the crest and inside Honolulu.",
+     "What matters most is closeness to the summit ridge, not which side of it you stand on. The Koʻolau is narrow and its highest peak reaches only about 950 m, low enough for cloud and showers to spill over. Beyond the first few kilometres the air has sunk and dried, and rain falls away quickly. The gauges show the result; the spillover itself is inferred from them and from the Weather Service’s account of how trade-wind rain forms.",
+     "Temperature follows the same line. In August the airport’s normal high is about 31.6 °C and its low 24.2 °C; at the arboretum, at an elevation of about 152 m, they are 26.7 °C and 21.2 °C. A resident can trade a hot, bright apartment for a cool, damp house without leaving the city."
+    ]
+   },
+   {
+    "id": "when-the-trades-stop",
+    "title": "When the trades stop",
+    "paragraphs": [
+     "In winter the trades can be interrupted for days or weeks, and storms forming near the islands draw wet air up from the south. Then the sheltered coast loses its shelter. On 13 March 2026 Honolulu’s official station measured about 140 mm of rain in one day, a third of the airport’s normal year, breaking a record for the date that had stood since 1951.",
+     "Ten days later, on ground already soaked, one more burst sent Mānoa Stream over its banks into shopping-center parking lots, roads and an elementary school. In August the outer bands of Hurricane Lala brought the stream to the highest level in its gauge record at Woodlawn Drive, in a month when the coast is normally dry.",
+     "A storm can also stay stuck on the hills. On the evening of 30 October 2004 a thunderstorm locked against the Koʻolau dropped about 256 mm on Lyon Arboretum in 12 hours while a gauge downtown caught about 9 mm. The water came down Mānoa Stream and through the university campus, flowing around the building that houses the Weather Service’s own office. Dry pavement downtown is no guide to what a stream is about to do."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Honolulu lies on the south shore of Oʻahu, sheltered from the northeast trade winds by the Koʻolau Range. The range lifts the moist air and takes most of its rain on the crest and in the valley heads; by the time the air sinks to the harbor it is drier, and the city record shows only about 508 mm a year. The sea holds temperature steady, with afternoons between about 27 °C and 30 °C all year. Shelter fails when the trades do: winter storms from the south strike the open side of the island, and hills that rise straight from the city send their water down short, steep streams.",
   "history": [
-   "On 17 January 1893, a group of American and European businessmen, backed by sailors and marines from the US warship Boston who had come ashore in Honolulu, overthrew Queen Liliʻuokalani, the last monarch of the Kingdom of Hawaiʻi. The queen, hoping to avoid bloodshed, yielded her authority, as she wrote, to the superior force of the United States, believing Washington would restore her to the throne once it learned the facts. It did not. In 1895, after a failed uprising by her supporters, she was imprisoned in her own palace, and in 1898 the United States annexed Hawaiʻi. A century later, in 1993, Congress passed a resolution formally apologising for the overthrow.",
-   "The harbour at Honolulu, whose name means sheltered bay, was little used until the 1790s, when Western ships began calling. In 1795 Kamehameha the Great conquered Oʻahu at the Battle of Nuʻuanu, driving the island's defenders over the cliffs of the Nuʻuanu Pali, and went on to unite all the Hawaiian Islands. Honolulu became a port for whalers and traders, and in 1845 King Kamehameha III moved the capital here from Lahaina. American missionaries and planters followed, and sugar plantations brought workers from China, Japan, Portugal and the Philippines, creating the mixed population that defines Hawaiʻi today. In 1882 King Kalākaua completed ʻIolani Palace, which had electric lights before the White House.",
-   "After annexation, Honolulu became the headquarters of American power in the Pacific. On 7 December 1941, Japanese aircraft attacked the US fleet at Pearl Harbor, just west of the city, killing more than 2,400 Americans and drawing the United States into the Second World War. Hawaiʻi became the fiftieth state in 1959, and jet travel turned Waikiki into one of the world's most famous beach resorts. Barack Obama was born in Honolulu in 1961. The city now faces some of the highest housing costs in the nation, and a renewed movement for Native Hawaiian culture and rights."
+   "People had settled where Honolulu now stands by about the 11th century, according to oral histories and artifacts, and the name means “sheltered harbor” or “calm port”. In the early 1790s the British captain William Brown became the first foreigner recorded sailing into the harbor. In May 1795 Kamehameha I landed on Oʻahu’s south shore and drove Kalanikūpule’s defenders up Nuʻuanu Valley to the cliffs at its head, winning the island; he moved his court to what is now downtown in 1809.",
+   "Merchant ships crossing between North America and Asia made the harbor busy, and in 1845 Kamehameha III moved the kingdom’s capital here from Lahaina. On 17 January 1893 a Committee of Safety, made up of foreign residents and Hawaiian subjects of American descent, overthrew Queen Liliʻuokalani while troops from the USS Boston were ashore. She yielded under protest “to the superior force of the United States”. Annexation followed in 1898, and Congress formally apologized to Native Hawaiians in 1993.",
+   "On 7 December 1941 Japanese aircraft attacked the fleet at Pearl Harbor, northwest of the city, killing 2,403 Americans and bringing the United States into the Second World War. Hawaiʻi became a state in 1959, and the growth of air travel that followed helped make Waikīkī the center of the islands’ tourism. The city itself counted 350,964 people in 2020, and an estimate for 2025 puts it lower, at 341,868."
   ],
-  "deepTitle": "Palace and harbour",
+  "deepTitle": "Palace, pali, canal",
   "deep": [
-   "Queen Liliʻuokalani was a gifted musician and composer who wrote more than 150 songs, including Aloha ʻOe, perhaps the most famous Hawaiian song of all. During her imprisonment in ʻIolani Palace, she composed music and worked on a translation of the Kumulipo, the Hawaiian creation chant. She spent the rest of her life campaigning for the rights of her people and died in 1917.",
-   "Waikiki was once a marshland of taro patches and fishponds, a retreat for Hawaiian royalty. In the 1920s the Ala Wai Canal was dug to drain it, and hotels rose along the beach. Duke Kahanamoku, a Native Hawaiian swimmer who won Olympic gold medals in 1912 and 1920, popularised surfing around the world, and the beachboys of Waikiki taught generations of tourists to ride the waves.",
-   "The USS Arizona Memorial at Pearl Harbor spans the sunken hull of the battleship, where more than 1,100 sailors and marines died. Oil still seeps from the wreck, rising to the surface in small drops that visitors call the tears of the Arizona. The memorial is one of the most visited sites in Hawaiʻi.",
-   "Honolulu's climate is shaped by the trade winds, which blow from the northeast across the islands for most of the year. As the moist air rises over the Koʻolau Range, it drops heavy rain on the windward side and on the mountain crests, then descends, warmer and drier, over Honolulu, which lies in the mountains' rain shadow. That is why it can rain in Mānoa Valley while the sun shines on Waikiki a few kilometres away."
+   "After supporters of the monarchy rebelled in January 1895, the Republic arrested Liliʻuokalani and held her in an upstairs room of ʻIolani Palace. She gave up the throne in exchange for the release of jailed supporters, transcribed songs without an instrument, among them her earlier “Aloha ʻOe”, and worked on a quilt that is still shown there. Her translation of the Kumulipo, a Hawaiian creation chant, was published in 1897. She died in Honolulu on 11 November 1917.",
+   "The Battle of Nuʻuanu is known in Hawaiian as Kalelekaʻanae, “the leaping mullet”, for the warriors driven off the cliff. More than 700 are said to have jumped or been pushed, though histories of the battle conflict. When the pali road was being improved in 1898, workers found some 800 skulls below the cliff, believed to be from the battle. Today a lookout stands above the highway tunnels, in the gap where the trades pour through.",
+   "Waikīkī means “spouting fresh water”, after the springs and streams that fed its wetlands. Water from Makiki, Mānoa and Pālolo valleys once reached the sea there through ponds, rice paddies and small farms. Between 1921 and 1928 the Ala Wai Canal was dug to drain them, and the dredged spoil was sold to raise the new building land. Mānoa and Pālolo streams still empty into the canal, and federal flood experts have warned that heavy rain could send it over its banks.",
+   "Diamond Head and Punchbowl are not part of the old Koʻolau volcano’s main body. They belong to the Honolulu Volcanics, a scatter of 30 to 40 later vents that broke out long after the big shield had gone quiet and begun to erode. Diamond Head is thought to be 400,000 to 500,000 years old and Punchbowl about 75,000 to 100,000. Hawaiians call Diamond Head Lēʻahi, probably for the ridge’s likeness to a tuna’s fin; Punchbowl now holds the National Memorial Cemetery of the Pacific."
   ]
  },
  "hero": {
   "file": "View towards Diamond Head from Waikiki (5216373638).jpg",
-  "alt": "Diamond Head from Waikiki on Oʻahu's leeward shore"
+  "alt": "Diamond Head seen across the water from Waikīkī"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 508 mm a year; January afternoons near 27 °C, August near 30 °C, nights 19 to 23 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 507.9; highC January 26.6, August 30.4; lowC January 18.7, August 23.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSh: hot semi-arid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 507.9; October–March about 62% of rain; monthly highC and lowC average about 25",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "No frost, coldest night about 14.4 °C, longest dry spell about 26 days, about 263 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0; coldestNightOfAnAverageYearC 14.4; longestDrySpellDays 25.7; nightsAbove20C 263.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 156 mm, summer 87 mm, September 34 mm, November 60 mm, May 31 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 155.5; summer precipMm 86.9; September 33.7; November 60.4; May 30.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "January nights about 0.3 °C warmer in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC 0.3 (January nights)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2–4]",
+    "claim": "Hilo 3,510 mm, Kona 601 mm, Kula warmest-month afternoons near 26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "hilo-hi annual 3512.3; kailua-kona-hi annual 600.8; kula-hi August highC 25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Airport 417 mm a year, July 13 mm; August 31.6/24.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00022521.csv",
+    "quote": "MLY-PRCP-NORMAL sums to 16.41 inches; July 0.52; August TMAX 88.8, TMIN 75.6 °F",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 32 days a year at 32.2 °C or more; 89 days with measurable rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00022521.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 31.6; ANN-PRCP-AVGNDS-GE001HI 89.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Waikīkī averages about 525 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00519397.csv",
+    "quote": "WAIKIKI 717.2, HI US ANN-PRCP-NORMAL 20.65",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "University campus gauge about 876 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00518815.csv",
+    "quote": "UNIV OF HAWAII 713, HI US ANN-PRCP-NORMAL 34.49",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mid-valley Mānoa gauge about 1,604 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00516122.csv",
+    "quote": "MANOA 712.1, HI US ANN-PRCP-NORMAL 63.13",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lyon Arboretum 3,834 mm, rain on 282 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00516128.csv",
+    "quote": "MANOA LYON ARBO 785.2, HI US ANN-PRCP-NORMAL 150.96; ANN-PRCP-AVGNDS-GE001HI 282.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "July is the arboretum’s wettest month at about 390 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manoa",
+    "quote": "12.87 (327) 15.35 (390) 12.66 (322)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Kāneʻohe 1,293 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00513117.csv",
+    "quote": "KANEOHE 838.1, HI US ANN-PRCP-NORMAL 50.90",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Waimānalo 1,078 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00519523.csv",
+    "quote": "WAIMANALO EXP F 795.1, HI US ANN-PRCP-NORMAL 42.43",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Open sea receives roughly 640 to 760 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "Over the ocean near Hawaii, rainfall averages between 25 and 30 inches a year.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Rain is heaviest on crests, least in leeward lowlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "Amounts are greatest over upper slopes and crests and least in the leeward lowlands.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Trades can fail for days or weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "in winter, the trade winds may be interrupted for days or weeks",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "The sea is warmest in late September or early October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "a high near 80 degrees in late September or early October",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 140 mm on 13 March 2026, breaking a 1951 record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/marchSevere2026",
+    "quote": "Honolulu: 5.51 inches, which breaks the old record of 3.33 inches set in 1951",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "23 March 2026 overflow into lots, roads and a school",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/marchSevere2026_continued",
+    "quote": "overflowed and inundated the parking lots of nearby shopping centers, area roads, and an elementary school",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Record level at Woodlawn Drive in August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/august2026monthlysummary",
+    "quote": "Mānoa Stream at Woodlawn Drive and Waikāne Stream, recorded their highest peak water levels in their periods of record",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Flooding and landslides during Lala closed parts of H-1 and Pali Highway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/august2026monthlysummary",
+    "quote": "portions of the H-1 Freeway and Pali Highway on Oʻahu",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Waist-deep water closed part of the H-1 in December 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/konaLowEventSummaryDec2021",
+    "quote": "the H-1 Freeway westbound through Honolulu was closed due to waist-deep water",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "30 October 2004: water flowed around the Weather Service building on campus",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/ManoaFlood20041030/",
+    "quote": "two to three feet of water flowed through the parking lot and around the building",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "256 mm at Lyon Arboretum and about 9 mm downtown in 12 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/ManoaFlood20041030/",
+    "quote": "Manoa Lyon Arboretum 10.07; Aloha Tower Downtown Honolulu 0.34",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "A falling tree killed a man at Waimānalo during Lowell",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/TropicalEventSummary/PSHHFO_2026EP12_Lowell_Summary.pdf",
+    "quote": "a 31 year old male in Waimanalo was killed when a tree fell on his tent",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "No official drought from the end of May through September 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/MediaAdvisory_2026-2027WetSeasonOutlook.pdf",
+    "quote": "no official drought statewide from the end of May through September",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Possible out-of-season fires after heavy rain added fuel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/hfo/MediaAdvisory_2026-2027WetSeasonOutlook.pdf",
+    "quote": "Higher potential for “out of season” fires due to a prolonged period of dry fuels",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Iniki gusts to 132 km/h at Waiʻanae",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Iniki",
+    "quote": "an island-wide peak gust of 82 mph (132 km/h) in Waianae",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low 11 °C in 1902 and 1969; record high 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Honolulu",
+    "quote": "The lowest recorded temperature was 52 °F (11 °C) on February 16, 1902, and January 20, 1969.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Hālawa Shaft shut on 2 December 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_Hill_water_crisis",
+    "quote": "BWS stopped pumping water from the Hālawa Shaft on December 2, 2021",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The shaft gave urban Honolulu about 20% of its water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_Hill_water_crisis",
+    "quote": "which is about 20% of the water used by urban Honolulu",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "A 2012 project widened about 520 m of beach by about 11 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Waikiki",
+    "quote": "widened the 1,700-foot-long (520 m) beach by about 37 feet (11 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "King tides worsened erosion in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Waikiki",
+    "quote": "In 2017, beach erosion worsened with high-energy king tides and elevated sea levels.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Record hourly harbor level on 21 August 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/casc-sc/science/supporting-sea-level-rise-preparedness-hawaiian-national-parks",
+    "quote": "Honolulu Harbor observed the highest hourly water level since tide gauge record collection began in 1905",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The Alani-Paty landslide has damaged homes, streets and utilities and moves in rainy periods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-hydrology-and-mechanics-a-slow-moving-clay-rich-landslide-honolulu-hawaii",
+    "quote": "The Alani-Paty landslide has damaged streets, utilities, and homes",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2019 Kalihi Valley fire of about 6 ha did not reach homes",
+    "verdict": "supported",
+    "sourceUrl": "https://staradvertiser.com/2019/04/08/hawaii-news/kalihi-brush-fire-under-control",
+    "quote": "burned about 15 acres of land but did not reach residences",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Oʻahu single-family median set a record in June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.staradvertiser.com/2026/07/07/hawaii-news/oahu-home-sales-median-price-hit-record-1242500-in-june/",
+    "quote": "oahu home sales median price hit record",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Vertisols occur in poorly drained valleys; Lualualei soil is the example",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/soils_poster_3.pdf",
+    "quote": "The Lualualei soil on Oahu is an example.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 22 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_K._Inouye_International_Airport",
+    "quote": "Statistics (2025) Total passengers 21,985,522",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Queen’s has 575 beds and the only Level I trauma center in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Queen's_Medical_Center",
+    "quote": "the only designated Level I trauma center in the state of Hawaiʻi",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Skyline reached the airport in October 2025; downtown due 2031",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skyline_(Honolulu)",
+    "quote": "opened on October 16, 2025. Segment 3, continuing the line across Urban Honolulu to Downtown , is due to open in 2031.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Kapolei designated second city in 1977, 21,411 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kapolei,_Hawaii",
+    "quote": "In 1977, the government designated it as the \"second city\" of Oʻahu",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Pearl City 45,295 people, north shore of Pearl Harbor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pearl_City,_Hawaii",
+    "quote": "Pearl City sits along the north shore of Pearl Harbor",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Bananas remain the main crop at Kāneʻohe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaneohe,_Hawaii",
+    "quote": "leaving banana orchards as the only remaining commercial crop of consequence in the area",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Honolulu shore in zone 12b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Hawaii: 12b, 55 to 60 °F",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Trail built 1908, rises about 170 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+    "quote": "The trail rises 560 feet and includes a series of steep paths, stairs, and tunnels.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "1,102 of 1,177 rest at the USS Arizona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Arizona_Memorial",
+    "quote": "marks the resting place of 1,102 of the 1,177 sailors and Marines killed",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Lyon Arboretum: 81 ha, 1918, watershed restoration",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyon_Arboretum",
+    "quote": "established in 1918 by the Hawaiian Sugar Planters' Association to demonstrate watershed restoration",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Queen yielded under protest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom",
+    "quote": "I yield to the superior force of the United States of America",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Liliʻuokalani was held in an upstairs room and gave up the throne for her supporters’ release",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lili%CA%BBuokalani",
+    "quote": "she abdicated her throne in return for the release (and commutation of the death sentences) of her jailed supporters",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "More than 700 warriors went over the cliff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Nu%CA%BBuanu",
+    "quote": "over 700 Oʻahu warriors either jumped or were pushed over the edge of the pali",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Ala Wai Canal dug 1921 to 1928",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ala_Wai_Canal",
+    "quote": "began in 1921 and was completed in 1928",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Honolulu Volcanics: 30 to 40 vents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Honolulu_Volcanics",
+    "quote": "About 30–40 vents have been identified.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Sea level up 5 to 20 cm since 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "Since 1960, sea level has risen between two and eight inches relative to Hawaii’s shoreline.",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "reaches an elevation of 945 m",
+    "now": "stands at an elevation of about 950 m",
+    "why": "The cited range article gives 945 m in its text and 960 m in its table; the peak’s own article gives 960 m"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "reaches only 945 m, low enough",
+    "now": "reaches only about 950 m, low enough",
+    "why": "Same conflict between sources, 945 m and 960 m"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "That spillover is the editor’s reading of the gauges and the Weather Service’s account, not a separate measurement.",
+    "now": "The gauges show the result; the spillover itself is inferred from them and from the Weather Service’s account of how trade-wind rain forms.",
+    "why": "Reworded: production language belongs in confidenceNotes"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "no wildfire inside the city turned up in the sources opened. Dry leeward slopes are more exposed: in October 2026",
+    "now": "but dry slopes at the edges do burn: a fire in April 2019 burned about 6 ha above homes in Kalihi Valley without reaching them (search result). In October 2026",
+    "why": "Text about the research removed and a dated local fire added from a search result"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "but expected drought to develop in many areas in the second half of the winter. A main city well, Hālawa Shaft, was shut in 2021 after the Red Hill fuel leak (search result).",
+    "now": "but said that if its dry forecast holds, drought should develop in many areas in the second half of the winter. Hālawa Shaft, which gave urban Honolulu about 20% of its water, was shut on 2 December 2021 as a precaution after the Navy’s Red Hill fuel leak.",
+    "why": "The outlook is conditional; the well closure now rests on an opened page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No count of smoke or volcanic-haze days in the city was found, so this level is an estimate.",
+    "now": "The level is an estimate, not a count of smoky or hazy days.",
+    "why": "Research commentary removed"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "2026 brought two close calls: Lala closed",
+    "now": "two storms affected Oʻahu in 2026: flooding and landslides from Lala closed",
+    "why": "Lala passed near Hawaiʻi Island, not Honolulu, and a storm that killed a man is more than a close call"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Steep valley walls stand over clay soils, and USGS has studied slow-moving landslides in Honolulu’s valleys (search result).",
+    "now": "Slow-moving landslides in clay have damaged homes, streets and utilities in Honolulu’s valleys, and USGS found that one of them moves mainly in rainy periods (search result).",
+    "why": "Says what the slides did, which is what a buyer needs; repeated by the checker’s own search"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "in a summer of king-tide flooding. ",
+    "now": "in a year when king tides worsened erosion at Waikīkī. ",
+    "why": "Matches the opened Waikīkī article, which describes 2017 king tides and erosion"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "is about 7 km west of downtown",
+    "now": "is about 7 km west-northwest of downtown",
+    "why": "Recomputed bearing is 281–284 degrees"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the mainland is about 3,800 km away by air",
+    "now": "the nearest point of the mainland is about 3,800 km away",
+    "why": "The source gives the distance to the nearest mainland point"
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "but Kona’s rain peaks in summer while Honolulu’s falls mostly from October to March.",
+    "now": "but Kona’s rain is spread almost evenly, with slightly more from May to October, while Honolulu’s falls mostly from October to March.",
+    "why": "Kona’s sheet gives about 55% from May to October: a lean, not a summer peak"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Orchids",
+    "now": "Sweet potatoes",
+    "why": "No opened source supports orchids; the Kāneʻohe article names sweet potatoes and taro as traditional crops"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "and Duke Kahanamoku became known;",
+    "now": "and Duke Kahanamoku developed his surfing and swimming as a boy;",
+    "why": "What the Kahanamoku article says"
+   },
+   {
+    "field": "experience.texture",
+    "was": "a leaking Navy fuel store at Red Hill has shown",
+    "now": "the 2021 leak from the Navy’s Red Hill fuel store showed",
+    "why": "The old wording implied a leak still in progress"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "makes waves, storm surge and extreme tides worse",
+    "now": "makes waves, hurricanes and extreme tides worse",
+    "why": "EPA’s own list"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "where the Weather Service’s own office stood in it.",
+    "now": "flowing around the building that houses the Weather Service’s own office.",
+    "why": "The office page says the water passed through the parking lot and around the building, which was not damaged"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "jets and high-rise hotels turned Waikīkī into the center of the islands’ tourism",
+    "now": "the growth of air travel that followed helped make Waikīkī the center of the islands’ tourism",
+    "why": "Closer to the source, which credits statehood and air travel"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "its population is estimated to have fallen since",
+    "now": "an estimate for 2025 puts it lower, at 341,868",
+    "why": "Replaced a vague statement with the figure"
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "for the warriors driven off the cliff. About 400 are thought to have died, though histories of the battle conflict.",
+    "now": "for the warriors driven off the cliff. More than 700 are said to have jumped or been pushed, though histories of the battle conflict.",
+    "why": "The cited article gives over 700; no opened source gives 400"
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "and engineers have warned",
+    "now": "and federal flood experts have warned",
+    "why": "Source attributes the warning to federal flood experts"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The harbor water-level record, landslide study, soil classes, Hālawa Shaft closure and housing-price record rest on search results, not opened pages.",
+    "now": "Sources give the highest Koʻolau peak as either 945 or 960 m, so the text says about 950 m. No downscaled climate projection is used, and no count of smoke or haze days was found. The harbor water-level record, landslide studies, soil classes, 2019 Kalihi fire and housing-price record rest on search results, not opened pages.",
+    "why": "Brought into line with the sources now used"
+   },
+   {
+    "field": "history.history.0",
+    "was": "In November 1794 the British captain William Brown became the first foreigner recorded sailing into the harbor.",
+    "now": "In the early 1790s the British captain William Brown became the first foreigner recorded sailing into the harbor.",
+    "why": "Sources disagree: the Honolulu article says November 1794, the Battle of Nuʻuanu article about 1792 with the exact date unknown."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Slow-moving landslides in clay have damaged homes, streets and utilities in Honolulu’s valleys, and USGS found that one of them moves mainly in rainy periods (search result).",
+    "now": "The slow-moving Alani-Paty landslide in Mānoa, a clay slide under about 60 house lots, has damaged homes, streets and utilities, and USGS found that its main body moves in rainy periods.",
+    "why": "Now rests on the opened USGS page, which describes one named landslide, not several valleys."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "according to USGS (search result), in a year",
+    "now": "according to USGS, in a year",
+    "why": "The USGS page was opened and confirms the record."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "in August 2017 (search result).",
+    "now": "in August 2017 (USGS).",
+    "why": "The USGS page was opened and confirms the record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The harbor water-level record, landslide studies, soil classes, 2019 Kalihi fire and housing-price record rest",
+    "now": "The soil classes, 2019 Kalihi fire and housing-price record rest",
+    "why": "The harbor and landslide pages have now been opened."
+   },
+   {
+    "field": "place.liveSignals.costPressure",
+    "was": "76",
+    "now": "85",
+    "why": "The text reports a record Oʻahu house price in June 2026, and living costs far above the US average; 85 matches the Hanalei entry."
+   },
+   {
+    "field": "place.risks.flood.level",
+    "was": "elevated",
+    "now": "high",
+    "why": "Mānoa Stream flooded in 2004 and March 2026 and set a gauge record in August 2026; floods also closed the H-1 in December 2021 and August 2026."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "No downscaled projection for the city is used here.",
+    "why": "Text about how the profile was made; moved to confidenceNotes"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Honolulu Board of Water Supply — Hālawa Shaft shutdown, 2021 (search result)",
+    "why": "Search-only source for a water fact, replaced by the Red Hill water crisis article, which was opened"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Honolulu Star-Advertiser — BWS updates efforts on Red Hill remediation, 20 November 2025 (search result)",
+    "why": "Search-only source for a water fact, replaced by the Red Hill water crisis article, which was opened"
+   }
+  ]
  }
 }

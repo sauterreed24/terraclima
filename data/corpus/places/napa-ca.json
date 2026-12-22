@@ -10,23 +10,22 @@
   "name": "Napa Valley Floor",
   "lat": 38.2975,
   "lon": -122.2869,
-  "elevationM": 20,
-  "reliefContext": "North-south alluvial trough between the Mayacamas and Vaca ranges; cool marine air intrudes through Petaluma Gap.",
-  "biome": "Mediterranean vineyard and oak savanna",
-  "koppen": "Csa",
+  "elevationM": 6,
+  "reliefContext": "Napa lies near the southern end of the Napa Valley, where the valley floor opens toward San Pablo Bay. The Mayacamas Mountains rise on the west and the Vaca Mountains on the east; the floor climbs from sea level in the south to about 110 m at Calistoga, below Mount Saint Helena. The Napa River runs through the city and becomes a tidal estuary downstream.",
+  "biome": "Vineyards and suburbs on the valley floor, with oak grassland, chaparral and mixed evergreen forest on the ranges to either side",
+  "koppen": "Csb",
   "archetypes": [
    "mediterranean-pocket",
-   "orchard-valley",
-   "thermal-belt"
+   "orchard-valley"
   ],
   "drivers": [
-   "gap-winds",
    "marine-layer",
-   "aspect-slope"
+   "sea-breeze",
+   "gap-winds"
   ],
-  "summaryShort": "World-famous wine valley where gap flow and fog delay ripening — Cabernet country built on nightly cooling.",
-  "summaryImmersive": "The city of Napa lies at the southern end of the Napa Valley, between the Mayacamas Mountains and the Vaca Range. Summer days are hot and dry, with afternoons near 30°C. In the evening cool air and fog move up the valley from San Pablo Bay, nights fall to about 13°C, and the fog often lasts until mid-morning. That daily swing is what the vineyards depend on. Almost no rain falls from June to September. Winter is mild and wet, with afternoons near 15°C, and brings most of the year's 700 mm. Wildfire is the serious risk: fires in 2017 and 2020 burned into the hills on both sides of the valley.",
-  "whyDistinct": "Complex terrain channels + fog penetration + inland heat produce one of the steepest wine mesoclimates in the New World in a narrow corridor.",
+  "summaryShort": "Napa County’s largest city, near the cool end of the Napa Valley, where bay air tempers dry summers that grow hotter up the valley.",
+  "summaryImmersive": "On many summer mornings fog covers the Napa Valley until mid-morning, then gives way to a dry, warm afternoon. The city sits near the valley’s southern end, where cool air from San Pablo Bay comes in first. Summer afternoons average near 30 °C and nights near 13 °C, and July and August together bring about 1 mm of rain. Drive up the valley and the bay’s hold weakens: Calistoga, about 41 km northwest, has more than twice as many days at 32.2 °C or more. Winter is mild and wet, with afternoons near 15 °C and about 416 mm of the year’s 700 mm of rain. Vineyards and visitors support much of the economy, and housing is expensive. The hills carry the hardest risk: fires in 2017 and 2020 killed people, burned homes and wineries, and brought smoke at harvest.",
+  "whyDistinct": "The Napa Valley is open to San Pablo Bay at its southern end and closed by Mount Saint Helena at its northern end. Fog and cool Pacific air enter from the south, so the climate changes along the floor rather than only with height. In the 1991–2020 normals, July afternoons average 25.9 °C at Napa County Airport, 28.5 °C at Napa State Hospital in the city’s south, 31.5 °C at St. Helena and 31.9 °C at Calistoga, over a distance of about 51 km. Carneros, at the bay end, is known for Pinot Noir and Chardonnay; its petition called it too cool to ripen Cabernet Sauvignon well.",
   "climate": {
    "tempHighC": [
     14,
@@ -72,66 +71,82 @@
    ],
    "annualPrecipMm": 603,
    "frostFreeDays": 300,
-   "hardinessZone": "10a"
+   "hardinessZone": "9b"
   },
   "soil": {
-   "texture": "Alluvial gravel and volcanic fans",
-   "drainage": "good",
+   "texture": "Alluvial loams and gravelly loams on fans, terraces and flood plains, with clay loams toward the bay",
+   "drainage": "moderate",
    "phRange": [
-    5.8,
-    6.8
+    6.1,
+    7.3
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Soils change over short distances. The Yolo series, on alluvial fans and flood plains, is very deep and well drained, with a slightly acid or neutral surface layer; the Bale series, on nearly level fans and terraces, is somewhat poorly drained. Shallow Haire and Diablo clays are common toward Carneros, while the Coombs gravelly loams east of the city drain well. The 6.1–7.3 pH range is an editor’s estimate from the Yolo description, so test any lot."
   },
   "growability": {
    "score": 88,
-   "hardinessZone": "10a",
+   "hardinessZone": "9b",
    "growsWell": [
-    "Wine grapes",
+    "Wine grapes, with Chardonnay, Merlot and Cabernet Sauvignon all planted just north of the city",
     "Olives",
-    "Stone fruit",
-    "Market vegetables"
+    "Plums and prunes",
+    "Pears",
+    "Apricots and apples",
+    "Tomatoes, peppers and squash with summer water"
    ],
    "tricky": [
-    "Cool-climate brassicas in summer heat"
-   ]
+    "Anything left unirrigated through a dry spell that averages about 130 days",
+    "Tender shoots on low ground in early spring, when frost can still follow bud break",
+    "Lettuce, spinach and other cool-season greens in July and August"
+   ],
+   "orchard": "Wine grapes dominate, and by the end of the twentieth century they covered well over 90% of the county’s farmland. Fruit came before that: Carneros shipped pears, plums, apples and apricots, and Calistoga grew prunes and walnuts. William Winter, who bought land in Carneros in 1855, planted olive trees there as well as grapes.",
+   "homeGarden": "About 310 frost-free days and roughly 2,200 growing degree days (base 10 °C) suit tomatoes, peppers and squash, given steady watering: only about 5 mm of rain falls from June to August. Winters in USDA zone 9b are mild, but plan for a few frosts; the State Hospital station averages about 12 nights a year at or below freezing (1991–2020)."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Atlas Fire started on 8 October 2017 in the hills about 11 km north-northeast, burned about 20,900 ha, destroyed 783 structures and killed six people; an evacuation advisory covered parts of the city. In 2020 the Glass Fire up the valley destroyed 308 homes and 343 commercial buildings in Napa County."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The 1986 Napa River flood forced at least 5,000 people out, destroyed 250 homes and killed three. The river flooded downtown again at the end of 2005, and about 1,000 homes were hit across the county. A flood project built between 2000 and 2015 lowers the risk downtown, but the river can still flood elsewhere: it reached minor flood stage at St. Helena in February 2025."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Napa State Hospital recorded only about 234 mm of rain from October 2020 to September 2021, with 20 days missing, against a normal of about 677 mm. The county declared a drought emergency on 8 March 2022 and lifted it on 30 May 2023."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 13 days in an average year pass 35 °C. Napa State Hospital reached 45.6 °C on 6 September 2022, the highest reading in its record, and stayed at 37.8 °C or more for five days running."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −2.4 °C. The lowest reading at Napa State Hospital, −10 °C on 22 December 1990, shows that a hard freeze is possible but rare."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Heavy smoke reached the county in October 2019. In 2020, after the Glass Fire, eight percent of the season’s wine grapes were left unharvested as unusable, and the August lightning fires had already burned the hills nearby."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The main storm hazard is heavy winter rain rather than wind or snow: Napa State Hospital measured about 136 mm in the day ending on the afternoon of 24 October 2021. Measurable snow is rare."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The city stands mostly on flat valley floor about 6 m above sea level, so the risk is concentrated on the hills to either side. An ancient slide shaped the ground at Coombsville, just east of the city; hillside buyers should ask for a site report."
    },
    "coastal": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The city is about 27 km from the middle of San Pablo Bay, but its river becomes a tidal estuary just downstream and the published elevation is only about 6 m. EPA expects sea level in California to rise by roughly 0.3 to 1.2 m in the next century."
    }
   },
   "scores": {
@@ -143,106 +158,972 @@
    "tradeoff": 52
   },
   "relocationFit": [
-   "wine industry",
-   "retirees"
+   "wine and hospitality work",
+   "retirees",
+   "gardeners",
+   "Bay Area access"
   ],
   "travelFit": [
    "wine tasting",
-   "hot-air balloons"
+   "cycling the Vine Trail",
+   "food and restaurants",
+   "hot springs up the valley",
+   "art and live music"
   ],
-  "whoWouldLove": "Viticulture and Mediterranean gardening devotees.",
-  "whoMightNot": "Budget shoppers; fire-smoke sensitive.",
+  "whoWouldLove": "People who want dry, warm summers with cool nights, a long gardening season, vineyards at the edge of town, a hospital in the city and the Bay Area within reach.",
+  "whoMightNot": "Anyone on a tight housing budget, anyone whose lungs or heart suffer in wildfire smoke, and anyone uneasy about living near fire-prone hills, a flood-prone river and an active fault.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 72,
-   "accessFriction": 58,
+   "accessFriction": 24,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Napa",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Napa, California (population, transport, employers)",
+     "url": "https://en.wikipedia.org/wiki/Napa,_California"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Queen of the Valley Medical Center",
+     "url": "https://en.wikipedia.org/wiki/Queen_of_the_Valley_Medical_Center"
+    },
+    {
+     "label": "U.S. Census Bureau QuickFacts — Napa city, California, 2019–2023 housing and income (search result)",
+     "url": "https://www.census.gov/quickfacts/fact/table/napacitycalifornia/PST045223"
     }
-   ]
-  }
+   ],
+   "note": "Napa has 79,246 people (2020) and its own hospital, Queen of the Valley, a Level III trauma center with 208 beds. Its local airport is mainly for general aviation; Oakland and San Francisco airports are about 80 km south. Highways 29 and 12 connect to the Bay Area and Interstate 80, and an Amtrak bus stops daily. Census figures for 2019–2023 put the median owner-occupied home at about eight times the city’s median household income."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Calistoga, CA",
+    "note": "About 41 km northwest, at the closed northern end of the valley: the 1991–2020 station normals give about 71 days a year at 32.2 °C or more against about 32 at Napa State Hospital, about 36 nights at or below freezing against about 12, and about 980 mm of rain against 677 mm."
+   },
+   {
+    "label": "Los Carneros",
+    "note": "Low hills about 11 km west-southwest, facing San Pablo Bay: fog and steady bay wind make it the coolest and windiest wine district in Napa and Sonoma counties, and its petition reported bud break about 7 to 14 days later than elsewhere in the Napa Valley."
+   },
+   {
+    "placeId": "point-reyes-ca",
+    "label": "Point Reyes Peninsula, CA",
+    "note": "About 52 km west-southwest, on the open Pacific: summer afternoons average near 24 °C rather than 30 °C, winter nights near 6.5 °C rather than 4.4 °C, and frost is almost unknown."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Napa",
+    "role": "hub",
+    "population": "79,246 (2020)",
+    "note": "County seat and largest city of Napa County, founded by Nathan Coombs in 1847 and incorporated in 1872; the river runs through downtown."
+   },
+   {
+    "name": "American Canyon",
+    "role": "town",
+    "population": "21,837 (2020)",
+    "note": "About 15 km south-southeast, below the county airport; incorporated in 1992, and the county’s second-largest city."
+   },
+   {
+    "name": "St. Helena",
+    "role": "town",
+    "population": "5,430 (2020)",
+    "note": "About 28 km northwest, among some of the valley’s oldest wineries; home to the Culinary Institute of America at Greystone."
+   },
+   {
+    "name": "Calistoga",
+    "role": "town",
+    "population": "5,228 (2020)",
+    "note": "About 41 km northwest, a hot-springs resort town developed by Samuel Brannan; evacuated for fire in both 2017 and 2020."
+   },
+   {
+    "name": "Yountville",
+    "role": "town",
+    "population": "3,436 (2020)",
+    "note": "About 14 km north-northwest, renamed in 1867 for George C. Yount; almost a third of its people live at the Veterans Home of California."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride or walk the Napa Valley Vine Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A paved walking and cycling path planned to run about 76 km from the Vallejo ferry terminal to Calistoga. Sections are open through Napa and between St. Helena and Calistoga; the Yountville to St. Helena link was still to come, with completion planned for 2028."
+   },
+   {
+    "label": "Take the Napa Valley Wine Train",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "An excursion train on about 29 km of track between Napa and St. Helena, past Yountville, Oakville and Rutherford; the line was saved after Southern Pacific moved to abandon it in 1985."
+   },
+   {
+    "label": "See the di Rosa Center for Contemporary Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "About 7 km southwest in Carneros: a collection of some 1,600 works by Northern California artists, with galleries and a sculpture meadow around a lake."
+   },
+   {
+    "label": "Go to a show at the Napa Valley Opera House",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "An Italianate theatre downtown that opened in February 1880 with HMS Pinafore, closed in 1914, and reopened in stages in 2002 and 2003; it now holds two music venues."
+   },
+   {
+    "label": "Paddle the lower Napa River",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "Flat water for canoes and kayaks runs from the city down to San Pablo Bay, past restored salt ponds and marsh. Check tides and wind first."
+   },
+   {
+    "label": "Visit the Bale Grist Mill and Bothe-Napa Valley State Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A water-powered mill built in 1846, about 33 km northwest, joined by a trail to a state park with coast redwoods far inland."
+   },
+   {
+    "label": "Hike Mount Saint Helena",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "A trail of about 8 km from Robert Louis Stevenson State Park climbs to the summit of the 1,323 m mountain, passing the site of the cabin where Stevenson honeymooned in 1880."
+   }
+  ]
  },
  "experience": {
-  "feel": "Napa feels like a sun trap with the bay's air conditioning switched on every evening. Between the Mayacamas and Vaca ranges the valley floor warms to near 30°C on rainless summer afternoons, then fog and cool breezes off San Pablo Bay slide north and drop nights to about 13°C — the daily swing behind Napa's wine — while winters are mild, green and wet.",
+  "feel": "Warm, dry days and cool nights for half the year, then a mild, wet winter. Summer nights fall about 17 °C below the afternoon high, and only about 5 mm of rain comes between June and August.",
   "seasons": {
-   "winter": "Green and wet. About 420 mm of rain falls from December to February, afternoons average 15°C, and wild mustard blooms yellow between the dormant vines.",
-   "spring": "Bud break comes in March, and growers watch for frost on clear nights. Afternoons average 22°C and the rain fades by May.",
-   "summer": "Rainless. Afternoons reach about 30°C, then evening air from San Pablo Bay cools the valley to about 13°C by dawn, often under low cloud.",
-   "autumn": "Harvest runs from late August into October, and September is as warm as July. This is also the height of fire season, when dry north winds blow."
+   "winter": "Mild and wet. Afternoons average about 15 °C and nights about 4 °C, and December, January and February bring about 416 mm of rain. The vines are dormant, the river can rise fast after a Pacific storm, and clear nights bring occasional frost.",
+   "spring": "Afternoons climb from about 19 °C in March to 25 °C in May as the rain fades from about 91 mm to 24 mm. Vines break bud around March, and growers watch clear, still nights for frost.",
+   "summer": "Dry, with afternoons near 30 °C and nights near 13 °C. Fog often lingers until mid-morning before the valley warms. Heat waves break the pattern: the station-checked record averages about 13 days a year above 35 °C, some of them in autumn.",
+   "autumn": "September is nearly as hot as August, with afternoons near 30 °C, and the grape harvest is under way. Dry northeast winds can bring the worst fire weather of the year before the rain returns, about 39 mm in October and 81 mm in November."
   },
-  "travelerFit": "Visitors come to taste wine and eat well, by car, bicycle or train, and the busiest weeks fall during harvest.",
-  "residentFit": "The wine trade employs much of the valley, and housing is very expensive. It suits people in the industry and retirees with means.",
-  "texture": "Fire is the valley's central risk: the 2017 and 2020 fires burned wineries and homes on the valley's edges and filled it with smoke at harvest. Drought years strain water for vines and towns alike."
+  "travelerFit": "Visitors come for wineries, restaurants, the Wine Train and cycling, and Napa makes a practical base for the whole valley. The harvest months are warm and lively, but they are also the height of fire season, so check conditions before travelling.",
+  "residentFit": "It suits people who work in wine, hospitality, health care or local government, and retirees with means, who want a small city with its own hospital. Housing costs and exposure to fire and flood deserve a hard look before a move.",
+  "texture": "The same valley that draws several million visitors a year has to house the people who serve them, and the city’s estimated population fell from 79,246 in 2020 to 76,562 in 2025. Residents also live with floods, fire weather and an earthquake fault, all of which have caused serious damage since 2005."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Napa County AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against Napa State Hospital (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00046074 (2.9 km, 35 overlapping years); no correction was needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Napa State Hospital (USC00046074)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00046074.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Napa State Hospital (USC00046074)",
+    "kind": "noaa",
+    "note": "July high about 28.5 °C; about 677 mm of rain a year; about 32 days at 32.2 °C or more; 12.5 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046074.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Napa County Airport (USW00093227)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093227.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Napa County Airport (USW00093227)",
+    "kind": "noaa",
+    "note": "July high about 25.9 °C; about 16 days at 32.2 °C or more; about 34 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00093227.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, St. Helena (USC00047643)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00047643.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, St. Helena (USC00047643)",
+    "kind": "noaa",
+    "note": "July high about 31.5 °C; about 863 mm of rain a year; about 55 days at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00047643.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Calistoga (USC00041312)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00041312.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Calistoga (USC00041312)",
+    "kind": "noaa",
+    "note": "July high about 31.9 °C; about 980 mm of rain a year; about 71 days at 32.2 °C or more; about 36 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00041312.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Napa State Hospital (USC00046074), 1893–2026",
+    "kind": "noaa",
+    "note": "45.6 °C on 6 September 2022; −10 °C on 22 December 1990; 135.9 mm on 24 October 2021.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046074.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+    "kind": "usda",
+    "note": "Napa shaded 9b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (EPA 430-F-16-007, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Napa, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa,_California"
+   },
+   {
+    "label": "Wikipedia — Napa County, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_County,_California"
+   },
+   {
+    "label": "Wikipedia — Napa Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — Napa River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_River"
+   },
+   {
+    "label": "Wikipedia — Los Carneros AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Carneros_AVA"
+   },
+   {
+    "label": "Wikipedia — Oak Knoll District of Napa Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oak_Knoll_District_of_Napa_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — Coombsville AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coombsville_AVA"
+   },
+   {
+    "label": "Wikipedia — Calistoga AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calistoga_AVA"
+   },
+   {
+    "label": "Wikipedia — Petaluma Gap AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Petaluma_Gap_AVA"
+   },
+   {
+    "label": "Wikipedia — Diablo wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diablo_wind"
+   },
+   {
+    "label": "Wikipedia — Atlas Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlas_Fire"
+   },
+   {
+    "label": "Wikipedia — Tubbs Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tubbs_Fire"
+   },
+   {
+    "label": "Wikipedia — Glass Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glass_Fire"
+   },
+   {
+    "label": "Wikipedia — LNU Lightning Complex fires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/LNU_Lightning_Complex_fires"
+   },
+   {
+    "label": "Wikipedia — 2014 South Napa earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2014_South_Napa_earthquake"
+   },
+   {
+    "label": "Wikipedia — Judgment of Paris (wine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+   },
+   {
+    "label": "Wikipedia — Wappo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wappo"
+   },
+   {
+    "label": "Wikipedia — George C. Yount",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_C._Yount"
+   },
+   {
+    "label": "Wikipedia — Robert Mondavi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_Mondavi"
+   },
+   {
+    "label": "Wikipedia — The Silverado Squatters",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Silverado_Squatters"
+   },
+   {
+    "label": "Wikipedia — Mount Saint Helena",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Saint_Helena"
+   },
+   {
+    "label": "Wikipedia — Robert Louis Stevenson State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson_State_Park"
+   },
+   {
+    "label": "Wikipedia — Calistoga, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calistoga,_California"
+   },
+   {
+    "label": "Wikipedia — St. Helena, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Helena,_California"
+   },
+   {
+    "label": "Wikipedia — Yountville, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yountville,_California"
+   },
+   {
+    "label": "Wikipedia — American Canyon, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/American_Canyon,_California"
+   },
+   {
+    "label": "Wikipedia — Lake Hennessey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Hennessey"
+   },
+   {
+    "label": "Wikipedia — Napa County Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_County_Airport"
+   },
+   {
+    "label": "Wikipedia — Queen of the Valley Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queen_of_the_Valley_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — Napa Valley Vine Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_Valley_Vine_Trail"
+   },
+   {
+    "label": "Wikipedia — Napa Valley Wine Train",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_Valley_Wine_Train"
+   },
+   {
+    "label": "Wikipedia — di Rosa Center for Contemporary Art",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/di_Rosa_Center_for_Contemporary_Art"
+   },
+   {
+    "label": "Wikipedia — Napa Valley Opera House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_Valley_Opera_House"
+   },
+   {
+    "label": "Wikipedia — Bale Grist Mill State Historic Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bale_Grist_Mill_State_Historic_Park"
+   },
+   {
+    "label": "Wikipedia — Bothe-Napa Valley State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bothe-Napa_Valley_State_Park"
+   },
+   {
+    "label": "Wikipedia — San Pablo Bay (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Pablo_Bay"
+   },
+   {
+    "label": "Wikipedia — Napa leather",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nappa_leather"
+   },
+   {
+    "label": "Wikipedia — Annual growth cycle of grapevines",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Annual_growth_cycle_of_grapevines"
+   },
+   {
+    "label": "Wikipedia — Harvest (wine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harvest_(wine)"
+   },
+   {
+    "label": "USDA NRCS — Yolo official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Y/YOLO.html"
+   },
+   {
+    "label": "USDA NRCS — Bale official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BALE.html"
+   },
+   {
+    "label": "KQED — North Bay rivers flood after storm, February 2025 (search result)",
+    "kind": "other",
+    "url": "https://kqed.org/news/12025777/north-bay-rivers-flood-after-storm-little-time-prepare-next-round-rain"
+   },
+   {
+    "label": "CBS News Bay Area — Napa’s dry bypass (search result)",
+    "kind": "other",
+    "url": "https://www.cbsnews.com/amp/sanfrancisco/news/downtown-napa-remains-flood-free-after-redone-flood-plan"
+   },
+   {
+    "label": "Patch — Napa County ends drought state of emergency (search result)",
+    "kind": "other",
+    "url": "https://patch.com/california/napavalley/napa-county-ends-drought-state-emergency-calls-continued-conservation"
+   },
+   {
+    "label": "Local News Matters — Napa County ends emergency drought rules, 1 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://localnewsmatters.org/2023/06/01/napa-county-ends-emergency-drought-rules-but-concerns-linger-over-groundwater-supply/"
+   },
+   {
+    "label": "Napa County Watershed Information — Water supply (search result)",
+    "kind": "other",
+    "url": "https://www.napawatersheds.org/water-supply"
+   },
+   {
+    "label": "U.S. Census Bureau QuickFacts — Napa city, California, 2019–2023 housing and income (search result)",
+    "kind": "other",
+    "url": "https://www.census.gov/quickfacts/fact/table/napacitycalifornia/PST045223"
+   },
+   {
+    "label": "Wikipedia — Napa River flood of 1986",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Napa_River_flood_of_1986"
+   },
+   {
+    "label": "Wikimedia Commons — File:Vineyards in Napa Valley 7.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Vineyards_in_Napa_Valley_7.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Napa State Hospital (GHCN-Daily USC00046074, 2.9 km away, 35 overlapping years); the match is rated high. The grid’s July afternoons, about 30.1 °C, are warmer than the hospital’s 1991–2020 normal of 28.5 °C, probably in part because the station sits southeast of the grid point and the periods differ. The climate is coded Csb because the warmest month averages about 21.6 °C, just under the 22 °C boundary with Csa; St. Helena and Calistoga are over it. The hardiness zone, 9b, is read from the 2023 USDA map and agrees with the coldest night of an average year. The station’s 2020–2021 rain total lacks 20 days. Soil descriptions, drought declarations, the 2025 flood reports, the city’s water sources and housing figures rest on search results rather than opened pages. The soil pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Earlier budbreak; frost risk in volatile springs.",
-   "outlook2100": "Variety migration upslope.",
+   "outlook2050": "EPA reports that all of California is warming and that heat waves are becoming more common. It expects longer dry periods and more severe drought, with a need for more irrigation water just as less is available. No projection made specifically for Napa is used here.",
+   "outlook2100": "In a 2016 summary, EPA said the area of California able to produce grapes consistently for the highest-quality wines was likely to shrink by more than half over the following 75 years. In the editor’s reading, the cooler southern end of the valley has more room to adapt than the hot northern end, but it also faces a rising bay.",
    "keyShifts": [
     {
-     "variable": "Heat extremes",
-     "direction": "up"
+     "variable": "Land suited to the highest-quality wine grapes in California",
+     "direction": "down",
+     "note": "EPA expects it to shrink by more than 50% over about 75 years."
+    },
+    {
+     "variable": "Wildfire severity, frequency and extent",
+     "direction": "up",
+     "note": "EPA links this to higher temperatures and drought; the 2017 and 2020 fires show the local stakes."
+    },
+    {
+     "variable": "Sea level in San Pablo Bay and the tidal river",
+     "direction": "up",
+     "note": "EPA’s range for California is roughly 0.3 to 1.2 m in the next century."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain."
     }
    ],
-   "resilienceNote": "Water rights and fire smoke are sector risks."
-  }
- },
- "history": {
-  "why": "A narrow alluvial trough between the Mayacamas and Vaca ranges heats by day, then takes cool marine air through the Petaluma Gap and as drainage off the hills. Fog and gap flow delay ripening on the floor while benchlands a few tens of meters up change frost risk and hang time. That is why an AVA map here is a mesoclimate map, not a marketing overlay. Inland heat and coastal moisture share a corridor only a few miles wide. Cabernet country is built on nightly cooling as much as on summer sun.",
-  "immersive": "Dawn on the valley floor can still hold fog while the Mayacamas crest is already bright. By mid-morning the stratus burns back toward the gap, and the trough becomes a heat engine until evening drainage returns. Vine rows follow old alluvial fans and volcanic benches; a short walk upslope is a different frost night. Summer afternoons near 30 °C feel dry compared with the Bay, then the marine pulse drops the mercury and the grapes keep their acidity. Winter rain, not summer storms, fills the creeks. Smoke from nearby ranges is now part of harvest math. The place smells like wet bay laurel after a front and like warm oak duff by August. You feel the pocket: Mediterranean in the Köppen table, tightly local in the body.",
-  "feel": "Napa feels like a valley built for grapes. Its long, narrow floor runs north from the cool, foggy shores of San Pablo Bay into hot inland hills, so that within a half-hour's drive the climate changes from misty and mild to baking and dry — exactly the gradient that lets winemakers grow everything from delicate Chardonnay to powerful Cabernet. Summer days are hot and cloudless, nights cool as fog drifts in from the bay, and winters are green, wet and mild.",
-  "seasons": {
-   "winter": "Mild, green and rainy — afternoons near 15°C, nights around 4°C, and most of the year's rain arriving in a few big Pacific storms. Frost can coat the valley floor on clear nights. The vineyards are dormant and bare, but bright yellow mustard flowers carpet the rows between the vines from January to March.",
-   "spring": "Fresh and fragile — afternoons warming from about 19°C in March to 26°C by late May, the vines budding out and the hills still green. Frost is the great worry: on clear, still nights cold air pools on the valley floor, and growers run giant fans and sprinklers to protect the tender shoots.",
-   "summer": "Hot days, cool nights — afternoons near 30°C on the valley floor and much hotter at the northern end, nights cooling to about 13°C as fog and breezes from San Pablo Bay push up the valley. Almost no rain falls from May to October. The big daily swing in temperature is what gives Napa's grapes their balance of ripeness and acidity.",
-   "autumn": "Harvest season — September afternoons near 30°C, then cooling to about 20°C by November, with the vineyards turning gold and red after the grapes are picked. It is also the season of hot, dry offshore winds that can drive wildfires through the hills, and the first rains usually arrive in late October or November."
+   "resilienceNote": "The recent record is a reminder not to overstate local warming: June–August afternoons at Napa averaged the same in 1996–2025 as in 1991–2020, while January nights rose by about 0.2 °C. The city draws on Lake Hennessey, the State Water Project and a small share from Milliken Reservoir, so its supply depends partly on snow and rain elsewhere in California."
   },
-  "travelerFit": "Visitors come for wine tasting along Highway 29 and the Silverado Trail, hot-air balloon flights over the vineyards at dawn, world-famous restaurants, the hot springs of Calistoga and harvest season in autumn.",
-  "residentFit": "It suits winemakers, vineyard workers, chefs and retirees who love the Mediterranean climate and the rhythm of the harvest, and who can afford high prices and live with wildfire smoke and the risk of fire.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Calistoga (≈40 km N, at the head of the valley)",
-    "note": "Further from the bay's cooling influence, summer afternoons run several degrees hotter, and winter nights are frostier."
+    "id": "bay-at-the-end-of-the-valley",
+    "title": "The bay at the end of the valley",
+    "paragraphs": [
+     "Pacific air reaches San Pablo Bay partly through the Petaluma Gap, a break in the coastal hills that funnels wind and fog inland. Warm air rising over the Central Valley helps draw it on. The Napa Valley opens onto the bay’s northern side, so its southern end cools first and most. At Coombsville, just east of the city, fog arrives almost daily in the growing season and lingers longer than it does up the valley.",
+     "Four stations show the change. In the 1991–2020 normals Napa County Airport averages about 16 days a year at 32.2 °C or more, Napa State Hospital 32, St. Helena 55 and Calistoga 71. Rain increases too, from about 677 mm at the hospital to 863 mm at St. Helena and 980 mm at Calistoga. The valley floor rises only about 110 m over that stretch, so height explains little of the summer difference.",
+     "Nights do not follow the same order. The airport, close to the bay, averages about 34 nights a year at or below freezing, nearly as many as Calistoga’s 36, while the State Hospital has about 12 and St. Helena about 14. A wine-district study found that Calistoga also draws in cool air from the Russian River side, to the northwest. The normals do not explain the pattern; in the editor’s reading, how freely cold air drains from each site matters more than distance from the bay."
+    ]
    },
    {
-    "label": "Carneros & San Pablo Bay (≈10 km S)",
-    "note": "On the bay's edge, fog and breezes keep summers much cooler — ideal for Pinot Noir and Chardonnay."
+    "id": "river-frost-and-water",
+    "title": "River, frost and water",
+    "paragraphs": [
+     "The Napa River rises on the southeast slope of Mount Saint Helena and runs about 89 km to the bay, through the middle of the city. The 1986 flood was the worst of 23 recorded since 1865: between 5,000 and 7,000 people were evacuated, 250 homes were destroyed and three people died. On 31 December 2005 the State Hospital station recorded about 101 mm of rain in a day, and the flood that followed filled downtown and hit about 1,000 homes across the county.",
+     "Voters approved a “living river” plan in 1998, and work ran from 2000 to 2015. It included a bypass meant to carry high water around downtown. The project lowers the risk there; it does not remove it along the rest of the river. In February 2025 the river reached minor flood stage at St. Helena, and flood warnings covered the reach near the city as well.",
+     "Dry years are the other half of the problem. The city’s main reservoir is Lake Hennessey, made by a dam it built itself in 1948, and it also imports State Water Project water. The county declared a drought emergency in March 2022, which lasted until May 2023, and officials still warned about the valley’s groundwater when they lifted it."
+    ]
+   },
+   {
+    "id": "fire-in-the-hills",
+    "title": "Fire in the hills",
+    "paragraphs": [
+     "The most dangerous weather here reverses the usual flow. Instead of cool air from the bay, dry wind sinks from the northeast, warming as it falls and blowing hardest on the ridges. On the night of 8 October 2017 the Atlas Fire started on Atlas Peak and ran south toward Napa, killing six people and destroying 783 structures. The Tubbs Fire began the same evening at Calistoga and burned into Santa Rosa.",
+     "In August 2020 lightning started the Hennessey Fire near Lake Hennessey, part of a group of fires that burned about 147,000 ha across five counties and killed six people. Six weeks later, on 27 September, the Glass Fire broke out near Deer Park. It burned about 27,300 ha over 23 days, with about 70,000 people under evacuation orders, and damaged or destroyed 31 wineries, restaurants and lodges.",
+     "The city’s flat centre is less exposed than the hills, but it shares the smoke, evacuations and power cuts. In October 2019 wind and the Kincade Fire threat led the utility to cut power to as many as 20,000 customers in the county. Anyone choosing a home should compare the valley floor with the wooded edges street by street, and ask about insurance and evacuation routes."
+    ]
+   },
+   {
+    "id": "fault-under-the-valley",
+    "title": "The fault under the valley",
+    "paragraphs": [
+     "At 3:20 a.m. on 24 August 2014 a magnitude 6.0 earthquake struck on the West Napa Fault, about 9 km south-southwest of the city. It was the largest in the San Francisco Bay Area since the Loma Prieta earthquake of 1989. One person died and about 200 were injured, and damage estimates ran from hundreds of millions of dollars to a billion.",
+     "Older commercial buildings downtown suffered badly even where they had been strengthened, among them the Goodman Library and the courthouse. A broken water main hampered crews fighting a fire that destroyed four mobile homes. By mid-September the city had red-tagged 156 buildings and yellow-tagged 1,398. For a buyer, that makes the age, foundation and retrofit of a house as relevant as its distance from the river."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Napa’s climate is made by two openings and two walls. The Mayacamas and Vaca ranges hold the valley on the west and east, Mount Saint Helena closes the north, and the southern end lies open to San Pablo Bay. Pacific air moves inland through the Petaluma Gap and over the bay, bringing fog that often lasts until mid-morning. The city, near the open end, averages summer afternoons near 30 °C and nights near 13 °C, a daily swing of about 17 °C. Up the valley the days grow hotter and the winters wetter. Growers have mapped that change: Pinot Noir and Chardonnay near the bay, Cabernet Sauvignon farther north.",
+  "immersive": "A summer day at Napa often begins grey. Fog fills the valley until mid-morning, then the sun reaches the vines and the afternoon warms to about 30 °C. By evening air from San Pablo Bay is cooling the southern end again, and the night falls to about 13 °C. The hills dry out, and almost no rain comes until October. In winter the pattern turns over: about 151 mm of rain falls in December, the river runs high, and the vines stand bare. Then there are the days when the wind blows from the northeast, hot and dry, and people watch the ridges.",
+  "feel": "Napa feels more like a working city than its famous name suggests, with hospital, school and county jobs alongside the wineries. Summer days are warm and dry, evenings cool quickly, and winters are mild and wet. Hotter country begins a few towns up the valley, and cooler, windier hills begin just southwest toward the bay.",
+  "seasons": {
+   "winter": "Afternoons near 15 °C and nights near 4 °C, with about 416 mm of rain from December to February. Snow is rare. The river is highest now, and the vines are bare.",
+   "spring": "Rain falls from about 91 mm in March to 24 mm in May, while afternoons warm from about 19 °C to 25 °C. New shoots are tender, so a clear, cold night can still damage low vineyards.",
+   "summer": "Afternoons near 30 °C, nights near 13 °C and about 5 mm of rain in three months. On average, bay air keeps Napa cooler than St. Helena and Calistoga.",
+   "autumn": "Harvest and heat overlap: September afternoons average about 29.5 °C, easing to about 19 °C in November. This is the season of dry northeast winds and the worst fires, until about 81 mm of rain in November dampens the hills."
+  },
+  "travelerFit": "Wine tasting is the main draw, along Highway 29 and the quieter Silverado Trail, but Napa also has a restored opera house, a contemporary art center in Carneros and a riverfront. Calistoga’s hot springs and the redwoods at Bothe are up the valley.",
+  "residentFit": "Good for people with work in wine, tourism, health care or public service who can meet the cost of housing. It asks residents to plan for smoke, power cuts, floods and earthquakes as ordinary parts of owning a home.",
+  "contrasts": [
+   {
+    "label": "Calistoga (about 41 km northwest, at the head of the valley)",
+    "note": "July afternoons average 31.9 °C against 28.5 °C at Napa State Hospital (1991–2020), and Calistoga has about three times as many freezing nights."
+   },
+   {
+    "label": "Napa County Airport (about 10 km south, toward the bay)",
+    "note": "July afternoons average 25.9 °C (1991–2020), yet the airport has about 34 nights a year at or below freezing."
    }
   ],
   "history": [
-   "On 24 May 1976, a British wine merchant named Steven Spurrier held a blind tasting in Paris in which nine of France's most respected wine experts compared top French wines with little-known bottles from California. To everyone's astonishment, including the judges', the winners in both categories came from Napa: a 1973 Cabernet Sauvignon from Stag's Leap Wine Cellars and a 1973 Chardonnay from Chateau Montelena. One French judge reportedly demanded her scorecard back. A Time magazine reporter was the only journalist present, and his story made Napa world-famous overnight. The Judgment of Paris, as it became known, changed the wine world forever, and bottles of both winning wines are now in the Smithsonian.",
-   "The Wappo people lived along the Napa River for thousands of years, gathering acorns, fishing and hunting in the oak woodlands; their population was devastated by disease and violence after Spanish and Mexican settlers arrived. In 1836 the Mexican government granted a ranch in the valley to George Yount, an American trapper, who planted the first grapevines there a few years later. After the gold rush, settlers from Europe and America founded wineries, including Charles Krug in 1861, and by the 1880s Napa was producing wines that won medals at international fairs. The writer Robert Louis Stevenson honeymooned on the slopes of Mount St. Helena in 1880 and called Napa wine bottled poetry.",
-   "Then came disaster. A root louse called phylloxera destroyed most of the vineyards in the 1890s, and Prohibition, from 1920 to 1933, closed almost all the wineries; a few survived by making sacramental wine for churches. After repeal, a handful of winemakers, including André Tchelistcheff at Beaulieu and later Robert Mondavi, who opened his winery in 1966, rebuilt Napa's reputation for quality. Today the valley has hundreds of wineries and is one of the most famous wine regions in the world. It has also been tested by an earthquake in 2014 and by devastating wildfires in 2017 and 2020."
+   "Patwin people lived in the Napa Valley, and the homelands of the Wappo include much of it, with villages near today’s Yountville, St. Helena and Calistoga. The origin of the name Napa is disputed; one plausible source is the Patwin word napo, “house”. The Wappo resisted General Mariano Vallejo’s forces until a peace treaty in 1836. A smallpox epidemic killed many Native people in 1838, and in 1850 soldiers hunted down and killed others, driving survivors north toward Clear Lake. By 1910 the census counted only 73 Wappo people; in 2010 it counted 291.",
+   "George C. Yount, a trapper who had become a Mexican citizen, received Rancho Caymus in 1836 and planted vines in 1838. Nathan Coombs founded the town of Napa in 1847, and river steamers, cattle, timber and quicksilver built it up. John Patchett opened the county’s first commercial winery in 1859, and Charles Krug followed at St. Helena in 1861. Sawyer Tanning Company opened in Napa in 1869; its tanner Emanuel Manasse developed the soft leather that still carries the city’s name.",
+   "The vine louse phylloxera killed many vineyards late in the nineteenth century, and Prohibition closed many wineries from 1920; some survived by making sacramental wine. In the mid-twentieth century covenants barred non-white residents from buying homes in several Napa subdivisions. The wine trade recovered after repeal, and the Napa Valley became an official wine region in 1981. Floods in 1986 and 2005, an earthquake in 2014 and fires in 2017 and 2020 have tested the city since."
   ],
   "deepTitle": "Judgment of Paris",
   "deep": [
-   "The Paris tasting was organised partly as a publicity event by Spurrier, who ran a wine shop and school in Paris and wanted to introduce the French to California wines. He expected the French wines to win. The judges were so sure they could identify the French wines that they made confident remarks, only to discover they had praised the Californians. A rematch in 2006, using the same wines aged thirty years, also went to California.",
-   "Robert Louis Stevenson came to California to marry Fanny Osbourne, an American woman he had met in France. Poor and in poor health, the couple spent their honeymoon in 1880 in an abandoned miners' bunkhouse on Mount St. Helena, and Stevenson wrote about the experience in The Silverado Squatters. He visited local winemakers and wrote warmly of their efforts to find the best soils for each grape.",
-   "Robert Mondavi was the son of Italian immigrants who ran a winery in the valley. After a family feud, he founded his own winery in 1966, the first major new winery in Napa since Prohibition, and championed high-quality wines labelled by grape variety rather than by imitation European names. He also promoted wine tourism, food and the arts, helping to turn Napa into the destination it is today.",
-   "The wildfires of October 2017, driven by powerful offshore winds, swept through the hills around Napa and Sonoma, killing dozens of people and destroying thousands of homes. In 2020 the Glass Fire burned through the northern valley, destroying several wineries. Smoke damage to grapes, rising temperatures and drought have forced winemakers to rethink how they farm, as the climate that made Napa famous shifts."
+   "On 24 May 1976 the British wine merchant Steven Spurrier and his American colleague Patricia Gallagher held a blind tasting in Paris. The scores of nine French judges were counted, and Napa Valley wines were placed first in both groups: a 1973 Cabernet Sauvignon from Stag’s Leap Wine Cellars and a 1973 Chardonnay from Chateau Montelena. Spurrier had not expected the Californians to win. George Taber of Time was the only reporter there, and his story carried the result around the world.",
+   "The result has been argued over since. The red wine margin was small, 127.5 points to 126 for Château Mouton-Rothschild, and a 2026 analysis found errors in the published white wine totals that would make Montelena’s win a tie. When the red wines were tasted again in 2006, after thirty years of ageing, California came out ahead again.",
+   "Robert Louis Stevenson married Fanny Vandegrift in May 1880, and the couple came to Calistoga for his health. They could not afford the hotel, so they spent two months in an abandoned three-story bunkhouse at the Silverado mine on Mount Saint Helena, hanging cloth in the windows and carrying water from a stream. He visited the winegrower Jacob Schram and called local winemaking “experimental”. The Silverado Squatters followed in 1883.",
+   "Robert Mondavi’s parents came from the Marche in Italy, and the family bought the Charles Krug Winery in 1943. After a feud with his brother Peter he left in 1965, and his own winery at Oakville opened in 1966, the first large new one in the valley since Prohibition. He promoted wines labelled by grape variety, and he and his wife Margrit later helped pay to restore Napa’s opera house."
   ]
  },
  "hero": {
   "file": "Vineyards in Napa Valley 7.jpg",
-  "alt": "Vineyard rows across the floor of the Napa Valley"
+  "alt": "Vineyards in the Napa Valley, photographed on 1 November 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 30 °C, nights near 13 °C; July and August about 1 mm; winter 416 mm of 700 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.6, meanLowC 12.7; winter precipMm 415.7; July 0, August 1.2; annual precipMm 699.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 310 frost-free days, about 2,200 growing degree days, dry spell about 130 days, coldest night −2.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 310; growingDegreeDaysBase10C 2197; longestDrySpellDays 130.5; coldestNightOfAnAverageYearC -2.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean about 21.6 °C, just under the 22 °C line",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July and August highC 30.1, lowC 13.1; July precipMm 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Summer afternoons unchanged and January nights up about 0.2 °C against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0, janLowDeltaC 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Point Reyes summer afternoons near 24 °C, winter nights near 6.5 °C, frost almost unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 24.1; winter meanLowC 6.5; frostDays 0.9 (point-reyes-ca)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Napa State Hospital: about 32 days at 32.2 °C or more, 12.5 freezing nights, 677 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046074.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 32.4; ANN-TMIN-AVGNDS-LSTH032 12.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Napa County Airport: about 16 days at 32.2 °C or more and about 34 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00093227.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 15.9; ANN-TMIN-AVGNDS-LSTH032 33.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "St. Helena: about 55 days at 32.2 °C or more, 863 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00047643.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 54.6; ANN-TMIN-AVGNDS-LSTH032 13.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Calistoga: about 71 days at 32.2 °C or more, about 36 freezing nights, 980 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00041312.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 70.7; ANN-TMIN-AVGNDS-LSTH032 35.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "45.6 °C on 6 September 2022, the record high, within five days at 37.8 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046074.csv",
+    "quote": "2022-09-04 to 2022-09-08 TMAX 378, 428, 456, 383, 400 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−10 °C on 22 December 1990 is the lowest reading",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046074.csv",
+    "quote": "1990-12-22 TMIN -100 (tenths of a degree), lowest since 1893",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 136 mm in the day ending on the afternoon of 24 October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046074.csv",
+    "quote": "2021-10-24 PRCP 1359, observation time 1600",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 234 mm October 2020–September 2021 with 20 days missing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046074.csv",
+    "quote": "sum of PRCP 2020-10-01 to 2021-09-30: 234.4 mm on 345 reported days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "County drought emergency 8 March 2022 to 30 May 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://patch.com/california/napavalley/napa-county-ends-drought-state-emergency-calls-continued-conservation",
+    "quote": "On Tuesday, May 30, the Napa County Board of Supervisors voted to end the State of Local Emergency due to drought conditions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Atlas Fire began 8 October 2017, destroyed 783 structures and killed six",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlas_Fire",
+    "quote": "It burned a total of 51,624 acres, destroyed 783 structures, and resulted in 6 deaths.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Glass Fire: 1,555 structures including 308 homes and 343 commercial buildings in Napa County; 70,000 under evacuation orders",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glass_Fire",
+    "quote": "destroying 1,555 structures, including 308 homes and 343 commercial buildings in Napa County",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Eight percent of the 2020 wine grapes left unharvested",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glass_Fire",
+    "quote": "Eight percent of the season's wine grapes were left unharvested as unusable.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The LNU fires of August 2020 burned across five counties and killed six",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/LNU_Lightning_Complex_fires",
+    "quote": "In all, six people were killed and another five injured.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "October 2019 smoke and power cuts to up to 20,000 customers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa_County,_California",
+    "quote": "heavy smoke and unscheduled black outs by Pacific Gas and Electric Company of up to 20,000 customers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1986 flood: at least 5,000 evacuated, 250 homes destroyed, three dead; worst of 23 since 1865",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa_River",
+    "quote": "5,000 people were evacuated, 250 homes were destroyed, and three people lost their lives.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Magnitude 6.0 on 24 August 2014, largest in the Bay Area since 1989; one death, about 200 injured",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_South_Napa_earthquake",
+    "quote": "the event was the largest in the San Francisco Bay Area since the 1989 Loma Prieta earthquake",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "156 buildings red-tagged and 1,398 yellow-tagged by mid-September 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_South_Napa_earthquake",
+    "quote": "156 commercial and residential structures had been red-tagged and 1398 had been yellow-tagged",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley floor rises from sea level to about 110 m at Calistoga",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa_Valley_AVA",
+    "quote": "gradually rises from sea level at the southern end to 362 feet (110 m) above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Carneros is the coolest and windiest district in Napa and Sonoma counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Carneros_AVA",
+    "quote": "making it the coolest and windiest AVA in both Napa & Sonoma",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Coombsville’s ground was shaped by an ancient landslide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coombsville_AVA",
+    "quote": "the western front of the caldera collapsed and slid westward",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Calistoga draws in cool air from the Russian River side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calistoga_AVA",
+    "quote": "The Calistoga AVA is cooled by air currents drawn in from the Russian River through the northwestern corner",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Queen of the Valley is a Level III adult trauma center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_of_the_Valley_Medical_Center",
+    "quote": "It is a Level III adult trauma center",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median owner-occupied home about eight times median household income, 2019–2023 (ratio computed by the checker)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.census.gov/quickfacts/fact/table/napacitycalifornia/PST045223",
+    "quote": "Napa's median value of owner-occupied housing units was $824,500 for 2019-2023; Median household income was $102,231",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "City of Napa built the dam that made Lake Hennessey in 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Hennessey",
+    "quote": "it is its primary source of water",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wappo resistance until an 1836 treaty; census counts of 73 in 1910 and 291 in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wappo",
+    "quote": "In 1836 the warring parties signed a peace treaty.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "In 1850 soldiers killed Native people and drove survivors north toward Clear Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa,_California",
+    "quote": "soldiers hunting down and massacring all the natives they could find, driving the remainder north toward Clear Lake",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Nathan Coombs founded Napa in 1847; Patchett’s first commercial winery 1859",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa,_California",
+    "quote": "The City of Napa was founded by Nathan Coombs in 1847.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "2026 analysis found the white wine result was a tie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)",
+    "quote": "making the white flight a tie rather than a clear Californian victory",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Stevenson spent two months at Silverado because the hotel was too expensive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Silverado_Squatters",
+    "quote": "they spent an unconventional honeymoon in an abandoned three-story bunkhouse",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Mondavi left Charles Krug in 1965 after a feud with Peter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Mondavi",
+    "quote": "In 1965, Robert Mondavi left the family winery after a feud with his younger brother Peter",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Area for highest-quality wine grapes likely to shrink by more than half in 75 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "the highest-quality wines is likely to shrink by more than 50 percent during the next 75 years",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Sea level likely to rise roughly 0.3 to 1.2 m in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Sea level is likely to rise between one and four feet in the next century",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "William Winter bought Carneros land in 1855 and planted grapes and olive trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/di_Rosa_Center_for_Contemporary_Art",
+    "quote": "He planted about 70 acres of grapes and olive trees",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Patwin people lived in the Napa Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa_County,_California",
+    "quote": "the valley was inhabited by the Patwin",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "One account puts the 1986 evacuation at 7,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Napa_River_flood_of_1986",
+    "quote": "7,000 people were evacuated, 250 homes were destroyed",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.flood / deepSections[1].paragraphs[0]",
+    "was": "the 2005 flood destroyed about 1,000 homes",
+    "now": "about 1,000 homes were hit",
+    "why": "the figure rests on a newspaper report from the day of the flood; the milder wording is safe either way"
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "the flood project now protects downtown",
+    "now": "the project lowers the risk downtown; the 2025 flood stage at St. Helena is named",
+    "why": "overstated safety"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Redfin: a typical home took nearly twice the median household income",
+    "now": "Census 2019–2023: median home about eight times median household income",
+    "why": "the Redfin estimate could not be repeated; the Census figures came up in a fresh search"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "was": "paved, nearly level path",
+    "now": "paved walking and cycling path",
+    "why": "no source for the gradient"
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "growers protect vineyards with moving air and other methods",
+    "now": "a clear, cold night can still damage low vineyards",
+    "why": "no opened source describes local frost methods"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "cold-air drainage alone was offered as the explanation for the nights",
+    "now": "adds the cool air Calistoga draws in from the Russian River side",
+    "why": "the Calistoga wine-district article documents it"
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Wine country’s largest city, near the cool end of the Napa Valley, where bay air tempers",
+    "now": "Napa County’s largest city, near the cool end of the Napa Valley, where bay air tempers",
+    "why": "Santa Rosa, also in Wine Country, had 178,127 people in 2020 against Napa’s 79,246."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "William Winter planted olives as well as vines in Carneros on land he bought in 1855.",
+    "now": "William Winter, who bought land in Carneros in 1855, planted olive trees there as well as grapes.",
+    "why": "The auditor could not find the source; the di Rosa Center article states it. Reworded to match, since it dates the purchase and not the planting."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The 1986 Napa River flood forced 5,000 people out,",
+    "now": "The 1986 Napa River flood forced at least 5,000 people out,",
+    "why": "The flood’s own article gives 7,000 evacuated; the river’s article gives 5,000."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "5,000 people were evacuated, 250 homes",
+    "now": "between 5,000 and 7,000 people were evacuated, 250 homes",
+    "why": "Two opened articles give different counts."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The homelands of the Wappo include much of the Napa Valley, with villages near today’s Yountville, St. Helena and Calistoga. The origin of the name Napa is disputed; one plausible source is the Patwin word napo, “house”.",
+    "now": "Patwin people lived in the Napa Valley, and the homelands of the Wappo include much of it, with villages near today’s Yountville, St. Helena and Calistoga. The origin of the name Napa is disputed; one plausible source is the Patwin word napo, “house”.",
+    "why": "The text named only the Wappo; the Napa County article says the valley was inhabited by the Patwin."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "In February 2025 the forecast for downtown Napa was downgraded from major flooding",
+    "why": "a fresh search confirmed the flood stage at St. Helena but not the downgrade"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "In 2021 stretches of the Napa River were reported dry",
+    "why": "no source found in a fresh search"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Redfin and Stacker housing pages",
+    "why": "no longer used in the text"
+   }
+  ]
  }
 }

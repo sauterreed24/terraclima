@@ -10,23 +10,23 @@
   "name": "Roswell (Pecos Valley)",
   "lat": 33.3943,
   "lon": -104.523,
-  "elevationM": 1087,
-  "reliefContext": "Broad Pecos River valley on the Llano Estacado margin — high plains dryness with summer monsoon convection.",
-  "biome": "Shortgrass steppe",
+  "elevationM": 1102,
+  "reliefContext": "Roswell stands on the western side of the broad Pecos River valley, about 11 km from the river itself. To the east the valley ends at gypsum bluffs, with the Mescalero Ridge, the western edge of the Llano Estacado, beyond them; to the west the plains climb for some 64 km to the highlands that lead up to the Sierra Blanca.",
+  "biome": "Semi-arid grassland and desert scrub where the southwestern Great Plains meet the northern Chihuahuan Desert, with irrigated fields and spring-fed wetlands along the Pecos",
   "koppen": "BSk",
   "archetypes": [
    "monsoon-edge",
-   "high-desert-escape",
+   "desert-oasis",
    "badland-steppe"
   ],
   "drivers": [
    "monsoon-lift",
    "continentality",
-   "river-moderation"
+   "karst-infiltration"
   ],
-  "summaryShort": "High-plains city famous for skies — summer thunderstorms, hail, and huge diurnal swings.",
-  "summaryImmersive": "Roswell lies at 1087 m in the broad valley of the Pecos River, on the dry plains of southeastern New Mexico. Summer is hot and sunny, with afternoons near 35°C and nights near 18°C. From July to September, scattered thunderstorms bring much of the year's 310 mm of rain. Winter days are mild and bright, near 15°C, and nights fall to about −3°C. Spring is the hard season: strong west winds blow dust across the valley for days. Farms here grow alfalfa and pecans on water from an artesian aquifer that has been pumped for more than a century. Drought and the state of that aquifer are the long-term concerns.",
-  "whyDistinct": "Classic southern High Plains synoptic environment with monsoon overlay.",
+  "summaryShort": "Pecos Valley city on artesian water, with about 64 days a year above 35 °C, dusty spring gales, summer storms, and a deadly flood in October 2024.",
+  "summaryImmersive": "When a hard west wind crosses the plains around Roswell in March, the air can turn brown enough to close the highway. A few months later the same sky builds thunderheads. The city lies in the broad Pecos Valley of southeastern New Mexico at an elevation of about 1,100 m, where the Great Plains run into the Chihuahuan Desert. Summer afternoons average about 35 °C and nights about 18 °C. Only about 312 mm of rain falls in a year, three quarters of it from May to October. Winter afternoons reach about 15 °C and nights fall to about −3 °C. What makes a farming town possible here is below ground: an artesian aquifer, tapped in 1890, that waters alfalfa and pecans and feeds the sinkhole lakes to the east. The hard edges are heat, drought, wind, and storms such as the October 2024 flood.",
+  "whyDistinct": "Little rain reaches this part of the Pecos Valley, but water arrives another way. Precipitation on the high Sacramento Mountains to the west provides most of the recharge of the Roswell Artesian Basin, and that groundwater rises under pressure in the valley. It irrigates the farms, feeds the wetlands at Bitter Lake, and dissolves gypsum along the eastern bluffs into the sinkholes of Bottomless Lakes. The air is dry enough for days and nights to differ by about 17 °C in summer. Small differences in ground matter too: at the refuge station near the river, winter nights average about 4 °C colder than at the city’s airport, although NCEI lists the two at nearly the same height. That cold air settles on the ground nearer the river is the editor’s reading of those numbers, not a published finding.",
   "climate": {
    "tempHighC": [
     12,
@@ -100,65 +100,95 @@
    ],
    "annualPrecipMm": 314,
    "frostFreeDays": 200,
-   "hardinessZone": "7b"
+   "hardinessZone": "7b",
+   "snowCm": [
+    6,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    10
+   ]
   },
   "soil": {
-   "texture": "Fine sandy loam over caliche",
+   "texture": "Deep, calcareous loamy and silty alluvium (Reakor series), with soils over gypsum (Reeves series) in places",
    "drainage": "good",
    "phRange": [
     7.5,
     8.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "Two soil series have their type locations within about 13 km of Roswell. Reakor is very deep, well drained and alkaline, formed in loamy alluvium with soft masses of lime in the subsoil; Reeves is moderately deep to gypsum. The pH range and water-holding class are an editor’s estimate, so test a lot for lime, salt and gypsum before planting."
   },
   "growability": {
    "score": 54,
    "hardinessZone": "7b",
    "growsWell": [
+    "Alfalfa (irrigated)",
     "Pecans (irrigated)",
-    "Chile",
-    "Cotton"
+    "Corn for silage (irrigated)",
+    "Tomatoes, peppers and other warm-season vegetables with summer water"
    ],
    "tricky": [
-    "Dry-farmed corn"
-   ]
+    "Any unirrigated field crop on about 312 mm of rain a year",
+    "Early-blossoming fruit, since one spring in ten still freezes after 15 April at the airport",
+    "Acid-loving shrubs in limy, alkaline soil",
+    "Tall or tender plants in spring wind and summer hail"
+   ],
+   "orchard": "Pecans are the valley’s orchard crop. The 2022 Census of Agriculture counts about 1,790 ha of them in Chaves County, beside about 14,500 ha of hay and other forage, and the trees depend on irrigation: EPA names pecans among the New Mexico crops that reduced water supply would make harder to grow.",
+   "homeGarden": "The gridded record gives about 205 frost-free days and about 2,850 growing degree days (base 10 °C), plenty for tomatoes, peppers and melons if they are watered. At the airport the median last freeze is 29 March and the first 7 November; near the river, at Bitter Lake, they are 20 April and 20 October. Give young plants shelter from wind and hail."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Grass and brush carry fire here. The Patterson Fire of May 2019 burned an estimated 400 ha east of the city and emptied Bottomless Lakes State Park, and in April 2022 a prescribed burn escaped along the Pecos southeast of town and covered about 770 ha. EPA expects heat and drought to make New Mexico’s wildfires more frequent and larger."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "On 19 October 2024 the airport measured 146.8 mm of rain, its wettest day on record, and gauges across town caught roughly 100 to 230 mm. Water along the Spring River swept cars away; estimates ran to 400 homes and 200 businesses damaged, and the Weather Service counts two deaths. More streets flooded in June 2025."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 312 mm of rain falls in an average year, and the longest dry spell averages about 66 days. The airport recorded about 142 mm in all of 2023, and severe drought covered the whole Chaves County plain from April to June 2026 and most of it again that August. EPA expects droughts here to become more severe."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 64 days a year pass 35 °C and about 21 nights stay above 20 °C in the gridded record. The airport’s 1991–2020 normals give about 26 days a year at 37.8 °C or more; 2023 had 67. Its record is 45.6 °C, on 27 June 1994."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −12.9 °C. The airport reached −23.9 °C on 4 February 2011 and −21.1 °C in January 2026, when the wind chill there fell to about −28 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No local count of smoke days was found, so this level is an editor’s estimate. The forests most likely to send smoke are to the west, where the South Fork Fire of June 2024 burned about 7,110 ha at Ruidoso, about 106 km away. Blowing dust is the better-documented air problem."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "NOAA’s storm database lists dust storms on 13 days of 2025 on the Chaves County plain; on 3 March, 21 vehicles collided south of Roswell. Hail of about 7.6 cm fell roughly 10 km south of Roswell on 8 April 2004 and south of the city again on 28 May 2021, when it broke windshields. A blizzard in late December 2015 left 25 to 50 cm of snow and drifts of 2 to 3 m across the county."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city stands on a flat valley floor. The local ground hazard is different: groundwater dissolves gypsum in this basin, and the lakes east of town fill the resulting sinkholes."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Roswell is far inland in southeastern New Mexico, so there is no coastal exposure."
    }
   },
   "scores": {
@@ -170,105 +200,890 @@
    "tradeoff": 52
   },
   "relocationFit": [
-   "aviation",
-   "ranching"
+   "ranching and dairy country",
+   "aviation work",
+   "regional hospitals in a small city",
+   "long growing season with irrigation"
   ],
   "travelFit": [
-   "aliens museum",
-   "Bottomless Lakes"
+   "UFO museum",
+   "Bottomless Lakes swimming",
+   "sandhill cranes at Bitter Lake",
+   "Goddard rocket history",
+   "air races"
   ],
-  "whoWouldLove": "High-plains sky watchers.",
-  "whoMightNot": "Humidity lovers.",
+  "whoWouldLove": "People who want a small, self-contained city with two hospitals and an airport, mild winter afternoons, wide skies, thousands of wintering cranes and waterfowl nearby, and a garden they are willing to water.",
+  "whoMightNot": "Anyone who struggles with two months of days above 35 °C, anyone with asthma who would dread the spring dust, and anyone who wants green hills or a large city close by.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Roswell",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Roswell, New Mexico (population, highways, air service)",
+     "url": "https://en.wikipedia.org/wiki/Roswell,_New_Mexico"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Roswell Air Center",
+     "url": "https://en.wikipedia.org/wiki/Roswell_Air_Center"
+    },
+    {
+     "label": "Wikipedia — List of hospitals in New Mexico",
+     "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_New_Mexico"
     }
-   ]
-  }
+   ],
+   "note": "A city of 48,422 people in 2020 with two acute-care hospitals, Eastern New Mexico Medical Center and Lovelace Regional Hospital. The Roswell Air Center, about 10 km south, has scheduled flights to Dallas–Fort Worth and, since February 2026, Denver. U.S. Routes 70, 285 and 380 meet in the city; by road it is about 122 km to Carlsbad and 309 km to Santa Fe. The cost figure is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "cloudcroft-nm",
+    "label": "Cloudcroft, NM",
+    "note": "About 124 km west-southwest in the Sacramento Mountains, at an elevation of about 2,644 m. The atlas record gives it about 642 mm of precipitation a year, no days above 35 °C and summer afternoons near 23 °C against Roswell’s 35 °C. Precipitation on that high country provides most of the recharge of Roswell’s aquifer."
+   },
+   {
+    "placeId": "lubbock-tx",
+    "label": "Lubbock, TX",
+    "note": "About 248 km east on top of the Llano Estacado. It is wetter, with about 488 mm of rain a year against 312 mm, and less scorched, with about 42 days above 35 °C against 64, but its nights stay above 20 °C about 39 times a year against 21."
+   },
+   {
+    "label": "Ruidoso, NM",
+    "note": "About 106 km west and about 950 m higher, on the slopes of the Sierra Blanca. Station normals for 1991–2020 put its July afternoons near 27 °C against 36 °C at Roswell’s airport, and its snowfall near 67 cm a year against 24 cm."
+   },
+   {
+    "label": "Carlsbad, NM",
+    "note": "About 112 km south-southeast, farther down the Pecos. Its 1991–2020 station normals nearly match Roswell’s summer afternoons, but its January nights are about 1 °C milder and its median freeze-free season runs 238 days against 223 at the airport."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Roswell",
+    "role": "hub",
+    "population": "48,422 (2020)",
+    "note": "County seat of Chaves County and New Mexico’s fifth-largest city, where U.S. Routes 70, 285 and 380 meet; home of the New Mexico Military Institute."
+   },
+   {
+    "name": "Dexter",
+    "role": "town",
+    "population": "1,074 (2020)",
+    "note": "About 26 km south-southeast, some 3 km west of the Pecos. A tornado in March 2019 damaged or destroyed homes near the town, and floodwater covered much of it in October 2024."
+   },
+   {
+    "name": "Hagerman",
+    "role": "town",
+    "population": "975 (2020)",
+    "note": "About 35 km south-southeast, also some 3 km west of the Pecos. State Road 2 to the north closes at times because of blowing dust in spring."
+   },
+   {
+    "name": "Lake Arthur",
+    "role": "town",
+    "population": "378 (2020)",
+    "note": "About 46 km south-southeast, roughly 1.6 km west of the Pecos near the county’s southern border."
+   },
+   {
+    "name": "Artesia",
+    "role": "town",
+    "population": "12,875 (2020)",
+    "note": "About 62 km south in Eddy County, an oil, gas, farm and dairy town. It took its name in 1903 after artesian water was found, and the aquifer there was heavily depleted in the 1920s."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Swim at Lea Lake in Bottomless Lakes State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 19 km east-southeast. The park dates from 1933 and was New Mexico’s first; Lea Lake, up to 27 m deep, is the one lake where swimming is allowed."
+   },
+   {
+    "label": "Watch cranes and geese at Bitter Lake National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "October to December",
+    "note": "About 11 km northeast of the city. The Fish and Wildlife Service reports more than 26,000 lesser sandhill cranes and more than 50,000 snow geese and ducks in the autumn migration, with crane numbers highest around Thanksgiving."
+   },
+   {
+    "label": "Look for dragonflies at Bitter Lake",
+    "kind": "nature",
+    "season": "July and August",
+    "note": "More than 100 species of dragonflies and damselflies have been recorded at the refuge, one of the most varied populations in North America."
+   },
+   {
+    "label": "See Goddard’s workshop at the Roswell Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A wing added in 1959 reproduces Robert Goddard’s laboratory, and his rocket tower stands in the courtyard; the art collection includes Peter Hurd, Henriette Wyeth and Georgia O’Keeffe."
+   },
+   {
+    "label": "Visit the International UFO Museum and Research Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1991 in a 1930s cinema downtown, with exhibits and a library about the 1947 incident. It is the centre of the yearly UFO festival."
+   },
+   {
+    "label": "Find the iron cross on the Spring River",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "German prisoners of war lined the river’s banks with stone in the Second World War and worked an iron cross into them; the park beside it was renamed POW/MIA Park in 1996."
+   }
+  ]
  },
  "experience": {
-  "feel": "Roswell feels like High Plains sky with a river running through it. In the broad Pecos Valley at about 1,100 m, dry air lets temperatures swing hard between day and night — January nights near −4°C, early-summer afternoons near 36°C — spring winds raise dust, and monsoon storms roll off the western mountains with lightning and hail over the pecan orchards.",
+  "feel": "Dry heat, hard light and a great deal of sky. June and July afternoons reach about 36 °C, yet the dry air lets go of the warmth after dark, and summer nights fall about 17 °C below the day’s high. In spring the wind is what you notice first.",
   "seasons": {
-   "winter": "Sunny and dry, with mild afternoons near 15°C and cold nights near −3°C. Snow falls a few times and is usually gone the next day.",
-   "spring": "Wind and dust. Afternoons average 26°C, humidity is very low, and the pecan orchards leaf out late.",
-   "summer": "June is the hottest month, near 36°C. In July the monsoon brings afternoon storms, lightning and some hail, and nights cool to about 18°C.",
-   "autumn": "Clear, calm and warm, averaging 25°C by day. Sandhill cranes and snow geese arrive at the Bitter Lake refuge in late October and November."
+   "winter": "Afternoons near 15 °C and nights near −3 °C, dry and usually sunny. The airport averages about 24 cm of snowfall a year (1991–2020), most of it in December and January, and snow lies on the ground on about seven days.",
+   "spring": "Afternoons climb from about 22 °C in March to 31 °C in May, with the lowest humidity of the year in April. Strong west winds raise dust across the plains; in March 2025 dust storms were logged on eight days.",
+   "summer": "Afternoons average about 35 °C and nights about 18 °C. June is mostly heat; from July, monsoon thunderstorms bring brief downpours, lightning and sometimes hail, and July and August together give about 85 mm of rain.",
+   "autumn": "September is still hot, near 31 °C by day, and as wet as August at about 45 mm. By November afternoons are near 19 °C, the airport’s median first freeze falls on the 7th, and sandhill cranes gather at Bitter Lake."
   },
-  "travelerFit": "Visitors come for the UFO museum and its festival each July, Bottomless Lakes State Park, and Bitter Lake National Wildlife Refuge.",
-  "residentFit": "A farming, dairy and oil-service town with low living costs. It is a long drive to any larger city.",
-  "texture": "Heat and drought are the standing costs, and irrigation depends on the Pecos and a managed aquifer. In October 2024 a flash flood on the Spring River put much of the city under water."
+  "travelerFit": "Visitors come for the UFO museum and festival, the swimming lake at Bottomless Lakes, the autumn cranes at Bitter Lake, and Robert Goddard’s rocket workshop. The National Championship Air Races moved to the airfield in 2025.",
+  "residentFit": "It suits people who want a small regional city with its own hospitals, military college and flights, and work in dairy, farming, aircraft storage or oil. The nearest larger cities are hours away by road.",
+  "texture": "The openness has a cost. Wind crosses the valley with little to slow it, and a storm that stalls over the city can fill its streets. Daily life here means planning for heat from June to August, dust on spring drives, and the memory of October 2024, when the Spring River ran through homes and shops."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Roswell Industrial AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00023009 (Roswell Industrial Air Park, 9.8 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Roswell Ind Air Pk (USW00023009)",
+    "kind": "noaa",
+    "note": "January low −2.2 °C, July high 35.8 °C; monthly snowfall normals add up to about 24 cm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023009.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Roswell Ind Air Pk (USW00023009)",
+    "kind": "noaa",
+    "note": "About 295 mm of precipitation; about 87 nights at or below freezing; median freezes 29 March and 7 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023009.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bitter Lakes WL Refuge (USC00290992)",
+    "kind": "noaa",
+    "note": "January low −6.0 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00290992.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Bitter Lakes WL Refuge (USC00290992)",
+    "kind": "noaa",
+    "note": "About 126 nights at or below freezing; median freezes 20 April and 20 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00290992.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ruidoso (USC00297649)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00297649.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Carlsbad (USC00291469)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00291469.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Carlsbad (USC00291469)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00291469.csv"
+   },
+   {
+    "label": "NOAA NCEI — daily records since 1942, Roswell Ind Air Pk (USW00023009)",
+    "kind": "noaa",
+    "note": "Daily extremes, yearly totals and counts of hot days in this profile were worked out from this file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023009.csv"
+   },
+   {
+    "label": "National Weather Service Albuquerque — October 2024 climate and weather summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/abq/Briefings/October2024.pdf"
+   },
+   {
+    "label": "NOAA Storm Events Database — flash flood, Roswell, 19 October 2024",
+    "kind": "noaa",
+    "note": "All Storm Events entries were read from NCEI’s yearly data files.",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1212790"
+   },
+   {
+    "label": "NOAA Storm Events Database — flash flood, Roswell, 22 June 2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1258528"
+   },
+   {
+    "label": "NOAA Storm Events Database — blizzard, Chaves County plains, 26 December 2015",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=605936"
+   },
+   {
+    "label": "NOAA Storm Events Database — dust storm, Chaves County plains, 3 March 2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1231067"
+   },
+   {
+    "label": "NOAA Storm Events Database — dust storm, Chaves County plains, 18 March 2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1234951"
+   },
+   {
+    "label": "NOAA Storm Events Database — hail south of Roswell, 8 April 2004",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=5387184"
+   },
+   {
+    "label": "NOAA Storm Events Database — hail south of Roswell, 28 May 2021",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=952610"
+   },
+   {
+    "label": "NOAA Storm Events Database — tornado near Dexter, 12 March 2019",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=802419"
+   },
+   {
+    "label": "NOAA Storm Events Database — wind chill, Chaves County plains, 26 January 2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1301359"
+   },
+   {
+    "label": "NCEI — Storm Events yearly data files (drought and dust-storm entries, 2025 and 2026)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "note": "Roswell shaded 7b, with 8a to the south around Carlsbad.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Bitter Lake National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/bitter-lake"
+   },
+   {
+    "label": "Wikipedia — Roswell, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roswell,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Bottomless Lakes State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bottomless_Lakes_State_Park"
+   },
+   {
+    "label": "Wikipedia — Bitter Lake National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bitter_Lake_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Sacramento Mountains (New Mexico): groundwater recharge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)"
+   },
+   {
+    "label": "Wikipedia — Mescalero Ridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mescalero_Ridge"
+   },
+   {
+    "label": "Wikipedia — Pecos River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pecos_River"
+   },
+   {
+    "label": "Wikipedia — Mescalero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mescalero"
+   },
+   {
+    "label": "Wikipedia — Goodnight–Loving Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Goodnight%E2%80%93Loving_Trail"
+   },
+   {
+    "label": "Wikipedia — John Chisum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Chisum"
+   },
+   {
+    "label": "Wikipedia — Pat Garrett",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pat_Garrett"
+   },
+   {
+    "label": "Wikipedia — Roswell incident",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roswell_incident"
+   },
+   {
+    "label": "Wikipedia — Project Mogul",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Project_Mogul"
+   },
+   {
+    "label": "Wikipedia — Robert H. Goddard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_H._Goddard"
+   },
+   {
+    "label": "Wikipedia — Roswell Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roswell_Museum"
+   },
+   {
+    "label": "Wikipedia — International UFO Museum and Research Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/International_UFO_Museum_and_Research_Center"
+   },
+   {
+    "label": "Wikipedia — New Mexico Military Institute",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Mexico_Military_Institute"
+   },
+   {
+    "label": "Wikipedia — Walker Air Force Base",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Walker_Air_Force_Base"
+   },
+   {
+    "label": "Wikipedia — Roswell Air Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roswell_Air_Center"
+   },
+   {
+    "label": "Wikipedia — Red Bull Stratos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos"
+   },
+   {
+    "label": "Wikipedia — John Denver",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Denver"
+   },
+   {
+    "label": "Wikipedia — South Fork Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Fork_Fire"
+   },
+   {
+    "label": "Wikipedia — Ruidoso, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruidoso,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Artesia, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Artesia,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Dexter, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dexter,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Hagerman, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hagerman,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Lake Arthur, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Arthur,_New_Mexico"
+   },
+   {
+    "label": "USDA NASS — 2022 Census of Agriculture, Chaves County profile (search result)",
+    "kind": "usda",
+    "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35005.pdf"
+   },
+   {
+    "label": "NMSU Chaves County Extension — agriculture and horticulture (search result)",
+    "kind": "other",
+    "url": "https://chaves-extension.nmsu.edu/farm/adgandhort.html"
+   },
+   {
+    "label": "USGS — Water-Supply Paper 1785, Roswell basin (search result)",
+    "kind": "usgs",
+    "url": "https://pubs.usgs.gov/wsp/1785/report.pdf"
+   },
+   {
+    "label": "NM Water Resources Research Institute — Hennighausen, Roswell groundwater basin (search result)",
+    "kind": "other",
+    "url": "https://nmwrri.nmsu.edu/publications/water-conference-proceedings/wcp-documents/w45/CurrentIssues-RoswellGroundwaterBasinChavesandEddyCounties-Hennighausen.pdf"
+   },
+   {
+    "label": "USDA NRCS — Reakor official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REAKOR.html"
+   },
+   {
+    "label": "USDA NRCS — Reeves official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/REEVES.html"
+   },
+   {
+    "label": "NM Fire Info — Patterson Fire, final update, 19 May 2019 (search result)",
+    "kind": "other",
+    "url": "https://nmfireinfo.com/2019/05/19/final-patterson-fire-chaves-county-05-19-520-p-m"
+   },
+   {
+    "label": "NM Fire Info — Overflow Fire, 8 April 2022 (search result)",
+    "kind": "other",
+    "url": "https://nmfireinfo.com/2022/04/08/overflow-prescribed-fire-near-roswell-declared-the-overflow-wildfire/"
+   },
+   {
+    "label": "Lovelace Regional Hospital, Roswell (search result)",
+    "kind": "other",
+    "url": "https://lovelace.com/location/lovelace-regional-hospital"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_New_Mexico"
+   },
+   {
+    "label": "Wikimedia Commons — Bottomless Lakes State Park (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Bottomless_Lakes_State_Park_(3902035251).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Roswell’s airport station (USW00023009, 9.8 km away, 35 overlapping years) and rated high. Snowfall, freeze dates and counts of days at 37.8 °C are the airport’s 1991–2020 normals. The airport is a little drier than the grid (about 295 mm against 312 mm a year) and its January nights are about 2 °C milder. Köppen BSk rests on a mean temperature near 16 °C, below the 18 °C line for BSh. The 2023 USDA map shows zone 7b, and the airport’s average yearly minimum for 1991–2020, about −12.6 °C, sits close to the edge of 8a. The cause of the colder nights at Bitter Lake is inferred, and the heights are uncertain: NCEI lists the refuge station at about 1,117 m, while the refuge gives its own elevation as about 1,075 m. Risk levels, scores, soil pH and the smoke level are editorial; soils, crop areas, the two grass fires and aquifer management rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter; more evaporation demand.",
-   "outlook2100": "Aquifer stress.",
+   "outlook2050": "EPA reported in 2016 that most of New Mexico had warmed by at least about 0.6 °C in the past century, and it expects hotter weather, drier soils and longer rainless periods in the coming decades. Irrigated land would then need more water while less is likely to be available. No downscaled projection for Roswell is used here.",
+   "outlook2100": "EPA expects a warmer, drier climate to extend the Chihuahuan Desert to higher ground and to turn some rangeland into desert. Roswell already sits where that desert meets the plains, so grazing land and the groundwater under it are what to watch. How fast this happens locally is not projected here.",
    "keyShifts": [
     {
-     "variable": "Heat",
-     "direction": "up"
+     "variable": "Hot days and heat waves",
+     "direction": "up",
+     "note": "EPA said in 2016 that heat waves were becoming more common across the Southwest; the airport logged 67 days at 37.8 °C or more in 2023 against a 1991–2020 normal of about 26."
+    },
+    {
+     "variable": "Irrigation water: need against supply",
+     "direction": "down",
+     "note": "EPA expects crops to need more water while evaporation leaves less to use."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain in New Mexico."
+    },
+    {
+     "variable": "Grassland giving way to desert scrub",
+     "direction": "up",
+     "note": "EPA expects some of the state’s rangeland to convert to desert."
     }
    ],
-   "resilienceNote": "Water rights dominate planning."
-  }
- },
- "history": {
-  "why": "Roswell occupies a broad Pecos Valley on the Llano Estacado margin: high, dry, and convective. Summer monsoon moisture and drylines collide here, producing hail and huge diurnal swings. Spring wind and dust are notorious. Irrigation from the Pecos and, historically, artesian wells made a farm island in BSk steppe. Continentality and elevation near 1,100 m do the rest. It is southern High Plains weather with a river, not a mountain-town climate.",
-  "immersive": "The sky is the main landform. Afternoons in June can near 36 °C; nights in January drop below −4 °C with a dryness that makes the cold feel sharp rather than wet. Spring is a wind tunnel: dust, tumbleweed, and a horizontal light. Monsoon cells build over the valley and dump hail on pecan orchards. You smell irrigation, dust, and, after rain, creosote from the edges. Bottomless Lakes are sinkhole oases in gypsum country. The town feels low and wide. Sound carries. Weather arrives as a front you can watch cross the whole bowl.",
-  "feel": "Roswell feels like a quiet ranch and farm town that the rest of the world thinks of as an alien landing site. In the wide, flat Pecos River valley of southeastern New Mexico, where irrigated fields, pecan orchards and dairies meet the dry grasslands of the Llano Estacado, the town has embraced its fame since the mysterious crash of 1947, with flying-saucer street lamps and a UFO museum. The air is dry and the sun strong: summers are hot with monsoon storms, winters mild by day and cold at night, and spring brings strong, dusty winds.",
-  "seasons": {
-   "winter": "Mild days and cold nights — afternoons near 15°C, nights a few degrees below freezing, and sunshine on most days. Cold fronts sweep down the plains with gusty winds and an occasional light snow that rarely lasts. The dry air makes the stars brilliant on clear nights.",
-   "spring": "Warm, dry and windy — afternoons rising from about 22°C in March to 31°C by late May, cool nights, and strong westerly winds that raise dust storms across the plains. Rain is scarce until late May, and the pecan trees leaf out along the river.",
-   "summer": "Hot, dry and then stormy — afternoons near 35°C and often higher in June, nights cooling to about 18°C, and from July monsoon thunderstorms that build over the mountains to the west and roll across the plains with lightning, hail and short, heavy downpours. The UFO festival in early July fills the town with visitors in alien costumes.",
-   "autumn": "Warm and calm — September afternoons near 31°C easing to about 19°C by November, with clear skies, light winds and cool nights. The pecan harvest begins in the orchards along the river, and the first frost usually arrives in late October."
+   "resilienceNote": "The aquifer is the main buffer against dry years, and it has limits. A U.S. Geological Survey report of the 1960s described falling water levels and advancing salty water; a court ordered meters on its wells in 1966, and a conservancy district still oversees them. Flood drainage through the city is the other weak point, as October 2024 showed."
   },
-  "travelerFit": "Visitors come for the International UFO Museum, the alien-themed street lamps and the UFO Festival each July, the swimming holes of Bottomless Lakes State Park and the Bitter Lake wildlife refuge.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ruidoso (≈110 km W, ≈1,100 m higher)",
-    "note": "Up in the pine-covered Sacramento Mountains, Ruidoso runs about 8°C cooler in summer and gets real winter snow."
+    "id": "water-under-the-plains",
+    "title": "Water under the plains",
+    "paragraphs": [
+     "Roswell gets about 312 mm of rain a year, too little to farm on alone. The answer was found in 1890, when a well drilled in the merchant Nathan Jaffa’s back yard struck a major aquifer and set off the town’s first boom. Much of that water starts as precipitation on the high Sacramento Mountains to the west, which supplies most of the recharge of the Roswell Artesian Basin.",
+     "Pumping soon outran supply in places. Down the valley at Artesia, a town named for its wells, the aquifer was badly depleted in the 1920s. A U.S. Geological Survey report of the 1960s described falling water levels and advancing salty water, and said that pumping less or recharging more could slow both. A court ordered meters on the basin’s adjudicated wells in 1966, and a conservancy district still manages them.",
+     "The same water shapes the ground. East of town it rises along faults beneath the bluffs and dissolves gypsum, which opens sinkholes. The lakes of Bottomless Lakes State Park fill them, the deepest reaching 27 m. Irrigation has lowered the water table enough that the two halves of Figure Eight Lake now seldom join."
+    ]
    },
    {
-    "label": "Carlsbad (≈120 km S, ≈150 m lower)",
-    "note": "Further down the Pecos valley, Carlsbad's summers run a little hotter and its winters a touch milder."
+    "id": "two-kinds-of-night",
+    "title": "Two thermometers, two kinds of night",
+    "paragraphs": [
+     "Two weather stations near Roswell are listed at almost the same height, about 1,112 m and 1,117 m, and share nearly the same afternoons: about 36 °C and 35 °C in July. At night they part. In the 1991–2020 normals, January lows average −2.2 °C at the airport south of the city and −6.0 °C at Bitter Lake refuge, about 13 km east-northeast of downtown near the Pecos.",
+     "The gap matters to anyone with a garden. The airport has about 87 nights a year at or below freezing and the refuge about 126. The median freeze-free season is 223 days at one and 181 at the other, so the refuge loses six weeks. Calm, clear nights that let cold air collect on low ground by the river would explain it, but that cause is inferred here, not measured.",
+     "The gridded record used for Roswell’s charts falls between the two, with January nights near −4 °C, about 95 frost nights and about 205 frost-free days. A sheltered lot in town may do better than that, and a field near the river may do worse. When you compare properties, their position on the valley floor deserves a question."
+    ]
+   },
+   {
+    "id": "dust-hail-and-the-2024-flood",
+    "title": "Dust, hail and the flood of 2024",
+    "paragraphs": [
+     "Spring wind is a road hazard here. NOAA’s storm database lists dust storms on 13 separate days of 2025 on the Chaves County plain, eight of them in March. On 3 March a pileup of 21 vehicles on U.S. 285 south of Roswell sent seven people to hospital. On 18 March the airport measured a gust of about 121 km/h, and dust shut highways across the county.",
+     "On the evening of 19 October 2024 thunderstorms kept passing over the same ground. The airport recorded 146.8 mm, close to half a normal year’s rain in one day, and other gauges in town caught roughly 100 to 230 mm. Vehicles were submerged or swept off along the Spring River, people at a UFO festival were rescued from the convention centre’s roof, and as many as 500 rescues were reported.",
+     "Winter can turn violent too. In late December 2015 a blizzard with gusts near 97 km/h left 25 to 50 cm of snow across the county, stranded drivers and the crews sent to help them, and was expected to have killed thousands of livestock. The airport’s 31.5 cm on 27 December is its largest one-day snowfall, more than it normally gets in a whole year."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Roswell lies far inland on the western side of the Pecos Valley, where the southern Great Plains meet the Chihuahuan Desert. Dry air and strong sun lift summer afternoons to about 35 °C, and the same dry air lets nights cool by about 17 °C. From May to October moist air feeds thunderstorms that bring about three quarters of the year’s 312 mm of rain, often in short bursts. Winter is mild by day and freezing by night. The rest of the water comes from below: rain and snow on the Sacramento Mountains recharge an artesian aquifer that surfaces here in wells, springs and sinkhole lakes. That buried supply is why there are orchards and alfalfa on a plain this dry.",
   "history": [
-   "On 8 July 1947, the public information officer at Roswell Army Air Field issued a startling press release: the army had recovered a flying disc that had crashed on a ranch north of town. The story flashed around the world. The next day the army changed its story, saying the debris was nothing more than a weather balloon, and the newspapers moved on. For three decades Roswell was forgotten, until in the late 1970s UFO researchers began interviewing witnesses who claimed to have seen alien bodies and strange materials. In 1994 the US Air Force explained that the debris had come from Project Mogul, a top-secret programme of high-altitude balloons designed to detect Soviet nuclear tests. Few believers were persuaded, and Roswell has become the UFO capital of the world, with a museum, an annual festival and alien-shaped streetlights.",
-   "The Pecos River valley was the hunting ground of the Mescalero Apache and Comanche. In 1866 the cattlemen Charles Goodnight and Oliver Loving drove herds from Texas up the Pecos to sell to the army, and the rancher John Chisum built a cattle empire along the river. In 1869 two traders built a small adobe store and post office here, and one of them, Van C. Smith, named it after his father, Roswell Smith. The surrounding country saw the violence of the Lincoln County War in the late 1870s, and Pat Garrett, the sheriff who killed Billy the Kid, later settled near Roswell.",
-   "In the 1890s settlers discovered artesian water beneath the valley, which gushed out of wells without pumping, and Roswell grew into a farming town of orchards, alfalfa and cotton. The New Mexico Military Institute opened in 1891. From 1930 to 1941, the rocket pioneer Robert Goddard conducted his experiments on the plains near Roswell, launching liquid-fuelled rockets that laid the groundwork for the space age. During the Second World War, Roswell Army Air Field trained bomber crews, and in 1945 it became the home of the bomber group that dropped the atomic bombs on Japan."
+   "The Pecos Valley was Apache country long before it was cattle country. The Mescalero Apache, who call themselves Ndé, lived in the mountains to the west and crossed the Pecos to hunt buffalo and antelope on the plains, and the river was once also called the Río Natagés after them. In 1866 Charles Goodnight and Oliver Loving drove cattle up the Pecos to Fort Sumner, where more than 8,000 Navajo were interned and short of food. John Chisum then ran more than 100,000 head along the river, with his South Spring ranch about 8 km from today’s centre.",
+   "In 1869 Van C. Smith and Aaron Wilburn put up two adobe buildings that served as store, post office and lodging, and Smith, the town’s first postmaster, named it Roswell after his father. Captain Joseph Lea bought them out in 1877. The town stayed fairly quiet through the Lincoln County War. Artesian water in 1890 and the railway in 1892 brought growth, and a military school that Lea helped found in 1891 became the New Mexico Military Institute.",
+   "The army opened a flying school south of town in 1941 and trained pilots and bombardiers there. In November 1945 the 509th Composite Group, whose crews had dropped the atomic bombs on Hiroshima and Nagasaki, moved in from the Pacific. The field became Walker Air Force Base, once the largest base of the Strategic Air Command. When it closed in 1967 the city shrank, from 39,593 people in 1960 to 33,908 in 1970. The runways became a civil airport where airlines store and retire aircraft."
   ],
   "deepTitle": "Rockets and aliens",
   "deep": [
-   "Robert Goddard launched the world's first liquid-fuelled rocket in Massachusetts in 1926, but complaints from neighbours and the need for open space brought him to Roswell, with funding from the Guggenheim family, arranged with help from Charles Lindbergh. In the clear, empty skies of New Mexico, his rockets climbed more than 2 km into the sky at speeds of hundreds of kilometres an hour. The Roswell Museum displays his workshop and rockets.",
-   "Project Mogul used trains of balloons carrying sensitive microphones to listen for the sound waves of Soviet nuclear explosions. The materials the rancher found — foil, rubber, sticks and tape — matched the balloons, according to the air force. A second air force report in 1997 suggested that stories of alien bodies might have come from memories of crash-test dummies dropped from balloons in the 1950s.",
-   "Bottomless Lakes State Park, east of Roswell, is a chain of deep, steep-sided lakes formed when underground salt and gypsum dissolved and the ground above collapsed. The lakes, with their blue-green water, were New Mexico's first state park, created in 1933. They are not bottomless, but early cowboys who tried to sound them with ropes believed they were.",
-   "The New Mexico Military Institute has produced a remarkable list of graduates, including the hotelier Conrad Hilton, the football quarterback Roger Staubach and the broadcaster Sam Donaldson. Roswell is also the birthplace of the singer John Denver and the actress Demi Moore."
+   "Robert Goddard, who had flown the first liquid-fuelled rocket in Massachusetts in 1926, moved to Roswell in 1930 with money from the Guggenheim family that Charles Lindbergh had helped to secure. He had asked a meteorologist where to work, and the climate and the empty land at Eden Valley suited him. His rockets there reached about 2.7 km in March 1937, his highest flight. He left for navy work in Maryland in 1942 and died in 1945.",
+   "In June 1947 the rancher Mac Brazel found foil, rubber, tape and thin sticks scattered on a ranch near Corona, northwest of Roswell. On 8 July the army airfield announced that it had recovered a “flying disc”, then said within a day that it was a weather balloon. The story lay largely forgotten until 1978, when a retired officer, Jesse Marcel, said the balloon had been a cover story. Interviews, books and a museum followed.",
+   "There had been a cover story, and the secret behind it was an American one. In the 1990s the Air Force said the debris came from Project Mogul, long trains of balloons carrying microphones to listen for Soviet atomic tests. A flight launched from Alamogordo on 4 June 1947 had been lost near the ranch. Roswell has built an industry on the other version, with a UFO museum opened by former airfield press officer Walter Haut and others, and a yearly festival.",
+   "The old bomber runways have had other uses. On 14 October 2012 Felix Baumgartner rose by balloon from Roswell’s airfield to about 39 km and jumped, breaking the sound barrier as he fell. John Denver was born in Roswell on 31 December 1943, the son of a pilot stationed at the airfield, and Conrad Hilton and Roger Staubach both studied at the military institute."
   ]
  },
  "hero": {
   "file": "Bottomless Lakes State Park (3902035251).jpg",
   "alt": "Desert sinkhole lake and arid plains at Bottomless Lakes near Roswell"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 35 °C and nights 18 °C; winter 15 and −3 °C; about 312 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 35.2, meanLowC 18.3; winter meanHighC 15.2, meanLowC -3.1; annual precipMm 311.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 64 days above 35 °C and 21 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 63.9; nightsAbove20C 21",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 205 frost-free days and 2,850 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 205; growingDegreeDaysBase10C 2848",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell averages about 66 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 65.7; annual precipMm 311.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January lows average −2.2 °C at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023009.csv",
+    "quote": "ROSWELL IND AIR PK, NM US month 01 MLY-TMIN-NORMAL 28.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "January lows average −6.0 °C at Bitter Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00290992.csv",
+    "quote": "BITTER LAKES WL REFUGE, NM US month 01 MLY-TMIN-NORMAL 21.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 26 days a year at 37.8 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023009.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 25.9 for ROSWELL IND AIR PK",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−23.9 °C on 4 February 2011 and −21.1 °C in January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023009.csv",
+    "quote": "TMIN 2011-02-04 -23.9 °C; 2026-01-26 -21.1 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "146.8 mm on 19 October 2024; one direct and one indirect death; 400 homes and 200 businesses",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1212790",
+    "quote": "Estimates have as many as 400 homes and 200 businesses facing significant damage.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The Weather Service counts two deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/abq/Briefings/October2024.pdf",
+    "quote": "over 300 water rescues and 2 fatalities",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "21 vehicles collided south of Roswell on 3 March 2025, seven people hurt",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/storm-events-database/?id=1231067",
+    "quote": "a 21 car pileup along U.S. Highway 285 at mile marker 98 between Midway and Dexter",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The December 2015 blizzard: 25 to 50 cm of snow, stranded rescuers, livestock losses",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/storm-events-database/?id=605936",
+    "quote": "Snowfall amounts of 10 to 20 inches were reported across the county.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "The March 2019 tornado near Dexter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/storm-events-database/?id=802419",
+    "quote": "six homes were substantially damaged or completely destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Severe drought over the whole plain, April to June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+    "quote": "Severe drought persisted across the entire zone.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mountain precipitation recharges the basin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+    "quote": "provide most of the groundwater recharge in the Roswell Artesian Basin",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "The 1890 well in Nathan Jaffa’s back yard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roswell,_New_Mexico",
+    "quote": "A major aquifer was discovered when merchant Nathan Jaffa had a well drilled in his back yard on Richardson Avenue in 1890",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Groundwater dissolves gypsum to form the lakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bottomless_Lakes_State_Park",
+    "quote": "rises along faults at the escarpment and dissolves the gypsum thereby creating sinkholes or cenotes",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "More than 26,000 cranes and 50,000 geese and ducks; refuge 11 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/bitter-lake",
+    "quote": "attracting more than 26,000 lesser sandhill cranes, more than 50,000 snow geese and ducks during fall migration",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Two acute-care hospitals in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_hospitals_in_New_Mexico",
+    "quote": "Eastern New Mexico Medical Center , 162 staffed beds; Lovelace Regional Hospital, Roswell, 27 staffed beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "South Fork Fire at Ruidoso, June 2024, about 7,110 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Fork_Fire",
+    "quote": "burned 17,569 acres (7,110 ha) before being declared 99% contained",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "The Chihuahuan Desert is expected to spread upward",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "would generally extend the Chihuahuan desert to higher elevations",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The 509th arrived in November 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Walker_Air_Force_Base",
+    "quote": "returned from its wartime base on Tinian and relocated to Roswell on 6 November 1945",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "More than 8,000 Navajo interned at Fort Sumner",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goodnight%E2%80%93Loving_Trail",
+    "quote": "Over 8,000 Navajo had been interned at the Bosque Redondo reservation",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Goddard’s highest flight, about 2.7 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_H._Goddard",
+    "quote": "his L-13 reached an altitude of 2.7 kilometers (1.7 mi; 8,900 ft), the highest of any of his rockets",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The 4 June 1947 balloon flight was lost near the ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roswell_incident",
+    "quote": "they lost contact with the balloons and balloon-borne equipment within 17 miles (27 km) of the ranch",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Pecans about 1,790 ha and forage 14,500 ha in Chaves County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35005.pdf",
+    "quote": "Forage (hay/haylage), all 35,879; Corn for silage/greenchop 24,738; Pecans, all 4,416",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "A court ordered meters on adjudicated wells in 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://nmwrri.nmsu.edu/publications/water-conference-proceedings/wcp-documents/w45/CurrentIssues-RoswellGroundwaterBasinChavesandEddyCounties-Hennighausen.pdf",
+    "quote": "In 1966, the Court ordered the installation of water meters on all wells adjudicated",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 316 ha east of the city",
+    "now": "burned an estimated 400 ha east of the city",
+    "why": "316 ha was the estimate of 18 May 2019; the last agency update, on 19 May, put the fire at 987 acres."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The data sheet shows no recent warming of January nights, the airport reached −21.1 °C in January 2026, and no source supports “improving”."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "from April to June 2026.",
+    "now": "from April to June 2026 and most of it again that August.",
+    "why": "NOAA’s August 2026 entry says severe drought expanded back over a majority of the zone."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Hail of about 7.6 cm hit the Roswell area on 8 April 2004.",
+    "now": "Hail of about 7.6 cm fell roughly 10 km south of Roswell on 8 April 2004 and south of the city again on 28 May 2021, when it broke windshields.",
+    "why": "A more recent event of the same size is in the NOAA record."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "although the two stand at nearly the same height. That cold air settles by the river is the editor’s reading of those numbers, not a published finding.",
+    "now": "although NCEI lists the two at nearly the same height. That cold air settles on the ground nearer the river is the editor’s reading of those numbers, not a published finding.",
+    "why": "The equal heights are only as listed: the refuge’s own page gives about 1,075 m, against 1,117 m listed for its station."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Two weather stations near Roswell stand at almost the same height, about 1,112 m and 1,117 m, and share",
+    "now": "Two weather stations near Roswell are listed at almost the same height, about 1,112 m and 1,117 m, and share",
+    "why": "Listed heights, not confirmed: the refuge page gives a lower elevation."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "about 13 km east-northeast of downtown by the Pecos",
+    "now": "about 13 km east-northeast of downtown near the Pecos",
+    "why": "The station’s distance from the river was not measured by a source."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "the aquifer was badly depleted by the 1920s. A federal study of the 1960s found that withdrawals across the basin exceeded what was coming back and that salty water was advancing. Meters were ordered on the wells in 1966",
+    "now": "the aquifer was badly depleted in the 1920s. A U.S. Geological Survey report of the 1960s described falling water levels and advancing salty water, and said that pumping less or recharging more could slow both. A court ordered meters on the basin’s adjudicated wells in 1966",
+    "why": "Reworded to what the repeated search shows; the source article says “in the 1920s”."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "A federal study in the 1960s found that more water was leaving the basin than returning; a court ordered",
+    "now": "A U.S. Geological Survey report of the 1960s described falling water levels and advancing salty water; a court ordered",
+    "why": "Reworded to what the repeated search shows."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.note",
+    "was": "heavily depleted by the 1920s",
+    "now": "heavily depleted in the 1920s",
+    "why": "The article says “until the aquifer became significantly depleted in the 1920s”."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "also near the west bank of the Pecos",
+    "now": "also some 3 km west of the Pecos",
+    "why": "The article gives a distance of about 3 km; “near the west bank” overstated it."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.role",
+    "was": "village",
+    "now": "town",
+    "why": "The article calls Lake Arthur a town."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "About 17 km northeast.",
+    "now": "About 11 km northeast of the city.",
+    "why": "The Fish and Wildlife Service gives 7 miles; 17 km was measured to a map point deep inside the refuge."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "EPA expects heat waves to become more common;",
+    "now": "EPA said in 2016 that heat waves were becoming more common across the Southwest;",
+    "why": "EPA describes a present regional trend here, not a forecast."
+   },
+   {
+    "field": "experience.feel",
+    "was": "the thin, dry air lets go",
+    "now": "the dry air lets go",
+    "why": "“Thin” air at about 1,100 m was not sourced."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "The high, dry sky kept drawing people upward. On 14 October",
+    "now": "The old bomber runways have had other uses. On 14 October",
+    "why": "The sources do not say the sky drew people; the capsule was launched from the former air base."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The cause of the colder nights at Bitter Lake is inferred.",
+    "now": "The cause of the colder nights at Bitter Lake is inferred, and the heights are uncertain: NCEI lists the refuge station at about 1,117 m, while the refuge gives its own elevation as about 1,075 m.",
+    "why": "Records the conflict between the two federal elevations."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "soils, crops, hospitals, the two grass fires",
+    "now": "soils, crop areas, the two grass fires",
+    "why": "The two hospitals now rest on an opened page."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Hail of about 7.6 cm was reported at Roswell on 8 April 2004 and just south of the city on 28 May 2021, when it broke windshields.",
+    "now": "Hail of about 7.6 cm fell roughly 10 km south of Roswell on 8 April 2004 and south of the city again on 28 May 2021, when it broke windshields.",
+    "why": "The storm database places the 2004 report 6 miles (about 10 km) south of Roswell, not in the city."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 8 km south,",
+    "now": "about 10 km south,",
+    "why": "The coordinates of the city and the airport are 10.3 km apart."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[6, 3, 2, 0, 0, 0, 0, 0, 0, 1, 3, 10]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00023009 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[0] / profile.climateChange.resilienceNote",
+    "claim": "More water was leaving the basin than returning, as a finding of the federal study",
+    "why": "The report could not be opened and the repeated search did not show this finding; replaced with what it did show."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The high, dry sky kept drawing people upward",
+    "why": "No source gives this as the reason."
+   }
+  ]
  }
 }

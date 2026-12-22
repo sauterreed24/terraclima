@@ -11,22 +11,20 @@
   "lat": 41.8595,
   "lon": -80.9481,
   "elevationM": 185,
-  "reliefContext": "Lake Erie shoreline east of Cleveland where westerly flow produces long-fetch lake-effect streamers.",
-  "biome": "Beachgrass and lakeshore deciduous forest",
+  "reliefContext": "A low bluff on Lake Erie’s south shore at an elevation of about 185 m, only some 10 m above the mean level of the lake. Lake plain runs inland past Geneva, 7 km south, toward the Grand River valley, and the ground is higher again by the county airport, at 282 m, 23 km to the east-southeast.",
+  "biome": "Beaches and low bluffs on Lake Erie, with vineyards, farmland and deciduous woods on the lake plain behind",
   "koppen": "Dfa",
   "archetypes": [
    "lake-effect-snowbelt",
-   "lake-moderated",
-   "humidity-refuge"
+   "lake-moderated"
   ],
   "drivers": [
    "lake-effect",
-   "sea-breeze",
    "continentality"
   ],
-  "summaryShort": "Ohio’s snowiest shoreline resorts — June can feel like the Pacific Northwest until lake heat builds.",
-  "summaryImmersive": "Geneva-on-the-Lake is a small resort town on the Lake Erie shore of northeast Ohio. The lake governs the seasons. Spring arrives late, because the water is still cold. Summer afternoons average about 27°C and are cooled by a lake breeze. Autumn stays mild long enough to ripen the wine grapes grown just inland. From November to January, cold winds crossing the open lake bring bands of heavy snow, and about 240 cm falls in an average winter. Winter afternoons average about 3°C and nights about −5°C. About 1070 mm of precipitation falls in a year. The snow can be intense for a day or two and then stop a few kilometres down the road.",
-  "whyDistinct": "Eastern Erie fetch orientation + land-lake temperature contrast = maximized lake-effect potential for Ohio’s north coast.",
+  "summaryShort": "A small Lake Erie resort village in Ohio’s snowbelt, where open water softens the nights, stretches autumn, and can bury the shore in bands of winter snow.",
+  "summaryImmersive": "In summer the Strip, a stretch of State Route 531 lined with arcades, restaurants and parks, fills with visitors beside Lake Erie. Only 916 people were counted here in 2020. July afternoons average about 27.5 °C and nights about 17 °C, and even the hottest days rarely pass 35 °C. The lake gives the shore a long season, about 198 frost-free days, and vineyards line the Grand River valley inland. The same water makes the winters hard to plan for. When cold air crosses the open lake, narrow bands of snow come ashore: from 28 November to 3 December 2024 a spotter just outside Geneva, 5 km away, measured about 128 cm. Once the lake freezes, the bands weaken. About 1,068 mm of rain and melted snow falls in a year, and October is the wettest month. The bluff itself is the other worry, because storm waves have taken it in large bites.",
+  "whyDistinct": "Lake Erie is the shallowest and warmest of the Great Lakes, and it lies directly upwind when cold air arrives from the west and northwest. Its stored heat holds off frost: at Painesville, on the same shore, the freeze-free season has a median of 209 days, against 171 at the county airport, 23 km east-southeast of the village and well inland. That same heat feeds lake-effect snow until ice covers the water. So a village on the edge of a grape-growing belt is also exposed to storms that stop traffic on Interstate 90, and depths change fast inland: in the 2024 storm a spotter 13 km south of the one near Geneva measured about half as much.",
   "climate": {
    "tempHighC": [
     1,
@@ -71,80 +69,95 @@
     75
    ],
    "snowCm": [
-    65,
-    50,
-    35,
-    12,
+    37,
+    29,
+    13,
+    2,
     0,
     0,
     0,
     0,
     0,
     0,
-    25,
-    55
+    8,
+    28
    ],
    "annualPrecipMm": 1020,
    "frostFreeDays": 170,
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Clay loam on lake plain with sandy strips",
+   "texture": "Silt loams formed in lake sediments and glacial till on the lake plain, with sandy beach at the shore",
    "drainage": "imperfect",
    "phRange": [
     6,
     7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Conneaut soil series, whose type location is in Ashtabula County, formed in silty lake sediments and loess over glacial till on lake plains and is described as poorly to somewhat poorly drained. Platea silt loam, on till, is somewhat poorly drained too, and vineyards on it usually need subsurface drains. No published pH was found for the village: the range here is an editor’s estimate, so test each lot."
   },
   "growability": {
    "score": 56,
    "hardinessZone": "6b",
    "growsWell": [
-    "Concord grapes",
-    "Apples",
-    "Cool greens"
+    "Wine grapes, including Riesling, Chardonnay, Pinot Gris and Cabernet Franc, on drained ground inland",
+    "Hybrid grapes such as Vidal Blanc and Traminette",
+    "Lettuce, peas and other cool-season greens in spring and autumn",
+    "Tomatoes, beans and squash after the last frost"
    ],
    "tricky": [
-    "Peaches (late frost)"
-   ]
+    "Anything that dislikes wet feet, since the local silt loams drain slowly",
+    "Tender fruit blossom on inland ground, where the median last freeze at the county airport is 2 May",
+    "Shrubs and young trees under heavy lake-effect snow"
+   ],
+   "orchard": "Grapes are the established fruit crop: the Grand River Valley wine region just inland grows more than half of Ohio’s grapes, helped by lake air that delays both spring growth and autumn frost. Growers there favour slopes that shed cold air and water.",
+   "homeGarden": "The gridded record gives about 198 frost-free days and 1,655 growing degree days (base 10 °C), enough for tomatoes, beans and squash. The 2023 USDA map shades this shore 6b, turning to 6a a little south of Interstate 90. Raised beds help on slow-draining silt loam."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain and snow total about 1,068 mm a year, spread through every month, and the longest dry spell of an average year lasts only about 16 days, so large fires are unlikely."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 22 July 2006 a rain band off the warm lake dropped up to about 183 mm on Ashtabula in some three hours, damaging more than 100 homes in the area. Six days later the Grand River set a record crest at Painesville, and Ashtabula County was included in the federal disaster declaration."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Dry summers do happen: the former Ashtabula weather station, 12 km east, recorded about 150 mm from June to August 1991, half the 304 mm of an average summer in the gridded record. EPA expects Ohio’s summer droughts to become more severe."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Days above 35 °C come about once in ten years in the gridded record. Ashtabula’s highest reading between 1951 and 1998 was 37.8 °C, on 26 June 1988. EPA expects more very hot days across Ohio."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19 °C in the gridded record. Ashtabula fell to −29.4 °C on 19 January 1994. January nights in 1996–2025 averaged about 0.3 °C warmer than in 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "There is no local count of smoke days here. Smoke from Canada’s 2023 wildfires spread over the Midwest on 27 June that year and led to air-quality alerts in neighbouring Michigan and Pennsylvania."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Between 28 November and 3 December 2024, lake-effect snow reached about 160 cm at Saybrook, 7 km east-southeast, and part of Interstate 90 was shut. A storm on 14 June 2026 toppled the village’s historic Ferris wheel."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The lake plain is nearly flat, so slides are confined to steep banks. The July 2006 rains damaged roads by erosion and mudslides in neighbouring Lake County; loss of the lake bluff is counted under coastal risk."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In early 2020 the shore at Township Park lost about 11 m of land in one week, and the village declared a state of emergency; later reports put the loss near 15 m. Erosion also closed part of State Route 531 east of Ashtabula in late 2022."
    }
   },
   "scores": {
@@ -156,104 +169,955 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "lake-house buyers"
+   "lake-cottage owners",
+   "people comfortable with heavy snow",
+   "quiet off-season living",
+   "wine-country gardeners"
   ],
   "travelFit": [
-   "wine trail",
-   "winter storm watching"
+   "Lake Erie beaches",
+   "old-style resort strip",
+   "Grand River Valley wineries",
+   "covered bridges",
+   "boating and fishing"
   ],
-  "whoWouldLove": "Great Lakes maximalists.",
-  "whoMightNot": "Sunbelt retirees.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a small lakeside village with a lively summer, wineries and covered bridges close by, a small hospital in nearby Geneva, and who treat clearing snow as part of an ordinary winter.",
+  "whoMightNot": "Anyone who needs busy streets all year, a dependable winter commute or a scheduled airport close at hand, and anyone buying near the bluff without first checking its erosion history.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 36,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Geneva-on-the-Lake",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Geneva-on-the-Lake, Ohio (population, housing units, June 2026 storm)",
+     "url": "https://en.wikipedia.org/wiki/Geneva-on-the-Lake,_Ohio"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Geneva, Ohio (Interstate 90 interchange, schools)",
+     "url": "https://en.wikipedia.org/wiki/Geneva,_Ohio"
+    },
+    {
+     "label": "Wikipedia — Northeast Ohio Regional Airport (general aviation)",
+     "url": "https://en.wikipedia.org/wiki/Northeast_Ohio_Regional_Airport"
+    },
+    {
+     "label": "University Hospitals — About UH Geneva Medical Center (search result)",
+     "url": "https://www.uhhospitals.org/locations/uh-geneva-medical-center/about"
     }
-   ]
-  }
+   ],
+   "note": "The village had 916 residents in 2020, down from 1,288 in 2010. UH Geneva Medical Center, a 25-bed critical access hospital with an emergency department, is in Geneva, 7 km south, and Ashtabula County Medical Center is in Ashtabula, 13 km east. Interstate 90 passes just south of Geneva. The county airport handles general aviation; for airline flights, Erie’s airport is about 68 km east-northeast and Cleveland Hopkins about 90 km west-southwest, straight-line. Access gets worse when lake-effect snow shuts roads."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "erie-pa",
+    "label": "Erie, PA",
+    "note": "About 77 km east-northeast on the same shore, with slightly cooler summer afternoons, about 1,146 mm of precipitation a year against 1,068 mm here, and about 265 cm of snow a winter in its airport’s 1991–2020 normals."
+   },
+   {
+    "placeId": "put-in-bay-oh",
+    "label": "Put-in-Bay, OH",
+    "note": "About 157 km west, on an island in Lake Erie’s shallow western end: drier, at about 906 mm a year, with July afternoons near 28 °C and about 202 frost-free days."
+   },
+   {
+    "label": "Chardon, OH",
+    "note": "About 38 km southwest on a ridge inland, at an elevation of about 344 m at its weather station. Rising air wrings out more snow there, about 289 cm a winter (1991–2020 normals), and January nights average about −8 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Geneva-on-the-Lake",
+    "role": "resort",
+    "population": "916 (2020)",
+    "note": "The lakeshore village itself, in Geneva Township. In 2010 it had 1,136 housing units but only 589 households, which points to many seasonal homes."
+   },
+   {
+    "name": "Geneva",
+    "role": "town",
+    "population": "5,924 (2020)",
+    "note": "About 7 km south, the nearest place with a hospital, a high school and a public library; settled in 1805 and incorporated as a city in 1958. It hosts the Grape Jamboree in September."
+   },
+   {
+    "name": "Ashtabula",
+    "role": "hub",
+    "population": "17,975 (2020)",
+    "note": "About 13 km east at the mouth of the Ashtabula River: the county’s largest city, long a coal and ore port, with two public beaches and the county medical center."
+   },
+   {
+    "name": "Madison",
+    "role": "village",
+    "population": "3,435 (2020)",
+    "note": "About 13 km southwest in Lake County, on the wine-country side; Debonné Vineyards, whose president petitioned for the Grand River Valley wine region, is based there."
+   },
+   {
+    "name": "Jefferson",
+    "role": "town",
+    "population": "3,226 (2020)",
+    "note": "The seat of Ashtabula County, inland to the southeast, with the county’s general aviation airport nearby."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Strip",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "A section of State Route 531 lined with arcades, restaurants and parks. The carousel from Erieview Park, an amusement park that ran from 1945 to 2006, is still in operation."
+   },
+   {
+    "label": "Swim, boat or fish at Geneva State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A lakeshore park of 282 ha about 2 km west-southwest, with a swimming beach, trails, a marina, a six-lane boat ramp, campsites and a lodge."
+   },
+   {
+    "label": "Ski, snowmobile or ice fish at the state park",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Cross-country skiing, snowmobiling and ice fishing are all listed park activities; all three depend on that winter’s snow and ice, so check conditions before going out."
+   },
+   {
+    "label": "Tour the Grand River Valley wineries",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "The wine region begins just inland, where lake air delays frost. More than 30 wineries work in and around it, growing Riesling, Pinot Gris, Cabernet Franc and hybrid grapes."
+   },
+   {
+    "label": "Cross the Harpersfield Covered Bridge",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A two-span bridge over the Grand River about 12 km south, 69 m long. The 1913 flood washed out the ground at its north end, and a steel span was added to reach the new bank."
+   },
+   {
+    "label": "Drive over the Smolen–Gulf Bridge",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Opened in 2008 about 15 km east, near Ashtabula, and at 187 m the longest covered bridge in the United States. It carries a two-lane road above the Ashtabula River."
+   },
+   {
+    "label": "Go to the Geneva Grape Jamboree",
+    "kind": "culture",
+    "season": "autumn",
+    "note": "Geneva’s celebration of the local grape harvest and wine trade, on the last full weekend of September, with parades on both days, music and an art show."
+   }
+  ]
  },
  "experience": {
-  "feel": "Geneva-on-the-Lake feels like an old-fashioned summer strip on Lake Erie that turns into snowbelt country when the wind swings northwest. The lake keeps July nights mild and autumn lingering, then feeds the lake-effect bands that bury this shore east of Cleveland in winter.",
+  "feel": "A lake climate more than an inland one. July afternoons reach about 27.5 °C and nights stay near 17 °C, about 18 nights a year never drop below 20 °C, and humidity stays near 75 percent in summer. Winter is grey, with snow that comes in bursts.",
   "seasons": {
-   "winter": "Shuttered and snowy. Afternoons average 3°C, and about 170 cm of snow falls from December to February as cold air crosses the open lake.",
-   "spring": "The lake keeps the shore cool, with afternoons near 14°C, and holds back bud break in the vineyards of the Grand River Valley until most frost danger has passed.",
-   "summer": "The strip comes alive. Afternoons near 27°C, mild nights near 16°C, and a breeze off Lake Erie.",
-   "autumn": "Grape harvest. Stored warmth in the lake stretches the growing season into October and keeps afternoons near 17°C; the first snow squalls follow in November."
+   "winter": "Afternoons average about 3 °C and nights about −5 °C. Heavy snow bands need open water, so late autumn storms can be among the worst; in a typical year nearly the whole lake surface freezes, and the bands then weaken. Snow lies on the ground for about 62 days a year.",
+   "spring": "Afternoons rise from about 8 °C in March to 20.5 °C in May. The cold lake delays growth on the shore and in the vineyards, which helps buds escape late frost.",
+   "summer": "Afternoons average near 27 °C and nights near 16 °C, with a day–night range of only about 10 °C. July is the wettest summer month, about 106 mm, and the Strip and beaches are at their busiest.",
+   "autumn": "Warm water keeps frost away: afternoons average about 24 °C in September and still 17 °C in October. October is the wettest month of the year, about 114 mm, and by late November cold air over the lake can bring heavy snow."
   },
-  "travelerFit": "The old resort strip, the state park beach and the wineries just inland fill up in summer. The covered bridges of Ashtabula County are close by.",
-  "residentFit": "Year-round residents are few. The place fits people who want a lake cottage and can handle heavy snow and a town that mostly closes for winter.",
-  "texture": "Snow is the main burden, with squalls that can close the interstate to the south. Summer storms off the lake and shoreline erosion are the others."
+  "travelerFit": "Best in summer for the beach, the Strip and boating at Geneva State Park, and in September and October for the vineyards and covered bridges. Winter visitors should watch lake-effect snow warnings before driving Interstate 90.",
+  "residentFit": "It suits people who like a small village that swells in summer and empties afterward. Geneva, 7 km south, supplies the hospital, schools and library, but residents need a reliable vehicle, a plan for deep snow, and care in choosing land near the bluff.",
+  "texture": "The lake that delays frost also takes land and drops snow. In early 2020 waves cut about 11 m from the shore at Township Park in one week, and in late 2024 a single storm left more than 125 cm of snow near Geneva and shut part of Interstate 90."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Geneva",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only for this place; no station correction has been applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Painesville 4 NW (USC00336389)",
+    "kind": "noaa",
+    "note": "Lakeshore station about 31 km west-southwest: July 27.9 °C by day and 19.4 °C by night.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00336389.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Painesville 4 NW",
+    "kind": "noaa",
+    "note": "Median last freeze 15 April, first freeze 9 November, freeze-free season 209 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00336389.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ashtabula County Airport (USW00004857)",
+    "kind": "noaa",
+    "note": "Inland station about 23 km east-southeast: July 27.2 °C by day and 15.4 °C by night.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00004857.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ashtabula County Airport",
+    "kind": "noaa",
+    "note": "Median last freeze 2 May, first freeze 21 October, freeze-free season 171 days (22 years of data).",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00004857.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Chardon (USC00331458)",
+    "kind": "noaa",
+    "note": "Snowfall about 289 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00331458.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Erie International Airport (USW00014860)",
+    "kind": "noaa",
+    "note": "Snowfall about 265 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Cleveland Hopkins (USW00014820)",
+    "kind": "noaa",
+    "note": "Snowfall about 162 cm a year; April afternoons 15.6 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014820.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Ashtabula 1951–1998 (USC00330264)",
+    "kind": "noaa",
+    "note": "Snowfall mean of about 116 cm a winter computed here from months since December 1970 with at least 26 days of data; also the 1988 and 1994 extremes and summer 1991 rainfall.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00330264.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Geneva 4 SW 1915–1965 (USC00333094)",
+    "kind": "noaa",
+    "note": "Snowfall mean of about 167 cm a winter computed here from months with at least 26 days of data in 1915–1920 and 1943–1965; station at 259 m.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00333094.csv.gz"
+   },
+   {
+    "label": "National Weather Service Cleveland — Lake effect snow, 28 November to 3 December 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cle/event_20241128_1203"
+   },
+   {
+    "label": "National Weather Service Cleveland — Flash floods of summer 2006",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cle/event_2006flashfloods"
+   },
+   {
+    "label": "USGS — Flood of July 27–31, 2006, on the Grand River near Painesville, Ohio (search result)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/flood-july-27-31-2006-grand-river-near-painesville-ohio"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Ohio (EPA 430-F-16-037, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Ohio",
+    "kind": "usda",
+    "note": "Lakeshore at the village shaded 6b, with 6a a little south of Interstate 90.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OH300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Geneva-on-the-Lake, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geneva-on-the-Lake,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Geneva State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geneva_State_Park"
+   },
+   {
+    "label": "Wikipedia — Geneva, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Geneva,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Ashtabula, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ashtabula,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Ashtabula County, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ashtabula_County,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Madison, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madison,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Jefferson, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jefferson,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Chardon, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chardon,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Ashtabula River railroad disaster",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster"
+   },
+   {
+    "label": "Wikipedia — Grand River Valley AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_River_Valley_AVA"
+   },
+   {
+    "label": "Wikipedia — Conneaut Creek AVA (soils, vineyards)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Conneaut_Creek_AVA"
+   },
+   {
+    "label": "Wikipedia — Lake Erie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Grand River (Ohio)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_River_(Ohio)"
+   },
+   {
+    "label": "Wikipedia — Harpersfield Covered Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harpersfield_Covered_Bridge"
+   },
+   {
+    "label": "Wikipedia — Smolen–Gulf Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smolen–Gulf_Bridge"
+   },
+   {
+    "label": "Wikipedia — Northeast Ohio Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Northeast_Ohio_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "News 5 Cleveland — Erosion in Geneva-on-the-Lake erases 35 feet of shoreline in one week (search result)",
+    "kind": "other",
+    "url": "https://www.news5cleveland.com/news/local-news/oh-ashtabula/erosion-in-geneva-on-the-lake-erases-35-feet-of-shoreline-in-one-week"
+   },
+   {
+    "label": "WOSU — Storms worsen erosion in Geneva-on-the-Lake, 28 February 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.wosu.org/news/2020-02-28/storms-worsen-erosion-in-geneva-on-the-lake-with-50-feet-lost-so-far"
+   },
+   {
+    "label": "News 5 Cleveland — Geneva-on-the-Lake public beach reopens after erosion (search result)",
+    "kind": "other",
+    "url": "https://www.news5cleveland.com/news/local-news/oh-ashtabula/geneva-on-the-lake-public-beach-reopens-7-years-after-erosion-wiped-it-away"
+   },
+   {
+    "label": "WKYC — Emergency closure of Route 531 in Ashtabula County over erosion (search result)",
+    "kind": "other",
+    "url": "https://wkyc.com/article/traffic/emergency-closure-route-531-ashtabula-county-erosion-issues-odot/95-50588197-e857-42d0-acba-e6e60a467fe9"
+   },
+   {
+    "label": "Ohio DOT — State Route 531 Lake Erie erosion repair project (search result)",
+    "kind": "other",
+    "url": "https://www.publicinput.com/p2456"
+   },
+   {
+    "label": "Federal Register — Ohio, major disaster FEMA-1656-DR, Amendment No. 2, August 2006 (search result)",
+    "kind": "other",
+    "url": "https://regulations.justia.com/regulations/fedreg/2006/08/25/E6-14080.html"
+   },
+   {
+    "label": "USDA NRCS — Conneaut official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CONNEAUT.html"
+   },
+   {
+    "label": "USDA NRCS — Platea official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PLATEA.html"
+   },
+   {
+    "label": "University Hospitals — About UH Geneva Medical Center (search result)",
+    "kind": "other",
+    "url": "https://www.uhhospitals.org/locations/uh-geneva-medical-center/about"
+   },
+   {
+    "label": "Wikimedia Commons — Geneva-On-The-Lake Panoramic View June 2016 (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Geneva-On-The-Lake_Panoramic_View_June_2016_-_panoramio.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with no station check, so their confidence is rated low; stations at Painesville and the county airport bracket them closely. Snowfall is the weakest number. No snow record was found for the village, and the nearest ones disagree: about 116 cm a winter at Ashtabula (1970–1998) and about 167 cm on higher ground southwest of Geneva (1915–1920 and 1943–1965), both computed here from daily data with gaps. The monthly snowfall chart shows the means of the Ashtabula shore station from December 1970 to 1998, about 117 cm a year; the inland hills get far more. The climate code Dfa sits near two boundaries: the warmest month averages about 22.5 °C and the coldest about −2.4 °C, so a −3 °C winter limit would make it Cfa. The hardiness zone is read from the 2023 USDA map. Soil pH, risk levels and scores are editorial. Shore erosion, the road closure, soil series, hospital details and the 2006 disaster declaration rest on search results, not opened pages, and reported erosion totals differ.",
   "climateChange": {
-   "outlook2050": "Less ice, shifting snowbands.",
-   "outlook2100": "More lake-effect rain vs snow events.",
+   "outlook2050": "EPA reports that Ohio has warmed by about 0.6 °C in the past century and that ice on the Great Lakes now forms later or melts sooner. It expects wetter springs, heavier rainstorms and more severe summer droughts. No downscaled projection for this village is used here.",
+   "outlook2100": "Writing in 2016, EPA expected the Great Lakes to warm by roughly another 1.7 to 3.9 °C over the following 70 years. In the editor’s reading, a lake that stays open longer could keep feeding snow or rain squalls deeper into winter; how that balance will fall here is not projected.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Lake ice duration",
+     "direction": "down",
+     "note": "Less ice lengthened the Great Lakes shipping season by eight days between 1994 and 2011 (EPA)."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year rose about 35 percent across most of the Midwest in half a century (EPA)."
+    },
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "EPA expects Ohio to have 5 to 15 more days a year above 35 °C by about 70 years from its 2016 report; the lakeshore now averages almost none."
+    },
+    {
+     "variable": "Algal blooms in Lake Erie",
+     "direction": "up",
+     "note": "Warmer water and polluted storm runoff both favour blooms, according to EPA."
     }
    ],
-   "resilienceNote": "Shoreline erosion competes with winter tourism."
-  }
- },
- "history": {
-  "why": "Eastern Lake Erie’s long westerly fetch aims snowbands at this shore. Geneva-on-the-Lake gets the full Great Lakes syllabus: late leaf-out, midsummer lake breeze, and winter cloud that Columbus never sees. June can feel Pacific-Northwest gray until the lake finally warms. Thunderstorms ride outflow boundaries along the shore. It is Ohio’s snowbelt resort, not a generic Dfa inland town, because the water is the weather machine and the Strip is built on top of it.",
-  "immersive": "Off-season, the Strip’s arcades look like they are waiting for a ferry that does not come. Wind off Erie is cold even in May, and the water is the color of steel. When summer finally commits, the same wind is a relief, carrying fryer grease, grape-leaf, and lake smell down State Route 531. Nights stay humid. In January a snowband can erase the amusement lights in an hour, while inland I-90 stays merely wet. Cottages sit close enough to the bluff that surf on rock is the night sound, not a Florida wash. The season is short, loud, and then abruptly gone.",
-  "feel": "Geneva-on-the-Lake feels like a summer that never quite grew up. Ohio's oldest summer resort sits on a bluff above Lake Erie, with a strip of arcades, ice-cream stands, mini-golf and cottages that hasn't changed much since the 1950s. The lake keeps summers mild and breezy and autumns long and warm, perfect for the vineyards inland. In winter the resort empties, and the same lake, cold winds blowing across its open water, sends bands of snow onto the shore.",
-  "seasons": {
-   "winter": "Grey, cold and snowy — afternoons just above freezing, nights near −5°C, and lake-effect snow bands that can pile up quickly when cold winds blow down the length of Lake Erie, until the lake freezes over in the coldest months. The strip is closed, and the shoreline turns into a world of ice formations and frozen spray.",
-   "spring": "Cool and late — afternoons warming from about 6°C in March to 20°C by late May, but the cold lake keeps the shore chilly and foggy when the wind blows off the water. Ice can linger on the lake into April, and the vineyards bud late, protected from early frosts by the lake's cooling effect.",
-   "summer": "Warm and breezy — afternoons near 27°C, nights around 17°C, and lake breezes that take the edge off the heat. The lake warms enough for swimming by July. The strip comes alive with families, motorcyclists and teenagers, and the sunsets over the lake draw crowds to the bluff.",
-   "autumn": "Long and mellow — the lake holds its summer warmth, so September afternoons stay near 23°C, and frosts come late. Grapes are harvested in the vineyards of the Grand River Valley, the leaves turn colour by mid-October, and the first lake-effect rain and snow arrive in November."
+   "resilienceNote": "The shore is the pressure point. Land lost to waves in 2020 threatened homes and utility lines, and State Route 531 had to be closed east of Ashtabula when erosion reached it. In the editor’s reading, less winter ice would leave the bluff open to waves for longer."
   },
-  "travelerFit": "Visitors come for the old-fashioned summer strip of arcades and ice-cream stands, Lake Erie beaches, the wineries of the Grand River Valley and covered bridges of Ashtabula County, and dramatic lake-effect storms in winter.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Chardon (≈40 km SW, ≈180 m higher)",
-    "note": "Up on the hills inland, Chardon is the snowiest town in Ohio, receiving far more lake-effect snow than the shoreline."
+    "id": "what-the-lake-does-to-frost",
+    "title": "What the lake does to frost",
+    "paragraphs": [
+     "Compare two weather stations and the lake’s influence stands out. Painesville’s, on the shore 31 km west-southwest, has a median last freeze on 15 April and a first on 9 November. The county airport’s, inland and about 100 m higher than the village, has them on 2 May and 21 October. That is 209 freeze-free days against 171 in the 1991–2020 normals.",
+     "The difference is mostly a night-time one. In July the two stations have nearly the same afternoons, about 28 °C and 27 °C, but nights average 19.4 °C at Painesville and 15.4 °C at the airport. The gridded record for the village falls between them, at about 27.5 °C by day and 17.4 °C by night, with about 198 frost-free days.",
+     "Grape growers depend on this. In the Grand River Valley wine region a growing season of 165 days is considered the least a commercial vineyard needs, and 180 is preferable. The cold lake holds back growth in spring, the warm lake delays frost in autumn, and cold air drains off the slopes toward the river, which keeps frost off the vines above."
+    ]
    },
    {
-    "label": "Cleveland (≈70 km W)",
-    "note": "On the west side of the snowbelt, Cleveland gets less lake-effect snow and slightly warmer summer afternoons."
+    "id": "snow-in-bands",
+    "title": "Snow in bands",
+    "paragraphs": [
+     "Lake-effect snow needs cold air over warmer water and a long enough path across it. Erie supplies both in early winter. Moist air rises off the lake, is lifted further by higher ground downwind, and drops its snow in bands that can be narrow and intense. When ice spreads over the lake the supply is cut, so late winter usually brings less: in Erie’s 1991–2020 normals, December and January are the snowiest months.",
+     "The storm that began on 28 November 2024 shows how uneven the result is. By 3 December spotters had measured about 160 cm near Saybrook and 128 cm just outside Geneva, but only about 64 cm near Trumbull and 19 cm near Orwell, at the south end of the county. Snow fell at up to about 7.5 cm an hour, and roofs collapsed in Lake, Ashtabula and Erie counties.",
+     "An average winter is harder to state, because no snow record was found for the village. Daily readings from the former Ashtabula weather station, 12 km east, work out at about 116 cm a winter for 1970–1998; an old site on higher ground southwest of Geneva averaged about 167 cm over 1915–1920 and 1943–1965. Chardon, on its inland ridge, has a 1991–2020 normal of about 289 cm."
+    ]
+   },
+   {
+    "id": "a-shore-that-moves",
+    "title": "A shore that moves",
+    "paragraphs": [
+     "The village stands on land the lake is still cutting. Early in 2020, local news outlets reported that waves had taken about 11 m from the shore at Township Park in one week, and by the end of February they put the loss at about 15 m. Later reports give larger totals, so treat any single figure as approximate. The village declared a state of emergency.",
+     "Homes, gas and sewer lines and Old Lake Road were all threatened, and the village has built shore protection in phases since. News 5 Cleveland has reported the park’s public beach open again after a restoration project. East of Ashtabula, the state closed part of State Route 531 in late 2022 when erosion reached the pavement, made emergency repairs, and later asked for comments on longer-term protection.",
+     "Short-term lake levels add to the strain. Lake Erie is shallow, about 19 m deep on average, and strong winds along its length can push water toward one end and raise it there. Anyone considering a lot near the bluff should ask for surveyed erosion rates and find out who maintains any wall or rock already in place."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Geneva-on-the-Lake has the climate of a shoreline. Lake Erie, the shallowest and warmest of the Great Lakes, stores summer heat and gives it back through autumn, so frost comes late and the gridded record counts about 198 frost-free days. In late autumn and early winter, cold air crossing the same water picks up heat and moisture and drops it as bands of snow. Once ice spreads, that supply shrinks. The effect fades inland: the county airport, on higher ground 23 km east-southeast, has nights about 4 °C cooler in July than the shore at Painesville. The lake also wears away the bluff on which the village stands.",
+  "immersive": "On a July evening the air on the Strip has cooled only a little since the afternoon, because the lake holds the day’s heat. The village is small, and in the off-season it is quiet. Autumn lasts, with October afternoons still averaging about 17 °C while grapes are picked inland. Then the wind turns cold over open water. A band of snow can hold over one stretch of road for hours while another well inland gets far less, and the change from one to the other can be sudden. By late winter the lake may lie under ice, and the snow eases. Spring is slow, because the water has to warm up first.",
+  "feel": "An old resort village where the lake is part of every season: warm nights in summer, a long autumn, abrupt snow at the start of winter, and a slow spring. The Strip is loud for a few months and quiet for the rest, and storm waves are gradually changing the edge of the land.",
+  "seasons": {
+   "winter": "Afternoons near 3 °C and nights near −5 °C. Lake-effect bands bring the biggest falls while the water is open, as in late November 2024. EPA notes that nearly the whole lake surface freezes in a typical year, and the state park lists skiing, snowmobiling and ice fishing among its activities.",
+   "spring": "March afternoons average about 8 °C and April about 14 °C, roughly 1 °C cooler than Cleveland’s airport in April. The lake is still cold, growth is slow, and the vineyards inland are spared some late frosts because their buds open later.",
+   "summer": "Afternoons average about 27 °C, nights about 16 °C, and July nights about 17 °C. Swimming, boating and the Strip draw visitors. Summer rain comes to about 304 mm, and now and then a lake-fed downpour turns into a flood, as at Ashtabula in July 2006.",
+   "autumn": "September afternoons average about 24 °C and nights 13 °C. Geneva holds its Grape Jamboree on the last full weekend of September. October brings the most rain of any month, about 114 mm, and November afternoons drop to about 10 °C."
+  },
+  "travelerFit": "Visitors come for the Strip, the state park beach and marina, the wineries of the Grand River Valley and the covered bridges of Ashtabula County. A motorcycle rally, Thunder on the Strip, has filled the village on the weekend after Labor Day since 2007.",
+  "contrasts": [
+   {
+    "label": "Chardon (38 km SW, about 160 m higher)",
+    "note": "On a ridge inland, Chardon averages about 289 cm of snow a winter (1991–2020 normals), and Wikipedia calls it the snowiest city in Ohio. Its freeze-free season, a median of 164 days, is far shorter than the shore’s."
+   },
+   {
+    "label": "Cleveland Hopkins Airport (90 km WSW)",
+    "note": "Inland from the lake and west of the main snowbelt: summer afternoons run about 1 °C warmer, and snowfall averages about 162 cm a winter (1991–2020 normals). In the November 2024 storm, a spotter near Cleveland Heights, east of downtown, measured less than 1 cm."
    }
   ],
   "history": [
-   "On the snowy night of 29 December 1876, a passenger train called the Pacific Express, carrying about 160 people, was crossing an iron bridge over the Ashtabula River gorge, a few kilometres east of Geneva-on-the-Lake, when the bridge collapsed beneath it. The locomotive at the front made it across, but the rest of the train plunged some 20 m down into the frozen river. The wooden cars caught fire from their stoves and lamps, and 92 people were killed. The bridge's designer and the railroad were blamed for its flawed design, and the railroad's chief engineer, Charles Collins, was found dead in his home soon after. The disaster led to new rules for bridge design across the country.",
-   "This shore of Lake Erie was part of the Connecticut Western Reserve, land claimed by Connecticut and sold to settlers from New England in the early 1800s. They cleared the forests, farmed the land and burned limestone for lime. On 4 July 1869, two local men opened a picnic grove on Sturgeon Point, a bluff above the lake, and Geneva-on-the-Lake, Ohio's first summer resort, was born. Cottages, dance halls and a carousel followed, and the resort became a getaway for working families from Cleveland, Youngstown and Pittsburgh.",
-   "In the 1930s and 1940s, big bands played at the resort's dance halls, and an amusement park, Erieview Park, opened on the strip in 1945, with rides and a carousel that drew families until it closed in 2006. Many of the resort's arcades, stands and restaurants have barely changed since the 1950s, giving the strip a nostalgic charm. Inland, the Grand River Valley has become one of Ohio's leading wine regions, making the most of the lake's long, mild autumns."
+   "When Europeans reached Lake Erie, two peoples lived in what is now Ashtabula County, the Iroquoian-speaking Erie in the east and the people archaeologists call the Whittlesey culture in the west, both in longhouse villages. Both were probably destroyed or scattered by war in the 1650s. Wyandot, Seneca, Shawnee, Lenape and Ottawa people later shared the region as hunting ground, and the Ottawa kept camps at Conneaut and Andover. After the Treaty of Greenville in the 1790s they were made to give up the land, though early settlers recalled Ottawa people living in the wider region for years afterward.",
+   "The shore became part of the Connecticut Western Reserve, bought by the Connecticut Land Company in 1795. Settlers from New York arrived at what is now Geneva in 1805. On the lake, lime was burned beside Cowles Creek, and lumber was milled and ships built at Indian Creek. In 1869 Cullen Spencer and Edward Pratt opened a public picnic ground with beach access at Sturgeon Point. A pony-powered carousel followed, then boarding houses and cottages, and the village became known as Ohio’s first summer resort.",
+   "Erieview Park opened on the Strip in 1945 and grew to nine rides for adults and nine for children, with a steel roller coaster, the Brat, added in 1961. It closed in 2006, though its carousel kept running. The state began assembling the neighbouring state park in 1964. The resident population fell from 1,545 in 2000 to 916 in 2020. On 14 June 2026 a storm knocked over the old park’s Ferris wheel, which had been moved nearby, and its parts were later auctioned."
   ],
-  "deepTitle": "The strip",
+  "deepTitle": "Bridge, boats, vines",
   "deep": [
-   "The Ashtabula bridge was a new kind of iron truss, and its failure, caused by poorly designed and badly made joints, shocked engineers across the nation. The death of Charles Collins, ruled a suicide but suspected by some to be murder, added to the mystery. A monument to the victims stands in Ashtabula's Chestnut Grove Cemetery, where many of the unidentified dead were buried.",
-   "Ashtabula, just east of Geneva-on-the-Lake, was an important stop on the Underground Railroad before the Civil War. Escapees from slavery hid in houses such as the Hubbard House, near the harbour, waiting for boats to carry them across Lake Erie to freedom in Canada. The Hubbard House is now a museum.",
-   "Eddie's Grill, a hot-dog and burger stand on the strip since 1950, is one of the resort's most famous institutions. The carousel and other old-fashioned rides, the arcade games and the summer cottages are part of what draws visitors back year after year, many of them the children and grandchildren of earlier vacationers.",
-   "Lake Erie is the shallowest of the Great Lakes, which means it warms up quickly in summer and often freezes over in winter. When it freezes, the lake-effect snow stops, so the heaviest snowfalls come in early winter, before the ice forms. The shallow lake also makes the summers warm enough for swimming, and its waters support a rich fishery for walleye and perch."
+   "On the night of 29 December 1876, in a blizzard, an iron railway bridge at Ashtabula, about 13 km east, gave way under the Pacific Express. The lead locomotive reached the far side; everything behind it fell into the river gorge, and stoves and lamps set the wooden cars alight. About 92 of the 160 people aboard died. A coroner’s jury blamed the design by the railway’s president, Amasa Stone, and poor inspection. The hymn writer Philip Bliss was among the dead.",
+   "The railway’s chief engineer, Charles Collins, was found shot dead days after giving evidence. It was taken for suicide, but two autopsies in 1878 concluded that he had been murdered, and those reports came to light again only in 2001. Ohio’s legislature declined to pass a bridge safety bill, though in 1887 a federal system for investigating fatal rail accidents was set up. A monument to the unidentified dead was dedicated at Chestnut Grove Cemetery in 1895.",
+   "Before the Civil War, Ashtabula was a crossing point on the Underground Railroad. People escaping slavery hid at Hubbard House, near the lake, until a boat could take them to Ontario. Ohio was a free state, but the Fugitive Slave Law of 1850 left them in danger of recapture even here. The county was strongly antislavery, and John Brown’s son Owen took refuge there after the raid on Harpers Ferry.",
+   "Vineyards lined Ohio’s lakeshore in the nineteenth century, and the state once led the nation in wine. Prohibition ruined the Grand River Valley’s vineyards in the 1920s; cold-hardy hybrid grapes helped bring them back later in the century. The valley became a federally recognised wine region in 1983, after a petition from Anthony Debevc of Chalet Debonné Vineyards. Another, Conneaut Creek, at the county’s eastern end, was approved in December 2026."
   ]
  },
  "hero": {
   "file": "Geneva-On-The-Lake Panoramic View June 2016 - panoramio.jpg",
-  "alt": "Summer view along the Lake Erie shore at Geneva-on-the-Lake, Ohio"
+  "alt": "Panoramic view at Geneva-on-the-Lake, Ohio, photographed on 26 June 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 27.5 °C by day and 17 °C by night; 198 frost-free days; 1,068 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.5, lowC 17.4; frostFreeDays 198; annual precipMm 1068; October 114.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal means and 62 days of snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.8, meanLowC -4.7; summer 26.5 and 16.4; snowpackDays 62.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −19 °C; January nights 0.3 °C warmer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -19.2; janLowDeltaC 0.3; daysAbove35C 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "1,655 growing degree days; longest dry spell about 16 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1655; longestDrySpellDays 15.9; summerDayNightSwingC 10.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Erie: 1,146 mm a year and slightly cooler summer afternoons",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "erie-pa annual precipMm 1145.7; summer meanHighC 25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Put-in-Bay: 906 mm, July near 28 °C, 202 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "put-in-bay-oh annual precipMm 905.8; July highC 28.1; frostFreeDays 202",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "claim": "Painesville median last freeze 15 April, first 9 November, 209 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00336389.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/15; PRBFST 11/09; PRBGSL 209.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "County airport freeze-free season 171 days, 2 May to 21 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00004857.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/02; PRBFST 10/21; PRBGSL 171.0",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "claim": "Chardon snowfall about 289 cm; season 164 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00331458.csv",
+    "quote": "MLY-SNOW-NORMAL sums to 288.8 cm across twelve months",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Erie airport snowfall about 265 cm, December and January snowiest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv",
+    "quote": "MLY-SNOW-NORMAL sums to 265.0 cm; January 80.8, December 66.8",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts.1.note",
+    "claim": "Cleveland Hopkins snowfall about 162 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014820.csv",
+    "quote": "MLY-SNOW-NORMAL sums to 162.1 cm; April high 15.6 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "claim": "Ashtabula snowfall about 116 cm a winter (1970–1998); −29.4 °C on 19 January 1994; 37.8 °C on 26 June 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00330264.csv.gz",
+    "quote": "SNOW months with 26+ days total 112.9 cm; TMIN -294 19940119; TMAX 378 19880626",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "claim": "Geneva 4 SW snowfall about 167 cm a winter (1915–1920 and 1943–1965)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00333094.csv.gz",
+    "quote": "SNOW months with 26+ days total 167.3 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 160 cm at Saybrook in the November–December 2024 storm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "Saybrook was the big winner in Ashtabula County in Ohio",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 128 cm just outside Geneva",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "1 NNE Geneva 50.5 800 AM 12/03 Trained Spotter",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Part of Interstate 90 was shut",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "Portions of Interstate 90 and Interstate 86 were shut down on November 29th",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "claim": "Snow fell at up to about 7.5 cm an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20241128_1203",
+    "quote": "heavy snow with rates of 1 to 3 inches per hour",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Up to about 183 mm in some three hours at Ashtabula on 22 July 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_2006flashfloods",
+    "quote": "produced up to 7.2 inches of rain in about a 3 hour period in the city of Ashtabula",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "More than 100 homes damaged",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_2006flashfloods",
+    "quote": "Over 100 homes were damaged by the flooding",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Record Grand River crest at Painesville on 28 July 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_2006flashfloods",
+    "quote": "a new record crest on the Grand River at Painesville",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Ashtabula County was in the federal disaster declaration",
+    "verdict": "supported",
+    "sourceUrl": "https://regulations.justia.com/regulations/fedreg/2006/08/25/E6-14080.html",
+    "quote": "Ashtabula, Geauga, and Lake Counties for Public Assistance",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "About 11 m lost in one week in early 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.news5cleveland.com/news/local-news/oh-ashtabula/erosion-in-geneva-on-the-lake-erases-35-feet-of-shoreline-in-one-week",
+    "quote": "erosion in geneva on the lake erases 35 feet of shoreline in one week",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "UH Geneva is a 25-bed critical access hospital with an emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uhhospitals.org/locations/uh-geneva-medical-center/about",
+    "quote": "25-bed, non-profit acute care facility designated as a Critical Access Hospital",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Great Lakes to warm roughly another 1.7 to 3.9 °C in 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+    "quote": "likely to warm another 3° to 7°F in the next 70 years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1",
+    "claim": "Rain on the four wettest days up about 35 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Nearly the whole lake surface freezes in a typical year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+    "quote": "In a typical year, nearly the entire surface of the lake freezes",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "June 2026 storm toppled the Ferris wheel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geneva-on-the-Lake,_Ohio",
+    "quote": "causing the historic Ferris wheel to topple over",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Spencer and Pratt opened Sturgeon Point in 1869",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geneva-on-the-Lake,_Ohio",
+    "quote": "opened it as a public picnic grounds with beach access",
+    "via": "opened"
+   },
+   {
+    "field": "history.travelerFit",
+    "claim": "Thunder on the Strip, weekend after Labor Day, since 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geneva-on-the-Lake,_Ohio",
+    "quote": "an annual Biker Rally held the weekend after Labor Day",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "claim": "Geneva has a public library",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geneva,_Ohio",
+    "quote": "Geneva has a public library, a branch of the Ashtabula County District Library",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The Grand River Valley grows more than half of Ohio’s grapes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_River_Valley_AVA",
+    "quote": "Over 50% of Ohio's grapes are grown in the Grand River Valley",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "165 days minimal, 180 preferable for vineyards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_River_Valley_AVA",
+    "quote": "a growing season of 165 days is considered minimal and 180 days is preferable",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Conneaut Creek wine region approved in December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Conneaut_Creek_AVA",
+    "quote": "third wine appellation on December 7, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "About 92 of 160 aboard died in 1876",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+    "quote": "The accident killed approximately 92 of the 160 people aboard",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Two 1878 autopsies found Collins was murdered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+    "quote": "Two official autopsies, both conducted in 1878, concluded that Collins had been murdered",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "claim": "Longest covered bridge in the United States, 187 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smolen–Gulf_Bridge",
+    "quote": "it is the longest covered bridge in the United States",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke of 27 June 2023 and alerts in Michigan and Pennsylvania",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "Michigan and Pennsylvania were also affected, and sent out air quality alerts to residents",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.drivers",
+    "was": "lake-effect, sea-breeze, continentality",
+    "now": "lake-effect, continentality",
+    "why": "No passage or source in the profile shows a daily lake or sea breeze; the lake’s role is covered by lake-effect."
+   },
+   {
+    "field": "place.risks.storm.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The note gives single events, and the profile’s own outlook says the snow balance here is not projected."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and a few kilometres can separate deep snow from little",
+    "now": "and depths change fast inland: in the 2024 storm a spotter 13 km south of the one near Geneva measured about half as much",
+    "why": "NWS totals show about 128 cm near Geneva and 64 cm near Trumbull, 13 km apart; no source showed deep snow and little snow a few kilometres apart."
+   },
+   {
+    "field": "history.immersive",
+    "was": "while another a few kilometres away stays nearly clear",
+    "now": "while another well inland gets far less",
+    "why": "The contrast over a few kilometres was not in any source; the NWS totals show it over 13 km and more."
+   },
+   {
+    "field": "history.contrasts.1.note",
+    "was": "suburbs near it measured almost nothing",
+    "now": "a spotter near Cleveland Heights, east of downtown, measured less than 1 cm",
+    "why": "The only near-airport entry (Middleburg Heights, a trace) was taken on the first morning; the 0.1-inch total is from near Cleveland Heights."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Erosion also closed part of State Route 531 in late 2022.",
+    "now": "Erosion also closed part of State Route 531 east of Ashtabula in late 2022.",
+    "why": "The closure was near the North Kingsville–Ashtabula Township line, about 20 km away, not at the village."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Early in 2020 waves took about 11 m from the shore at Township Park in one week and another 2 m or so within the next day. By the end of February the loss was reported at about 15 m, against a usual rate near 1 m a year. The village declared a state of emergency.",
+    "now": "Early in 2020, local news outlets reported that waves had taken about 11 m from the shore at Township Park in one week, and by the end of February they put the loss at about 15 m. Later reports give larger totals, so treat any single figure as approximate. The village declared a state of emergency.",
+    "why": "Searches repeat the 11 m, 15 m and emergency claims, and also show later, larger figures (about 24 m and more); the extra 2 m and the usual rate could not be repeated."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and the village raised money for shore protection in phases. Farther along, the state closed part of State Route 531 in late 2022 as erosion approached the pavement, drove sheet piling along the shore, and began planning a longer rock defence for the road.",
+    "now": "and the village has built shore protection in phases since. News 5 Cleveland has reported the park’s public beach open again after a restoration project. East of Ashtabula, the state closed part of State Route 531 in late 2022 when erosion reached the pavement, made emergency repairs, and later asked for comments on longer-term protection.",
+    "why": "Added the restored beach, which the draft missed, and placed the road closure where it happened."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "and State Route 531 needed armour after erosion reached it",
+    "now": "and State Route 531 had to be closed east of Ashtabula when erosion reached it",
+    "why": "Matches the reported closure and its location."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Moist air rises off the lake, slows and piles up at the shore, and drops its snow in bands that may be only a few kilometres wide.",
+    "now": "Moist air rises off the lake, is lifted further by higher ground downwind, and drops its snow in bands that can be narrow and intense.",
+    "why": "The opened article gives uplift over higher ground and narrow, intense bands; it gives no width and no slowing at the shore."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 69 km east-northeast",
+    "now": "about 68 km east-northeast",
+    "why": "Recomputed from both sets of coordinates: 68.0 km."
+   },
+   {
+    "field": "history.history.0",
+    "was": "though some Ottawa families are said to have stayed for decades",
+    "now": "though early settlers recalled Ottawa people living in the wider region for years afterward",
+    "why": "The source places these recollections in Trumbull, Geauga and Portage counties and its dates conflict (thirty years, or until about the War of 1812)."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Bridges, boats and vines",
+    "now": "Bridge, boats, vines",
+    "why": "Label exceeded 22 characters."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Erosion, soil series and hospital details rest on search results, not opened pages.",
+    "now": "Shore erosion, the road closure, soil series, hospital details and the 2006 disaster declaration rest on search results, not opened pages, and reported erosion totals differ.",
+    "why": "More items rest on search results than the note admitted."
+   },
+   {
+    "field": "profile.citations",
+    "was": "USGS 2006 flood publication listed as an opened page",
+    "now": "Labelled “(search result)”",
+    "why": "The page refused direct requests during this check."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Ashtabula, 12 km east, recorded",
+    "now": "the former Ashtabula weather station, 12 km east, recorded",
+    "why": "Names the station, whose distance differs slightly from the city’s."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "Daily readings from Ashtabula, 12 km east, work out at about 113 cm a winter for 1951–1998;",
+    "now": "Daily readings from the former Ashtabula weather station, 12 km east, work out at about 116 cm a winter for 1970–1998;",
+    "why": "Before 1970 the file has almost no winter snowfall readings, so 1951 was the wrong start; the months from 1970 on give about 116 cm."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "averaged about 167 cm for 1915–1965.",
+    "now": "averaged about 167 cm over 1915–1920 and 1943–1965.",
+    "why": "The snowfall file has no winters between 1920 and 1943."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 113 cm a winter at Ashtabula (1951–1998)",
+    "now": "about 116 cm a winter at Ashtabula (1970–1998)",
+    "why": "Before 1970 the file has almost no winter snowfall readings, so 1951 was the wrong start; the months from 1970 on give about 116 cm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "southwest of Geneva (1915–1965)",
+    "now": "southwest of Geneva (1915–1920 and 1943–1965)",
+    "why": "The snowfall file has no winters between 1920 and 1943."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Snowfall mean of about 113 cm a winter computed here from months with at least 26 days of data;",
+    "now": "Snowfall mean of about 116 cm a winter computed here from months since December 1970 with at least 26 days of data;",
+    "why": "Before 1970 the file has almost no winter snowfall readings, so 1951 was the wrong start; the months from 1970 on give about 116 cm."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Snowfall mean of about 167 cm a winter computed here from months with at least 26 days of data;",
+    "now": "Snowfall mean of about 167 cm a winter computed here from months with at least 26 days of data in 1915–1920 and 1943–1965;",
+    "why": "The snowfall file has no winters between 1920 and 1943."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The petition for the Grand River Valley wine region put 165 days as the least a commercial vineyard needs here and 180 as preferable.",
+    "now": "In the Grand River Valley wine region a growing season of 165 days is considered the least a commercial vineyard needs, and 180 is preferable.",
+    "why": "The article states this in its own voice and does not credit the petition."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "though the disaster led to a federal system for investigating fatal rail accidents.",
+    "now": "though in 1887 a federal system for investigating fatal rail accidents was set up.",
+    "why": "The article lists the system among later changes, as part of the Interstate Commerce Act; it does not say the disaster alone led to it."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and the village now styles itself Ohio’s first summer resort.",
+    "now": "and the village became known as Ohio’s first summer resort.",
+    "why": "The article reports the reputation, not how the village describes itself today."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The note has one regional event in 2023 and says there is no local count, so no direction is shown."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[65, 50, 35, 12, 0, 0, 0, 0, 0, 0, 25, 55]",
+    "now": "[37, 29, 13, 2, 0, 0, 0, 0, 0, 0, 8, 28]",
+    "why": "The old series had no source. These are Ashtabula's own monthly means for December 1970 to 1998 (NCEI daily file)."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "The monthly snowfall chart is an older editorial series that adds up to about 242 cm, closer to stations on the inland hills, and probably overstates the shore",
+    "now": "The monthly snowfall chart shows the means of the Ashtabula shore station from December 1970 to 1998, about 117 cm a year; the inland hills get far more",
+    "why": "Chart replaced with a station series."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "claim": "another 2 m or so within the next day; a usual rate near 1 m a year",
+    "why": "Neither figure turned up in repeated searches, and somebody buying near the bluff might act on the rate."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "drove sheet piling along the shore, and began planning a longer rock defence for the road",
+    "why": "No source found describes sheet piling or a rock design for this closure."
+   }
+  ]
  }
 }
