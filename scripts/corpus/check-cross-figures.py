@@ -41,7 +41,7 @@ def main(ids):
         for i, c in enumerate(entry["place"].get("nearbyContrasts") or []):
             other = CLIMATE.get(c.get("placeId"))
             note = c.get("note") or ""
-            if not other or re.search(r"station|normal|airport", note, re.I):
+            if not other or re.search(r"station|normal|airport|gauge", note, re.I):
                 continue
             where = f"{pid} nearbyContrasts[{i}] ({c['placeId']})"
             for m in YEARLY.finditer(note):
