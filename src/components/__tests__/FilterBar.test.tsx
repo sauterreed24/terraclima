@@ -452,6 +452,8 @@ describe("FilterBar lifestyle bundles", () => {
     expect(pick("Hardiness zone", "9").minHardinessZone).toBe(9);
     expect(pick("Housing pressure", "35").maxHousingPressure).toBe(35);
     expect(pick("Max remoteness", "60").maxRemoteness).toBe(60);
+    // Not every US place has a census figure, so the hint must not say so.
+    expect(screen.getByLabelText("Housing pressure")).toHaveAccessibleDescription(/Most US figures use census data; the rest are our estimates/);
     for (const label of ["Hardiness zone", "Housing pressure", "Max remoteness"]) {
       expect(screen.getByLabelText(label)).toHaveAccessibleDescription(/left out/);
     }

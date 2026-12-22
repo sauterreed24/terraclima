@@ -857,7 +857,7 @@ function LiveFinderPanel({
         <LimitSelect
           id={`${liveControlBaseId}-housing-ceiling`}
           label={LIVE_FIT_LIMIT_LABELS.maxHousingPressure}
-          hint="0–100, lower is easier. US places ranked, others estimated. No figure: left out."
+          hint="0–100, lower is easier. Most US figures use census data; the rest are our estimates. No figure: left out."
           value={filters.maxHousingPressure}
           values={LIVE_FIT_LIVED_CEILINGS}
           optionLabel={value => `${value} or less`}

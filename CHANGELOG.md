@@ -11,6 +11,7 @@ All notable changes to Terraclima are tracked here.
 - **Max overall risk** is usable and honest: Low matches 48 places instead of 1, and Low and Moderate no longer let through a place with a hazard rated high.
 - **Choosing a Goal keeps your country and climate type.** Before, it silently removed them.
 - **When nothing matches,** the app names the one filter to remove and how many places that brings back.
+- **Dark theme:** the must-have menus are readable; they were white text on a white field.
 - **Clearer words:** cards say “Housing pressure 98/100” and “Remoteness 40/100”; the Remote Work goal no longer promises mild winters; places with elevated smoke are no longer described as easy on smoke.
 
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)

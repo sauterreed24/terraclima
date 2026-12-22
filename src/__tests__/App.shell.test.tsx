@@ -412,7 +412,7 @@ describe("App shell", () => {
     openScoutTools();
 
     // The scout panels load on first use (their own chunk).
-    expect(await screen.findByText("Top five")).toBeInTheDocument();
+    expect(await screen.findByText("Top five", undefined, { timeout: APP_SHELL_TIMEOUT_MS })).toBeInTheDocument();
     expect(screen.getByLabelText("Top-picks summary")).toBeInTheDocument();
     expect(document.querySelector(".panel-hero .scout-brief")).toBeNull();
     expect(screen.getByText("Same list, other priorities")).toBeInTheDocument();

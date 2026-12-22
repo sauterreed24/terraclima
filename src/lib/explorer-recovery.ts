@@ -5,6 +5,7 @@ import { countLiveFinderConstraintSignals } from "./lifestyle-bundles";
 import { LIVE_FIT_LIMIT_KEYS, LIVE_FIT_LIMIT_LABELS, LIVE_FIT_PRESET_BY_ID } from "./live-fit";
 import {
   applyFilters,
+  createEmptyFilterState,
   hasNonSearchExplorerFilters,
   type FilterState,
 } from "./scoring";
@@ -52,9 +53,13 @@ export function findBestSingleRemoval(pool: Place[], filters: FilterState): Sing
   if (filters.archetypes.size > 0) {
     candidates.push({ name: "the climate type filter", group: "geography", remove: f => ({ ...f, archetypes: new Set() }) });
   }
+  if (candidates.length === 0) return null;
+  // No candidate touches the search, and searching is the slow part: do it once, not per candidate.
+  const found = applyFilters(pool, { ...createEmptyFilterState(), search: filters.search });
+  const rest: FilterState = { ...filters, search: "" };
   let best: SingleRemoval | null = null;
   for (const candidate of candidates) {
-    const count = applyFilters(pool, candidate.remove(filters)).length;
+    const count = applyFilters(found, candidate.remove(rest)).length;
     if (count > (best?.count ?? 0)) best = { ...candidate, count };
   }
   return best;
@@ -95,7 +100,7 @@ export function buildExplorerRecoveryActions({
       primary: true,
     });
   }
-  // The single removal already covers a group when it is that group's only filter.
+  // The single removal already covers a group when nothing else in it would stay set.
   const covered = (group: SingleRemoval["group"], size: number) =>
     recoveryActions[0]?.key === "one" && bestRemoval?.group === group && size === 1;
   const noBest = recoveryActions.length === 0;
@@ -118,7 +123,7 @@ export function buildExplorerRecoveryActions({
       primary: noBest && filtersOnly && geographyCount === 0,
     });
   }
-  if (geographyCount > 0 && !covered("geography", geographyCount)) {
+  if (geographyCount > 0 && !covered("geography", Number(filters.countries.size > 0) + Number(filters.archetypes.size > 0))) {
     recoveryActions.push({
       key: "geography",
       label: "Clear country / climate type",

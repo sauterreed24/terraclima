@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { PLACES } from "../../data/places";
+import * as placeSearch from "../place-search";
 import { applyFilters, createEmptyFilterState, type FilterState } from "../scoring";
 import { buildExplorerRecoveryActions, findBestSingleRemoval } from "../explorer-recovery";
 
@@ -78,5 +79,24 @@ describe("findBestSingleRemoval", () => {
       ...nope, filters: only, searchTerm: "", bestRemoval: findBestSingleRemoval(PLACES, only), onRemoveOne: vi.fn(),
     });
     expect(actions.map(a => a.key)).toEqual(["one", "all"]);
+  });
+
+  it("does not offer the same removal twice when two countries are picked", () => {
+    const filters: FilterState = { ...createEmptyFilterState(), countries: new Set(["USA", "Canada"]), search: "oaxaca" };
+    const best = findBestSingleRemoval(PLACES, filters);
+    expect(best?.name).toBe("the country filter");
+    const actions = buildExplorerRecoveryActions({
+      ...nope, filters, searchTerm: "oaxaca", bestRemoval: best, onRemoveOne: vi.fn(),
+    });
+    expect(actions.map(a => a.key)).toEqual(["one", "search", "all"]);
+  });
+
+  it("searches the atlas once, however many filters are set", () => {
+    const spy = vi.spyOn(placeSearch, "searchPlaces");
+    findBestSingleRemoval(PLACES, {
+      ...createEmptyFilterState(), search: "key west", countries: new Set(["Canada"]), maxFireRisk: "low", minHardinessZone: 9,
+    });
+    expect(spy.mock.calls.filter(([, query]) => query)).toHaveLength(1);
+    spy.mockRestore();
   });
 });

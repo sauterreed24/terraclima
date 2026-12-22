@@ -1058,7 +1058,8 @@ export default function App() {
   // Zero results: which single filter, removed, brings back the most places.
   const bestRemoval = useMemo(
     () => ranked.length === 0 ? findBestSingleRemoval(pool, deferredFilters) : null,
-    [ranked.length, pool, deferredFilters],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- searchEpoch: same filters, new search text
+    [ranked.length, pool, deferredFilters, searchEpoch],
   );
   // Present-day ranking for the scenario reshuffle strip only. At current corpus
   // size (~226) this second pass is cheap (~1 ms); keep it local rather than
@@ -1606,6 +1607,11 @@ export default function App() {
       }
     }
   }, [ranking]);
+  // The pressed button goes away with the empty state, so hand keyboard focus to the list area.
+  const removeOneFilter = useCallback((remove: SingleRemoval["remove"]) => {
+    setFilters(remove);
+    focusMainContentNextFrame();
+  }, [focusMainContentNextFrame]);
   const relaxLiveFinderFilters = useCallback(() => {
     setFilters(clearLiveScenarioFilters);
   }, []);
@@ -2018,7 +2024,7 @@ export default function App() {
                   onRelaxLiveFinder={relaxLiveFinderFilters}
                   onClearGeography={clearGeographyFilters}
                   bestRemoval={bestRemoval}
-                  onRemoveOne={setFilters}
+                  onRemoveOne={removeOneFilter}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
                   activeTripRows={activeTripRows}
@@ -2310,7 +2316,7 @@ export default function App() {
                       onRelaxLiveFinder={relaxLiveFinderFilters}
                       onClearGeography={clearGeographyFilters}
                       bestRemoval={bestRemoval}
-                      onRemoveOne={setFilters}
+                      onRemoveOne={removeOneFilter}
                       searchTerm={(filters.search ?? "").trim()}
                     />
                   </div>
