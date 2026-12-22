@@ -2,6 +2,7 @@ import { memo, useCallback, useEffect, useRef, useState, type Dispatch, type Set
 import { ARCHETYPE_LABELS, type Country, type MicroclimateArchetype, type RiskLevel, type ScenarioId } from "../types";
 import {
   applyLifestyleBundle,
+  countLiveFinderConstraintSignals,
   isBundleActive,
   LIFESTYLE_BUNDLE_GROUPS,
   LIFESTYLE_BUNDLES,
@@ -14,11 +15,18 @@ import { MOST_COMFORTABLE_LENS_DESCRIPTION, RANKING_OPTIONS, rankingOptionLabel 
 import { RANKING_MONTH_NAMES } from "../lib/ranking-calendar";
 import {
   LIVE_FIT_GROWABILITY_FLOORS,
+  LIVE_FIT_HARDINESS_FLOORS,
+  LIVE_FIT_LIMIT_KEYS,
+  LIVE_FIT_LIMIT_LABELS,
+  LIVE_FIT_LIVED_CEILINGS,
   LIVE_FIT_PRESETS,
   LIVE_FIT_PRESET_BY_ID,
   LIVE_FIT_RISK_CEILINGS,
   LIVE_FIT_SUMMER_CAPS_C,
   LIVE_FIT_WINTER_FLOORS_C,
+  liveFitLimits,
+  type LiveFitLimitKey,
+  type LiveFitLimits,
   type LiveFitPresetId,
 } from "../lib/live-fit";
 import { scenarioMeta } from "../lib/climate-projection";
@@ -33,17 +41,6 @@ import { fmtTemp, useProse, useUnits, type UnitState } from "../lib/units";
 
 export { RANKING_OPTIONS } from "../lib/ranking-options";
 export { LIFESTYLE_BUNDLES, applyLifestyleBundle, isBundleActive } from "../lib/lifestyle-bundles";
-
-function countLiveSignals(filters: FilterState): number {
-  return (filters.fitPresets?.size ?? 0) + [
-    filters.maxSummerHighC,
-    filters.minWinterLowC,
-    filters.minGrowability,
-    filters.maxFireRisk,
-    filters.maxOverallRisk,
-  ].filter(v => v != null).length;
-}
-
 
 const COUNTRY_LABELS: Record<Country, string> = {
   USA: "U.S.",
@@ -90,6 +87,33 @@ function bundleScopeCompact(bundle: LifestyleBundle): string | undefined {
   return parts.length ? parts.join(" \u00b7 ") : undefined;
 }
 
+/** Short name of one active limit ("Summer <= 79°F"), for the filter chips and the goal summary. */
+function limitChipLabel(limits: LiveFitLimits, key: LiveFitLimitKey, temp: UnitState["temp"]): string {
+  switch (key) {
+    case "maxSummerHighC": return `Summer <= ${fmtTemp(limits[key]!, temp)}`;
+    case "minWinterLowC": return `Winter >= ${fmtTemp(limits[key]!, temp)}`;
+    case "minGrowability": return `Garden ${limits[key]}+`;
+    case "minHardinessZone": return `Zone ${limits[key]}+`;
+    case "maxFireRisk": return `Fire <= ${RISK_LABELS[limits[key]!]}`;
+    case "maxSmokeRisk": return `Smoke <= ${RISK_LABELS[limits[key]!]}`;
+    case "maxOverallRisk": return `Risk <= ${RISK_LABELS[limits[key]!]}`;
+    case "maxHousingPressure": return `Housing <= ${limits[key]}`;
+    case "maxRemoteness": return `Remoteness <= ${limits[key]}`;
+  }
+}
+
+const LIMIT_CHIP_TONES: Record<LiveFitLimitKey, string> = {
+  maxSummerHighC: "glacier",
+  minWinterLowC: "ice",
+  minGrowability: "sage",
+  minHardinessZone: "sage",
+  maxFireRisk: "ember",
+  maxSmokeRisk: "ember",
+  maxOverallRisk: "ochre",
+  maxHousingPressure: "ochre",
+  maxRemoteness: "ochre",
+};
+
 function bundleAppliedSummaryParts(bundle: LifestyleBundle, temp: UnitState["temp"]): string[] {
   const parts = [
     `Rank: ${rankingOptionLabel(bundle.ranking)}`,
@@ -97,11 +121,9 @@ function bundleAppliedSummaryParts(bundle: LifestyleBundle, temp: UnitState["tem
   ];
   const scope = bundleScopeFull(bundle);
   if (scope) parts.push(scope);
-  if (bundle.maxSummerHighC != null) parts.push(`Summer <= ${fmtTemp(bundle.maxSummerHighC, temp)}`);
-  if (bundle.minWinterLowC != null) parts.push(`Winter >= ${fmtTemp(bundle.minWinterLowC, temp)}`);
-  if (bundle.minGrowability != null) parts.push(`Garden ${bundle.minGrowability}+`);
-  if (bundle.maxFireRisk) parts.push(`Fire <= ${RISK_LABELS[bundle.maxFireRisk]}`);
-  if (bundle.maxOverallRisk) parts.push(`Risk <= ${RISK_LABELS[bundle.maxOverallRisk]}`);
+  for (const key of LIVE_FIT_LIMIT_KEYS) {
+    if (bundle[key] != null) parts.push(limitChipLabel(bundle, key, temp));
+  }
   return parts;
 }
 
@@ -226,18 +248,15 @@ export const FilterBar = memo(function FilterBar({
       return { ...f, fitPresets: ns };
     });
   }, [setFilters]);
-  const setLiveNumber = useCallback((key: "maxSummerHighC" | "minWinterLowC" | "minGrowability", value: number | undefined) => {
-    setFilters(f => ({ ...f, [key]: value }));
-  }, [setFilters]);
-  const setLiveRisk = useCallback((key: "maxFireRisk" | "maxOverallRisk", value: RiskLevel | undefined) => {
-    setFilters(f => ({ ...f, [key]: value }));
+  const setLimit = useCallback((limit: LiveFitLimits) => {
+    setFilters(f => ({ ...f, ...limit }));
   }, [setFilters]);
   const applyBundle = useCallback((bundle: LifestyleBundle) => {
     applyLifestyleBundle(bundle, setRanking, setFilters);
   }, [setFilters, setRanking]);
 
   const hasAny = hasActiveExplorerFilters(filters);
-  const liveSignalCount = countLiveSignals(filters);
+  const liveSignalCount = countLiveFinderConstraintSignals(filters);
   const countryCount = filters.countries.size;
   const archetypeCount = filters.archetypes.size;
   const [liveOpen, setLiveOpen] = useState(liveSignalCount > 0);
@@ -466,8 +485,7 @@ export const FilterBar = memo(function FilterBar({
           liveControlBaseId={liveControlBaseId}
           setFilters={setFilters}
           toggleFitPreset={toggleFitPreset}
-          setLiveNumber={setLiveNumber}
-          setLiveRisk={setLiveRisk}
+          setLimit={setLimit}
         />
       </details>
 
@@ -726,16 +744,14 @@ function LiveFinderPanel({
   liveControlBaseId,
   setFilters,
   toggleFitPreset,
-  setLiveNumber,
-  setLiveRisk,
+  setLimit,
 }: {
   filters: FilterState;
   temp: UnitState["temp"];
   liveControlBaseId: string;
   setFilters: Dispatch<SetStateAction<FilterState>>;
   toggleFitPreset: (id: LiveFitPresetId) => void;
-  setLiveNumber: (key: "maxSummerHighC" | "minWinterLowC" | "minGrowability", value: number | undefined) => void;
-  setLiveRisk: (key: "maxFireRisk" | "maxOverallRisk", value: RiskLevel | undefined) => void;
+  setLimit: (limit: LiveFitLimits) => void;
 }) {
   return (
     <div className="tc-accent-panel p-2.5 space-y-2">
@@ -777,47 +793,84 @@ function LiveFinderPanel({
         })}
       </div>
       <div className="live-filter-controls">
-        <ConstraintSelectRow
+        <LimitSelect
           id={`${liveControlBaseId}-summer-cap`}
-          label="Max summer high"
+          label={LIVE_FIT_LIMIT_LABELS.maxSummerHighC}
+          hint="June–August average."
           value={filters.maxSummerHighC}
-          options={[
-            { label: "Any", value: undefined },
-            ...LIVE_FIT_SUMMER_CAPS_C.map(value => ({ label: `<= ${fmtTemp(value, temp)}`, value })),
-          ]}
-          onPick={v => setLiveNumber("maxSummerHighC", v)}
+          values={LIVE_FIT_SUMMER_CAPS_C}
+          optionLabel={value => `<= ${fmtTemp(value, temp)}`}
+          onPick={maxSummerHighC => setLimit({ maxSummerHighC })}
         />
-        <ConstraintSelectRow
+        <LimitSelect
           id={`${liveControlBaseId}-winter-floor`}
-          label="Min winter low"
+          label={LIVE_FIT_LIMIT_LABELS.minWinterLowC}
+          hint="December–February average."
           value={filters.minWinterLowC}
-          options={[
-            { label: "Any", value: undefined },
-            ...LIVE_FIT_WINTER_FLOORS_C.map(value => ({ label: `>= ${fmtTemp(value, temp)}`, value })),
-          ]}
-          onPick={v => setLiveNumber("minWinterLowC", v)}
+          values={LIVE_FIT_WINTER_FLOORS_C}
+          optionLabel={value => `>= ${fmtTemp(value, temp)}`}
+          onPick={minWinterLowC => setLimit({ minWinterLowC })}
         />
-        <ConstraintSelectRow
+        <LimitSelect
           id={`${liveControlBaseId}-garden-floor`}
-          label="Min growability"
+          label={LIVE_FIT_LIMIT_LABELS.minGrowability}
+          hint="0–100, higher is easier to garden."
           value={filters.minGrowability}
-          options={[
-            { label: "Any", value: undefined },
-            ...LIVE_FIT_GROWABILITY_FLOORS.map(value => ({ label: `${value}+`, value })),
-          ]}
-          onPick={v => setLiveNumber("minGrowability", v)}
+          values={LIVE_FIT_GROWABILITY_FLOORS}
+          optionLabel={value => `${value}+`}
+          onPick={minGrowability => setLimit({ minGrowability })}
         />
-        <RiskConstraintSelectRow
+        <LimitSelect
+          id={`${liveControlBaseId}-zone-floor`}
+          label={LIVE_FIT_LIMIT_LABELS.minHardinessZone}
+          hint="Coldest zone you accept, as mapped today. No zone: left out."
+          value={filters.minHardinessZone}
+          values={LIVE_FIT_HARDINESS_FLOORS}
+          optionLabel={value => `${value} or warmer`}
+          onPick={minHardinessZone => setLimit({ minHardinessZone })}
+        />
+        <LimitSelect
           id={`${liveControlBaseId}-fire-ceiling`}
-          label="Max fire risk"
+          label={LIVE_FIT_LIMIT_LABELS.maxFireRisk}
           value={filters.maxFireRisk}
-          onPick={v => setLiveRisk("maxFireRisk", v)}
+          values={LIVE_FIT_RISK_CEILINGS}
+          optionLabel={value => RISK_LABELS[value]}
+          onPick={maxFireRisk => setLimit({ maxFireRisk })}
         />
-        <RiskConstraintSelectRow
+        <LimitSelect
+          id={`${liveControlBaseId}-smoke-ceiling`}
+          label={LIVE_FIT_LIMIT_LABELS.maxSmokeRisk}
+          value={filters.maxSmokeRisk}
+          values={LIVE_FIT_RISK_CEILINGS}
+          optionLabel={value => RISK_LABELS[value]}
+          onPick={maxSmokeRisk => setLimit({ maxSmokeRisk })}
+        />
+        <LimitSelect
           id={`${liveControlBaseId}-risk-ceiling`}
-          label="Max overall risk"
+          label={LIVE_FIT_LIMIT_LABELS.maxOverallRisk}
+          hint={overallRiskHint(filters.maxOverallRisk)}
           value={filters.maxOverallRisk}
-          onPick={v => setLiveRisk("maxOverallRisk", v)}
+          values={LIVE_FIT_RISK_CEILINGS}
+          optionLabel={value => RISK_LABELS[value]}
+          onPick={maxOverallRisk => setLimit({ maxOverallRisk })}
+        />
+        <LimitSelect
+          id={`${liveControlBaseId}-housing-ceiling`}
+          label={LIVE_FIT_LIMIT_LABELS.maxHousingPressure}
+          hint="0–100, lower is easier. US places ranked, others estimated. No figure: left out."
+          value={filters.maxHousingPressure}
+          values={LIVE_FIT_LIVED_CEILINGS}
+          optionLabel={value => `${value} or less`}
+          onPick={maxHousingPressure => setLimit({ maxHousingPressure })}
+        />
+        <LimitSelect
+          id={`${liveControlBaseId}-remoteness-ceiling`}
+          label={LIVE_FIT_LIMIT_LABELS.maxRemoteness}
+          hint="0–100, lower is nearer to a hospital, airport and shops. Our estimate. No figure: left out."
+          value={filters.maxRemoteness}
+          values={LIVE_FIT_LIVED_CEILINGS}
+          optionLabel={value => `${value} or less`}
+          onPick={maxRemoteness => setLimit({ maxRemoteness })}
         />
       </div>
     </div>
@@ -828,12 +881,16 @@ function clearLiveFinderConstraints(f: FilterState): FilterState {
   return {
     ...f,
     fitPresets: new Set(),
-    maxSummerHighC: undefined,
-    minWinterLowC: undefined,
-    minGrowability: undefined,
-    maxFireRisk: undefined,
-    maxOverallRisk: undefined,
+    ...liveFitLimits(),
   };
+}
+
+/** What the overall-risk ceiling checks; the rule matches withinOverallRisk in live-fit.ts. */
+function overallRiskHint(level: RiskLevel | undefined): string {
+  if (!level) return "Average of nine hazards, with a cap on the worst one.";
+  return level === "elevated"
+    ? "No single hazard rated very high."
+    : "Average of nine hazards, and none rated high.";
 }
 
 function LensReceipt({
@@ -863,7 +920,7 @@ function LensReceipt({
   hideClearAll?: boolean;
   lensScope?: LensScope | null;
 }) {
-  const liveSignalCount = countLiveSignals(filters);
+  const liveSignalCount = countLiveFinderConstraintSignals(filters);
   const chips: { key: string; label: string; tone?: string; onDismiss?: () => void }[] = [];
   const search = filters.search?.trim();
   const presetCount = filters.fitPresets?.size ?? 0;
@@ -909,44 +966,13 @@ function LensReceipt({
       onDismiss: () => setFilters(f => ({ ...f, fitPresets: new Set() })),
     });
   }
-  if (filters.maxSummerHighC != null) {
+  for (const key of LIVE_FIT_LIMIT_KEYS) {
+    if (filters[key] == null) continue;
     chips.push({
-      key: "summer",
-      label: `Summer <= ${fmtTemp(filters.maxSummerHighC, temp)}`,
-      tone: "glacier",
-      onDismiss: () => setFilters(f => ({ ...f, maxSummerHighC: undefined })),
-    });
-  }
-  if (filters.minWinterLowC != null) {
-    chips.push({
-      key: "winter",
-      label: `Winter >= ${fmtTemp(filters.minWinterLowC, temp)}`,
-      tone: "ice",
-      onDismiss: () => setFilters(f => ({ ...f, minWinterLowC: undefined })),
-    });
-  }
-  if (filters.minGrowability != null) {
-    chips.push({
-      key: "grow",
-      label: `Garden ${filters.minGrowability}+`,
-      tone: "sage",
-      onDismiss: () => setFilters(f => ({ ...f, minGrowability: undefined })),
-    });
-  }
-  if (filters.maxFireRisk) {
-    chips.push({
-      key: "fire",
-      label: `Fire <= ${RISK_LABELS[filters.maxFireRisk]}`,
-      tone: "ember",
-      onDismiss: () => setFilters(f => ({ ...f, maxFireRisk: undefined })),
-    });
-  }
-  if (filters.maxOverallRisk) {
-    chips.push({
-      key: "risk",
-      label: `Risk <= ${RISK_LABELS[filters.maxOverallRisk]}`,
-      tone: "ochre",
-      onDismiss: () => setFilters(f => ({ ...f, maxOverallRisk: undefined })),
+      key,
+      label: limitChipLabel(filters, key, temp),
+      tone: LIMIT_CHIP_TONES[key],
+      onDismiss: () => setFilters(f => ({ ...f, [key]: undefined })),
     });
   }
   if (scenario !== "now" && onScenarioChange) {
@@ -1054,93 +1080,46 @@ function LensReceipt({
   );
 }
 
-function ConstraintSelectRow({
+function LimitSelect<T extends string | number>({
   id,
   label,
+  hint,
   value,
-  options,
+  values,
+  optionLabel,
   onPick,
 }: {
   id: string;
   label: string;
-  value: number | undefined;
-  options: { label: string; value: number | undefined }[];
-  onPick: (value: number | undefined) => void;
+  hint?: string;
+  value: T | undefined;
+  values: readonly T[];
+  optionLabel: (value: T) => string;
+  onPick: (value: T | undefined) => void;
 }) {
-  const selectedValue = value == null ? "" : String(value);
   return (
-    <label htmlFor={id} className="live-select-row">
-      <span className="live-select-row__label">{label}</span>
-      <span className="live-select-row__select-wrap">
-        <select
-          id={id}
-          value={selectedValue}
-          aria-label={label}
-          title={label}
-          onChange={event => {
-            const next = event.currentTarget.value;
-            onPick(next === "" ? undefined : Number(next));
-          }}
-          className="live-select-row__select"
-        >
-          {options.map(opt => {
-            return (
-              <option
-                key={`${label}-${opt.label}`}
-                value={opt.value == null ? "" : String(opt.value)}
-              >
-                {opt.label}
-              </option>
-            );
-          })}
-        </select>
-      </span>
-    </label>
-  );
-}
-
-function RiskConstraintSelectRow({
-  id,
-  label,
-  value,
-  onPick,
-}: {
-  id: string;
-  label: string;
-  value: RiskLevel | undefined;
-  onPick: (value: RiskLevel | undefined) => void;
-}) {
-  const options: { label: string; value: RiskLevel | undefined }[] = [
-    { label: "Any", value: undefined },
-    ...LIVE_FIT_RISK_CEILINGS.map(value => ({ label: RISK_LABELS[value], value })),
-  ];
-  return (
-    <label htmlFor={id} className="live-select-row">
+    <label htmlFor={id} className="live-select-row content-start">
       <span className="live-select-row__label">{label}</span>
       <span className="live-select-row__select-wrap">
         <select
           id={id}
           value={value ?? ""}
           aria-label={label}
-          title={label}
+          aria-describedby={hint ? `${id}-hint` : undefined}
+          title={hint ? `${label}. ${hint}` : label}
           onChange={event => {
             const next = event.currentTarget.value;
-            onPick(next === "" ? undefined : (next as RiskLevel));
+            onPick(values.find(option => String(option) === next));
           }}
           className="live-select-row__select"
         >
-          {options.map(opt => {
-            return (
-              <option
-                key={`${label}-${opt.label}`}
-                value={opt.value ?? ""}
-              >
-                {opt.label}
-              </option>
-            );
-          })}
+          <option value="">Any</option>
+          {values.map(option => (
+            <option key={option} value={option}>{optionLabel(option)}</option>
+          ))}
         </select>
       </span>
+      {hint ? <span id={`${id}-hint`} className="text-[10px] leading-snug text-stone-readable">{hint}</span> : null}
     </label>
   );
 }

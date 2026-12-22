@@ -18,7 +18,7 @@ import { ClimateScenarioControl } from "./chrome/ClimateScenarioControl";
 import { useElementIsolation } from "../hooks/use-element-isolation";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { scenarioMeta } from "../lib/climate-projection";
-import { LIVE_FIT_PRESET_BY_ID } from "../lib/live-fit";
+import { describeUnitFreeLimits, LIVE_FIT_PRESET_BY_ID } from "../lib/live-fit";
 import { countActiveExplorerFilterSignals, type FilterState, type RankingProfile } from "../lib/scoring";
 import { fmtTemp, useUnits } from "../lib/units";
 import type { ScenarioId } from "../types";
@@ -97,6 +97,7 @@ function summarizeActiveExplorerLens(
   if (filters.minGrowability != null) parts.push(`growability ${filters.minGrowability}+`);
   if (filters.maxFireRisk != null) parts.push(`fire ${RISK_SUMMARY_LABELS[filters.maxFireRisk]} or lower`);
   if (filters.maxOverallRisk != null) parts.push(`risk ${RISK_SUMMARY_LABELS[filters.maxOverallRisk]} or lower`);
+  parts.push(...describeUnitFreeLimits(filters).map(limit => limit.text));
   if (scenario && scenario !== "now") parts.push(`climate layer ${scenarioMeta(scenario).short}`);
 
   if (parts.length === 0) return null;

@@ -25,22 +25,28 @@ Executable checks live in [`src/lib/app-url.ts`](../src/lib/app-url.ts), [`src/l
 
 The interface calls the presets **Goals** and the numeric and risk limits **Must-haves**. The code and the URL keep the older names: “Live Finder”, `live-fit`, `fit=`.
 
-Hydration uses [`filterStateFromValidated()`](../src/lib/scoring.ts) from validated URL fields. Numeric/risk params and active `fit` presets narrow the place pool via [`liveFitFilterPass()`](../src/lib/live-fit.ts); each active preset requires `presetScore` ≥ 50.
+Hydration uses [`filterStateFromValidated()`](../src/lib/scoring.ts) from validated URL fields. Numeric/risk params and active `fit` presets narrow the place pool via [`liveFitFilterPass()`](../src/lib/live-fit.ts); each active preset requires `presetScore` ≥ 50. `low-fire-smoke` scores the weaker of wildfire and smoke, so it passes only when both are moderate or lower.
 
 | Param | Meaning | Validation |
 |-------|---------|------------|
 | `fit` | Goal (Live Finder preset) ids, comma-separated | Allowlisted in `LIVE_FIT_PRESET_BY_ID`; unknown ids dropped |
-| `sh` | **Max summer high** (°C, encoded; shown in °F) | Allowlisted in `app-url.ts` (`LIVE_FIT_SUMMER_CAPS_C`) |
+| `sh` | **Max summer high**, June–August average (°C, encoded; shown in °F) | Allowlisted in `LIMIT_PARAMS` in `app-url.ts` (`LIVE_FIT_SUMMER_CAPS_C`: 22, 26, 29, 32) |
 | `wl` | **Min winter low** (°C, encoded; shown in °F) | Allowlisted (`LIVE_FIT_WINTER_FLOORS_C`) |
 | `grow` | Growability floor (0–100) | Allowlisted (`LIVE_FIT_GROWABILITY_FLOORS`) |
 | `fire` | **Max fire risk** | Allowlisted in `LIVE_FIT_RISK_CEILINGS`: `low`, `moderate`, `elevated` (matches FilterBar selects; unknown tokens like `high` / `extreme` are dropped) |
-| `risk` | Overall risk ceiling | Same allowlist as `fire` |
+| `risk` | **Max overall risk**. The nine-hazard average must be at most 1.5 (`low`) or 2 (`moderate`) with no hazard rated high or worse; `elevated` only rules out a very-high hazard | Same allowlist as `fire` |
+| `smoke` | **Max smoke risk** | Same allowlist as `fire` |
+| `zone` | **Hardiness zone**: coldest USDA zone allowed (`8` keeps 8a and warmer; a record with two zones counts as the colder) | Allowlisted (`LIVE_FIT_HARDINESS_FLOORS`: 7, 8, 9, 10) |
+| `house` | **Housing pressure** ceiling (0–100, lower is easier) | Allowlisted (`LIVE_FIT_LIVED_CEILINGS`: 35, 60) |
+| `remote` | **Max remoteness** (0–100, lower is nearer to services) | Same allowlist as `house` |
 
-Omitted when unset (clear-all / empty state): `fit`, `sh`, `wl`, `grow`, `fire`, `risk`, and `q`.
+A place with no zone, housing or remoteness figure never passes a limit on it; the control says so. Zones are present-day, also under `scn`.
+
+Omitted when unset (clear-all / empty state): `fit`, `sh`, `wl`, `grow`, `fire`, `risk`, `smoke`, `zone`, `house`, `remote`, and `q`.
 
 ## Lifestyle bundles (FilterBar dock)
 
-Six curated bundles live in [`src/lib/lifestyle-bundles.ts`](../src/lib/lifestyle-bundles.ts). Applying a bundle from the **Goals** dock in the FilterBar sets **`r`** (ranking profile) and the Goals and Must-haves fields above (`fit`, `sh`, `wl`, `grow`, `fire`, `risk`) in one shot. Explorer hero quick-picks are discovery lenses (Most unique, Hidden gems, Cool summers, Fog & marine, Another country, Visit now) and do **not** auto-apply lifestyle bundles.
+The curated bundles live in [`src/lib/lifestyle-bundles.ts`](../src/lib/lifestyle-bundles.ts). Applying a bundle from the **Goals** dock in the FilterBar sets **`r`** (ranking profile) and the Goals and Must-haves fields above in one shot, clearing any limit the bundle does not set. `c` and `a` stay as the reader set them unless the bundle has its own scope (Mexico / Southwest); a scope left by such a bundle is dropped when the next bundle is applied. A bundle without a scope counts as active whatever `c` and `a` are. Explorer hero quick-picks are discovery lenses (Most unique, Hidden gems, Cool summers, Fog & marine, Another country, Visit now) and do **not** auto-apply lifestyle bundles.
 
 **Auto live-fit sort:** When Goals or Must-haves are active (any preset or numeric/risk cap) but no lifestyle bundle is fully active and **`r`** is not `live-fit`, Explorer switches ranking to **`live-fit`** so the list sorts with `rankLiveFit()`. That auto-switch is **transient**: it does not overwrite the persisted ranking preference. On apply, App snapshots the prior ranking + whether it was URL-explicit; when the last Goal or Must-have clears via chip dismiss, that snapshot is restored (so a shared `?r=most-comfortable` returns after the constraint, instead of only `localStorage`). Explicit Rank-by / lifestyle-bundle choices still persist and cancel the snapshot. The switch is announced beside **Rank by** ("Ranking switched to Live-here fit because a must-have is on") with an **Undo** that restores the snapshot and keeps the must-haves; after Undo the auto-switch stays off until the last Goal or Must-have clears (in-memory only, not in the URL). Lens Receipt may note when display ranking and live-fit sort diverge.
 

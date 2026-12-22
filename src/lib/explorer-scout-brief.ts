@@ -13,7 +13,7 @@ import {
 import { feltComfortScore } from "./livability-score";
 import { placeFeelScore } from "./place-feel";
 import { buildShortlistDecisionRows, type ShortlistDecisionRow } from "./decision-matrix";
-import { LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, type LiveFitFilters, type LiveFitPresetId } from "./live-fit";
+import { describeUnitFreeLimits, LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, type LiveFitFilters, type LiveFitPresetId } from "./live-fit";
 import type { RankingResult } from "./scoring";
 import { possessive } from "./place-name";
 
@@ -239,7 +239,7 @@ function audienceFromFilters(filters: LiveFitFilters, leader: Place): string {
   if (filters.maxSummerHighC != null) thresholdAudiences.push("people escaping heat");
   if (filters.minWinterLowC != null) thresholdAudiences.push("cold-avoidant movers");
   if (filters.minGrowability != null) thresholdAudiences.push("garden planners");
-  if (filters.maxFireRisk || filters.maxOverallRisk) thresholdAudiences.push("risk-sensitive households");
+  if (filters.maxFireRisk || filters.maxSmokeRisk || filters.maxOverallRisk) thresholdAudiences.push("risk-sensitive households");
 
   const audiences = [...presetAudiences, ...thresholdAudiences];
   if (audiences.length) return joinReadable([...new Set(audiences)].slice(0, 3));
@@ -254,6 +254,7 @@ function preferencePhrase(filters: LiveFitFilters): string {
   if (filters.minGrowability != null) thresholds.push(`growability at ${filters.minGrowability}/100 or better`);
   if (filters.maxFireRisk) thresholds.push(`wildfire risk no higher than ${filters.maxFireRisk.replace(/-/g, " ")}`);
   if (filters.maxOverallRisk) thresholds.push(`overall risk no higher than ${filters.maxOverallRisk.replace(/-/g, " ")}`);
+  thresholds.push(...describeUnitFreeLimits(filters).map(limit => limit.text));
   const parts = [...presetLabels, ...thresholds];
   return parts.length ? ` for ${joinReadable(parts.slice(0, 3))}` : "";
 }

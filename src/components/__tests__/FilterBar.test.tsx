@@ -121,7 +121,9 @@ describe("FilterBar Live Finder temperature constraints", () => {
   it("renders threshold choices in Fahrenheit when the app is in Fahrenheit mode", () => {
     renderFilterBar("F", { openLiveFinder: true });
 
-    expect(screen.getByRole("combobox", { name: "Max summer high" })).toHaveAttribute("title", "Max summer high");
+    expect(screen.getByRole("combobox", { name: "Max summer high" })).toHaveAttribute("title", "Max summer high. June–August average.");
+    expect(screen.getByRole("option", { name: `<= 84${DEG}F` })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: `<= 90${DEG}F` })).toBeInTheDocument();
     expect(screen.getByRole("option", { name: `<= 72${DEG}F` })).toBeInTheDocument();
     expect(screen.getByRole("option", { name: `<= 79${DEG}F` })).toBeInTheDocument();
     expect(screen.getByRole("option", { name: `>= 23${DEG}F` })).toBeInTheDocument();
@@ -425,20 +427,34 @@ describe("FilterBar lifestyle bundles", () => {
     expect(next.minWinterLowC).toBeUndefined();
   });
 
-  it("does not mark a global path active while stale geography filters remain", () => {
-    const staleCoolSummer = createEmptyFilterState();
-    staleCoolSummer.fitPresets = new Set(["cool-summers"]);
-    staleCoolSummer.maxSummerHighC = 26;
-    staleCoolSummer.countries = new Set(["USA", "Mexico"]);
-    staleCoolSummer.archetypes = new Set(["sky-island-refuge"]);
+  it("keeps a global goal active when the reader also picks a country or climate type", () => {
+    const filters = createEmptyFilterState();
+    filters.fitPresets = new Set(["cool-summers"]);
+    filters.maxSummerHighC = 26;
+    filters.countries = new Set(["USA"]);
 
-    renderFilterBar("F", {
-      filters: staleCoolSummer,
-      ranking: "coolest-summers",
-      openFitFinder: true,
-    });
+    renderFilterBar("F", { filters, ranking: "coolest-summers", openFitFinder: true });
 
-    expect(screen.getByRole("button", { name: "Apply the Cool Summer Refuge goal" })).toHaveAttribute("data-active", "false");
+    expect(screen.getByRole("button", { name: "Cool Summer Refuge goal is applied" })).toHaveAttribute("data-active", "true");
+  });
+
+  it("offers smoke, zone, housing and remoteness limits, and says places with no figure are left out", () => {
+    const setFilters = vi.fn();
+    renderFilterBar("F", { setFilters });
+    fireEvent.click(screen.getByText(/^Must-haves/));
+
+    const pick = (label: string, value: string): FilterState => {
+      setFilters.mockClear();
+      fireEvent.change(screen.getByLabelText(label), { target: { value } });
+      return (setFilters.mock.calls[0][0] as (f: FilterState) => FilterState)(createEmptyFilterState());
+    };
+    expect(pick("Max smoke risk", "low").maxSmokeRisk).toBe("low");
+    expect(pick("Hardiness zone", "9").minHardinessZone).toBe(9);
+    expect(pick("Housing pressure", "35").maxHousingPressure).toBe(35);
+    expect(pick("Max remoteness", "60").maxRemoteness).toBe(60);
+    for (const label of ["Hardiness zone", "Housing pressure", "Max remoteness"]) {
+      expect(screen.getByLabelText(label)).toHaveAccessibleDescription(/left out/);
+    }
   });
 
   it("applies the Mexico / Southwest path as a scoped regional dry-highland screen", () => {

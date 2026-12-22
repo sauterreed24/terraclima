@@ -1,7 +1,7 @@
 import type { Dispatch, SetStateAction } from "react";
-import type { Country, MicroclimateArchetype, RiskLevel } from "../types";
+import type { Country, MicroclimateArchetype } from "../types";
 import type { RankingProfile, FilterState } from "./scoring";
-import type { LiveFitPresetId } from "./live-fit";
+import { countLiveFitLimits, LIVE_FIT_LIMIT_KEYS, liveFitLimits, type LiveFitLimits, type LiveFitPresetId } from "./live-fit";
 
 export type LifestyleBundleGroupId = "escape" | "daily-life" | "terrain-season";
 
@@ -11,7 +11,7 @@ export interface LifestyleBundleGroup {
   cue: string;
 }
 
-export interface LifestyleBundle {
+export interface LifestyleBundle extends LiveFitLimits {
   id: string;
   group: LifestyleBundleGroupId;
   tone: "glacier" | "sage" | "ochre" | "ember" | "ice" | "aurora";
@@ -22,11 +22,6 @@ export interface LifestyleBundle {
   presets: LiveFitPresetId[];
   countries?: Country[];
   archetypes?: MicroclimateArchetype[];
-  maxSummerHighC?: number;
-  minWinterLowC?: number;
-  minGrowability?: number;
-  maxFireRisk?: RiskLevel;
-  maxOverallRisk?: RiskLevel;
 }
 
 export const LIFESTYLE_BUNDLE_GROUPS: readonly LifestyleBundleGroup[] = [
@@ -65,7 +60,7 @@ export const LIFESTYLE_BUNDLES: readonly LifestyleBundle[] = [
     tone: "glacier",
     label: "Remote Work",
     cue: "Work from home",
-    description: "Cool summers, low fire and smoke risk, mild winters. Ranked by the remote-work score.",
+    description: "Cool summers, with fire and smoke risk both moderate or lower. Ranked by the remote-work score.",
     ranking: "best-for-remote-work",
     presets: ["cool-summers", "low-fire-smoke"],
     maxSummerHighC: 26,
@@ -76,7 +71,7 @@ export const LIFESTYLE_BUNDLES: readonly LifestyleBundle[] = [
     tone: "ochre",
     label: "Retirement",
     cue: "Easy year-round living",
-    description: "Mild all year, low overall hazard risk, good for gardening. Ranked by the retirement score.",
+    description: "Mild winters and no hazard rated high. Ranked by the retirement score, which also counts summers and gardening.",
     ranking: "best-retirement",
     presets: ["mild-winters"],
     minWinterLowC: 2,
@@ -172,7 +167,7 @@ export const LIFESTYLE_BUNDLES: readonly LifestyleBundle[] = [
     tone: "ember",
     label: "Low Fire / Smoke",
     cue: "Reduce smoke season",
-    description: "Low wildfire and smoke exposure, and a climate outlook that holds up. Ranked by the resilience score.",
+    description: "Fire and smoke risk both moderate or lower, and no hazard rated high. Ranked by the resilience score.",
     ranking: "climate-resilient",
     presets: ["low-fire-smoke"],
     maxFireRisk: "moderate",
@@ -204,22 +199,32 @@ function samePresetSet(actual: Set<LiveFitPresetId> | undefined, expected: reado
   return expected.every(preset => actual?.has(preset));
 }
 
-function sameStringSet(actual: ReadonlySet<string>, expected: readonly string[] | undefined): boolean {
-  if (!expected) return actual.size === 0;
+function sameStringSet(actual: ReadonlySet<string>, expected: readonly string[]): boolean {
   if (actual.size !== expected.length) return false;
   return expected.every(value => actual.has(value));
 }
 
+/** A goal without a scope of its own works with whatever country and climate type the reader chose. */
 export function isBundleActive(bundle: LifestyleBundle, ranking: RankingProfile, filters: FilterState): boolean {
   return ranking === bundle.ranking &&
-    sameStringSet(filters.countries, bundle.countries) &&
-    sameStringSet(filters.archetypes, bundle.archetypes) &&
+    (!bundle.countries || sameStringSet(filters.countries, bundle.countries)) &&
+    (!bundle.archetypes || sameStringSet(filters.archetypes, bundle.archetypes)) &&
     samePresetSet(filters.fitPresets, bundle.presets) &&
-    filters.maxSummerHighC === bundle.maxSummerHighC &&
-    filters.minWinterLowC === bundle.minWinterLowC &&
-    filters.minGrowability === bundle.minGrowability &&
-    filters.maxFireRisk === bundle.maxFireRisk &&
-    filters.maxOverallRisk === bundle.maxOverallRisk;
+    LIVE_FIT_LIMIT_KEYS.every(key => filters[key] === bundle[key]);
+}
+
+/**
+ * Country and climate type after applying a goal: the goal's own scope if it has
+ * one, else the reader's choice. A scope left behind by an earlier goal
+ * (Mexico / Southwest) is not the reader's choice, so it is dropped.
+ */
+function scopeAfterGoal(bundle: LifestyleBundle, f: FilterState): Pick<FilterState, "countries" | "archetypes"> {
+  const left = LIFESTYLE_BUNDLES.find(b => b.archetypes && sameStringSet(f.archetypes, b.archetypes));
+  const countries = left?.countries && sameStringSet(f.countries, left.countries) ? [] : f.countries;
+  return {
+    countries: new Set(bundle.countries ?? countries),
+    archetypes: new Set(bundle.archetypes ?? (left ? [] : f.archetypes)),
+  };
 }
 
 export function applyLifestyleBundle(
@@ -230,14 +235,9 @@ export function applyLifestyleBundle(
   setRanking(bundle.ranking);
   setFilters(f => ({
     ...f,
-    countries: bundle.countries ? new Set(bundle.countries) : new Set(),
-    archetypes: bundle.archetypes ? new Set(bundle.archetypes) : new Set(),
+    ...scopeAfterGoal(bundle, f),
     fitPresets: new Set(bundle.presets),
-    maxSummerHighC: bundle.maxSummerHighC,
-    minWinterLowC: bundle.minWinterLowC,
-    minGrowability: bundle.minGrowability,
-    maxFireRisk: bundle.maxFireRisk,
-    maxOverallRisk: bundle.maxOverallRisk,
+    ...liveFitLimits(bundle),
   }));
 }
 
@@ -247,13 +247,7 @@ export function lifestyleBundleById(id: string): LifestyleBundle | undefined {
 
 /** Live Finder presets + numeric/risk constraints (excludes search/country/archetype). */
 export function countLiveFinderConstraintSignals(filters: FilterState): number {
-  return (filters.fitPresets?.size ?? 0) + [
-    filters.maxSummerHighC,
-    filters.minWinterLowC,
-    filters.minGrowability,
-    filters.maxFireRisk,
-    filters.maxOverallRisk,
-  ].filter(v => v != null).length;
+  return (filters.fitPresets?.size ?? 0) + countLiveFitLimits(filters);
 }
 
 export function anyLifestyleBundleActive(ranking: RankingProfile, filters: FilterState): boolean {

@@ -2,7 +2,7 @@
 // Terraclima — Scoring & Ranking Logic
 // ============================================================
 
-import type { Place, MicroclimateArchetype, RiskLevel } from "../types";
+import type { Place, MicroclimateArchetype } from "../types";
 import { PLACES } from "../data/places";
 import { searchPlaces } from "./place-search";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
@@ -18,7 +18,7 @@ import {
   winterSunshineIsMeasured,
   coolSummer,
 } from "./climate-metrics";
-import { assessLiveFit, liveFitFilterPass, meanWinterSunshinePct, winterSunshineScore, type LiveFitPresetId } from "./live-fit";
+import { assessLiveFit, countLiveFitLimits, LIVE_FIT_LIMIT_KEYS, liveFitFilterPass, meanWinterSunshinePct, nullableLiveFitLimits, winterSunshineScore, type LiveFitLimits, type LiveFitPresetId, type NullableLiveFitLimits } from "./live-fit";
 import {
   atmosphericComfortScore,
   describeHumanComfort,
@@ -521,15 +521,10 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
 }
 
 // Filters
-export interface FilterState {
+export interface FilterState extends LiveFitLimits {
   countries: Set<string>;
   archetypes: Set<MicroclimateArchetype>;
   fitPresets?: Set<LiveFitPresetId>;
-  maxSummerHighC?: number;
-  minWinterLowC?: number;
-  maxFireRisk?: RiskLevel;
-  maxOverallRisk?: RiskLevel;
-  minGrowability?: number;
   search?: string;
 }
 
@@ -544,16 +539,11 @@ export function createEmptyFilterState(): FilterState {
 }
 
 /** URL-validated explorer filter fields — shared by first paint and popstate hydration. */
-export interface ValidatedFilterInput {
+export interface ValidatedFilterInput extends Partial<NullableLiveFitLimits> {
   countries: readonly string[];
   archetypes: readonly MicroclimateArchetype[];
   fitPresets: readonly LiveFitPresetId[];
   search: string;
-  maxSummerHighC?: number | null;
-  minWinterLowC?: number | null;
-  minGrowability?: number | null;
-  maxFireRisk?: RiskLevel | null;
-  maxOverallRisk?: RiskLevel | null;
 }
 
 /** Serialize a live `FilterState` back to the validated array shape (worker transport). */
@@ -563,28 +553,19 @@ export function toValidatedFilterInput(f: FilterState): ValidatedFilterInput {
     archetypes: [...f.archetypes],
     fitPresets: [...(f.fitPresets ?? [])],
     search: f.search ?? "",
-    maxSummerHighC: f.maxSummerHighC ?? null,
-    minWinterLowC: f.minWinterLowC ?? null,
-    minGrowability: f.minGrowability ?? null,
-    maxFireRisk: f.maxFireRisk ?? null,
-    maxOverallRisk: f.maxOverallRisk ?? null,
+    ...nullableLiveFitLimits(f),
   };
 }
 
 /** Build explorer filter state from validated URL/search fields without stale optional keys. */
 export function filterStateFromValidated(v: ValidatedFilterInput): FilterState {
-  const state: FilterState = {
+  return {
     countries: new Set(v.countries),
     archetypes: new Set(v.archetypes),
     fitPresets: new Set(v.fitPresets),
     search: v.search,
+    ...Object.fromEntries(LIVE_FIT_LIMIT_KEYS.filter(key => v[key] != null).map(key => [key, v[key]])),
   };
-  if (v.maxSummerHighC != null) state.maxSummerHighC = v.maxSummerHighC;
-  if (v.minWinterLowC != null) state.minWinterLowC = v.minWinterLowC;
-  if (v.minGrowability != null) state.minGrowability = v.minGrowability;
-  if (v.maxFireRisk != null) state.maxFireRisk = v.maxFireRisk;
-  if (v.maxOverallRisk != null) state.maxOverallRisk = v.maxOverallRisk;
-  return state;
 }
 
 /** Count active Explorer filter signals (for mobile sheet badge). */
@@ -594,12 +575,7 @@ export function countActiveExplorerFilterSignals(filters: FilterState): number {
   n += filters.archetypes.size;
   n += filters.fitPresets?.size ?? 0;
   if ((filters.search?.length ?? 0) > 0) n += 1;
-  if (filters.maxSummerHighC != null) n += 1;
-  if (filters.minWinterLowC != null) n += 1;
-  if (filters.minGrowability != null) n += 1;
-  if (filters.maxFireRisk != null) n += 1;
-  if (filters.maxOverallRisk != null) n += 1;
-  return n;
+  return n + countLiveFitLimits(filters);
 }
 
 export function hasActiveExplorerFilters(filters: FilterState): boolean {
@@ -608,8 +584,7 @@ export function hasActiveExplorerFilters(filters: FilterState): boolean {
 
 /**
  * True when any non-search Explorer filter is active — country, archetype,
- * Live-Finder preset, or a hard constraint (summer high / winter low /
- * growability / fire / overall risk). Keeps the "what counts as a filter vs. a
+ * Live-Finder preset, or any numeric or risk limit. Keeps the "what counts as a filter vs. a
  * search" rule beside {@link countActiveExplorerFilterSignals} so callers (e.g.
  * the empty-results message) don't re-derive it by subtracting the search term.
  */
@@ -618,11 +593,7 @@ export function hasNonSearchExplorerFilters(filters: FilterState): boolean {
     filters.countries.size > 0 ||
     filters.archetypes.size > 0 ||
     (filters.fitPresets?.size ?? 0) > 0 ||
-    filters.maxSummerHighC != null ||
-    filters.minWinterLowC != null ||
-    filters.minGrowability != null ||
-    filters.maxFireRisk != null ||
-    filters.maxOverallRisk != null
+    countLiveFitLimits(filters) > 0
   );
 }
 

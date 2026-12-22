@@ -13,6 +13,8 @@ import { buildGeospatialAnalysis } from "../lib/geospatial-analysis";
 import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimIndex } from "../lib/bioclim";
 import { SCORE_DEFINITIONS } from "../lib/livability-score";
 import {
+  describeUnitFreeLimits,
+  LIVE_FIT_LIMIT_LABELS,
   LIVE_FIT_PRESET_BY_ID,
   LIVE_FIT_PRESETS,
   type LiveFitFilters,
@@ -1431,6 +1433,10 @@ function buildCompareLensReceipt(
     const value = `risk ≤ ${RISK_LABELS[filters.maxOverallRisk]}`;
     thresholds.push(value);
     chips.push({ label: "Max overall risk", value });
+  }
+  for (const { key, text } of describeUnitFreeLimits(filters ?? {})) {
+    thresholds.push(text);
+    chips.push({ label: LIVE_FIT_LIMIT_LABELS[key], value: text });
   }
 
   const hasFitLens = presetLabels.length > 0 || thresholds.length > 0;
