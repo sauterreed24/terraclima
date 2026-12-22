@@ -8,10 +8,10 @@
   "region": "Nevada",
   "municipality": "Mount Charleston",
   "name": "Mount Charleston (Spring Mountains)",
-  "lat": 36.2958,
-  "lon": -115.5931,
-  "elevationM": 2300,
-  "reliefContext": "The village lies at an elevation of about 2,289 m in Kyle Canyon, on the east side of the Spring Mountains, about 45 km west-northwest of Las Vegas. Charleston Peak, 3,632 m and the highest point in Clark County, stands about 6 km to the west-northwest. The map point and its grid cell sit higher, at 2,384 m, nearly 6 km northeast of the village.",
+  "lat": 36.2581,
+  "lon": -115.635,
+  "elevationM": 2289,
+  "reliefContext": "The village lies at an elevation of about 2,289 m in Kyle Canyon, on the east side of the Spring Mountains, about 45 km west-northwest of Las Vegas. Charleston Peak, 3,632 m and the highest point in Clark County, stands about 6 km to the west-northwest. The map point is the village itself, and its grid cell averages 2,344 m.",
   "biome": "Ponderosa pine and white fir forest, with aspen, limber pine and bristlecone pine higher up and pinyon and juniper below",
   "koppen": "Csb",
   "archetypes": [
@@ -25,7 +25,7 @@
    "monsoon-lift"
   ],
   "summaryShort": "A forest village in a limestone canyon above Las Vegas, about 14 °C cooler on July afternoons, with deep winter snow and a flood-prone canyon road down.",
-  "summaryImmersive": "Kyle Canyon Road leaves the desert at the edge of Las Vegas and climbs to pine forest in about 35 km. The village of Mount Charleston, home to 314 people in 2020, sits near the top at about 2,289 m. July afternoons average near 26 °C, about 14 °C cooler than at the Las Vegas airport, and nights drop to about 12 °C. Winter is long: the fire station averages about 254 cm of snow a year, and January nights run near −5 °C. About 662 mm of precipitation falls a year in the station-corrected record, mostly as winter storms, with a second burst of thunderstorms in July and August. The same slopes carry the risks. Lightning started the Carpenter 1 Fire in 2013, and the remnants of Hurricane Hilary cut the road and power in August 2023.",
+  "summaryImmersive": "Kyle Canyon Road leaves the desert at the edge of Las Vegas and climbs to pine forest in about 35 km. The village of Mount Charleston, home to 314 people in 2020, sits near the top at about 2,289 m. July afternoons average near 26 °C, about 14 °C cooler than at the Las Vegas airport, and nights drop to about 13 °C. Winter is long: the fire station averages about 254 cm of snow a year, and January nights run near −5 °C. About 662 mm of precipitation falls a year in the station-corrected record, mostly as winter storms, with a second burst of thunderstorms in July and August. The same slopes carry the risks. Lightning started the Carpenter 1 Fire in 2013, and the remnants of Hurricane Hilary cut the road and power in August 2023.",
   "whyDistinct": "The Spring Mountains stand alone, ringed by the Mojave Desert, and rise about 3,000 m above the Las Vegas Valley. Height does two things here. It thins and cools the air, so the village fire station runs about 14 °C cooler than the airport on July afternoons (1991–2020 normals). It also forces passing storms upward: the same two stations average about 671 mm and 106 mm of precipitation a year. The result is an island of fir, ponderosa and bristlecone pine cut off by desert, with plants and animals found nowhere else.",
   "climate": {
    "tempHighC": [
@@ -138,12 +138,12 @@
     "Native ponderosa pine, white fir and aspen"
    ],
    "tricky": [
-    "Tomatoes, peppers and melons, with only about 1,006 growing degree days (base 10 °C) a year",
+    "Tomatoes, peppers and melons, with only about 1,052 growing degree days (base 10 °C) a year",
     "Tender plants set out before June, when the median last freeze at the fire station falls on 31 May",
     "Stony limestone ground that dries fast in the rainless weeks of early summer"
    ],
    "orchard": "This is forest and cabin country, and no source consulted describes orchards or vineyards here. A hardy apple would survive a zone 7a winter, but a median last freeze of 31 May would threaten the blossom in many years.",
-   "homeGarden": "Expect a short, cool season: about 138 frost-free days in the grid record, and a median of 124 days between freezes at the village fire station. Greens, peas and potatoes suit the cool nights; tomatoes need a wall, a cover or a greenhouse. June is the driest month, with about 9 mm of rain, so beds need watering until the July storms."
+   "homeGarden": "Expect a short, cool season: about 139 frost-free days in the grid record, and a median of 124 days between freezes at the village fire station. Greens, peas and potatoes suit the cool nights; tomatoes need a wall, a cover or a greenhouse. June is the driest month, with about 9 mm of rain, so beds need watering until the July storms."
   },
   "risks": {
    "wildfire": {
@@ -159,7 +159,7 @@
    "drought": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Between 1991 and 2020 the fire station’s yearly totals swung from about 320 mm in 2002 and 2020 to 1,045 mm in 2005 and 2010, and the longest dry spell of an average year lasts about 72 days. EPA expects drier soils and longer rainless periods in Nevada."
+    "note": "Between 1991 and 2020 the fire station’s yearly totals swung from about 320 mm in 2002 and 2020 to 1,045 mm in 2005 and 2010, and the longest dry spell of an average year lasts about 70 days. EPA expects drier soils and longer rainless periods in Nevada."
    },
    "extremeHeat": {
     "level": "low",
@@ -169,7 +169,7 @@
    "extremeCold": {
     "level": "moderate",
     "trend": "improving",
-    "note": "The coldest night of an average year is about −16.5 °C, and the fire station fell to −27.8 °C on 22 December 1990. January nights in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
+    "note": "The coldest night of an average year is about −16.2 °C, and the fire station fell to −27.8 °C on 22 December 1990. January nights in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
    },
    "smoke": {
     "level": "moderate",
@@ -208,12 +208,12 @@
    {
     "placeId": "death-valley-ca",
     "label": "Death Valley, CA",
-    "note": "About 115 km west, below sea level at Furnace Creek: July afternoons average about 47 °C and about 54 mm of rain falls a year, against about 26 °C and 662 mm on this mountain."
+    "note": "About 112 km west-northwest, below sea level at Furnace Creek: July afternoons average about 47 °C and about 54 mm of rain falls a year, against about 26 °C and 662 mm on this mountain."
    },
    {
     "placeId": "idyllwild-ca",
     "label": "Idyllwild, CA",
-    "note": "Another pine village above a desert, but at a lower elevation of about 1,650 m: July afternoons reach about 31 °C, summer rain is slight, and snow lies on the ground on about 4 days a year, against about 76 here."
+    "note": "Another pine village above a desert, but at a lower elevation of about 1,650 m: July afternoons reach about 31 °C, summer rain is slight, and snow lies on the ground on about 4 days a year, against about 72 here."
    }
   ],
   "scores": {
@@ -320,12 +320,12 @@
   ]
  },
  "experience": {
-  "feel": "Cool, dry and high. A July afternoon near 26 °C feels like relief when the airport below averages about 40 °C, and nights fall to about 12 °C. January afternoons reach about 6.5 °C and nights fall near −5 °C, and snow on the ground on about 76 days a year.",
+  "feel": "Cool, dry and high. A July afternoon near 26 °C feels like relief when the airport below averages about 40 °C, and nights fall to about 13 °C. January afternoons reach about 6.8 °C and nights fall near −5 °C, and snow on the ground on about 72 days a year.",
   "seasons": {
-   "winter": "Afternoons sit near 6.5 °C and nights near −5 °C, and this is the wettest season, with about 271 mm from December to February. The fire station’s snowfall peaks in February, at about 74 cm.",
-   "spring": "Slow and uneven. March still brings about 44 cm of snow at the fire station, May afternoons reach about 17 °C, and the median last freeze there waits until 31 May.",
-   "summer": "June is dry, with about 9 mm of rain and afternoons near 23 °C. Moist air then feeds thunderstorms, and July brings about 70 mm, while afternoons hold near 26 °C and nights near 12 °C.",
-   "autumn": "September afternoons reach about 21 °C and aspens colour the high trails. The first freeze at the fire station has a median date of 2 October, and by November nights average about −1.5 °C."
+   "winter": "Afternoons sit near 6.8 °C and nights near −5 °C, and this is the wettest season, with about 279 mm from December to February. The fire station’s snowfall peaks in February, at about 74 cm.",
+   "spring": "Slow and uneven. March still brings about 44 cm of snow at the fire station, May afternoons reach about 18 °C, and the median last freeze there waits until 31 May.",
+   "summer": "June is dry, with about 9 mm of rain and afternoons near 24 °C. Moist air then feeds thunderstorms, and July brings about 67 mm, while afternoons hold near 26 °C and nights near 13 °C.",
+   "autumn": "September afternoons reach about 21.5 °C and aspens colour the high trails. The first freeze at the fire station has a median date of 2 October, and by November nights average about −1.3 °C."
   },
   "travelerFit": "Most visitors come up from Las Vegas for the day: to walk in the shade in summer, ski at Lee Canyon in winter, or take the long climb to Charleston Peak while the trail is free of snow.",
   "residentFit": "It suits a few hundred people who accept snow, fire season and one main road in exchange for forest and quiet within reach of a big city’s jobs, shops, hospitals and airport.",
@@ -336,7 +336,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Mt Charleston Fire Stn (generated climate record)",
     "kind": "daymet",
-    "note": "Precipitation scaled by 1.28 to GHCN-Daily USC00265400, 6.2 km away, 34 overlapping years; the grid cell is at 2,384 m.",
+    "note": "Precipitation scaled by 1.25 to GHCN-Daily USC00265400, 1 km away, 34 overlapping years; the grid cell is at 2,344 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -532,7 +532,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Mount_Charleston_Las_Vegas,_Nevada_(23128828613).jpg"
    }
   ],
-  "confidenceNotes": "Three heights are in play. The village’s published elevation is about 2,289 m, and the profile lists 2,300 m. The fire station whose normals, snowfall, freeze dates and extremes are quoted stands at 2,268 m, about 1 km from the village. The monthly climate record describes a 1 km grid cell at 2,384 m, 84 m above the listed elevation and nearly 6 km northeast of the village. That record is Daymet for 1996–2025, with precipitation scaled by 1.28 to the fire station (34 overlapping years, 6.2 km away) because the raw grid was too dry; its validation is rated high. The two agree on yearly precipitation (662 mm in the grid, 671 mm in the 1991–2020 normals) and on summer afternoons. The station is colder at night: about 193 freezing nights a year against about 150 in the grid. The climate code is Csb with the coldest month averaging about 0.7 °C, so it lies close to the Dsb boundary at 0 °C. Zone 7a follows from the grid’s coldest night of an average year (−16.5 °C) and fits the statewide 2023 USDA map. Risk levels, scores and the soil pH range are editorial. The soil series, the 2005 avalanche, the details of the 1930s camp work and the butterfly’s 2013 listing rest on search results rather than opened pages.",
+  "confidenceNotes": "Three heights are in play. The village’s published elevation is about 2,289 m, and the map point is there. The fire station whose normals, snowfall, freeze dates and extremes are quoted stands at 2,268 m, about 1 km from the village. The monthly climate record describes the 1 km grid cell that holds the village, which averages 2,344 m, 55 m above it. That record is Daymet for 1996–2025, with precipitation scaled by 1.25 to the fire station (34 overlapping years, 1 km away) because the raw grid was too dry; its validation is rated high. The two agree on yearly precipitation (662 mm in the grid, 671 mm in the 1991–2020 normals) and on summer afternoons. The station is colder at night: about 193 freezing nights a year against about 148 in the grid. Temperatures were left uncorrected because two other stations within 4 km read warmer nights than the grid, not colder. The climate code is Csb with the coldest month averaging about 0.9 °C, so it lies close to the Dsb boundary at 0 °C. Zone 7a follows from the grid’s coldest night of an average year (−16.2 °C) and fits the statewide 2023 USDA map. Risk levels, scores and the soil pH range are editorial. The soil series, the 2005 avalanche, the details of the 1930s camp work and the butterfly’s 2013 listing rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "EPA reports that Nevada has warmed by about 1.1 °C in the last century and that snowpack has declined since the 1950s. It expects less precipitation to fall as snow and more winter melt, which can shorten ski seasons. No downscaled projection for the Spring Mountains is used here.",
    "outlook2100": "EPA expects wildfires in Nevada to become more severe, frequent and extensive, and says the tree line may shift upward. On an isolated range there is only so much higher ground, so in the editor’s reading the bristlecone and alpine zones have the least room to move.",
@@ -567,15 +567,15 @@
     "paragraphs": [
      "Kyle Canyon Road covers about 35 km from the interstate to its end above the village. In that distance creosote bush gives way to Joshua trees, then pinyon and juniper, then ponderosa pine and white fir. The 1991–2020 normals show why. July afternoons average 40.3 °C at the Las Vegas airport, at 663 m, and 26.1 °C at the village fire station, at 2,268 m.",
      "Nights differ even more. The airport averages 27.8 °C on July nights and the fire station 11.2 °C, about 17 °C cooler, because the city holds its heat while thin, dry mountain air loses it quickly. In winter the airport freezes on only about 10 nights a year and the fire station on about 193. Winter inversions can also form over the Las Vegas Valley and hold smog there, well below the village.",
-     "Which figure applies depends on the height. The grid record used for the charts describes ground at 2,384 m on the slope northeast of the village and counts about 150 frost nights. The fire station lies lower yet is colder at night, which fits cold air draining down the canyon, though that is inferred from the terrain and not measured here."
+     "Which figure applies depends on the height. The grid record used for the charts describes the square kilometre around the village, at an average of 2,344 m, and counts about 148 frost nights a year. The fire station, about 1 km west, lies lower yet is colder at night, which fits cold air draining down the canyon, though that is inferred from the terrain and not measured here."
     ]
    },
    {
     "id": "water-from-winter-and-summer",
     "title": "Winter snow, summer thunder",
     "paragraphs": [
-     "Just over half of the year’s water comes between December and March, when the station-corrected record gives about 342 mm. February is the wettest month, at about 104 mm. The range lifts that moist air, and the fire station averages about 671 mm a year in the 1991–2020 normals, more than six times the airport’s 106 mm.",
-     "Then the pattern flips. June brings only about 9 mm, and the longest dry spell of an average year lasts about 72 days. In July moist air arrives, thunderstorms build over the ridges, and July and August together bring about 127 mm. Short, hard rain on steep, stony ground is what sends water and mud down the canyons.",
+     "Just over half of the year’s water comes between December and March, when the station-corrected record gives about 350 mm. February is the wettest month, at about 104 mm. The range lifts that moist air, and the fire station averages about 671 mm a year in the 1991–2020 normals, more than six times the airport’s 106 mm.",
+     "Then the pattern flips. June brings only about 9 mm, and the longest dry spell of an average year lasts about 70 days. In July moist air arrives, thunderstorms build over the ridges, and July and August together bring about 123 mm. Short, hard rain on steep, stony ground is what sends water and mud down the canyons.",
      "Snow varies enormously from one winter to the next. The fire station averages about 254 cm a year, yet its daily record adds up to about 540 cm for the winter of 2004–05 and only about 43 cm for 2017–18. Its deepest measured snow was about 157 cm, reached in February 1949 and again on 24 February 1998, in a record that skips the years from 1951 to 1980."
     ]
    },
@@ -591,7 +591,7 @@
   ]
  },
  "history": {
-  "why": "The Spring Mountains rise straight out of the Mojave Desert, and height changes everything. The Las Vegas airport, at 663 m, averages 40.3 °C on July afternoons; the fire station in Kyle Canyon, at 2,268 m, averages 26.1 °C (1991–2020 normals). The range also lifts passing storms and wrings rain and snow from them, so about 662 mm of precipitation falls a year on the mapped slope, much of it as snow from December to March. July and August add thunderstorms. Forest grows where that cooler air and extra water allow it, and desert closes in again on every side.",
+  "why": "The Spring Mountains rise straight out of the Mojave Desert, and height changes everything. The Las Vegas airport, at 663 m, averages 40.3 °C on July afternoons; the fire station in Kyle Canyon, at 2,268 m, averages 26.1 °C (1991–2020 normals). The range also lifts passing storms and wrings rain and snow from them, so about 662 mm of precipitation falls a year at the village, much of it as snow from December to March. July and August add thunderstorms. Forest grows where that cooler air and extra water allow it, and desert closes in again on every side.",
   "history": [
    "In Southern Paiute the high peak is Nuvagantu, “where snow sits”. It is a holy place, and the people hold that they were created there. A Las Vegas band’s own name, Nuvagantucimi, means people of Charleston Peak. The later name came from settlers: according to the Federal Writers’ Project, Southerners named the mountain for Charleston, South Carolina.",
    "Conrad Keil, also recorded as Kyle, built a sawmill and cabin in Kyle Canyon between about 1870 and 1880, according to the historian Stanley Paher. Edmund Griffith opened a campground around 1905 and a lodge around 1915. Kyle Canyon Road existed by 1933 as a county road, and by 1935 it was paved and numbered as a state highway. The Civilian Conservation Corps had a camp in the canyon from 1933. Its crews worked on the Kyle Canyon Campground, on water systems, and on the road linking Kyle and Lee canyons. Skiers were already using the north-facing slopes of Lee Canyon; a rope tow ran there in the 1940s, the Forest Service permitted a ski area in 1964, and the first chairlift followed in 1968.",
@@ -616,32 +616,40 @@
     "claim": "About 662 mm of precipitation a year in the station-corrected record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 661.7; validation status validated",
+    "quote": "annual precipMm 662.2; validation status validated",
     "via": "datasheet"
    },
    {
     "field": "experience.feel",
-    "claim": "January afternoons near 6.5 °C, nights near −5 °C, snow on the ground about 76 days a year",
+    "claim": "January afternoons near 6.8 °C, nights near −5 °C, snow on the ground about 72 days a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 6.5, lowC -5; snowpackDays 76.3",
+    "quote": "January highC 6.8, lowC -4.8; snowpackDays 72",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 138 frost-free days and 1,006 growing degree days in the grid record",
+    "claim": "About 139 frost-free days and 1,052 growing degree days in the grid record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 138; growingDegreeDaysBase10C 1006",
+    "quote": "frostFreeDays 139; growingDegreeDaysBase10C 1052",
     "via": "datasheet"
    },
    {
     "field": "profile.confidenceNotes",
-    "claim": "Grid cell at 2,384 m, 84 m above the listed elevation",
+    "claim": "Grid cell at 2,344 m, 55 m above the village’s 2,289 m",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "authoredM 2300; gridCellM 2384; differenceM 84",
+    "quote": "authoredM 2289; gridCellM 2344; differenceM 55",
     "via": "datasheet"
+   },
+   {
+    "field": "place.lat / place.lon",
+    "claim": "The map point is the village’s published position, at 2,289 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Charleston,_Nevada",
+    "quote": "36.25806; -115.63500 … Elevation 7,510 ft (2,289 m)",
+    "via": "opened"
    },
    {
     "field": "place.whyDistinct",
@@ -952,6 +960,210 @@
     "was": "View of Mount Charleston, Nevada, photographed in December 2015",
     "now": "Cabins at Mt. Charleston Lodge in Kyle Canyon, Nevada, photographed in December 2015",
     "why": "The village article captions this same photograph as cabins at the lodge."
+   },
+   {
+    "field": "place.lat / place.lon / place.elevationM",
+    "was": "36.2958, −115.5931, 2,300 m",
+    "now": "36.2581, −115.6350, 2,289 m",
+    "why": "The old point lay on a slope 5.6 km northeast of the village. The new one is the village’s published position and elevation, as given in the Mount Charleston, Nevada article."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": " The map point and its grid cell sit higher, at 2,384 m, nearly 6 km northeast of the village.",
+    "now": " The map point is the village itself, and its grid cell averages 2,344 m.",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "nights drop to about 12 °C",
+    "now": "nights drop to about 13 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "1,006",
+    "now": "1,052",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 138 frost-free days",
+    "now": "about 139 frost-free days",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "lasts about 72 days",
+    "now": "lasts about 70 days",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about −16.5 °C",
+    "now": "about −16.2 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 115 km west,",
+    "now": "About 112 km west-northwest,",
+    "why": "Distance and direction recomputed (great-circle) from the village."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "against about 76 here",
+    "now": "against about 72 here",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.feel",
+    "was": "nights fall to about 12 °C",
+    "now": "nights fall to about 13 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.feel",
+    "was": "January afternoons reach about 6.5 °C",
+    "now": "January afternoons reach about 6.8 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 76 days a year",
+    "now": "about 72 days a year",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "near 6.5 °C",
+    "now": "near 6.8 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 271 mm",
+    "now": "about 279 mm",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "reach about 17 °C",
+    "now": "reach about 18 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "afternoons near 23 °C",
+    "now": "afternoons near 24 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 70 mm",
+    "now": "about 67 mm",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights near 12 °C",
+    "now": "nights near 13 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "reach about 21 °C",
+    "now": "reach about 21.5 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about −1.5 °C",
+    "now": "about −1.3 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "scaled by 1.28",
+    "now": "scaled by 1.25",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "6.2 km away",
+    "now": "1 km away",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "2,384 m",
+    "now": "2,344 m",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The village’s published elevation is about 2,289 m, and the profile lists 2,300 m.",
+    "now": "The village’s published elevation is about 2,289 m, and the map point is there.",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "describes a 1 km grid cell at 2,384 m, 84 m above the listed elevation and nearly 6 km northeast of the village.",
+    "now": "describes the 1 km grid cell that holds the village, which averages 2,344 m, 55 m above it.",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "scaled by 1.28 to the fire station (34 overlapping years, 6.2 km away)",
+    "now": "scaled by 1.25 to the fire station (34 overlapping years, 1 km away)",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "against about 150 in the grid.",
+    "now": "against about 148 in the grid. Temperatures were left uncorrected because two other stations within 4 km read warmer nights than the grid, not colder.",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "averaging about 0.7 °C",
+    "now": "averaging about 0.9 °C",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(−16.5 °C)",
+    "now": "(−16.2 °C)",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "describes ground at 2,384 m on the slope northeast of the village and counts about 150 frost nights. The fire station lies lower yet is colder at night,",
+    "now": "describes the square kilometre around the village, at an average of 2,344 m, and counts about 148 frost nights a year. The fire station, about 1 km west, lies lower yet is colder at night,",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 342 mm",
+    "now": "about 350 mm",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "lasts about 72 days",
+    "now": "lasts about 70 days",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "about 127 mm",
+    "now": "about 123 mm",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "history.why",
+    "was": "on the mapped slope",
+    "now": "at the village",
+    "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
    }
   ],
   "removed": [

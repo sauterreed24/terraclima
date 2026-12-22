@@ -198,7 +198,7 @@
    {
     "placeId": "mount-charleston-nv",
     "label": "Mount Charleston, NV",
-    "note": "About 115 km east at an elevation of 2,300 m: July afternoons near 26 °C, about 517 mm of precipitation and snow on the ground on about 76 days in the atlas record."
+    "note": "About 112 km east at an elevation of 2,289 m: July afternoons near 26 °C, about 662 mm of precipitation and snow on the ground on about 72 days in the atlas record."
    }
   ],
   "scores": {
@@ -666,10 +666,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Mount Charleston July near 26 °C, 517 mm, snow on the ground about 76 days",
+    "claim": "Mount Charleston July near 26 °C, 662 mm, snow on the ground about 72 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "mount-charleston-nv July highC 25.9; precipMm 516.8; snowpackDays 76.3",
+    "quote": "mount-charleston-nv July highC 26.3; precipMm 662.2; snowpackDays 72",
     "via": "datasheet"
    },
    {
@@ -1122,7 +1122,7 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Distances and bearings: Stovepipe Wells 30 km WNW, Beatty 51 km N, Shoshone 76 km SE, Panamint Springs 56 km WSW, Badwater 24 km S, Telescope Peak 38 km SSW, Zabriskie 6.6 km SE, Lone Pine 108 km W, Mount Charleston 115 km E",
+    "claim": "Distances and bearings: Stovepipe Wells 30 km WNW, Beatty 51 km N, Shoshone 76 km SE, Panamint Springs 56 km WSW, Badwater 24 km S, Telescope Peak 38 km SSW, Zabriskie 6.6 km SE, Lone Pine 108 km W, Mount Charleston 112 km E",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Stovepipe_Wells,_California",
     "quote": "36.60611°N 117.14639°W; great-circle bearings computed from Wikipedia and atlas coordinates; check-bearings 0 disagreements",
@@ -1267,6 +1267,12 @@
     "was": "Morning light on the badlands of Zabriskie Point in Death Valley, photographed in October 2018",
     "now": "Morning at Zabriskie Point in Death Valley, photographed in October 2018",
     "why": "The Commons description says only “Morning at Zabriskie Point, Death Valley”; “badlands” is not in it."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 115 km east at an elevation of 2,300 m … about 517 mm of precipitation and snow on the ground on about 76 days",
+    "now": "About 112 km east at an elevation of 2,289 m … about 662 mm of precipitation and snow on the ground on about 72 days",
+    "why": "The Mount Charleston map point moved to the village, and its rainfall is now corrected to the village fire station."
    }
   ],
   "removed": [
