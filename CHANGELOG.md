@@ -39,6 +39,7 @@ All notable changes to Terraclima are tracked here.
 - **Big cities:** the atlas has no Phoenix, Denver or Houston. Searching for one of about 100 large cities now says so and lists the three nearest places with their distance. Find home base offers a stand-in with a similar climate (Tucson for Phoenix) and says why any other place matched.
 - **Wishes:** “no snow”, “not too hot”, “near the ocean”, “affordable” or “sunny” used to match only the words, so “no snow” listed snowbelts. The search now offers the filter that uses the figures. “Like Asheville but drier” leads to Asheville’s climate twins.
 - **Enter opens a place only when you named one.** Otherwise it takes you to the list.
+- **Named landscapes:** about 50 regions, such as Vancouver Island, the Okanagan Valley, the Blue Ridge and the Olympic Peninsula, now lead to the places inside them, not to a neighbour whose text mentions them.
 - **Gardeners:** “olive”, “avocado” or “wine” finds the places that list the crop as growing well, and “zone 9b” finds the places in that hardiness zone.
 - **Spelling and languages:** “ashville” finds Asheville. French names of provinces, Mexique, Estados Unidos and Ciudad de México work, and a few common Spanish and French words (nieve, costa) offer the English one.
 - **On phones:** typing shrinks the intro and shows a button to the results. When nothing matches, the way out sits under the search box, clear of the Filters button. The menu lists your saved places.

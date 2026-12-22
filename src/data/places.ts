@@ -2,6 +2,7 @@
 // Terraclima — Unified Places Corpus
 // ============================================================
 
+import { LANDSCAPES_BY_PLACE } from "./landscape-regions";
 import type { Place } from "../types";
 import { ARCHETYPE_LABELS, DRIVER_LABELS } from "../types";
 import { applyClimateV2Overlay } from "../lib/climate-v2/overlay";
@@ -323,6 +324,7 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
     COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
     REGION_SEARCH_ALIASES[place.region] ?? "",
     PLACE_SEARCH_ALIASES[place.id] ?? "",
+    LANDSCAPES_BY_PLACE[place.id] ?? "",
     idSuffix,
   ];
   const fields: PlaceSearchFields = {

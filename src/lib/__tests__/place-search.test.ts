@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { LANDSCAPE_REGIONS } from "../../data/landscape-regions";
 import { PLACES, PLACES_BY_ID, REGION_SEARCH_ALIASES, getPlaceSearchFields, getPlaceSearchText } from "../../data/places";
 import { ARCHETYPE_LABELS, type Place } from "../../types";
 import {
@@ -467,5 +468,19 @@ describe("words typed together also match as a phrase", () => {
   });
   it("knows Hilo is on the Big Island", () => {
     expect(top("big island")[0]).toBe("hilo-hi");
+  });
+});
+
+describe("named landscapes", () => {
+  it("lead to a place inside them, not to a neighbour whose text mentions them", () => {
+    for (const [region, ids] of Object.entries(LANDSCAPE_REGIONS)) {
+      const inside = ids.split(" ");
+      for (const id of inside) expect(PLACES_BY_ID[id], `${region}: ${id}`).toBeTruthy();
+      const { rankByPlace } = searchPlaces(PLACES, region);
+      const best = Math.min(...rankByPlace.values());
+      const top = PLACES.filter(p => rankByPlace.get(p) === best).map(p => p.id);
+      expect(top.length, region).toBeGreaterThan(0);
+      expect(top.filter(id => !inside.includes(id)), region).toEqual([]);
+    }
   });
 });
