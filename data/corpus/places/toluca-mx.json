@@ -190,7 +190,7 @@
    {
     "placeId": "valle-de-bravo-mx",
     "label": "Valle de Bravo",
-    "note": "About 52 km west-southwest, on a reservoir at an elevation of about 1,820 m: January nights near 7 °C and May afternoons near 29 °C, about 7 °C and nearly 6 °C warmer than Toluca’s."
+    "note": "About 52 km west-southwest, on a reservoir at an elevation of about 1,820 m: January nights near 10 °C and May afternoons near 29 °C, about 10 °C and about 5 °C warmer than Toluca’s."
    }
   ],
   "scores": {
@@ -1219,6 +1219,12 @@
     "was": "from about 20 °C in December to 24 °C in May",
     "now": "from about 20 °C in December and January to 24 °C in April and May",
     "why": "January is the coolest month in the corrected record, 19.5 °C against 19.9 °C in December; April and May are level."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "January nights near 7 °C and May afternoons near 29 °C, about 7 °C and nearly 6 °C warmer than Toluca’s",
+    "now": "January nights near 10 °C and May afternoons near 29 °C, about 10 °C and about 5 °C warmer than Toluca’s",
+    "why": "Valle de Bravo’s climate record was corrected again in December 2026, now for temperature too."
    }
   ],
   "removed": [

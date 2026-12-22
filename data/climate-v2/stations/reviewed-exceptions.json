@@ -135,7 +135,13 @@
       "status": "grid-only",
       "stations": [],
       "exceptionReason": "grid-break-uncorrected",
-      "notes": "The grid loses 40 % of its rain after about 2012, as it does wherever its Mexican stations stopped reporting, and no gauge with a usable record lies within 30 km. Rainfall is probably too low; treat it as a minimum."
+      "notes": "The grid loses 40 % of its rain after about 2012, as it does wherever its Mexican stations stopped reporting, and no gauge with a usable record lies within 30 km. Rainfall is probably too low; treat it as a minimum. The grid's nights also turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change, but it reports only about 13 hours a day and older gauges nearby disagree with it by up to 3 °C, so the temperatures are uncorrected."
+    },
+    "cuauhtemoc-mx": {
+      "status": "grid-only",
+      "stations": [],
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "The grid is clearly too warm after 2012: winter nights jump by 7 °C and summer afternoons by 4 °C. The town station closed in 2003, and Bachíniva, 56 km away on the same plateau, warmed by less than 2 °C. No station within 30 km covers the years since, so the temperatures are uncorrected."
     }
   }
 }

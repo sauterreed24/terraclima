@@ -5,6 +5,7 @@ import type {
   ClimateEnsembleDelta,
   ClimatePlaceRecordV2,
   ClimateProjectionEnsemble,
+  ClimateRecentShift,
   ClimateValidationStatus,
 } from "../../../lib/climate-v2/contracts";
 import overlayJson from "./overlay.json";
@@ -33,11 +34,7 @@ export interface ClimateV2Overlay {
   validationStatus: ClimateValidationStatus;
   gridElevationM: number;
   elevationDeltaM: number;
-  recentShift: {
-    jjaHighDeltaC: number;
-    janLowDeltaC: number;
-    annualPrecipDeltaPct: number;
-  };
+  recentShift: ClimateRecentShift;
   climate: ClimateV2OverlayClimate;
   projectionStatus: "ok" | "unavailable";
   projection?: ClimateProjectionEnsemble;

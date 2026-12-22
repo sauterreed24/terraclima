@@ -24,7 +24,7 @@
    "orographic-lift"
   ],
   "summaryShort": "A Jalisco pine-forest town at about 2,220 m, where May afternoons near 29 °C give way to summer rain and winter nights drop close to freezing.",
-  "summaryImmersive": "Mazamitla sits at about 2,220 m in the pine and oak forest of the Sierra del Tigre, south of Lake Chapala. Winter afternoons are mild, near 23 °C, but nights average below 5 °C and a few each year reach freezing. The air dries through spring until May, the warmest month, with afternoons near 29 °C. Then the rains arrive. About 884 mm of the year’s 1,145 mm falls from June to September, in a record matched to the town’s own rain gauge. The town is given as 124 km from Guadalajara, which lies to the north and sends many of its visitors. The same forest that shades them holds damp in the wet months and burns in the dry ones, so a cabin here asks for more upkeep than its postcard suggests.",
+  "summaryImmersive": "Mazamitla sits at about 2,220 m in the pine and oak forest of the Sierra del Tigre, south of Lake Chapala. Winter afternoons are mild, near 23 °C, but nights average near 5 °C and some can reach freezing. The air dries through spring until May, the warmest month, with afternoons near 29 °C. Then the rains arrive. About 884 mm of the year’s 1,145 mm falls from June to September, in a record matched to the town’s own rain gauge. The town is given as 124 km from Guadalajara, which lies to the north and sends many of its visitors. The same forest that shades them holds damp in the wet months and burns in the dry ones, so a cabin here asks for more upkeep than its postcard suggests.",
   "whyDistinct": "Height and position work together here. At about 2,220 m the town stands some 670 m above the lakeside at Tizapán el Alto, 27 km to the north, so its afternoons and nights are cooler. It is also wetter: the national weather service’s 1991–2020 normals give 1,069 mm at the Mazamitla station and 699 mm at Tizapán. Summer storms building over the high ground are the likely reason. That extra rain feeds a pine and oak forest, while the long gap from late autumn to May keeps the forest dry enough to burn.",
   "climate": {
    "tempHighC": [
@@ -122,7 +122,7 @@
     "Tejocote (Mexican hawthorn)"
    ],
    "tricky": [
-    "Tropical fruit, because a few nights a year reach freezing",
+    "Tropical fruit, because the coldest nights can reach freezing",
     "Anything unirrigated through a dry spell that averages about 111 days",
     "Apples, pears and stone fruit, whose winter chill is not measured here"
    ],
@@ -149,12 +149,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "May afternoons average 28.8 °C and only about 1 day a year passes 35 °C in the grid record. The station’s highest reading, 39 °C, dates from 19 April 1978, and nights stay below 20 °C."
+    "note": "May afternoons average 28.8 °C and only about 1 day a year passes 35 °C in the grid record, which has run too warm since about 2013. The station’s highest reading, 39 °C, dates from 19 April 1978, and nights stay below 20 °C."
    },
    "extremeCold": {
     "level": "low",
     "trend": "improving",
-    "note": "About 3.5 nights a year reach freezing, and the coldest night of an average year is about 0 °C. The town’s station logged fewer: 14 such nights in its broken record since 1964, the last in January 1983, with a low of −3 °C on 31 December 1975 and 1 January 1976. Unheated cabins still feel cold."
+    "note": "In the grid record about 3.5 nights a year reach freezing, and the coldest night of an average year is about 0 °C. The town’s station logged fewer: 14 such nights in its broken record since 1964, the last in January 1983, with a low of −3 °C on 31 December 1975 and 1 January 1976. Unheated cabins still feel cold."
    },
    "smoke": {
     "level": "moderate",
@@ -286,7 +286,7 @@
    {
     "placeId": "tapalpa-mx",
     "label": "Tapalpa, Jalisco",
-    "note": "About 77 km west in the Sierra de Tapalpa, at an elevation of about 2,060 m: a similar pine-highland climate, with May afternoons also near 29 °C and less rain, about 976 mm a year."
+    "note": "About 77 km west in the Sierra de Tapalpa, at an elevation of about 2,060 m: a similar pine-highland climate, with May afternoons also near 29 °C and less rain, about 973 mm a year."
    },
    {
     "placeId": "ajijic-lake-chapala-mx",
@@ -302,7 +302,7 @@
  "experience": {
   "feel": "Mild sun by day, a jacket after dark. Even in May, when afternoons average about 29 °C, nights fall to about 11 °C, and from June to September the rain comes often enough to keep the pines dripping and the air near 69% humidity by August.",
   "seasons": {
-   "winter": "Dry and bright, with afternoons near 23 °C and nights near 4.6 °C. A few nights reach freezing, so a fireplace is useful rather than decorative. Only about 44 mm of rain falls from December to February.",
+   "winter": "Dry and bright, with afternoons near 23 °C and nights near 4.6 °C. The coldest nights can reach freezing, so a fireplace is useful rather than decorative. Only about 44 mm of rain falls from December to February.",
    "spring": "The warmest stretch, and dry until May. Afternoons average about 28 °C and nights about 9 °C, humidity sits near 45%, and March and April bring only about 9 mm of rain each before May adds about 57 mm. The forest floor dries and fire becomes the main worry.",
    "summer": "Wet and green. June, July and August bring about 682 mm of rain, afternoons ease to about 25 °C and nights hold near 12 °C. July is the wettest month, at about 259 mm, and wood and walls dry slowly.",
    "autumn": "September is still rainy, about 203 mm, then October drops to about 118 mm and November to about 25 mm. Afternoons stay near 24 °C while November nights fall below 7 °C."
@@ -464,15 +464,15 @@
     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with moderate confidence. Rain has been corrected month by month to the town’s SMN station, at 2,240 m: after 2013 the grid lost its nearby stations and caught only about half of what the gauge did, and the correction raised the yearly figure from 897 mm to 1,145 mm. The station’s 1991–2020 normal is 1,069 mm; the later years were wetter, which La Manzanilla de la Paz, 16 km away, confirms, but only about eight of them are complete and the gauge has few readings after 2021. Temperature is uncorrected, because the station’s readings jump against every neighbour. Its older record is milder at both ends: the 1971–2000 normals give a May high of 27.3 °C and a January low of 5.9 °C, against 28.8 °C and 4.1 °C in the grid. No 1991–2020 temperature normal is published for it, and its record has gaps. It also logged far less frost than the grid, 14 nights at or below 0 °C since 1964, against about 3.5 a year. Humidity follows Ciudad Guzmán, about 51 km away and about 700 m lower. Fire events and the church’s history rest on search results. Two official sources disagree on the main soil; the text follows the INEGI compendium, which could be opened. The hardiness zone is an estimate from a coldest night of about 0 °C; the US map it imitates does not cover Mexico. No local air-quality, chill-hour, flood or landslide record was found; the soil pH range, risk levels, cost figure and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, and confidence in them is low, because the temperatures are doubtful. Rain has been corrected month by month to the town’s SMN station, at 2,240 m: after 2013 the grid lost its nearby stations and caught only about half of what the gauge did, and the correction raised the yearly figure from 897 mm to 1,145 mm. The station’s 1991–2020 normal is 1,069 mm; the later years were wetter, which La Manzanilla de la Paz, 16 km away, confirms, but only about eight of them are complete and the gauge has few readings after 2021. Temperature is uncorrected. After about 2013 the grid reads about 2 °C warmer by day and 1.4 °C warmer by night than nine stations within 30 km support, but none of them can stand for the town, and its own station’s readings jump against every neighbour. Afternoons here are therefore probably cooler than shown, and no temperature change since 1991–2020 is given. The station’s older record is milder at both ends: the 1971–2000 normals give a May high of 27.3 °C and a January low of 5.9 °C, against 28.8 °C and 4.1 °C in the grid. No 1991–2020 temperature normal is published for it, and its record has gaps. It also logged far less frost than the grid, 14 nights at or below 0 °C since 1964, against about 3.5 a year. Humidity follows Ciudad Guzmán, about 51 km away and about 700 m lower. Fire events and the church’s history rest on search results. Two official sources disagree on the main soil; the text follows the INEGI compendium, which could be opened. The hardiness zone is an estimate from a coldest night of about 0 °C; the US map it imitates does not cover Mexico. No local air-quality, chill-hour, flood or landslide record was found; the soil pH range, risk levels, cost figure and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. In the grid record for Mazamitla, June–August afternoons in 1996–2025 ran about 0.7 °C warmer than in 1991–2020, but the grid lost nearby stations around 2013, so part of that rise may not be real. No projection made for the town itself is used here.",
+   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. How far the town has warmed already cannot be read from the climate grid, which turned falsely warm around 2013. No projection made for the town itself is used here.",
    "outlook2100": "National projections give 1.3–4.8 °C of warming by 2090, with rain down by 3% to 15% but falling in more variable and intense bursts. In the editor’s reading, a pine forest with a long dry season is exposed on both counts: to fire when rain fails and to run-off when it bursts.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons ran about 0.7 °C warmer in 1996–2025 than in 1991–2020 in the grid record; stations lost around 2013 make that rise uncertain."
+     "note": "National projections point to more heat, but no local figure can be given: against nine stations within 30 km the grid turned falsely warm around 2013, and none of them can stand for the town."
     },
     {
      "variable": "Annual rain",
@@ -485,16 +485,16 @@
      "note": "Models project more variable and more intense precipitation for Mexico, with floods and droughts both affected."
     }
    ],
-   "resilienceNote": "Height gives real protection from heat: about 1 day a year passes 35 °C. It does not protect against a dry forest or a cloudburst, so in the editor’s reading water storage, drainage and cleared ground around buildings matter more here than cooling."
+   "resilienceNote": "Height gives real protection from heat: even in a grid record that has run too warm since about 2013, only about 1 day a year passes 35 °C. It does not protect against a dry forest or a cloudburst, so in the editor’s reading water storage, drainage and cleared ground around buildings matter more here than cooling."
   },
   "deepSections": [
    {
     "id": "mazamitla-sierra-tigre-cool",
     "title": "Why the sierra is cooler and wetter than the lake",
     "paragraphs": [
-     "Lake Chapala lies at about 1,524 m; Mazamitla stands at about 2,220 m, in the hills to its south. The difference shows in the thermometer. At Tizapán el Alto, 27 km north, the 1991–2020 normals give May afternoons of 31.6 °C and January nights of 9.2 °C. Mazamitla’s grid record gives 28.8 °C and 4.1 °C.",
+     "Lake Chapala lies at about 1,524 m; Mazamitla stands at about 2,220 m, in the hills to its south. The difference shows in the thermometer. At Tizapán el Alto, 27 km north, the 1991–2020 normals give May afternoons of 31.6 °C and January nights of 9.2 °C. Mazamitla’s grid record gives 28.8 °C and 4.1 °C, and its own station’s older normals (1971–2000) give 27.3 °C and 5.9 °C. Either way the sierra is cooler.",
      "Rain follows the same climb. The 1991–2020 normals give 699 mm a year at Tizapán, about 700 mm at El Volantín dam at 1,890 m, and 1,069 mm at Mazamitla. Summer air rising over the sierra is the likely cause. South and west of the crest it stays wet: the Tamazula sugar-mill station, far lower down, records about 1,080 mm.",
-     "The rain figure used here, 1,145 mm a year for 1996–2025, is matched to the town’s own gauge. It is higher than the gauge’s 1991–2020 normal of 1,069 mm because it leaves out 1991–1995 and takes in 2021, when the gauge caught 1,842 mm. The gauge has few readings after that, so the most recent years are partly estimated. Temperature is less settled: the station’s older normals (1971–2000) show cooler afternoons, 21.3 °C in July against the grid’s 24.4 °C."
+     "The rain figure used here, 1,145 mm a year for 1996–2025, is matched to the town’s own gauge. It is higher than the gauge’s 1991–2020 normal of 1,069 mm because it leaves out 1991–1995 and takes in 2021, when the gauge caught 1,842 mm. The gauge has few readings after that, so the most recent years are partly estimated. Temperature is less settled. The grid has run too warm since about 2013, and the station’s older normals (1971–2000) show cooler afternoons, 21.3 °C in July against the grid’s 24.4 °C."
     ]
    },
    {
@@ -517,10 +517,10 @@
   ]
  },
  "history": {
-  "why": "Mazamitla’s climate begins with height. At about 2,220 m, on the latitude of central Mexico, May afternoons average 28.8 °C where the sugar-mill station at Tamazula, well below it to the southwest, averages 33.1 °C. Thin, dry winter air lets heat escape after sunset, so the winter day–night swing is about 18.5 °C and January nights average 4.1 °C. From June, moist air and strong sun build storms over the sierra, and the four months to September deliver about 77% of the year’s rain. The pine and oak forest lives between those two states, soaked by September and dry again by spring.",
-  "immersive": "Start with the forest, because the climate explains it. Pines and oaks cover the Sierra del Tigre around the town, watered by about 1,145 mm of rain a year, most of it from June to September. In those months storms are frequent and afternoons settle near 25 °C. By January the sky has cleared, the afternoons are near 23 °C and the nights near 4 °C, with a few freezing each year. By May the ground is dry, the afternoons reach about 29 °C, and everyone is waiting for rain. A short drive changes the terms: at Valle de Juárez, about 260 m lower, the older normals run about 2 °C warmer and noticeably drier. Fire in late spring and saturated slopes in summer are the practical limits on living among the trees.",
+  "why": "Mazamitla’s climate begins with height. At about 2,220 m, on the latitude of central Mexico, May afternoons average 28.8 °C in the grid record where the sugar-mill station at Tamazula, well below it to the southwest, averages 33.1 °C. Thin, dry winter air lets heat escape after sunset, so the winter day–night swing is about 18.5 °C and January nights average 4.1 °C. From June, moist air and strong sun build storms over the sierra, and the four months to September deliver about 77% of the year’s rain. The pine and oak forest lives between those two states, soaked by September and dry again by spring.",
+  "immersive": "Start with the forest, because the climate explains it. Pines and oaks cover the Sierra del Tigre around the town, watered by about 1,145 mm of rain a year, most of it from June to September. In those months storms are frequent and afternoons settle near 25 °C. By January the sky has cleared, the afternoons are near 23 °C and the nights near 4 °C, with a freeze possible on the coldest. By May the ground is dry, the afternoons reach about 29 °C, and everyone is waiting for rain. A short drive changes the terms: at Valle de Juárez, about 260 m lower, the older normals run about 2 °C warmer and noticeably drier. Fire in late spring and saturated slopes in summer are the practical limits on living among the trees.",
   "seasons": {
-   "winter": "Cool, dry and clear. Afternoons reach about 23 °C in the sun, then nights drop to about 4.6 °C, and a few reach freezing. Rain is scarce, about 44 mm in three months, though January 1992 brought 429 mm to the station.",
+   "winter": "Cool, dry and clear. Afternoons reach about 23 °C in the sun, then nights drop to about 4.6 °C, and the coldest can reach freezing. Rain is scarce, about 44 mm in three months, though January 1992 brought 429 mm to the station.",
    "spring": "Dry and warm, with afternoons near 28 °C in April and 29 °C in May. Pine needles dry on the forest floor and fire risk peaks. Nights stay cool, about 11 °C even in May.",
    "summer": "Wet and green. Afternoons sit near 25 °C and nights near 12 °C, and rain falls on about 18 days in July at the station. Streams rise, El Salto fills, and unpaved roads need care.",
    "autumn": "The rain fades from about 203 mm in September to about 25 mm in November. Afternoons hold near 24 °C, nights turn crisp, and the forest is still green when the October flower festival is held."
@@ -590,10 +590,10 @@
    },
    {
     "field": "profile.climateChange",
-    "claim": "June–August afternoons about 0.7 °C warmer and rain about 7% higher in 1996–2025 than 1991–2020",
+    "claim": "Rain about 7% higher in 1996–2025 than in 1991–2020; the temperature changes are withheld",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.7, annualPrecipDeltaPct 7.4",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct 7.4",
     "via": "datasheet"
    },
    {
@@ -827,6 +827,22 @@
     "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
     "quote": "Concepción de Buenos Aires, POBTOT 5113, 19.9786, -103.2572, ALTITUD 2121",
     "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Confidence is low, and the grid turns too warm after about 2013 against nine stations within 30 km",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "the grid turns about 2 °C too warm by day and 1.4 °C by night at the break against nine stations within 30 km, and none of them can stand for the town",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Tapalpa: about 973 mm a year, May afternoons near 29 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tapalpa-mx annual precipMm 973.1; May highC 28.9",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1159,6 +1175,102 @@
     "was": "is about 7% above 1991–2020, and 2013–2021 were all wetter than the station’s normal.",
     "now": "is about 7% above 1991–2020, but the gauge has few readings after 2021, so that rise is uncertain. The years 2013–2021 were all wetter than the station’s normal.",
     "why": "The rise rests on 2021–2025, and SMN 14099 reported almost nothing after 2021."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "but nights average below 5 °C and a few each year reach freezing.",
+    "now": "but nights average near 5 °C and some can reach freezing.",
+    "why": "The frost count comes from a grid that disagrees with the town’s station, which logged no freeze after 1983."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "May afternoons average 28.8 °C and only about 1 day a year passes 35 °C in the grid record.",
+    "now": "May afternoons average 28.8 °C and only about 1 day a year passes 35 °C in the grid record, which has run too warm since about 2013.",
+    "why": "The corrected record says the grid turns too warm by day after the break."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "About 3.5 nights a year reach freezing, and the coldest night of an average year is about 0 °C.",
+    "now": "In the grid record about 3.5 nights a year reach freezing, and the coldest night of an average year is about 0 °C.",
+    "why": "Names the source, because the station disagrees."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "A few nights reach freezing, so a fireplace is useful rather than decorative.",
+    "now": "The coldest nights can reach freezing, so a fireplace is useful rather than decorative.",
+    "why": "The number of freezing nights is uncertain."
+   },
+   {
+    "field": "history.immersive",
+    "was": "with a few freezing each year.",
+    "now": "with a freeze possible on the coldest.",
+    "why": "The number of freezing nights is uncertain."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "then nights drop to about 4.6 °C, and a few reach freezing.",
+    "now": "then nights drop to about 4.6 °C, and the coldest can reach freezing.",
+    "why": "The number of freezing nights is uncertain."
+   },
+   {
+    "field": "history.why",
+    "was": "May afternoons average 28.8 °C where",
+    "now": "May afternoons average 28.8 °C in the grid record where",
+    "why": "Names the source of an uncorrected temperature."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 976 mm a year",
+    "now": "about 973 mm a year",
+    "why": "Tapalpa’s current climate record gives 973.1 mm."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In the grid record for Mazamitla, June–August afternoons in 1996–2025 ran about 0.7 °C warmer than in 1991–2020, but the grid lost nearby stations around 2013, so part of that rise may not be real.",
+    "now": "How far the town has warmed already cannot be read from the climate grid, which turned falsely warm around 2013.",
+    "why": "The climate record now withholds this change: the grid turned too warm around 2013, so the difference was not a local trend."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons ran about 0.7 °C warmer in 1996–2025 than in 1991–2020 in the grid record; stations lost around 2013 make that rise uncertain.",
+    "now": "National projections point to more heat, but no local figure can be given: against nine stations within 30 km the grid turned falsely warm around 2013, and none of them can stand for the town.",
+    "why": "The climate record now withholds this change: the grid turned too warm around 2013, so the difference was not a local trend."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "about 1 day a year passes 35 °C.",
+    "now": "even in a grid record that has run too warm since about 2013, only about 1 day a year passes 35 °C.",
+    "why": "Says which way the count is likely to be wrong."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Mazamitla’s grid record gives 28.8 °C and 4.1 °C.",
+    "now": "Mazamitla’s grid record gives 28.8 °C and 4.1 °C, and its own station’s older normals (1971–2000) give 27.3 °C and 5.9 °C. Either way the sierra is cooler.",
+    "why": "The grid temperatures are now rated low confidence, so the comparison also rests on the station."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Temperature is less settled: the",
+    "now": "Temperature is less settled. The grid has run too warm since about 2013, and the",
+    "why": "Gives the known direction of the grid’s error."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with moderate confidence.",
+    "now": "and confidence in them is low, because the temperatures are doubtful.",
+    "why": "The record’s confidence was lowered from moderate to low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperature is uncorrected, because the station’s readings jump against every neighbour. Its older record",
+    "now": "Temperature is uncorrected. After about 2013 the grid reads about 2 °C warmer by day and 1.4 °C warmer by night than nine stations within 30 km support, but none of them can stand for the town, and its own station’s readings jump against every neighbour. Afternoons here are therefore probably cooler than shown, and no temperature change since 1991–2020 is given. The station’s older record",
+    "why": "States the second review’s finding and why the temperature changes are withheld."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "because a few nights a year reach freezing",
+    "now": "because the coldest nights can reach freezing",
+    "why": "The number of freezing nights is uncertain: the grid and the town’s station disagree."
    }
   ],
   "removed": [

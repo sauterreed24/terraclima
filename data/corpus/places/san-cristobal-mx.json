@@ -196,7 +196,7 @@
    {
     "placeId": "palenque-mx",
     "label": "Palenque",
-    "note": "About 104 km northeast, down in the wet lowlands: its station-corrected record has May afternoons near 35 °C, January nights near 19 °C and about 2,409 mm of rain a year, about twice San Cristóbal’s."
+    "note": "About 111 km northeast, down in the wet lowlands: its station-corrected record has May afternoons near 35 °C, January nights near 19 °C and about 2,409 mm of rain a year, about twice San Cristóbal’s."
    },
    {
     "label": "Lagunas de Montebello National Park",
@@ -1286,6 +1286,12 @@
     "was": "between about 21 and 25 °C and January nights near 7 °C",
     "now": "between about 21 and 24 °C and January nights near 6 °C",
     "why": "The climate record’s rain and temperatures are now corrected to SMN’s La Cabaña station (7087), 2.7 km away; the city station used before has gaps that were counted as dry days."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 104 km northeast",
+    "now": "About 111 km northeast",
+    "why": "The two places’ coordinates are 110.6 km apart; Palenque’s profile already says 111 km."
    }
   ],
   "removed": [

@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import expectedCount from "../../../../data/corpus/expected-count.json";
 import { PLACES } from "../../../data/places";
@@ -7,6 +8,7 @@ import {
   CLIMATE_V2_PLACE_IDS,
   loadClimateV2Records,
 } from "../../../data/generated/climate-v2";
+import { regionalDelta } from "../../climate-projection";
 
 const SNAPSHOT_IDS = [
   "sequim-wa",
@@ -63,6 +65,21 @@ describe("Climate Data V2 coverage", () => {
       expect(Math.min(...rec!.climate.tempLowC)).toBeGreaterThan(-70);
       expect(rec!.recentShift).toBeTruthy();
     }
+  });
+
+  it("shows no change since 1991–2020 where it comes from an unrepaired break in the grid", async () => {
+    const { shiftWithheld } = JSON.parse(readFileSync("data/climate-v2/stations/grid-breaks.json", "utf8")) as {
+      shiftWithheld: Record<string, { fields: string[]; reason: string }>;
+    };
+    const full = await loadClimateV2Records();
+    for (const id of CLIMATE_V2_PLACE_IDS) {
+      const nulls = Object.entries(CLIMATE_V2_OVERLAY_BY_ID[id]!.recentShift).filter(([, v]) => v === null).map(([k]) => k);
+      expect(nulls.sort(), id).toEqual([...(shiftWithheld[id]?.fields ?? [])].sort());
+      expect(full[id]!.shiftWithheldReason, id).toBe(shiftWithheld[id]?.reason);
+    }
+    // 2050 then adds the whole regional change to today's figures instead of subtracting a false one.
+    const place = { ...PLACES.find(p => p.id === "puerto-escondido-mx")!, projection: undefined };
+    expect(regionalDelta(place, "ssp245")).toEqual(regionalDelta({ ...place, id: "no-record" }, "ssp245"));
   });
 
   it("lazy full records retain WMO comparison + provenance", async () => {

@@ -145,7 +145,8 @@ const COUNTRY_PRECIP_NUDGE_PCT: Record<Country, number> = {
  * in January) stops counting it twice. Precipitation keeps
  * the table's percentage on today's figures: its 1991–2020 → 1996–2025 change
  * is mostly a five-year window swap (±25 % in deserts), and subtracting it
- * reversed the regional drying for 37 place-scenarios.
+ * reversed the regional drying for 37 place-scenarios. A shift withheld because
+ * the grid broke (null) subtracts nothing.
  */
 export function regionalDelta(place: Place, scenario: ScenarioId): ClimateDelta {
   const base = REGIONAL_DELTAS[scenario][latBand(place.lat)];
@@ -155,8 +156,8 @@ export function regionalDelta(place: Place, scenario: ScenarioId): ClimateDelta 
   const precipPct = base.deltaPrecipPct + nudge;
   if (!shift) return { ...base, deltaPrecipPct: precipPct };
   return {
-    deltaJJAHighC: base.deltaJJAHighC - shift.jjaHighDeltaC,
-    deltaJANLowC: base.deltaJANLowC - shift.janLowDeltaC,
+    deltaJJAHighC: base.deltaJJAHighC - (shift.jjaHighDeltaC ?? 0),
+    deltaJANLowC: base.deltaJANLowC - (shift.janLowDeltaC ?? 0),
     deltaPrecipPct: precipPct,
   };
 }

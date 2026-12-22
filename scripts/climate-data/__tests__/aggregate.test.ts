@@ -98,6 +98,10 @@ describe("aggregation", () => {
     expect(recent.normals.isWmoStandardNormal).toBe(false);
     const shift = recentShiftReceipt(recent.normals, wmo.normals);
     expect(shift.jjaHighDeltaC).toBe(0);
+    // A change that comes from an unrepaired break in the grid is withheld, not shown as zero.
+    const withheld = recentShiftReceipt(recent.normals, wmo.normals, ["jjaHighDeltaC"]);
+    expect(withheld).toEqual({ ...shift, jjaHighDeltaC: null });
+    expect(() => recentShiftReceipt(recent.normals, wmo.normals, ["typo"])).toThrow(/unknown field/);
   });
 
   it("rejects missing years", () => {

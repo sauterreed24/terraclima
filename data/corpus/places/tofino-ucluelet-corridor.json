@@ -227,7 +227,7 @@
    {
     "placeId": "qualicum-bc",
     "label": "Qualicum Beach, BC",
-    "note": "About 92 km east-northeast on the sheltered side of the island: about 1,118 mm of rain a year and July afternoons near 24 °C, but about 65 frost nights against 27 in the grid for Ucluelet."
+    "note": "About 92 km east-northeast on the sheltered side of the island: about 1,118 mm of rain a year in the grid record, or about 790 mm at the town’s airport, and July afternoons near 24 °C, but about 65 frost nights against 27 in the grid for Ucluelet."
    },
    {
     "placeId": "victoria-bc",
@@ -626,7 +626,7 @@
     "title": "Counting the rain",
     "paragraphs": [
      "An average year brings about 3,060 mm in the grid and 3,351 mm in the station’s 1981–2010 normals, a difference of about 9 percent. January and November are the wettest months, each near 450 mm. The station’s normals count about 206 days a year with precipitation and about 46 with 25 mm or more, close to one day in eight.",
-     "The extremes are larger than the averages suggest. On 18 October 2024 the gauge caught 236 mm, the most in a daily record that goes back to 1964, as an atmospheric river crossed southern British Columbia. November 2021 brought about 1,100 mm, nearly as much as Qualicum Beach, on the sheltered coast, gets in an average year.",
+     "The extremes are larger than the averages suggest. On 18 October 2024 the gauge caught 236 mm, the most in a daily record that goes back to 1964, as an atmospheric river crossed southern British Columbia. November 2021 brought about 1,100 mm. That is nearly as much as the grid gives Qualicum Beach, on the sheltered coast, in an average year, and more than the 790 mm or so that the airport there measures.",
      "Then it can stop. July averages about 63 mm, but the station recorded only 3 mm in July 2010 and 4 mm in July 2013. The District draws on wells in the Lost Shoe Creek aquifer, and it moved to Stage 2 restrictions on 8 July 2025. It describes its raw sources as high in iron, manganese and turbidity, and has taken a treatment upgrade to construction. Ask the District what stage that work has reached."
     ]
    },
@@ -988,6 +988,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Ucluelet | 7b | 7b | 78 | 75",
     "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1], profile.deepSections[1]",
+    "claim": "Qualicum Beach airport averages about 790 mm a year, 2007–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: sum of monthly means 792 mm",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1152,6 +1160,18 @@
     "was": "about three-quarters of Qualicum Beach’s 825 on the sheltered side of the island",
     "now": "about three-quarters of the total at Qualicum Beach on the sheltered side of the island",
     "why": "The detached 825 was not rescaled by the unit converter."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1,118 mm of rain a year and July afternoons near 24 °C, but about 65 frost nights",
+    "now": "about 1,118 mm of rain a year in the grid record, or about 790 mm at the town’s airport, and July afternoons near 24 °C, but about 65 frost nights",
+    "why": "Qualicum Beach’s rain is rated low in confidence: the grid’s 1,118 mm is not corrected, and the town’s airport measured about 790 mm a year in 2007–2025."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "November 2021 brought about 1,100 mm, nearly as much as Qualicum Beach, on the sheltered coast, gets in an average year.",
+    "now": "November 2021 brought about 1,100 mm. That is nearly as much as the grid gives Qualicum Beach, on the sheltered coast, in an average year, and more than the 790 mm or so that the airport there measures.",
+    "why": "Qualicum Beach’s rain is rated low in confidence: the grid’s 1,118 mm is not corrected, and the town’s airport measured about 790 mm a year in 2007–2025."
    }
   ],
   "removed": [

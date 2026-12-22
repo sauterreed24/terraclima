@@ -26,8 +26,8 @@
    "orographic-lift"
   ],
   "summaryShort": "A nearly frost-free highland town on a reservoir west of Mexico City, with warm dry winters, four months of heavy rain, and water that a distant capital also drinks.",
-  "summaryImmersive": "From June to September the clouds build over the pine ridges and about 780 mm of rain falls on Valle de Bravo, nearly four-fifths of the year’s supply. The other eight months are mostly bright and dry, and the longest dry spell averages about 87 days. At about 1,820 m the heat is limited: May, the warmest month, averages about 29 °C by day and 12 °C by night, while January nights stay near 7 °C and frost is rare. The lake below the town is a reservoir finished in 1947. It feeds the Cutzamala System, which pumps water to Mexico City, and in April 2024 it was down to about 26% of capacity before later rains refilled it. Tourism is the main employer. About a third of the town’s dwellings were counted as temporary-use homes in 2020, and fire reached the forest at the edge of Avándaro in May 2024.",
-  "whyDistinct": "Height and water both leave a mark here. The town sits about 850 m lower than Toluca, 51 km to the east-northeast, so its summer afternoons run about 4.5 °C warmer and its winter nights about 6 °C warmer, with almost no frost. The reservoir’s influence is local: on days when both stations reported between 1969 and 1976, the one at the dam had afternoons about 2.3 °C cooler and nights about 3.3 °C warmer than the one in town. Rain grows toward the ridges: Amanalco, 13 km to the east-northeast and about 500 m higher, collected about a third more than the dam in 1961–1990 records.",
+  "summaryImmersive": "From June to September the clouds build over the pine ridges and about 780 mm of rain falls on Valle de Bravo, nearly four-fifths of the year’s supply. The other eight months are mostly bright and dry, and the longest dry spell averages about 87 days. At about 1,820 m the heat is limited: May, the warmest month, averages about 29 °C by day and 15 °C by night, while January nights near the lake average about 10 °C and frost is rare. The lake below the town is a reservoir finished in 1947. It feeds the Cutzamala System, which pumps water to Mexico City, and in April 2024 it was down to about 26% of capacity before later rains refilled it. Tourism is the main employer. About a third of the town’s dwellings were counted as temporary-use homes in 2020, and fire reached the forest at the edge of Avándaro in May 2024.",
+  "whyDistinct": "Height and water both leave a mark here. The town sits about 850 m lower than Toluca, 51 km to the east-northeast, so its summer afternoons run about 3 °C warmer and its winter nights about 9 °C warmer, with almost no frost. The reservoir’s influence is local: on days when both stations reported between 1969 and 1976, the one at the dam had afternoons about 2.3 °C cooler and nights about 3.3 °C warmer than the one in town. Rain grows toward the ridges: Amanalco, 13 km to the east-northeast and about 500 m higher, collected about a third more than the dam in 1961–1990 records.",
   "climate": {
    "tempHighC": [
     21.5,
@@ -101,7 +101,7 @@
    ],
    "annualPrecipMm": 1045,
    "frostFreeDays": 340,
-   "hardinessZone": "10b equiv.",
+   "hardinessZone": "11a equiv.",
    "diurnalSummerC": 11,
    "diurnalWinterC": 15
   },
@@ -134,9 +134,9 @@
     "Lawns and thirsty beds through a dry spell that averages about 87 days",
     "Steep plots, where summer rain strips bare soil"
    ],
-   "orchard": "The frost record would allow avocado and other tender fruit: the grid counts under one frost night a year, and its coldest night of an average year is about 3.6 °C. The limits are slope, and stored water for the dry months from November to April.",
-   "hardinessZone": "10b equiv.",
-   "homeGarden": "Heat accumulates steadily, about 3,050 growing degree days a year (base 10 °C), so maize, beans, tomatoes and onions can be timed to the June rains. Beds planted from November to April need irrigation; check the legal source of a property’s water before planning a garden around it."
+   "orchard": "The frost record would allow avocado and other tender fruit: it counts under one frost night a year, and its coldest night of an average year (1991–2020) is about 6 °C. That describes the lake shore; the old station in town touched 0 °C in the 1960s, so a plot away from the water needs more care. The limits are slope, and stored water for the dry months from November to April.",
+   "hardinessZone": "11a equiv.",
+   "homeGarden": "Heat accumulates steadily, about 3,270 growing degree days a year (base 10 °C), so maize, beans, tomatoes and onions can be timed to the June rains. Beds planted from November to April need irrigation; check the legal source of a property’s water before planning a garden around it."
   },
   "risks": {
    "wildfire": {
@@ -157,12 +157,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "May afternoons average about 29 °C and fewer than one day a year passes 35 °C in the grid record. The highest readings at the dam station are about 36 °C, on 31 May 1980 and 9 May 2024."
+    "note": "April and May afternoons average about 29 °C, and about one day a year reaches 35 °C in the climate record. The highest readings at the dam station are about 36 °C, on 31 May 1980 and 9 May 2024."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 3.6 °C in the grid record, and the dam station has not logged a freeze since its record began in 1969. It read 2 °C on 6 December 1970 and 1 °C on 19 December 2019, though that last reading is doubtful, 10 °C below the night before."
+    "note": "The coldest night of an average year is about 6 °C in the 1991–2020 record, and the dam station has not logged a freeze since its record began in 1969. It read 2 °C on 6 December 1970 and 1 °C on 19 December 2019, though that last reading is doubtful, 10 °C below the night before."
    },
    "smoke": {
     "level": "moderate",
@@ -188,15 +188,15 @@
   "localContrast": [
    {
     "radiusKm": 51,
-    "summerHighDeltaC": 4.5,
-    "note": "vs Toluca, 51 km east-northeast on the high plateau: Valle de Bravo is about 850 m lower, and its June–August afternoons average about 26 °C against about 21.5 °C there."
+    "summerHighDeltaC": 3,
+    "note": "vs Toluca, 51 km east-northeast on the high plateau: Valle de Bravo is about 850 m lower, and its June–August afternoons average about 24.5 °C against about 21.5 °C there."
    }
   ],
   "nearbyContrasts": [
    {
     "placeId": "toluca-mx",
     "label": "Toluca",
-    "note": "51 km east-northeast at about 2,670 m: winter nights average about 1 °C against 7 °C here, and the record counts about 31 frost nights a year against fewer than one. It is drier too, with about 824 mm of rain against 1,001 mm."
+    "note": "51 km east-northeast at about 2,670 m: winter nights average about 1 °C against 10 °C here, and its city station counts about 55 frost nights a year against fewer than one in the record here. It is drier too, with about 824 mm of rain against 1,001 mm."
    },
    {
     "label": "Amanalco",
@@ -319,12 +319,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm days and cool nights nearly all year. Afternoons average from about 24 °C in December to 29 °C in May, nights from about 7 °C to 13 °C, and the air turns from dry in April, with humidity near 50%, to wet and green by late June.",
+  "feel": "Warm days and cool nights nearly all year. Afternoons average from about 23.5 °C in January to 29 °C in April and May, nights from about 10 °C to 15 °C, and the air turns from dry in April, with humidity near 45%, to wet and green by late June.",
   "seasons": {
-   "winter": "Afternoons near 25 °C and nights near 7 °C, a daily swing of about 17 °C, under mostly dry skies: December to February brings about 22 mm of rain in all. Monarchs hang in the firs above the valley, and flying season gets going.",
+   "winter": "Afternoons near 24 °C and nights near 10 °C, a daily swing of about 14 °C, under mostly dry skies: December to February brings about 22 mm of rain in all. Monarchs hang in the firs above the valley, and flying season gets going.",
    "spring": "The hot, dry end of the year. Afternoons average about 29 °C, April brings only about 15 mm of rain, and the forest is at its most flammable, as the fires of May 2024 showed, until storms return late in May.",
-   "summer": "Rain takes over: about 582 mm falls from June to August. Clouds hold afternoons near 26 °C and nights near 13 °C, the slopes turn green, and streams run down to the lake.",
-   "autumn": "September is as wet as any month, with about 199 mm, then October falls to about 91 mm and November to about 22 mm. Afternoons stay near 25 °C, and after strong rains the lake can be close to full."
+   "summer": "Rain takes over: about 582 mm falls from June to August. Clouds hold afternoons near 24.5 °C and nights near 14.5 °C, the slopes turn green, and streams run down to the lake.",
+   "autumn": "September is as wet as any month, with about 199 mm, then October falls to about 91 mm and November to about 22 mm. Afternoons stay near 24 °C, and after strong rains the lake can be close to full."
   },
   "travelerFit": "Visitors come, about two hours’ drive from Mexico City, for sailing, paragliding, forest walks and the monarch sanctuary at Piedra Herrada; New Year and Semana Santa crowds call for booking well ahead.",
   "residentFit": "It suits people who can work around tourism’s calendar, want a mild climate with very little frost, and will check water supply, slope and fire exposure lot by lot before they buy or build.",
@@ -335,7 +335,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures are the grid’s own. Confidence rated moderate.",
+    "note": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures corrected to SMN 15165 up to 2012 and to the dam station after it. Confidence rated moderate.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -347,7 +347,7 @@
    {
     "label": "NOAA NCEI GHCN-Daily — Valle de Bravo town station, MXN00015165",
     "kind": "noaa",
-    "note": "Daily records 1961–1976; compared with the dam station on shared days, 1969–1976.",
+    "note": "Daily records 1961–1976, before the lake-like readings that SMN files under this station from 2001; compared with the dam station on shared days, 1969–1976.",
     "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00015165.csv"
    },
    {
@@ -483,17 +483,23 @@
     "kind": "smn",
     "note": "Daily readings from 1969 to 2025 with gaps, none in 2010–2013; source of the figures since 2009 and the latest extremes.",
     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 15165 Valle del Bravo",
+    "kind": "smn",
+    "note": "Daily readings 1961–1976 and 2001–2014, with gaps; those of 2009 and 2014 repeat the dam station’s.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15165.txt"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Rain is corrected from 2013, month by month, to the station at the dam (SMN 15130), about 4 km away, because the grid turned falsely dry that year; before then it agreed with the town station within 5%. An earlier version of this profile gave about 830 mm a year; the corrected figure is about 1,001 mm. Temperatures are not corrected, so overall confidence is moderate. By day the record is close to the dam station, about 26 °C in June–August in both, counting the station’s years on file since 2009. By night the grid is cooler: about 13 °C against 14.5 °C in summer and 7 °C against 10 °C in winter. The corrected rain sits a little above the dam’s own average, about 937 mm in its 11 complete years since 2009, while INEGI maps 1,100–1,300 mm across the higher municipality. Humidity comes from Morelia, about 124 km away, and is a rough guide. The two stations differ in site as well as distance from water, so the lake effect is an inference. Köppen Cwb is computed from the grid: May averages about 20.9 °C, roughly 1 °C under the Cwa limit. Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 6 °C since 2009. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Rain is corrected from 2013, month by month, to the station at the dam (SMN 15130), about 4 km away, because the grid turned falsely dry that year; before then it agreed with the town station within 5%. An earlier version of this profile gave about 830 mm a year; the corrected figure is about 1,001 mm. Temperatures are corrected too: to the station filed under the town’s name (SMN 15165) up to 2012 and to the dam station after it. The grid’s summer afternoons turned about 2 °C too warm in 2013, as at fifteen stations within 30 km, and its nights were colder than the lake’s throughout. Read the temperatures as those of the shore. SMN’s daily files hold the same readings for both stations in 2009 and 2014, so the later town figures may have been taken at the dam, while the town’s own readings of 1961–1976 gave winter nights near 6 °C, about 4 °C colder than the record shown. Overall confidence is moderate for these reasons. The corrected rain sits a little above the dam’s own average, about 937 mm in its 11 complete years since 2009, while INEGI maps 1,100–1,300 mm across the higher municipality. Humidity comes from Morelia, about 124 km away, and is a rough guide. The two stations differ in site as well as distance from water, so the lake effect is an inference. Köppen Cwb is computed from the corrected record: May averages about 21.95 °C, just under the 22 °C where Cwa begins. Hardiness 11a is an estimate for the shore, from an average coldest night of about 6 °C in the record (1991–2020) and at the dam since 2009; the old town station’s few complete years averaged about 1.5 °C, which would be 10a. NCEI lists both stations near 1,945 m with coordinates rounded to the minute, so their exact sites are uncertain. Reservoir levels, fire areas, the 2010 slide, the private ponds and the El Molino flood rest on search results, and the flood’s date was not found. The state employees’ hospital is also known only from an undated search result.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for Valle de Bravo is used here. The grid shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, but it is not corrected for temperature here and turned falsely warm at Toluca, so part of that may not be real. Rain has changed little. More heat would dry the forests sooner before the rains and leave the reservoir less margin in a bad year.",
+   "outlook2050": "No downscaled projection for Valle de Bravo is used here. The corrected record shows June–August afternoons in 1996–2025 only about 0.2 °C warmer than in 1991–2020, and rain little changed. More heat would dry the forests sooner before the rains and leave the reservoir less margin in a bad year.",
    "outlook2100": "Scientists cited for the nearby monarch reserve are concerned that its oyamel fir habitat could shrink or disappear by the end of the century, mainly because of climate change. In the reserve the fir grows between about 2,400 m and 3,600 m, and the butterflies cluster on it through the winter.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the grid record, which is not corrected for temperature here; treat the rise as uncertain."
+     "note": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 in the corrected record. The dam station points the same way over a longer span: about 23.6 °C in 1969–1989 and 25.7 °C since 2009, with years missing between and no check that its site stayed the same."
     },
     {
      "variable": "Annual rainfall",
@@ -513,16 +519,16 @@
     "id": "two-stations-one-lake",
     "title": "What the lake does to the air",
     "paragraphs": [
-     "Two weather stations show how local the lake’s influence is. One stood in town from 1961 to 1976; the other, at the dam, has reported since 1969, with gaps. On the days when both have readings, the dam’s afternoons averaged about 2.3 °C cooler and its nights about 3.3 °C warmer. That makes the daily swing about 5.7 °C narrower at the dam.",
+     "Two weather stations show how local the lake’s influence is. One stood in town in the 1960s and 1970s; the other, at the dam, has reported since 1969, with gaps. On the days between 1969 and 1976 when both have readings, the dam’s afternoons averaged about 2.3 °C cooler and its nights about 3.3 °C warmer. That makes the daily swing about 5.7 °C narrower at the dam.",
      "Water warms and cools slowly, so a site beside it should show this pattern. The two stations may also have differed in slope, shade and exposure, which means the whole gap cannot be credited to the lake. The practical reading is that a house by the shore and one in a hollow up the hill can have quite different January nights.",
-     "Height does the rest. Toluca, about 850 m higher, averages winter nights of about 1 °C against about 7 °C here, and about 31 frost nights a year against fewer than one. The dam station has not recorded a freeze since its record began in 1969; the town station touched 0 °C on a few mornings in the 1960s."
+     "Height does the rest. Toluca, about 850 m higher, averages winter nights of about 1 °C against about 10 °C by the lake here, and its city station counts about 55 frost nights a year. The climate record here has fewer than one. The dam station has not recorded a freeze since its record began in 1969; the town station touched 0 °C on a few mornings in the 1960s."
     ]
    },
    {
     "id": "rain-on-the-ridges",
     "title": "Four wet months, eight dry ones",
     "paragraphs": [
-     "June, July, August and September each bring between about 190 and 200 mm, together nearly four-fifths of an annual total of about 1,001 mm. December averages about 4 mm. The change is quick: May has about 59 mm and June about 191 mm, and cloud then trims afternoons from about 29 °C to about 26 °C by July.",
+     "June, July, August and September each bring between about 190 and 200 mm, together nearly four-fifths of an annual total of about 1,001 mm. December averages about 4 mm. The change is quick: May has about 59 mm and June about 191 mm, and cloud then trims afternoons from about 29 °C to about 24 °C by July.",
      "The ground rises toward Amanalco, and so does the rain. In 1961–1990 records the Amanalco station averaged about 1,180 mm a year against about 870 mm at the dam, 13 km or so away and lower down. INEGI maps 1,100–1,300 mm for the municipality, whose land reaches 3,100 m, so the lakeside town is on the drier side of its own catchment.",
      "Dry-season storms are the exception to plan for. On 3 and 4 February 2010 the dam station recorded 78 mm and 68 mm, about three times the average for the five months from December to April together. The same spell brought deadly slides near Temascaltepec and, about 50 km to the north-northwest, in Angangueo."
     ]
@@ -564,42 +570,42 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "June–September rain about 780 mm, near four-fifths of about 1,001 mm; dry spell about 87 days; May 29 °C / 12 °C; January nights near 7 °C",
+    "claim": "June–September rain about 780 mm, near four-fifths of about 1,001 mm; dry spell about 87 days; May 29 °C / 15 °C; January nights near 10 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June 190.5, July 192.4, August 198.9, September 199; annual precipMm 1000.5; longestDrySpellDays 87.3; May highC 29.4, lowC 12.4; January lowC 7.1",
+    "quote": "June 190.5, July 192.4, August 198.9, September 199; annual precipMm 1000.5; longestDrySpellDays 87.3; May highC 29, lowC 14.9; January lowC 9.9",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Seasonal means: winter 25/7 °C and 22 mm, spring 29 °C, summer 26/13 °C and 582 mm, autumn 25 °C",
+    "claim": "Seasonal means: winter 24/10 °C and 22 mm, spring 29 °C, summer 24.5/14.5 °C and 582 mm, autumn 24 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 24.7, meanLowC 7.4, precipMm 22.1; spring meanHighC 28.7; summer meanHighC 26, meanLowC 13.1, precipMm 581.8; autumn meanHighC 24.9",
+    "quote": "winter meanHighC 24.2, meanLowC 10, precipMm 22.1; spring meanHighC 28.6; summer meanHighC 24.5, meanLowC 14.5, precipMm 581.8; autumn meanHighC 23.8",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "Fewer than one day a year passes 35 °C; under one frost night; coldest night 3.6 °C; wettest five days 97 mm; 3,050 growing degree days",
+    "claim": "About one day a year reaches 35 °C; under one frost night; coldest night about 6 °C (1991–2020); wettest five days 97 mm; 3,270 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 0.7; frostDays 0.3; coldestNightOfAnAverageYearC 3.6; wettest5DayMm 96.5; growingDegreeDaysBase10C 3052",
+    "quote": "daysAbove35C 1; frostDays 0.2; coldestNightOfAnAverageYearC 6.2; wettest5DayMm 96.5; growingDegreeDaysBase10C 3269",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "1996–2025 against 1991–2020: summer afternoons 0.4 °C warmer, rain about 4% lower",
+    "claim": "1996–2025 against 1991–2020: summer afternoons 0.2 °C warmer, rain about 4% lower",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4; annualPrecipDeltaPct -4.3",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2; annualPrecipDeltaPct -4.3",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts.0.note",
-    "claim": "Toluca: winter nights about 1 °C, about 31 frost nights, about 824 mm, summer afternoons about 21.5 °C",
+    "claim": "Toluca: winter nights about 1 °C, about 824 mm, summer afternoons about 21.5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "toluca-mx winter meanLowC 1; frostDays 31; annual precipMm 824.2; summer meanHighC 21.5",
+    "quote": "toluca-mx winter meanLowC 1; annual precipMm 824.2; summer meanHighC 21.5",
     "via": "datasheet"
    },
    {
@@ -872,6 +878,30 @@
     "verdict": "supported",
     "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt",
     "quote": "2019-12-19 0 … 24 1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0], profile.deepSections[0]",
+    "claim": "Toluca’s Nueva Oxtotitlán station has about 55 frost nights a year (counted from the daily minimums, 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15211.txt",
+    "quote": "NOMBRE : NUEVA OXTOTITLAN MUNICIPIO : TOLUCA",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "SMN’s files for stations 15165 and 15130 hold the same readings in 2009 and 2014 (compared day by day: 333 of 334 and 243 of 243 days); town winter nights averaged about 5.8 °C in 1961–1976",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15165.txt",
+    "quote": "2009-01-01 0 2.56 25 9.5 (the same line in dia15130.txt)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "Dam station June–August afternoons averaged about 23.6 °C in 1969–1989 and 25.7 °C in 2009–2025 (computed from the daily file; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/mex/dia15130.txt",
+    "quote": "NOMBRE : PRESA VALLE DEL BRAVO (CFE) MUNICIPIO : VALLE DE BRAVO",
     "via": "opened"
    }
   ],
@@ -1271,6 +1301,174 @@
     "was": "Only the NCEI copy of the dam station, 1969–2012, was cited.",
     "now": "SMN daily file for station 15130 added.",
     "why": "The dam station’s SMN daily file runs to 2025; the text used a copy that stops in 2012, although rain is now corrected to this station’s readings from 2013 on."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and the record counts about 31 frost nights a year against fewer than one",
+    "now": "and its city station counts about 55 frost nights a year against fewer than one in the record here",
+    "why": "The climate record understates frost at Toluca; the city station it is corrected to (SMN 15211) counts about 55 frost nights a year, as Toluca’s own profile says."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "and about 31 frost nights a year against fewer than one.",
+    "now": "and its city station counts about 55 frost nights a year. The climate record here has fewer than one.",
+    "why": "The climate record understates frost at Toluca; the city station it is corrected to (SMN 15211) counts about 55 frost nights a year, as Toluca’s own profile says."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "May, the warmest month, averages about 29 °C by day and 12 °C by night, while January nights stay near 7 °C and frost is rare.",
+    "now": "May, the warmest month, averages about 29 °C by day and 15 °C by night, while January nights near the lake average about 10 °C and frost is rare.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "its summer afternoons run about 4.5 °C warmer and its winter nights about 6 °C warmer, with almost no frost",
+    "now": "its summer afternoons run about 3 °C warmer and its winter nights about 9 °C warmer, with almost no frost",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10b equiv.",
+    "now": "11a equiv.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10b equiv.",
+    "now": "11a equiv.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "the grid counts under one frost night a year, and its coldest night of an average year is about 3.6 °C.",
+    "now": "it counts under one frost night a year, and its coldest night of an average year (1991–2020) is about 6 °C. That describes the lake shore; the old station in town touched 0 °C in the 1960s, so a plot away from the water needs more care.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 3,050 growing degree days",
+    "now": "about 3,270 growing degree days",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "May afternoons average about 29 °C and fewer than one day a year passes 35 °C in the grid record.",
+    "now": "April and May afternoons average about 29 °C, and about one day a year reaches 35 °C in the climate record.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 3.6 °C in the grid record, and the dam station",
+    "now": "The coldest night of an average year is about 6 °C in the 1991–2020 record, and the dam station",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.localContrast[0].note",
+    "was": "its June–August afternoons average about 26 °C against",
+    "now": "its June–August afternoons average about 24.5 °C against",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "winter nights average about 1 °C against 7 °C here",
+    "now": "winter nights average about 1 °C against 10 °C here",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons average from about 24 °C in December to 29 °C in May, nights from about 7 °C to 13 °C, and the air turns from dry in April, with humidity near 50%, to wet",
+    "now": "Afternoons average from about 23.5 °C in January to 29 °C in April and May, nights from about 10 °C to 15 °C, and the air turns from dry in April, with humidity near 45%, to wet",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 25 °C and nights near 7 °C, a daily swing of about 17 °C,",
+    "now": "Afternoons near 24 °C and nights near 10 °C, a daily swing of about 14 °C,",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Clouds hold afternoons near 26 °C and nights near 13 °C",
+    "now": "Clouds hold afternoons near 24.5 °C and nights near 14.5 °C",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons stay near 25 °C, and",
+    "now": "Afternoons stay near 24 °C, and",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures are the grid’s own.",
+    "now": "Rain corrected from 2013 to the dam station, SMN 15130, about 4 km away; temperatures corrected to SMN 15165 up to 2012 and to the dam station after it.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.citations[2].note",
+    "was": "Daily records 1961–1976; compared",
+    "now": "Daily records 1961–1976, before the lake-like readings that SMN files under this station from 2001; compared",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.citations",
+    "was": "The SMN file of station 15165 was not cited.",
+    "now": "SMN daily file for station 15165 added.",
+    "why": "The temperature record is now corrected to it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures are not corrected, so overall confidence is moderate. By day the record is close to the dam station, about 26 °C in June–August in both, counting the station’s years on file since 2009. By night the grid is cooler: about 13 °C against 14.5 °C in summer and 7 °C against 10 °C in winter.",
+    "now": "Temperatures are corrected too: to the station filed under the town’s name (SMN 15165) up to 2012 and to the dam station after it. The grid’s summer afternoons turned about 2 °C too warm in 2013, as at fifteen stations within 30 km, and its nights were colder than the lake’s throughout. Read the temperatures as those of the shore. SMN’s daily files hold the same readings for both stations in 2009 and 2014, so the later town figures may have been taken at the dam, while the town’s own readings of 1961–1976 gave winter nights near 6 °C, about 4 °C colder than the record shown. Overall confidence is moderate for these reasons.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "May averages about 20.9 °C, roughly 1 °C under the Cwa limit. Hardiness 10b is an estimate from the grid’s 3.6 °C average coldest night; the old town station’s few complete years averaged about 1.5 °C, on the 10a side of the line, and the dam’s about 6 °C since 2009.",
+    "now": "May averages about 21.9 °C, just under the 22 °C where Cwa begins. Hardiness 11a is an estimate for the shore, from an average coldest night of about 6 °C in the record (1991–2020) and at the dam since 2009; the old town station’s few complete years averaged about 1.5 °C, which would be 10a.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The grid shows June–August afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020, but it is not corrected for temperature here and turned falsely warm at Toluca, so part of that may not be real. Rain has changed little.",
+    "now": "The corrected record shows June–August afternoons in 1996–2025 only about 0.2 °C warmer than in 1991–2020, and rain little changed.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "ran about 0.4 °C warmer than in 1991–2020 in the grid record, which is not corrected for temperature here; treat the rise as uncertain.",
+    "now": "ran about 0.2 °C warmer than in 1991–2020 in the corrected record. The dam station points the same way over a longer span: about 23.6 °C in 1969–1989 and 25.7 °C since 2009, with years missing between and no check that its site stayed the same.",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "One stood in town from 1961 to 1976; the other, at the dam, has reported since 1969, with gaps. On the days when both have readings, the dam’s",
+    "now": "One stood in town in the 1960s and 1970s; the other, at the dam, has reported since 1969, with gaps. On the days between 1969 and 1976 when both have readings, the dam’s",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "averages winter nights of about 1 °C against about 7 °C here, and its city station",
+    "now": "averages winter nights of about 1 °C against about 10 °C by the lake here, and its city station",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "trims afternoons from about 29 °C to about 26 °C by July",
+    "now": "trims afternoons from about 29 °C to about 24 °C by July",
+    "why": "Temperatures in the climate record are now corrected to the lake’s stations (SMN 15165 to 2012, 15130 from 2013); the grid’s nights were too cold and its summer afternoons after 2012 about 2 °C too warm."
+   },
+   {
+    "field": "place.localContrast[0].summerHighDeltaC",
+    "was": "4.5",
+    "now": "3.0",
+    "why": "The contrast chart still showed 4.5 °C, from before both records were corrected. The June–August afternoons are now 24.5 °C here and 21.5 °C at Toluca, as the note beside it says."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "May averages about 21.9 °C, just under",
+    "now": "May averages about 21.95 °C, just under",
+    "why": "The record’s May afternoon and night means, 29.0 and 14.9 °C, average 21.95 °C."
    }
   ],
   "removed": [

@@ -3,7 +3,7 @@
  */
 
 import type { Monthly12 } from "../../../src/types";
-import type { ClimatePeriodId, ClimatePeriodNormals } from "../../../src/lib/climate-v2/contracts";
+import type { ClimatePeriodId, ClimatePeriodNormals, ClimateRecentShift } from "../../../src/lib/climate-v2/contracts";
 import { PERIOD_LABELS } from "../../../src/lib/climate-v2/contracts";
 import { assertExactly365, daymetYdayToMonthIndex } from "./calendar";
 import type { DaymetDailyRow } from "./daymet-parse";
@@ -271,7 +271,8 @@ export function aggregateDaymetPeriod(
 export function recentShiftReceipt(
   recent: ClimatePeriodNormals,
   wmo: ClimatePeriodNormals,
-): { jjaHighDeltaC: number; janLowDeltaC: number; annualPrecipDeltaPct: number } {
+  withheld: readonly string[] = [],
+): ClimateRecentShift {
   const jja = (a: Monthly12) => (a[5]! + a[6]! + a[7]!) / 3;
   const janLow = (a: Monthly12) => a[0]!;
   const jjaHighDeltaC = round1(jja(recent.tempHighC) - jja(wmo.tempHighC));
@@ -279,5 +280,10 @@ export function recentShiftReceipt(
   const base = wmo.annualPrecipMm;
   const annualPrecipDeltaPct =
     base > 0 ? round1(((recent.annualPrecipMm - base) / base) * 100) : 0;
-  return { jjaHighDeltaC, janLowDeltaC, annualPrecipDeltaPct };
+  const shift: ClimateRecentShift = { jjaHighDeltaC, janLowDeltaC, annualPrecipDeltaPct };
+  for (const field of withheld) {
+    if (!(field in shift)) throw new Error(`shiftWithheld: unknown field ${field}`);
+    shift[field as keyof ClimateRecentShift] = null;
+  }
+  return shift;
 }

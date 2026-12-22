@@ -210,7 +210,7 @@
    {
     "placeId": "xalapa-mx",
     "label": "Xalapa",
-    "note": "About 80 km north-northeast, another wet city on slopes that face the Gulf, at an elevation of about 1,427 m. Its climate record gives about 1,763 mm a year, close to Orizaba’s 1,788 mm, though Orizaba’s own gauge reads higher. January nights there are cooler, near 8 °C."
+    "note": "About 80 km north-northeast, another wet city on slopes that face the Gulf, at an elevation of about 1,427 m. Its climate record gives about 1,759 mm a year, close to Orizaba’s 1,788 mm, though Orizaba’s own gauge reads higher. January nights there are cooler, near 8 °C."
    },
    {
     "label": "Fortín de las Flores",
@@ -1132,6 +1132,12 @@
     "was": "is probably still well too low",
     "now": "is probably still much too low",
     "why": "Clumsy wording."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 1,763 mm",
+    "now": "about 1,759 mm",
+    "why": "Xalapa’s rain record was corrected again in December 2026."
    }
   ],
   "removed": [

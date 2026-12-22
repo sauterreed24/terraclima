@@ -25,7 +25,7 @@
    "orographic-lift"
   ],
   "summaryShort": "A spring-fed wine town a little over 1,500 m up in the Coahuila desert, with hot dry afternoons, cooler nights and water that can no longer be taken for granted.",
-  "summaryImmersive": "Below the sierras of southern Coahuila, springs turned a strip of desert into vineyards and orchards. Casa Madero traces its start to Lorenzo García’s land grant of 1597 and is described as the oldest winery in the Americas. The town is high enough to take the edge off the heat: June afternoons average about 32 °C and nights about 17 °C in the record, while the plain to the north is hotter and drier. Rain is scarce, about 327 mm a year, most of it from June to October. Everything green therefore rests on springs and wells, and those have limits. Two fish known from the Parras springs and valley are extinct, and a 2025 proposal in the federal Chamber of Deputies called the aquifers that supply the area overexploited.",
+  "summaryImmersive": "Below the sierras of southern Coahuila, springs turned a strip of desert into vineyards and orchards. Casa Madero traces its start to Lorenzo García’s land grant of 1597 and is described as the oldest winery in the Americas. The town is high enough to take the edge off the heat: June afternoons average about 33 °C and nights about 18 °C, while the plain to the north is hotter and drier. Rain is scarce, about 327 mm a year, most of it from June to October. Everything green therefore rests on springs and wells, and those have limits. Two fish known from the Parras springs and valley are extinct, and a 2025 proposal in the federal Chamber of Deputies called the aquifers that supply the area overexploited.",
   "whyDistinct": "Two mountain systems, the Sierra Madre Occidental and the Sierra Madre Oriental, keep most Pacific and Gulf moisture out of this desert. Parras sits where the plain meets the mountains, and that edge matters. Its station at 1,500 m averages 323.5 mm of rain a year, against 185.5 mm at Las Nieves, about 36 km north-north-east at 1,140 m, and its June afternoons are about 2.5 °C cooler (all 1991–2020). The likely reason is that air rising against the sierra cools and drops more rain, which is an inference from the two gauges rather than a measured cause. Mountain springs add what the sky does not, and the drop in temperature at night suits wine grapes.",
   "climate": {
    "tempHighC": [
@@ -116,7 +116,7 @@
     "Citrus and other tender trees in a freeze like that of February 2011"
    ],
    "orchard": "Grapes and nuts are the main perennial crops people come to see. Warm days, cooler nights and low humidity limit insect and fungus damage to the vines, and harvest runs through August and September. Water is the weak point: growers of nuez, taken here to be pecan, blamed a poor crop on heat, dry wells and falling well levels, according to an undated Vanguardia report.",
-   "homeGarden": "The gridded record gives about 312 frost-free days and roughly 3,411 growing degree days (base 10 °C), so tomatoes, chiles and squash have ample time if they are watered. Station evaporation averages about 2,009 mm a year, six times the rain (1991–2020), so mulch and shade pay. The hardiness zone is an estimate from average winter lows, not an official rating."
+   "homeGarden": "The climate record gives about 355 frost-free days, the town station’s own log nearer 313, and there are roughly 3,770 growing degree days (base 10 °C), so tomatoes, chiles and squash have ample time if they are watered. Station evaporation averages about 2,009 mm a year, six times the rain (1991–2020), so mulch and shade pay. The hardiness zone is an estimate from the station’s coldest nights, not an official rating."
   },
   "risks": {
    "wildfire": {
@@ -137,12 +137,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "The grid averages about 11 days a year above 35 °C. The station’s daily file gives about 16 in 1991–2020 and swings widely, with 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025; its record is 44 °C, on 1 July 1992."
+    "note": "The climate record averages about 17 days a year at 35 °C or more. The station’s daily file gives about 16 a year above 35 °C in 1991–2020, about 30 if days of exactly 35 °C are counted, and swings widely, with 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025; its record is 44 °C, on 1 July 1992."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "Frost comes on about eight nights a year and the grid’s coldest night of an average year is about −2.5 °C. Rare outbreaks go much lower: the station fell to −12 °C on 5 February 2011, after −10 °C the morning before."
+    "note": "The climate record counts about two frost nights a year, but the town station reads 0 °C or lower on about eight, and its coldest night of an average year is about −3.5 °C. Rare outbreaks go much lower: the station fell to −12 °C on 5 February 2011, after −10 °C the morning before."
    },
    "smoke": {
     "level": "low",
@@ -214,12 +214,12 @@
    {
     "placeId": "saltillo-mx",
     "label": "Saltillo",
-    "note": "The state capital, about 118 km east at about 1,600 m, has slightly cooler summers: afternoons average about 30 °C and only about four days a year pass 35 °C, against about 11 in Parras. Rain is almost level, about 335 mm a year in Saltillo and 327 mm in Parras."
+    "note": "The state capital, about 118 km east at about 1,600 m, has slightly cooler summers: afternoons average about 30 °C and only about five days a year reach 35 °C, against about 17 in Parras. Rain is almost level, about 332 mm a year in Saltillo and 327 mm in Parras."
    },
    {
     "placeId": "cuatrocienegas-mx",
     "label": "Cuatro Ciénegas Basin",
-    "note": "Another desert oasis, about 172 km north and roughly 780 m lower. Summer afternoons average about 35 °C, about 80 days a year pass 35 °C and about 135 nights stay above 20 °C, against about two such nights in Parras."
+    "note": "Another desert oasis, about 172 km north and roughly 780 m lower. Summer afternoons average about 35 °C, about 80 days a year pass 35 °C and about 135 nights stay above 20 °C, against about eight such nights in Parras."
    },
    {
     "label": "San Pedro, Comarca Lagunera",
@@ -298,12 +298,12 @@
   ]
  },
  "experience": {
-  "feel": "The light is hard and the air is dry, with the shade of irrigated trees set against bare sierra. June afternoons average about 32 °C and nights about 17 °C, and about 327 mm of rain falls in an average year. Step outside the watered ground and you are back in desert scrub.",
+  "feel": "The light is hard and the air is dry, with the shade of irrigated trees set against bare sierra. June afternoons average about 33 °C and nights about 18 °C, and about 327 mm of rain falls in an average year. Step outside the watered ground and you are back in desert scrub.",
   "seasons": {
-   "winter": "Mild afternoons near 21 °C and nights near 5 °C, with little rain: about 25 mm in three months. Frost comes on a few clear mornings, and a rare northern outbreak can drive the town far below zero, as in February 2011.",
-   "spring": "Dry and quickly hot. Afternoons climb from about 26 °C in March to 32 °C in May, before the rains, and April brings only about 10 mm. In the station’s fuller years between 1991 and 2020 no frost came after the end of March.",
-   "summer": "June is the hottest month at about 32 °C, then cloud and storms trim the afternoons to about 31 °C. Nights settle near 17 °C. June to August brings about 150 mm of rain, often in short bursts, and the grape harvest starts in August.",
-   "autumn": "September is the wettest month, about 72 mm, and the harvest is still under way. Rain fades through October, and by November afternoons are near 24 °C and nights near 8 °C, with the first frosts possible late in the season."
+   "winter": "Mild afternoons near 22 °C and nights near 7 °C, with little rain: about 25 mm in three months. Frost comes on a few clear mornings, and a rare northern outbreak can drive the town far below zero, as in February 2011.",
+   "spring": "Dry and quickly hot. Afternoons climb from about 26 °C in March to about 32.5 °C in May, before the rains, and April brings only about 10 mm. In the station’s fuller years between 1991 and 2020 no frost came after the end of March.",
+   "summer": "June is the hottest month at about 33 °C, then cloud and storms trim the afternoons to about 31 °C. Nights settle near 18 °C. June to August brings about 150 mm of rain, often in short bursts, and the grape harvest starts in August.",
+   "autumn": "September is the wettest month, about 72 mm, and the harvest is still under way. Rain fades through October, and by November afternoons are near 24 °C and nights near 10 °C, with the first frosts possible late in the season."
   },
   "travelerFit": "Visitors come for Casa Madero, the hilltop Santo Madero chapel, the old churches and the birthplace of Francisco I. Madero, all in or within about 10 km of a compact Pueblo Mágico.",
   "residentFit": "It suits people tied to wine, orchards or the denim factories, and anyone content with a small desert town who can travel to Saltillo or Torreón for specialist care, flights and big-city shopping.",
@@ -314,7 +314,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain corrected month by month (1991–2012 and 2013–2025) to SMN station 5024 Parras, 0.7 km away, 33 overlapping years; temperatures not corrected.",
+    "note": "Rain (1991–2012 and 2013–2025 separately) and temperature (one correction for the whole record) are corrected month by month to SMN station 5024 Parras, 0.7 km away, 33 overlapping years.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -497,7 +497,7 @@
     "url": "https://www.posta.com.mx/coahuila/feria-de-la-uva-y-el-vino-parras-2026-cuando-empieza-y-que-actividades-habra-/vl2232481"
    }
   ],
-  "confidenceNotes": "Climate figures without a named source are Daymet 1 km grid means for 1996–2025. Rain in that grid was corrected in December 2026, month by month, to the SMN station in town (5024, 1,500 m), 0.7 km from the point; the yearly total rose from 246 mm to 327 mm, close to the station’s 1991–2020 normal of 323.5 mm. The grid had run about a third too dry until 2012 and nearly a tenth too dry after it. No other gauge stands within 30 km, so the correction rests on this one, and confidence in the record is moderate. Temperatures were not corrected: the station’s January nights are about 2.3 °C milder than the grid’s, and the station counts more hot days. The climate computes to hot desert (BWh), but only about 2% below the semi-arid (BSh) line in the record and about 5% below it at the station. The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest night of an average year is about −2.5 °C on the grid and about −3.5 °C at the station. Humidity comes from Saltillo airport, about 126 km away. Hot-day and frost counts for the station use the 24 years from 1991 to 2020 with nearly complete data. INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details rest on search results rather than opened pages. The likely causes given for the wetter town site, and all risk levels and scores, are editorial.",
+  "confidenceNotes": "Climate figures without a named source are Daymet 1 km grid means for 1996–2025. Rain in that grid was corrected in December 2026, month by month, to the SMN station in town (5024, 1,500 m), 0.7 km from the point; the yearly total rose from 246 mm to 327 mm, close to the station’s 1991–2020 normal of 323.5 mm. The grid had run about a third too dry until 2012 and nearly a tenth too dry after it. No other gauge stands within 30 km, so the correction rests on this one, and confidence in the record is moderate. Temperatures are corrected to the same station, with one correction for the whole record; it makes January nights about 2 °C milder than the grid alone. It matches averages, not extremes, so the record still shows less frost than the station (about two nights a year below 0 °C against about six) and fewer very hot days. The climate computes to hot desert (BWh), about 5% below the semi-arid (BSh) line both in the record and at the station. The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest night of an average year is about −3.5 °C there. The corrected record, at just under 0 °C, would suggest 10a. Humidity comes from Saltillo airport, about 126 km away. Hot-day and frost counts for the station use the 24 years from 1991 to 2020 with nearly complete data; the counts that include exactly 35 °C, the frost-free days and the coldest night come from 25 such years in 1996–2025. INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details rest on search results rather than opened pages. The likely causes given for the wetter town site, and all risk levels and scores, are editorial.",
   "climateChange": {
    "outlook2050": "Mexico warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. Continued warming would raise evaporation from vineyards and orchards even in years of normal rain. No downscaled projection for Parras is used here, and the local record shows no clear summer warming between its two reference periods.",
    "outlook2100": "No local figure for the end of the century was found. Models for Mexico as a whole point to more variable rain, with both floods and droughts, and agriculture under more strain. For a town that lives on springs and wells, how the aquifers are managed may matter as much as the rain itself; that is an editor’s reading.",
@@ -548,7 +548,7 @@
     "id": "growing-wine-in-a-desert",
     "title": "How vines work in a desert",
     "paragraphs": [
-     "Vines tolerate this place for reasons that are partly climatic. Low humidity limits insect and fungus damage, and nights cool quickly under dry skies: the summer gap between day and night averages about 14.5 °C on the grid. One description of the valley gives a gap of 12 °C and counts it as a benefit to the grapes. Mountain springs supplied the irrigation that rain could not.",
+     "Vines tolerate this place for reasons that are partly climatic. Low humidity limits insect and fungus damage, and nights cool quickly under dry skies: the summer gap between day and night averages about 14 °C. One description of the valley gives a gap of 12 °C and counts it as a benefit to the grapes. Mountain springs supplied the irrigation that rain could not.",
      "The valley mainly makes reds, including Cabernet Sauvignon, Merlot, Syrah and Tempranillo, and Casa Madero has also won awards for Chardonnay and Chenin Blanc. Harvest runs through August and September, and September is one of the town station’s two wettest months, with 70.8 mm (1991–2020). In the editor’s reading, a storm at picking time is therefore as real a worry as drought.",
      "Cold is the occasional shock. The station averages about eight nights a year at or below freezing, and in its 24 fullest years from 1991 to 2020 the latest came at the end of March. On 4, 5 and 6 February 2011 it recorded −10 °C, −12 °C and −11 °C, the harshest run in a daily file that goes back to 1957."
     ]
@@ -557,20 +557,20 @@
  },
  "history": {
   "why": "Most Pacific and Gulf moisture falls before it reaches this part of the Chihuahuan Desert, so rain alone could not have made Parras. Two things did. The town sits against the sierra at a little over 1,500 m, where its station averages 323.5 mm of rain a year, against 185.5 mm at Las Nieves on the plain about 36 km away (1991–2020), and mountain springs came out close to usable ground. Height also trims the heat, and dry air lets the nights cool, which helps grapes keep their balance. The result is a narrow band where vines and orchards work, with hotter, saltier desert below. Its limit has always been the same: how much water comes out of the ground, and who gets it.",
-  "immersive": "Beyond the vineyards the ground returns to scrub, which covers 88.3% of the municipality and farmland 5.3%. The record gives about 327 mm of rain a year and about 312 frost-free days. June afternoons average about 32 °C. In September the storms are heaviest, and one day in 1997 brought 122.2 mm. In winter most nights stay above freezing, but not all. The contrast between watered and unwatered ground is the first thing the place shows, and the reason it exists.",
-  "feel": "Parras is a town of irrigated shade on the edge of open desert. Sierras stand to the south, a chapel sits on a volcanic plug just north of the streets, and the land drops away toward dry lakebeds. The air is dry, spring is hot and dusty ground is never far, but nights cool to about 17 °C even in midsummer.",
+  "immersive": "Beyond the vineyards the ground returns to scrub, which covers 88.3% of the municipality and farmland 5.3%. The record gives about 327 mm of rain a year. June afternoons average about 33 °C. In September the storms are heaviest, and one day in 1997 brought 122.2 mm. In winter most nights stay above freezing, but not all. The contrast between watered and unwatered ground is the first thing the place shows, and the reason it exists.",
+  "feel": "Parras is a town of irrigated shade on the edge of open desert. Sierras stand to the south, a chapel sits on a volcanic plug just north of the streets, and the land drops away toward dry lakebeds. The air is dry, spring is hot and dusty ground is never far, but nights cool to about 18 °C even in midsummer.",
   "seasons": {
-   "winter": "Afternoons near 21 °C and nights near 5 °C, with December bringing only about 6 mm of rain. The vines are dormant, and frost is possible on clear nights without being constant: about eight mornings in a year.",
-   "spring": "The driest-feeling stretch of the year. Afternoons reach about 29 °C in April and 32 °C in May while the ground waits for rain, and humidity stays low. Irrigation carries the vines and orchards until the summer storms begin.",
-   "summer": "June is hottest, near 32 °C by day. July is usually the wettest summer month, about 65 mm, and nights near 17 °C give relief. In August picking begins in the vineyards.",
-   "autumn": "September’s storms can be the heaviest of the year. By October afternoons ease to about 27 °C and nights to about 12 °C, and November is dry again, with about 13 mm."
+   "winter": "Afternoons near 22 °C and nights near 7 °C, with December bringing only about 6 mm of rain. The vines are dormant, and frost is possible on clear nights without being constant: the town station reads 0 °C or lower on about eight mornings in a year.",
+   "spring": "The driest-feeling stretch of the year. Afternoons reach about 30 °C in April and 32.5 °C in May while the ground waits for rain, and humidity stays low. Irrigation carries the vines and orchards until the summer storms begin.",
+   "summer": "June is hottest, near 33 °C by day. July is usually the wettest summer month, about 65 mm, and nights near 18 °C give relief. In August picking begins in the vineyards.",
+   "autumn": "September’s storms can be the heaviest of the year. By October afternoons ease to about 27.5 °C and nights to about 13 °C, and November is dry again, with about 13 mm."
   },
   "travelerFit": "The draw is a compact mix of wine, churches and revolutionary history: Casa Madero, the Santo Madero chapel and the Hacienda del Rosario, where Francisco I. Madero was born.",
   "residentFit": "Daily life offers a small town’s pace with factory, farm and winery work, a public hospital in town, and larger cities more than 100 km away to the east and the west.",
   "contrasts": [
    {
     "label": "Saltillo (118 km E, about 80 m higher)",
-    "note": "The state capital has slightly cooler summers and far more services. Its yearly rain is almost the same, about 335 mm against 327 mm."
+    "note": "The state capital has slightly cooler summers and far more services. Its yearly rain is almost the same, about 332 mm against 327 mm."
    },
    {
     "label": "San Pedro (89 km WNW, about 400 m lower)",
@@ -600,42 +600,42 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "June about 32/17 °C and about 327 mm a year",
+    "claim": "June about 33/18 °C and about 327 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June highC 32.3, lowC 17.2; annual precipMm 326.5",
+    "quote": "June highC 32.7, lowC 18; annual precipMm 326.5",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter 21/5 °C and 25 mm; summer 150 mm; September 72 mm; November 24/8 °C",
+    "claim": "Winter 22/7 °C and 25 mm; summer 150 mm; September 72 mm; November 24/10 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 21.1, meanLowC 4.9, precipMm 25; summer precipMm 150.4; September 71.7; November 23.5/7.9",
+    "quote": "winter meanHighC 22, meanLowC 7.1, precipMm 25; summer precipMm 150.4; September 71.7; November 24.2/9.9",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 312 frost-free days and 3,411 growing degree days; longest dry spell about 96 days",
+    "claim": "About 355 frost-free days and 3,770 growing degree days; longest dry spell about 96 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 312; growingDegreeDaysBase10C 3411; longestDrySpellDays 95.9",
+    "quote": "frostFreeDays 355; growingDegreeDaysBase10C 3769; longestDrySpellDays 95.9",
     "via": "datasheet"
    },
    {
     "field": "place.risks",
-    "claim": "About 11 days above 35 °C, about eight frost nights, coldest night −2.5 °C on the grid",
+    "claim": "About 17 days a year at 35 °C or more and about two frost nights in the record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 11.1; frostDays 7.7; coldestNightOfAnAverageYearC -2.5",
+    "quote": "daysAbove35C 16.5; frostDays 2.2; nightsAbove20C 8.3; coldestNightOfAnAverageYearC -0.3",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[0:2]",
-    "claim": "Saltillo about 335 mm and four days above 35 °C; Cuatro Ciénegas about 80 such days and 135 warm nights",
+    "claim": "Saltillo about 332 mm and five days above 35 °C; Cuatro Ciénegas about 80 such days and 135 warm nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "saltillo-mx precipMm 335.3, daysAbove35C 4.2; cuatrocienegas-mx daysAbove35C 79.6, nightsAbove20C 135.1",
+    "quote": "saltillo-mx precipMm 332.3, daysAbove35C 5.1; cuatrocienegas-mx daysAbove35C 79.6, nightsAbove20C 135.1",
     "via": "datasheet"
    },
    {
@@ -908,6 +908,14 @@
     "verdict": "supported",
     "sourceUrl": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente",
     "quote": "Una tradición histórica local sitúa el 16 de marzo de 1880 una visita de Thomas Alva Edison",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note, place.risks.extremeHeat.note, place.growability.homeGarden",
+    "claim": "Town station: about eight nights a year at 0 °C or lower and six below, coldest night about −3.5 °C, median frost-free season about 313 days, about 30 days a year at 35 °C or more (computed from the daily file, 25 nearly complete years in 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+    "quote": "NOMBRE : PARRAS MUNICIPIO : PARRAS ALTITUD : 1500 msnm",
     "via": "opened"
    }
   ],
@@ -1205,6 +1213,168 @@
     "was": "Its 1991–2020 station normal for rain is close to the one in Parras, although a later station-corrected record makes the city wetter.",
     "now": "Its yearly rain is almost the same, about 335 mm against 327 mm.",
     "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013. The Cuatro Ciénegas and Saltillo records were corrected at the same time."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "average about 32 °C and nights about 17 °C in the record",
+    "now": "average about 33 °C and nights about 18 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The gridded record gives about 312 frost-free days and roughly 3,411 growing degree days (base 10 °C), so",
+    "now": "The climate record gives about 355 frost-free days, the town station’s own log nearer 313, and there are roughly 3,770 growing degree days (base 10 °C), so",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "is an estimate from average winter lows, not",
+    "now": "is an estimate from the station’s coldest nights, not",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 11 days a year above 35 °C. The station’s daily file gives about 16 in 1991–2020 and swings widely,",
+    "now": "The climate record averages about 17 days a year at 35 °C or more. The station’s daily file gives about 16 a year above 35 °C in 1991–2020, about 30 if days of exactly 35 °C are counted, and swings widely,",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Frost comes on about eight nights a year and the grid’s coldest night of an average year is about −2.5 °C.",
+    "now": "The climate record counts about two frost nights a year, but the town station reads 0 °C or lower on about eight, and its coldest night of an average year is about −3.5 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "only about four days a year pass 35 °C, against about 11 in Parras. Rain is almost level, about 335 mm",
+    "now": "only about five days a year reach 35 °C, against about 17 in Parras. Rain is almost level, about 332 mm",
+    "why": "Saltillo’s climate record was corrected again in December 2026, for temperature as well as rain. Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against about two such nights in Parras",
+    "now": "against about eight such nights in Parras",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.feel",
+    "was": "average about 32 °C and nights about 17 °C",
+    "now": "average about 33 °C and nights about 18 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Mild afternoons near 21 °C and nights near 5 °C",
+    "now": "Mild afternoons near 22 °C and nights near 7 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 32 °C in May",
+    "now": "to about 32.5 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "at about 32 °C, then",
+    "now": "at about 33 °C, then",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Nights settle near 17 °C.",
+    "now": "Nights settle near 18 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "nights near 8 °C, with",
+    "now": "nights near 10 °C, with",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain corrected month by month (1991–2012 and 2013–2025) to SMN station 5024 Parras, 0.7 km away, 33 overlapping years; temperatures not corrected.",
+    "now": "Rain (1991–2012 and 2013–2025 separately) and temperature (one correction for the whole record) are corrected month by month to SMN station 5024 Parras, 0.7 km away, 33 overlapping years.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures were not corrected: the station’s January nights are about 2.3 °C milder than the grid’s, and the station counts more hot days. The climate computes to hot desert (BWh), but only about 2% below the semi-arid (BSh) line in the record and about 5% below it at the station.",
+    "now": "Temperatures are corrected to the same station, with one correction for the whole record; it makes January nights about 2 °C milder than the grid alone. It matches averages, not extremes, so the record still shows less frost than the station (about two nights a year below 0 °C against about six) and fewer very hot days. The climate computes to hot desert (BWh), about 5% below the semi-arid (BSh) line both in the record and at the station.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the coldest night of an average year is about −2.5 °C on the grid and about −3.5 °C at the station",
+    "now": "the coldest night of an average year is about −3.5 °C there. The corrected record, at just under 0 °C, would suggest 10a",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "averages about 14.5 °C on the grid",
+    "now": "averages about 14 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 327 mm of rain a year and about 312 frost-free days. June afternoons average about 32 °C.",
+    "now": "about 327 mm of rain a year. June afternoons average about 33 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.feel",
+    "was": "nights cool to about 17 °C even in midsummer",
+    "now": "nights cool to about 18 °C even in midsummer",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Afternoons near 21 °C and nights near 5 °C",
+    "now": "Afternoons near 22 °C and nights near 7 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "without being constant: about eight mornings in a year.",
+    "now": "without being constant: the town station reads 0 °C or lower on about eight mornings in a year.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 29 °C in April and 32 °C in May",
+    "now": "about 30 °C in April and 32.5 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "near 32 °C by day",
+    "now": "near 33 °C by day",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "nights near 17 °C give",
+    "now": "nights near 18 °C give",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "ease to about 27 °C and nights to about 12 °C",
+    "now": "ease to about 27.5 °C and nights to about 13 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 335 mm against",
+    "now": "about 332 mm against",
+    "why": "Saltillo’s climate record was corrected again in December 2026, for temperature as well as rain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "use the 24 years from 1991 to 2020 with nearly complete data.",
+    "now": "use the 24 years from 1991 to 2020 with nearly complete data; the counts that include exactly 35 °C, the frost-free days and the coldest night come from 25 such years in 1996–2025.",
+    "why": "New station counts use the later period."
    }
   ],
   "removed": [

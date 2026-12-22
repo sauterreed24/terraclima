@@ -218,7 +218,7 @@
    {
     "placeId": "sunshine-coast-bc",
     "label": "Sechelt",
-    "note": "About 50 km west-southwest on the Sunshine Coast, facing the Strait of Georgia: about 1,330 mm of precipitation a year against 2,240 mm, about 288 frost-free days against 224, and July afternoons about 2 °C cooler because open water is closer."
+    "note": "About 50 km west-southwest on the Sunshine Coast, facing the Strait of Georgia: about 1,078 mm of precipitation a year, less than half of Squamish’s 2,240 mm, a frost-free season of much the same length (about 229 days against 224), and July afternoons about 2 °C cooler because open water is closer."
    },
    {
     "label": "Vancouver airport",
@@ -990,6 +990,14 @@
     "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
     "quote": "British Columbia | Squamish | 8a | 8b | 84 | 89",
     "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Sechelt about 1,078 mm a year, 229 frost-free days, July afternoons about 2 °C cooler than Squamish",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "sunshine-coast-bc annual precipMm 1078; frostFreeDays 229; July highC 22.6; squamish-bc 2239.6, 224, 24.9",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1094,6 +1102,12 @@
     "was": "The 8b hardiness zone is an estimate on the US scale, not Canada’s federal zone, from the grid’s coldest night of an average year, about −9.1 °C, close to the 8a boundary.",
     "now": "Hardiness zone 8b is the official Canadian zone for Squamish (1991–2020), from Natural Resources Canada’s municipality lookup.",
     "why": "Natural Resources Canada’s municipality lookup gives Squamish zone 8b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1,330 mm of precipitation a year against 2,240 mm, about 288 frost-free days against 224, and July afternoons",
+    "now": "about 1,078 mm of precipitation a year, less than half of Squamish’s 2,240 mm, a frost-free season of much the same length (about 229 days against 224), and July afternoons",
+    "why": "The Sunshine Coast climate record was corrected to local stations: 1,330 mm became 1,078 mm and 288 frost-free days became 229, so the longer frost-free season no longer holds."
    }
   ],
   "removed": [

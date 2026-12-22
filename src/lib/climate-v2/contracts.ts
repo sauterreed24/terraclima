@@ -57,7 +57,7 @@ export interface ClimateMetricProvenance {
 }
 
 export interface ClimateStationRef {
-  network: "GHCNd" | "ECCC" | "SMN" | "WMO" | "other";
+  network: "GHCNd" | "ECCC" | "SMN" | "GSOD" | "WMO" | "other";
   stationId: string;
   name?: string;
   lat: number;
@@ -127,6 +127,15 @@ export interface ClimateAnchor {
   overrideReason?: string;
 }
 
+/** Null: the change comes from a break in the grid that no station could repair, so it is not shown. */
+export interface ClimateRecentShift {
+  /** June–August mean high. */
+  jjaHighDeltaC: number | null;
+  /** January mean low. */
+  janLowDeltaC: number | null;
+  annualPrecipDeltaPct: number | null;
+}
+
 export interface ClimatePlaceRecordV2 {
   placeId: string;
   generatedAt: string;
@@ -142,11 +151,9 @@ export interface ClimatePlaceRecordV2 {
     "wmo-1991-2020": ClimatePeriodNormals;
   };
   /** Compact receipt: recent window minus WMO normal. */
-  recentShift: {
-    jjaHighDeltaC: number;
-    janLowDeltaC: number;
-    annualPrecipDeltaPct: number;
-  };
+  recentShift: ClimateRecentShift;
+  /** Why some of recentShift is null (`shiftWithheld` in grid-breaks.json). */
+  shiftWithheldReason?: string;
   provenance: ClimateMetricProvenance[];
   validation: ClimateValidation;
   climateDataConfidence: ClimateDataConfidence;

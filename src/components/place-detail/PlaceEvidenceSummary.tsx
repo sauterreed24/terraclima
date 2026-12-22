@@ -169,10 +169,17 @@ export function PlaceEvidenceSummary({
                 // 30-year averages is usually under one degree, so whole degrees
                 // would print "+0°" for a real change.
                 const deg = (c: number) => fmtDelta(c, temp, { digits: 1, signed: true });
+                const { jjaHighDeltaC: high, janLowDeltaC: low, annualPrecipDeltaPct: rain } = shift;
+                const known = [
+                  high !== null && `summer high ${deg(high)}`,
+                  low !== null && `January low ${deg(low)}`,
+                  rain !== null && `annual precip ${pct(rain)}`,
+                ].filter(Boolean);
                 return (
                   <p className="tc-evidence-summary__body mt-2">
-                    vs 1991–2020: summer high {deg(shift.jjaHighDeltaC)}, January low{" "}
-                    {deg(shift.janLowDeltaC)}, annual precip {pct(shift.annualPrecipDeltaPct)}.
+                    {known.length > 0 && `vs 1991–2020: ${known.join(", ")}. `}
+                    {known.length < 3 &&
+                      `${known.length ? "Other changes" : "Changes"} since 1991–2020 are not shown: a fault in the climate grid would look like change.`}
                   </p>
                 );
               })()}

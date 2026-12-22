@@ -43,6 +43,7 @@ const ANCHORS_PATH = join(ROOT, "data/climate-v2/anchors.json");
 const STATIONS_PATH = join(ROOT, "data/climate-v2/stations/station-map.json");
 const EXCEPTIONS_PATH = join(ROOT, "data/climate-v2/stations/reviewed-exceptions.json");
 const STATION_BIAS_PATH = join(ROOT, "data/climate-v2/stations/station-bias.json");
+const GRID_BREAKS_PATH = join(ROOT, "data/climate-v2/stations/grid-breaks.json");
 const HUMIDITY_BIAS_PATH = join(ROOT, "data/climate-v2/stations/humidity-bias.json");
 const AUDIT_DIR = join(ROOT, "data/climate-v2/audit");
 
@@ -166,6 +167,13 @@ async function main(): Promise<void> {
     validateHumidityCorrection(placeId, correction);
   }
 
+  const shiftWithheld = (JSON.parse(readFileSync(GRID_BREAKS_PATH, "utf8")) as {
+    shiftWithheld: Record<string, { fields: string[]; reason: string }>;
+  }).shiftWithheld;
+  for (const placeId of Object.keys(shiftWithheld)) {
+    if (!anchors.some(a => a.id === placeId)) throw new Error(`grid-breaks.json: unknown place ${placeId}`);
+  }
+
   mkdirSync(OUT_DIR, { recursive: true });
   mkdirSync(AUDIT_DIR, { recursive: true });
 
@@ -277,7 +285,8 @@ async function main(): Promise<void> {
         "rolling-1996-2025": rolling.normals,
         "wmo-1991-2020": wmo.normals,
       },
-      recentShift: recentShiftReceipt(rolling.normals, wmo.normals),
+      recentShift: recentShiftReceipt(rolling.normals, wmo.normals, shiftWithheld[anchor.id]?.fields),
+      ...(shiftWithheld[anchor.id] ? { shiftWithheldReason: shiftWithheld[anchor.id]!.reason } : {}),
       provenance,
       validation,
       climateDataConfidence: climateDataConfidence(
@@ -366,6 +375,7 @@ import type {
   ClimateEnsembleDelta,
   ClimatePlaceRecordV2,
   ClimateProjectionEnsemble,
+  ClimateRecentShift,
   ClimateValidationStatus,
 } from "../../../lib/climate-v2/contracts";
 import overlayJson from "./overlay.json";
@@ -394,11 +404,7 @@ export interface ClimateV2Overlay {
   validationStatus: ClimateValidationStatus;
   gridElevationM: number;
   elevationDeltaM: number;
-  recentShift: {
-    jjaHighDeltaC: number;
-    janLowDeltaC: number;
-    annualPrecipDeltaPct: number;
-  };
+  recentShift: ClimateRecentShift;
   climate: ClimateV2OverlayClimate;
   projectionStatus: "ok" | "unavailable";
   projection?: ClimateProjectionEnsemble;

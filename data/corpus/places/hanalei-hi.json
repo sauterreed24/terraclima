@@ -160,12 +160,12 @@
    {
     "placeId": "honolulu-hi",
     "label": "Honolulu, HI",
-    "note": "About 195 km east-southeast on Oʻahu’s south shore: the atlas record gives about 500 mm of rain a year against about 1,940 mm at Hanalei, with August afternoons near 31 °C."
+    "note": "About 195 km east-southeast on Oʻahu’s south shore: the atlas record gives about 508 mm of rain a year against about 1,940 mm at Hanalei, with August afternoons near 30.4 °C."
    },
    {
     "placeId": "hilo-hi",
     "label": "Hilo, HI",
-    "note": "Another bay town, about 535 km east-southeast on Hawaiʻi Island: the atlas record gives about 3,375 mm of rain a year, well above Hanalei’s total."
+    "note": "Another bay town, about 535 km east-southeast on Hawaiʻi Island: the atlas record gives about 3,512 mm of rain a year, well above Hanalei’s total."
    }
   ],
   "scores": {
@@ -1119,18 +1119,18 @@
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Honolulu about 195 km east-southeast; 500 mm; August afternoons near 31 °C",
+    "claim": "Honolulu about 195 km east-southeast; 508 mm; August afternoons near 30.4 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "atlas record honolulu-hi: annualPrecipMm 500, Aug high 31; 196.9 km at 120° from coordinates",
+    "quote": "honolulu-hi annual precipMm 507.9, August highC 30.4; 196.5 km at 120° from coordinates",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[2]",
-    "claim": "Hilo about 535 km east-southeast; 3,375 mm",
+    "claim": "Hilo about 535 km east-southeast; 3,512 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "atlas record hilo-hi: annualPrecipMm 3375; 535 km at 120° from coordinates",
+    "quote": "hilo-hi annual precipMm 3512.3; 535 km at 120° from coordinates",
     "via": "datasheet"
    },
    {
@@ -1262,6 +1262,18 @@
     "was": "Afternoons ease from about 30 °C in September to 28 °C in November and nights from 22 °C to 21 °C, with the ocean at its warmest; rain builds again into November, about 200 mm, as winter storms return.",
     "now": "Barely any cooling: afternoons go from about 30 °C in September to 28 °C in November and nights from 22 °C to 21 °C, with the ocean at its warmest; rain builds again into November, about 200 mm, as winter storms return.",
     "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 500 mm of rain a year against about 1,940 mm at Hanalei, with August afternoons near 31 °C",
+    "now": "about 508 mm of rain a year against about 1,940 mm at Hanalei, with August afternoons near 30.4 °C",
+    "why": "Honolulu’s climate record gives 508 mm and 30.4 °C; the older values were quoted."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 3,375 mm of rain a year",
+    "now": "about 3,512 mm of rain a year",
+    "why": "Hilo’s climate record now gives 3,512 mm; 3,375 mm was an older value."
    }
   ],
   "removed": [

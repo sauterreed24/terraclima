@@ -303,12 +303,12 @@
    {
     "placeId": "san-miguel-de-allende-mx",
     "label": "San Miguel de Allende",
-    "note": "About 55 km east-southeast at an elevation of about 1,910 m: drier, about 628 mm a year against 743 mm here, with May afternoons about 2 °C cooler but more frost, two or three nights a year rather than fewer than one."
+    "note": "About 55 km east-southeast at an elevation of about 1,910 m: drier, about 628 mm a year against 743 mm here, with May afternoons about 1 °C cooler but more frost, one or two nights a year in its climate record rather than fewer than one."
    },
    {
     "placeId": "zacatecas-mx",
     "label": "Zacatecas",
-    "note": "About 238 km northwest, another silver city but at an elevation of about 2,440 m: May afternoons near 27 °C rather than 32 °C, frost on about ten nights a year, and about 493 mm of rain a year against 743 mm."
+    "note": "About 238 km northwest, another silver city but at an elevation of about 2,440 m: May afternoons near 27 °C rather than 32 °C, frost on about two nights a year, and about 493 mm of rain a year against 743 mm."
    },
    {
     "label": "León",
@@ -598,18 +598,18 @@
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "San Miguel de Allende about 628 mm a year and two or three frost nights",
+    "claim": "San Miguel de Allende about 628 mm a year and one or two frost nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "san-miguel-de-allende-mx annual precipMm 627.6; frostDays 2.5; warmestMonthHighC 30.2",
+    "quote": "san-miguel-de-allende-mx annual precipMm 627.6; frostDays 1.5; warmestMonthHighC 31.2",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Zacatecas May afternoons near 27 °C, about ten frost nights, 493 mm",
+    "claim": "Zacatecas May afternoons near 27 °C, about two frost nights, 493 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "zacatecas-mx May highC 27.2; frostDays 10.1; annual precipMm 492.9",
+    "quote": "zacatecas-mx May highC 27.4; frostDays 2.1; annual precipMm 492.9",
     "via": "datasheet"
    },
    {
@@ -1167,6 +1167,18 @@
     "was": "some years bring barely half the rain of others",
     "now": "some years bring less than half the rain of others",
     "why": "The observatory has ranged from 425 mm to 1,275 mm, and logged 1,088 mm in 2015 against 507 mm in 2023."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "May afternoons about 2 °C cooler but more frost, two or three nights a year rather than fewer than one",
+    "now": "May afternoons about 1 °C cooler but more frost, one or two nights a year in its climate record rather than fewer than one",
+    "why": "San Miguel de Allende’s climate record was corrected again in December 2026, now for temperature too."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "frost on about ten nights a year",
+    "now": "frost on about two nights a year",
+    "why": "Zacatecas’s climate record was corrected again in December 2026, now for temperature too."
    }
   ],
   "removed": [

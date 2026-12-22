@@ -102,7 +102,7 @@
     "Tall, brittle plants such as bananas in an exposed spot during hurricane season"
    ],
    "orchard": "Mango, banana, coconut, lemon, lime, orange, tamarind, sapodilla and mamey sapote are all listed among the municipality’s fruit trees. Coconuts, mangos and limes are also farmed around Pochutla, down the coast. Coffee belongs higher up: Pluma Hidalgo’s old station, at 1,338 m, averaged about 2,880 mm of rain a year in 1961–1990, three times the coast’s share.",
-   "homeGarden": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C), so something can grow in any month. Water decides what does. The longest dry spell averages about 117 days, so a garden needs stored water, mulch and shade through spring, then drainage that can cope with 150 mm or more in five days once the rains come."
+   "homeGarden": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C) in the grid, so something can grow in any month. Water decides what does. The longest dry spell averages about 117 days, so a garden needs stored water, mulch and shade through spring, then drainage that can cope with 150 mm or more in five days once the rains come."
   },
   "risks": {
    "wildfire": {
@@ -123,7 +123,7 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The grid gives about 96 days a year above 35 °C and 225 nights above 20 °C, with humidity of 70 to 82%. The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014."
+    "note": "The grid gives about 96 days a year above 35 °C and 225 nights above 20 °C, with humidity of 70 to 82%. Both counts are uncertain, because the grid’s nights turn about 3 °C warmer after 2012 and its hot days double. La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014."
    },
    "extremeCold": {
     "level": "very-low",
@@ -524,15 +524,15 @@
     "url": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it. The nearest, La Ceiba (8 km east, 23 m), closed in 1992: its rain is close, about 996 mm, and its nights match, but its afternoons average about 32.5 °C against the grid’s 33.9 °C, and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night. Cozoaltepec, still open 38 km east at 145 m, is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming. The shore itself may therefore be a little less hot by day than stated. Station averages were worked out from raw daily files with gaps. The climate code is tropical savanna (Aw); even the grid’s rain is about 17% above the line for semi-arid. The hardiness zone is inferred from the coldest night of an average year (about 14 °C). Published elevation is 60 m; the point used here is 52 m. Distances are straight lines. The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its nights also turn about 3 °C warmer after 2012, and its count of hot days more than doubles. The airport, 2.5 km away, shows no such change at night, but it reports only about 13 hours a day, and older gauges nearby differ from it by up to 3 °C, so the temperatures are left uncorrected. No change since 1991–2020 is given for temperature or rain. The nearest climate station, La Ceiba (8 km east, 23 m), closed in 1992: its rain is close, about 996 mm, and its nights match, but its afternoons average about 32.5 °C against the grid’s 33.9 °C, and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night. Cozoaltepec, still open 38 km east at 145 m, is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming. The shore itself may therefore be a little less hot by day than stated. Station averages were worked out from raw daily files with gaps. The climate code is tropical savanna (Aw); even the grid’s rain is about 17% above the line for semi-arid. The hardiness zone is inferred from the coldest night of an average year (about 14 °C). Published elevation is 60 m; the point used here is 52 m. Distances are straight lines. The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
   "climateChange": {
    "outlook2050": "No downscaled projection for this coast is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. In a town that already averages 33 °C or more every afternoon, that means more nights that never cool and more days above 35 °C, though by how much is not worked out here.",
    "outlook2100": "National estimates run from 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain over the country as a whole and the largest changes in summer in the south. Summer brings this coast more than half of its rain. Rising seas and stronger hurricanes are expected on Mexico’s coasts generally.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
-     "direction": "mixed",
-     "note": "No local trend can be given. The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat."
+     "direction": "up",
+     "note": "No local trend can be given. The grid’s June–August afternoons read about 2 °C warmer after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat."
     },
     {
      "variable": "Annual rainfall",
@@ -581,14 +581,14 @@
     "id": "what-the-numbers-cannot-say",
     "title": "What the numbers cannot say",
     "paragraphs": [
-     "No station near the town, open or closed, agrees well with the climate figures shown here. The closest one closed in 1992. Its rain, about 996 mm a year, and its nights are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days a year above 35 °C where the grid gives 96. Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
+     "No station near the town can confirm the climate figures shown here. The airport, 2.5 km away, reports for only about 13 hours a day, and it does not show the jump of about 3 °C to warmer nights that the grid makes after 2012. The closest full climate station shut in 1992. Its rain, about 996 mm a year, and its nights are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days a year above 35 °C where the grid gives 96. Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
      "Cozoaltepec, 38 km east and higher, does not settle it. It logged fewer than 50 such days a year before 2002, then more than 150 a year from 2014, a jump that hints at a change in the instrument or its site. So the honest range for a house in Puerto Escondido is wide. A terrace above the bay may miss many of the hottest readings, while a street a few kilometres back from the water may get more of them."
     ]
    }
   ]
  },
  "history": {
-  "why": "At about 16° north, on a coast that faces south, the sun is high for most of the year and no cold air arrives to make a winter. Afternoons average 33 to 35 °C in every month. The year turns on rain instead: at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when thunderstorms build and tropical cyclones pass. The sea keeps shoreline nights warm, about 4 °C warmer than at a foothill station 14 km inland when both were running in 1975–1988. The high mountains behind catch far more rain than the beach, though that foothill station was drier. No station near the town is open today to test these figures.",
+  "why": "At about 16° north, on a coast that faces south, the sun is high for most of the year and no cold air arrives to make a winter. Afternoons average 33 to 35 °C in every month. The year turns on rain instead: at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when thunderstorms build and tropical cyclones pass. The sea keeps shoreline nights warm, about 4 °C warmer than at a foothill station 14 km inland when both were running in 1975–1988. The high mountains behind catch far more rain than the beach, though that foothill station was drier. No station near the town has a full enough record to test these figures; the airport reports for only about 13 hours a day.",
   "history": [
    "Indigenous peoples lived around the bay for centuries, but no sizeable town grew here before or during the colonial era. Chatino communities lie in the hills around Juquila, and a Chatino archaeological site survives at Bajos de Chila, west of town. To the west, Tututepec, or Yucu Dzaa in Mixtec, ruled a coastal empire until Pedro de Alvarado conquered it in early 1522 with Zapotec allies from Tehuantepec.",
    "The name comes from a legend of La Escondida, “the hidden one”: a young Mixtec woman from Huatulco, seized by pirates, who swam ashore from their ship and vanished into the forest. By the early twentieth century the bay was called Punta Escondida, then Puerto Escondido, and ships called now and then for coffee. Few people stayed, because there was little water to drink. Two night watchmen for the coffee, Nazario Castellanos and Escolástica Valencia, are remembered as the first residents.",
@@ -652,10 +652,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "The grid’s 0.3 °C rise in June–August highs and 5% fall in rain against 1991–2020 are stated or judged as artefacts, not local trends",
+    "claim": "No local trend in summer highs or rain is given; the record withholds all three changes",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.3; annualPrecipDeltaPct -5.2 (changeSince1991to2020)",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -921,6 +921,14 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca",
     "quote": "It is the community closest to the bays",
     "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The grid’s nights turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change but reports about 13 hours a day",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "The grid's nights also turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change, but it reports only about 13 hours a day",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1331,6 +1339,48 @@
     "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020.",
     "now": "No local trend can be given. The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat.",
     "why": "The trend came from the grid’s lost stations: June–August highs average 33.1 °C in 1991–2012 and 35.2 °C in 2013–2025."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C), so",
+    "now": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C) in the grid, so",
+    "why": "Names the source of an uncorrected figure."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged",
+    "now": "Both counts are uncertain, because the grid’s nights turn about 3 °C warmer after 2012 and its hot days double. La Ceiba, near the beach, averaged",
+    "why": "The record now says the grid’s nights turn falsely warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting.",
+    "now": "The grid’s June–August afternoons read about 2 °C warmer after 2012, when stations that feed it stopped reporting.",
+    "why": "The climate record now withholds this change: the grid’s rain and nights break after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it. The nearest, La Ceiba",
+    "now": "Its nights also turn about 3 °C warmer after 2012, and its count of hot days more than doubles. The airport, 2.5 km away, shows no such change at night, but it reports only about 13 hours a day, and older gauges nearby differ from it by up to 3 °C, so the temperatures are left uncorrected. No change since 1991–2020 is given for temperature or rain. The nearest climate station, La Ceiba",
+    "why": "The airport is a weather station near the town; the old text said no close one existed."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "No station near the town, open or closed, agrees well with the climate figures shown here. The closest one closed in 1992.",
+    "now": "No station near the town can confirm the climate figures shown here. The airport, 2.5 km away, reports for only about 13 hours a day, and it does not show the jump of about 3 °C to warmer nights that the grid makes after 2012. The closest full climate station shut in 1992.",
+    "why": "The airport is a weather station near the town and contradicts the grid’s warmer nights."
+   },
+   {
+    "field": "history.why",
+    "was": "No station near the town is open today to test these figures.",
+    "now": "No station near the town has a full enough record to test these figures; the airport reports for only about 13 hours a day.",
+    "why": "The airport is open and reports weather, so the old sentence was wrong."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "mixed",
+    "now": "up",
+    "why": "The direction follows the national projections named in the note, as in the heat risk’s own trend; no local trend is claimed."
    }
   ],
   "removed": [

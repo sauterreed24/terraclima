@@ -521,7 +521,7 @@
     "url": "https://www.imss.gob.mx/directorio?page=261"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, and confidence in them is low. Only humidity was corrected, in December 2026, to the weather station at Temósachic, about 111 km away. Temperature and rain are uncorrected, because the town station closed in 2003 and nothing newer stands within 15 km. The grid is warmer than both nearby weather stations: its January means of 18.8 °C by day and 0.2 °C by night compare with 16.2 °C and −2.5 °C at the closed Cuauhtémoc station (1971–2000), and 15.9 °C and −1.8 °C at Bachíniva, about 56 km northwest (1991–2020). It also shows about 66 frost nights a year where the town station averaged about 102. Most of that gap opens after 2012, when the grid’s winter nights jump by about 7 °C and its summer nights by about 5 °C, while Bachíniva’s rise by less than 2 °C. Before 2013 the grid had about 95 frost nights a year, close to the station. Real nights, summer and winter, are therefore probably colder than the charts suggest, and the counts of hot days and warm nights too high. Rainfall agrees well with the town station, about 497 mm against 499 mm, but Bachíniva is drier at about 401 mm. SMN lists the town station at 1,935 m, while the published town elevation is 2,060 m. The BSk climate class holds in both the grid and the station data. The hardiness zone, soil pH, risk levels and scores are editorial. The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used. News, hospital, hail, fire-season and flood-death details marked as search results were not read in full.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, and confidence in them is low. Only humidity was corrected, in December 2026, to the weather station at Temósachic, about 111 km away. Temperature and rain are uncorrected, because the town station closed in 2003 and no station within 30 km covers the years since. The grid is warmer than both nearby weather stations: its January means of 18.8 °C by day and 0.2 °C by night compare with 16.2 °C and −2.5 °C at the closed Cuauhtémoc station (1971–2000), and 15.9 °C and −1.8 °C at Bachíniva, about 56 km northwest (1991–2020). It also shows about 66 frost nights a year where the town station averaged about 102. Most of that gap opens after 2012, when the grid reads about 7 °C warmer on winter nights, 5 °C warmer on summer nights and 4 °C warmer on summer afternoons, while Bachíniva warmed by less than 2 °C. Before 2013 the grid had about 95 frost nights a year, close to the station. Real nights, summer and winter, are therefore probably colder than the charts suggest, and the counts of hot days and warm nights too high. Rainfall agrees well with the town station, about 497 mm against 499 mm, but Bachíniva is drier at about 401 mm. SMN lists the town station at 1,935 m, while the published town elevation is 2,060 m. The BSk climate class holds in both the grid and the station data. The hardiness zone, soil pH, risk levels and scores are editorial. No change since 1991–2020 is given for the city, in temperature or rain, because the false jump would look like one. News, hospital, hail, fire-season and flood-death details marked as search results were not read in full.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. No projection was made for this plain, but for apple growers the direction matters: milder winters mean less chill, and hotter dry springs mean more demand on wells before the July rains.",
    "outlook2100": "National projections run from about 1.3 to 4.8 °C of warming by 2090, with rainfall down by 3 to 15% for the country overall. At the upper end, varieties that need long chill would be hard to keep productive here, though that conclusion is the editor’s and not a published local forecast.",
@@ -529,12 +529,12 @@
     {
      "variable": "Winter chill for apples",
      "direction": "mixed",
-     "note": "January nights at the Bachíniva station averaged −1.8 °C in both 1991–2020 and 1996–2025. The grid shows them about 1.2 °C warmer in the later period, which the station does not support. Growers have reported at least one winter with too little cold (search result)."
+     "note": "January nights at the Bachíniva station averaged −1.8 °C in both 1991–2020 and 1996–2025. The grid cannot show a local trend, because its winter nights jump falsely after 2012. Growers have reported at least one winter with too little cold (search result)."
     },
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June to August afternoons in the grid ran about 0.5 °C warmer in 1996–2025 than in 1991–2020, and the Bachíniva station’s daily log shows a similar rise."
+     "note": "At Bachíniva, about 56 km northwest, June to August afternoons ran about 0.4 °C warmer in 1996–2025 than in 1991–2020. No figure can be given for the city itself: its station closed in 2003 and the grid’s afternoons jump falsely after 2012."
     },
     {
      "variable": "Groundwater around Laguna Bustillos",
@@ -544,7 +544,7 @@
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "In 1996–2025 the grid shows about 2.8% more rain than in 1991–2020, and the Bachíniva station’s daily log about 1% more. Both are too small to call a trend, and national projections lean drier."
+     "note": "No local trend can be given, because no gauge near the city covers the years after 2003. Bachíniva’s daily log shows about 1% more rain in 1996–2025 than in 1991–2020, too little to call a trend, and national projections lean drier."
     }
    ],
    "resilienceNote": "Height gives this plain a cooler starting point than the desert to the east, but it does not add water. Growers can answer hail with nets, frost with under-tree irrigation and warm winters with lower-chill varieties. All of those still rest on the aquifer, so its management is the real measure of how well the orchards will last."
@@ -905,6 +905,22 @@
     "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08004.txt",
     "quote": "NOMBRE : BACHINIVA … SITUACIÓN : OPERANDO",
     "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "No local change since 1991–2020 is given; the grid is too warm after 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "The grid is clearly too warm after 2012: winter nights jump by 7 °C and summer afternoons by 4 °C.",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Bachíniva June–August afternoons about 0.4 °C warmer in 1996–2025 than in 1991–2020 (computed: 27.99 against 27.55 °C, months with at least 20 days)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08004.txt",
+    "quote": "NOMBRE : BACHINIVA … SITUACIÓN : OPERANDO",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1165,6 +1181,48 @@
     "was": "because frost could still strike the blossom in late April at the old town station.",
     "now": "because frost can still strike the blossom in late April.",
     "why": "Clumsy wording, and the station was named twice."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The grid shows them about 1.2 °C warmer in the later period, which the station does not support.",
+    "now": "The grid cannot show a local trend, because its winter nights jump falsely after 2012.",
+    "why": "The climate record now withholds this change: the grid’s temperatures jump after 2012 and no station within 30 km covers the years since."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "June to August afternoons in the grid ran about 0.5 °C warmer in 1996–2025 than in 1991–2020, and the Bachíniva station’s daily log shows a similar rise.",
+    "now": "At Bachíniva, about 56 km northwest, June to August afternoons ran about 0.4 °C warmer in 1996–2025 than in 1991–2020. No figure can be given for the city itself: its station closed in 2003 and the grid’s afternoons jump falsely after 2012.",
+    "why": "The climate record now withholds this change: the grid’s temperatures jump after 2012 and no station within 30 km covers the years since. The Bachíniva figure is computed from its daily file: 27.99 against 27.55 °C, on 25 years each."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "In 1996–2025 the grid shows about 2.8% more rain than in 1991–2020, and the Bachíniva station’s daily log about 1% more. Both are too small to call a trend, and national projections lean drier.",
+    "now": "No local trend can be given, because no gauge near the city covers the years after 2003. Bachíniva’s daily log shows about 1% more rain in 1996–2025 than in 1991–2020, too little to call a trend, and national projections lean drier.",
+    "why": "The climate record now withholds this change: the grid’s temperatures jump after 2012 and no station within 30 km covers the years since."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "nothing newer stands within 15 km.",
+    "now": "no station within 30 km covers the years since.",
+    "why": "Matches the record’s own search radius."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid’s winter nights jump by about 7 °C and its summer nights by about 5 °C,",
+    "now": "the grid reads about 7 °C warmer on winter nights, 5 °C warmer on summer nights and 4 °C warmer on summer afternoons,",
+    "why": "Adds the jump in summer afternoons that the record now states."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "while Bachíniva’s rise by less than 2 °C.",
+    "now": "while Bachíniva warmed by less than 2 °C.",
+    "why": "Follows the reworded sentence."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used.",
+    "now": "No change since 1991–2020 is given for the city, in temperature or rain, because the false jump would look like one.",
+    "why": "The climate record now withholds this change: the grid’s temperatures jump after 2012 and no station within 30 km covers the years since."
    }
   ],
   "removed": [

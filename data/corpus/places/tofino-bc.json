@@ -236,7 +236,7 @@
    {
     "placeId": "qualicum-bc",
     "label": "Qualicum Beach, BC",
-    "note": "About 109 km east, on the sheltered side of the island where Highway 4 begins: about 1,118 mm of rain a year, afternoons near 24 °C in July and August, and about 65 frost nights against Tofino’s 25."
+    "note": "About 109 km east, on the sheltered side of the island where Highway 4 begins: much drier, though the total is uncertain, with about 1,118 mm of rain a year in the grid record and about 790 mm at the town’s airport; afternoons near 24 °C in July and August, and about 65 frost nights against Tofino’s 25."
    },
    {
     "placeId": "victoria-bc",
@@ -596,7 +596,7 @@
     "id": "tofino-open-pacific",
     "title": "Rain straight off the Pacific",
     "paragraphs": [
-     "Tofino faces the ocean with no mountains to the west, and the island’s high ground stands behind it. Winter storms cross the town first and rise over the peaks after that. The grid record gives about 3,050 mm a year, with about 447 mm in November alone. On the far side of the island, Qualicum Beach gets about 1,118 mm and Victoria about 755 mm.",
+     "Tofino faces the ocean with no mountains to the west, and the island’s high ground stands behind it. Winter storms cross the town first and rise over the peaks after that. The grid record gives about 3,050 mm a year, with about 447 mm in November alone. On the far side of the island, Qualicum Beach gets about 1,118 mm in the grid record, though its airport has measured only about 790 mm a year, and Victoria gets about 755 mm.",
      "Averages hide the big days. On 28 January 2018 the airport recorded 231 mm, the most for any day in a station file that runs from 1942 to June 2023, and a gauge near Ucluelet caught about 194 mm on the same date. In the airport’s 1981–2010 normals, about 208 days a year have measurable precipitation and about 44 bring 25 mm or more.",
      "Summer is a real change. From June to August the total is about 252 mm, July averages about 64 mm, and the longest dry spell of an average year runs about 22 days. That is enough for a forest this wet, but the town’s reservoirs have to carry it through the same weeks that bring the most visitors."
     ]
@@ -914,6 +914,14 @@
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "annual: coldestNightOfAnAverageYearC -4.4; validation confidence high",
     "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1], profile.deepSections[0]",
+    "claim": "Qualicum Beach airport averages about 790 mm a year, 2007–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: sum of monthly means 792 mm",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1108,6 +1116,18 @@
     "was": "The hardiness zone, 9a, is an estimate on the US scale from the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport; it is not Canada’s federal zone.",
     "now": "Hardiness zone 7b is the official Canadian zone for Tofino (1991–2020), from Natural Resources Canada’s municipality lookup. Its index also weighs summer warmth, rain, snow and wind, and cool summers pull it down; the coldest night of an average year, −4.4 °C in the grid and about −5.5 °C at the airport, would be about 9a on the US scale.",
     "why": "Natural Resources Canada’s municipality lookup gives Tofino zone 7b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1,118 mm of rain a year, afternoons",
+    "now": "much drier, though the total is uncertain, with about 1,118 mm of rain a year in the grid record and about 790 mm at the town’s airport; afternoons",
+    "why": "Qualicum Beach’s rain is rated low in confidence: the grid’s 1,118 mm is not corrected, and the town’s airport measured about 790 mm a year in 2007–2025."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Qualicum Beach gets about 1,118 mm and Victoria about 755 mm.",
+    "now": "Qualicum Beach gets about 1,118 mm in the grid record, though its airport has measured only about 790 mm a year, and Victoria gets about 755 mm.",
+    "why": "Qualicum Beach’s rain is rated low in confidence: the grid’s 1,118 mm is not corrected, and the town’s airport measured about 790 mm a year in 2007–2025."
    }
   ],
   "removed": [

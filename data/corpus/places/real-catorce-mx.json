@@ -204,12 +204,12 @@
    {
     "placeId": "zacatecas-mx",
     "label": "Zacatecas",
-    "note": "Another silver city, about 201 km west-southwest at an elevation of about 2,440 m. It is warmer, with about 27 °C on May afternoons and about 10 frost nights a year against 40. Its 493 mm of rain a year falls between the 565 mm measured at San José de Coronados, near the town, and the grid’s 379 mm for the town itself."
+    "note": "Another silver city, about 201 km west-southwest at an elevation of about 2,440 m. It is warmer, with about 27 °C on May afternoons and about two frost nights a year against 40. Its 493 mm of rain a year falls between the 565 mm measured at San José de Coronados, near the town, and the grid’s 379 mm for the town itself."
    },
    {
     "placeId": "saltillo-mx",
     "label": "Saltillo",
-    "note": "About 194 km north at an elevation of about 1,600 m: June afternoons near 30 °C, summer nights near 15.5 °C instead of 9 °C, and about 8 frost nights a year."
+    "note": "About 194 km north at an elevation of about 1,600 m: June afternoons near 30 °C, summer nights near 17 °C instead of 9 °C, and about five frost nights a year."
    }
   ],
   "settlementsWithinZone": [
@@ -1111,6 +1111,18 @@
     "was": "are about 33 °C at Matehuala, 32 °C at Normal del Desierto near Cedral, at 1,589 m and 1,790 m.",
     "now": "are about 33 °C at Matehuala, at 1,589 m, and 32 °C at Normal del Desierto near Cedral, at 1,790 m.",
     "why": "Each height now stands beside its station."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 10 frost nights a year against 40",
+    "now": "about two frost nights a year against 40",
+    "why": "Zacatecas’s climate record was corrected again in December 2026, now for temperature too."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "summer nights near 15.5 °C instead of 9 °C, and about 8 frost nights a year",
+    "now": "summer nights near 17 °C instead of 9 °C, and about five frost nights a year",
+    "why": "Saltillo’s climate record was corrected again in December 2026, now for temperature too."
    }
   ],
   "removed": [

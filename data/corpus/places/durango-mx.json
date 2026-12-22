@@ -101,7 +101,7 @@
     "Early sowing on the northern valley floor, where frost is far more frequent"
    ],
    "orchard": "The orchard towns are close by. Canatlán, about 56 km north-northwest, and Nuevo Ideal grow apples and pears, while Nombre de Dios, about 47 km east-southeast, is known for peaches, apricots and quince. In the city, choose sloping ground over a low spot and count on irrigation through spring.",
-   "homeGarden": "The grid shows about 304 frost-free days and 2,837 growing degree days (base 10 °C), ample for maize, beans and chilies. June to September brings about 82% of the rain; the rest of the year needs stored water. The 9b rating comes from the grid’s coldest night of an average year, −3.3 °C, and is an estimate. At Peña del Águila that night averages about −5 °C, nearer 9a."
+   "homeGarden": "The grid shows about 304 frost-free days and 2,837 growing degree days (base 10 °C), ample for maize, beans and chilies even if the true season is somewhat shorter, since the grid has run too warm from about 2013. June to September brings about 82% of the rain; the rest of the year needs stored water. The 9b rating comes from the grid’s coldest night of an average year, −3.3 °C, and is an estimate. At Peña del Águila that night averages about −5 °C, nearer 9a."
   },
   "risks": {
    "wildfire": {
@@ -122,12 +122,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The grid averages about five days a year above 35 °C and almost no nights above 20 °C. In the May 2024 heat wave Santiago Bayacora reached 40 °C on the 23rd, while El Pueblito reached 37 °C the same day."
+    "note": "The grid averages about five days a year above 35 °C and almost no nights above 20 °C; it has run too warm since about 2013, so the hot days may be fewer. In the May 2024 heat wave Santiago Bayacora reached 40 °C on the 23rd, while El Pueblito reached 37 °C the same day."
    },
    "extremeCold": {
     "level": "moderate",
     "trend": "improving",
-    "note": "On 13 December 1997 the thermometers fell to −17 °C at El Pueblito, −12 °C at Peña del Águila and −11 °C at Santiago Bayacora. The grid gives about 17 frost nights in an ordinary year; the old city station fell to −12 °C in January 1951."
+    "note": "On 13 December 1997 the thermometers fell to −17 °C at El Pueblito, −12 °C at Peña del Águila and −11 °C at Santiago Bayacora. The grid gives about 17 frost nights in an ordinary year, probably too few because it has run too warm since about 2013; the old city station fell to −12 °C in January 1951."
    },
    "smoke": {
     "level": "moderate",
@@ -273,7 +273,7 @@
    {
     "placeId": "mazatlan-mx",
     "label": "Mazatlán",
-    "note": "About 199 km west-southwest, at sea level across the range. Its corrected grid averages about 14 °C on January nights and has no frost, and about 190 nights a year stay above 20 °C, against almost none in Durango."
+    "note": "About 199 km west-southwest, at sea level across the range. Its corrected grid averages about 14 °C on January nights and has no frost, and about 189 nights a year stay above 20 °C, against almost none in Durango."
    },
    {
     "placeId": "zacatecas-mx",
@@ -538,25 +538,25 @@
     "url": "https://www.cronica.com.mx/nacional/2026/10/06/avanza-construccion-de-la-presa-el-tunal-ii-para-garantizar-abasto-de-agua-en-durango/"
    }
   ],
-  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, with moderate confidence. In December 2026 a false drop in the grid’s rain from 2013 was repaired with four gauges: Colonia Insurgentes (4.9 km), El Pueblito, Santiago Bayacora and Peña del Águila. That raised the yearly figure from 435 to about 470 mm. The level itself is still uncertain: the gauges at the city’s edge disagree, at about 480 and 560 mm, and the three valley stations used here average 557.5 to 584 mm (1991–2020), so treat 470 mm as the low end. Temperature is not corrected. The old city station (SMN 10092) stops in 2000. Frost counts at El Pueblito jump widely between years and are not quoted. The code is BSk, with a grid annual mean of about 17.7 °C, just under the 18 °C line for BSh; El Pueblito’s cooler, wetter normals sit near the edge of a temperate climate. Hardiness, soil pH, risk levels and scores are editorial estimates. Flood deaths, fires, smoke, the water plant and well quality, hospitals and the mine’s later history rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025, and confidence in them is low. In December 2026 a false drop in the grid’s rain from 2013 was repaired with four gauges: Colonia Insurgentes (4.9 km), El Pueblito, Santiago Bayacora and Peña del Águila. That raised the yearly figure from 435 to about 470 mm. The level itself is still uncertain: the gauges at the city’s edge disagree, at about 480 and 560 mm, and the three valley stations used here average 557.5 to 584 mm (1991–2020), so treat 470 mm as the low end. Temperature is not corrected, and it is doubtful: from about 2013 the grid turns about 1.5 °C warmer by day and by night than it should, and no station near the city has a complete and steady record to repair it. The averages shown are therefore probably a little too warm and the frost count too low, and no temperature change since 1991–2020 is given. The old city station (SMN 10092) stops in 2000. Frost counts at El Pueblito jump widely between years and are not quoted. The code is BSk, with a grid annual mean of about 17.7 °C, just under the 18 °C line for BSh, and a cooler true mean would only move it further from that line; El Pueblito’s cooler, wetter normals sit near the edge of a temperate climate. Hardiness, soil pH, risk levels and scores are editorial estimates. Flood deaths, fires, smoke, the water plant and well quality, hospitals and the mine’s later history rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Durango is used here. For Mexico as a whole, warming of 1.1 to 3.0 °C is expected by 2060, with more variable and more intense rain. Here that points to hotter Mays, higher water demand and a less predictable start to the storm season.",
    "outlook2100": "National projections put warming at 1.3 to 4.8 °C by 2090 and annual rainfall 3 to 15% lower, with wide regional differences. For the city that would mean more pressure on its wells and reservoirs, and drier forest in the sierra before the rains.",
    "keyShifts": [
     {
      "variable": "Annual rainfall",
-     "direction": "down",
-     "note": "The 1996–2025 mean is about 4% below 1991–2020, after the repair of a false drop in the grid. The two periods overlap heavily, so this is a hint, not a trend line."
+     "direction": "mixed",
+     "note": "The 1996–2025 mean is about 4% below 1991–2020, after the repair of a false drop in the grid. The two periods overlap heavily and the repaired record is uncertain, so this is not a trend. National projections point to 3 to 15% less rain by 2090."
     },
     {
      "variable": "Winter night lows",
      "direction": "up",
-     "note": "January nights in 1996–2025 ran about 0.3 °C warmer than in 1991–2020 in the grid."
+     "note": "Warming is projected for Mexico as a whole. No local figure can be given: the grid’s nights turned falsely warm around 2013, and no station near the city has a complete, steady record."
     },
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 in the grid."
+     "note": "National projections point to more heat. The grid’s afternoons turned falsely warm around 2013 too, so how much the city’s summers have changed is not known."
     }
    ],
    "resilienceNote": "Height keeps summer nights cool, near 14 °C, and that is a real buffer. Water is the weak point: supply from wells and dams, a rainy season of four months, and single years, such as 2023, that deliver less than half the normal rain."
@@ -576,7 +576,7 @@
     "title": "Two winters on one valley floor",
     "paragraphs": [
      "Peña del Águila and Santiago Bayacora stand at 1,890 and 1,900 m, one about 20 km north of the city and the other about 15 km south-southeast. By day in January they are much alike, at 21.0 and 21.4 °C. By dawn they are not: the mean low is 0.5 °C at the first and 4.0 °C at the second (1991–2020).",
-     "The difference adds up over a season. In the 21 years between 1991 and 2020 when both stations have nearly complete records, Peña del Águila averages about 41 nights a year at or below freezing and Santiago Bayacora about 7. The grid cell for the city falls between them, with about 17.",
+     "The difference adds up over a season. In the 21 years between 1991 and 2020 when both stations have nearly complete records, Peña del Águila averages about 41 nights a year at or below freezing and Santiago Bayacora about 7. The grid cell for the city falls between them, with about 17, though it has run too warm since about 2013 and probably undercounts.",
      "Clear, dry winter nights let the ground lose heat, and the chilled air drains towards lower, flatter land. That is the probable cause, but no one at these stations measured it for this profile, and siting and instruments may add to the gap. The practical point stands: ask about frost at the plot itself before planting anything tender."
     ]
    },
@@ -668,10 +668,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Rain down about 4%, January nights up 0.3 °C, summer afternoons up 0.2 °C",
+    "claim": "Rain down about 4%; the temperature changes are withheld",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.3; annualPrecipDeltaPct -4",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct -4",
     "via": "datasheet"
    },
    {
@@ -913,6 +913,14 @@
     "sourceUrl": "https://www.cronica.com.mx/nacional/2026/10/06/avanza-construccion-de-la-presa-el-tunal-ii-para-garantizar-abasto-de-agua-en-durango/",
     "quote": "avanza construccion de la presa el tunal ii para garantizar abasto de agua en durango",
     "via": "search-snippet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Confidence is low, and the grid turns too warm after about 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "the grid turns about 1.5 °C too warm at the break by day and by night, and no station near the city has a complete and steady record",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1089,6 +1097,78 @@
     "was": "more than twice the city’s grid rainfall",
     "now": "nearly twice the rain that gauges in the valley measure",
     "why": "The short summary says rain nearly doubles towards El Salto; both now compare gauges (1,033 mm against 557.5 to 584 mm)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "ample for maize, beans and chilies.",
+    "now": "ample for maize, beans and chilies even if the true season is somewhat shorter, since the grid has run too warm from about 2013.",
+    "why": "The grid turns about 1.5 °C warmer at the break, which lengthens its frost-free season."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about five days a year above 35 °C and almost no nights above 20 °C.",
+    "now": "The grid averages about five days a year above 35 °C and almost no nights above 20 °C; it has run too warm since about 2013, so the hot days may be fewer.",
+    "why": "Says which way the count is likely to be wrong."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid gives about 17 frost nights in an ordinary year;",
+    "now": "The grid gives about 17 frost nights in an ordinary year, probably too few because it has run too warm since about 2013;",
+    "why": "Says which way the count is likely to be wrong."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The grid cell for the city falls between them, with about 17.",
+    "now": "The grid cell for the city falls between them, with about 17, though it has run too warm since about 2013 and probably undercounts.",
+    "why": "Says which way the count is likely to be wrong."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January nights in 1996–2025 ran about 0.3 °C warmer than in 1991–2020 in the grid.",
+    "now": "Warming is projected for Mexico as a whole. No local figure can be given: the grid’s nights turned falsely warm around 2013, and no station near the city has a complete, steady record.",
+    "why": "The climate record now withholds this change: the grid turned too warm around 2013, so the difference was not a local trend."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 in the grid.",
+    "now": "National projections point to more heat. The grid’s afternoons turned falsely warm around 2013 too, so how much the city’s summers have changed is not known.",
+    "why": "The climate record now withholds this change: the grid turned too warm around 2013, so the difference was not a local trend."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with moderate confidence.",
+    "now": "and confidence in them is low.",
+    "why": "The record’s confidence was lowered from moderate to low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperature is not corrected. The old city station (SMN 10092) stops in 2000.",
+    "now": "Temperature is not corrected, and it is doubtful: from about 2013 the grid turns about 1.5 °C warmer by day and by night than it should, and no station near the city has a complete and steady record to repair it. The averages shown are therefore probably a little too warm and the frost count too low, and no temperature change since 1991–2020 is given. The old city station (SMN 10092) stops in 2000.",
+    "why": "States the second review’s finding and why the temperature changes are withheld."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "just under the 18 °C line for BSh;",
+    "now": "just under the 18 °C line for BSh, and a cooler true mean would only move it further from that line;",
+    "why": "The known error points away from the boundary."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "A 4% gap in a repaired, low-confidence record is too small to call a fall, and the note beside it said so."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The two periods overlap heavily, so this is a hint, not a trend line.",
+    "now": "The two periods overlap heavily and the repaired record is uncertain, so this is not a trend. National projections point to 3 to 15% less rain by 2090.",
+    "why": "Agrees with the new direction and names the source that does point drier."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 190 nights a year",
+    "now": "about 189 nights a year",
+    "why": "Mazatlán’s temperature record was corrected again."
    }
   ],
   "removed": [

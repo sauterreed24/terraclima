@@ -295,7 +295,7 @@
    {
     "placeId": "san-miguel-de-allende-mx",
     "label": "San Miguel de Allende",
-    "note": "About 52 km northwest and roughly 90 m higher. It gets somewhat more rain, about 628 mm a year against 553 mm, and winter nights average about 5.4 °C against 8.9 °C here, and frost comes on two or three nights a year. It is a much smaller city, with 72,452 people in 2020."
+    "note": "About 52 km northwest and roughly 90 m higher. It gets somewhat more rain, about 628 mm a year against 553 mm, and winter nights average about 5.4 °C against 8.9 °C here, and frost comes on one or two nights a year in its climate record. It is a much smaller city, with 72,452 people in 2020."
    },
    {
     "placeId": "morelia-mx",
@@ -684,10 +684,10 @@
    },
    {
     "field": "place.nearbyContrasts[0]",
-    "claim": "San Miguel winter nights 5.4 °C, frost two or three nights a year, 628 mm",
+    "claim": "San Miguel winter nights 5.4 °C, frost one or two nights a year, 628 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "San Miguel winter meanLowC 5.4; frostDays 2.5; annual precipMm 627.6",
+    "quote": "San Miguel winter meanLowC 5.4; frostDays 1.5; annual precipMm 627.6",
     "via": "datasheet"
    },
    {
@@ -1125,6 +1125,12 @@
     "was": "The figures in this profile follow Carrillo",
     "now": "The rain figures in this profile follow Carrillo",
     "why": "Only rain follows Carrillo; temperature follows the city observatory."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "frost comes on two or three nights a year",
+    "now": "frost comes on one or two nights a year in its climate record",
+    "why": "San Miguel de Allende’s climate record was corrected again in December 2026, now for temperature too."
    }
   ],
   "removed": [

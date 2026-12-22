@@ -4,7 +4,10 @@
   "Reviewed plan for places whose Daymet grid breaks part-way through the record; read by scripts/climate-data/period-bias.py, which works out the figures and writes them to station-bias.json.",
   "rain.method 'gauge': the station's own level, before and after the break, month by month. 'drift': only the change in the station/grid ratio at the break (median of the listed gauges), for a place no single gauge represents.",
   "breakYear is fitted from the station/grid series unless it is given here.",
-  "minYears lowers the five gauge years needed in every month; used only for Palenque, whose own gauge reports 3 to 6 years of each month after the break."
+  "minYears lowers the five gauge years needed in every month; used only for Palenque, whose own gauge reports 3 to 6 years of each month after the break.",
+  "rain.excludeDays leaves single days out of the ratio: 75 mm or more, at least 8 % of all the rain the gauge gives that calendar month in the period, while three or more other gauges within 30 km and the grid had a quarter of it or less within a day of it. Two are named exceptions. Monterrey's 533 mm of 26 July 2020 fell in Hurricane Hanna, but no gauge around the city confirms more than 360 mm. Mazatlán's 136 mm of 6 April 2006 is 87 % of all its April rain to 2012, and the only other gauge within 30 km stayed dry.",
+  "temperature is corrected where a station within the tolerances shows the grid stepping by 1 °C or more against it at the break, in the yearly mean or in June–August afternoons or December–February nights. nightsOnly leaves the afternoons alone where stations disagree about them.",
+  "shiftWithheld names the changes since 1991–2020 that come from a break nobody could repair: temperature steps of 1 °C or more, or a station/grid rain ratio that moves by more than 15 %, in the median of the stations within 30 km (or the nearest one beyond). In the United States and Canada, where one ratio serves the whole record, it names rain changes that two or more gauges put 5 points or more elsewhere. generate.ts writes null for them, so the app shows no change instead of a false one."
  ],
  "plans": {
   "xilitla-mx": {
@@ -28,7 +31,12 @@
      "MXN00026053"
     ]
    },
-   "reason": "Minas Nuevas, the nearest gauge, 8 km away. The grid lost two thirds of its rain at the break; four other gauges within 30 km fell far less or not at all."
+   "temperature": {
+    "stations": [
+     "MXN00026053"
+    ]
+   },
+   "reason": "Minas Nuevas, the nearest gauge, 8 km away. The grid lost two thirds of its rain at the break; four other gauges within 30 km fell far less or not at all. Nights: the grid turned about 2 °C too warm at the break, as at three other stations within 30 km."
   },
   "cuernavaca-mx": {
    "rain": {
@@ -49,7 +57,14 @@
     "method": "gauge",
     "stations": [
      "MXN00030026"
-    ]
+    ],
+    "excludeDays": {
+     "MXN00030026": [
+      "2012-02-29",
+      "2013-04-30",
+      "2018-11-09"
+     ]
+    }
    },
    "temperature": {
     "stations": [
@@ -63,14 +78,23 @@
     "method": "gauge",
     "stations": [
      "MXN00030452"
-    ]
+    ],
+    "excludeDays": {
+     "MXN00030452": [
+      "2014-03-17"
+     ]
+    }
    },
    "temperature": {
     "stations": [
      "MXN00030452"
     ]
    },
-   "reason": "Briones, 6 km from the city; Banderilla on the other side gives the same rain within 7 % and the same false warming in the grid (3–4 °C by day)."
+   "reason": "Briones, 6 km from the city; Banderilla on the other side gives the same rain within 7 % and the same false warming in the grid (3–4 °C by day).",
+   "precipDoubt": {
+    "level": "moderate",
+    "note": "Rain in the city itself is not measured in this record, and it varies over short distances here."
+   }
   },
   "valle-de-bravo-mx": {
    "rain": {
@@ -81,7 +105,14 @@
     "only": "after",
     "breakYear": 2013
    },
-   "reason": "The dam gauge on the lake, from the break on; before it the grid agreed with the town station within 5 %."
+   "temperature": {
+    "stations": [
+     "MXN00015165",
+     "MXN00015130"
+    ],
+    "breakYear": 2013
+   },
+   "reason": "The dam gauge on the lake, from the break on; before it the grid agreed with the town station within 5 %. Temperature from the town station to 2012 and the dam station after it, 4 km apart and at the same height. The grid's summer afternoons turned about 2 °C too warm at the break, as at fifteen stations within 30 km, and the lake shore's nights are milder than the grid throughout."
   },
   "guanajuato-mx": {
    "rain": {
@@ -118,7 +149,13 @@
      "MXN00011093"
     ]
    },
-   "reason": "The town's own station; La Begoña, 11 km away, agrees on rain within 5 %."
+   "temperature": {
+    "stations": [
+     "MXN00011093"
+    ],
+    "breakYear": 2013
+   },
+   "reason": "The town's own station; La Begoña, 11 km away, agrees on rain within 5 %. The grid's nights turned about 2 °C too warm at the break, as at La Begoña and Dos Arroyos."
   },
   "parras-de-la-fuente-mx": {
    "rain": {
@@ -127,14 +164,27 @@
      "MXN00005024"
     ]
    },
-   "reason": "The town's own station; the only gauge within 30 km."
+   "temperature": {
+    "stations": [
+     "MXN00005024"
+    ],
+    "whole": true
+   },
+   "reason": "The town's own station; the only gauge within 30 km. Its nights are 1–2 °C milder than the grid, most of all in winter. The grid does not step by a full degree against it, so one correction serves the whole record."
   },
   "monterrey-mx": {
    "rain": {
     "method": "gauge",
     "stations": [
      "MXN00019052"
-    ]
+    ],
+    "excludeDays": {
+     "MXN00019052": [
+      "1992-11-03",
+      "1992-11-23",
+      "2020-07-26"
+     ]
+    }
    },
    "temperature": {
     "stations": [
@@ -149,9 +199,21 @@
     "stations": [
      "MXM00076458"
     ],
-    "breakYear": 2013
+    "breakYear": 2013,
+    "excludeDays": {
+     "MXM00076458": [
+      "1998-10-02",
+      "2006-04-06"
+     ]
+    }
    },
-   "reason": "The coastal observatory (rain and the earlier whole-record temperature correction); Siqueros, 20 km inland, shows the same loss of rain in the grid."
+   "temperature": {
+    "stations": [
+     "MXM00076458"
+    ],
+    "breakYear": 2014
+   },
+   "reason": "The coastal observatory (rain and the earlier whole-record temperature correction); Siqueros, 20 km inland, shows the same loss of rain in the grid. The grid's summer afternoons turned about 1.5 °C too warm at the break, as at Siqueros, so temperature is corrected separately before and after it."
   },
   "taxco-mx": {
    "rain": {
@@ -196,9 +258,19 @@
     "method": "gauge",
     "stations": [
      "MXN00005048"
+    ],
+    "excludeDays": {
+     "MXN00005048": [
+      "2010-04-12"
+     ]
+    }
+   },
+   "temperature": {
+    "stations": [
+     "MXN00005048"
     ]
    },
-   "reason": "The city's own station. The grid ran a third too dry until the break and a third too wet after it, so the single ratio used before overshot. SMN places the station 8 km east of the point; NOAA's copy says 0.8 km."
+   "reason": "The city's own station. The grid ran a third too dry until the break and a third too wet after it, so the single ratio used before overshot. SMN places the station 8 km east of the point; NOAA's copy says 0.8 km. The grid's afternoons turned about 1 °C too cool at the break; El Tunal and Arteaga show the same direction. City nights are milder than the grid."
   },
   "puerto-vallarta-mx": {
    "rain": {
@@ -209,7 +281,14 @@
     ],
     "breakYear": 2013
    },
-   "reason": "No gauge represents the whole city: El Cuale at the foot of the southern hills measures about 1,780 mm a year, San José del Valle on the northern plain about 1,100 mm. Both show the grid losing half its rain at the break, so only that loss is repaired."
+   "temperature": {
+    "stations": [
+     "GSOD76601399999"
+    ],
+    "breakYear": 2014,
+    "nightsOnly": true
+   },
+   "reason": "No gauge represents the whole city: El Cuale at the foot of the southern hills measures about 1,780 mm a year, San José del Valle on the northern plain about 1,100 mm. Both show the grid losing half its rain at the break, so only that loss is repaired. Nights follow the airport, 4 km away on the same shore, which reported around the clock: the grid's nights turned about 2 °C warmer at the break and the airport's did not. Afternoons are left alone because the stations disagree about them by up to 5 °C."
   },
   "patzcuaro-mx": {
    "rain": {
@@ -236,7 +315,11 @@
     ],
     "breakYear": 2013
    },
-   "reason": "The gauges at the city's edge disagree about the level (about 480 and 560 mm), so only the grid's change at the break is repaired, from four gauges around the city."
+   "reason": "The gauges at the city's edge disagree about the level (about 480 and 560 mm), so only the grid's change at the break is repaired, from four gauges around the city.",
+   "tempDoubt": {
+    "level": "low",
+    "note": "Temperature is uncorrected: the grid turns about 1.5 °C too warm at the break by day and by night, and no station near the city has a complete and steady record."
+   }
   },
   "zacatlan-de-las-manzanas-mx": {
    "rain": {
@@ -250,7 +333,11 @@
      "MXN00021107"
     ]
    },
-   "reason": "The town's own station, on the plateau edge. The grid turned about 3 °C too warm by day and 2 °C by night at the break, as at five stations within 30 km."
+   "reason": "The town's own station, on the plateau edge. The grid turned about 3 °C too warm by day and 2 °C by night at the break, as at five stations within 30 km.",
+   "precipDoubt": {
+    "level": "moderate",
+    "note": "The gauge has only a few complete years before 2013, so confidence is moderate."
+   }
   },
   "ajijic-lake-chapala-mx": {
    "temperature": {
@@ -279,7 +366,13 @@
     "method": "gauge",
     "stations": [
      "MXN00005055"
-    ]
+    ],
+    "excludeDays": {
+     "MXN00005055": [
+      "2012-09-28"
+     ]
+    },
+    "breakYear": 2013
    },
    "temperature": {
     "stations": [
@@ -306,7 +399,7 @@
      "lon": -116.5972
     }
    },
-   "reason": "The dam at the city's edge, with a complete record. It replaces El Ciprés, which stopped in 2014. Afternoons agree with El Ciprés and nights are much warmer than the grid, which turned about 5 °C too cold at night at the break. SMN's printed longitude (−115.597) is a misprint for −116.597."
+   "reason": "The dam at the city's edge, with a complete record. It replaces El Ciprés, which stopped in 2014. By day the shore at El Ciprés is 1.0–2.7 °C cooler than the dam. Nights are much warmer than the grid, which turned about 5 °C too cold at night at the break. SMN's printed longitude (−115.597) is a misprint for −116.597."
   },
   "valle-guadalupe-mx": {
    "rain": {
@@ -329,7 +422,12 @@
      "MXN00003074"
     ]
    },
-   "reason": "The city's own station; three other gauges show the same change at the break."
+   "temperature": {
+    "stations": [
+     "MXN00003074"
+    ]
+   },
+   "reason": "The city's own station; three other gauges show the same change at the break. Afternoons: the grid turned about 2 °C too warm at the break, as at five other stations within 30 km."
   },
   "todos-santos-mx": {
    "rain": {
@@ -350,7 +448,12 @@
     "method": "gauge",
     "stations": [
      "MXN00014142"
-    ]
+    ],
+    "excludeDays": {
+     "MXN00014142": [
+      "2013-12-21"
+     ]
+    }
    },
    "temperature": {
     "stations": [
@@ -380,7 +483,11 @@
      "MXN00014099"
     ]
    },
-   "reason": "The town's own station; La Manzanilla de la Paz, 16 km away, confirms its wetter years after the break. Its temperatures jump against every neighbour and are not used."
+   "reason": "The town's own station; La Manzanilla de la Paz, 16 km away, confirms its wetter years after the break. Its temperatures jump against every neighbour and are not used.",
+   "tempDoubt": {
+    "level": "low",
+    "note": "Temperature is uncorrected: the grid turns about 2 °C too warm by day and 1.4 °C by night at the break against nine stations within 30 km, and none of them can stand for the town."
+   }
   },
   "zacatecas-mx": {
    "rain": {
@@ -389,7 +496,12 @@
      "MXN00032086"
     ]
    },
-   "reason": "The city's own station; ten of twelve other gauges within 30 km show the same loss of rain in the grid at the break."
+   "temperature": {
+    "stations": [
+     "MXN00032086"
+    ]
+   },
+   "reason": "The city's own station; ten of twelve other gauges within 30 km show the same loss of rain in the grid at the break. Afternoons: the grid turned about 1–2 °C too warm at the break, as at La Bufa and Guadalupe; winter nights in the city are 2–3 °C milder than the grid."
   },
   "hermosillo-mx": {
    "rain": {
@@ -398,7 +510,13 @@
      "MXN00026139"
     ]
    },
-   "reason": "City station; much warmer nights than the grid, and about a fifth more rain."
+   "temperature": {
+    "stations": [
+     "MXN00026139"
+    ],
+    "breakYear": 2014
+   },
+   "reason": "City station; much warmer nights than the grid, and about a fifth more rain. The grid's winter nights came about 2 °C closer to the city's at the break, so temperature is corrected separately before and after it."
   },
   "queretaro-mx": {
    "rain": {
@@ -489,7 +607,7 @@
     ],
     "lastYear": 2020
    },
-   "reason": "Town station; the grid overstates precipitation in the Coast Mountains' lee, and more so from about 2013. The gauge stopped in 2021 and the grid then doubled its precipitation, with no gauge to correct it: 2021–2025 are left out of the precipitation normal, which rests on 25 years."
+   "reason": "Town station; the grid overstates precipitation in the Coast Mountains' lee, and more so from about 2013. The gauge stopped in 2021 and the grid then doubled its precipitation, with no gauge to correct it: 2021–2025 are held at the corrected level of 2011–2020, so they add no information."
   },
   "sunshine-coast-bc": {
    "rain": {
@@ -506,7 +624,11 @@
     "whole": true,
     "nightsOnly": true
    },
-   "reason": "Sechelt's automatic station, 3 km from the point. Rain: Merry Island and Pender Harbour also measure about a quarter less than the grid; Gibsons, 18 km east, is wetter. Nights: both Sechelt stations are 1.5–2 °C colder than the grid all year; afternoons agree."
+   "reason": "Sechelt's automatic station, 3 km from the point. Rain: Merry Island and Pender Harbour also measure about a quarter less than the grid; Gibsons, 18 km east, is wetter. Nights: both Sechelt stations are 1.5–2 °C colder than the grid all year; afternoons agree.",
+   "precipDoubt": {
+    "level": "moderate",
+    "note": "Rain changes over short distances on this coast and the gauges disagree about its level, so confidence is moderate."
+   }
   },
   "churchill-mb": {
    "rain": {
@@ -517,7 +639,11 @@
      "CAN05060606"
     ]
    },
-   "reason": "The airport's staffed gauges, which reported to 2008 and 2009 and agree with each other. The grid measures about a quarter less all year. The automatic gauge that followed catches too little snow, and the grid copies it. Temperature corrections to the airport stay as they were."
+   "reason": "The airport's staffed gauges, which reported to 2008 and 2009 and agree with each other. The grid measures about a quarter less all year. The automatic gauge that followed catches too little snow, and the grid copies it. Temperature corrections to the airport stay as they were.",
+   "precipDoubt": {
+    "level": "moderate",
+    "note": "Both gauges closed by 2009 and nothing has measured the level since, so confidence is moderate."
+   }
   },
   "haida-gwaii-bc": {
    "rain": {
@@ -535,8 +661,129 @@
    "reason": "Until 2007 the grid gave twice the precipitation of Sandspit Airport, 18 km east; from 2008 it matches the airport's three successive gauges within 5 %. Only that change is repaired.",
    "precipDoubt": {
     "level": "low",
-    "note": "No gauge in the village itself could be found to check the level."
+    "note": "The village's own gauge (CAN01056590) ran from 1914 to 1948 and averaged about 1,730 mm a year, more than the level shown, and nothing has measured it since."
    }
+  }
+ },
+ "shiftWithheld": {
+  "puerto-escondido-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC",
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid loses 40 % of its rain and its nights turn about 3 °C warmer after 2012. The airport, 2.5 km away, shows no such warming, but it reports only by day and no gauge is near enough to repair the rain."
+  },
+  "real-catorce-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC",
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's afternoons turn about 4 °C cooler against six stations after 2012, all of them 500 m or more below the town."
+  },
+  "cuauhtemoc-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC",
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's winter nights jump by 7 °C after 2012. The town station closed in 2003, and Bachíniva, 56 km away, warmed by less than 2 °C."
+  },
+  "creel-mx": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid loses half its rain after 2012 and the town gauges cover too few years to repair it."
+  },
+  "mazamitla-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC"
+   ],
+   "reason": "Nine stations within 30 km show the grid turning about 2 °C too warm by day and 1.4 °C by night at the break, but none that stands near the town can correct it."
+  },
+  "palenque-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC"
+   ],
+   "reason": "The town station has too few days after 2012 to test the grid; the nearest that has them, 38 km away, shows it turning 1.3 °C too warm."
+  },
+  "durango-mx": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC"
+   ],
+   "reason": "The grid turns about 1.5 °C too warm at the break by day and by night, and no station near the city has a complete and steady record."
+  },
+  "puerto-vallarta-mx": {
+   "fields": [
+    "jjaHighDeltaC"
+   ],
+   "reason": "The grid's summer afternoons turn about 2 °C too warm at the break, and the stations disagree about their level."
+  },
+  "patzcuaro-mx": {
+   "fields": [
+    "jjaHighDeltaC"
+   ],
+   "reason": "The grid's summer afternoons turn 1–3 °C too warm at the break at four of five stations, and no station represents the town."
+  },
+  "taxco-mx": {
+   "fields": [
+    "jjaHighDeltaC"
+   ],
+   "reason": "The grid's summer afternoons turn about 1 °C too warm at the break in the median of 21 stations, which disagree about their level."
+  },
+  "toluca-mx": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's rain falls by about a third against the gauges after 2012, although its thirty-year mean is right."
+  },
+  "oaxaca-mx": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's rain rises by about a quarter against twelve gauges after 2012."
+  },
+  "campeche-mx": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's rain falls by about a fifth against five gauges after 2012."
+  },
+  "orizaba-mx": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "No gauge could correct the grid's rain between 2013 and 2018."
+  },
+  "avalon-ca": {
+   "fields": [
+    "jjaHighDeltaC",
+    "janLowDeltaC",
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid's summer afternoons rise from about 16 °C to 22 °C between 1997 and 2003 and its rain falls by a third to a half against five gauges. No station shows either."
+  },
+  "juneau-ak": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "From about 2003 the grid's rain rises by 45 % against the airport and Auke Bay gauges, which rose by about a tenth."
+  },
+  "palm-springs-ca": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "The grid overstates the wet years before 2003 against both gauges within 30 km. Rain has fallen, but by about 10 % between the two periods, not 18 %."
+  },
+  "sequim-wa": {
+   "fields": [
+    "annualPrecipDeltaPct"
+   ],
+   "reason": "Both gauges within 30 km put the change in rain 4 to 7 points above the grid's."
   }
  }
 }

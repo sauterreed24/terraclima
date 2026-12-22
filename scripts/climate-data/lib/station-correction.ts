@@ -83,6 +83,8 @@ export interface StationCorrection {
   driftGauges?: Array<{ stationId: string; name: string; distanceKm: number; elevationDeltaM: number; gaugeYears: number[]; annualRatio: number[] }>;
   /** Rainfall stays doubtful whatever was corrected; caps the confidence. */
   precipDoubt?: { level: "moderate" | "low"; note: string };
+  /** The same for a break in the temperatures that no station could repair. */
+  tempDoubt?: { level: "moderate" | "low"; note: string };
 }
 
 export interface StationCorrectionFile {
@@ -202,7 +204,7 @@ export function applyStationCorrection(rows: DaymetDailyRow[], c: StationCorrect
 
 const round1 = (n: number) => Math.round(n * 10) / 10;
 
-export const networkLabel = (s: { network: string }) => (s.network === "SMN" ? "SMN station" : "GHCN-Daily");
+export const networkLabel = (s: { network: string }) => (s.network === "SMN" ? "SMN station" : s.network === "GSOD" ? "NOAA airport station" : "GHCN-Daily");
 const years = (p: { fromYear: number; toYear: number }) => `${p.fromYear}–${p.toYear}`;
 
 /** Validation receipt for a corrected place. */
@@ -218,10 +220,11 @@ export function stationValidation(c: StationCorrection): ClimateValidation {
   // A stand-in is a neighbour's gauge, not the place's own record, so it does not earn "validated"
   // (and with it high data confidence). Neither does rainfall that needed a large correction, rests
   // on few gauge years or stays doubtful.
-  const exceptionReason = standIn ?? precipExceptionReason(c);
+  const exceptionReason = standIn ?? (c.tempDoubt ? "grid-break-uncorrected" : precipExceptionReason(c));
+  const doubts = [c.precipDoubt, c.tempDoubt].filter(d => d !== undefined);
   const rain = c.precipStation;
   return {
-    status: c.precipDoubt?.level === "low" ? "grid-only" : exceptionReason ? "reviewed-exception" : "validated",
+    status: doubts.some(d => d.level === "low") ? "grid-only" : exceptionReason ? "reviewed-exception" : "validated",
     ...(exceptionReason ? { exceptionReason } : {}),
     stations: [c.station, ...(rain ? [rain] : [])].map(s => ({ ...s, monthCompletenessMin: 0.8 })),
     bias: {
@@ -235,6 +238,6 @@ export function stationValidation(c: StationCorrection): ClimateValidation {
         ? `; precipitation month by month (${c.precipPeriods.map(years).join(", ")}) to ${networkLabel(rain)} ${rain.stationId} (${rain.name}, ${rain.distanceKm} km)`
         : "") +
       (c.driftGauges ? `; only the grid's change at the break is repaired, from ${c.driftGauges.length} gauge${c.driftGauges.length > 1 ? "s" : ""} within 30 km` : "") +
-      `: ${c.reason}${c.precipDoubt ? ` ${c.precipDoubt.note}` : ""}`,
+      `: ${[c.reason, ...doubts.map(d => d.note)].join(" ")}`,
   };
 }

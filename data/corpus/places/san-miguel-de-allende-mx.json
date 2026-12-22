@@ -13,7 +13,7 @@
   "elevationM": 1910,
   "reliefContext": "A hillside town at about 1,910 m on the central Mexican plateau, above the Laja River and its Allende reservoir. Four arroyos meet in the city. Across the municipality the land runs from about 1,700 m to 2,900 m: alluvial plains and low hills, broken by canyon-cut tableland, steep ranges and old shield volcanoes.",
   "biome": "Semi-arid grassland with mesquite and scrub, rain-fed cropland on the plains, and forest covering about 15% of the municipality",
-  "koppen": "BSk",
+  "koppen": "BSh",
   "archetypes": [
    "monsoon-edge",
    "mild-winter-foothills"
@@ -23,8 +23,8 @@
    "monsoon-lift"
   ],
   "summaryShort": "A cobbled hillside town at about 1,910 m, with warm afternoons, cool nights, a long dry season and most of its rain packed into four months.",
-  "summaryImmersive": "In January the sun warms San Miguel de Allende to about 23 °C by afternoon, and before dawn the same streets are near 5 °C. Altitude does that. At about 1,910 m the dry plateau air heats fast and loses its heat after dark, by about 18 °C on a winter day. The hottest weather comes before the rain, not in midsummer: May afternoons average about 30 °C, then the summer rains bring them down to about 27 °C and turn the hills green. About three-quarters of the year’s rain falls from June to September, and dry spells of more than three months are normal. The colonial centre, a World Heritage Site since 2008, draws visitors and foreign residents. The harder facts are underneath: a falling water table, wells with arsenic and fluoride, and high housing costs.",
-  "whyDistinct": "Height holds down the heat that this latitude would otherwise bring: no night in an average year stays above 20 °C, although May afternoons reach about 30 °C. The rain arrives late, so the warmest month is May and July is cooler. The effect varies over short distances. In the 1991–2020 station normals Dolores Hidalgo, about 33 km northwest at a similar height, has afternoons almost 2 °C warmer, slightly colder nights and about a quarter less rain than the station in San Miguel.",
+  "summaryImmersive": "In January the sun warms San Miguel de Allende to about 23 °C by afternoon, and before dawn the same streets are near 5 °C. Altitude does that. At about 1,910 m the dry plateau air heats fast and loses its heat after dark, by about 18 °C on a winter day. The hottest weather comes before the rain, not in midsummer: May afternoons average about 31 °C, then the summer rains bring them down to about 27 °C and turn the hills green. About three-quarters of the year’s rain falls from June to September, and dry spells of more than three months are normal. The colonial centre, a World Heritage Site since 2008, draws visitors and foreign residents. The harder facts are underneath: a falling water table, wells with arsenic and fluoride, and high housing costs.",
+  "whyDistinct": "Height holds down the heat that this latitude would otherwise bring: no night in an average year stays above 20 °C, although May afternoons reach about 31 °C. The rain arrives late, so the warmest month is May and July is cooler. The effect varies over short distances. In the 1991–2020 station normals Dolores Hidalgo, about 33 km northwest at a similar height, has afternoons almost 2 °C warmer, slightly colder nights and about a quarter less rain than the station in San Miguel.",
   "climate": {
    "tempHighC": [
     23,
@@ -113,7 +113,7 @@
     "Frost-tender subtropical fruit on open, low ground, where some winters bring several freezing nights",
     "Thirsty lawns and tropical ornamentals over a falling aquifer"
    ],
-   "homeGarden": "The growing season is long: about 346 frost-free days in the grid record, though the town station has logged freezing nights into March in its 1991–2020 record. Sow maize, beans and squash as the rains start in June, grow salad crops through winter under light cover, and store rainwater for spring.",
+   "homeGarden": "The growing season is long, but not free of frost: an average year has one or two nights below 0 °C in the climate record and about five at 0 °C or lower at the town station, which has logged freezing nights into March (1991–2020). Sow maize, beans and squash as the rains start in June, grow salad crops through winter under light cover, and store rainwater for spring.",
    "orchard": "Fruit orchards were planted here in the late nineteenth century and are still an important crop in the municipality, and vineyards near the town hold grape-harvest festivals. Cherimoyas and walnuts grow in the town’s Parque Juárez. May warmth and dry air make irrigation the limit.",
    "hardinessZone": "9b/10a (estimate)"
   },
@@ -141,7 +141,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −0.2 °C in the grid record, with frost on two or three nights; the town station averages about five. On 20 December 2003 the town station fell to −4 °C and La Begoña, about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day."
+    "note": "The coldest night of an average year is close to 0 °C in the climate record, with frost on one or two nights; the town station averages about five at 0 °C or lower. On 20 December 2003 the town station fell to −4 °C and La Begoña, about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006 and −6 °C for 21 November 2006, both doubtful readings: La Begoña logged 5 °C on each of those days."
    },
    "smoke": {
     "level": "moderate",
@@ -173,7 +173,7 @@
    {
     "placeId": "guanajuato-mx",
     "label": "Guanajuato",
-    "note": "The state capital, about 55 km west. It is about 1–2 °C warmer by day and about 2 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm."
+    "note": "The state capital, about 55 km west. It is up to about 1 °C warmer by day and about 2 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm."
    },
    {
     "label": "Dolores Hidalgo",
@@ -298,12 +298,12 @@
   ]
  },
  "experience": {
-  "feel": "Warm in the sun, cold in the shade. At about 1,910 m the air is dry and thin: January afternoons reach about 23 °C and the nights fall to about 5 °C. May is the hot, dusty peak at about 30 °C, and then the rains cool the afternoons and green the hills.",
+  "feel": "Warm in the sun, cold in the shade. At about 1,910 m the air is dry and thin: January afternoons reach about 23 °C and the nights fall to about 5 °C. May is the hot, dusty peak at about 31 °C, and then the rains cool the afternoons and green the hills.",
   "seasons": {
-   "winter": "Afternoons average about 23 °C and nights about 5 °C, with only about 37 mm of rain in three months. Frost comes on a few nights, so a heater or a fireplace earns its place after dark.",
-   "spring": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons average about 29 °C, nights about 10 °C, and the hills turn brown and dusty before the first storms of late May. In 2024 this season brought weeks at 35 °C or more.",
-   "summer": "The rainy season brings about 358 mm from June to August, more than half the year’s total. Afternoons ease to about 27 °C and nights stay near 13 °C; runoff can rush down the steep streets after a downpour.",
-   "autumn": "September is still wet, at about 117 mm, and October drops to about 42 mm. Afternoons average about 25 °C and nights about 10 °C, and the countryside stays green for a while after the rain ends."
+   "winter": "Afternoons average about 24 °C and nights about 5 °C, with only about 37 mm of rain in three months. Frost comes on a few nights, so a heater or a fireplace earns its place after dark.",
+   "spring": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons average about 30 °C, nights about 11 °C, and the hills turn brown and dusty before the first storms of late May. In 2024 this season brought weeks at 35 °C or more.",
+   "summer": "The rainy season brings about 358 mm from June to August, more than half the year’s total. Afternoons ease to about 28 °C and nights stay near 13 °C; runoff can rush down the steep streets after a downpour.",
+   "autumn": "September is still wet, at about 117 mm, and October drops to about 42 mm. Afternoons average about 25.5 °C and nights about 10 °C, and the countryside stays green for a while after the rain ends."
   },
   "travelerFit": "Visitors come for the neo-Gothic Parroquia, the colonial streets and galleries, Atotonilco’s murals and the late-September fiestas. Most are Mexican, many of them on weekend trips when hotels are busiest.",
   "residentFit": "It suits people who want a small, walkable art town with mild, dry winters, two hospitals and a sizeable foreign community, and who can handle hills, high housing costs and trips to Querétaro for more.",
@@ -314,7 +314,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
+    "note": "Rain (1991–2009 and 2010–2025) and temperature (1991–2012 and 2013–2025) corrected month by month to SMN station 11093 San Miguel de Allende, 0.3 km away, 30 overlapping years.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -467,9 +467,9 @@
     "url": "https://www.telediario.mx/comunidad/guanajuato-registra-550-hectareas-afectadas-incendios-forestales-2026"
    }
   ],
-  "confidenceNotes": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+  "confidenceNotes": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures are now corrected to the same station, because the grid’s nights turned about 2 °C too warm in 2013, as at La Begoña and Dos Arroyos. The correction matches averages, not extremes, so frost and heat are still understated: the record gives one or two nights a year below 0 °C and about three days at 35 °C or more, while the town station averages about three nights below 0 °C, about five at 0 °C or lower, and about 7 days at 35 °C or more. Climate type is hot steppe (BSh), on two boundaries: the yearly mean, about 18.3 °C, is just above the 18 °C line with cold steppe (BSk), and yearly rain is only about 3% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for the town is used here. The grid record already shows a small shift: June to August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020, and January nights about 0.2 °C warmer. Hotter, longer dry seasons like that of 2024 would raise demand on an aquifer that is already falling.",
+   "outlook2050": "No downscaled projection for the town is used here. The corrected record shows no warming between its two reference periods: June to August afternoons and January nights in 1996–2025 were within about 0.2 °C of 1991–2020. Hotter, longer dry seasons like that of 2024 would raise demand on an aquifer that is already falling.",
    "outlook2100": "No projection to 2100 is used here. The clearest long-run signal is underground: a 2016 research abstract puts the fall of the water table at about 1 m a year, and a 2018 abstract found arsenic higher in some of the basin’s wells than in 1999. In the editor’s reading, water quality and cost, more than afternoon heat, will decide how comfortable the town stays.",
    "keyShifts": [
     {
@@ -495,8 +495,8 @@
     "id": "summer-before-the-rain",
     "title": "Summer comes before the rain",
     "paragraphs": [
-     "The year here has its hot season in spring. Afternoons climb from about 23 °C in January to 30 °C in May, when the ground is bare and dry and the sun is high. Then cloud and rain arrive. By July the average afternoon is about 27 °C, some 3 °C cooler than May, although nights are slightly warmer, near 13 °C.",
-     "About three-quarters of the year’s rain falls between June and September. The town station counts about 13 days with rain in July and fewer than two in December (1991–2020). In the grid record the longest dry spell of an average year runs about 102 days, so a garden, a roof tank or a well has to carry winter and spring on stored water.",
+     "The year here has its hot season in spring. Afternoons climb from about 23 °C in January to 31 °C in May, when the ground is bare and dry and the sun is high. Then cloud and rain arrive. By July the average afternoon is about 27 °C, some 4 °C cooler than May, while nights hold near 13 °C.",
+     "About three-quarters of the year’s rain falls between June and September. The town station counts about 13 days with rain in July and fewer than two in December (1991–2020). In the climate record the longest dry spell of an average year runs about 102 days, so a garden, a roof tank or a well has to carry winter and spring on stored water.",
      "The totals swing widely. In the town station’s daily file 1999 brought about 319 mm and 2004 about 1,059 mm. Single storms matter too: 117 mm fell there on 4 August 2023, and 109 mm at La Begoña, about 11 km southwest, on 4 June 2026, each the largest daily amount in that station’s file."
     ]
    },
@@ -504,9 +504,9 @@
     "id": "height-and-its-neighbours",
     "title": "What height does, and where it stops",
     "paragraphs": [
-     "At about 1,910 m, dry air lets heat escape quickly after sunset. The day–night swing averages about 18 °C in winter and about 14 °C in summer, and no night in an average year stays above 20 °C. That is why thick walls, patios and evening fires make sense in the same house that needs shade at midday in May.",
+     "At about 1,910 m, dry air lets heat escape quickly after sunset. The day–night swing averages about 18 °C in winter and about 15 °C in summer, and no night in an average year stays above 20 °C. That is why thick walls, patios and evening fires make sense in the same house that needs shade at midday in May.",
      "Height does not explain everything. The station at Dolores Hidalgo, about 33 km northwest, stands at 1,937 m, within about 20 m of San Miguel’s, yet its 1991–2020 normals show afternoons almost 2 °C warmer, nights almost 1 °C colder and 469 mm of rain against 632 mm. The cause has not been measured here; local terrain and station siting are both possible.",
-     "Frost is rare in town and more common on low ground. The grid gives two or three frost nights a year, the town station about five and La Begoña, at 1,850 m, about six in their 1991–2020 records. A valley-floor plot should expect colder dawns than a hillside patio, which fits cold air draining downhill, though that is inferred."
+     "Frost is rare in town and more common on low ground. The climate record gives one or two frost nights a year, the town station about five and La Begoña, at 1,850 m, about six in their 1991–2020 records. A valley-floor plot should expect colder dawns than a hillside patio, which fits cold air draining downhill, though that is inferred."
     ]
    },
    {
@@ -521,7 +521,7 @@
   ]
  },
  "history": {
-  "why": "San Miguel de Allende sits at about 1,910 m on the semi-arid central Mexican plateau. Height keeps nights cool, near 13 °C even in midsummer, and dry winter air gives a day–night swing of about 18 °C. The rains arrive in June, so May is the hottest month, at about 30 °C, and July afternoons are about 3 °C cooler. Most of the year’s water falls in four months and the rest of the year depends on springs, wells and dams. Two springs fixed the town’s position in the 1550s; today it depends on wells into a water table that is falling.",
+  "why": "San Miguel de Allende sits at about 1,910 m on the semi-arid central Mexican plateau. Height keeps nights cool, near 13 °C even in midsummer, and dry winter air gives a day–night swing of about 18 °C. The rains arrive in June, so May is the hottest month, at about 31 °C, and July afternoons are about 4 °C cooler. Most of the year’s water falls in four months and the rest of the year depends on springs, wells and dams. Two springs fixed the town’s position in the 1550s; today it depends on wells into a water table that is falling.",
   "history": [
    "Otomí builders raised the ceremonial centre of Cañada de la Virgen above the Laja valley from about the sixth century and left it in the eleventh. When the Spanish came, a Chichimeca village called Itzcuinapan stood near the present town. The friar Juan de San Miguel founded a mission in 1542, but slave raids set off a long war, and in 1551 the Guamares, a Chichimeca people, attacked it. In 1555 Bernardo Cossin and the Indigenous leader Fernando de Tapia refounded the town to the east, beside two springs and on ground that was easier to defend.",
    "The road that carried silver from Zacatecas and Guanajuato to Mexico City ran through San Miguel el Grande, as it was then called. The town supplied the mines, wove textiles and housed wealthy hacienda owners, and by the middle of the eighteenth century its population was put at as many as 30,000. Most of its mansions and churches date from that boom. Ignacio Allende was born into a wealthy family here in 1769. In September 1810 he joined Miguel Hidalgo’s revolt, whose army marched in from Dolores; he was captured and executed in 1811. In 1826 the town became a city and took his name.",
@@ -802,18 +802,18 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Afternoons average about 30 °C in May and nights about 5 °C in January",
+    "claim": "Afternoons average about 31 °C in May and nights about 5 °C in January",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "warmestMonthHighC 30.2, coldestMonthLowC 4.8, longestDrySpellDays 101.9",
+    "quote": "warmestMonthHighC 31.2, coldestMonthLowC 4.6, longestDrySpellDays 101.9",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeCold.note",
-    "claim": "The coldest night of an average year is about −0.2 °C",
+    "claim": "The coldest night of an average year is close to 0 °C, with one or two frost nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 2.5, coldestNightOfAnAverageYearC -0.2",
+    "quote": "frostDays 1.5, coldestNightOfAnAverageYearC 0.2, daysAbove35C 3.1",
     "via": "datasheet"
    },
    {
@@ -831,6 +831,22 @@
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "queretaro-mx annual precipMm 552.9, winter meanLowC 8.9; guanajuato-mx summer precipMm 455.2",
     "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "No warming between the two reference periods in the corrected record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC -0.1, janLowDeltaC -0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Town station: about three nights a year below 0 °C and five at 0 °C or lower (computed from the daily file, 23 nearly complete years in 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "NOMBRE : SAN MIGUEL DE ALLENDE (SMN) ALTITUD : 1917 msnm",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1025,6 +1041,132 @@
     "was": "in the grid record, and frost comes on two or three nights.",
     "now": "in the grid record, with frost on two or three nights; the town station averages about five.",
     "why": "The note gave only the grid count, which the confidence notes call too low."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSk",
+    "now": "BSh",
+    "why": "The corrected record’s annual mean is 18.3 °C, above the 18 °C that separates hot (BSh) from cool (BSk) semi-arid climate; the station’s own normal is 18.2 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "May afternoons average about 30 °C",
+    "now": "May afternoons average about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "May afternoons reach about 30 °C",
+    "now": "May afternoons reach about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The growing season is long: about 346 frost-free days in the grid record, though the town station has logged freezing nights into March in its 1991–2020 record.",
+    "now": "The growing season is long, but not free of frost: an average year has one or two nights below 0 °C in the climate record and about five at 0 °C or lower at the town station, which has logged freezing nights into March (1991–2020).",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −0.2 °C in the grid record, with frost on two or three nights; the town station averages about five.",
+    "now": "The coldest night of an average year is close to 0 °C in the climate record, with frost on one or two nights; the town station averages about five at 0 °C or lower.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "It is about 1–2 °C warmer by day",
+    "now": "It is up to about 1 °C warmer by day",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.feel",
+    "was": "May is the hot, dusty peak at about 30 °C",
+    "now": "May is the hot, dusty peak at about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons average about 23 °C",
+    "now": "Afternoons average about 24 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 29 °C, nights about 10 °C",
+    "now": "Afternoons average about 30 °C, nights about 11 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons ease to about 27 °C",
+    "now": "Afternoons ease to about 28 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons average about 25 °C",
+    "now": "Afternoons average about 25.5 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
+    "now": "Rain (1991–2009 and 2010–2025) and temperature (1991–2012 and 2013–2025) corrected month by month to SMN station 11093 San Miguel de Allende, 0.3 km away, 30 overlapping years.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class.",
+    "now": "Temperatures are now corrected to the same station, because the grid’s nights turned about 2 °C too warm in 2013, as at La Begoña and Dos Arroyos. The correction matches averages, not extremes, so frost and heat are still understated: the record gives one or two nights a year below 0 °C and about three days at 35 °C or more, while the town station averages about three nights below 0 °C, about five at 0 °C or lower, and about 7 days at 35 °C or more. Climate type is hot steppe (BSh), on two boundaries: the yearly mean, about 18.3 °C, is just above the 18 °C line with cold steppe (BSk), and yearly rain is only about 3% under the limit of the semi-arid class.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The grid record already shows a small shift: June to August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020, and January nights about 0.2 °C warmer. Hotter,",
+    "now": "The corrected record shows no warming between its two reference periods: June to August afternoons and January nights in 1996–2025 were within about 0.2 °C of 1991–2020. Hotter,",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "to 30 °C in May",
+    "now": "to 31 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "some 3 °C cooler than May, although nights are slightly warmer, near 13 °C.",
+    "now": "some 4 °C cooler than May, while nights hold near 13 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "In the grid record the longest",
+    "now": "In the climate record the longest",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 14 °C in summer",
+    "now": "about 15 °C in summer",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The grid gives two or three frost nights a year, the town station",
+    "now": "The climate record gives one or two frost nights a year, the town station",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "history.why",
+    "was": "at about 30 °C, and July afternoons are about 3 °C cooler",
+    "now": "at about 31 °C, and July afternoons are about 4 °C cooler",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 2 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day.",
+    "now": "The town file also holds −8 °C for 10 February 2006 and −6 °C for 21 November 2006, both doubtful readings: La Begoña logged 5 °C on each of those days.",
+    "why": "The SMN daily file has a second reading below −4 °C that the note left out; La Begoña’s file (dia11033) reads 5 °C on both dates."
    }
   ],
   "removed": [

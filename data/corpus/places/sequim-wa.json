@@ -581,9 +581,9 @@
     "url": "https://airportguide.com/airport/info/SQV"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Sequim 2 E station (GHCN-Daily USC00457544, 3.3 km away, 31 overlapping years). The validation notes warn that the raw grid blends in wetter foothills and misses the cold-air pool, which is why the station correction matters. On the days both measured, the raw grid gave about 37% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high. Sunshine is not measured here, so no sunshine figures are given. The station’s 1991–2020 normals (about 428 mm a year) agree closely with the corrected record. The hardiness zone was read from the 2023 USDA state map and matches the record’s coldest night of about −8°C. Risk levels, trends and the soil pH range are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Sequim 2 E station (GHCN-Daily USC00457544, 3.3 km away, 31 overlapping years). The validation notes warn that the raw grid blends in wetter foothills and misses the cold-air pool, which is why the station correction matters. On the days both measured, the raw grid gave about 37% more rain than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate rather than high. Sunshine is not measured here, so no sunshine figures are given. The station’s 1991–2020 normals (about 428 mm a year) agree closely with the corrected record. No change in rain since 1991–2020 is given from the record, because the grid drifts drier than both long-running gauges nearby, Sequim 2 E and Chimacum; the comparison of those gauges is an editor’s calculation from NOAA daily records. The hardiness zone was read from the 2023 USDA state map and matches the record’s coldest night of about −8°C. Risk levels, trends and the soil pH range are editorial.",
   "climateChange": {
-   "outlook2050": "The corrected record shows only small changes so far: summer afternoons about 0.2°C warmer and January nights about 0.2°C warmer than the 1991–2020 means, with precipitation about 4% lower. The larger pressure is water. EPA cites projections that Washington’s spring snowpack falls about 44% by the 2040s under a moderate scenario, and the Dungeness is a snow-fed river.",
+   "outlook2050": "The corrected record shows only small changes so far: summer afternoons about 0.2°C warmer and January nights about 0.2°C warmer than the 1991–2020 means. Rain has hardly changed at the gauges: Sequim 2 E and Chimacum, less than 30 km away, each averaged no more than about 2% above their 1991–2020 means in 1996–2025. The larger pressure is water. EPA cites projections that Washington’s spring snowpack falls about 44% by the 2040s under a moderate scenario, and the Dungeness is a snow-fed river.",
    "outlook2100": "The same projections reach about a 65% loss of spring snowpack in Washington by the 2080s, and Olympic glaciers are expected largely to disappear by 2070. In the editor’s reading, the rain shadow itself will persist because it is set by the mountains, but late-summer river flow, already the valley’s limiting resource, is likely to tighten further.",
    "keyShifts": [
     {
@@ -1191,10 +1191,10 @@
    },
    {
     "field": "profile.climateChange",
-    "claim": "Changes since 1991–2020: +0.2 °C summer highs, +0.2 °C January lows, −4.4% precipitation",
+    "claim": "Changes since 1991–2020: +0.2 °C summer highs, +0.2 °C January lows; none given for precipitation",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.2; annualPrecipDeltaPct −4.4",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.2; annualPrecipDeltaPct null (withheld)",
     "via": "datasheet"
    },
    {
@@ -1348,6 +1348,22 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG",
     "quote": "English: A lavender farm in Sequim, WA during the Lavender Festival",
     "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Sequim 2 E about 2% wetter in 1996–2025 than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00457544.csv.gz",
+    "quote": "recomputed from daily PRCP, months with 25+ days: 439 mm in 1996–2025, 431 mm in 1991–2020",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Chimacum 4 S under 1% wetter in 1996–2025 than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00451414.csv.gz",
+    "quote": "recomputed from daily PRCP, months with 25+ days: 730 mm in 1996–2025, 726 mm in 1991–2020",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1614,6 +1630,18 @@
     "was": "and a long, gentle season for lavender, herbs and berries",
     "now": "and a cool, gentle growing season for lavender, herbs and berries",
     "why": "Growability describes a short, cool season with too little heat for tomatoes; “long” contradicted it."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "than the 1991–2020 means, with precipitation about 4% lower.",
+    "now": "than the 1991–2020 means. Rain has hardly changed at the gauges: Sequim 2 E and Chimacum, less than 30 km away, each averaged no more than about 2% above their 1991–2020 means in 1996–2025.",
+    "why": "Both long-running gauges nearby put the change in rain 4 to 7 points above the grid’s, so the climate record no longer gives one; the 4% fall came from the grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agree closely with the corrected record.",
+    "now": "agree closely with the corrected record. No change in rain since 1991–2020 is given from the record, because the grid drifts drier than both long-running gauges nearby, Sequim 2 E and Chimacum; the comparison of those gauges is an editor’s calculation from NOAA daily records.",
+    "why": "Both long-running gauges nearby put the change in rain 4 to 7 points above the grid’s, so the climate record no longer gives one; the 4% fall came from the grid."
    }
   ],
   "removed": []

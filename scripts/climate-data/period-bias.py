@@ -18,8 +18,10 @@ at the break, the median over several gauges within 30 km, so the place keeps th
 With --write the figures go into station-bias.json, which generate.ts applies.
 
 Needs numpy, the Daymet cache, and network access on the first run: SMN daily files (preferred, they
-run to the present) go to .cache/smn, GHCN-Daily files to .cache/ghcnd/by-station.
+run to the present) go to .cache/smn, GHCN-Daily files to .cache/ghcnd/by-station, and NOAA's daily
+summaries of airport reports (ids starting GSOD; temperature only) to .cache/gsod.
 """
+import csv
 import datetime as dt
 import gzip
 import io
@@ -36,6 +38,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 STATIONS = os.path.join(ROOT, "data/climate-v2/stations")
 Y0, NY = 1991, 35
 SMN = "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios"
+GSOD = "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access"
 GHCN = "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station"
 STATES = ("x ags bc bcs camp coah col chis chih df dgo gto gro hgo jal mex mich mor nay nl oax pue qro "
           "qroo slp sin son tab tamps tlax ver yuc zac").split()
@@ -95,6 +98,15 @@ def station(sid):
                             v[j, d.year - Y0, (d - dt.date(d.year, 1, 1)).days] = float(p[c])
                         except (ValueError, IndexError):
                             pass
+    elif sid.startswith("GSOD"):
+        for y in range(Y0, Y0 + NY):
+            path = fetch(f"{GSOD}/{y}/{sid[4:]}.csv", os.path.join(ROOT, ".cache/gsod", f"{sid[4:]}-{y}.csv"))
+            for row in csv.DictReader(io.open(path, encoding="utf8")):
+                head = {"NOMBRE": row["NAME"], "LATITUD": row["LATITUDE"], "LONGITUD": row["LONGITUDE"], "ALTITUD": row["ELEVATION"]}
+                d = dt.date.fromisoformat(row["DATE"])
+                for j, c in ((1, "MAX"), (2, "MIN")):
+                    if float(row[c]) < 900:
+                        v[j, y - Y0, (d - dt.date(y, 1, 1)).days] = (float(row[c]) - 32) / 1.8
     else:
         path = fetch(f"{GHCN}/{sid}.csv.gz", os.path.join(ROOT, ".cache/ghcnd/by-station", f"{sid}.csv.gz"))
         for line in gzip.open(path, "rt"):
@@ -183,7 +195,7 @@ def ref(sid, anchor, override, usable):
     head, _ = station(sid)
     num = lambda t: float(re.match(r"[-\d.]+", t).group())
     if head:
-        lat, lon, z, name, net = num(head["LATITUD"]), num(head["LONGITUD"]), num(head["ALTITUD"]), head["NOMBRE"], "SMN"
+        lat, lon, z, name, net = num(head["LATITUD"]), num(head["LONGITUD"]), num(head["ALTITUD"]), head["NOMBRE"], "GSOD" if sid.startswith("GSOD") else "SMN"
     else:
         (lat, lon, z, name), net = ghcn_header(sid), "GHCNd"
     lat, lon = override.get("lat", lat), override.get("lon", lon)
@@ -205,6 +217,9 @@ def fit(place, plan, anchor):
             head, v = station(sid)
             first = rain.get("firstYear", Y0)
             v[0, :first - Y0] = np.nan
+            for day in rain.get("excludeDays", {}).get(sid, []):
+                d = dt.date.fromisoformat(day)
+                v[0, d.year - Y0, (d - dt.date(d.year, 1, 1)).days] = np.nan
             a, b = monthly_rain(v, g)
             s, q = (a, b) if s is None else (np.where(np.isnan(s), a, s), np.where(np.isnan(s), b, q))
         ok = (~np.isnan(s)).sum(1) >= 8
@@ -307,8 +322,7 @@ def main():
         if "tmaxDeltaC" in old and not temp_ref:
             entry["tmaxDeltaC"], entry["tminDeltaC"] = old["tmaxDeltaC"], old["tminDeltaC"]
         entry.update(fitted)
-        if "precipDoubt" in plan:
-            entry["precipDoubt"] = plan["precipDoubt"]
+        entry.update({k: plan[k] for k in ("precipDoubt", "tempDoubt") if k in plan})
         bias["corrections"][place] = entry
         print(f"PERIOD {place} | {json.dumps({k: v for k, v in entry.items() if k not in ('reason',)}, ensure_ascii=False)}")
     if "--write" in sys.argv:

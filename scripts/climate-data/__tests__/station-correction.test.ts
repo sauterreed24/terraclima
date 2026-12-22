@@ -137,6 +137,8 @@ describe("station correction", () => {
     expect(stationValidation(drift).exceptionReason).toBe("precipitation-drift-only");
     const doubtful = { ...periods(1200, 20), precipDoubt: { level: "low" as const, note: "No gauge." } };
     expect(stationValidation(doubtful).status).toBe("grid-only");
+    const warmNights = { ...periods(1200, 20), tempDoubt: { level: "low" as const, note: "No station." } };
+    expect(stationValidation(warmNights)).toMatchObject({ status: "grid-only", exceptionReason: "grid-break-uncorrected" });
     expect(stationValidation({ ...correction, precipRatio: 0.65 }).status).toBe("reviewed-exception");
     expect(stationValidation({ ...correction, precipRatio: 0.8 }).status).toBe("validated");
   });

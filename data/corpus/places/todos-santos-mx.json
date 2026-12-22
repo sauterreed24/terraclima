@@ -25,7 +25,7 @@
    "hurricane-track"
   ],
   "summaryShort": "A spring-fed farm town on the Pacific side of southern Baja, where sea air delays the heat until July and most of the year’s rain comes with September storms.",
-  "summaryImmersive": "In May, La Paz is already hot, with afternoons near 34 °C. Todos Santos, about 78 km to the south on the Pacific side of the peninsula, averages about 26 °C. Sea air keeps spring mild here, and the real heat waits until July. August and September are the hard months: afternoons near 32 °C, nights around 22 °C, and storms that bring about 70% of a yearly rainfall of about 208 mm. Winter is dry, with afternoons near 26 °C and nights near 12 °C. A spring made farming possible in this desert. It watered a Jesuit mission, then sugar cane, and it failed around 1950 before returning in 1981. Mangoes, papayas, avocados and vegetables grow here now. The aquifer behind them is also the town’s water supply, and a fast-growing town is drawing on it.",
+  "summaryImmersive": "In May, La Paz is already hot, with afternoons near 35 °C. Todos Santos, about 78 km to the south on the Pacific side of the peninsula, averages about 26 °C. Sea air keeps spring mild here, and the real heat waits until July. August and September are the hard months: afternoons near 32 °C, nights around 22 °C, and storms that bring about 70% of a yearly rainfall of about 208 mm. Winter is dry, with afternoons near 26 °C and nights near 12 °C. A spring made farming possible in this desert. It watered a Jesuit mission, then sugar cane, and it failed around 1950 before returning in 1981. Mangoes, papayas, avocados and vegetables grow here now. The aquifer behind them is also the town’s water supply, and a fast-growing town is drawing on it.",
   "whyDistinct": "The California Current carries cold water down this coast, and upwelling cools the surface further. Air arriving from that sea holds down spring and early-summer afternoons in Todos Santos, while the Gulf side of the peninsula heats up. In the national weather service’s 1991–2020 normals the town station averages 25.3 °C on May afternoons, against 35.3 °C at La Paz. The advantage shrinks to about 6 °C cooler in August. Water is the second difference: higher ground in the Sierra de la Laguna gets about three times the town’s rain, and groundwater from the mountains supports farms along a coast that is otherwise desert.",
   "climate": {
    "tempHighC": [
@@ -151,7 +151,7 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The climate record averages only about 4 days a year above 35 °C, against about 116 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 85 nights a year stay above 20 °C."
+    "note": "The climate record averages only about 4 days a year above 35 °C, against about 140 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 85 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
@@ -285,7 +285,7 @@
    {
     "placeId": "la-paz-mx",
     "label": "La Paz, on the Gulf side",
-    "note": "About 78 km north, across the peninsula: afternoons average about 34 °C in May against 26 °C here, and about 116 days a year pass 35 °C against 4. It is a little drier, with about 171 mm of rain a year against 208 mm, and far larger, with 250,141 people in 2020."
+    "note": "About 78 km north, across the peninsula: afternoons average about 35 °C in May against 26 °C here, and about 140 days a year pass 35 °C against 4. It is a little drier, with about 171 mm of rain a year against 208 mm, and far larger, with 250,141 people in 2020."
    },
    {
     "label": "Cabo San Lucas, at the tip",
@@ -576,7 +576,7 @@
   "contrasts": [
    {
     "label": "La Paz (≈78 km N, on the Sea of Cortez)",
-    "note": "La Paz averages about 34 °C on May afternoons and passes 35 °C on about 116 days a year, against 4 in Todos Santos."
+    "note": "La Paz averages about 35 °C on May afternoons and passes 35 °C on about 140 days a year, against 4 in Todos Santos."
    },
    {
     "label": "Cabo San Lucas (≈70 km SSE, at the tip of the peninsula)",
@@ -606,10 +606,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "May 26 °C against 34 °C in La Paz; about 208 mm a year; winter 26/12 °C",
+    "claim": "May 26 °C against 35 °C in La Paz; about 208 mm a year; winter 26/12 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "May highC 25.9 (La Paz 33.9); annual precipMm 208.3; winter meanHighC 25.8, meanLowC 11.6",
+    "quote": "May highC 25.9 (La Paz 35.3); annual precipMm 208.3; winter meanHighC 25.8, meanLowC 11.6",
     "via": "datasheet"
    },
    {
@@ -622,10 +622,10 @@
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 4 days above 35 °C against about 116 in La Paz; about 85 nights above 20 °C",
+    "claim": "About 4 days above 35 °C against about 140 in La Paz; about 85 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 4.2 (La Paz 116.1); nightsAbove20C 84.6",
+    "quote": "daysAbove35C 4.2 (La Paz 140); nightsAbove20C 84.6",
     "via": "datasheet"
    },
    {
@@ -1155,6 +1155,30 @@
     "was": "because the grid lost its local stations in between: it ran",
     "now": "because the grid lost its local stations around then: it ran",
     "why": "“In between” did not fit two periods that follow each other directly."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "near 34 °C",
+    "now": "near 35 °C",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "against about 116 in La Paz",
+    "now": "against about 140 in La Paz",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 34 °C in May against 26 °C here, and about 116 days",
+    "now": "about 35 °C in May against 26 °C here, and about 140 days",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "averages about 34 °C on May afternoons and passes 35 °C on about 116 days",
+    "now": "averages about 35 °C on May afternoons and passes 35 °C on about 140 days",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
    }
   ],
   "removed": [

@@ -506,7 +506,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Sunset_P%C3%A1tzcuaro.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, rated moderate. Rain has been repaired: from 2013 the grid turned falsely dry, and that change was undone month by month with five SMN gauges within 30 km (Zirahuén, Santa Fe, Acuitzio del Canje, Pátzcuaro and Capula). An earlier version of this profile gave about 806 mm a year; the repaired figure is about 937 mm. The level before 2013 is the grid’s own, because the town gauge, station 16087, is not reliable enough to set it: its daily file has implausible totals in 2000 and 2001, repeats some months after 2013 and turned drier than its neighbours. Its 1981–2010 normal is 995.5 mm, and Zirahuén, about 14 km away, averaged about 1,047 mm in its 16 complete years between 2000 and 2020, so the town may be somewhat wetter than shown. INEGI’s 1,100–1,300 mm covers the whole municipality, including far higher ground. Temperatures are uncorrected. The station is colder at night, so frost figures quote it. Humidity comes from Morelia, about 49 km away and about 230 m lower. The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a. Köppen Cwb is computed from the record. The lake losses come from different sources and periods and should not be added together. The 2024 and 2026 events rest on search results rather than opened pages; soil values, scores and several risk levels are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, rated moderate. Rain has been repaired: from 2013 the grid turned falsely dry, and that change was undone month by month with five SMN gauges within 30 km (Zirahuén, Santa Fe, Acuitzio del Canje, Pátzcuaro and Capula). An earlier version of this profile gave about 806 mm a year; the repaired figure is about 937 mm. The level before 2013 is the grid’s own, because the town gauge, station 16087, is not reliable enough to set it: its daily file has implausible totals in 2000 and 2001, repeats some months after 2013 and turned drier than its neighbours. Its 1981–2010 normal is 995.5 mm, and Zirahuén, about 14 km away, averaged about 1,047 mm in its 16 complete years between 2000 and 2020, so the town may be somewhat wetter than shown. INEGI’s 1,100–1,300 mm covers the whole municipality, including far higher ground. Temperatures are uncorrected. From about 2013 the grid’s summer afternoons read 1 to 3 °C warmer than they should at four of five nearby stations, so summer days in town are probably a little cooler than shown, and no change in them since 1991–2020 is given. The station is colder at night, so frost figures quote it. Humidity comes from Morelia, about 49 km away and about 230 m lower. The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a. Köppen Cwb is computed from the record. The lake losses come from different sources and periods and should not be added together. The 2024 and 2026 events rest on search results rather than opened pages; soil values, scores and several risk levels are editorial.",
   "climateChange": {
    "outlook2050": "National projections put Mexico’s warming at 1.1–3.0 °C by 2060, with more variable and more intense rain. No downscaled projection for Pátzcuaro is used here. For the lake, warmer water and longer dry periods would add to losses that silt and diversion already cause.",
    "outlook2100": "By 2090 the national projections reach 1.3–4.8 °C of warming, with rainfall lower by 3% to 15% across the country as a whole. Altitude should keep afternoons tolerable, but a shallow lake with no outlet has little margin for less rain and more evaporation.",
@@ -519,7 +519,7 @@
     {
      "variable": "Summer afternoon temperature",
      "direction": "up",
-     "note": "June–August afternoons in the 1996–2025 grid ran about 0.4 °C warmer than in 1991–2020. The temperatures are not corrected here, and in Toluca, about 207 km to the east, the same grid turned falsely warm after 2012, so treat the rise as uncertain."
+     "note": "National projections point to more heat, but no local figure can be given. At four of five nearby stations the grid’s summer afternoons read 1 to 3 °C warmer than they should from about 2013, and no station can stand for the town."
     },
     {
      "variable": "Annual rainfall",
@@ -828,6 +828,14 @@
     "sourceUrl": "https://mexico.quadratin.com.mx/continuan-labores-para-sofocar-incendio-forestal-de-patzcuaro/",
     "quote": "incendio forestal registrado en el Cerro del Estribo Grande del municipio de Pátzcuaro",
     "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "The change in summer afternoons is withheld",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC 0.4, annualPrecipDeltaPct -4.7",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1088,6 +1096,18 @@
     "was": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, rated moderate. SMN station 16087 in the town gives a larger 1981–2010 normal, 995.5 mm of rain a year against 806 mm in the grid. Part of the gap is doubtful data: its daily file shows more than 2,300 mm in both 2000 and 2001, while its other near-complete years from 1969 to 2010 average about 883 mm. INEGI’s 1,100–1,300 mm covers the whole municipality, including far higher ground. The station is also colder at night, so frost figures quote it. The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a. Köppen Cwb is computed from the grid. The lake losses come from different sources and periods and should not be added together. The 2024 and 2026 events rest on search results rather than opened pages; soil values, scores and several risk levels are editorial.",
     "now": "Climate figures are Daymet 1 km grid means for 1996–2025, rated moderate. Rain has been repaired: from 2013 the grid turned falsely dry, and that change was undone month by month with five SMN gauges within 30 km (Zirahuén, Santa Fe, Acuitzio del Canje, Pátzcuaro and Capula). An earlier version of this profile gave about 806 mm a year; the repaired figure is about 937 mm. The level before 2013 is the grid’s own, because the town gauge, station 16087, is not reliable enough to set it: its daily file has implausible totals in 2000 and 2001, repeats some months after 2013 and turned drier than its neighbours. Its 1981–2010 normal is 995.5 mm, and Zirahuén, about 14 km away, averaged about 1,047 mm in its 16 complete years between 2000 and 2020, so the town may be somewhat wetter than shown. INEGI’s 1,100–1,300 mm covers the whole municipality, including far higher ground. Temperatures are uncorrected. The station is colder at night, so frost figures quote it. Humidity comes from Morelia, about 49 km away and about 230 m lower. The hardiness zone is an estimate on a boundary: the grid’s average yearly minimum, 0.6 °C, falls in 10a, while the station’s, a little below −1 °C, falls on the line between 9b and 10a. Köppen Cwb is computed from the record. The lake losses come from different sources and periods and should not be added together. The 2024 and 2026 events rest on search results rather than opened pages; soil values, scores and several risk levels are editorial.",
     "why": "Says what was repaired, with which gauges, and what stays uncertain."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "June–August afternoons in the 1996–2025 grid ran about 0.4 °C warmer than in 1991–2020. The temperatures are not corrected here, and in Toluca, about 207 km to the east, the same grid turned falsely warm after 2012, so treat the rise as uncertain.",
+    "now": "National projections point to more heat, but no local figure can be given. At four of five nearby stations the grid’s summer afternoons read 1 to 3 °C warmer than they should from about 2013, and no station can stand for the town.",
+    "why": "The climate record now withholds this change; the reason is local, so the comparison with Toluca is no longer needed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures are uncorrected.",
+    "now": "Temperatures are uncorrected. From about 2013 the grid’s summer afternoons read 1 to 3 °C warmer than they should at four of five nearby stations, so summer days in town are probably a little cooler than shown, and no change in them since 1991–2020 is given.",
+    "why": "States the second review’s finding and why the change is withheld."
    }
   ],
   "removed": [

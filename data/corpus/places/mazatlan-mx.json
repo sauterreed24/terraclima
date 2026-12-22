@@ -26,8 +26,8 @@
    "sea-breeze"
   ],
   "summaryShort": "A working port and beach city just south of the Tropic of Cancer, with nearly rainless springs, sticky summers, sudden floods and a long hurricane record.",
-  "summaryImmersive": "From February to May almost no rain falls on Mazatlán. Afternoons climb from about 27 °C to 31 °C, nights are mild, and the hills behind the coast wait for water. Then the monsoon arrives over the Sierra Madre. By July the afternoons average about 34 °C, nights stay near 25 °C, and storms bring more than three-quarters of the year’s rain by the end of September. The climate record gives about 782 mm in a year; the city’s station averaged about 827 mm in its fullest years. Much of it comes in bursts that flood low-lying neighbourhoods. The sea keeps afternoons cooler than in Culiacán, inland to the northwest. The same open water brings hurricanes: Olivia struck the city in 1975 and Tico came ashore very near it in 1983. Between storms this is a city of about 442,000 people that lives from fishing, shrimp, tourism and its port.",
-  "whyDistinct": "Mazatlán sits where the desert coast gives way to the tropics. Across the mouth of the Gulf of California, La Paz averages only about 171 mm of rain, against about 1,369 mm at Puerto Vallarta, about 314 km down the coast. Mazatlán falls between them, at about 782 mm. The difference is mostly summer: moist air flows from the Gulf and the eastern Pacific towards the hot land, and thunderstorms build over the Sierra Madre Occidental. The sea tempers the days as well. June afternoons average about 33 °C here, against about 37 °C at Culiacán (1991–2020), the state capital inland. The cost of that sea air is humidity and warm nights: about 190 nights a year stay above 20 °C.",
+  "summaryImmersive": "From February to May almost no rain falls on Mazatlán. Afternoons climb from about 27 °C to 31 °C, nights are mild, and the hills behind the coast wait for water. Then the monsoon arrives over the Sierra Madre. By July the afternoons average about 34 °C, nights stay near 25 °C, and storms bring more than three-quarters of the year’s rain by the end of September. The climate record gives about 771 mm in a year; the city’s station averaged about 817 mm in its fullest years. Much of it comes in bursts that flood low-lying neighbourhoods. The sea keeps afternoons cooler than in Culiacán, inland to the northwest. The same open water brings hurricanes: Olivia struck the city in 1975 and Tico came ashore very near it in 1983. Between storms this is a city of about 442,000 people that lives from fishing, shrimp, tourism and its port.",
+  "whyDistinct": "Mazatlán sits where the desert coast gives way to the tropics. Across the mouth of the Gulf of California, La Paz averages only about 171 mm of rain, against about 1,369 mm at Puerto Vallarta, about 314 km down the coast. Mazatlán falls between them, at about 771 mm. The difference is mostly summer: moist air flows from the Gulf and the eastern Pacific towards the hot land, and thunderstorms build over the Sierra Madre Occidental. The sea tempers the days as well. June afternoons average about 33 °C here, against about 37 °C at Culiacán (1991–2020), the state capital inland. The cost of that sea air is humidity and warm nights: about 189 nights a year stay above 20 °C.",
   "climate": {
    "tempHighC": [
     26,
@@ -97,11 +97,11 @@
    "tricky": [
     "Anything left unwatered through a dry spell that averages about 147 days",
     "Apples and other fruit that need winter chill: nights average about 14 °C even in January",
-    "Cool-season greens from June to October, when afternoons average above 33 °C",
+    "Cool-season greens from June to October, when afternoons average 33 °C or more",
     "Tall or brittle trees in a hurricane year"
    ],
    "orchard": "Mango is the orchard crop of southern Sinaloa. Hurricane Willa in October 2018 severely damaged orchards across the region and cut mango production by half or more, which shows both how much is planted and what a single storm can do. Fruit that needs a cold winter has no place here.",
-   "homeGarden": "No frost appears in the record, and about 5,600 growing degree days (base 10 °C) mean something can grow in every month. Water decides the calendar. Only about 25 mm of rain falls from February to May, so beds need irrigation then, and good drainage from July to September when downpours arrive."
+   "homeGarden": "No frost appears in the record, and about 5,600 growing degree days (base 10 °C) mean something can grow in every month. Water decides the calendar. Only about 24 mm of rain falls from February to May, so beds need irrigation then, and good drainage from July to September when downpours arrive."
   },
   "risks": {
    "wildfire": {
@@ -122,7 +122,7 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The station-corrected grid averages about 39 days a year above 35 °C and about 190 nights above 20 °C. The city’s station counts fewer hot days, about 19 a year at 35 °C or more in its fuller records from 2006 to 2019, ranging from 5 in 2007 to 62 in 2013. Humidity makes the heat feel worse."
+    "note": "The climate record averages about 25 days a year above 35 °C and about 189 nights above 20 °C. The city’s station counts about 19 hot days a year at 35 °C or more in its fuller records from 2006 to 2019, ranging from 5 in 2007 to 62 in 2013. Humidity makes the heat feel worse."
    },
    "extremeCold": {
     "level": "very-low",
@@ -200,7 +200,7 @@
    {
     "placeId": "la-paz-mx",
     "label": "La Paz, Baja California Sur",
-    "note": "Across the Gulf to the west-northwest, about 410 km away: a desert port with about 171 mm of rain a year. Its June–August afternoons average about 37 °C against about 34 °C in Mazatlán, but the nights are about 2 °C cooler."
+    "note": "Across the Gulf to the west-northwest, about 410 km away: a desert port with about 171 mm of rain a year. Its June–August afternoons average about 38 °C against about 34 °C in Mazatlán, but the nights are about 2 °C cooler."
    },
    {
     "placeId": "puerto-vallarta-mx",
@@ -294,8 +294,8 @@
   "seasons": {
    "winter": "Afternoons average about 27 °C and nights about 14.5 °C, with only about 25 mm of rain in the whole season. Northwesterly winds prevail. This is the easiest time to be outdoors, and Carnival comes near its end.",
    "spring": "The driest stretch: about 14 mm falls from March to May. Afternoons rise from about 27 °C to 31 °C and nights from about 15 °C to 21 °C, while the dry forest inland waits for rain.",
-   "summer": "Afternoons average about 34 °C and nights about 25 °C, so evenings bring little relief. June is still mostly dry; July brings about 167 mm and August about 212 mm, much of it in storms that build late in the day over the Sierra Madre.",
-   "autumn": "September is the wettest month, about 222 mm, and October afternoons still reach about 33 °C. Hurricanes Olivia and Tico both struck in October. By November the rain has mostly gone and nights fall to about 19 °C."
+   "summer": "Afternoons average about 34 °C and nights about 25 °C, so evenings bring little relief. June is still mostly dry; July brings about 165 mm and August about 211 mm, much of it in storms that build late in the day over the Sierra Madre.",
+   "autumn": "September is the wettest month, about 221 mm, and October afternoons still reach about 33 °C. Hurricanes Olivia and Tico both struck in October. By November the rain has mostly gone and nights fall to about 19 °C."
   },
   "travelerFit": "Visitors come for the restored centre, the seafront, Carnival, beaches and seafood. November to April is the comfortable window; from July to October plan for heat, downpours and the chance that a storm closes the airport. Read current official travel advice for Sinaloa before booking.",
   "residentFit": "It suits people who want a full-sized port city by the sea with an airport and hospital, and who will choose a home for its height above the streams, budget for cooling and keep a hurricane plan. Security belongs in the decision too: fighting between factions of the Sinaloa Cartel began in September 2024 and was still listed as ongoing in late 2026. Mazatlán has taken in families displaced from elsewhere in the state, but it is not untouched.",
@@ -306,13 +306,13 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to a Mazatlán station (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily MXM00076458 (5.5 km, 23 overlapping years); rain is corrected separately for 1991–2012 and 2013–2025.",
+    "note": "Corrected to GHCN-Daily MXM00076458 (5.5 km, 23 overlapping years); rain is corrected separately for 1991–2012 and 2013–2025, temperature for 1991–2013 and 2014–2025.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
     "label": "NOAA NCEI — GHCN-Daily, Mazatlán (Colonia Juan Carrasco), MXM00076458",
     "kind": "noaa",
-    "note": "Daily records from 1973. The 14 years between 2006 and 2020 with at least 340 days of rain data average about 827 mm; readings that failed quality checks are left out.",
+    "note": "Daily records from 1973. The 14 years between 2006 and 2020 with at least 340 days of rain data average about 817 mm; readings that failed quality checks, and 136 mm on 6 April 2006, are left out.",
     "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv"
    },
    {
@@ -513,20 +513,20 @@
     "url": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1nPanor%C3%A1mica.jpg"
    }
   ],
-  "confidenceNotes": "Temperatures are Daymet 1 km grid means for 1996–2025, corrected to the Mazatlán station at Colonia Juan Carrasco, 5.5 km away. Rain is corrected month by month to the same station. The uncorrected grid gave about 606 mm a year because it lost almost half its rain after 2012, a drop that neither this gauge nor the one at Siqueros, about 20 km inland, shows. The corrected figure is about 782 mm. It is still uncertain, because each period rests on nine gauge years: the station averages about 827 mm in its 14 fullest years from 2006 to 2020, and the 1981–2000 normal was about 800 mm. Confidence is therefore moderate. Humidity is corrected to the same site. The Köppen code comes out as hot semi-arid (BSh), but only just: about 5 mm more rain a year would make it tropical savanna (Aw), and the station’s own rainfall does. The hardiness zone is an estimate from the coldest night of an average year. Risk levels, scores, soil pH and the cost score are editorial. Recent floods, water cuts, the dump fire, forest fire, hospital and house-price details rest on search results rather than opened pages.",
+  "confidenceNotes": "Temperatures are Daymet 1 km grid means for 1996–2025, corrected to the Mazatlán station at Colonia Juan Carrasco, 5.5 km away, separately before and after 2014, because the grid’s summer afternoons then turned about 1.5 °C too warm, as they did against the station at Siqueros. Rain is corrected month by month to the same station, leaving out two doubtful readings (2 October 1998 and 6 April 2006). The uncorrected grid gave about 606 mm a year because it lost almost half its rain after 2012, a drop that neither this gauge nor the one at Siqueros, about 20 km inland, shows. The corrected figure is about 771 mm. It is still uncertain, because each period rests on nine gauge years: the station averages about 817 mm in its 14 fullest years from 2006 to 2020, and the 1981–2000 normal was about 800 mm. Confidence is therefore moderate. Humidity is corrected to the same site. The Köppen code comes out as hot semi-arid (BSh), but only just: about 15 mm more rain a year would make it tropical savanna (Aw), and the station’s own rainfall does. The hardiness zone is an estimate from the coldest night of an average year. Risk levels, scores, soil pH and the cost score are editorial. Recent floods, water cuts, the dump fire, forest fire, hospital and house-price details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "In the station-corrected record, June–August afternoons in 1996–2025 were already about 0.5 °C warmer than in 1991–2020, and yearly rain about 4% lower. For Mexico as a whole, published projections for 2060 run from about 1.1 °C warmer to about 3 °C warmer. No downscaled projection for Mazatlán is used here.",
+   "outlook2050": "In the station-corrected record, June–August afternoons in 1996–2025 were only about 0.2 °C warmer than in 1991–2020, and yearly rain was about 3% lower. For Mexico as a whole, published projections for 2060 run from about 1.1 °C warmer to about 3 °C warmer. No downscaled projection for Mazatlán is used here.",
    "outlook2100": "National projections for 2090 run from about 1.3 °C warmer to about 4.8 °C warmer, with about 3% to 15% less precipitation overall but larger swings between drought and downpour. For a low city that faces the open sea, stronger hurricanes and a higher sea are the changes to watch; how much of either Mazatlán will see is not quantified here.",
    "keyShifts": [
     {
      "variable": "Summer heat",
      "direction": "up",
-     "note": "June–August afternoons ran about 0.5 °C warmer in 1996–2025 than in 1991–2020."
+     "note": "June–August afternoons ran about 0.2 °C warmer in 1996–2025 than in 1991–2020, a small change; national projections point to more."
     },
     {
      "variable": "Yearly rainfall",
      "direction": "down",
-     "note": "About 4% less in the corrected record in 1996–2025 than in 1991–2020, too small a change to call a trend; national projections also lean drier."
+     "note": "About 3% less in the corrected record in 1996–2025 than in 1991–2020, too small a change to call a trend; national projections also lean drier."
     },
     {
      "variable": "Swings between drought and heavy rain",
@@ -546,9 +546,9 @@
     "id": "edge-of-the-tropics",
     "title": "On the edge between desert and tropics",
     "paragraphs": [
-     "Mazatlán’s climate changes character over the year. In the climate record only about 25 mm falls from February to May, and the longest dry spell of an average year runs about 147 days. From July to September the city receives about 601 mm. The North American monsoon does most of that work: its core lies over the Sierra Madre Occidental, where storms feed on daytime heat, grow in the late afternoon and usually fade by late night.",
-     "How wet the city is depends on the years you count. The climate record, corrected to the city’s own station, gives about 782 mm a year for 1996–2025. The station averages about 827 mm in its 14 fullest years between 2006 and 2020, and swung from about 560 mm in 2018 to about 1,236 mm in 2015. A few huge days, often from tropical storms, carry much of the total, so one stormy year can shift an average. The city stands almost exactly on the line between semi-arid and tropical savanna climates: about 5 mm more rain a year would take the record across it.",
-     "The sea works on temperature. Afternoons and nights differ by about 9 °C in summer, against about 14 °C at La Paz, and summer afternoons stay below those of inland Culiacán. The price is moisture. Average relative humidity climbs from about 67% in June to about 78% in September, so an ordinary afternoon can feel hotter than the thermometer says."
+     "Mazatlán’s climate changes character over the year. In the climate record only about 24 mm falls from February to May, and the longest dry spell of an average year runs about 147 days. From July to September the city receives about 596 mm. The North American monsoon does most of that work: its core lies over the Sierra Madre Occidental, where storms feed on daytime heat, grow in the late afternoon and usually fade by late night.",
+     "How wet the city is depends on the years you count. The climate record, corrected to the city’s own station, gives about 771 mm a year for 1996–2025. The station averages about 817 mm in its 14 fullest years between 2006 and 2020, and swung from about 560 mm in 2018 to about 1,236 mm in 2015. A few huge days, often from tropical storms, carry much of the total, so one stormy year can shift an average. The city stands almost exactly on the line between semi-arid and tropical savanna climates: about 15 mm more rain a year would take the record across it.",
+     "The sea works on temperature. The gap between afternoon and night is about 8.5 °C in summer, against a gap of about 14.6 °C at La Paz, and summer afternoons stay below those of inland Culiacán. The price is moisture. Average relative humidity climbs from about 67% in June to about 78% in September, so an ordinary afternoon can feel hotter than the thermometer says."
     ]
    },
    {
@@ -572,7 +572,7 @@
   ]
  },
  "history": {
-  "why": "Mazatlán lies just south of the Tropic of Cancer, where the Gulf of California opens into the Pacific, so it draws on both desert and tropical weather. For much of the year northwesterly winds prevail and the sky gives little: about 25 mm of rain from February to May. When the land heats up in early summer, moist sea air is drawn towards the Sierra Madre Occidental and thunderstorms build over the slopes. July to September brings more than three-quarters of the year’s rain. The sea holds afternoons near 34 °C, cooler than inland Culiacán, but it also keeps summer nights near 25 °C and opens the coast to hurricanes such as Olivia in October 1975 and Tico in October 1983.",
+  "why": "Mazatlán lies just south of the Tropic of Cancer, where the Gulf of California opens into the Pacific, so it draws on both desert and tropical weather. For much of the year northwesterly winds prevail and the sky gives little: about 24 mm of rain from February to May. When the land heats up in early summer, moist sea air is drawn towards the Sierra Madre Occidental and thunderstorms build over the slopes. July to September brings more than three-quarters of the year’s rain. The sea holds afternoons near 34 °C, cooler than inland Culiacán, but it also keeps summer nights near 25 °C and opens the coast to hurricanes such as Olivia in October 1975 and Tico in October 1983.",
   "history": [
    "Before the Spanish arrived, Totorame people lived along this coast, between the Piaxtla River and the Río de las Cañas, with the Xixime in the mountains towards Durango. The Spanish took nearby Chametla in 1531, and in 1576 Captain Martín Hernández was sent with soldiers and family to occupy the Mazatlán area. For a long time the name, Nahuatl for “place of deer”, belonged to an inland garrison, the Presidio of Mazatlán. When that settlement was renamed Villa Unión in 1828, the port took over the old name.",
    "The port itself grew quickly after independence. Early in the nineteenth century it was a small fishing settlement; by 1836 it held 4,000 to 5,000 people. Juan Nepomuceno Machado, a banker from the Philippines who arrived in 1829, traded with ships from Chile, Peru, the United States, Europe and Asia, and mines inland sent silver and gold out through the harbour. Prospectors bound for the California gold rush crossed Mexico to sail from here. United States forces occupied the port during the war of the 1840s, and French troops held it from November 1864 to November 1866.",
@@ -595,26 +595,26 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "About 782 mm a year, more than three-quarters of it July–September; July afternoons 34 °C, nights 25 °C",
+    "claim": "About 771 mm a year, more than three-quarters of it July–September; July afternoons 34 °C, nights 25 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 781.6; Jul 166.6, Aug 212.1, Sep 221.9; July highC 34.1, lowC 25.2",
+    "quote": "annual precipMm 771.2; Jul 164.5, Aug 210.9, Sep 220.7; July highC 33.9, lowC 25.2",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 39 days above 35 °C and 190 nights above 20 °C",
+    "claim": "About 25 days above 35 °C and 189 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 39.2; nightsAbove20C 190.2",
+    "quote": "daysAbove35C 25.1; nightsAbove20C 189.1",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Winter 27/14.5 °C with 25 mm; spring 14 mm; September 222 mm",
+    "claim": "Winter 27/14.5 °C with 25 mm; spring 14 mm; September 221 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 26.9, meanLowC 14.5, precipMm 25.1; spring precipMm 13.9; Sep precipMm 221.9",
+    "quote": "winter meanHighC 26.9, meanLowC 14.5, precipMm 24.6; spring precipMm 13.5; Sep precipMm 220.7",
     "via": "datasheet"
    },
    {
@@ -627,18 +627,18 @@
    },
    {
     "field": "profile.climateChange",
-    "claim": "Summer afternoons 0.5 °C warmer, rain about 4% lower than 1991–2020",
+    "claim": "Summer afternoons 0.2 °C warmer, rain about 3% lower than 1991–2020",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.5; annualPrecipDeltaPct -3.6",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct -3.4",
     "via": "datasheet"
    },
    {
     "field": "profile.deepSections.edge-of-the-tropics",
-    "claim": "Station averages about 827 mm in its 14 fullest years 2006–2020; 560 mm in 2018, 1,236 mm in 2015",
+    "claim": "Station averages about 817 mm in its 14 fullest years 2006–2020; 560 mm in 2018, 1,236 mm in 2015",
     "verdict": "supported",
     "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
-    "quote": "MXM00076458 PRCP, years with 340 or more daily values, computed by the checker: mean 827.2 mm; 2018 560; 2015 1236",
+    "quote": "MXM00076458 PRCP, years with 340 or more daily values, computed without 2006-04-06 (1359 tenths): mean 817.4 mm; 2018 560; 2015 1236",
     "via": "opened"
    },
    {
@@ -886,7 +886,7 @@
     "claim": "11b equivalent (estimate)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "coldest night of an average year 9.2 °C; zone 11b is 7.2–10.0 °C",
+    "quote": "coldest night of an average year 9.3 °C; zone 11b is 7.2–10.0 °C",
     "via": "datasheet"
    }
   ],
@@ -1118,6 +1118,162 @@
     "was": "Rain is now corrected month by month",
     "now": "Rain is corrected month by month",
     "why": "Says how the record is made, not how it changed."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 782 mm",
+    "now": "about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "at about 782 mm",
+    "now": "at about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "about 190 nights a year",
+    "now": "about 189 nights a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "average above 33 °C",
+    "now": "average 33 °C or more",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Only about 25 mm of rain",
+    "now": "Only about 24 mm of rain",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected grid averages about 39 days a year above 35 °C and about 190 nights above 20 °C. The city’s station counts fewer hot days, about 19 a year",
+    "now": "The climate record averages about 25 days a year above 35 °C and about 189 nights above 20 °C. The city’s station counts about 19 hot days a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "average about 37 °C against",
+    "now": "average about 38 °C against",
+    "why": "La Paz’s temperature record was corrected."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July brings about 167 mm and August about 212 mm",
+    "now": "July brings about 165 mm and August about 211 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 222 mm",
+    "now": "about 221 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "rain is corrected separately for 1991–2012 and 2013–2025",
+    "now": "rain is corrected separately for 1991–2012 and 2013–2025, temperature for 1991–2013 and 2014–2025",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "5.5 km away. Rain is corrected month by month to the same station.",
+    "now": "5.5 km away, separately before and after 2014, because the grid’s summer afternoons then turned about 1.5 °C too warm, as they did against the station at Siqueros. Rain is corrected month by month to the same station, leaving out two doubtful readings (2 October 1998 and 6 April 2006).",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The corrected figure is about 782 mm.",
+    "now": "The corrected figure is about 771 mm.",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 5 mm more rain a year",
+    "now": "about 15 mm more rain a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "were already about 0.5 °C warmer than in 1991–2020, and yearly rain about 4% lower",
+    "now": "were only about 0.2 °C warmer than in 1991–2020, and yearly rain was about 3% lower",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.5 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": "about 0.2 °C warmer in 1996–2025 than in 1991–2020, a small change; national projections point to more.",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 4% less",
+    "now": "About 3% less",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "only about 25 mm falls",
+    "now": "only about 24 mm falls",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 601 mm",
+    "now": "about 596 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "gives about 782 mm",
+    "now": "gives about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 5 mm more rain a year",
+    "now": "about 15 mm more rain a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Afternoons and nights differ by about 9 °C in summer, against about 14 °C at La Paz",
+    "now": "The gap between afternoon and night is about 8.5 °C in summer, against a gap of about 14.6 °C at La Paz",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "history.why",
+    "was": "about 25 mm of rain from February to May",
+    "now": "about 24 mm of rain from February to May",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.citations[1].note",
+    "was": "average about 827 mm; readings that failed quality checks are left out.",
+    "now": "average about 817 mm; readings that failed quality checks, and 136 mm on 6 April 2006, are left out.",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
    }
   ],
   "removed": [
