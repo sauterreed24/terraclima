@@ -1618,7 +1618,9 @@ describe("App shell", () => {
 
     const heroRecovery = screen.getByRole("group", { name: "No results: ways to get places back" });
     expect(heroRecovery).toHaveTextContent('No matches for "zzzznonexistent"');
-    expect(heroRecovery).toHaveTextContent("Loosen one filter below to bring places back");
+    // No filter is on, so none is blamed.
+    expect(heroRecovery).toHaveTextContent("Try a town or state");
+    expect(heroRecovery).not.toHaveTextContent("Loosen one filter");
     expect(within(heroRecovery).getByRole("button", { name: "Reset the atlas (no results)" })).toBeInTheDocument();
 
     fireEvent.click(within(heroRecovery).getByRole("button", { name: "Clear search (no results)" }));

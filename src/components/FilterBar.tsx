@@ -363,7 +363,7 @@ export const FilterBar = memo(function FilterBar({
       {searchPrompt ? searchPromptExtra : null}
       {onSearchSubmit ? (
         <p id={`${searchFieldId}-keys`} className="sr-only">
-          Press Enter to open the first result{onSearchArrowDown ? ", or the Down arrow to move to the result list" : ""}.
+          Press Enter to open the place you named, or to go to the list{onSearchArrowDown ? ", or the Down arrow to move to the first result" : ""}.
         </p>
       ) : null}
 

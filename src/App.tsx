@@ -1,4 +1,4 @@
-import { SEARCH_TIER, searchPlaces } from "./lib/place-search";
+import { SEARCH_TIER, searchPlaces, searchTierOfRank } from "./lib/place-search";
 import { lazy, memo, startTransition, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ArrowLeftRight, BookmarkCheck, BookOpen, CalendarDays, Clock, Cloud, Compass, Eye, Globe2, HelpCircle, Home, Library, Link2, Map, Menu, MoreHorizontal, Route, Search, ShieldAlert, Shuffle, Snowflake, Sparkles, Target, Upload, X, type LucideIcon } from "lucide-react";
 import { AtlasMap } from "./components/AtlasMap";
@@ -29,7 +29,7 @@ import {
 import { explorerResultsPending } from "./lib/explorer-pending";
 import { buildCompareCandidates } from "./lib/compare-workbench";
 import { buildExplorerRecoveryActions } from "./lib/explorer-recovery";
-import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
+import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, hasNonSearchExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
 import { pickSurprisePlaceId } from "./lib/surprise-pick";
 import { LIVE_FIT_PRESET_BY_ID, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
 import { loadHomeBaseId, persistHomeBaseId } from "./lib/home-base";
@@ -234,6 +234,7 @@ const LearnMode = lazy(loadLearnMode);
 const PlaceDetail = lazy(loadPlaceDetail);
 const CompareView = lazy(loadCompareView);
 const SearchSuggestions = lazy(() => import("./components/SearchSuggestions"));
+const HomeBasePicks = lazy(() => import("./components/HomeBasePicks"));
 const SharedSavedPlacesPrompt = lazy(() => import("./components/chrome/SharedSavedPlacesPrompt"));
 // Panels shown only on request (scout tools, 2050 summary): their own chunk.
 const scoutPanels = () => import("./components/explorer/ScoutPanels");
@@ -808,7 +809,8 @@ export default function App() {
    * The intro only compacts when the reader asks ("Map first"). It used to
    * collapse on its own while scrolling or on the first map gesture, which
    * moved the page ~180px under the pointer mid-scroll: one wheel notch
-   * travelled almost three, and the map slid out from under a drag.
+   * travelled almost three, and the map slid out from under a drag. A phone
+   * search also shrinks it, once, when typing starts.
    */
   const [heroCompact, setHeroCompact] = useState(false);
   const mapStageRef = useRef<HTMLDivElement>(null);
@@ -1722,16 +1724,37 @@ export default function App() {
   }, [explorerDockLg, openFilterSheet, focusSearchInput]);
 
   /**
-   * Enter in the search box opens the first ranked result. The ranking is
+   * Enter in the search box opens the place that was named, or goes to the list
+   * when the words matched something else ("no snow", "zone 9"). The ranking is
    * deferred behind typing, so a fast Enter waits for the list to settle on
    * the query that was actually typed instead of opening a stale leader.
    */
   const pendingSearchSubmitRef = useRef<HTMLElement | null>(null);
+  const liveSearchRef = useRef("");
+  liveSearchRef.current = filters.search ?? "";
+  const showRankedList = useCallback(() => {
+    explorerFilterSheetRef.current?.close();
+    const show = () => {
+      const heading = document.getElementById("ranked-places-heading");
+      heading?.focus({ preventScroll: true });
+      heading?.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    };
+    // The closing sheet hands focus back to its button first.
+    requestAnimationFrame(() => requestAnimationFrame(show));
+  }, []);
   const openFirstSearchResult = useCallback((trigger: HTMLElement | null): boolean => {
     const first = rankedRef.current[0];
     if (!first) {
       setTransientFeedback("No places match that search yet.");
       return false;
+    }
+    const { mode, rankByPlace } = searchPlaces(PLACES, liveSearchRef.current);
+    const tier = searchTierOfRank(rankByPlace.get(PLACES_BY_ID[first.place.id]!) ?? 0);
+    const named = tier <= SEARCH_TIER.nameWord || mode === "fuzzy" ||
+      (tier <= SEARCH_TIER.locality && rankedRef.current.length === 1);
+    if (!named) {
+      showRankedList();
+      return true;
     }
     // On phones the search box lives in the Filters sheet, which closes as the
     // profile opens; return focus to the Filters button rather than a hidden input.
@@ -1740,7 +1763,7 @@ export default function App() {
       : trigger;
     openPlace(first.place.id, { trigger: launcher });
     return true;
-  }, [openPlace]);
+  }, [openPlace, showRankedList]);
   const submitSearch = useCallback((input: HTMLInputElement) => {
     if (input.value.trim().length === 0) return;
     if (resultsPendingRef.current) {
@@ -1776,41 +1799,34 @@ export default function App() {
   }, [homeBaseId]);
   // The top matches for the typed place can be made home right here (3 steps
   // instead of 5: no closing the sheet, no profile). Was trial home-pick, kept 2026-12-01.
-  // Every atlas place (a home base ignores filters), matched by name or region only, best first.
-  const homePicks = homeBasePromptOpen && !homeBaseId && hasSearch
-    ? [...searchPlaces(PLACES, deferredFilters.search).rankByPlace]
-      .filter(([, rank]) => rank < (SEARCH_TIER.locality + 1) * 100)
-      .sort((x, y) => x[1] - y[1])
-      .slice(0, 3)
-      .map(([place]) => ({ place }))
-    : [];
   const searchPrompt = homeBasePromptOpen && !homeBaseId
-    ? hasSearch && homePicks.length === 0
-      ? "No atlas place by that name or region. Try the nearest town or your state."
-      : "Type the place nearest where you live, then make it your home below."
+    ? "Type the place nearest where you live, then make it your home below."
     : null;
-  const searchPromptExtra = homePicks.length > 0 ? (
-    <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
-      {homePicks.map(row => (
-        <button
-          key={row.place.id}
-          type="button"
-          className="btn-ghost !text-xs !py-1.5 !justify-start text-left"
-          onClick={() => {
-            toggleHomeBase(row.place.id);
-            // The search only found home; clear it so the whole atlas shows, now read against home.
-            setFilters(f => ({ ...f, search: "" }));
-            // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
-            if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
-            else explorerFilterSheetRef.current?.close();
-          }}
-        >
-          <Home className="w-3.5 h-3.5 text-[rgba(61,143,85,0.9)]" aria-hidden />
-          <span>Make {row.place.name} home <span className="text-stone">· {row.place.region}</span></span>
-        </button>
-      ))}
-    </div>
+  const searchPromptExtra = searchPrompt && hasSearch ? (
+    <Suspense fallback={null}>
+      <HomeBasePicks
+        query={deferredFilters.search ?? ""}
+        onPick={id => {
+          toggleHomeBase(id);
+          // The search only found home; clear it so the whole atlas shows, now read against home.
+          setFilters(f => ({ ...f, search: "" }));
+          // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
+          if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
+          else explorerFilterSheetRef.current?.close();
+        }}
+      />
+    </Suspense>
   ) : null;
+
+  const showSavedPlaces = useCallback(() => {
+    setViewFluid("explorer");
+    // The view may still be switching: give the saved rail a moment to appear.
+    window.setTimeout(() => {
+      const heading = document.getElementById("hero-pinned-title");
+      heading?.focus({ preventScroll: true });
+      heading?.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    }, 350);
+  }, [setViewFluid]);
 
   const clearSearch = useCallback(() => {
     setFilters(f => (f.search ? { ...f, search: "" } : f));
@@ -1821,6 +1837,7 @@ export default function App() {
       <SearchSuggestions
         query={deferredFilters.search}
         pool={pool}
+        filters={deferredFilters}
         resultCount={ranked.length}
         className="w-full"
         onPick={text => {
@@ -1828,6 +1845,12 @@ export default function App() {
           // The picked button goes away, so keep focus on the search field.
           document.getElementById(explorerDockLg ? SEARCH_INPUT_ID : QUICK_SEARCH_INPUT_ID)?.focus({ preventScroll: true });
         }}
+        onOpenPlace={(id, trigger) => openPlace(id, { trigger })}
+        onUseWish={({ presets, limits, search }) => {
+          setFilters(f => ({ ...f, ...limits, search, fitPresets: new Set([...(f.fitPresets ?? []), ...presets]) }));
+          showRankedList();
+        }}
+        onShowResults={explorerDockLg || resultsPending ? undefined : showRankedList}
       />
     </Suspense>
   ) : null;
@@ -1996,6 +2019,8 @@ export default function App() {
           onOpenCompare={openCompare}
           onPreloadCompare={preloadCompareView}
           compareCount={compareIds.size}
+          savedCount={bookmarkIds.size}
+          onShowSaved={showSavedPlaces}
           themePreference={themePreference}
           onThemeChange={setTheme}
           onMenuOpenChange={setSiteMenuOpen}
@@ -2019,6 +2044,8 @@ export default function App() {
                   onClearSearch={clearSearch}
                   onRelaxLiveFinder={relaxLiveFinderFilters}
                   onClearGeography={clearGeographyFilters}
+                  showNoMatchRecovery={explorerDockLg}
+                  searchSuggestions={explorerDockLg ? searchSuggestions : null}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
                   activeTripRows={activeTripRows}
@@ -2072,6 +2099,8 @@ export default function App() {
                       onChange={event => {
                         const value = event.target.value;
                         setFilters(f => ({ ...f, search: value }));
+                        // Shrink the intro so what the search found fits under the box, above the keyboard.
+                        if (value) setHeroCompact(true);
                       }}
                       onKeyDown={event => {
                         if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
@@ -2100,6 +2129,15 @@ export default function App() {
                   </label>
                 ) : null}
                 {explorerDockLg ? null : searchSuggestions}
+                {!explorerDockLg && ranked.length === 0 ? (
+                  <NoMatchRecovery
+                    filters={filters}
+                    onClearAll={clearAllFilters}
+                    onClearSearch={clearSearch}
+                    onRelaxLiveFinder={relaxLiveFinderFilters}
+                    onClearGeography={clearGeographyFilters}
+                  />
+                ) : null}
 
                 <div
                   ref={mapStageRef}
@@ -2283,7 +2321,6 @@ export default function App() {
                   >
                     <HelpCircle className="w-3.5 h-3.5" aria-hidden /> Tips
                   </button>
-                  {explorerDockLg ? searchSuggestions : null}
                 </div>
 
                 {transientFeedback ? (
@@ -2321,7 +2358,7 @@ export default function App() {
                   >
                     <div className="tc-section-heading pt-1">
                       <div className="tc-section-heading__line opacity-80" aria-hidden />
-                      <span id="ranked-places-heading" className="tc-section-heading__label">Ranked places</span>
+                      <span id="ranked-places-heading" tabIndex={-1} className="tc-section-heading__label scroll-mt-24">Ranked places</span>
                       <div className="tc-section-heading__line opacity-80" aria-hidden />
                     </div>
                     <VirtualPlaceGrid
@@ -2561,6 +2598,8 @@ const TopBar = memo(function TopBar({
   onOpenCompare,
   onPreloadCompare,
   compareCount,
+  savedCount,
+  onShowSaved,
   themePreference,
   onThemeChange,
   onMenuOpenChange,
@@ -2570,6 +2609,8 @@ const TopBar = memo(function TopBar({
   onOpenCompare: OpenCompareHandler;
   onPreloadCompare: () => void;
   compareCount: number;
+  savedCount: number;
+  onShowSaved: () => void;
   themePreference: ThemePreference;
   onThemeChange: (next: ThemePreference) => void;
   onMenuOpenChange: (open: boolean) => void;
@@ -2725,6 +2766,9 @@ const TopBar = memo(function TopBar({
               <NavBtn stretch active={view === "trips"} onClick={() => pickView("trips")} icon={<Route className="w-4 h-4" />} label="Trips" />
               <NavBtn stretch active={view === "collections"} onClick={() => pickView("collections")} icon={<Library className="w-4 h-4" />} label="Collections" />
               <NavBtn stretch active={view === "learn"} onClick={() => pickView("learn")} icon={<Compass className="w-4 h-4" />} label="Learn" />
+              {savedCount > 0 ? (
+                <NavBtn stretch active={false} onClick={() => { closeMenu(); onShowSaved(); }} icon={<BookmarkCheck className="w-4 h-4" />} label={`Saved places (${savedCount})`} />
+              ) : null}
 
               <div className="pt-1">
                 <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1.5 px-0.5">Theme</div>
@@ -3104,6 +3148,8 @@ const HeroCard = memo(function HeroCard({
   onClearSearch,
   onRelaxLiveFinder,
   onClearGeography,
+  showNoMatchRecovery,
+  searchSuggestions,
   activeCollection,
   activeTripTheme,
   activeTripRows,
@@ -3153,6 +3199,9 @@ const HeroCard = memo(function HeroCard({
   onClearSearch: () => void;
   onRelaxLiveFinder: () => void;
   onClearGeography: () => void;
+  /** Wide screens show the no-match box here; phones put it under the search row. */
+  showNoMatchRecovery: boolean;
+  searchSuggestions: ReactNode;
   activeCollection: string | null;
   activeTripTheme: ClimateTripTheme | null;
   activeTripRows: TripRouteRow[];
@@ -3220,7 +3269,6 @@ const HeroCard = memo(function HeroCard({
   const comfortLensFullAtlas = comfortLensActive && !hasActiveExplorerFilters(filters);
   const heroAccentRgb = signatureLeaders[0]?.signature.mapAccentRgb ?? "94, 196, 220";
   const activeScopeClearLabel = active ? `Clear ${active.title} ${active.kind === "trip" ? "trip" : "collection"} filter` : "";
-  const searchTerm = (filters.search ?? "").trim();
   const copyViewLabel =
     shareStatus === "shared"
       ? "Shared a link to this view"
@@ -3543,36 +3591,15 @@ const HeroCard = memo(function HeroCard({
         </div>
       )}
 
-      {count === 0 ? (
-        <div className="tc-hero-empty-recovery" role="group" aria-label="No results: ways to get places back">
-          <Search className="tc-hero-empty-recovery__icon" aria-hidden />
-          <div className="tc-hero-empty-recovery__copy">
-            <strong>{searchTerm ? `No matches for "${searchTerm}"` : "No places match these filters"}</strong>
-            <span>Loosen one filter below to bring places back. The rest of your settings stay as they are.</span>
-          </div>
-          <div className="tc-hero-empty-recovery__actions">
-            {buildExplorerRecoveryActions({
-              filters,
-              searchTerm,
-              onClearSearch,
-              onRelaxLiveFinder,
-              onClearGeography,
-              onClearAll,
-            }).map(action => (
-              <button
-                key={action.key}
-                type="button"
-                className="tc-hero-empty-recovery__action"
-                data-primary={action.primary || undefined}
-                onClick={action.onClick}
-                aria-label={`${action.label} (no results)`}
-                title={action.detail}
-              >
-                {action.label}
-              </button>
-            ))}
-          </div>
-        </div>
+      {searchSuggestions}
+      {count === 0 && showNoMatchRecovery ? (
+        <NoMatchRecovery
+          filters={filters}
+          onClearAll={onClearAll}
+          onClearSearch={onClearSearch}
+          onRelaxLiveFinder={onRelaxLiveFinder}
+          onClearGeography={onClearGeography}
+        />
       ) : null}
 
       {activeFitBundle ? (
@@ -3636,6 +3663,42 @@ const HeroCard = memo(function HeroCard({
     </div>
   );
 });
+
+/**
+ * What to undo when nothing matches. In the hero on wide screens; on phones it sits under the
+ * search row, so the box being typed in keeps its place and the Filters button stays docked in it.
+ */
+function NoMatchRecovery(props: Omit<Parameters<typeof buildExplorerRecoveryActions>[0], "searchTerm">) {
+  const searchTerm = (props.filters.search ?? "").trim();
+  return (
+    <div className="tc-hero-empty-recovery" role="group" aria-label="No results: ways to get places back">
+      <Search className="tc-hero-empty-recovery__icon" aria-hidden />
+      <div className="tc-hero-empty-recovery__copy">
+        <strong>{searchTerm ? `No matches for "${searchTerm}"` : "No places match these filters"}</strong>
+        <span>
+          {searchTerm && !hasNonSearchExplorerFilters(props.filters)
+            ? "Search looks for place names and words in the profiles. Try a town or state, or pick a must-have in Filters."
+            : "Loosen one filter below to bring places back. The rest of your settings stay as they are."}
+        </span>
+      </div>
+      <div className="tc-hero-empty-recovery__actions">
+        {buildExplorerRecoveryActions({ ...props, searchTerm }).map(action => (
+          <button
+            key={action.key}
+            type="button"
+            className="tc-hero-empty-recovery__action"
+            data-primary={action.primary || undefined}
+            onClick={action.onClick}
+            aria-label={`${action.label} (no results)`}
+            title={action.detail}
+          >
+            {action.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
   bookmarkIds,
@@ -3701,7 +3764,7 @@ const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
       {pinnedPlaces.length > 0 ? (
         <section aria-labelledby="hero-pinned-title">
           <div className="hero-mini-rail__header flex items-center justify-between gap-2">
-            <span id="hero-pinned-title" className="hero-mini-rail__title flex items-center gap-1.5">
+            <span id="hero-pinned-title" tabIndex={-1} className="scroll-mt-24 hero-mini-rail__title flex items-center gap-1.5">
               <BookmarkCheck className="w-3 h-3 text-ochre-700" aria-hidden />
               Saved places · {pinnedPlaces.length}
             </span>
