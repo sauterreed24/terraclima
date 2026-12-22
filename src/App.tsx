@@ -1,4 +1,4 @@
-import { SEARCH_TIER, searchPlaces, searchTierOfRank } from "./lib/place-search";
+import { searchNamesPlace } from "./lib/place-search";
 import { lazy, memo, startTransition, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ArrowLeftRight, BookmarkCheck, BookOpen, CalendarDays, Clock, Cloud, Compass, Eye, Globe2, HelpCircle, Home, Library, Link2, Map, Menu, MoreHorizontal, Route, Search, ShieldAlert, Shuffle, Snowflake, Sparkles, Target, Upload, X, type LucideIcon } from "lucide-react";
 import { AtlasMap } from "./components/AtlasMap";
@@ -1733,14 +1733,12 @@ export default function App() {
   const liveSearchRef = useRef("");
   liveSearchRef.current = filters.search ?? "";
   const showRankedList = useCallback(() => {
-    explorerFilterSheetRef.current?.close();
     const show = () => {
       const heading = document.getElementById("ranked-places-heading");
       heading?.focus({ preventScroll: true });
       heading?.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
     };
-    // The closing sheet hands focus back to its button first.
-    requestAnimationFrame(() => requestAnimationFrame(show));
+    if (!explorerFilterSheetRef.current?.close(show)) requestAnimationFrame(() => requestAnimationFrame(show));
   }, []);
   const openFirstSearchResult = useCallback((trigger: HTMLElement | null): boolean => {
     const first = rankedRef.current[0];
@@ -1748,11 +1746,7 @@ export default function App() {
       setTransientFeedback("No places match that search yet.");
       return false;
     }
-    const { mode, rankByPlace } = searchPlaces(PLACES, liveSearchRef.current);
-    const tier = searchTierOfRank(rankByPlace.get(PLACES_BY_ID[first.place.id]!) ?? 0);
-    const named = tier <= SEARCH_TIER.nameWord || mode === "fuzzy" ||
-      (tier <= SEARCH_TIER.locality && rankedRef.current.length === 1);
-    if (!named) {
+    if (!searchNamesPlace(liveSearchRef.current, PLACES_BY_ID[first.place.id]!, rankedRef.current.length === 1)) {
       showRankedList();
       return true;
     }
@@ -1802,8 +1796,9 @@ export default function App() {
   const searchPrompt = homeBasePromptOpen && !homeBaseId
     ? "Type the place nearest where you live, then make it your home below."
     : null;
+  // Both search helpers are extras: if their file fails to download, the atlas itself must stay.
   const searchPromptExtra = searchPrompt && hasSearch ? (
-    <Suspense fallback={null}>
+    <LazyRouteErrorBoundary routeLabel="the home base buttons" inline><Suspense fallback={null}>
       <HomeBasePicks
         query={deferredFilters.search ?? ""}
         onPick={id => {
@@ -1815,7 +1810,7 @@ export default function App() {
           else explorerFilterSheetRef.current?.close();
         }}
       />
-    </Suspense>
+    </Suspense></LazyRouteErrorBoundary>
   ) : null;
 
   const showSavedPlaces = useCallback(() => {
@@ -1833,7 +1828,7 @@ export default function App() {
   }, []);
   // "Did you mean" line. Loaded on the first keystroke of a search.
   const searchSuggestions = deferredFilters.search ? (
-    <Suspense fallback={null}>
+    <LazyRouteErrorBoundary silent><Suspense fallback={null}>
       <SearchSuggestions
         query={deferredFilters.search}
         pool={pool}
@@ -1852,7 +1847,7 @@ export default function App() {
         }}
         onShowResults={explorerDockLg || resultsPending ? undefined : showRankedList}
       />
-    </Suspense>
+    </Suspense></LazyRouteErrorBoundary>
   ) : null;
 
   const mapEmptyRecovery = useMemo(() => {

@@ -12,11 +12,20 @@ import { PD } from "./place-detail/place-detail-nav";
 type Pick = { label: string; go: (trigger: HTMLElement) => void };
 type Row = { lead: string; picks: Pick[] };
 
-/** Scroll a profile that is still opening to its climate twins. */
+/** Scroll a profile that is still opening to its climate twins, and move the keyboard there. */
 function showClimateTwins(tries = 40): void {
   window.setTimeout(() => {
-    if (document.getElementById(PD.similar)) scrollDetailRootToSection(PD.similar, { behavior: "auto" });
-    else if (tries > 0) showClimateTwins(tries - 1);
+    const twins = document.getElementById(PD.similar);
+    if (!twins) {
+      if (tries > 0) showClimateTwins(tries - 1);
+      return;
+    }
+    scrollDetailRootToSection(PD.similar, { behavior: "auto" });
+    twins.tabIndex = -1;
+    // The opening profile focuses its Close button up to half a second in, now far above the screen.
+    window.setTimeout(() => {
+      if (document.activeElement?.matches("body, [data-place-detail-close]")) twins.focus({ preventScroll: true });
+    }, 700);
   }, 150);
 }
 

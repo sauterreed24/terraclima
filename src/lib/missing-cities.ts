@@ -3,7 +3,7 @@
 //
 // name | state, province | lat | lon | stand-in | other names
 //
-// The stand-in is the atlas place offered as a home base: the nearest one with a
+// The stand-in is the atlas place offered as a home base: one within reach with a
 // similar climate, chosen by comparing January nights, July afternoons and rain
 // (Las Vegas: St. George, not Mount Charleston 27 miles away in the mountains).
 // Without one, the nearest place already fits.
@@ -17,7 +17,7 @@ Los Angeles|California|34.05|-118.24|santa-barbara-ca
 San Diego|California|32.72|-117.16|avalon-ca
 San Francisco|California|37.77|-122.42|monterey-ca|Bay Area
 San Jose|California|37.34|-121.89|napa-ca
-Sacramento|California|38.58|-121.49|napa-ca
+Sacramento|California|38.58|-121.49|paso-robles-ca
 Fresno|California|36.74|-119.79|paso-robles-ca
 Bakersfield|California|35.37|-119.02|paso-robles-ca
 Seattle|Washington|47.61|-122.33|victoria-bc

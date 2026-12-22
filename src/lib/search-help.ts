@@ -15,7 +15,7 @@ import type { Place } from "../types";
 import { haversineKm } from "./atlas-map-geometry";
 import { MISSING_CITIES, type MissingCity } from "./missing-cities";
 import type { LiveFitPresetId } from "./live-fit";
-import { SEARCH_TIER, editDistance, parseSearchQuery, searchPlaces, typoBudget } from "./place-search";
+import { SEARCH_TIER, editDistance, searchNamesPlace, searchPlaces, typoBudget } from "./place-search";
 
 const norm = (text: string) => normalizeSearchText(text).trim();
 
@@ -73,21 +73,24 @@ const WARM_WINTER: SearchLimits = { minWinterLowC: 0 };
 const COOL_SUMMER: SearchLimits = { maxSummerHighC: 26 };
 
 const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | "cost" | null][] = [
+  [/\b(?:no|not|without|less) (?:too |so |very )?snowy(?: winters?)?\b/g, WARM_WINTER],
+  // The opposite of a must-have ("not near the ocean") has no filter; never offer the must-have itself.
+  [/\b(?:no|not|without|less) (?:too |so |very |a |the )*(?:dry|sunny|quiet|small towns?|(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)|(?:mild|warm|cool) (?:winters?|summers?)|(?:four|4) seasons|gardening)\b/g, null],
   [/\b(?:no|not much|little|less|without|hate) snow\b|\bsnow ?free\b/g, WARM_WINTER],
   [/\b(?:mild|milder|warm|warmer) (?:in )?(?:the )?winters?\b|\bwarm (?:in january|(?:all )?year round|all year)\b|\bno winters?\b|\bnot (?:too |so )?cold\b/g, WARM_WINTER],
   [/\b(?:cool|cooler|mild) (?:in )?(?:the )?summers?\b|\bnot (?:too |so )?hot\b|\bno (?:extreme )?heat\b/g, COOL_SUMMER],
-  [/\bnot (?:too |so )?humid\b|\b(?:no|low|less) humidity\b|\bdry (?:air|heat|climate|weather)\b|\bdry(?= and |$)/g, "dry-air"],
+  [/\b(?:not|less) (?:too |so )?humid\b|\b(?:no|low|less|without) humidity\b|\bdry (?:air|heat|climate|weather)\b|\bdry(?= and |$)/g, "dry-air"],
   [/\bsunny(?: winters?)?\b|\blots of sun(?:shine)?\b/g, "sunny-winters"],
   [/\b(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)\b/g, "coastal-buffer"],
   [/\bquiet\b|\bsmall towns?\b/g, "quiet-small-town"],
   [/\b(?:four|4) seasons\b/g, "four-seasons"],
   [/\b(?:lots of|heavy) snow\b|\bsnowy(?: winters?)?\b/g, "snow-country"],
-  [/\b(?:no|low|less|without) (?:wild)?(?:fires?|smoke)\b/g, "low-fire-smoke"],
+  [/\b(?:no|low|less|without) (?:(?:wild)?fires?(?: smoke)?|smoke)\b/g, "low-fire-smoke"],
   [/\bgardening\b/g, "gardenable"],
   [/\b(?:cheap|cheaper|affordable|inexpensive|low cost|low rent)\b/g, "cost"],
   [/\bhot (?:in )?(?:the )?summers?\b|\b(?:no|not|without)\b(?= \S)/g, null],
 ];
-const FILLER = /\b(?:i|we|want|need|live|to|a|an|the|and|but|or|with|in|for|of|near|very|too|really|place|places|somewhere|town|towns|city)\b/g;
+const FILLER = /\b(?:no|not|without|like|i|we|want|need|live|to|a|an|the|and|but|or|with|in|for|of|near|very|too|really|place|places|somewhere|town|towns|city)\b/g;
 
 export interface SearchWish {
   presets: LiveFitPresetId[];
@@ -101,6 +104,8 @@ export interface SearchWish {
 /** A climate or lifestyle wish in the query, which a word search answers badly ("no snow" finds snowbelts). */
 export function searchWish(query: string): SearchWish | null {
   let rest = norm(query);
+  // Carmel-by-the-Sea is a town, not a wish for the coast.
+  if (rest.includes(" ") && PLACES.some(p => getPlaceSearchFields(p).locality.includes(` ${rest} `))) return null;
   const presets = new Set<LiveFitPresetId>();
   const limits: SearchLimits = {};
   let cost = false;
@@ -130,12 +135,9 @@ export function likenessPlace(query: string): Place | null {
   const name = /\b(?:like|similar to) (.+)$/.exec(q)?.[1] ?? /^(.+) but /.exec(q)?.[1];
   const core = name?.split(/ (?:but|and|with|only|except)(?: |$)/)[0];
   if (!core) return null;
-  const { mode, rankByPlace } = searchPlaces(PLACES, core);
-  const top = [...rankByPlace].sort((a, b) => a[1] - b[1])[0];
-  if (!top) return null;
-  // Whole words of the name: "like snow" is not Erie's "Snowbelt".
-  const placeName = getPlaceSearchFields(top[0]).name;
-  return mode === "fuzzy" || parseSearchQuery(core).tokens.every(t => placeName.includes(` ${t.text} `)) ? top[0] : null;
+  const top = [...searchPlaces(PLACES, core).rankByPlace].sort((a, b) => a[1] - b[1])[0];
+  // A name, not a word in one: "like the ocean" is not Ocean Springs, "cold but sunny" not Gunnison's Cold Pool.
+  return top && searchNamesPlace(core, top[0]) ? top[0] : null;
 }
 
 const ENGLISH: Readonly<Record<string, string>> = {

@@ -161,19 +161,38 @@ export function parseSearchQuery(raw: string | null | undefined): ParsedSearchQu
   return { normalized: normalizeSearchText(input).trim(), tokens };
 }
 
-const ZONE = /\b(?:(?:usda|hardiness|growing|plant) +)*zones?\s*(\d{1,2})\s*([ab])?\b/i;
+/** A span of half zones: 9a is 18 and 9b is 19, so "9" is [18, 19]. */
+type ZoneSpan = readonly [lo: number, hi: number];
 
-/** A hardiness zone asked for in the query ("zone 9", "usda zone 9b"), or null. */
-export function hardinessZoneQuery(query: string | null | undefined): { zone: string; half?: string; rest: string } | null {
-  const m = ZONE.exec(query ?? "");
-  if (!m) return null;
-  return { zone: String(Number(m[1])), half: m[2]?.toLowerCase(), rest: query!.replace(ZONE, " ") };
+const ZONE_NUMBER = "\\d{1,2}\\s*[ab]?\\b";
+const ZONE = new RegExp(
+  "\\b(?:(?:(?:usda|hardiness|growing|plant) +)*zones?|usda|hardiness)\\s*" +
+  `(${ZONE_NUMBER}(?:\\s*(?:-|–|/|,|&|\\bto\\b|\\band\\b|\\bor\\b)\\s*${ZONE_NUMBER})*)`, "i");
+/** "9b" on its own. */
+const BARE_HALF_ZONE = /^\s*(\d{1,2}\s*[ab])\s*$/i;
+
+function zoneSpan(zone: string): ZoneSpan {
+  const [, number, half] = /(\d+)\s*([ab])?/i.exec(zone)!;
+  const lo = Number(number) * 2;
+  return [half?.toLowerCase() === "b" ? lo + 1 : lo, half?.toLowerCase() === "a" ? lo : lo + 1];
+}
+
+/** The hardiness zones asked for in the query ("zone 9", "usda zone 9b", "zones 8 and 9", "zone 9-10"), or null. */
+export function hardinessZoneQuery(query: string | null | undefined): { spans: ZoneSpan[]; rest: string } | null {
+  const pattern = BARE_HALF_ZONE.test(query ?? "") ? BARE_HALF_ZONE : ZONE;
+  const asked = pattern.exec(query ?? "")?.[1];
+  if (!asked) return null;
+  const spans = asked.split(/[/,&]|\band\b|\bor\b/i).map((part): ZoneSpan => {
+    const ends = (part.match(/\d+\s*[ab]?/gi) ?? []).map(zoneSpan).flat();
+    return [Math.min(...ends), Math.max(...ends)];
+  });
+  return { spans, rest: query!.replace(pattern, " ") };
 }
 
 /** "9b equiv.", "9a/9b" and "10b/11a" hold several zones; a zone without a letter ("11") covers both halves. */
-function inHardinessZone(place: Place, zone: string, half?: string): boolean {
-  return [...String(place.climate.hardinessZone ?? "").matchAll(/(\d+)([ab])?/g)]
-    .some(m => m[1] === zone && (!half || !m[2] || m[2] === half));
+function inHardinessZone(place: Place, spans: readonly ZoneSpan[]): boolean {
+  return (String(place.climate.hardinessZone ?? "").match(/\d+[ab]?/g) ?? []).map(zoneSpan)
+    .some(([lo, hi]) => spans.some(span => lo <= span[1] && hi >= span[0]));
 }
 
 function fieldHas(field: string, token: SearchToken, wholeWord: boolean): boolean {
@@ -214,8 +233,15 @@ function isDescriptiveWord(word: string): boolean {
   return DESCRIPTIVE_WORDS.has(word);
 }
 
+/** "peaches" → "peach": the crop list holds both forms, so the plural finds and orders the same places. */
+function singularCrop(word: string): string {
+  return [word.replace(/ies$/, "y"), word.replace(/s$/, ""), word.replace(/es$/, "")]
+    .find(base => base !== word && isCropWord(base)) ?? word;
+}
+
 /** A crop word: whole words only, singular or plural, best where the place both grows it and is known for it. */
-function cropTier(fields: PlaceSearchFields, crop: string): number {
+function cropTier(fields: PlaceSearchFields, typed: string): number {
+  const crop = singularCrop(typed);
   const forms = [crop, `${crop}s`, `${crop}es`, crop.replace(/y$/, "ies")];
   const has = (field: string) => forms.some(form => field.includes(` ${form} `));
   if (has(fields.name)) return SEARCH_TIER.nameWord;
@@ -228,7 +254,7 @@ function cropTier(fields: PlaceSearchFields, crop: string): number {
   if (has(fields.summary)) return SEARCH_TIER.summary;
   if (has(fields.prose)) return SEARCH_TIER.prose;
   // "corn" may be a half-typed Cornwall: kept, last.
-  const startsName = fieldHas(fields.name, { text: crop, phrase: false }, false) || fieldHas(fields.locality, { text: crop, phrase: false }, false);
+  const startsName = fieldHas(fields.name, { text: typed, phrase: false }, false) || fieldHas(fields.locality, { text: typed, phrase: false }, false);
   return startsName || has(fields.crossReference) ? SEARCH_TIER.crossReference : NO_MATCH;
 }
 
@@ -354,7 +380,7 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
   const zoned = hardinessZoneQuery(query);
   if (zoned) {
     const rest = searchPlaces(places, zoned.rest);
-    const inZone = places.filter(p => inHardinessZone(p, zoned.zone, zoned.half) && (rest.mode === "none" || rest.rankByPlace.has(p)));
+    const inZone = places.filter(p => inHardinessZone(p, zoned.spans) && (rest.mode === "none" || rest.rankByPlace.has(p)));
     return {
       mode: rest.mode === "fuzzy" ? "fuzzy" : "exact",
       rankByPlace: new Map(inZone.map(p => [p, rest.rankByPlace.get(p) ?? SEARCH_TIER.classification * 100])),
@@ -477,6 +503,36 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
 /** Tier of a rank value from {@link PlaceSearchResult.rankByPlace}. */
 export function searchTierOfRank(rank: number): SearchTier {
   return Math.floor(rank / 100) as SearchTier;
+}
+
+/**
+ * Whether the query names `place` (its best match), so Enter may open the profile: its short or full
+ * name or a close misspelling, with or without the state; the unfinished start of a name only it has;
+ * or, when `only` says it is the single result, a town in it. Not a word from a name ("beach" is not
+ * Cannon Beach), nor a name two places share ("durango").
+ */
+export function searchNamesPlace(query: string, place: Place, only = false): boolean {
+  const f = getPlaceSearchFields(place);
+  const kept = (text: string) => normalizeSearchText(text).trim().split(" ").filter(w => !STOPWORDS.has(w)).join(" ");
+  const core = kept(f.nameCore);
+  const region = `${normalizeSearchText(place.region)}${f.codes}`;
+  const towns = only ? [place.municipality ?? "", ...(place.settlementsWithinZone ?? []).map(s => s.name)].map(kept) : [];
+  const { mode, rankByPlace } = searchPlaces(PLACES, query);
+  const { normalized, tokens } = parseSearchQuery(query);
+  const words = tokens.flatMap(t => t.text.split(" "));
+  const namesakes = [...rankByPlace.keys()].filter(p => kept(getPlaceSearchFields(p).nameCore) === core).length;
+  for (const left = [...words]; left.length > 0; left.pop()) {
+    const typed = left.join(" ");
+    if (typed === core) return namesakes === 1 || left.length < words.length;
+    if (mode === "exact" && towns.includes(typed)) return true;
+    const start = core.split(" ").slice(0, left.length).join(" ");
+    const slips = typed.length < 5 ? Infinity : editDistance(typed, start, 2);
+    if (mode === "fuzzy" && (slips <= 1 || (slips === 2 && isSubsequence(typed, start)))) return true;
+    if (!region.includes(` ${left[left.length - 1]!} `)) break;
+  }
+  const starts = [...rankByPlace.values()].filter(rank => searchTierOfRank(rank) <= SEARCH_TIER.nameStart).length;
+  return normalized === f.name.trim() || (starts === 1 && normalized.length >= 4 && searchTierOfRank(rankByPlace.get(place) ?? Infinity) <= SEARCH_TIER.nameStart
+    && !isDescriptiveWord(words[words.length - 1]!));
 }
 
 export interface PlaceSearchSuggestion {

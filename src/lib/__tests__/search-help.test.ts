@@ -70,6 +70,15 @@ describe("wishes", () => {
     ["no humidity", ["dry-air"], {}, ""],
     ["warm all year", [], WARM, ""],
     ["hot summers", [], {}, ""],
+    ["no wildfire smoke", ["low-fire-smoke"], {}, ""],
+    ["less humid", ["dry-air"], {}, ""],
+    ["i like warm winters", [], WARM, ""],
+    ["not snowy", [], WARM, ""],
+    // The opposite of a must-have must not offer it.
+    ["not near the ocean", [], {}, ""],
+    ["not too dry", [], {}, ""],
+    ["not a small town", [], {}, ""],
+    ["no warm winters", [], {}, ""],
   ])("%s", (query, presets, limits, rest) => expect(searchWish(query as string)).toMatchObject({ presets, limits, rest }));
 
   it("uses only limits the filters and links accept", () => {
@@ -77,7 +86,7 @@ describe("wishes", () => {
     expect(LIVE_FIT_SUMMER_CAPS_C).toContain(COOL.maxSummerHighC);
   });
 
-  it.each(["no", "nova scotia", "snow", "sunshine coast", "dry tortugas", "cold bay", "asheville", "north"])("%s is not a wish", q => {
+  it.each(["no", "nova scotia", "snow", "sunshine coast", "dry tortugas", "cold bay", "asheville", "north", "Carmel-by-the-Sea"])("%s is not a wish", q => {
     expect(searchWish(q)).toBeNull();
   });
 });
@@ -90,7 +99,10 @@ it("reads the place in a likeness", () => {
   expect(likenessPlace("like asheville")?.id).toBe("asheville-nc");
   expect(likenessPlace("Asheville but drier")?.id).toBe("asheville-nc");
   expect(likenessPlace("places similar to sequim with less rain")?.id).toBe("sequim-wa");
-  expect(likenessPlace("like snow")).toBeNull();
+  // Words that only occur in a name.
+  for (const q of ["like snow", "like the ocean", "i like the beach", "mountain but warm", "cold but sunny", "like colorado", "like coffee"]) {
+    expect(likenessPlace(q), q).toBeNull();
+  }
   expect(likenessPlace("asheville")).toBeNull();
 });
 

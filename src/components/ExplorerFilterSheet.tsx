@@ -25,7 +25,11 @@ import type { ScenarioId } from "../types";
 
 export type ExplorerFilterSheetHandle = {
   open: (trigger?: HTMLElement | null) => void;
-  close: () => void;
+  /**
+   * Close the sheet. Focus goes back to the button that opened it, or `then` runs in its place once the
+   * page behind can take focus again. False when the sheet was not open: `then` is not called.
+   */
+  close: (then?: () => void) => boolean;
 };
 
 type Props = {
@@ -114,6 +118,7 @@ export const ExplorerFilterSheet = memo(
     const panelRef = useRef<HTMLDivElement>(null);
     const closeButtonRef = useRef<HTMLButtonElement>(null);
     const externalTriggerRef = useRef<HTMLElement | null>(null);
+    const afterCloseRef = useRef<(() => void) | null>(null);
     const wasOpenRef = useRef(false);
     const [open, setOpen] = useState(false);
     const { temp } = useUnits();
@@ -154,6 +159,12 @@ export const ExplorerFilterSheet = memo(
       wasOpenRef.current = false;
       const externalTrigger = externalTriggerRef.current;
       externalTriggerRef.current = null;
+      const afterClose = afterCloseRef.current;
+      afterCloseRef.current = null;
+      if (afterClose) {
+        const id = window.setTimeout(afterClose, 0);
+        return () => window.clearTimeout(id);
+      }
       const target = externalTrigger?.isConnected ? externalTrigger : triggerButtonRef.current;
       const focusTrigger = () => {
         try {
@@ -204,7 +215,15 @@ export const ExplorerFilterSheet = memo(
       dialogRef.current?.showModal();
     }, []);
 
-    useImperativeHandle(ref, () => ({ open: openSheet, close }), [openSheet, close]);
+    useImperativeHandle(ref, () => ({
+      open: openSheet,
+      close: then => {
+        if (!dialogRef.current?.open) return false;
+        afterCloseRef.current = then ?? null;
+        close();
+        return true;
+      },
+    }), [openSheet, close]);
 
     useEffect(() => {
       if (detailOpen) close();

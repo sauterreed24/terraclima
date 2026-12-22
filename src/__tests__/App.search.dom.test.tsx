@@ -106,7 +106,7 @@ describe("Enter in the search box", () => {
     await waitFor(() => expect(openPlaceId()).toBe("sequim-wa"));
   });
 
-  it.each(["no snow", "phoenix", "zone 9"])("goes to the list when the words are not a name (%s)", async query => {
+  it.each(["no snow", "phoenix", "zone 9", "beach", "californa"])("goes to the list when the words are not a name (%s)", async query => {
     await enter(query);
     await waitFor(() => expect(document.getElementById("ranked-places-heading")).toHaveFocus());
     expect(openPlaceId()).toBeNull();
@@ -114,6 +114,22 @@ describe("Enter in the search box", () => {
 });
 
 describe("a search on a phone", () => {
+  it("goes to the list from the Filters sheet too, not back to the Filters button", async () => {
+    renderApp("/");
+    fireEvent.click(screen.getByRole("button", { name: /^Open filters and ranking/ }));
+    const sheet = document.querySelector<HTMLElement>("dialog.tc-filter-sheet-dialog")!;
+    const box = within(sheet).getByPlaceholderText(/^Search places/);
+    await act(async () => {
+      fireEvent.change(box, { target: { value: "beach" } });
+    });
+    await act(async () => {
+      fireEvent.keyDown(box, { key: "Enter" });
+    });
+    await waitFor(() => expect(sheet).not.toHaveAttribute("open"));
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 100)); });
+    expect(document.getElementById("ranked-places-heading")).toHaveFocus();
+  });
+
   it("keeps the search row above the way out, and offers a button to the list", async () => {
     renderApp("/");
     await typeSearch("houston");
@@ -136,6 +152,10 @@ describe("Find home base", () => {
     expect(buttons[0]).toHaveTextContent(/^Use Tucson .*as a stand-in · Arizona$/);
     expect(group).toHaveTextContent("Phoenix, Arizona isn’t in the atlas");
     expect(buttons[1]).toHaveTextContent(/· Oregon, includes Phoenix$/);
+    // Misspelled, the city is still what was meant: no Oregon town without a reason.
+    await typeSearch("pheonix");
+    await waitFor(() => expect(within(group).getAllByRole("button", { hidden: true })).toHaveLength(1));
+    expect(group).toHaveTextContent("Use Tucson");
   });
 });
 

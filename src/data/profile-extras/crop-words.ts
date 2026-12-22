@@ -23,7 +23,10 @@ export function cropWordsOf(growsWell: readonly string[] | undefined): string[] 
   const out = new Set<string>();
   for (const line of growsWell ?? []) {
     // "Citrus grafted onto trifoliate orange", "Pears, which bloom before apples": only the crop itself counts.
-    const crop = line.split(/ (?:which|whose|that|where|than|grafted) /)[0]!;
+    // Nor a variety's nickname (‘Satsuma’ plums, ‘summer pear’ avocados) or a crop named after another.
+    const crop = line.split(/ (?:which|whose|that|where|than|grafted) /)[0]!
+      .replace(/(^|[\s(])[‘'“"][^’'”"]*[’'”"]/g, "$1")
+      .replace(/cherry (?=tomato)|pineapple (?=guava)/gi, "");
     for (const word of crop.toLowerCase().split(/[^a-z]+/)) {
       const base = singular(word);
       if (!base) continue;
