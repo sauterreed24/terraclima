@@ -5,6 +5,7 @@ import { inlineDriverLabel, listJoin } from "./place-appendix-sections";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { gddForUnit } from "./units";
 import { FOOD_CLUE_RE, growabilityClues } from "./growability-clues";
+import { placeTextClues, WATER_EDGE_RE } from "./place-text-clues";
 
 export type PracticalReadId = "agriculture" | "spatial" | "housing" | "nearby";
 export type PracticalReadTone = "sage" | "ice" | "ember" | "aurora";
@@ -245,7 +246,7 @@ export function buildPracticalActivities(place: Place): PracticalActivity[] {
       note: "Snow, plowing, freeze-thaw, and shaded road cuts can matter as much as the monthly average.",
     });
   }
-  if (/lake|coast|bay|river|fjord|water|shore/i.test(`${place.name} ${place.biome} ${place.reliefContext}`)) {
+  if (WATER_EDGE_RE.test(`${place.name} ${place.biome}`) || placeTextClues(place).water) {
     add({
       label: "Watch the water-edge microclimate",
       kind: "water",

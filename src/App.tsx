@@ -38,6 +38,7 @@ import { runScenarioRanking } from "./lib/climate-processor";
 import { useClimateProcessor } from "./hooks/use-climate-processor";
 import { useRankingCalendarMonth } from "./hooks/use-ranking-calendar-month";
 import { useShareStatus } from "./hooks/use-share-status";
+import { usePlaceWithText } from "./hooks/use-place-text";
 import { EmptyResults } from "./components/explorer/EmptyResults";
 import { ClimateScenarioControl } from "./components/chrome/ClimateScenarioControl";
 import { CompareLoadingFallback } from "./components/CompareLoadingFallback";
@@ -50,7 +51,7 @@ import { buildShortlistReadiness } from "./lib/shortlist-readiness";
 import { buildScenarioReshuffleSummary } from "./lib/scenario-reshuffle";
 import { getPlaceVisualSignature, type PlaceVisualSignature } from "./lib/place-visual-signature";
 import { buildContextStressRows, CONTEXT_SCENARIO_BY_ID, filtersForContextScenario,  type ContextScenarioId, type ContextStressRow } from "./lib/context-scenarios";
-import { getClimateTourismProfile, type ClimateTourismProfile } from "./lib/climate-tourism";
+import { climateStoryOf, getClimateTourismProfile, type ClimateTourismProfile } from "./lib/climate-tourism";
 import { motionPolicy, prefersReducedMotion, useRichVisualEffects } from "./lib/device-profile";
 import { placeDocumentTitle } from "./lib/site-metadata";
 import { fmtTemp,  useProse, useUnits, type UnitState } from "./lib/units";
@@ -2926,6 +2927,9 @@ function ActiveTripRouteReceipt({
 }) {
   const prose = useProse();
   const lead = rows[0];
+  // The story's second half loads with the place's profile file; the copy is clamped to two lines, so
+  // both are reserved until it arrives.
+  const { place: storyPlace, pending: storyPending } = usePlaceWithText(lead?.place);
   if (!lead) return null;
   const compareIds = rows.slice(0, COMPARE_LIMIT).map(row => row.place.id);
   const canCompare = compareIds.length >= 2;
@@ -2941,8 +2945,8 @@ function ActiveTripRouteReceipt({
           <span className="fit-journey-receipt__eyebrow">Top stop on this trip</span>
           <strong className="fit-journey-receipt__title">{lead.place.name}</strong>
         </div>
-        <p className="fit-journey-receipt__copy">
-          {prose(lead.profile.climateStory)}
+        <p className="fit-journey-receipt__copy" style={storyPending ? { minHeight: "2.7em" } : undefined}>
+          {prose(climateStoryOf(storyPlace ?? lead.place))}
         </p>
         <div className="fit-journey-receipt__chips" aria-label={`${theme.title} trip facts`}>
           <span>{lead.profile.scores.tourismAppeal}/100 tourism appeal</span>

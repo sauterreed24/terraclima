@@ -560,6 +560,13 @@ describe("App shell", () => {
     expect(receipt).toHaveTextContent("When to go");
     expect(screen.queryByLabelText(/Current top pick:/)).not.toBeInTheDocument();
     expect(within(receipt).getByRole("button", { name: /Open the top stop:/ })).toBeInTheDocument();
+    // The story's second half loads with the top stop's profile file; two lines are held for it.
+    const story = receipt.querySelector<HTMLElement>(".fit-journey-receipt__copy")!;
+    const short = story.textContent!;
+    expect(short.length).toBeGreaterThan(20);
+    expect(short).not.toContain("undefined");
+    await waitFor(() => expect(story.style.minHeight).toBe(""), { timeout: APP_SHELL_TIMEOUT_MS });
+    expect(story.textContent!.length).toBeGreaterThan(200);
 
     fireEvent.click(within(receipt).getByRole("button", {
       name: "Compare 4 trip stops for Places That Feel Like Another Country",

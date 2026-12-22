@@ -5,6 +5,7 @@ import { inlineDriverLabel, listJoin } from "./place-appendix-sections";
 import { avgRisk, meanJanLow, meanSummerHigh, RISK_VALUE } from "./scoring";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { growabilityClues, VIBE_FOOD_RE } from "./growability-clues";
+import { placeTextClues } from "./place-text-clues";
 import {
   buildNearbyContextRows,
   buildPracticalActivities,
@@ -159,6 +160,8 @@ function compact(items: readonly (string | undefined | null)[], max: number): st
   return unique(items.map(item => item?.trim()).filter((item): item is string => Boolean(item))).slice(0, max);
 }
 
+const CLIMATE_STORY_MAX = 320;
+
 function sentence(text: string | undefined, fallback: string, max = 230): string {
   const clean = (text?.trim() || fallback).replace(/\s+/g, " ");
   if (clean.length <= max) return clean;
@@ -230,8 +233,9 @@ function hasDriver(place: Place, drivers: readonly TopographicDriver[]): boolean
 }
 
 function vibeFor(place: Place): ClimateTourismProfile["vibe"] {
-  const hay = `${place.name} ${place.biome} ${place.summaryShort} ${place.summaryImmersive} ${place.travelFit.join(" ")}`.toLowerCase();
-  // The grows-well list joins through its build-time clue on first load (growability-clues.ts).
+  const hay = `${place.name} ${place.biome} ${place.summaryShort} ${place.travelFit.join(" ")}`.toLowerCase();
+  // The immersive summary and the grows-well list join through their build-time clues on first load
+  // (place-text-clues.ts, growability-clues.ts).
   if (place.archetypes.includes("fog-belt-coast") || hasDriver(place, ["marine-layer", "upwelling"])) {
     return {
       label: "Fog-belt field notes",
@@ -260,7 +264,7 @@ function vibeFor(place: Place): ClimateTourismProfile["vibe"] {
       tags: compact(["cold-air pool", "frost hollow", "inversion", ...place.travelFit], 5),
     };
   }
-  if (VIBE_FOOD_RE.test(hay) || growabilityClues(place.growability).vibeFood) {
+  if (VIBE_FOOD_RE.test(hay) || placeTextClues(place).vibeFood || growabilityClues(place.growability).vibeFood) {
     return {
       label: "Gardens and growing zones",
       description: "Crops and perennial plantings become field evidence for the climate niche.",
@@ -446,6 +450,22 @@ export function tourismScoreLabel(score: number): TourismScoreLabel {
   return "low";
 }
 
+/** The short summary, then the why-distinct paragraph when the place carries it (it loads with the profile). */
+export function climateStoryOf(place: Place): string {
+  return sentence(
+    `${place.summaryShort} ${place.whyDistinct ?? ""}`,
+    "Use this place as a field read: terrain, water, elevation, and exposure explain why the weather diverges from the region around it.",
+    CLIMATE_STORY_MAX,
+  );
+}
+
+/** Characters of the story still to come while the why-distinct paragraph has not arrived; 0 once it has. */
+export function climateStoryPendingLength(place: Place): number {
+  if (place.whyDistinct !== undefined || !place.textClues?.distinct) return 0;
+  const shown = climateStoryOf(place).length;
+  return Math.max(0, Math.min(CLIMATE_STORY_MAX, shown + 1 + place.textClues.distinct) - shown);
+}
+
 export function buildClimateTourismProfile(place: Place): ClimateTourismProfile {
   const window = bestVisitWindow(place);
   const habitat = habitatCues(place);
@@ -466,11 +486,7 @@ export function buildClimateTourismProfile(place: Place): ClimateTourismProfile 
 
   return {
     placeId: place.id,
-    climateStory: sentence(
-      `${place.summaryShort} ${place.whyDistinct}`,
-      "Use this place as a field read: terrain, water, elevation, and exposure explain why the weather diverges from the region around it.",
-      320,
-    ),
+    climateStory: climateStoryOf(place),
     bestVisitWindow: window,
     growThere: {
       headline: "What grows well here",

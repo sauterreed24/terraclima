@@ -35,7 +35,8 @@ export function PlaceOverviewSpotlight({
         </p>
       </div>
 
-      <p className="place-overview__immersive">{prose(exp.immersive)}</p>
+      {/* Empty only when the profile file failed to download. */}
+      {exp.immersive ? <p className="place-overview__immersive">{prose(exp.immersive)}</p> : null}
 
       <div className="place-overview__essay">
         <article className="place-overview__essay-card" data-kind="why">
@@ -43,10 +44,10 @@ export function PlaceOverviewSpotlight({
             <Mountain className="w-3.5 h-3.5" aria-hidden="true" />
             Why it feels different
           </h3>
-          <p>{prose(exp.whyDifferent)}</p>
+          {exp.whyDifferent ? <p>{prose(exp.whyDifferent)}</p> : null}
           <p className="place-overview__drivers">{prose(exp.whyDrivers)}</p>
         </article>
-        <article className="place-overview__essay-card" data-kind="contrast">
+        {exp.contrastItems.length > 0 ? <article className="place-overview__essay-card" data-kind="contrast">
           <h3 className="place-overview__block-title">
             <GitCompare className="w-3.5 h-3.5" aria-hidden="true" />
             Nearby contrast
@@ -59,7 +60,7 @@ export function PlaceOverviewSpotlight({
               </li>
             ))}
           </ul>
-        </article>
+        </article> : null}
       </div>
 
       <article className="place-overview__history" aria-labelledby={`${anchorId}-history`}>

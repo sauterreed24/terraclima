@@ -452,7 +452,10 @@ describe("search performance", () => {
 
 describe("words typed together also match as a phrase", () => {
   const top = (q: string) => [...searchPlaces(PLACES, q).rankByPlace].sort((a, b) => a[1] - b[1]).map(([p]) => p.id);
-  it("finds a place whose text has the phrase even when one word is too common alone", () => {
+  it("finds a place whose text has the phrase even when one word is too common alone", async () => {
+    // The phrase is in Gatlinburg's why-distinct paragraph, which arrives with its profile file.
+    const { loadProfileExtras } = await import("../../data/profile-extras/registry");
+    await loadProfileExtras(PLACES_BY_ID["gatlinburg-tn"]!);
     expect(top("smoky mountains")[0]).toBe("gatlinburg-tn");
     expect(top("big sur")).toContain("monterey-ca");
   });

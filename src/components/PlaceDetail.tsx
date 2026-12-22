@@ -954,7 +954,7 @@ function DetailBody({
           </AnimatePresence>
         )}
 
-        <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div>
+        {place.reliefContext ? <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div> : null}
         <PlaceTerrainSections placeId={place.id} />
       </Section>
 

@@ -13,6 +13,7 @@ import {
 import { researchedChapterCount } from "./research-chapters";
 import { toFixedClean } from "./units";
 import { citationCount } from "./profile-stats";
+import { CITY_WORDS_RE, placeTextClues } from "./place-text-clues";
 
 export type PlaceFeelComponentKey =
   | "sensoryComfort"
@@ -87,9 +88,10 @@ function authoredTextureScore(place: Place): number {
   const settlements = place.settlementsWithinZone?.length ?? 0;
   const activities = place.thingsToDo?.length ?? 0;
   const local = (place.localContrast?.length ?? 0) + (place.nearbyContrasts?.length ?? 0);
+  const text = placeTextClues(place);
   const proseDepth =
-    Math.min(22, place.summaryImmersive.length / 36) +
-    Math.min(16, place.whyDistinct.length / 32) +
+    Math.min(22, text.immersive / 36) +
+    Math.min(16, text.distinct / 32) +
     Math.min(10, place.whoWouldLove.length / 22) +
     Math.min(10, place.whoMightNot.length / 22);
 
@@ -111,7 +113,7 @@ function confidenceScore(place: Place): number {
 function serviceAnchorScore(place: Place): number {
   const settlementCount = place.settlementsWithinZone?.length ?? 0;
   const isCityLike =
-    /\b(city|metro|urban|capital|college|university)\b/i.test(`${place.name} ${place.summaryImmersive}`) ||
+    CITY_WORDS_RE.test(place.name) || placeTextClues(place).city ||
     place.relocationFit.some(tag => /urban|professionals|students|families|retirees|remote/i.test(tag));
   const access = place.liveSignals?.accessFriction;
   const authored = clamp(54 + Math.min(22, settlementCount * 7) + (isCityLike ? 14 : 0));

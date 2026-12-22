@@ -3,7 +3,7 @@ import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, Shi
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
 import { PLACES, PLACES_BY_ID } from "../data/places";
 import { loadAllProfileExtras, withProfileExtras } from "../data/profile-extras/registry";
-import { getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
+import { climateStoryPendingLength, getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
 import { COMPARE_LIMIT } from "../lib/app-url";
 import { useProse } from "../lib/units";
 import { SCORE_DEFINITIONS } from "../lib/livability-score";
@@ -234,6 +234,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
             <TourismPickCard
               key={row.place.id}
               row={row}
+              storyPending={notesVersion === 0 ? climateStoryPendingLength(withProfileExtras(row.place)) : 0}
               onOpenPlace={onOpenPlace}
               onPreloadPlaceDetail={onPreloadPlaceDetail}
             />
@@ -273,12 +274,18 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
   );
 }
 
+/** Unseen words that hold the room of text still loading, so the card does not grow when it arrives. */
+const STORY_FILLER = "how the land here shapes its own weather, still loading, ".repeat(6);
+
 function TourismPickCard({
   row,
+  storyPending,
   onOpenPlace,
   onPreloadPlaceDetail,
 }: {
   row: ProfileRow;
+  /** Characters of the climate story still to come (0 once the texts are in, or failed to load). */
+  storyPending: number;
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
   onPreloadPlaceDetail?: () => void;
 }) {
@@ -298,7 +305,10 @@ function TourismPickCard({
         </span>
       </div>
 
-      <p className="text-sm text-frost leading-relaxed">{prose(profile.climateStory)}</p>
+      <p className="text-sm text-frost leading-relaxed">
+        {prose(profile.climateStory)}
+        {storyPending > 0 ? <span aria-hidden style={{ visibility: "hidden" }}> {STORY_FILLER.slice(0, storyPending)}</span> : null}
+      </p>
 
       {/* Visit appeal is in the chip above; the old "Live here" tile was a
           second living score next to the profile's Live-here fit. */}
