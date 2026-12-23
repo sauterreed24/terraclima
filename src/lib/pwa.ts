@@ -115,7 +115,7 @@ export function registerServiceWorker(
       // worker's copies never compete with what the user is waiting for.
       const ready = await navigator.serviceWorker.ready;
       await whenIdleAfterLoad();
-      const urls = loadedAssetUrls();
+      const urls = [...new Set([...loadedAssetUrls(), ...await viewAssetUrls()])];
       if (urls.length > 0) ready.active?.postMessage({ type: "CACHE_URLS", urls });
     } catch {
       // Silent: SW registration is a progressive enhancement.
@@ -135,6 +135,31 @@ function whenIdleAfterLoad(delayMs = 4000): Promise<void> {
     if (document.readyState === "complete") idle();
     else window.addEventListener("load", idle, { once: true });
   });
+}
+
+/** Place data and close-up map files: megabytes in all, cached when they are used. */
+const DATA_CHUNK = /^assets\/(?:profile-fields|site-history-(?:usa|canada|mexico)|terrain-sections|receipts|climate-processor|atlas-coast|atlas-relief)/;
+
+/**
+ * Code of every view (profile, Compare, Trips, Collections, Learn), whether or
+ * not it has been opened: without it, a first profile opened offline could only
+ * show an error. About 100 KB compressed; skipped when the reader saves data.
+ */
+export function viewAssetsFromManifest(files: readonly unknown[]): string[] {
+  return files.filter((file): file is string => typeof file === "string" && /^assets\/[^/]+\.js$/.test(file) && !DATA_CHUNK.test(file));
+}
+
+async function viewAssetUrls(): Promise<string[]> {
+  if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return [];
+  try {
+    const base = new URL(import.meta.env.BASE_URL ?? "/", window.location.href);
+    const response = await fetch(new URL("asset-manifest.json", base), { cache: "no-store" });
+    if (!response.ok) return [];
+    const manifest = (await response.json()) as { files?: unknown[] };
+    return viewAssetsFromManifest(manifest.files ?? []).map(file => new URL(file, base).href);
+  } catch {
+    return [];
+  }
 }
 
 /**

@@ -1,5 +1,6 @@
 import type { Place, RiskLevel } from "../types";
 import { computeBioclim, type BioclimIndex } from "./bioclim";
+import { getAnnualPrecipMm } from "./climate-metrics";
 import { hardinessZoneLabel } from "./hardiness";
 import { gddForUnit } from "./units";
 
@@ -41,6 +42,13 @@ function mentionsWaterAccess(place: Place): boolean {
   return /\b(irrigat|water|drought|dry|non-irrigated|xeric|drip|salinity|saline)\b/.test(textSignals(place));
 }
 
+/** Above this yearly total, a note that mentions "dry spells" or "water" is about drainage, not supply. */
+const WET_PLACE_PRECIP_MM = 1000;
+
+function isWetPlace(place: Place): boolean {
+  return getAnnualPrecipMm(place) >= WET_PLACE_PRECIP_MM;
+}
+
 function hasStrongDroughtPressure(place: Place): boolean {
   return place.risks.drought.level === "high" || place.risks.drought.level === "very-high";
 }
@@ -59,7 +67,7 @@ function buildWaterStressLine(place: Place, selianinov: BioclimIndex): string | 
   if (place.soil.waterHolding === "low") {
     signals.push("low soil water holding");
   }
-  if (mentionsWaterAccess(place)) {
+  if (!isWetPlace(place) && mentionsWaterAccess(place)) {
     signals.push("crop or soil notes flag water access");
   }
 

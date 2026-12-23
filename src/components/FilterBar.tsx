@@ -923,7 +923,6 @@ function LensReceipt({
   const liveSignalCount = countLiveFinderConstraintSignals(filters);
   const chips: { key: string; label: string; tone?: string; onDismiss?: () => void }[] = [];
   const search = filters.search?.trim();
-  const presetCount = filters.fitPresets?.size ?? 0;
   const sortedByLiveFit = ranking === "live-fit";
 
   if (activeBundle) {
@@ -958,12 +957,12 @@ function LensReceipt({
       onDismiss: () => setFilters(f => ({ ...f, archetypes: new Set() })),
     });
   }
-  if (presetCount > 0) {
+  for (const id of filters.fitPresets ?? []) {
     chips.push({
-      key: "presets",
-      label: `${presetCount} must-have${presetCount === 1 ? "" : "s"}`,
+      key: `preset-${id}`,
+      label: LIVE_FIT_PRESET_BY_ID[id]?.label ?? id,
       tone: "sage",
-      onDismiss: () => setFilters(f => ({ ...f, fitPresets: new Set() })),
+      onDismiss: () => setFilters(f => ({ ...f, fitPresets: new Set([...(f.fitPresets ?? [])].filter(preset => preset !== id)) })),
     });
   }
   for (const key of LIVE_FIT_LIMIT_KEYS) {
@@ -1006,6 +1005,8 @@ function LensReceipt({
       ? sortedByLiveFit
         ? `${liveSignalCount} must-have${liveSignalCount === 1 ? "" : "s"} set. Sorted by live-here fit.`
         : `${liveSignalCount} must-have${liveSignalCount === 1 ? "" : "s"} set. Rank by Live-here fit to sort by how well each place meets them.`
+      : filters.search?.trim()
+        ? "Search results, best match first."
       : hasAny
         ? "Filtered list, in the order of the ranking above."
         : ranking === "most-comfortable"
@@ -1052,7 +1053,7 @@ function LensReceipt({
                 aria-label={removeLabel}
                 title={removeLabel}
               >
-                {chip.label}
+                <span className="truncate">{chip.label}</span>
                 <X className="w-3 h-3 shrink-0 opacity-70" aria-hidden />
               </button>
             ) : (

@@ -1113,7 +1113,7 @@ function DetailBody({
                 </div>
               </div>
               <div className="text-[11px] text-stone-readable max-w-lg leading-snug">
-                {SCORE_DEFINITIONS.livability.definition} Hazards count the worst single risk as well as the average, and rainfall scores best in the middle: neither desert-dry nor very wet. Hover a row to see how it is worked out.
+                {SCORE_DEFINITIONS.livability.definition} Hazards count the worst single risk as well as the average, and rainfall scores best in the middle: neither desert-dry nor very wet. Open a row to see how it is worked out.
               </div>
             </div>
             <div className="divider-contour my-3" />
@@ -1123,24 +1123,24 @@ function DetailBody({
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {livability.components.map(c => (
-                <li
-                  key={c.key}
-                  className="tc-livability-row"
-                  title={prose(c.rationale)}
-                >
-                  <div className="tc-livability-row__label">{c.label}</div>
-                  <div className="tc-livability-row__bar">
-                    <div
-                      className="tc-livability-row__bar-fill"
-                      data-level={c.value >= 68 ? "high" : c.value >= 38 ? "mid" : "low"}
-                      style={{ width: `${Math.max(0, Math.min(100, c.value))}%` }}
-                    />
-                  </div>
-                  <div className="tc-livability-row__value font-mono-num">
-                    {Math.round(c.value)}
-                    <span className="text-stone text-[10px]">/100</span>
-                  </div>
-                  <span className="sr-only">{prose(c.rationale)}</span>
+                <li key={c.key}>
+                  <details className="tc-livability-part">
+                    <summary className="tc-livability-row">
+                      <span className="tc-livability-row__label">{c.label}</span>
+                      <span className="tc-livability-row__bar" aria-hidden>
+                        <span
+                          className="tc-livability-row__bar-fill"
+                          data-level={c.value >= 68 ? "high" : c.value >= 38 ? "mid" : "low"}
+                          style={{ width: `${Math.max(0, Math.min(100, c.value))}%` }}
+                        />
+                      </span>
+                      <span className="tc-livability-row__value font-mono-num">
+                        {Math.round(c.value)}
+                        <span className="text-stone text-[10px]">/100</span>
+                      </span>
+                    </summary>
+                    <p className="tc-livability-part__why">{prose(c.rationale)}</p>
+                  </details>
                 </li>
               ))}
             </ul>
@@ -1381,8 +1381,8 @@ function DetailBody({
           <div className="text-sm text-frost">{prose(place.whoWouldLove)}</div>
         </div>
         <div className="flex flex-wrap gap-1.5 mt-3">
-          {place.relocationFit.map(t => <span key={t} className="chip" data-tone="glacier">Relocation · {t}</span>)}
-          {place.travelFit.map(t => <span key={t} className="chip" data-tone="sage">Travel · {t}</span>)}
+          {place.relocationFit.map(t => <span key={t} className="chip chip--multiline" data-tone="glacier">Relocation · {t}</span>)}
+          {place.travelFit.map(t => <span key={t} className="chip chip--multiline" data-tone="sage">Travel · {t}</span>)}
         </div>
       </Section>
 
@@ -1431,8 +1431,8 @@ function DetailBody({
             <div className="text-[10px] text-stone-readable mt-2 flex items-center gap-3 flex-wrap">
               <Legend color="#7ea182" text="Ideal" />
               <Legend color="#b9cdb4" text="Very good" />
-              <Legend color="#e6c990" text="Good" />
-              <Legend color="#d48c66" text="Stressed" />
+              <Legend color="#e6c990" text="Fair" />
+              <Legend color="#d48c66" text="Hard" />
               <Legend color="#8b3f22" text="Harsh" />
             </div>
           </div>

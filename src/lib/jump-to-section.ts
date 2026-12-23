@@ -1,0 +1,17 @@
+import type { MouseEvent } from "react";
+import { prefersReducedMotion } from "./device-profile";
+
+/**
+ * Click handler for "jump to a section" links. Following the `#id` address
+ * would add a history entry the app knows nothing about, and then Back only
+ * undoes the jump (or reopens Compare). Opening in a new tab still works.
+ */
+export function jumpToSection(event: MouseEvent<HTMLAnchorElement>): void {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const target = document.getElementById(event.currentTarget.hash.slice(1));
+  if (!target) return;
+  event.preventDefault();
+  if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
+  target.focus({ preventScroll: true });
+  target.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+}

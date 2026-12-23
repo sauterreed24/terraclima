@@ -42,7 +42,7 @@ export function BackToTop({ hidden = false }: { hidden?: boolean }) {
       }}
     >
       <ArrowUp className="w-4 h-4" aria-hidden />
-      <span>Top</span>
+      <span className="max-sm:hidden">Top</span>
     </button>
   );
 }

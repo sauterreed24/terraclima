@@ -1,8 +1,9 @@
-import type { Place, RiskLevel, TopographicDriver } from "../types";
+import type { Place, TopographicDriver } from "../types";
 import { ARCHETYPE_LABELS, DRIVER_LABELS } from "../types";
 import { getBestMonths, getVisitWindow } from "./best-months";
 import { inlineDriverLabel, listJoin } from "./place-appendix-sections";
-import { avgRisk, meanJanLow, meanSummerHigh, RISK_VALUE } from "./scoring";
+import { avgRisk, meanJanLow, meanSummerHigh } from "./scoring";
+import { rankedHazards } from "./top-hazard";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { growabilityClues, VIBE_FOOD_RE } from "./growability-clues";
 import { placeTextClues } from "./place-text-clues";
@@ -118,18 +119,6 @@ export const TOURISM_SCORE_PARAMS = {
   elevatedRiskPenalty: 3,
 } as const;
 
-const RISK_LABEL: Record<string, string> = {
-  wildfire: "wildfire",
-  flood: "flood",
-  drought: "drought",
-  extremeHeat: "extreme heat",
-  extremeCold: "extreme cold",
-  smoke: "smoke",
-  storm: "storm",
-  landslide: "slope or landslide",
-  coastal: "coastal exposure",
-};
-
 const SOIL_DRAINAGE_SCORE: Record<Place["soil"]["drainage"], number> = {
   excessive: 58,
   good: 92,
@@ -173,18 +162,6 @@ function baseName(place: Place): string {
   const fromMunicipality = place.municipality?.split("/")[0]?.trim();
   if (fromMunicipality) return fromMunicipality;
   return place.name.replace(/\([^)]*\)/g, "").split("&")[0]?.split(",")[0]?.trim() || place.name;
-}
-
-function riskRows(place: Place): Array<{ key: string; label: string; level: RiskLevel; note?: string; value: number }> {
-  return Object.entries(place.risks)
-    .map(([key, risk]) => ({
-      key,
-      label: RISK_LABEL[key] ?? key,
-      level: risk.level,
-      note: risk.note,
-      value: RISK_VALUE[risk.level] ?? 0,
-    }))
-    .sort((a, b) => b.value - a.value);
 }
 
 function riskEase(place: Place): number {
@@ -391,7 +368,7 @@ function buildItinerary(place: Place, profileBits: {
           ? `Sample ${secondContrast.label} or another nearby baseline so the microclimate does not get mistaken for the whole region.`
           : "Visit a nearby baseline town or road segment and compare heat, wind, moisture, and vegetation.",
         evening: "Sort the notes into travel appeal, liveability fit, and climate-land due diligence questions.",
-        climateLens: `${profileBits.vibe.label}: ${profileBits.habitat.headline}`,
+        climateLens: profileBits.vibe.description,
       },
     ],
   };
@@ -465,7 +442,7 @@ export function buildClimateTourismProfile(place: Place): ClimateTourismProfile 
   const window = bestVisitWindow(place);
   const habitat = habitatCues(place);
   const vibe = vibeFor(place);
-  const risks = riskRows(place).slice(0, 4);
+  const risks = rankedHazards(place).slice(0, 4);
   const scores = computeScores(place);
   const geo = buildGeospatialAnalysis(place);
   const lodging = lodgingRead(place);
@@ -494,8 +471,8 @@ export function buildClimateTourismProfile(place: Place): ClimateTourismProfile 
       bullets: soilBullets,
     },
     riskRead: {
-      headline: risks[0] ? `Main risk: ${risks[0].label} (${risks[0].level})` : "Risks",
-      topRisks: risks.map(r => `${r.label}: ${r.level}${r.note ? ` - ${sentence(r.note, "", 120)}` : ""}`),
+      headline: risks[0] ? `Main risk: ${risks[0].label.toLowerCase()} (${risks[0].levelText})` : "Risks",
+      topRisks: risks.map(r => `${r.label}: ${r.levelText}${r.note ? `. ${sentence(r.note, "", 120)}` : ""}`),
       caveat: "Hazard levels here are general ratings for the area. Check official local maps, warnings and access rules for the exact site.",
     },
     vibe,

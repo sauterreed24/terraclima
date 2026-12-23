@@ -92,7 +92,7 @@ import {
   saveMapColorMode,
   type MapColorMode,
 } from "../lib/atlas-map-color";
-import { getCachedAtlasMapDetail, loadAtlasMapDetail, type AtlasMapDetail } from "../lib/atlas-map-detail";
+import { getCachedAtlasMapDetail, getCachedFineCoast, loadAtlasMapDetail, loadFineCoast, type AtlasMapDetail } from "../lib/atlas-map-detail";
 import { FINE_COAST_FROM_SCALE, placeReferenceLabels, STATE_NAMES_FROM_SCALE } from "../lib/atlas-map-reference";
 import {
   ATLAS_DEFAULT_TOUCH_MODE,
@@ -422,6 +422,9 @@ export const AtlasMap = memo(function AtlasMap({
   const height = dims.height;
   const mapMeasured = dims.measured;
   const compactMapChrome = coarsePointer || width < 760;
+  // The Key button shares the colour legend's row on a phone; from a tablet up it has its own corner,
+  // so the legend stays narrow enough to leave the pins uncovered.
+  const keyInLegend = coarsePointer && width < 560;
   // On a phone the colour legend runs along the bottom of the stage; the fit
   // keeps pins above it.
   const [legendInset, setLegendInset] = useState(0);
@@ -663,20 +666,34 @@ export const AtlasMap = memo(function AtlasMap({
 
   // Pixels across the projection's unit: how close the map is, whatever its size.
   const mapScale = width * ATLAS_SCALE_PER_WIDTH * settledView.k;
-  // The close-up layer waits for an idle moment, or on phones for a zoom.
+  // State lines and cities wait for an idle moment, or on phones for a zoom. Opening a
+  // profile zooms the map behind it: nothing for the map loads then, so it never
+  // competes with the profile the reader is waiting for.
+  const profileOpen = selectedId != null;
   const [detail, setDetail] = useState<AtlasMapDetail | null>(getCachedAtlasMapDetail);
-  const wantDetail = Boolean(topo) && !detail && (!coarsePointer || mapScale > 900);
+  const wantDetail = Boolean(topo) && !detail && !profileOpen && (!coarsePointer || mapScale > 900);
   useEffect(() => {
     if (!wantDetail) return;
     let cancelled = false;
     const id = window.setTimeout(() => {
       loadAtlasMapDetail()
         .then(d => { if (!cancelled) setDetail(d); })
-        .catch(() => { /* the coarser outline stays */ });
+        .catch(() => { /* the map keeps its country names and lines */ });
     }, mapScale > 900 ? 0 : 1500);
     return () => { cancelled = true; window.clearTimeout(id); };
   }, [wantDetail, mapScale]);
-  const fineCoast = detail && mapScale >= FINE_COAST_FROM_SCALE ? detail.coast : null;
+  const [loadedCoast, setLoadedCoast] = useState(getCachedFineCoast);
+  const closeUp = mapScale >= FINE_COAST_FROM_SCALE;
+  const wantCoast = Boolean(topo) && !loadedCoast && !profileOpen && closeUp;
+  useEffect(() => {
+    if (!wantCoast) return;
+    let cancelled = false;
+    loadFineCoast()
+      .then(c => { if (!cancelled) setLoadedCoast(c); })
+      .catch(() => { /* the coarser outline stays */ });
+    return () => { cancelled = true; };
+  }, [wantCoast]);
+  const fineCoast = closeUp ? loadedCoast : null;
 
   // Shaded relief (real elevation, pre-rendered images) is decoration too: its
   // chunk loads after the borders, and a failure leaves the plain land fill.
@@ -1342,7 +1359,7 @@ export const AtlasMap = memo(function AtlasMap({
     const ro = new ResizeObserver(() => measureHud());
     (shell.parentElement ?? shell).querySelectorAll<HTMLElement>("[data-map-hud]").forEach(el => ro.observe(el));
     return () => ro.disconnect();
-  }, [measureHud, showLeaders, coarsePointer, showScrollEscape]);
+  }, [measureHud, showLeaders, keyInLegend, showScrollEscape]);
 
   // Roving-tabindex layout points — pins and clusters in one list so Tab
   // hits a single entry and arrows walk both. Screen coords drive Up/Down.
@@ -2703,7 +2720,7 @@ export const AtlasMap = memo(function AtlasMap({
 
       {mapHasPins ? (
         <MapColorLegend mode={colorMode} onChange={changeColorMode} outlookLabel={outlookLabel}>
-          {coarsePointer ? (
+          {keyInLegend ? (
             <button
               ref={legendToggleRef}
               type="button"
@@ -2779,7 +2796,7 @@ export const AtlasMap = memo(function AtlasMap({
       </div>
 
       {/* Map key — tucked above the button so it does not sit on the atlas by default. */}
-      {!coarsePointer ? (
+      {!keyInLegend ? (
         <div data-map-hud="" className="map-key-dock absolute bottom-3 right-3 z-[4] pointer-events-auto">
           <button
             ref={legendToggleRef}

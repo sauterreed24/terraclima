@@ -59,6 +59,8 @@ type Props = {
   /** Live count of places matching the current filters, for the "Show n places" button. */
   resultCount?: number;
   resultsPending?: boolean;
+  /** "Show n places": closes the sheet and goes to the list. */
+  onShowResults?: () => void;
   /**
    * When set, the Filters button renders here (the phone search row) instead of
    * floating at the bottom of the screen, where it covered the search field.
@@ -110,7 +112,7 @@ function summarizeActiveExplorerLens(
 
 export const ExplorerFilterSheet = memo(
   forwardRef<ExplorerFilterSheetHandle, Props>(function ExplorerFilterSheet(
-    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, searchPromptExtra, onDismissSearchPrompt, resultCount, resultsPending, triggerDock },
+    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, searchPromptExtra, onDismissSearchPrompt, resultCount, resultsPending, onShowResults, triggerDock },
     ref,
   ) {
     const dialogRef = useRef<HTMLDialogElement>(null);
@@ -354,7 +356,7 @@ export const ExplorerFilterSheet = memo(
               >
                 <button
                   type="button"
-                  onClick={close}
+                  onClick={resultCount > 0 && onShowResults ? onShowResults : close}
                   className="btn-primary min-h-[46px] w-full justify-center !text-sm"
                   aria-busy={resultsPending || undefined}
                 >

@@ -20,6 +20,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { countLivedSourceEvidence } from "../../src/lib/lived-sources";
+import { mainTownPopulationOf } from "../../src/lib/settlement-population";
 import { growabilityCluesFrom } from "../../src/lib/growability-clues";
 import { fitQuotesLivedNote, placeTextCluesFrom } from "../../src/lib/place-text-clues";
 
@@ -170,6 +171,8 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
   if (Array.isArray(place.settlementsWithinZone)) {
     notes.settlementNotes = column(place.settlementsWithinZone, "note");
     notes.settlementPopulations = column(place.settlementsWithinZone, "population");
+    const mainTownPopulation = mainTownPopulationOf(place.name, place.settlementsWithinZone);
+    if (mainTownPopulation != null) atlas.mainTownPopulation = mainTownPopulation;
     atlas.settlementsWithinZone = place.settlementsWithinZone.map(({ note: _note, population: _population, ...rest }: AnyJson) => rest);
   }
   if (Array.isArray(place.thingsToDo)) {

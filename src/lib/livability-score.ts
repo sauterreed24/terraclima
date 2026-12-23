@@ -285,7 +285,7 @@ const COMPONENT_LABEL: Record<ComponentKey, string> = {
   atmosphericEase: "Air and sky",
   hazardCushion: "Low hazard",
   growability: "Growability",
-  precipModeration: "Moderate rain and snow",
+  precipModeration: "Rain and snow",
   livedFriction: "Cost and access",
   placeFeel: "Place feel",
 };
@@ -671,7 +671,7 @@ export function describeHumanComfort(p: Place): HumanComfortNarrative {
   const frictions: string[] = [];
 
   if (felt >= 82) pushLimited(strengths, `${months} of 12 months are comfortable, not just a short spring or autumn.`);
-  else if (months <= 5) pushLimited(frictions, `Only ${months} of 12 months are comfortable by day and night without heavy rain.`);
+  else if (months <= 5) pushLimited(frictions, `Only ${months} of 12 months are easy outdoors by day, without heavy rain.`);
 
   if (summer >= 82 && summerHigh <= 30) pushLimited(strengths, `Summer heat is restrained enough for normal afternoon routines (${toFixedClean(summerHigh, 2)}°C mean high).`);
   else if (summer < 55) pushLimited(frictions, `Summer heat is the main limit on comfort (${toFixedClean(summerHigh, 2)}°C mean high).`);

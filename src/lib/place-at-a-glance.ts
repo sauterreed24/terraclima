@@ -84,7 +84,7 @@ export function buildAtAGlanceTiles(
   });
 
   const annual = PLACE_ANNUAL_PRECIP[place.id] ?? place.climate.annualPrecipMm ?? place.climate.precipMm.reduce((a, b) => a + b, 0);
-  const w = Math.max(0, Math.min(100, Math.round(cr.wetterThanAtlasShare * 100)));
+  const w = Math.max(0, Math.min(99, Math.round(cr.wetterThanAtlasShare * 100)));
   out.push({
     label: "Yearly precipitation",
     value: fmt(annual),
@@ -106,7 +106,7 @@ export function buildAtAGlanceTiles(
 
   const dSum = place.climate.diurnalSummerC ?? place.climate.tempHighC[6] - place.climate.tempLowC[6];
   if (dSum > 0) {
-    const ld = Math.max(0, Math.min(100, Math.round(cr.largerDiurnalThanAtlasShare * 100)));
+    const ld = Math.max(0, Math.min(99, Math.round(cr.largerDiurnalThanAtlasShare * 100)));
     out.push({
       label: "Summer day-to-night swing",
       value: fmtDiurnal(dSum),

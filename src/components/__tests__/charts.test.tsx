@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, render } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { ClimateChangeDelta } from "../charts/ClimateChangeDelta";
 import { ClimateRibbon } from "../charts/ClimateRibbon";
 import { ComfortMatrix } from "../charts/ComfortMatrix";
@@ -12,7 +12,9 @@ import { RiskProfile } from "../charts/RiskProfile";
 import { UnitProvider } from "../../lib/units";
 import { makePlace } from "../../lib/__tests__/test-fixtures";
 import type { Monthly12 } from "../../types";
-import { PLACES_BY_ID } from "../../data/places";
+import { PLACES, PLACES_BY_ID } from "../../data/places";
+import { HOT_MONTH_HIGH_C } from "../../lib/climate-metrics";
+import { buildComfortPrecisionProfile } from "../../lib/comfort-precision";
 import { PlaceBioclimaticIndices } from "../place-detail/PlaceBioclimaticIndices";
 
 afterEach(cleanup);
@@ -80,6 +82,26 @@ describe("chart components — smoke", () => {
     const good = ["#7ea182", "#b9cdb4"];
     expect(fills).toHaveLength(12);
     expect(fills.map(fill => good.includes(fill!))).toEqual(place.climate.tempHighC.map(high => high <= 32));
+  });
+
+  it("ComfortMatrix marks the same best month as the easiest-months list, for every place", () => {
+    for (const place of PLACES) {
+      const { container, unmount } = render(withUnits(<ComfortMatrix place={place} />));
+      const label = container.querySelector("svg")!.getAttribute("aria-label")!;
+      const easiest = buildComfortPrecisionProfile(place).easiestMonths[0]!;
+      if (place.climate.tempHighC[easiest.index]! <= HOT_MONTH_HIGH_C) expect(label, place.id).toMatch(new RegExp(`(?:best in|Most comfortable in) ${easiest.label}\\b`));
+      unmount();
+    }
+  });
+
+  it("charts draw at the width of their box, so labels keep their size on a phone", () => {
+    const width = vi.spyOn(Element.prototype, "clientWidth", "get").mockReturnValue(330);
+    try {
+      const { container } = render(withUnits(<PrecipBars precip={PRECIP} snow={SNOW} />));
+      expect(container.querySelector("svg")!.getAttribute("viewBox")).toMatch(/^0 0 330 /);
+    } finally {
+      width.mockRestore();
+    }
   });
 
   it("PlaceBioclimaticIndices does not call a dry Arctic place very wet", () => {

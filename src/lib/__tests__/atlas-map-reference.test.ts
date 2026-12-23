@@ -2,7 +2,7 @@ import { geoContains } from "d3-geo";
 import { feature } from "topojson-client";
 import { describe, expect, it } from "vitest";
 import { PLACES } from "../../data/places";
-import { loadAtlasMapDetail } from "../atlas-map-detail";
+import { loadAtlasMapDetail, loadFineCoast } from "../atlas-map-detail";
 import { cityFloor, placeReferenceLabels } from "../atlas-map-reference";
 
 const VIEW = { k: 1, x: 0, y: 0 };
@@ -35,7 +35,8 @@ describe("close-up map data", () => {
     expect(detail.states).toHaveLength(94);
     expect(detail.cities.length).toBeGreaterThan(300);
     expect(detail.cities.map(c => c.people)).toEqual([...detail.cities.map(c => c.people)].sort((a, b) => b - a));
-    const { features } = feature(detail.coast, detail.coast.objects.countries);
+    const coast = await loadFineCoast();
+    const { features } = feature(coast, coast.objects.countries);
     const names = { USA: "United States of America", Canada: "Canada", Mexico: "Mexico" } as const;
     const outside = PLACES.filter(p => p.elevationM > 60).filter(p => (
       !geoContains(features.find(f => f.properties?.name === names[p.country])!, [p.lon, p.lat])

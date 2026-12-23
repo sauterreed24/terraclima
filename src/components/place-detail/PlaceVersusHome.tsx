@@ -51,8 +51,8 @@ export function PlaceVersusHome({
         <div className="tc-accent-panel px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm text-frost leading-snug max-w-xl">
             Set a home base to see how summers, winters, moisture, sun, snow, comfortable months,
-            and hazards here compare with the climate you know. Use this place, or open your
-            town&apos;s profile and press <kbd className="kbd">H</kbd>.
+            and hazards here compare with the climate you know. Use this place, or set it from
+            your own town&apos;s profile<span className="pointer-coarse:hidden"> (or press <kbd className="kbd">H</kbd> there)</span>.
           </p>
           {onHomeBaseToggle ? (
             <button

@@ -171,6 +171,17 @@ describe("CompareView", () => {
     expect(removeButton(0)).toHaveFocus();
   });
 
+  it("jumps to a section without adding a history entry, so Back still closes Compare", () => {
+    renderCompare({});
+    const before = window.location.href;
+    const link = screen.getByRole("link", { name: "Jump to the table of differences" });
+    expect(fireEvent.click(link)).toBe(false);
+    expect(window.location.href).toBe(before);
+    expect(document.getElementById("compare-diff-board")).toHaveFocus();
+    // A modified click keeps the browser's own behaviour.
+    expect(fireEvent.click(link, { ctrlKey: true })).toBe(true);
+  });
+
   it("offers direct shortcuts to decision, evidence, differences, and candidates", () => {
     renderCompare();
 

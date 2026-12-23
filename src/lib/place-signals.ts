@@ -10,6 +10,7 @@
  * dossier component file shrinks and the helper gains its own test
  * coverage.
  */
+import { rankedHazards } from "./top-hazard";
 import type { Place } from "../types";
 import { annualComfortMonthCount } from "./climate-metrics";
 import { fmtDelta, fmtPrecipSmall, fmtTemp, type DistUnit, type TempUnit } from "./units";
@@ -17,27 +18,6 @@ import { fmtDelta, fmtPrecipSmall, fmtTemp, type DistUnit, type TempUnit } from 
 export const PLACE_SIGNALS_MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
 ] as const;
-
-const RISK_SCORE: Record<string, number> = {
-  "very-low": 0,
-  "low": 1,
-  "moderate": 2,
-  "elevated": 3,
-  "high": 4,
-  "very-high": 5,
-};
-
-const RISK_LABEL: Record<string, string> = {
-  wildfire: "Wildfire",
-  flood: "Flood",
-  drought: "Drought",
-  extremeHeat: "Extreme heat",
-  extremeCold: "Extreme cold",
-  smoke: "Smoke",
-  storm: "Storm",
-  landslide: "Landslide",
-  coastal: "Coastal",
-};
 
 export interface PlaceSignal {
   label: string;
@@ -106,12 +86,10 @@ export function synthesizePlaceSignals(
     });
   }
 
-  const topRisks = Object.entries(place.risks)
-    .map(([k, v]) => ({ key: k, level: v.level, score: RISK_SCORE[v.level] ?? 0 }))
-    .sort((a, b) => b.score - a.score)
-    .filter(r => r.score >= 3)
+  const topRisks = rankedHazards(place)
+    .filter(h => h.value >= 3)
     .slice(0, 3)
-    .map(r => `${RISK_LABEL[r.key] ?? r.key} · ${r.level}`);
+    .map(h => `${h.label}: ${h.levelText}`);
 
   return { lines, topRisks };
 }

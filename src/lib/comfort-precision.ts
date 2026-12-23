@@ -414,7 +414,9 @@ const STRAIN_BAND_LABEL: Record<ThermalStrainBand, string> = {
 function strainBand(warmApparentHighC: number): ThermalStrainBand {
   if (warmApparentHighC >= 38) return "very-strong";
   if (warmApparentHighC >= 32) return "strong";
-  if (warmApparentHighC >= 26) return "moderate";
+  // UTCI's line is 26 °C. The score starts to fall there too, so the label waits a
+  // degree: "moderate heat strain" beside 100/100 reads as a mistake.
+  if (warmApparentHighC >= 27) return "moderate";
   if (warmApparentHighC >= 9) return "no-strain";
   if (warmApparentHighC >= 0) return "slight";
   return "cold";

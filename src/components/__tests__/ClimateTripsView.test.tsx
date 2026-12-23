@@ -1,3 +1,4 @@
+import { useState, type ComponentProps } from "react";
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -19,7 +20,7 @@ function renderClimateTripsView(activeThemeId?: string) {
   const onBestInMonth = vi.fn();
   const result = render(
     <UnitProvider>
-      <ClimateTripsView
+      <TripsWithMonth
         onOpenPlace={onOpenPlace}
         onPickTripTheme={onPickTripTheme}
         onComparePlaces={onComparePlaces}
@@ -29,6 +30,12 @@ function renderClimateTripsView(activeThemeId?: string) {
     </UnitProvider>,
   );
   return { ...result, onOpenPlace, onPickTripTheme, onComparePlaces, onBestInMonth };
+}
+
+/** The app keeps the chosen month; so does this stand-in. */
+function TripsWithMonth(props: Omit<ComponentProps<typeof ClimateTripsView>, "month" | "onMonthChange">) {
+  const [month, setMonth] = useState(() => new Date().getMonth());
+  return <ClimateTripsView {...props} month={month} onMonthChange={setMonth} />;
 }
 
 describe("ClimateTripsView", () => {
