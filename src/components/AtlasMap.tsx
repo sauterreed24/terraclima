@@ -73,6 +73,7 @@ import {
   type AtlasClusterItem,
 } from "../lib/atlas-map-cluster";
 import { layoutAtlasMapPins } from "../lib/atlas-map-pin-layout";
+import { tapRadii } from "../lib/atlas-map-tap-area";
 import { separateClustersFromPins } from "../lib/atlas-map-cluster-separation";
 import { placeMapSecondaryLine, placeMapTitle } from "../lib/atlas-map-label";
 import {
@@ -1118,6 +1119,12 @@ export const AtlasMap = memo(function AtlasMap({
   ].map(m => ({ ...m, x: m.x * settledView.k + settledView.x, y: m.y * settledView.k + settledView.y })),
   [laidOutMarkerPoints, clusterItems, settledView, featuredRankById, selectedId]);
 
+  // Tap areas share the gap between neighbours, so a click on something drawn always opens it.
+  const tapRadiusById = useMemo(() => {
+    const clusterIds = new Set(clusterItems.map(c => c.id));
+    return tapRadii(mapMarks.map(m => ({ ...m, want: clusterIds.has(m.id) ? 30 : coarsePointer ? 22 : 18 })));
+  }, [mapMarks, clusterItems, coarsePointer]);
+
   const pinLabels = useMemo(
     () => placePinLabels(laidOutMarkerPoints, settledView, selectedId, {
       viewportWidth: width,
@@ -2101,6 +2108,7 @@ export const AtlasMap = memo(function AtlasMap({
         key={pt.place.id}
         pt={pt}
         k={view.k}
+        hitR={tapRadiusById.get(pt.place.id) ?? 18}
         color={placeMapColor(pt.place, colorMode)}
         isActive={pt.place.id === selectedId}
         isHover={pt.place.id === hoverId}
@@ -2590,6 +2598,7 @@ export const AtlasMap = memo(function AtlasMap({
                 key={cluster.id}
                 cluster={cluster}
                 k={view.k}
+                hitR={tapRadiusById.get(cluster.id) ?? 30}
                 color={clusterMapColor(cluster.points.map(pt => pt.place), colorMode)}
                 focusId={focusId}
                 isRovingFocused={focusId === effectiveFocusedMarkerId}
@@ -2902,6 +2911,8 @@ export const AtlasMap = memo(function AtlasMap({
 interface MarkerProps {
   pt: RenderedClusterPoint;
   k: number;
+  /** Radius of the invisible tap area, in screen pixels. */
+  hitR: number;
   color: string;
   isActive: boolean;
   isHover: boolean;
@@ -2933,6 +2944,7 @@ interface MarkerProps {
 const ClusterMarker = memo(function ClusterMarker({
   cluster,
   k,
+  hitR,
   color,
   focusId,
   isRovingFocused,
@@ -2944,6 +2956,7 @@ const ClusterMarker = memo(function ClusterMarker({
 }: {
   cluster: AtlasClusterItem<ClusterPoint>;
   k: number;
+  hitR: number;
   color: string;
   focusId: string;
   isRovingFocused: boolean;
@@ -3052,14 +3065,14 @@ const ClusterMarker = memo(function ClusterMarker({
         >
           {count}
         </text>
-        <circle className="map-cluster__hit-area" r="30" fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
+        <circle className="map-cluster__hit-area" r={hitR} fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
       </g>
     </g>
   );
 });
 
 const Marker = memo(function Marker({
-  pt, k, color, isActive, isHover, featuredRank, richEffects, isRovingFocused,
+  pt, k, hitR, color, isActive, isHover, featuredRank, richEffects, isRovingFocused,
   onSelect, onToggleBookmark, onHoverEnter, onFocusEnter, onLeave, onFocusLeave, shouldSuppressTouchActivation, onArrow, onHomeEnd, onFocusReceived,
 }: MarkerProps) {
   const { place, x, y, needsLeader, crowded } = pt;
@@ -3067,11 +3080,6 @@ const Marker = memo(function Marker({
 
   const inv = 1 / k;
   const subLine = placeMapSecondaryLine(place);
-  // Collision layout moves the glyph + hit target to the spread point; a leader
-  // line preserves the true geographic anchor. Labels travel with the glyph so
-  // dense top-ranked clusters (e.g. Mexico highland comfort leaders) stay
-  // independently hoverable instead of stacking one oversized hit circle.
-  const hitR = Math.max(r + (crowded ? 5 : 10), crowded ? 14 : 18);
 
   const activate = useCallback(
     (e: React.SyntheticEvent) => {
@@ -3258,6 +3266,7 @@ const Marker = memo(function Marker({
   prev.pt.anchorY === next.pt.anchorY &&
   prev.pt.needsLeader === next.pt.needsLeader &&
   prev.pt.crowded === next.pt.crowded &&
+  prev.hitR === next.hitR &&
   prev.pt.place === next.pt.place
 );
 
