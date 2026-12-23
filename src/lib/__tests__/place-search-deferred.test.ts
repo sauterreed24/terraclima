@@ -213,6 +213,8 @@ describe("a town, a state and a country", () => {
     expect(ids("beach usa")[0]).toBe("cannon-beach-or");
     expect(ids("washington usa").slice(0, 4)).not.toContain("st-george-ut");
   });
+  it.each([["everglades city usa", "naples-fl"], ["gold beach usa", "brookings-or"], ["mount desert usa", "bar-harbor-me"],
+    ["lake country canada", "kelowna-bc"], ["columbia c", "columbia-sc"], ["washington usa", "washington-dc"]])("%s finds %s", (query, id) => expect(ids(query)[0]).toBe(id));
   it("the name in brackets is a name too", () => {
     expect(ids("lookout mountain")[0]).toBe("mentone-al");
     expect(ids("san luis")[0]).toBe("alamosa-co");

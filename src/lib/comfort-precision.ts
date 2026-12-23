@@ -271,7 +271,7 @@ function confidenceForPlace(p: Place, humiditySource: ComfortPrecisionMonth["hum
   const hasSky = p.climate.solarEnergyMjM2Day?.length === 12 || scoringSunshinePct(p) != null;
   if (p.climate.humidity && hasSky && p.climate.diurnalSummerC != null) {
     return p.climateDataConfidence === "low"
-      ? { confidence: "medium", note: "Humidity, sunshine and day-night range are present, but they come from a climate grid with no weather station close enough to check it." }
+      ? { confidence: "medium", note: "Humidity, sunshine and day-night range are present, but they come from a climate grid that no nearby weather station confirms." }
       : { confidence: "high", note: "Monthly humidity (estimated), sunshine and day-night range are present." };
   }
   if (humiditySource === "measured") {

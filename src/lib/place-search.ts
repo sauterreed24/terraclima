@@ -342,15 +342,16 @@ const COUNTRY_WORDS = new Set(["usa", "us", "united", "states", "of", "america",
  * the name the state may be half typed ("ithaca new y"): "boulder c" is Boulder, Colorado before Boulder
  * Creek (but behind a whole state: "grand marais mi" is not Minnesota).
  */
-function namedWithRegionRank(place: Place, fields: PlaceSearchFields, words: readonly string[]): number {
+function namedWithRegionRank(place: Place, fields: PlaceSearchFields, words: readonly string[], isDescription: (word: string) => boolean): number {
   const last = words[words.length - 1]!;
   const region = normalizeSearchText(place.region);
   if (!region.includes(` ${last} `) && !fields.codes.includes(` ${last} `)) {
     for (let n = words.length - 1; n > 0; n--) {
-      if (!region.startsWith(` ${words.slice(n).join(" ")}`)) continue;
+      const typed = ` ${words.slice(n).join(" ")}`;
+      if (!region.includes(typed)) continue;
       const name = ` ${words.slice(0, n).join(" ")} `;
       if (fields.nameCore === name) return SEARCH_TIER.nameWord * 100 + 1;
-      if (townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100 + 1;
+      if (region.startsWith(typed) && townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100 + 1;
     }
     return Infinity;
   }
@@ -359,9 +360,10 @@ function namedWithRegionRank(place: Place, fields: PlaceSearchFields, words: rea
     if (!region.includes(` ${word} `) && !fields.codes.includes(` ${word} `)) return Infinity;
     const name = ` ${words.slice(0, n).join(" ")} `;
     if (fields.nameCore === name) return SEARCH_TIER.nameWord * 100;
-    // "beach usa" is no more a town than "beach": only a state makes it one.
+    if (!townNames(place).includes(` ${name} `)) continue;
+    // "beach usa" is no more a town than "beach": only a state makes it one. "gold beach usa" is a name.
     const inState = words.slice(n).some(w => region.includes(` ${w} `) || !COUNTRY_WORDS.has(w));
-    if (inState && townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100;
+    if (inState || n > 1 || fields.name.startsWith(name) || !isDescription(words[0]!)) return SEARCH_TIER.locality * 100;
   }
   return Infinity;
 }
@@ -380,9 +382,20 @@ function putNamedTownsFirst(
 ): void {
   const words = normalized.split(" ");
   const named = new Map<Place, number>();
+  const descriptions = new Map<string, boolean>();
+  const isDescription = (word: string): boolean => {
+    let known = descriptions.get(word);
+    if (known === undefined) {
+      const w = ` ${word} `;
+      known = fields.filter((f, i) => (f.name.includes(w) || f.classification.includes(w) || f.headline.includes(w))
+        && !townNames(places[i]!).includes(` ${w} `)).length >= DESCRIPTIVE_USES;
+      descriptions.set(word, known);
+    }
+    return known;
+  };
   if (words.length >= 2) {
     places.forEach((p, i) => {
-      const rank = namedWithRegionRank(p, fields[i]!, words);
+      const rank = namedWithRegionRank(p, fields[i]!, words, isDescription);
       if (rank !== Infinity) named.set(p, rank);
     });
   }
@@ -392,11 +405,7 @@ function putNamedTownsFirst(
     if (named.size === 0) return;
     // A state's or country's name means the state, whatever town shares it.
     if (places.some(p => normalizeSearchText(p.region) === ` ${normalized} ` || p.country.toLowerCase() === normalized)) return;
-    if (words.length === 1) {
-      const word = ` ${normalized} `;
-      const uses = fields.filter((f, i) => !named.has(places[i]!) && (f.name.includes(word) || f.classification.includes(word) || f.headline.includes(word)));
-      if (uses.length >= DESCRIPTIVE_USES) return;
-    }
+    if (words.length === 1 && isDescription(normalized)) return;
   }
   for (const [place, rank] of named) rankByPlace.set(place, Math.min(rankByPlace.get(place) ?? Infinity, rank));
   const whole = ` ${normalized} `;

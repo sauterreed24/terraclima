@@ -33,7 +33,7 @@ All notable changes to Terraclima are tracked here.
 
 ### Search: towns inside a place’s area
 
-- **Small towns lead to their place:** searching for a town with its state now finds the right place first for all 969 towns listed in the profiles, and for 887 of the 893 distinct town names on their own. Half-typed names such as “suttons ba” no longer come up empty.
+- **Small towns lead to their place:** searching for a town with its state now finds the right place first for all 969 towns listed in the profiles, and for nearly every town name on its own. Half-typed names such as “suttons ba” no longer come up empty.
 - **“Mount Desert Island” and “Acadia”** lead to Bar Harbor.
 
 ### Comfort, months and confidence figures that match the place
